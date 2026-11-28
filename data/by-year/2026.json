@@ -9165,7 +9165,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -19034,7 +19034,7 @@
     "id": "yc-carrot-labs",
     "source": "yc",
     "name": "Carrot Labs",
-    "description": "AI Cost Management: Track and attribute AI spend across every provider",
+    "description": "Cost optimization for AI products and coding agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6c9d56ba5bab1fb6c9a7734a1a8aab7b6fbc48ed.png",
     "website": "https://superpenguin.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/carrot-labs",
@@ -21316,60 +21316,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-incandor",
-    "source": "yc",
-    "name": "Incandor",
-    "description": "Incandor is building the next generation of security for a world run…",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/897d4bcd4f8d8953ac74712b5cc1711e4eb40c78.png",
-    "website": "https://www.incandor.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/incandor",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Security",
-      "Cybersecurity"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 3,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Matthew Yekell",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/matthew-yekell-399866166/",
-        "bio": "Founder at Incandor. Previously at Vista Equity Partners, Stanford Management Company, and Cboe Global Markets. Stanford CS.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2ece86c26db4ba9237767eca78d14771be087b8c.jpg"
-      },
-      {
-        "name": "Luc Rosenzweig",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/luc-rosenzweig/",
-        "bio": "Founder at Incandor. Previously founding engineer at a robotics startup and systems researcher at Stanford under Prof. Kayvon Fatahalian, focusing on GPUs, robotics, and simulation. Interned on graphics and systems at NVIDIA (Vulkan drivers), Epic Games (rendering), and Apple (Metal). Stanford CS '25.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e337dc2561e4d8ec05e9cd1008e4a09e8be13384.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "yc-nine-fives",
     "source": "yc",
     "name": "Nine Fives",
@@ -21999,7 +21945,7 @@
     "id": "yc-godhands",
     "source": "yc",
     "name": "GodHands",
-    "description": "Fraud, risk and compliance agents that learn by watching analysts ",
+    "description": "Agents that automate operations by watching employees ",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ec540989c0e572731406bc02714d7608e407cc3.png",
     "website": "https://godhands.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/godhands",
@@ -25677,7 +25623,7 @@
     "source": "yc",
     "name": "tday.com",
     "description": "AI-recorded Screen Studio style editable demos",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/793984033ae859bfae87f28aee6b98684bc0ce39.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/33e0000312a01c1b5744e49712c9463c89932ac4.png",
     "website": "https://tday.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tdaycom",
     "location": "San Francisco, CA, USA",
@@ -30810,7 +30756,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -40400,7 +40346,7 @@
     "id": "yc-isoquant",
     "source": "yc",
     "name": "isoquant",
-    "description": "Recursively self-improving inference cloud for 4x faster AI models",
+    "description": "Recursive self-improvement for 100x more efficient AI inference",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2393ff6f2bb8fa724b4d08301f7b560ba116be78.png",
     "website": "https://isoquant.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/isoquant",
@@ -40409,6 +40355,7 @@
     "subregion": "",
     "tags": [
       "AIOps",
+      "Developer Tools",
       "Cloud Computing",
       "AI"
     ],
@@ -44187,7 +44134,7 @@
     "id": "yc-viraj-aero",
     "source": "yc",
     "name": "Viraj Aero",
-    "description": "Next generation gas turbines for data centers & aviation",
+    "description": "Gas turbines for data-centers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d151d30449f8a414c0594312df47a98193fd069b.png",
     "website": "https://www.viraj-aero.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/viraj-aero",
@@ -46712,7 +46659,7 @@
     "id": "yc-quivly-ai",
     "source": "yc",
     "name": "Quivly AI",
-    "description": "AI agents that run onboarding, adoption, and renewals",
+    "description": "AI agents that grow revenue from existing customers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9dd1fbd0b76e538f581f702ad2deb68c3eca171.png",
     "website": "https://www.quivly.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/quivly-ai",
@@ -48274,18 +48221,21 @@
     "id": "yc-avout",
     "source": "yc",
     "name": "Avout",
-    "description": "Financing for robots and the physical AI buildout",
+    "description": "Financing the physical buildout of the American frontier",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/05baf08f913ac1b26e529d99ba1ec594c8e02576.png",
     "website": "https://www.avoutcapital.com",
     "sourceUrl": "https://www.ycombinator.com/companies/avout",
-    "location": "San Francisco, CA, USA",
+    "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Fintech",
+      "Hard Tech",
+      "Hardware",
+      "Data Science",
+      "Lending",
       "Credit and Lending",
       "Finance",
-      "Lending",
       "Neobank"
     ],
     "year": 2026,
@@ -50660,7 +50610,7 @@
     "id": "yc-axonnic",
     "source": "yc",
     "name": "Axonnic",
-    "description": "Creating human skill at robot scale",
+    "description": "Human-AI symbiosis ",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f269fdfc703083f216ecc708a1d72e1eec821657.png",
     "website": "https://www.axonnic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/axonnic",
@@ -51982,8 +51932,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7e2fc8bde838b206a0f59886a05a00e2d3d89335.png",
     "website": "https://theseus.bot/",
     "sourceUrl": "https://www.ycombinator.com/companies/theseus-robotics",
-    "location": "ZH, Switzerland",
-    "region": "Switzerland",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
     "subregion": "",
     "tags": [
       "Industrials",
@@ -52037,14 +51987,14 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "Switzerland",
+    "country": "United States",
     "alsoIn": []
   },
   {
     "id": "yc-ascenix",
     "source": "yc",
     "name": "Ascenix",
-    "description": "Custom software for senior care facilities.",
+    "description": "Agents to autonomously run senior homes",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9df54ccfcc3e9d39a078433b991341cfb364eb78.png",
     "website": "https://www.ascenix.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/ascenix",
@@ -52650,7 +52600,7 @@
     "id": "yc-contour-contourholdings-ai",
     "source": "yc",
     "name": "Contour",
-    "description": "AI-native permitting for Data Centers",
+    "description": "AI-native permitting for America's Infrastructure",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ae0831175e2bfda4e79ecd1dfe31db6e94502492.png",
     "website": "https://contourholdings.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/contourholdings",
@@ -54349,7 +54299,7 @@
     "id": "yc-gatherhq",
     "source": "yc",
     "name": "GatherHQ",
-    "description": "Applied AI for Enterprise GTM (3x founders, 10x growth, backed by ANT)",
+    "description": "Applied AI for Enterprise GTM (3x founders, 3x exits)",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/30c4641b207da292d7e6a244ffaa483dba73fa7f.png",
     "website": "https://www.gatherhq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/gatherhq",
@@ -54393,6 +54343,62 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-incandor",
+    "source": "yc",
+    "name": "Incandor",
+    "description": "Incandor is building the next generation of security for a world run…",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/897d4bcd4f8d8953ac74712b5cc1711e4eb40c78.png",
+    "website": "https://www.incandor.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/incandor",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Security",
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Matthew Yekell",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/matthew-yekell-399866166/",
+        "bio": "Founder at Incandor. Previously at Vista Equity Partners, Stanford Management Company, and Cboe Global Markets. Stanford CS.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2ece86c26db4ba9237767eca78d14771be087b8c.jpg"
+      },
+      {
+        "name": "Luc Rosenzweig",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/luc-rosenzweig/",
+        "bio": "Founder at Incandor. Previously founding engineer at a robotics startup and systems researcher at Stanford under Prof. Kayvon Fatahalian, focusing on GPUs, robotics, and simulation. Interned on graphics and systems at NVIDIA (Vulkan drivers), Epic Games (rendering), and Apple (Metal). Stanford CS '25.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e337dc2561e4d8ec05e9cd1008e4a09e8be13384.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-11-28"
   },
   {
     "id": "yc-kugelaudio",
@@ -61814,6 +61820,47 @@
     "alsoIn": []
   },
   {
+    "id": "alchemist-renna-health",
+    "source": "alchemist",
+    "name": "Renna Health",
+    "description": "The AI for ER workflows. ",
+    "logo": "",
+    "website": "",
+    "location": "San Francisco, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2026,
+    "program": "Alchemist Class 41",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Mutaz Musa**",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "alchemist-luce-labs",
     "source": "alchemist",
     "name": "Luce Labs",
@@ -61843,47 +61890,6 @@
       },
       {
         "name": "James Russell**",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-renna-health",
-    "source": "alchemist",
-    "name": "Renna Health",
-    "description": "The AI for ER workflows. ",
-    "logo": "",
-    "website": "",
-    "location": "San Francisco, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2026,
-    "program": "Alchemist Class 41",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Mutaz Musa**",
         "role": "",
         "linkedin": ""
       }

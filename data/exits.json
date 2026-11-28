@@ -54398,7 +54398,7 @@
     "status": "acquired",
     "teamSize": 62,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Eric Futoran",
@@ -107656,6 +107656,54 @@
     "alsoIn": []
   },
   {
+    "id": "alchemist-besty-ai",
+    "source": "alchemist",
+    "name": "Besty AI",
+    "description": "AI property manager for short-term rentals",
+    "logo": "",
+    "website": "",
+    "location": "New York, NY, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Alchemist Class 37",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "stage": "Seed",
+    "teamSizeRange": "11-50",
+    "totalRaised": 4850000,
+    "founders": [
+      {
+        "name": "Sam Dundas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Aarlo Stone Fish",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "alchemist-4me-inc",
     "source": "alchemist",
     "name": "4me, Inc",
@@ -108123,6 +108171,43 @@
     "alsoIn": []
   },
   {
+    "id": "alchemist-pomello",
+    "source": "alchemist",
+    "name": "Pomello",
+    "description": "Data-Driven Culture Measurement and Analytics Platform",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "Alchemist Class 11",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "stage": "Seed",
+    "teamSizeRange": "11-50",
+    "totalRaised": 1500000,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
     "id": "alchemist-authenticiti",
     "source": "alchemist",
     "name": "Authenticiti",
@@ -108173,43 +108258,6 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-pomello",
-    "source": "alchemist",
-    "name": "Pomello",
-    "description": "Data-Driven Culture Measurement and Analytics Platform",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2015,
-    "program": "Alchemist Class 11",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "stage": "Seed",
-    "teamSizeRange": "11-50",
-    "totalRaised": 1500000,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
     "alsoIn": []
   },
   {
@@ -108446,48 +108494,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-deep-relevance",
-    "source": "alchemist",
-    "name": "Deep Relevance",
-    "description": "Enterprise Internal fraud monitoring using behavioral AI. \n\n",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2016,
-    "program": "Alchemist Class 15",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "totalRaised": 750000,
-    "founders": [
-      {
-        "name": "Kiran Ratnapu",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-zignyl",
     "source": "alchemist",
     "name": "Zignyl",
@@ -108533,6 +108539,48 @@
       "country": "USA"
     },
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-deep-relevance",
+    "source": "alchemist",
+    "name": "Deep Relevance",
+    "description": "Enterprise Internal fraud monitoring using behavioral AI. \n\n",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "Alchemist Class 15",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "totalRaised": 750000,
+    "founders": [
+      {
+        "name": "Kiran Ratnapu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
     "alsoIn": []
   },
   {
@@ -108857,413 +108905,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-stories",
-    "source": "alchemist",
-    "name": "Stories",
-    "description": "Stories automates data analysis using graph traversal AI. It delivers 50x faster analysis and personalized insights worth ~20% of revenue.\n\n",
-    "logo": "",
-    "website": "",
-    "location": "Prague, Czechia",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2018,
-    "program": "Alchemist Class 19",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Filip Dousek",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Peter Fedorocko",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "UCLA Anderson School of Management",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "headed Business Development at BellaDati",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Vojta Rocek",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Czechia"
-    },
-    "country": "Czechia",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-eventable",
-    "source": "alchemist",
-    "name": "Eventable",
-    "description": "Our platform empowers today’s most innovative marketers to reach their customers through native calendars (Google Cal, Outlook, iOS, etc).",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 6",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Sameen Karim",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-upshot",
-    "source": "alchemist",
-    "name": "UPSHOT",
-    "description": "The only mobile reporting app that allows you to *create* new reports on your mobile device.\n\n",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 5",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Joseph Turian",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-mohound",
-    "source": "alchemist",
-    "name": "Mohound",
-    "description": "App Marketing Platform with ROI Analysis and Integrated Big-Data Analysis for Automated Decision Making",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 4",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Iván Valdés",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-drone-io",
-    "source": "alchemist",
-    "name": "drone.io",
-    "description": "Automated software delivery using Docker.",
-    "logo": "",
-    "website": "",
-    "location": "San Francisco, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 5",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "founders": [
-      {
-        "name": "Brad Rydzewski",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-hexa",
-    "source": "alchemist",
-    "name": "Hexa",
-    "description": "Hexa eliminates the leaks in your sales pipeline. \n\nWe accomplish this by tying all of your sales tools together to exponentially increase their output. This means companies will save time and money, streamline their process, and most importantly drive more revenue for their company without having to change their existing playbook.\n\n",
-    "logo": "",
-    "website": "",
-    "location": "San Francisco, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2017,
-    "program": "Alchemist Class 17",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-assemblage-acquired-cisco",
-    "source": "alchemist",
-    "name": "Assemblage (acquired Cisco)",
-    "description": "Real-time collaboration with extremely simple, one-click tools: Kollaborate.io, Presentation.io and Same.io.\n\n",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 5",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Cathrine Andersen",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-airpost-io",
-    "source": "alchemist",
-    "name": "Airpost.io",
-    "description": "Cloud Security Management\n\n",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 4",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Angelo Rodrigues",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Alam Karim",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Navid Nathoo",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-euto-energy",
-    "source": "alchemist",
-    "name": "EUTO Energy",
-    "description": "Flexible Energy Automation Solution Enabling Renewable Energy Transition, Increases Energy Production by 20% by Eliminating Inefficiencies in the Grid",
-    "logo": "",
-    "website": "",
-    "location": "Amsterdam, Netherlands",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Alchemist Class 33",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Ali Karademir",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Ezgi Kaplan",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Robert Winder",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Bircan Karamangara",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Netherlands"
-    },
-    "country": "Netherlands",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-bentoml",
     "source": "alchemist",
     "name": "BentoML",
@@ -109346,18 +108987,18 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-appslingr",
+    "id": "alchemist-clear-genetics",
     "source": "alchemist",
-    "name": "AppSlingr",
-    "description": "A Technology Company that Lets People Access Any of their Files, and Use Any Application, on Any Device",
+    "name": "Clear Genetics",
+    "description": "Clear Genetics is a digital health company that provides personalized, actionable and clear genetic information, needed to tailor ideal treatment plans\n\n ",
     "logo": "",
     "website": "",
-    "location": "",
+    "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
     "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 5",
+    "year": 2017,
+    "program": "Alchemist Class 17",
     "programSlugs": [
       "alchemist"
     ],
@@ -109367,54 +109008,19 @@
     "isCurrentSession": false,
     "status": "acquired",
     "teamSizeRange": "1-10",
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-brightfunnel",
-    "source": "alchemist",
-    "name": "BrightFunnel",
-    "description": "\"Splunk for CMOs\" - revenue insights across marketing data silos.",
-    "logo": "",
-    "website": "",
-    "location": "California, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 4",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "51-100",
     "founders": [
       {
-        "name": "Nadim",
+        "name": "Moran Snir",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Nisheeth",
+        "name": "Guy Snir",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Ranjan",
+        "name": "Motti Shohat",
         "role": "",
         "linkedin": ""
       }
@@ -109432,18 +109038,18 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-openchannel",
+    "id": "alchemist-drone-io",
     "source": "alchemist",
-    "name": "OpenChannel",
-    "description": "Build, brand and launch your own App Store platform",
+    "name": "drone.io",
+    "description": "Automated software delivery using Docker.",
     "logo": "",
     "website": "",
-    "location": "Toronto, ON, Canada",
+    "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
     "tags": [],
-    "year": 2015,
-    "program": "Alchemist Class 10",
+    "year": 2013,
+    "program": "Alchemist Class 5",
     "programSlugs": [
       "alchemist"
     ],
@@ -109454,12 +109060,7 @@
     "status": "acquired",
     "founders": [
       {
-        "name": "Brian Amaro",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Michael Kovacs",
+        "name": "Brad Rydzewski",
         "role": "",
         "linkedin": ""
       }
@@ -109471,9 +109072,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Canada"
+      "country": "USA"
     },
-    "country": "Canada",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -109574,57 +109175,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-47line",
-    "source": "alchemist",
-    "name": "47Line",
-    "description": "Automated cloud infrastructure provisioning and management for Enterprise Data Processing.",
-    "logo": "",
-    "website": "",
-    "location": "California, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2014,
-    "program": "Alchemist Class 8",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "11-50",
-    "founders": [
-      {
-        "name": "Paddy Raghavan",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Jags Raghavan",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Praveen Aravamootham",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-xendo",
     "source": "alchemist",
     "name": "Xendo",
@@ -109663,6 +109213,200 @@
       "country": ""
     },
     "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-stories",
+    "source": "alchemist",
+    "name": "Stories",
+    "description": "Stories automates data analysis using graph traversal AI. It delivers 50x faster analysis and personalized insights worth ~20% of revenue.\n\n",
+    "logo": "",
+    "website": "",
+    "location": "Prague, Czechia",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "Alchemist Class 19",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Filip Dousek",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Peter Fedorocko",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "UCLA Anderson School of Management",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "headed Business Development at BellaDati",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vojta Rocek",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Czechia"
+    },
+    "country": "Czechia",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-assemblage-acquired-cisco",
+    "source": "alchemist",
+    "name": "Assemblage (acquired Cisco)",
+    "description": "Real-time collaboration with extremely simple, one-click tools: Kollaborate.io, Presentation.io and Same.io.\n\n",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 5",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Cathrine Andersen",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-eventable",
+    "source": "alchemist",
+    "name": "Eventable",
+    "description": "Our platform empowers today’s most innovative marketers to reach their customers through native calendars (Google Cal, Outlook, iOS, etc).",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 6",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Sameen Karim",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-tooso",
+    "source": "alchemist",
+    "name": "Tooso",
+    "description": "Tooso provides eCommerce websites with AI search technology that understands users’ intentions and learns from their behavior.\n\n",
+    "logo": "",
+    "website": "",
+    "location": "San Francisco, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "Alchemist Class 16",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Ciro Greco",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacopo Tagliabue",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mattia Pavoni",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -109746,198 +109490,10 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-tooso",
+    "id": "alchemist-airpost-io",
     "source": "alchemist",
-    "name": "Tooso",
-    "description": "Tooso provides eCommerce websites with AI search technology that understands users’ intentions and learns from their behavior.\n\n",
-    "logo": "",
-    "website": "",
-    "location": "San Francisco, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2017,
-    "program": "Alchemist Class 16",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Ciro Greco",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Jacopo Tagliabue",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Mattia Pavoni",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-clear-genetics",
-    "source": "alchemist",
-    "name": "Clear Genetics",
-    "description": "Clear Genetics is a digital health company that provides personalized, actionable and clear genetic information, needed to tailor ideal treatment plans\n\n ",
-    "logo": "",
-    "website": "",
-    "location": "San Francisco, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2017,
-    "program": "Alchemist Class 17",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Moran Snir",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Guy Snir",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Motti Shohat",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-roxy",
-    "source": "alchemist",
-    "name": "Roxy",
-    "description": "Venture-Backed Company that Creates Intelligent, Conversational Devices for Businesses, Providing Patrons with On-Site Information and Services",
-    "logo": "",
-    "website": "",
-    "location": "Seattle, WA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2016,
-    "program": "Alchemist Class 14",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Cam Urban",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Peng \"Michael\" Shao",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Le \"Grace\" Huang",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-selligy",
-    "source": "alchemist",
-    "name": "Selligy",
-    "description": "Sales tools help salespeople sell and help sales teams see what's working and what's not.",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2012,
-    "program": "Alchemist Class 1",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-skurun-inc",
-    "source": "alchemist",
-    "name": "SkuRun, Inc.",
-    "description": "AdSense for retail. Ad exchange connecting advertisers with consumers in retail environments. Leverages mobile and auction-based buying\n\n",
+    "name": "Airpost.io",
+    "description": "Cloud Security Management\n\n",
     "logo": "",
     "website": "",
     "location": "",
@@ -109957,7 +109513,17 @@
     "teamSizeRange": "1-10",
     "founders": [
       {
-        "name": "Ex Joost",
+        "name": "Angelo Rodrigues",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alam Karim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Navid Nathoo",
         "role": "",
         "linkedin": ""
       }
@@ -109975,18 +109541,18 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-cogitai",
+    "id": "alchemist-brightfunnel",
     "source": "alchemist",
-    "name": "Cogitai",
-    "description": "Cogitai, Inc. is dedicated to building artificial intelligences (AIs) that learn continually from interaction with the real world. Our goal is to build the brains, i.e., the continual-learning AI software, that will let everyday things that sense and act get smarter with experience. This experience will be shared across devices and domains to allow the rapid scaling-up of learning.  \n We received seed funding from Sony in May, 2016 and now have 23 employees, including 16 with PhDs and 3 with Masters degrees. Cogitai founders and BrainTrust consist of the world's leaders in Reinforcement Learning and related fields.\n\n \n\n",
+    "name": "BrightFunnel",
+    "description": "\"Splunk for CMOs\" - revenue insights across marketing data silos.",
     "logo": "",
     "website": "",
-    "location": "Anaheim, CA, USA",
+    "location": "California, USA",
     "region": "",
     "subregion": "",
     "tags": [],
-    "year": 2017,
-    "program": "Alchemist Class 18",
+    "year": 2013,
+    "program": "Alchemist Class 4",
     "programSlugs": [
       "alchemist"
     ],
@@ -109995,20 +109561,20 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "acquired",
-    "teamSizeRange": "11-50",
+    "teamSizeRange": "51-100",
     "founders": [
       {
-        "name": "Peter Stone",
+        "name": "Nadim",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Satinder Singh Baveja",
+        "name": "Nisheeth",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Pete Wurman",
+        "name": "Ranjan",
         "role": "",
         "linkedin": ""
       }
@@ -110026,10 +109592,10 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-cirrosecure-acq-palo-alto-networks",
+    "id": "alchemist-upshot",
     "source": "alchemist",
-    "name": "CirroSecure (acq Palo Alto Networks)",
-    "description": "Public Cloud Data Security Monitoring, Analytics and Risk Remediation for Fortune 5000 Enterprises",
+    "name": "UPSHOT",
+    "description": "The only mobile reporting app that allows you to *create* new reports on your mobile device.\n\n",
     "logo": "",
     "website": "",
     "location": "",
@@ -110049,87 +109615,11 @@
     "teamSizeRange": "1-10",
     "founders": [
       {
-        "name": "CEO",
+        "name": "Joseph Turian",
         "role": "",
         "linkedin": ""
       }
     ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-frontleaf-acquired-zuora",
-    "source": "alchemist",
-    "name": "Frontleaf (acquired Zuora)",
-    "description": "Actionable insights to reduce customer churn in the Subscription Economy.\n\n",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 5",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Ex-Convio : Tom Krackeler",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-nascent-objects-inc",
-    "source": "alchemist",
-    "name": "Nascent Objects Inc.",
-    "description": "Modular Consumer Hardware Maker",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2015,
-    "program": "Alchemist Class 10",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -110230,18 +109720,18 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-clouber-inc",
+    "id": "alchemist-nascent-objects-inc",
     "source": "alchemist",
-    "name": "Clouber, Inc.",
-    "description": "Nex-Gen Virtualisation Platform\n\n",
+    "name": "Nascent Objects Inc.",
+    "description": "Modular Consumer Hardware Maker",
     "logo": "",
     "website": "",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [],
-    "year": 2016,
-    "program": "Alchemist Class 13",
+    "year": 2015,
+    "program": "Alchemist Class 10",
     "programSlugs": [
       "alchemist"
     ],
@@ -110262,6 +109752,92 @@
       "country": ""
     },
     "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-appslingr",
+    "source": "alchemist",
+    "name": "AppSlingr",
+    "description": "A Technology Company that Lets People Access Any of their Files, and Use Any Application, on Any Device",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 5",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-cogitai",
+    "source": "alchemist",
+    "name": "Cogitai",
+    "description": "Cogitai, Inc. is dedicated to building artificial intelligences (AIs) that learn continually from interaction with the real world. Our goal is to build the brains, i.e., the continual-learning AI software, that will let everyday things that sense and act get smarter with experience. This experience will be shared across devices and domains to allow the rapid scaling-up of learning.  \n We received seed funding from Sony in May, 2016 and now have 23 employees, including 16 with PhDs and 3 with Masters degrees. Cogitai founders and BrainTrust consist of the world's leaders in Reinforcement Learning and related fields.\n\n \n\n",
+    "logo": "",
+    "website": "",
+    "location": "Anaheim, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "Alchemist Class 18",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "11-50",
+    "founders": [
+      {
+        "name": "Peter Stone",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Satinder Singh Baveja",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pete Wurman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -110298,6 +109874,478 @@
         "linkedin": ""
       }
     ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-roxy",
+    "source": "alchemist",
+    "name": "Roxy",
+    "description": "Venture-Backed Company that Creates Intelligent, Conversational Devices for Businesses, Providing Patrons with On-Site Information and Services",
+    "logo": "",
+    "website": "",
+    "location": "Seattle, WA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "Alchemist Class 14",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Cam Urban",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Peng \"Michael\" Shao",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Le \"Grace\" Huang",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-openchannel",
+    "source": "alchemist",
+    "name": "OpenChannel",
+    "description": "Build, brand and launch your own App Store platform",
+    "logo": "",
+    "website": "",
+    "location": "Toronto, ON, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "Alchemist Class 10",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "founders": [
+      {
+        "name": "Brian Amaro",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Kovacs",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-47line",
+    "source": "alchemist",
+    "name": "47Line",
+    "description": "Automated cloud infrastructure provisioning and management for Enterprise Data Processing.",
+    "logo": "",
+    "website": "",
+    "location": "California, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2014,
+    "program": "Alchemist Class 8",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "11-50",
+    "founders": [
+      {
+        "name": "Paddy Raghavan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jags Raghavan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Praveen Aravamootham",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-euto-energy",
+    "source": "alchemist",
+    "name": "EUTO Energy",
+    "description": "Flexible Energy Automation Solution Enabling Renewable Energy Transition, Increases Energy Production by 20% by Eliminating Inefficiencies in the Grid",
+    "logo": "",
+    "website": "",
+    "location": "Amsterdam, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Alchemist Class 33",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Ali Karademir",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ezgi Kaplan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Robert Winder",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Bircan Karamangara",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-cirrosecure-acq-palo-alto-networks",
+    "source": "alchemist",
+    "name": "CirroSecure (acq Palo Alto Networks)",
+    "description": "Public Cloud Data Security Monitoring, Analytics and Risk Remediation for Fortune 5000 Enterprises",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 5",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "CEO",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-mohound",
+    "source": "alchemist",
+    "name": "Mohound",
+    "description": "App Marketing Platform with ROI Analysis and Integrated Big-Data Analysis for Automated Decision Making",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 4",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Iván Valdés",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-frontleaf-acquired-zuora",
+    "source": "alchemist",
+    "name": "Frontleaf (acquired Zuora)",
+    "description": "Actionable insights to reduce customer churn in the Subscription Economy.\n\n",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 5",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Ex-Convio : Tom Krackeler",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-selligy",
+    "source": "alchemist",
+    "name": "Selligy",
+    "description": "Sales tools help salespeople sell and help sales teams see what's working and what's not.",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2012,
+    "program": "Alchemist Class 1",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-skurun-inc",
+    "source": "alchemist",
+    "name": "SkuRun, Inc.",
+    "description": "AdSense for retail. Ad exchange connecting advertisers with consumers in retail environments. Leverages mobile and auction-based buying\n\n",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 4",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Ex Joost",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-clouber-inc",
+    "source": "alchemist",
+    "name": "Clouber, Inc.",
+    "description": "Nex-Gen Virtualisation Platform\n\n",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "Alchemist Class 13",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-hexa",
+    "source": "alchemist",
+    "name": "Hexa",
+    "description": "Hexa eliminates the leaks in your sales pipeline. \n\nWe accomplish this by tying all of your sales tools together to exponentially increase their output. This means companies will save time and money, streamline their process, and most importantly drive more revenue for their company without having to change their existing playbook.\n\n",
+    "logo": "",
+    "website": "",
+    "location": "San Francisco, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "Alchemist Class 17",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -134038,12 +134086,12 @@
     "status": "public",
     "founders": [
       {
-        "name": "Gagan Biyani",
+        "name": "Eren Bali",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Eren Bali",
+        "name": "Gagan Biyani",
         "role": "",
         "linkedin": ""
       }
@@ -134664,7 +134712,7 @@
     "status": "acquired",
     "founders": [
       {
-        "name": "Brandon Seifert",
+        "name": "Vanessa Clark",
         "role": "",
         "linkedin": ""
       },
@@ -134674,7 +134722,7 @@
         "linkedin": ""
       },
       {
-        "name": "Vanessa Clark",
+        "name": "Brandon Seifert",
         "role": "",
         "linkedin": ""
       }

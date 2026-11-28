@@ -1,12 +1,12 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-11-27._
+_Auto-generated from the dataset on 2026-11-28._
 
 | Metric | Count |
 |---|---|
 | Total companies | **23,218** |
 | 🦄 Unicorns ($1B+) | **121** |
-| 💰 Exits | **2917** |
+| 💰 Exits | **2918** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **22,032** |
 | Current session | **71** |
@@ -66,7 +66,7 @@ _Auto-generated from the dataset on 2026-11-27._
 ```
 
 ## Top countries
-1. **United States** — 12143
+1. **United States** — 12144
 2. **Japan** — 2821
 3. **United Kingdom** — 1229
 4. **Canada** — 823
@@ -94,7 +94,7 @@ _Auto-generated from the dataset on 2026-11-27._
 9. **Paris** — 115
 10. **Chicago** — 114
 11. **Austin** — 110
-12. **Toronto** — 100
+12. **Toronto** — 99
 13. **Alberta** — 94
 14. **Brooklyn** — 85
 15. **Boulder** — 81
@@ -125,7 +125,7 @@ _Auto-generated from the dataset on 2026-11-27._
 6. **Consumer** — 1127
 7. **Healthcare** — 1013
 8. **Infrastructure** — 765
-9. **Developer Tools** — 750
+9. **Developer Tools** — 751
 10. **Industrials** — 704
 11. **Health & Longevity** — 656
 12. **Engineering, Product and Design** — 636
@@ -140,7 +140,7 @@ _Auto-generated from the dataset on 2026-11-27._
 
 ## By region
 1. **Americas** — 5658
-2. **United States of America** — 4792
+2. **United States of America** — 4793
 3. **Asia** — 3072
 4. **Europe** — 1027
 5. **North America** — 902
@@ -177,8 +177,8 @@ _Auto-generated from the dataset on 2026-11-27._
 36. **Denmark** — 14
 37. **South Korea** — 13
 38. **Egypt** — 13
-39. **Switzerland** — 13
-40. **Australia & NZ** — 13
+39. **Australia & NZ** — 13
+40. **Switzerland** — 12
 41. **Pakistan** — 11
 42. **Kenya** — 10
 43. **Ireland** — 8

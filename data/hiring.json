@@ -17739,7 +17739,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 25,
+    "teamSize": 70,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -34565,6 +34565,58 @@
     "alsoIn": [
       "antler"
     ]
+  },
+  {
+    "id": "yc-provision",
+    "source": "yc",
+    "name": "Provision",
+    "description": "Ironclad for construction",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/385a0231f7ab5d980e79ffdfbfa16bc2183b283d.png",
+    "website": "https://provision.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/provision",
+    "location": "Toronto, ON, Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Documents",
+      "Machine Learning",
+      "Construction",
+      "AI",
+      "AI Assistant"
+    ],
+    "year": 2022,
+    "program": "YC Summer 2022",
+    "programSlugs": [
+      "yc-summer-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 19,
+    "isHiring": true,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Luigi La Corte",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/luigi-r-la-corte",
+        "twitter": "https://twitter.com/_luigilacorte",
+        "bio": "Luigi is the co-founder and CEO of Provision. Before co-founding Provision, he worked in the construction industry for seven years between Arup (a multi-disciplinary engineering design firm) as a civil engineer and Plenary (infrastructure developer) as a Director. He managed $3B+ of large infrastructure projects with some of the most sophisticated stakeholders across the value chain (owners, GCs, sub-contractors, facility managers).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b63b6fd552c5f9f80531f108ea4793a7cf9be3e2.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
+    "alsoIn": []
   },
   {
     "id": "yc-thera",
@@ -55406,8 +55458,8 @@
     "id": "yc-dataleap",
     "source": "yc",
     "name": "Dataleap",
-    "description": "AI Employees for the Enterprise",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/faee29cbea32c379ce896ec9fb7d1788061afc21.png",
+    "description": "Build agentic systems that run your business",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfab21abb5c1401c71d98a78052c17a7d96fad05.png",
     "website": "https://dataleap.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/dataleap",
     "location": "San Francisco, CA, USA",
@@ -55415,6 +55467,7 @@
     "subregion": "",
     "tags": [
       "Generative AI",
+      "Workflow Automation",
       "Enterprise Software",
       "AI"
     ],
@@ -55428,7 +55481,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 7,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -72408,7 +72461,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -73624,64 +73677,6 @@
         "twitter": "https://x.com/adityajain_42",
         "bio": "Building a prescient healthcare system. MD, Harvard Medical School.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92d44ac319ea99329f44e1c1f8d5098cd8810e81.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-runanywhere",
-    "source": "yc",
-    "name": "RunAnywhere",
-    "description": "Inference research at the frontier. Faster, cheaper frontier models…",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/361f4cc73d27e788a8d1f92355ba04c3d71218ee.png",
-    "website": "https://www.runanywhere.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/runanywhere",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Infrastructure",
-      "Developer Tools",
-      "Open Source",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Winter 2026",
-    "programSlugs": [
-      "yc-winter-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 5,
-    "isHiring": true,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Sanchit Monga",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/sanchitmonga22/",
-        "twitter": "https://x.com/sanchitmonga22",
-        "bio": "I'm co-founder and CEO of RunAnywhere. Inference research at the frontier: we make frontier open models faster and cheaper on Wally, so you can run them in your coding agent today. Shubham and I met at RIT in 2019. Before this I built mobile SDKs and platform tooling at Intuit (QuickBooks mobile), on systems used by 50M+ active users. I co-wrote our GLM-5.3-Flash on Trainium2 post with Aman Swar.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4df4145bbb5414a5759e0cd88d32ebaf4190a401.jpg"
-      },
-      {
-        "name": "Shubham Malhotra",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/shubham-malhotra-fg890a23a/",
-        "twitter": "https://x.com/ShubhamMal72313",
-        "bio": "I'm co-founder and CTO of RunAnywhere. Inference research at the frontier: we make frontier open models faster and cheaper on Wally. I lead our engine research: trnRT for AWS Trainium, MetalRT for Apple silicon (658 tok/s decode on M4 Max) and QHexRT for Hexagon NPUs. Before this I worked on EC2 Spot at AWS and Azure Arc at Microsoft, and I'm a peer-reviewed researcher. trnRT is open source: https://github.com/RunanywhereAI/trnrt",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/36de7fe20c276b5c28fa88ab307242c6cda7a811.jpg"
       }
     ],
     "social": {
@@ -80658,68 +80653,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-conus",
-    "source": "yc",
-    "name": "CONUS",
-    "description": "Medical Device Platform for Hospitals",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8edd99606159933b27bd8c7f3992e7ad9e5b4dea.png",
-    "website": "https://www.conus-med.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/conus",
-    "location": "Cologne, NRW, Germany",
-    "region": "Germany",
-    "subregion": "",
-    "tags": [
-      "Healthcare",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Fall 2026",
-    "programSlugs": [
-      "yc-fall-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 3,
-    "isHiring": true,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Vincent Paffrath",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/vincent-paffrath",
-        "twitter": "https://x.com/vincentpaffrath",
-        "bio": "Former PhD researcher on generative and agentic AI with ETH Zurich. Part of the core team driving GenAI adoption across Bosch, from strategy to company-wide rollout. Previously in healthcare strategy consulting.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/37208f211b79d80cadf4e2809047690091e4af08.jpg"
-      },
-      {
-        "name": "Maximilian Becker",
-        "role": "Founder/CPO",
-        "linkedin": "https://www.linkedin.com/in/maximilian-becker-koeln/",
-        "bio": "Industrial engineer and former AI researcher at ETH Zurich. Joined Cleansort as engineer #10 and helped scale it from prototype-stage startup to 50+ employees, building across hardware, manufacturing and automation software.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c28ba1ae4660614a8e46e2a6d647434c5ad18fb0.jpg"
-      },
-      {
-        "name": "Alexander Schulz",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/alexander-schulz-k%C3%B6ln/",
-        "bio": "Electrical engineer from RWTH Aachen, Germany. Built high-speed electronics and embedded software for biomedical instruments at Miltenyi Biotec, one of Europe’s largest biotech companies scaled to 5,000+ employees.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5c84862244b9555e4b8fe425b5c4b2c6eaad6bd.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "Germany",
-    "alsoIn": []
-  },
-  {
     "id": "yc-torus",
     "source": "yc",
     "name": "Torus",
@@ -84467,7 +84400,7 @@
     "id": "yc-gatherhq",
     "source": "yc",
     "name": "GatherHQ",
-    "description": "Applied AI for Enterprise GTM (3x founders, 10x growth, backed by ANT)",
+    "description": "Applied AI for Enterprise GTM (3x founders, 3x exits)",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/30c4641b207da292d7e6a244ffaa483dba73fa7f.png",
     "website": "https://www.gatherhq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/gatherhq",
@@ -84500,6 +84433,55 @@
         "twitter": "https://x.com/JayFlay",
         "bio": "Founder/Chief Business Officer at GatherHQ. Previously VP GTM leading sales and marketing. CEO at RetireHub, a retiree content platform with 370k+ members. Sales Director at Pulse Q&A (acquired by Gartner), scaling from <$200k to $4.5M ARR in 18 months and closing Fortune 500 customers including Microsoft, Google, HPE, and Mastercard. BA Economics from University of Michigan.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/04371b4a9b1b5bbacd8f0164fa3526c1d1ffe373.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-render",
+    "source": "yc",
+    "name": "Render",
+    "description": "AI CMO that puts marketing on autopilot",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4e40c637b8c74ad618e6ab8eb9ef3c1123cc0395.png",
+    "website": "https://tryrender.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/render",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Advertising",
+      "AI"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": true,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Danny Chmaytelli",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/danny-super-chmaytelli/",
+        "twitter": "https://x.com/DChmaytelli",
+        "bio": "I’m building Render, which is at $1.7M ARR and growing 100% month over month. Before Render, I grew Bloom to $3M+ ARR and pitched it on Shark Tank (Season 17). In high school, I worked at NASA and graduated valedictorian with $200K+ in scholarships from Lockheed Martin, Amazon, and others. I then attended UCLA on a full-ride Regents Scholarship and interned at Amazon. I’m also a Z Fellow.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/150c9b47c108624f9d182b011679fded57af5526.jpg"
       }
     ],
     "social": {
