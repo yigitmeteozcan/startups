@@ -1,6 +1,6 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-11-28._
+_Auto-generated from the dataset on 2026-11-29._
 
 | Metric | Count |
 |---|---|
@@ -66,10 +66,10 @@ _Auto-generated from the dataset on 2026-11-28._
 ```
 
 ## Top countries
-1. **United States** — 12144
+1. **United States** — 12145
 2. **Japan** — 2821
 3. **United Kingdom** — 1229
-4. **Canada** — 823
+4. **Canada** — 822
 5. **India** — 521
 6. **Singapore** — 480
 7. **Germany** — 389
@@ -119,11 +119,11 @@ _Auto-generated from the dataset on 2026-11-28._
 ## Top industries
 1. **Fintech** — 2949
 2. **AI** — 1951
-3. **SaaS** — 1754
+3. **SaaS** — 1755
 4. **Artificial intelligence and machine learning** — 1673
 5. **Mobile** — 1164
 6. **Consumer** — 1127
-7. **Healthcare** — 1013
+7. **Healthcare** — 1014
 8. **Infrastructure** — 765
 9. **Developer Tools** — 751
 10. **Industrials** — 704
@@ -140,7 +140,7 @@ _Auto-generated from the dataset on 2026-11-28._
 
 ## By region
 1. **Americas** — 5658
-2. **United States of America** — 4793
+2. **United States of America** — 4794
 3. **Asia** — 3072
 4. **Europe** — 1027
 5. **North America** — 902
@@ -149,7 +149,7 @@ _Auto-generated from the dataset on 2026-11-28._
 8. **South Asia** — 264
 9. **United Kingdom** — 222
 10. **India** — 218
-11. **Canada** — 216
+11. **Canada** — 215
 12. **Latin America** — 163
 13. **Middle East** — 157
 14. **Unspecified** — 118
