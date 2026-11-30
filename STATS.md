@@ -1,29 +1,29 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-11-29._
+_Auto-generated from the dataset on 2026-11-30._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,218** |
+| Total companies | **23,224** |
 | 🦄 Unicorns ($1B+) | **121** |
 | 💰 Exits | **2918** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,032** |
+| 👤 Founder profiles | **22,037** |
 | Current session | **71** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,418 |
+| yc | 6,419 |
 | plugandplay | 5,575 |
-| techstars | 5,203 |
+| techstars | 5,205 |
 | 500 | 2,243 |
-| antler | 1,091 |
+| antler | 1,093 |
 | sosv | 791 |
 | ef | 546 |
 | alchemist | 514 |
-| speedrun | 321 |
+| speedrun | 322 |
 | itucekirdek | 229 |
 | sparklabs | 186 |
 | founderinstitute | 101 |
@@ -52,28 +52,28 @@ _Auto-generated from the dataset on 2026-11-29._
 2015  ███████████░░░░░░░░░░░░░░░░░ 754
 2016  ████████████░░░░░░░░░░░░░░░░ 824
 2017  █████████████░░░░░░░░░░░░░░░ 890
-2018  ███████████████░░░░░░░░░░░░░ 959
+2018  ██████████████░░░░░░░░░░░░░░ 959
 2019  █████████████████░░░░░░░░░░░ 1148
 2020  ██████████████████░░░░░░░░░░ 1219
 2021  ███████████████████████░░░░░ 1518
 2022  ██████████████████████████░░ 1691
 2023  ███████████████████████████░ 1787
-2024  ████████████████████████████ 1851
-2025  █████████████████████░░░░░░░ 1419
-2026  ███████████████████░░░░░░░░░ 1248
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 22
+2024  ████████████████████████████ 1852
+2025  █████████████████████░░░░░░░ 1420
+2026  ███████████████████░░░░░░░░░ 1251
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 23
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12145
+1. **United States** — 12151
 2. **Japan** — 2821
-3. **United Kingdom** — 1229
-4. **Canada** — 822
-5. **India** — 521
+3. **United Kingdom** — 1230
+4. **Canada** — 821
+5. **India** — 520
 6. **Singapore** — 480
 7. **Germany** — 389
-8. **France** — 368
+8. **France** — 367
 9. **South Korea** — 357
 10. **Turkey** — 271
 11. **Israel** — 245
@@ -102,7 +102,7 @@ _Auto-generated from the dataset on 2026-11-29._
 ## Top programs
 1. **Plug and Play** — 5575
 2. **500 Global** — 1403
-3. **Antler** — 1091
+3. **Antler** — 1093
 4. **Entrepreneur First** — 546
 5. **YC Winter 2022** — 398
 6. **YC Summer 2021** — 390
@@ -117,14 +117,14 @@ _Auto-generated from the dataset on 2026-11-29._
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2949
+1. **Fintech** — 2950
 2. **AI** — 1951
-3. **SaaS** — 1755
-4. **Artificial intelligence and machine learning** — 1673
+3. **SaaS** — 1757
+4. **Artificial intelligence and machine learning** — 1675
 5. **Mobile** — 1164
 6. **Consumer** — 1127
 7. **Healthcare** — 1014
-8. **Infrastructure** — 765
+8. **Infrastructure** — 767
 9. **Developer Tools** — 751
 10. **Industrials** — 704
 11. **Health & Longevity** — 656
@@ -139,24 +139,24 @@ _Auto-generated from the dataset on 2026-11-29._
 20. **Brand & Retail** — 437
 
 ## By region
-1. **Americas** — 5658
-2. **United States of America** — 4794
+1. **Americas** — 5660
+2. **United States of America** — 4797
 3. **Asia** — 3072
 4. **Europe** — 1027
 5. **North America** — 902
 6. **EMEA** — 806
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 222
-10. **India** — 218
-11. **Canada** — 215
+9. **United Kingdom** — 223
+10. **India** — 217
+11. **Canada** — 214
 12. **Latin America** — 163
 13. **Middle East** — 157
-14. **Unspecified** — 118
+14. **Unspecified** — 117
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
-18. **France** — 81
+18. **France** — 80
 19. **Germany** — 78
 20. **Mexico** — 77
 21. **Oceania** — 75
@@ -177,8 +177,8 @@ _Auto-generated from the dataset on 2026-11-29._
 36. **Denmark** — 14
 37. **South Korea** — 13
 38. **Egypt** — 13
-39. **Australia & NZ** — 13
-40. **Switzerland** — 12
+39. **Switzerland** — 13
+40. **Australia & NZ** — 13
 41. **Pakistan** — 11
 42. **Kenya** — 10
 43. **Ireland** — 8

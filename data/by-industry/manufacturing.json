@@ -3253,12 +3253,12 @@
     "alsoIn": []
   },
   {
-    "id": "techstars-tokoshie",
+    "id": "techstars-tokoshie-tokoshie3d-xyz",
     "source": "techstars",
-    "name": "Tokoshie",
+    "name": "Tokoshié",
     "description": "Tokoshie builds Ignite0, a chat-based 3D CAD tool that turns natural language and sketches into editable 3D models and structures design intent as AI-ready data.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_9c16a6aaf20c6faaaa7a68929.png",
-    "website": "https://birtht.xyz",
+    "website": "https://tokoshie3d.xyz",
     "location": "Palo Alto, California, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -3267,8 +3267,7 @@
       "Artificial intelligence and machine learning",
       "Manufacturing",
       "Robotics and Drones",
-      "SaaS",
-      "3D printing"
+      "SaaS"
     ],
     "year": 2025,
     "program": "Techstars Tokyo Accelerator",
@@ -3291,6 +3290,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "firstSeen": "2026-11-30",
     "country": "United States",
     "alsoIn": []
   },
@@ -7901,6 +7901,50 @@
     "alsoIn": []
   },
   {
+    "id": "techstars-tokoshie-birtht-xyz",
+    "source": "techstars",
+    "name": "Tokoshie",
+    "description": "Tokoshie builds Ignite0, a chat-based 3D CAD tool that turns natural language and sketches into editable 3D models and structures design intent as AI-ready data.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_9c16a6aaf20c6faaaa7a68929.png",
+    "website": "https://birtht.xyz",
+    "location": "Palo Alto, California, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Advanced Manufacturing",
+      "Artificial intelligence and machine learning",
+      "Manufacturing",
+      "Robotics and Drones",
+      "SaaS",
+      "3D printing"
+    ],
+    "year": 2025,
+    "program": "Techstars Tokyo Accelerator",
+    "programSlugs": [
+      "tokyo"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/tokoshie3d",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/birtht"
+    },
+    "extra": {
+      "city": "Palo Alto",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-11-30"
+  },
+  {
     "id": "techstars-latch",
     "name": "Latch",
     "description": "We make spaces better places to live, work, and visit.",
@@ -10164,7 +10208,7 @@
     "id": "yc-sculpt",
     "source": "yc",
     "name": "Sculpt",
-    "description": "World Models for Aviation MROs",
+    "description": "World Models for Precision Manufacturing",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/aecbe7c9746a215c5988fc9a472c03bbcb3fec72.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/sculpt",
@@ -14355,7 +14399,7 @@
     "id": "yc-horizontal",
     "source": "yc",
     "name": "horizontal.",
-    "description": "AI agents that run factory operations end-to-end.",
+    "description": "AI agents that run autonomous factory operations end-to-end.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2ba2a7c31a26b5e1a29a7aa8375c9dd030c5c3d6.png",
     "website": "https://horizontal-tech.com",
     "sourceUrl": "https://www.ycombinator.com/companies/horizontal",
@@ -14379,7 +14423,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 5,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -15007,8 +15051,8 @@
     "id": "yc-opera",
     "source": "yc",
     "name": "OpEra",
-    "description": "AI optimization for logistics and supply chain operations",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/31457ec77d0c307cc8c7986a68fd9d81c50a99ce.png",
+    "description": "Algorithmifying Daily Operational Decisions for the Physical Economy",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/84a0a1eb9c26003a3f2e5cafda28865016dd8b95.png",
     "website": "https://operatechnologies.com",
     "sourceUrl": "https://www.ycombinator.com/companies/opera",
     "location": "San Francisco, CA, USA",
@@ -15073,7 +15117,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/392a3938deea813eb9351409e9ac2cd528e737d7.png",
     "website": "https://sinter.systems",
     "sourceUrl": "https://www.ycombinator.com/companies/sinter-systems",
-    "location": "El Segundo, CA, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -15172,6 +15216,81 @@
     },
     "extra": {},
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-plyxl",
+    "source": "yc",
+    "name": "Plyxl",
+    "description": "The custom ERP that builds itself",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1d468d354f426da820fcb703f4377d877510140e.png",
+    "website": "https://plyxl.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/plyxl",
+    "location": "",
+    "region": "Unspecified",
+    "subregion": "",
+    "tags": [
+      "Operations",
+      "Manufacturing",
+      "Enterprise",
+      "AI"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "PLYX"
+    ],
+    "founders": [
+      {
+        "name": "Nirmay Singh",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/nirmay-singh/",
+        "bio": "Founder @ Plyxl. Previously founded The Game Box, an open-source educational game platform serving 5,000+ active monthly classroom users worldwide.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d4ae284816c58dd028f5c3197ab02feca51876c6.jpg"
+      },
+      {
+        "name": "Aarush Bhardwaj",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/aarush-bhardwaj-6007a22a4/",
+        "bio": "Founder & Head GTM at Plyxl. prev @ UIUC",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/57aaf4598d24a27450ffbba7fd7e015bddb0fef0.jpg"
+      },
+      {
+        "name": "Mitchell Crevier",
+        "role": "Founder + President",
+        "linkedin": "https://linkedin.com/in/mitchellcrevier",
+        "twitter": "https://x.com/themitchcrevier/following",
+        "bio": "Founder and President @ Plyxl | Prev. CS + Accountancy @ UIUC",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/84eededa9550b0b70f45a399f2193aeca562158c.jpg"
+      },
+      {
+        "name": "Nirek Shetty",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/nirekshetty/",
+        "twitter": "https://x.com/nirekshetty?s=11",
+        "bio": "17-year-old founder from Toronto. Co-founder & CTO of Plyxl (YC W27), building AI-native business software. Previously built Contractual, was a Product Engineer + first hire at Penseum (2M+ learners), and founded Hackathons North America (6K+ community).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3a1220a050ae4b840c58ea6139469f0c645afd54.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "",
     "alsoIn": []
   },
   {
