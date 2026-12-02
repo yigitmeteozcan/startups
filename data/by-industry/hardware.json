@@ -7849,7 +7849,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -10165,10 +10165,66 @@
     "alsoIn": []
   },
   {
+    "id": "yc-raven-ravenphone-com",
+    "source": "yc",
+    "name": "Raven",
+    "description": "AI phone built around agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/754de4c0d947ee0ffec143a04381c7d7cdcc0667.png",
+    "website": "https://ravenphone.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/ravenphone",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Consumer Electronics",
+      "Hardware",
+      "Telecommunications",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Sintem",
+      "sintem",
+      "sintem inc."
+    ],
+    "founders": [
+      {
+        "name": "Isa Usmanov",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/isausmanov",
+        "twitter": "https://x.com/isausmanov",
+        "bio": "Founder of Raven (F26): Building the next phone, for the world of agents. Won OpenAI's hackathon at their HQ solo, building an agentic OS for phones. Previously founded droov (Shopify for restaurants), with $3.4M+ GMV and 32K+ users across Germany, Austria, and Belgium. Co-founded an ed-tech SaaS ($1.2M+ ARR). Technical University of Munich (TUM) graduate. Competed internationally in Judo: 90+ competitions, about 300 matches.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b985250aeae8faa45c1aac1113f29990c659eed6.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-dydema",
     "source": "yc",
     "name": "Dydema",
-    "description": "A consumer brain-computer interface you can map to anything.",
+    "description": "Control your computer with your thoughts- no surgery needed.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/85eacc9eef1101a2060cf6b9873797fd43445325.png",
     "website": "https://dydema.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dydema",
@@ -11350,7 +11406,7 @@
     "id": "yc-hundred",
     "source": "yc",
     "name": "Hundred",
-    "description": "Ending manual inspection for parts in phones, med devices, drones",
+    "description": "Replacing human visual inspection for precision hardware parts",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb93bf36f8b635434211fe78f5b4192e14187067.png",
     "website": "http://hundred.systems/",
     "sourceUrl": "https://www.ycombinator.com/companies/hundred",
@@ -11416,15 +11472,21 @@
     "id": "yc-stasis",
     "source": "yc",
     "name": "STASIS",
-    "description": "The WHOOP for 16 billion eyes",
+    "description": "Smart glasses reading the brain via eye movements",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/670dd0e2fb9cb21d4541907259f19468dcbf4a1f.png",
-    "website": "https://www.get-stasis.com/",
+    "website": "https://www.wearstasis.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/stasis",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Consumer",
+      "Consumer Electronics",
+      "Hard Tech",
+      "Neurotechnology",
+      "Digital health",
+      "Defense",
+      "AI",
       "Hardware",
       "Sports Tech",
       "Consumer Health Services",

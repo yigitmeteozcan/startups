@@ -971,7 +971,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "DART",
@@ -1168,6 +1168,66 @@
         "linkedin": "https://www.linkedin.com/in/steve-messinger-a32680155/",
         "bio": "Co-founder & CTO of Perseus Defense. Swarm robotics researcher focused on building and deploying real-world autonomy. I’ve won swarm robotics competitions, built autonomy that allows Boeing aircraft to land themselves, and developed collaborative behaviors for unmanned boats.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7a25d6c89777ad43af3e880d02110d6ab4e6891a.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-duranium",
+    "source": "yc",
+    "name": "Duranium",
+    "description": "Building the next great American light-metals company (Mg + Al)",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/99fff96a7fb66bcc337e5595bee8c8f3cc5459d3.png",
+    "website": "https://www.duranium.co/",
+    "sourceUrl": "https://www.ycombinator.com/companies/duranium",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Hard Tech",
+      "Manufacturing",
+      "Climate",
+      "Advanced Materials",
+      "Defense",
+      "ClimateTech"
+    ],
+    "year": 2025,
+    "program": "YC Summer 2025",
+    "programSlugs": [
+      "yc-summer-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 14,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Brenden Prins-McKinney",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/brenden-prins-mckinney-96959a69/",
+        "bio": "Co-founder & CEO of Duranium, working to reshore critical metal production. Previously a consultant with McKinsey & Co. in D.C., where I advised the DoD on reshoring critical chemical production. Graduate of Stanford Law School where I was a Knight-Hennessy Scholar.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/af5542d9d05f59e1ba7fd4a89578786de67eb41e.jpg"
+      },
+      {
+        "name": "Berkley Noble",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/berkleynoble/",
+        "bio": "Co-founder & CTO of Duranium, working to reshore critical metal production. My expertise lies in molten-salt electrolysis. I hold a a patent for an electrochemical metal cell and built the only U.S. pilot magnesium electrolyzer in the last 20+ years.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8d7b8cdd1d6993ae48c6b620e0d011ff39d018a5.jpg"
       }
     ],
     "social": {
@@ -2708,6 +2768,70 @@
     "alsoIn": []
   },
   {
+    "id": "yc-armorer-labs",
+    "source": "yc",
+    "name": "Armorer Labs",
+    "description": "AI agent security for regulated industries",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9fd9c58c48b1017644c81d6d495140aab28b5782.png",
+    "website": "https://armorerlabs.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/armorer-labs",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Security",
+      "DevSecOps",
+      "Cybersecurity",
+      "Enterprise",
+      "Defense",
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Odin Robotics"
+    ],
+    "founders": [
+      {
+        "name": "Daniel Begimher",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/begimher",
+        "twitter": "https://x.com/begimher",
+        "bio": "Co-founder of Armorer Labs. Previously led the global Application Security technical field community at AWS, where he led development of AWS Security Incident Response's AI-powered investigative agent from early development through public launch. Author of SIR-Bench - evaluation method for security agents; author of ASH code scanner (200K+ monthly clones); co-created ThreatForest, selected for Black Hat USA 2026 briefing. Led incident response for Fortune 500 breaches and red-team operations.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/65ec4b4f705715309b8e611b94be913d1dd8b4bb.jpg"
+      },
+      {
+        "name": "Cristian Leo",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/cristian-leo",
+        "twitter": "https://x.com/cristian_le0",
+        "bio": "Co-Founder of Armorer Labs (YC F26). Led AI security science at AWS, building and evaluating AI systems for security. He is the creator of ThreatForest, the first open source automated threat modeling agent, and a co-author of SIR-Bench, a benchmark for evaluating AI security investigations. He is a Black Hat and re:Invent speaker.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4915942599f3bc8c2903c0737b6be6746b2d15a9.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-kairox-systems",
     "source": "yc",
     "name": "Kairox Systems",
@@ -2826,8 +2950,8 @@
     "id": "yc-streamline-systems",
     "source": "yc",
     "name": "Streamline Systems",
-    "description": "Precision navigation for UAVs operating without GPS. ",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/989b85da2420d6592fdbd561cfe2e0802ebf6933.png",
+    "description": "Building the replacement for GPS",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/82130bd236ba22431127a195c03d764c0d0665f9.png",
     "website": "https://streamlinesystems.ltd/",
     "sourceUrl": "https://www.ycombinator.com/companies/streamline-systems",
     "location": "San Francisco, CA, USA",
@@ -2883,7 +3007,7 @@
     "id": "yc-0-security",
     "source": "yc",
     "name": "0.security",
-    "description": "Sovereign AI security agents for enterprise",
+    "description": "Open-source AI security agents for enterprise",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a4a356af2535effc85a23e22046de196453243ce.png",
     "website": "https://0.security",
     "sourceUrl": "https://www.ycombinator.com/companies/0security",
@@ -3033,6 +3157,69 @@
     },
     "extra": {},
     "firstSeen": "2026-11-20",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-stasis",
+    "source": "yc",
+    "name": "STASIS",
+    "description": "Smart glasses reading the brain via eye movements",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/670dd0e2fb9cb21d4541907259f19468dcbf4a1f.png",
+    "website": "https://www.wearstasis.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/stasis",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Consumer Electronics",
+      "Hard Tech",
+      "Neurotechnology",
+      "Digital health",
+      "Defense",
+      "AI",
+      "Hardware",
+      "Sports Tech",
+      "Consumer Health Services",
+      "Health & Wellness"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Soham Chakraborty",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/soham-ch",
+        "bio": "Cofounder at STASIS. AI researcher at Mayo Clinic. UC Berkeley M.E.T. (Bioengineering + Business). Team Canada Speech & Debate.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1919b47b816219e9c47054ae900e25ab970638de.jpg"
+      },
+      {
+        "name": "Neil Goradia",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/neil-goradia-634a40381/",
+        "bio": "Founder/CTO at STASIS (YC F26). Previously co-founded GlaucoNova Labs at 18, leading hardware development for non-invasive IOP monitoring (4 iterations to 92% accuracy. Studied EECS at UC Berkeley before dropping out. Co-author on 4 patents, IEEE published researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2640d8aa6bfd3f799e01c70a2ec839b44235968e.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
     "country": "United States",
     "alsoIn": []
   },

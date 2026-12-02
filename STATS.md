@@ -1,26 +1,26 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-11-30._
+_Auto-generated from the dataset on 2026-12-02._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,224** |
+| Total companies | **23,229** |
 | 🦄 Unicorns ($1B+) | **121** |
-| 💰 Exits | **2918** |
+| 💰 Exits | **2921** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,037** |
+| 👤 Founder profiles | **22,039** |
 | Current session | **71** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,419 |
+| yc | 6,420 |
 | plugandplay | 5,575 |
 | techstars | 5,205 |
 | 500 | 2,243 |
-| antler | 1,093 |
-| sosv | 791 |
+| antler | 1,096 |
+| sosv | 792 |
 | ef | 546 |
 | alchemist | 514 |
 | speedrun | 322 |
@@ -55,11 +55,11 @@ _Auto-generated from the dataset on 2026-11-30._
 2018  ██████████████░░░░░░░░░░░░░░ 959
 2019  █████████████████░░░░░░░░░░░ 1148
 2020  ██████████████████░░░░░░░░░░ 1219
-2021  ███████████████████████░░░░░ 1518
+2021  ███████████████████████░░░░░ 1519
 2022  ██████████████████████████░░ 1691
 2023  ███████████████████████████░ 1787
 2024  ████████████████████████████ 1852
-2025  █████████████████████░░░░░░░ 1420
+2025  █████████████████████░░░░░░░ 1421
 2026  ███████████████████░░░░░░░░░ 1251
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 23
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
@@ -68,11 +68,11 @@ _Auto-generated from the dataset on 2026-11-30._
 ## Top countries
 1. **United States** — 12151
 2. **Japan** — 2821
-3. **United Kingdom** — 1230
+3. **United Kingdom** — 1233
 4. **Canada** — 821
-5. **India** — 520
+5. **India** — 521
 6. **Singapore** — 480
-7. **Germany** — 389
+7. **Germany** — 388
 8. **France** — 367
 9. **South Korea** — 357
 10. **Turkey** — 271
@@ -86,7 +86,7 @@ _Auto-generated from the dataset on 2026-11-30._
 1. **Tokyo** — 2844
 2. **Silicon Valley** — 1578
 3. **New York City** — 410
-4. **London** — 315
+4. **London** — 316
 5. **San Francisco** — 183
 6. **Los Angeles** — 137
 7. **Boston** — 123
@@ -102,7 +102,7 @@ _Auto-generated from the dataset on 2026-11-30._
 ## Top programs
 1. **Plug and Play** — 5575
 2. **500 Global** — 1403
-3. **Antler** — 1093
+3. **Antler** — 1096
 4. **Entrepreneur First** — 546
 5. **YC Winter 2022** — 398
 6. **YC Summer 2021** — 390
@@ -117,22 +117,22 @@ _Auto-generated from the dataset on 2026-11-30._
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2950
-2. **AI** — 1951
-3. **SaaS** — 1757
-4. **Artificial intelligence and machine learning** — 1675
+1. **Fintech** — 2956
+2. **AI** — 1954
+3. **SaaS** — 1758
+4. **Artificial intelligence and machine learning** — 1676
 5. **Mobile** — 1164
-6. **Consumer** — 1127
-7. **Healthcare** — 1014
+6. **Consumer** — 1128
+7. **Healthcare** — 1015
 8. **Infrastructure** — 767
 9. **Developer Tools** — 751
-10. **Industrials** — 704
+10. **Industrials** — 713
 11. **Health & Longevity** — 656
 12. **Engineering, Product and Design** — 636
-13. **Insurtech** — 552
+13. **Insurtech** — 553
 14. **Climate tech** — 539
 15. **Health** — 537
-16. **Healthtech** — 485
+16. **Healthtech** — 486
 17. **Deeptech** — 475
 18. **E-commerce** — 471
 19. **Energy** — 459
@@ -147,8 +147,8 @@ _Auto-generated from the dataset on 2026-11-30._
 6. **EMEA** — 806
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 223
-10. **India** — 217
+9. **United Kingdom** — 225
+10. **India** — 218
 11. **Canada** — 214
 12. **Latin America** — 163
 13. **Middle East** — 157
@@ -157,7 +157,7 @@ _Auto-generated from the dataset on 2026-11-30._
 16. **Africa** — 107
 17. **Southeast Asia** — 93
 18. **France** — 80
-19. **Germany** — 78
+19. **Germany** — 77
 20. **Mexico** — 77
 21. **Oceania** — 75
 22. **Remote** — 74
@@ -183,11 +183,11 @@ _Auto-generated from the dataset on 2026-11-30._
 42. **Kenya** — 10
 43. **Ireland** — 8
 44. **Philippines** — 8
-45. **Malaysia** — 8
-46. **Peru** — 8
-47. **Norway** — 8
-48. **Hong Kong** — 7
-49. **Poland** — 7
+45. **Peru** — 8
+46. **Norway** — 8
+47. **Hong Kong** — 7
+48. **Poland** — 7
+49. **Malaysia** — 7
 50. **China** — 6
 51. **Slovenia** — 6
 52. **Austria** — 5

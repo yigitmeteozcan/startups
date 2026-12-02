@@ -547,13 +547,13 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-utrust",
+    "id": "alchemist-vipficated",
     "source": "alchemist",
-    "name": "Utrust",
-    "description": "Blockchain-Powered Borderless Payments Technology that Enables Cryptocurrencies as a Payment Method. ",
+    "name": "VIPficated",
+    "description": "65% of the population buys at secondhand marketplaces such as eBay.\n$100B/year worth of pre-owned products aren’t sold due to Lack of Trust.\nVIPficated provides TRUST for every marketplace, boosting SALES 3x.\n",
     "logo": "",
     "website": "",
-    "location": "Braga, Portugal",
+    "location": "Mountain View, CA, USA",
     "region": "",
     "subregion": "",
     "tags": [],
@@ -562,15 +562,25 @@
     "programSlugs": [
       "alchemist"
     ],
-    "isExit": true,
+    "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "11-50",
+    "status": "active",
+    "teamSizeRange": "1-10",
     "founders": [
       {
-        "name": "Sanja Kon",
+        "name": "L. Ferrero",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "D. Mulder",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "H. Serna .",
         "role": "",
         "linkedin": ""
       }
@@ -582,9 +592,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Portugal"
+      "country": "USA"
     },
-    "country": "Portugal",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -622,57 +632,6 @@
       },
       {
         "name": "Alper Kiziltoprak",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-vipficated",
-    "source": "alchemist",
-    "name": "VIPficated",
-    "description": "65% of the population buys at secondhand marketplaces such as eBay.\n$100B/year worth of pre-owned products aren’t sold due to Lack of Trust.\nVIPficated provides TRUST for every marketplace, boosting SALES 3x.\n",
-    "logo": "",
-    "website": "",
-    "location": "Mountain View, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2020,
-    "program": "Alchemist Class 27",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "L. Ferrero",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "D. Mulder",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "H. Serna .",
         "role": "",
         "linkedin": ""
       }
@@ -738,6 +697,47 @@
       "country": "UK"
     },
     "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-utrust",
+    "source": "alchemist",
+    "name": "Utrust",
+    "description": "Blockchain-Powered Borderless Payments Technology that Enables Cryptocurrencies as a Payment Method. ",
+    "logo": "",
+    "website": "",
+    "location": "Braga, Portugal",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Alchemist Class 27",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "11-50",
+    "founders": [
+      {
+        "name": "Sanja Kon",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Portugal"
+    },
+    "country": "Portugal",
     "alsoIn": []
   }
 ]

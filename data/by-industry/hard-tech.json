@@ -1953,18 +1953,21 @@
     "id": "yc-greywing",
     "source": "yc",
     "name": "Greywing",
-    "description": "The Operating System for Maritime",
+    "description": "AI for maritime crew change, airfare tracking, and port intelligence",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c83d7cd944c66a4565ddeaebe43111f7196d0a98.png",
-    "website": "https://grey-wing.com/",
+    "website": "https://www.grey-wing.com",
     "sourceUrl": "https://www.ycombinator.com/companies/greywing",
     "location": "Singapore, Singapore; Remote",
     "region": "Singapore",
     "subregion": "",
     "tags": [
       "Supply Chain and Logistics",
-      "Hard Tech",
       "SaaS",
-      "Maritime"
+      "Travel",
+      "Logistics",
+      "Maritime",
+      "AI",
+      "Hard Tech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -5637,6 +5640,66 @@
     "alsoIn": []
   },
   {
+    "id": "yc-duranium",
+    "source": "yc",
+    "name": "Duranium",
+    "description": "Building the next great American light-metals company (Mg + Al)",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/99fff96a7fb66bcc337e5595bee8c8f3cc5459d3.png",
+    "website": "https://www.duranium.co/",
+    "sourceUrl": "https://www.ycombinator.com/companies/duranium",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Hard Tech",
+      "Manufacturing",
+      "Climate",
+      "Advanced Materials",
+      "Defense",
+      "ClimateTech"
+    ],
+    "year": 2025,
+    "program": "YC Summer 2025",
+    "programSlugs": [
+      "yc-summer-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 14,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Brenden Prins-McKinney",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/brenden-prins-mckinney-96959a69/",
+        "bio": "Co-founder & CEO of Duranium, working to reshore critical metal production. Previously a consultant with McKinsey & Co. in D.C., where I advised the DoD on reshoring critical chemical production. Graduate of Stanford Law School where I was a Knight-Hennessy Scholar.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/af5542d9d05f59e1ba7fd4a89578786de67eb41e.jpg"
+      },
+      {
+        "name": "Berkley Noble",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/berkleynoble/",
+        "bio": "Co-founder & CTO of Duranium, working to reshore critical metal production. My expertise lies in molten-salt electrolysis. I hold a a patent for an electrochemical metal cell and built the only U.S. pilot magnesium electrolyzer in the last 20+ years.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8d7b8cdd1d6993ae48c6b620e0d011ff39d018a5.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-wardstone",
     "source": "yc",
     "name": "Wardstone",
@@ -5723,7 +5786,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -8900,7 +8963,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/afbe75a6c02bccd51c23fca509a7ba3de70f6920.png",
     "website": "https://buildhabu.com",
     "sourceUrl": "https://www.ycombinator.com/companies/habu",
-    "location": "Phoenix, AZ, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -8952,7 +9015,7 @@
     "id": "yc-hundred",
     "source": "yc",
     "name": "Hundred",
-    "description": "Ending manual inspection for parts in phones, med devices, drones",
+    "description": "Replacing human visual inspection for precision hardware parts",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb93bf36f8b635434211fe78f5b4192e14187067.png",
     "website": "http://hundred.systems/",
     "sourceUrl": "https://www.ycombinator.com/companies/hundred",
@@ -9002,6 +9065,69 @@
         "linkedin": "https://www.linkedin.com/in/iris-liao-03b041152",
         "bio": "Co-founder and CTO of Hundred (YC F26). Previously Quantitative Researcher at Citadel. Spent the last year researching machine learning methods on 3D meshes and other structured data. MSc Applied Mathematics, Imperial College London BA Mathematics, Columbia University",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e8c56193fe88be22d7e68840f5171512f9f41919.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-stasis",
+    "source": "yc",
+    "name": "STASIS",
+    "description": "Smart glasses reading the brain via eye movements",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/670dd0e2fb9cb21d4541907259f19468dcbf4a1f.png",
+    "website": "https://www.wearstasis.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/stasis",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Consumer Electronics",
+      "Hard Tech",
+      "Neurotechnology",
+      "Digital health",
+      "Defense",
+      "AI",
+      "Hardware",
+      "Sports Tech",
+      "Consumer Health Services",
+      "Health & Wellness"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Soham Chakraborty",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/soham-ch",
+        "bio": "Cofounder at STASIS. AI researcher at Mayo Clinic. UC Berkeley M.E.T. (Bioengineering + Business). Team Canada Speech & Debate.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1919b47b816219e9c47054ae900e25ab970638de.jpg"
+      },
+      {
+        "name": "Neil Goradia",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/neil-goradia-634a40381/",
+        "bio": "Founder/CTO at STASIS (YC F26). Previously co-founded GlaucoNova Labs at 18, leading hardware development for non-invasive IOP monitoring (4 iterations to 92% accuracy. Studied EECS at UC Berkeley before dropping out. Co-author on 4 patents, IEEE published researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2640d8aa6bfd3f799e01c70a2ec839b44235968e.jpg"
       }
     ],
     "social": {
@@ -14269,13 +14395,13 @@
     "alsoIn": []
   },
   {
-    "id": "sosv-medical-device-corner",
+    "id": "sosv-polarity-surgical",
     "source": "sosv",
-    "name": "Medical Device Corner",
-    "description": "Improving the diagnosis and treatment of cancers",
-    "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781223884/uzxuhjvu0gfgjqcqtsuj.png?_a=BACMTiGT",
-    "website": "https://meddevcorner.com",
-    "sourceUrl": "https://sosv.com/company/medical-device-corner/",
+    "name": "Polarity Surgical",
+    "description": "Enabling earlier cancer diagnosis and treatment through live MRI robotics",
+    "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1796152733/studio-production/companies/dm2cu7qktrlnb4ac9x4r.svg?_a=BACMTiGT",
+    "website": "https://www.polaritysurgical.com/",
+    "sourceUrl": "https://sosv.com/company/polarity-surgical/",
     "location": "Menlo Park, CA, United States",
     "region": "",
     "subregion": "",
@@ -14295,17 +14421,9 @@
     "isCurrentSession": false,
     "stage": "Seed",
     "teamSizeRange": "2-10",
-    "founders": [
-      {
-        "name": "Sam Frishman",
-        "role": "Founder, CEO",
-        "linkedin": "https://www.linkedin.com/company/sosv",
-        "twitter": "https://twitter.com/sosv",
-        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1642558114/bju1s4cqrhay2qd416oz.jpg?_a=BACMTiGT"
-      }
-    ],
+    "founders": [],
     "social": {
-      "linkedin": "https://linkedin.com/company/meddevcorner",
+      "linkedin": "https://www.linkedin.com/company/polarity-surgical",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -14313,6 +14431,7 @@
     "extra": {
       "country": "United States"
     },
+    "firstSeen": "2026-12-02",
     "country": "United States",
     "alsoIn": []
   },
@@ -14713,5 +14832,55 @@
     "alsoIn": [
       "yc"
     ]
+  },
+  {
+    "id": "sosv-medical-device-corner",
+    "source": "sosv",
+    "name": "Medical Device Corner",
+    "description": "Improving the diagnosis and treatment of cancers",
+    "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781223884/uzxuhjvu0gfgjqcqtsuj.png?_a=BACMTiGT",
+    "website": "https://meddevcorner.com",
+    "sourceUrl": "https://sosv.com/company/medical-device-corner/",
+    "location": "Menlo Park, CA, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hard Tech",
+      "Healthcare",
+      "Human Health"
+    ],
+    "year": 2021,
+    "program": "HAX 2021",
+    "programSlugs": [
+      "sosv"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "stage": "Seed",
+    "teamSizeRange": "2-10",
+    "founders": [
+      {
+        "name": "Sam Frishman",
+        "role": "Founder, CEO",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1642558114/bju1s4cqrhay2qd416oz.jpg?_a=BACMTiGT"
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/meddevcorner",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-02"
   }
 ]

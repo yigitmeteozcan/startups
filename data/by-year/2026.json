@@ -319,8 +319,8 @@
     "id": "techstars-made-by-genie",
     "source": "techstars",
     "name": "Made By Genie",
-    "description": "",
-    "logo": "",
+    "description": "Genie is the first AI that can create real consumer products. Describe an idea, and Genie researches the market, designs a custom chemical formula with exact ingredients and costs, then routes it to a contract manufacturer for production.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_b4ecb356cb4da6b99e89420f9.png",
     "website": "https://madebygenie.com",
     "location": "Mountain View, California, United States",
     "region": "Americas",
@@ -400,8 +400,8 @@
     "id": "techstars-foundry",
     "source": "techstars",
     "name": "Foundry",
-    "description": "",
-    "logo": "",
+    "description": "Foundry uses AI to create, grow, and operate franchise systems - we help local businesses try to become the next McDonald's",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_ddb803374d4872288d64fc008.jpeg",
     "website": "https://franchisefoundry.ai",
     "location": "Paris, Ontario, Canada",
     "region": "Americas",
@@ -713,8 +713,8 @@
     "id": "techstars-vectis-ai",
     "source": "techstars",
     "name": "Vectis.ai",
-    "description": "",
-    "logo": "",
+    "description": "Vectis.ai turns product requirements into complete, manufacturable electronic designs in hours, not months. Our proprietary Physics AI generates thousands of candidates, evaluates each against calibrated physics, and delivers designs engineered.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_7a6fb43bc149f7ebaf655d2c1.png",
     "website": "https://vectis.ai",
     "location": "Tervuren, Flanders, Belgium",
     "region": "Europe",
@@ -1101,6 +1101,45 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "techstars-pulsar-space-systems",
+    "source": "techstars",
+    "name": "Pulsar Space Systems",
+    "description": "Tracking launch, reentry, hypersonic, and VLEO objects via ground and airborne GNSS stations - turning the ionosphere into a sensor.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_b385ead16cb07f49f3d488ef4.png",
+    "website": "https://pulsarspacesystems.com",
+    "location": "Louisville, Colorado, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Space tech"
+    ],
+    "year": 2026,
+    "program": "Techstars Space Accelerator",
+    "programSlugs": [
+      "space"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": true,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/pulsar-space-systems",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Louisville",
+      "state_province": "Colorado",
+      "country": "United States"
+    },
+    "firstSeen": "2026-11-25",
     "country": "United States",
     "alsoIn": []
   },
@@ -1737,11 +1776,14 @@
     "name": "Rapid Analytix Division",
     "description": "Develops rapid testing technology for supplementary cementitious materials (SCMs) used in concrete. Its Dissolv platform measures material reactivity and water demand in about five minutes, helping producers qualify materials and optimize concrete mixes.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_89ec5a090fd2565c3417ec520.png",
-    "website": "",
+    "website": "https://rapidanalytix.com",
     "location": "Urbana, Illinois, United States",
     "region": "Americas",
     "subregion": "North America",
-    "tags": [],
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Cleantech"
+    ],
     "year": 2026,
     "program": "Techstars Columbus Powered by The Ohio State University",
     "programSlugs": [
@@ -1804,6 +1846,47 @@
     },
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "techstars-namu-robotics",
+    "source": "techstars",
+    "name": "Namu Robotics",
+    "description": "Builds robotic systems for industries like forestry and mining, automating difficult work in complex outdoor environments.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_4d9123a4ba113c7f0c47fde3c.png",
+    "website": "https://namurobotics.ai",
+    "location": "Toronto, Ontario, Canada",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Agtech",
+      "Cleantech",
+      "Robotics and Drones"
+    ],
+    "year": 2026,
+    "program": "Techstars Columbus Powered by The Ohio State University",
+    "programSlugs": [
+      "ohio-state-university-accelerator"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": true,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/namu-robotics",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Toronto",
+      "state_province": "Ontario",
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "sosv"
+    ]
   },
   {
     "id": "techstars-kenyi-technologies",
@@ -4240,6 +4323,46 @@
     ]
   },
   {
+    "id": "techstars-healthmosaic",
+    "source": "techstars",
+    "name": "HealthMosaic",
+    "description": "HealthMosaic connects fragmented medical devices to create a unified real-time stream of patient data for critical access hospitals and healthcare systems, enabling clinical AI to improve decision-making and patient outcomes.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_1d17785bbc838eed6f6880a0e.jpg",
+    "website": "https://heathmosaic.ai",
+    "location": "New York City, New York, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Digital health",
+      "Healthtech"
+    ],
+    "year": 2026,
+    "program": "Techstars AI Health Baltimore",
+    "programSlugs": [
+      "baltimore-ai-health"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": true,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/healthmosaicai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/r-group-566b"
+    },
+    "extra": {
+      "city": "New York City",
+      "state_province": "New York",
+      "country": "United States"
+    },
+    "firstSeen": "2026-11-24",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "techstars-concordare-trials",
     "source": "techstars",
     "name": "Concordare Trials",
@@ -5175,86 +5298,6 @@
     "alsoIn": []
   },
   {
-    "id": "techstars-pulsar-space-systems",
-    "source": "techstars",
-    "name": "Pulsar Space Systems",
-    "description": "Tracking launch, reentry, hypersonic, and VLEO objects via ground and airborne GNSS stations - turning the ionosphere into a sensor.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_b385ead16cb07f49f3d488ef4.png",
-    "website": "https://pulsarspacesystems.com",
-    "location": "Louisville, Colorado, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Artificial intelligence and machine learning",
-      "Space tech"
-    ],
-    "year": 2026,
-    "program": "Techstars Space Accelerator",
-    "programSlugs": [
-      "space"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": true,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/pulsar-space-systems",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "city": "Louisville",
-      "state_province": "Colorado",
-      "country": "United States"
-    },
-    "firstSeen": "2026-11-25",
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "techstars-namu-robotics",
-    "source": "techstars",
-    "name": "Namu Robotics",
-    "description": "Builds robotic systems for industries like forestry and mining, automating difficult work in complex outdoor environments.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_4d9123a4ba113c7f0c47fde3c.png",
-    "website": "https://namurobotics.ai",
-    "location": "Toronto, Ontario, Canada",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Agtech",
-      "Cleantech",
-      "Robotics and Drones"
-    ],
-    "year": 2026,
-    "program": "Techstars Columbus Powered by The Ohio State University",
-    "programSlugs": [
-      "ohio-state-university-accelerator"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": true,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/namu-robotics",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "city": "Toronto",
-      "state_province": "Ontario",
-      "country": "Canada"
-    },
-    "country": "Canada",
-    "alsoIn": [
-      "sosv"
-    ]
-  },
-  {
     "id": "techstars-insaio",
     "source": "techstars",
     "name": "Insaio",
@@ -5290,46 +5333,6 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
-  },
-  {
-    "id": "techstars-healthmosaic",
-    "source": "techstars",
-    "name": "HealthMosaic",
-    "description": "HealthMosaic connects fragmented medical devices to create a unified real-time stream of patient data for critical access hospitals and healthcare systems, enabling clinical AI to improve decision-making and patient outcomes.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_1d17785bbc838eed6f6880a0e.jpg",
-    "website": "https://heathmosaic.ai",
-    "location": "New York City, New York, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Artificial intelligence and machine learning",
-      "Digital health",
-      "Healthtech"
-    ],
-    "year": 2026,
-    "program": "Techstars AI Health Baltimore",
-    "programSlugs": [
-      "baltimore-ai-health"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": true,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/healthmosaicai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/r-group-566b"
-    },
-    "extra": {
-      "city": "New York City",
-      "state_province": "New York",
-      "country": "United States"
-    },
-    "firstSeen": "2026-11-24",
-    "country": "United States",
     "alsoIn": []
   },
   {
@@ -5647,67 +5650,6 @@
         "twitter": "https://x.com/aidan__pratt",
         "bio": "Aidan is the founder and CEO of Autostep. He studied Machine Learning and Computer Science at Georgia Tech and has been building and shipping products since he was a kid - hardware hacks, developer tools, AI agents - with dozens of projects launched along the way. Aidan has worked at seed to Series A startups with strong PMF. aidanpratt.com",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/28fc669f74efecc22090851067a14caacca69a86.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-bidflow",
-    "source": "yc",
-    "name": "Bidflow",
-    "description": "Revolutionizing the Construction Industry",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb5bdff2af780675e7950b4a0fb5dcad2dfdc802.png",
-    "website": "https://usebidflow.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/bidflow",
-    "location": "New York City, NY, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Real Estate and Construction",
-      "Construction",
-      "Supply Chain",
-      "Infrastructure"
-    ],
-    "year": 2026,
-    "program": "YC Winter 2026",
-    "programSlugs": [
-      "yc-winter-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Playdo.ai",
-      "Ghostship"
-    ],
-    "founders": [
-      {
-        "name": "Jesse Choe",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/jc10/",
-        "twitter": "https://x.com/jesse_choe10",
-        "bio": "Building something new...",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/276cdba5f34855dd6f1a2ba04d73fff38c6322eb.jpg"
-      },
-      {
-        "name": "Gautham Ramachandran",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/gautham-ramachandran-74b5712a4/",
-        "bio": "taking care of change orders",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7f61fd9ece592bdfecd3b2104c37e873db832e7d.jpg"
       }
     ],
     "social": {
@@ -7012,7 +6954,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -17833,19 +17775,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-veriad",
+    "id": "yc-agentmart",
     "source": "yc",
-    "name": "Veriad",
-    "description": "AI operating system for advertising",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eaa1f350e1d2268092bb11e534ea52120e4c5b0f.png",
-    "website": "https://veriad.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
+    "name": "Agentmart",
+    "description": "AI agent marketplace",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
+    "website": "https://agentmart.to",
+    "sourceUrl": "https://www.ycombinator.com/companies/agentmart",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Marketing",
-      "Advertising",
+      "Consumer",
+      "Marketplace",
       "AI"
     ],
     "year": 2026,
@@ -17862,6 +17804,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "Veriad",
       "Supafax"
     ],
     "founders": [
@@ -17888,6 +17831,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-02",
     "country": "United Kingdom",
     "alsoIn": []
   },
@@ -25211,7 +25155,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -25623,7 +25567,7 @@
     "source": "yc",
     "name": "tday.com",
     "description": "AI-recorded Screen Studio style editable demos",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/735cfe5f722d1d60f5e7b418440e30eae3a15f2b.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png",
     "website": "https://tday.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tdaycom",
     "location": "San Francisco, CA, USA",
@@ -26526,7 +26470,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 13,
+    "teamSize": 14,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -28567,57 +28511,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-uno-wallet",
-    "source": "yc",
-    "name": "Uno Wallet",
-    "description": "The AI mobile wallet that replaces Apple Pay",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
-    "website": "https://myunowallet.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Fintech",
-      "Payments",
-      "Consumer",
-      "Infrastructure",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Mordi Shadpour",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
-        "twitter": "https://x.com/MordiShadpour",
-        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "yc-revnu",
     "source": "yc",
     "name": "Revnu",
@@ -29567,7 +29460,7 @@
     "id": "yc-reasonblocks",
     "source": "yc",
     "name": "ReasonBlocks",
-    "description": "Specialized models that make your AI agents cheaper and more reliable.",
+    "description": "Jet: a fast AI assistant that uses your Mac.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d73e9cbe0885e3d783faf674783100f13336068b.png",
     "website": "https://reasonblocks.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/reasonblocks",
@@ -30553,7 +30446,7 @@
     "id": "yc-fire-wallet",
     "source": "yc",
     "name": "Fire Wallet",
-    "description": "Fire Wallet is a privacy-first crypto wallet designed to just work,…",
+    "description": "Fire Wallet is an end-to-end encrypted payments platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b24edcd9c30661e9d4cf818ec14536902f2b2c41.png",
     "website": "https://fire.co",
     "sourceUrl": "https://www.ycombinator.com/companies/fire-wallet",
@@ -35588,7 +35481,7 @@
     "id": "yc-peer",
     "source": "yc",
     "name": "Peer",
-    "description": "AI-native freight brokerage",
+    "description": "Your AI-native freight partner",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0047fd6626342e5850c5136fd718899a2c8c81cb.png",
     "website": "https://peer-freight.com",
     "sourceUrl": "https://www.ycombinator.com/companies/peer",
@@ -35882,7 +35775,7 @@
     "id": "yc-audora",
     "source": "yc",
     "name": "Audora",
-    "description": "Audora is Audible 2.0, where stories are immersive & fun to listen to",
+    "description": "Audora makes phenomenal audio(books)",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a6302716929368f039c6e25d73d9f3913bfb0475.png",
     "website": "https://audora.art",
     "sourceUrl": "https://www.ycombinator.com/companies/audora",
@@ -36546,7 +36439,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -40346,7 +40239,7 @@
     "id": "yc-isoquant",
     "source": "yc",
     "name": "isoquant",
-    "description": "Recursive self-improvement for 1000x more efficient AI",
+    "description": "Neolab building self-improving infra for faster and data-efficient AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2393ff6f2bb8fa724b4d08301f7b560ba116be78.png",
     "website": "https://isoquant.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/isoquant",
@@ -42439,7 +42332,7 @@
     "id": "yc-neomatter",
     "source": "yc",
     "name": "Neomatter",
-    "description": "Operating system that completes all of a company's legal work",
+    "description": "An AI legal department for every company",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a30dd6a7d86e342da32a42b330195358721c4571.png",
     "website": "https://neomatter.com",
     "sourceUrl": "https://www.ycombinator.com/companies/neomatter",
@@ -43164,6 +43057,7 @@
     "tags": [
       "Industrials",
       "Automotive",
+      "Robotics",
       "AI"
     ],
     "year": 2026,
@@ -43616,7 +43510,7 @@
     "name": "Reific",
     "description": "RL environments for superhuman reasoning over time",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/15150d0dab29e0b9d4c44b12fc87e17632fb4819.png",
-    "website": "https://www.reific.co/",
+    "website": "https://www.reific.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/reific",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -44021,7 +43915,7 @@
     "status": "active",
     "teamSize": 3,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [],
     "social": {
       "linkedin": "",
@@ -44548,7 +44442,7 @@
     "id": "yc-ample-computer",
     "source": "yc",
     "name": "Ample Computer",
-    "description": "The one-shot cloud with everything a web app needs",
+    "description": "The one-shot cloud built for agents to deploy complex web apps",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20a58a6cb709fda329d24b263a54b787cd53d4bc.png",
     "website": "https://ample.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/ample-computer",
@@ -44959,10 +44853,12 @@
     "subregion": "",
     "tags": [
       "Security",
-      "Developer Tools",
       "DevSecOps",
       "Cybersecurity",
-      "AI"
+      "Enterprise",
+      "Defense",
+      "AI",
+      "Developer Tools"
     ],
     "year": 2026,
     "program": "YC Fall 2026",
@@ -45036,7 +44932,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 5,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -45657,7 +45553,7 @@
     "source": "yc",
     "name": "Asakana",
     "description": "Back-office automation for food distributors, no behavior change",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b17bfb784fbfd8ce18bf9fc551a8a6c2a2c68f02.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eb3360232518f9f10f99304c3165d5fec5b2b437.png",
     "website": "https://www.asakana.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/asakana",
     "location": "San Francisco, CA, USA",
@@ -45927,7 +45823,7 @@
     "id": "yc-byteask",
     "source": "yc",
     "name": "ByteAsk",
-    "description": "Software factory for C, C++ and CUDA",
+    "description": "Software factory for high-performance C, C++ and CUDA",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6bcbfe2855ffcd587858880c19e9ea0940b81943.png",
     "website": "https://byteask.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/byteask",
@@ -46291,12 +46187,13 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/754de4c0d947ee0ffec143a04381c7d7cdcc0667.png",
     "website": "https://ravenphone.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ravenphone",
-    "location": "BY, Germany",
-    "region": "Germany",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
     "subregion": "",
     "tags": [
       "Consumer",
       "Consumer Electronics",
+      "Hardware",
       "Telecommunications",
       "AI"
     ],
@@ -46335,7 +46232,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "Germany",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -46397,7 +46294,7 @@
     "id": "yc-dydema",
     "source": "yc",
     "name": "Dydema",
-    "description": "A consumer brain-computer interface you can map to anything.",
+    "description": "Control your computer with your thoughts- no surgery needed.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/85eacc9eef1101a2060cf6b9873797fd43445325.png",
     "website": "https://dydema.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dydema",
@@ -47087,8 +46984,8 @@
     "id": "yc-streamline-systems",
     "source": "yc",
     "name": "Streamline Systems",
-    "description": "Precision navigation for UAVs operating without GPS. ",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/989b85da2420d6592fdbd561cfe2e0802ebf6933.png",
+    "description": "Building the replacement for GPS",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/82130bd236ba22431127a195c03d764c0d0665f9.png",
     "website": "https://streamlinesystems.ltd/",
     "sourceUrl": "https://www.ycombinator.com/companies/streamline-systems",
     "location": "San Francisco, CA, USA",
@@ -47553,7 +47450,7 @@
     "id": "yc-0-security",
     "source": "yc",
     "name": "0.security",
-    "description": "Sovereign AI security agents for enterprise",
+    "description": "Open-source AI security agents for enterprise",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a4a356af2535effc85a23e22046de196453243ce.png",
     "website": "https://0.security",
     "sourceUrl": "https://www.ycombinator.com/companies/0security",
@@ -49232,7 +49129,7 @@
     "id": "yc-shire-intelligence",
     "source": "yc",
     "name": "Shire Intelligence",
-    "description": "Real-time restaurant intelligence",
+    "description": "We automate everything in restaurants except hospitality",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ddb902daa9bf41440f3e332ac02be9ee50de271c.png",
     "website": "https://shireintelligence.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/shire-intelligence",
@@ -49797,8 +49694,8 @@
     "id": "yc-graphide",
     "source": "yc",
     "name": "Graphide",
-    "description": "10× faster CI, kept fast by AI agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa56907d4410eb03b1ada57439dd9c91fc7894bd.png",
+    "description": "Test runners 10x faster than GitHub, built for agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2fd6bbfbf61a8a5516c053fc7c21fbacc61c0337.png",
     "website": "https://graphide.com",
     "sourceUrl": "https://www.ycombinator.com/companies/graphide",
     "location": "San Francisco, CA, USA",
@@ -50615,7 +50512,7 @@
     "id": "yc-axonnic",
     "source": "yc",
     "name": "Axonnic",
-    "description": "Human-AI symbiosis ",
+    "description": "Capturing Human Skill",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f269fdfc703083f216ecc708a1d72e1eec821657.png",
     "website": "https://www.axonnic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/axonnic",
@@ -50911,7 +50808,7 @@
     "source": "yc",
     "name": "Composal",
     "description": "Always-on agents that don't wait to be prompted",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5e1f6f0a97f11c72c78bdc6875df0e065a154770.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ac2d4a8d4cb660315033b9a7fc5173c87146751.png",
     "website": "https://composal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/composal",
     "location": "San Francisco, CA, USA",
@@ -51530,9 +51427,9 @@
     "id": "yc-volaren",
     "source": "yc",
     "name": "Volaren",
-    "description": "AI investment advisor with no minimums",
+    "description": "Your personal AI portfolio manager",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c26b23f13ac476851e47d174fee73ffad833321.png",
-    "website": "https://www.volaren.ai",
+    "website": "https://www.volaren.com",
     "sourceUrl": "https://www.ycombinator.com/companies/volaren",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -51554,7 +51451,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 3,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -52180,7 +52077,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/83235957278f55744117e59eee39de71b5266a09.png",
     "website": "https://ageospatial.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ageospatial",
-    "location": "San Francisco, CA, USA; Remote",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -52231,7 +52128,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/afbe75a6c02bccd51c23fca509a7ba3de70f6920.png",
     "website": "https://buildhabu.com",
     "sourceUrl": "https://www.ycombinator.com/companies/habu",
-    "location": "Phoenix, AZ, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -52787,7 +52684,7 @@
     "id": "yc-hundred",
     "source": "yc",
     "name": "Hundred",
-    "description": "Ending manual inspection for parts in phones, med devices, drones",
+    "description": "Replacing human visual inspection for precision hardware parts",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb93bf36f8b635434211fe78f5b4192e14187067.png",
     "website": "http://hundred.systems/",
     "sourceUrl": "https://www.ycombinator.com/companies/hundred",
@@ -52911,15 +52808,21 @@
     "id": "yc-stasis",
     "source": "yc",
     "name": "STASIS",
-    "description": "The WHOOP for 16 billion eyes",
+    "description": "Smart glasses reading the brain via eye movements",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/670dd0e2fb9cb21d4541907259f19468dcbf4a1f.png",
-    "website": "https://www.get-stasis.com/",
+    "website": "https://www.wearstasis.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/stasis",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Consumer",
+      "Consumer Electronics",
+      "Hard Tech",
+      "Neurotechnology",
+      "Digital health",
+      "Defense",
+      "AI",
       "Hardware",
       "Sports Tech",
       "Consumer Health Services",
@@ -53433,7 +53336,7 @@
     "id": "yc-adside-ai",
     "source": "yc",
     "name": "Adside.ai",
-    "description": "AI agency that manages paid ads on Meta, Google, LinkedIn, etc. ",
+    "description": "Ads agency on Meta, Google, LinkedIn, etc. ran by a swarm of agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4e762367db2ece01156d1933d40f463f680d2397.png",
     "website": "https://adside.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/adsideai",
@@ -53775,7 +53678,7 @@
     "name": "FlashDrive",
     "description": "One shared drive for your team and all your AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e4b1526f0ce9816796dbacd939133d13844d1067.png",
-    "website": "https://flashdrive.ai",
+    "website": "https://flashdrive.com",
     "sourceUrl": "https://www.ycombinator.com/companies/flashdrive",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -54352,6 +54255,120 @@
     "alsoIn": []
   },
   {
+    "id": "yc-veriad",
+    "source": "yc",
+    "name": "Veriad",
+    "description": "AI operating system for advertising",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eaa1f350e1d2268092bb11e534ea52120e4c5b0f.png",
+    "website": "https://veriad.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
+    "location": "London, England, United Kingdom",
+    "region": "United Kingdom",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Advertising",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Supafax"
+    ],
+    "founders": [
+      {
+        "name": "Rohan Mahendraker",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rohanmahen/",
+        "twitter": "https://x.com/mahendrakerr",
+        "bio": "Rohan is the co-founder and CEO of Veriad. He is a self-taught software engineer and has built and sold compliance software to Fortune 500s. Before Veriad, Rohan was a founding engineer at CoLoop (YC S21), where he built their eval suite and AI agent.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a689f842d39bea432b3837aaa818059e77b62ee8.jpg"
+      },
+      {
+        "name": "Anton Muratov",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antonmuratov/",
+        "bio": "Anton is the co-founder and Chief Commercial Officer of Veriad. He previously closed 7-figure deals with the largest bank in the US, the largest fashion group in the world, and advised Fortune 500s on regulatory policy. Before Veriad he advised YC startups and 9-figure scale-ups on GTM. In a previous life he was a competitive long-distance runner.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0513900b0effe38e04606f4b39789d6f4a06c8c0.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-02"
+  },
+  {
+    "id": "yc-uno-wallet",
+    "source": "yc",
+    "name": "Uno Wallet",
+    "description": "The AI mobile wallet that replaces Apple Pay",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
+    "website": "https://myunowallet.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payments",
+      "Consumer",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Mordi Shadpour",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
+        "twitter": "https://x.com/MordiShadpour",
+        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-02"
+  },
+  {
     "id": "yc-incandor",
     "source": "yc",
     "name": "Incandor",
@@ -54601,8 +54618,8 @@
     "source": "antler",
     "name": "3Square",
     "description": "The Decision OS for the AI era.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69c6a9f6c215922666aab0c4_portfolio%252Fcompany%252F7c556446-5371-4f45-a34d-d628ce49f9de%252F1774627281122-3Square_PrimaryLogo_ForUseOnLight.svg",
-    "website": "https://www.3square.ai",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F735033210ce3897dd7ed.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.3square.ai/",
     "location": "United Kingdom",
     "region": "",
     "subregion": "",
@@ -54636,8 +54653,8 @@
     "source": "antler",
     "name": "Accretion Bio",
     "description": "To cure disease, you first have to see it. We watch single molecules move inside living neurons in real time - revealing how brain disease begins, and how to stop it.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ac5e73236e371dda4e38825_teams%252F533904e0-8caf-409e-b9e1-8c46e88705f1%252Flogos%252Faccretion_favicon.png",
-    "website": "https://accretion.bio",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F959dd9d28d15007e605d.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://accretion.bio/",
     "location": "Australia",
     "region": "",
     "subregion": "",
@@ -54671,7 +54688,7 @@
     "source": "antler",
     "name": "AirShelf",
     "description": "Default shopping shelf for AI agents",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a172f82014ad9969c1165a4_portfolio%252Fcompany%252Fae0f2c5c-9e9b-45ac-adcd-e1865911cda3%252F1779904379845-Airshelf%2520logo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb76900cd97ba0a3ef3ef.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://airshelf.ai/",
     "location": "United States",
     "region": "",
@@ -54706,8 +54723,8 @@
     "source": "antler",
     "name": "Airy Digital",
     "description": "We give life to digital beings that live with you, grow with you, and learn what matters to you.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a3aa92a90c471ad989c3b76_teams%252F12464341-6937-4c85-a6cd-a811c343adfc%252Flogos%252Ficon-light-512.png",
-    "website": "https://airy.digital",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F87f0d08e595f20bdd524.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://airy.digital/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -54730,9 +54747,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -54741,7 +54756,7 @@
     "source": "antler",
     "name": "American Terawatt",
     "description": "America’s next-gen energy grid for data centers and industrials",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a9ab1cf43afd7e36d0da453_portfolio%252Fcompany%252F2967383f-08cd-4083-aad5-8df830f712f1%252F1788522863377-%25E5%25B1%258F%25E5%25B9%2595%25E6%2588%25AA%25E5%259B%25BE%25202026-09-04%2520125412.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3c7c77d83ba214210fb9.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.americanterawatt.com/",
     "location": "United States",
     "region": "",
@@ -54776,12 +54791,13 @@
     "source": "antler",
     "name": "Aspera Industries",
     "description": "World's first autonomous, amphibious aircrafts.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a7db54b50e7162c329ddb29_portfolio%252Fcompany%252F1687e395-dc7f-4feb-8d7b-0cf20afa277c%252F1785489218254-1%2520(1).png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F85f1874a2d51696cb6cc.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://asperaindustries.com/",
     "location": "India",
     "region": "",
     "subregion": "",
     "tags": [
+      "Defence & Dual-Use",
       "Industrials"
     ],
     "year": 2026,
@@ -54811,7 +54827,7 @@
     "source": "antler",
     "name": "Athly",
     "description": "Turning elite athletes into AI-powered businesses",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a17adc744ce089fe900b1ac_portfolio%252Fcompany%252F3382d7c2-d396-47eb-bb0b-28ae46f609ac%252F1779936699474-athly-app-icon-centered.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdfdeb0a12ae29812f927.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://getathly.com/",
     "location": "Australia",
     "region": "",
@@ -54846,8 +54862,8 @@
     "source": "antler",
     "name": "Avatar Factory",
     "description": "FaceTime for AI Agents",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6aaca9590d85fb067bc48c07_teams%252F915376d2-d811-4a87-8db9-d75fe17d6582%252Flogos%252FFrame%25202.png",
-    "website": "http://avatarfactory.in",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fabbbed768a5ce2c89e88.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "http://avatarfactory.in/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -54870,9 +54886,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -54881,7 +54895,7 @@
     "source": "antler",
     "name": "Avertec",
     "description": "Deterrence Intelligence for Maritime Security",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6aed5365b569f5f5d928dff4_teams%252F819ed4b6-cbe4-439c-8591-57adc161731c%252Flogos%252Fcontained_blue_white.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F401310ac85fd238d2eb6.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.avertec.com.au/",
     "location": "",
     "region": "",
@@ -54903,9 +54917,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -54914,7 +54926,7 @@
     "source": "antler",
     "name": "Bazaar",
     "description": "Building fast, privacy-respecting commerce experiences for Indian customers.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69dc95a2ca68ca5c38f5530d_portfolio%252Fcompany%252Fcd1f60f4-b745-4bde-9f85-abb767ab9090%252F1776063844331-Untitled%2520(300%2520x%2520300%2520px)%2520(1).png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb7f4d910e07f47c500c8.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.bazaarnow.in/",
     "location": "India",
     "region": "",
@@ -54949,7 +54961,7 @@
     "source": "antler",
     "name": "BBNET",
     "description": "The payments network modernising intermediated insurance",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a4b06a1284d360f454fe553_portfolio%252Fcompany%252F7749241b-03c7-45b4-9252-cbca263d7fd5%252F1783301759590-BBNET_wordmark_navy_300.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F91cd8c107f394f564c12.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.bbnet.ai/",
     "location": "Australia",
     "region": "",
@@ -54984,7 +54996,7 @@
     "source": "antler",
     "name": "Bite",
     "description": "AI OS for Building Design.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/699c76f7a3f8e254321cd427_teams%252F799482d1-244d-4024-a368-946141115b44%252Flogos%252FIMG_3924.jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F59d35515010098abe888.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://bite.engineering/",
     "location": "United Kingdom",
     "region": "",
@@ -55019,7 +55031,7 @@
     "source": "antler",
     "name": "blankspace",
     "description": "The missing monetisation layer for the AI web.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69b94901cf2cccc4ebdafc3a_teams%252F991fcce5-a22d-4eba-8ff0-fc9fe1efbfbf%252Flogos%252Ficon-white-black.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdb9664eb9fe66b27d523.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://blankspace.so/",
     "location": "United Kingdom",
     "region": "",
@@ -55054,8 +55066,8 @@
     "source": "antler",
     "name": "Carna Robotics",
     "description": "Robots that learn the work that hurts",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6b079cb3f21ee4dbf03155ef_portfolio%252Fcompany%252F9660d8cf-62a3-468d-a512-bc47858d7c84%252F1795660957583-Carna%2520-%2520horizontal%2520-%2520main%25404x-8.png",
-    "website": "https://www.carnarobotics.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8b4990c5848552f11f09.png&w=2560&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.carnarobotics.com/",
     "location": "Australia",
     "region": "",
     "subregion": "",
@@ -55090,7 +55102,7 @@
     "source": "antler",
     "name": "CentralAgent",
     "description": "CentralAgent autonomously tracks your company's domain knowledge to help your teams just like your principal engineer",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a21ea14af6d08cfc75475a4_teams%252F7e6be71e-3d2f-4709-842f-0a750f7bee22%252Flogos%252FCentralAgentLogo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Face31501104fc41a60dc.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://centralagent.ai/",
     "location": "Canada",
     "region": "",
@@ -55125,7 +55137,7 @@
     "source": "antler",
     "name": "cereal",
     "description": "cereal is the AI layer for supplier communication, giving hardware teams full visibility from design to production",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69aff534b6065647cd2726b7_portfolio%252Fcompany%252F408f9d35-7457-495d-891e-5c7c3ff6a2eb%252F1772029546609-cereal-logo-320x320.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F9c676d299f57ed4ff77d.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://cereal.parts/",
     "location": "Germany",
     "region": "",
@@ -55160,7 +55172,7 @@
     "source": "antler",
     "name": "Coframe",
     "description": "Automated A/B testing, Web Optimization Platform for Enterprises",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a9ab57e831e638c64222d7d_portfolio%252Fcompany%252Fe2514f67-e30c-4c50-bc99-c8051bb3d63a%252F1788523746029-%25E5%25B1%258F%25E5%25B9%2595%25E6%2588%25AA%25E5%259B%25BE%25202026-09-04%2520125412.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3b846129ee9bae2d80d8.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.coframe.com/",
     "location": "United States",
     "region": "",
@@ -55195,8 +55207,8 @@
     "source": "antler",
     "name": "Cravv",
     "description": "An AI-powered kitchen assistant that combines real-time safety monitoring with intelligent cooking guidance to protect families at the stove.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/698ddafbbbc129e0abd9c682_teams%252Fa8a22fdb-44c3-47d4-84e9-06bf049e0a2e%252Flogos%252Flogo_650.png",
-    "website": "https://www.cravv.in",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8f647b772a516cd0d490.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.cravv.in/",
     "location": "India",
     "region": "",
     "subregion": "",
@@ -55230,7 +55242,7 @@
     "source": "antler",
     "name": "Cura AI",
     "description": "Education-grade AI infrastructure for teaching and learning",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a4db086690fe722ccf17102_teams%252Fa7ef6939-94f0-4c31-af03-7e30f77d661a%252Flogos%252FCura%2520AI%2520logo%2520(orange).png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fba2c666aa522a436b9b3.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.curaeducation.com/",
     "location": "Australia",
     "region": "",
@@ -55265,8 +55277,8 @@
     "source": "antler",
     "name": "DeepCell",
     "description": "Your Deadline Survival Kit",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ae43301623339303762b9b5_portfolio%252Fcompany%252Fdfb5dd4f-9e06-49c7-9879-3aec8ddd6abd%252F1793340129945-%25E7%2599%25BD%25E5%25BA%2595logo.png",
-    "website": "https://deepcell.net",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F6122bade7e0dc8a4a766.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://deepcell.net/",
     "location": "Singapore",
     "region": "",
     "subregion": "",
@@ -55300,7 +55312,7 @@
     "source": "antler",
     "name": "Dispatch",
     "description": "Building the world's most advanced last-mile delivery stack, reimagining l ogistics infrastructure for the next generation of urban commerce.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69b5539a12e01e9fbdfa2460_teams%252F84b0de6a-4b3c-46c8-9bbe-520a07f322b7%252Flogos%252FRelay%2520Square.jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fe1cfd9fb910cce04916e.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.dispatchnetwork.co/",
     "location": "India",
     "region": "",
@@ -55331,48 +55343,12 @@
     "alsoIn": []
   },
   {
-    "id": "antler-elix3r",
-    "source": "antler",
-    "name": "Elix3r",
-    "description": "Premium non-alcoholic adult beverage brand redefining social drinking in Africa",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a4b7808fd75004986e204b4_teams%252Fac4039e8-29db-49d1-ae36-34c3330d6b61%252Flogos%252FGemini_Generated_Image_njueuhnjueuhnjue.png",
-    "website": "https://#",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "ConsumerTech"
-    ],
-    "year": 2026,
-    "program": "Antler",
-    "programSlugs": [
-      "antler"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "firstSeen": "2026-11-19",
-    "country": "",
-    "alsoIn": []
-  },
-  {
     "id": "antler-ender-ai",
     "source": "antler",
     "name": "Ender AI",
     "description": "AI for Insolvency",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ae556c8e37fa824d36e5066_teams%252F2ccee6d7-b782-4476-8121-ea7fdaa59e06%252Flogos%252Ffavicon.png",
-    "website": "https://ender.au",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F0d8b6444550fcac44409.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://ender.au/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -55395,9 +55371,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -55406,7 +55380,7 @@
     "source": "antler",
     "name": "Enginira",
     "description": "Physical engineering at software speed",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6aede6405f1b9779bd1502cc_portfolio%252Fcompany%252F03ec9683-28f5-41c3-a090-25a6489bf88c%252F1793975520205-logo-full-dark-alpha%2520(4)%2520(1).png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F160a95764b1abf43c6f6.png&w=1280&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.enginira.com/",
     "location": "United Kingdom",
     "region": "",
@@ -55441,7 +55415,7 @@
     "source": "antler",
     "name": "Evidenso",
     "description": "End-to-end product discovery powered by digital twins.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69c408595c7de8a4617f1a29_portfolio%252Fcompany%252Fb527f981-ecd6-4909-8be5-971bfff74945%252F1774454840857-Evidenso%2520logo%2520for%2520linkedin.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb208f8ba746fbcddf926.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://evidenso.com/",
     "location": "United Kingdom",
     "region": "",
@@ -55476,7 +55450,7 @@
     "source": "antler",
     "name": "Frey",
     "description": "AI that runs payroll end to end",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ade9ae310b8d1d09ead1b74_favicon.svg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F26711ee8a58e406a47c7.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://frey-ai.com/",
     "location": "Sweden",
     "region": "",
@@ -55511,7 +55485,7 @@
     "source": "antler",
     "name": "Geospan",
     "description": "The physical AI harness for industrial sites",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69be9c049b28d40bb651d553_teams%252F9ffb2e9b-5e03-43bd-a635-6ed1d065f064%252Flogos%252Fgeospan_spite-aBqRtAVX.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa2a83a06b89ea2fa4fa1.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.geospan.ai/",
     "location": "Australia",
     "region": "",
@@ -55547,7 +55521,7 @@
     "source": "antler",
     "name": "GetTeddy",
     "description": "Agentic compliance for ISO 27001, SOC 2, TISAX and more: Teddy does the GRC work your team doesn't have time for.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6adf36e0a265abb2dd1cc7ad_portfolio%252Fcompany%252F694a6a06-0f0d-4327-9c7e-c9abcdadce7e%252F1793013227151-teddy-profile-light-mode-transparent.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fac0855dd53d13043c440.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.getteddy.ai/",
     "location": "Germany",
     "region": "",
@@ -55582,12 +55556,13 @@
     "source": "antler",
     "name": "Greenthread",
     "description": "The GreenThread inference engine allows you to multiplex many LLM's and SLM's on the same GPU, swapping them subsecond.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/696dcfedb31a3d4d32ca5513_portfolio%252Fcompany%252F24b1fe40-8bb7-4ccc-83e6-000347d7001e%252F1768804325701-GreenThread-logo_primary.jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb59190822bb6e5c580f0.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://#",
     "location": "Australia",
     "region": "",
     "subregion": "",
     "tags": [
+      "Enterprise Software & SaaS",
       "Deeptech"
     ],
     "year": 2026,
@@ -55617,7 +55592,7 @@
     "source": "antler",
     "name": "Hanei",
     "description": "Intelligent in-store advertising for the challenger brand era.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69b2b5d3b27505d620860dcb_teams%252Fe60cf204-4afc-418d-90a4-f2d6bff59500%252Flogos%252FHanei%2520Logo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F251f0bb3c732ae95219a.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://hanei.uk/",
     "location": "United Kingdom",
     "region": "",
@@ -55652,8 +55627,8 @@
     "source": "antler",
     "name": "Hence",
     "description": "Hence.markets turns your beliefs about the world into executable trades.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6b0d11a98f76122d224b349f_teams%252Ffb1dceee-ec26-4a79-8394-66597c052d24%252Flogos%252FHence%2520Logo.png",
-    "website": "https://hence.markets",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F1c3cabc5fbdcd283c121.png&w=1280&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://hence.markets/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -55676,9 +55651,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "firstSeen": "2026-11-30",
     "country": "",
     "alsoIn": []
@@ -55688,8 +55661,8 @@
     "source": "antler",
     "name": "HeyAmos",
     "description": "HeyAmos",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6acdcf69f218d7e86274834c_teams%252F707a6306-5f77-4ba5-b28c-3fa266be28d0%252Flogos%252FScreenshot%25202025-11-19%2520at%25209.59.01%25E2%2580%25AFAM.png",
-    "website": "https://www.heyamos.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2fe03c64d6651fac2225.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.heyamos.com/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -55712,9 +55685,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -55723,7 +55694,7 @@
     "source": "antler",
     "name": "Hiyd AI",
     "description": "Add health tracking to any classic watch.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69fe0aff2787667cbd1415b9_portfolio%252Fcompany%252Fe99b545b-4691-4f5c-aa4d-8152c27a6429%252F1778256578052-Screenshot%25202026-05-08%2520120919.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F68573fc050fc5a9616ae.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://hiyd.ai/?v=84de8e2b14bb",
     "location": "Canada",
     "region": "",
@@ -55758,8 +55729,8 @@
     "source": "antler",
     "name": "Humbird",
     "description": "Humbird makes manufacturing and procurement easy for hardware businesses.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6aee01498c5657058c2a3297_teams%252F5360c6c0-254c-42a7-be6a-b8ef31e0c4ba%252Flogos%252Fsquare-white-on-black-1024.png",
-    "website": "https://www.tryhumbird.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb6ddf97ed623861af9ad.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.tryhumbird.com/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -55782,9 +55753,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -55793,7 +55762,7 @@
     "source": "antler",
     "name": "Iridae",
     "description": "Proactive intelligence for the world’s most creative teams. Helping game studios A/B test the future and ship what wins.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69a8bd39c9d5bbaf60fe03e7_portfolio%252Fcompany%252Fc712a5e4-541b-4ae0-9311-e3ec7b2dfe34%252F1772666127338-icon.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd6885cce64ce1dba7d54.png&w=750&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://iridae.com/",
     "location": "Denmark",
     "region": "",
@@ -55828,7 +55797,7 @@
     "source": "antler",
     "name": "Jack & Jill",
     "description": "AI enabled recruiter",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a9ab40fbe34730b89a4e125_portfolio%252Fcompany%252F610f8646-41cb-4151-bc26-0b761d001688%252F1788523247974-%25E5%25B1%258F%25E5%25B9%2595%25E6%2588%25AA%25E5%259B%25BE%25202026-09-04%2520125412.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fe30f1780b2d52261d575.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.jackandjill.ai/",
     "location": "United Kingdom",
     "region": "",
@@ -55863,8 +55832,8 @@
     "source": "antler",
     "name": "Jenz",
     "description": "The AI co-worker for busy commerce teams",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6abac2ed7fe8365f6e4fc1b0_teams%252F37f8dcbd-144d-437d-a114-ebbbcc53f3ce%252Flogos%252Fjenz-penguin.png",
-    "website": "https://jenz.ai",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F6b9d159da0f44054470b.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://jenz.ai/",
     "location": "Norway",
     "region": "",
     "subregion": "",
@@ -55898,7 +55867,7 @@
     "source": "antler",
     "name": "Kirsten",
     "description": "We are building the AI relationship therapist helping couples stay together.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ac4f5ccc91dd15f65e07c91_portfolio%252Fcompany%252F1587418d-4ca2-4626-9e3e-68fe8dc74b0b%252F1791292811021-kirsten.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8c5c0af68f2ee0e32d5e.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://askkirsten.com/",
     "location": "Denmark",
     "region": "",
@@ -55933,8 +55902,8 @@
     "source": "antler",
     "name": "Koladen",
     "description": "Liquidity infrastructure for wealth advisors",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ad6d6a2145bc3bea22655c9_portfolio%252Fcompany%252Fbb2d86fc-bbc3-4b08-8489-59f2bf325df1%252F1792464129971-K%2520Logo%2520Dark.png",
-    "website": "https://koladen.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F9a9c677b0d8a08a9d3e6.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://koladen.com/",
     "location": "United States",
     "region": "",
     "subregion": "",
@@ -55968,7 +55937,7 @@
     "source": "antler",
     "name": "Ladder",
     "description": "The Peer to Peer Property Marketplace",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6acd01cdf677be6c926c41b1_portfolio%252Fcompany%252Fc7f735e8-2a41-484c-9760-102de1c973f2%252F1791820210348-Screenshot%25202026-10-12%2520at%252016.50.00.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff8edf608a9ee11ed2b9d.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.tryladder.co.uk/",
     "location": "United Kingdom",
     "region": "",
@@ -56003,7 +55972,7 @@
     "source": "antler",
     "name": "L'evive Labs",
     "description": "SEA's first lifestyle-driven longevity ecosystem combining science-backed supplements, AI biomarker tracking, and immersive wellness experiences",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6aba10368810d5bcf7ca486a_portfolio%252Fcompany%252F74775123-b59c-4471-a6a9-1e03056b8c94%252F1790578712763-L%2527evive%2520Labs%2520logo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb946e7a1aef13c4b332d.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://levivelabs.com/",
     "location": "Malaysia",
     "region": "",
@@ -56038,7 +56007,7 @@
     "source": "antler",
     "name": "Listo",
     "description": "AI-native distribution for every business.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69b95bca7d59c47be405778d_portfolio%252Fcompany%252Ff7277881-1c84-40d5-83c5-5c1bc3c00a40%252F1768831542486-Listo_word_logo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F0245cedcde36ead0e866.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.listoai.co/",
     "location": "United Kingdom",
     "region": "",
@@ -56073,7 +56042,7 @@
     "source": "antler",
     "name": "Lorica",
     "description": "Bridging the $3.5 trillion energy transition investment gap.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69cbcc50957be3f3716d4cbe_portfolio%252Fcompany%252F54c59ec4-769e-4542-8006-5d2e0f5d4fab%252F1774963758941-Corner%2520Guard%2520(3).jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdac846c6ac5f7cdf77c8.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://lorica.energy/",
     "location": "United Kingdom",
     "region": "",
@@ -56108,8 +56077,8 @@
     "source": "antler",
     "name": "Luphra",
     "description": "Prompt anything into existence",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6abcc6a58c5cdd96723ee9d2_teams%252F103ae08d-fff7-4e10-9152-cb63b599ceb3%252Flogos%252F400px%2520%25E2%2580%2594%2520charcoal%25402x.png",
-    "website": "https://www.luphra.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F97e938610291d8dab232.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.luphra.com/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -56132,9 +56101,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -56143,7 +56110,7 @@
     "source": "antler",
     "name": "Manifest",
     "description": "Cost to serve engine for agencies",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69f7f88a30e05eee962ab878_portfolio%252Fcompany%252Ffb99ac20-2172-4b92-80f2-83b74b6fe2c6%252F1777858659314-MFST_Lockup_Black.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc14a26032652fc58b29a.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://gomanifest.ai/",
     "location": "Australia",
     "region": "",
@@ -56178,8 +56145,8 @@
     "source": "antler",
     "name": "Meridian",
     "description": "B2B sales agent for deal intelligence",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0d5266dc7055d351aa5e1c_teams%252Fd8c58628-9f32-4e39-9243-d4340e9b1747%252Flogos%252Fmeridian_logo_E_minimal_M.png",
-    "website": "https://www.meridianos.ai",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4f890135de13abcee9e3.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.meridianos.ai/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -56202,9 +56169,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -56212,8 +56177,8 @@
     "id": "antler-mstack",
     "source": "antler",
     "name": "Mstack",
-    "description": "AI full-stack for specialty chemicals: AI R&D engine asset-light cross border distribution",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a9ab75f2f7e703d545c1724_portfolio%252Fcompany%252F9ac17311-d250-4579-87d9-34004608b544%252F1788523993975-%25E5%25B1%258F%25E5%25B9%2595%25E6%2588%25AA%25E5%259B%25BE%25202026-09-04%2520125412.png",
+    "description": "AI full-stack for specialty chemicals: AI R&D engine + asset-light cross border distribution",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd0482c963b2fbdc82a14.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://mstack.ai/",
     "location": "United States",
     "region": "",
@@ -56248,7 +56213,7 @@
     "source": "antler",
     "name": "Narrative AI",
     "description": "Fashion Operating System",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69fcf8dc3b01b8c72a4409bb_teams%252Fcb9e923b-d96f-49d2-9b31-60a238287096%252Flogos%252FLogo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb765735c7d563bcb47e2.png&w=750&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.joinnarrative.ai/",
     "location": "Canada",
     "region": "",
@@ -56283,7 +56248,7 @@
     "source": "antler",
     "name": "Necora",
     "description": "Necora powers PodIQ - the operating system for data centers.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0d522d755450c9bbeba4da_teams%252F32099aa4-eb0a-41cc-965b-7efcc89f2113%252Flogos%252FBlack%2520White%2520Minimal%2520Simple%2520Modern%2520Letter%2520A%2520%2520Arts%2520Gallery%2520%2520Logo%2520(1).png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F7870a5cb2eb21e3fc55c.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://necora.io/",
     "location": "",
     "region": "",
@@ -56307,9 +56272,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -56318,8 +56281,8 @@
     "source": "antler",
     "name": "Novana",
     "description": "The intelligence layer for K-12 schools - turning the data schools already hold into clarity for improvement, starting with accreditation",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0d0c5820c9fe50a9fa0b1f_portfolio%252Fcompany%252Faa62b9d4-b897-4cdf-a6b8-1f6129b54e34%252F1779239735762-Logotype%2520Color%2520on%2520Transparent.png",
-    "website": "https://novana.io",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fec1ee5c5de7725085cc3.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://novana.io/",
     "location": "Japan",
     "region": "",
     "subregion": "",
@@ -56353,12 +56316,13 @@
     "source": "antler",
     "name": "Opper",
     "description": "The European AI gateway for agents",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ac740bdf4f107aa71c2ad2f_portfolio%252Fcompany%252F21348e87-e80e-468a-a528-7a855a652989%252F1791442820354-opper-logomark-transparent.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5cefd4bb64f8b4369a08.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://opper.ai/",
     "location": "Sweden",
     "region": "",
     "subregion": "",
     "tags": [
+      "Enterprise Software & SaaS",
       "Deeptech"
     ],
     "year": 2026,
@@ -56388,7 +56352,7 @@
     "source": "antler",
     "name": "Ourfit",
     "description": "The operating system for clothing rental - for a world where all our wardrobes are live, not static",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ae920df7e2ab5d9176c412c_portfolio%252Fcompany%252Fbcc84861-ec75-45f0-9b99-cf8383b34471%252F1793663190313-ourfit-logo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F36df013b656c80221263.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://about.ourfit.app/",
     "location": "Australia",
     "region": "",
@@ -56423,8 +56387,8 @@
     "source": "antler",
     "name": "Ozav",
     "description": "The complete crypto as a service on-chain for companies and agents. Wallets, KYC/B/T, cards, yield, named-accounts, cross-border and much more in one API",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ae25dbe6296e6e8c6fb8fd4_teams%252F194240ad-088a-4a57-961a-9080b78a5170%252Flogos%252FScreenshot%25202026-09-17%2520at%25208.28.21%25E2%2580%25AFAM.png",
-    "website": "https://ozav.io",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd85b4813ff8868c301b9.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://ozav.io/",
     "location": "Brazil",
     "region": "",
     "subregion": "",
@@ -56458,7 +56422,7 @@
     "source": "antler",
     "name": "Panoptic Bio",
     "description": "Clinical Trial Intelligence",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a01817a118cd9629638350d_teams%252F6e47cdc1-7807-4802-903e-93804290af1c%252Flogos%252Fpanoptic%2520logo%2520only%2520in%2520blue.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbb53b805936f003ea678.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://panoptic.bio/",
     "location": "Singapore",
     "region": "",
@@ -56493,7 +56457,7 @@
     "source": "antler",
     "name": "PartGenie",
     "description": "AI-Native Hardware Engineering & Execution",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6afd143b58a4d60a84efb60a_portfolio%252Fcompany%252Faa5f0ce3-aa3a-4305-b63f-f581986effe9%252F1794970491893-Screenshot%25202026-11-18%2520at%252009.54.44.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F1d63189364c6fa774071.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.partgenie.ai/",
     "location": "Singapore",
     "region": "",
@@ -56528,8 +56492,8 @@
     "source": "antler",
     "name": "Perry AI",
     "description": "Purpose-built legal AI for high-velocity private capital funds.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69baadc873656683387f0796_portfolio%252Fcompany%252Fa8dcf2b3-3bfe-458c-99c6-59ee305ffc6d%252F1772029648259-Perry%2520Logo.png",
-    "website": "https://www.useperry.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F39d2bc6876f0000a164e.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.useperry.com/",
     "location": "United Kingdom",
     "region": "",
     "subregion": "",
@@ -56563,7 +56527,7 @@
     "source": "antler",
     "name": "Prenew",
     "description": "Refurbished gaming PC marketplace",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69b2a69480a0a7b279151ef1_portfolio%252Fcompany%252F7e77c916-9f4d-4b9e-8dd0-666d1745042c%252F1773315692391-Prenew%2520logo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F54b6bcbcaf682e42c77a.png&w=2048&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.prenew.com/en-FI",
     "location": "Finland",
     "region": "",
@@ -56598,7 +56562,7 @@
     "source": "antler",
     "name": "PromptLeash",
     "description": "The intelligence layer for enterprise AI adoption",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a194b67ebb09da304f9d592_teams%252Fb2291f2c-6098-4fd4-8493-c2ba8067518b%252Flogos%252Ficon.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Feba5ad374acccb0878e3.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.promptleash.ai/",
     "location": "Australia",
     "region": "",
@@ -56633,7 +56597,7 @@
     "source": "antler",
     "name": "Propel",
     "description": "Propel is the finance data layer between your orders and your bank — we auto-reconcile every transaction daily so operators decide on cash they actually see, not numbers that are 3 weeks stale.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a5e12f73f547d2f94e6e2df_portfolio%252Fcompany%252Fdb67c157-b03d-4ea7-82fa-566a08172e0f%252F1784549887544-Logo%2520-%2520propel%2520-%2520Company%2520Page.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb7e3aacee485a5b8ce81.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.propel-fs.com/",
     "location": "United Arab Emirates",
     "region": "",
@@ -56668,8 +56632,8 @@
     "source": "antler",
     "name": "RaptorX",
     "description": "AI Intelligence for Research & Trade.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6b0cdc2a8bfe0ca10abfb03a_teams%252F469f938a-2300-4a6b-9bef-6810fe1f14b2%252Flogos%252FRaptorX%2520Logo%2520Official.png",
-    "website": "https://www.raptorx.trade",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5b187a3b1c86fc5d71d6.png&w=1668&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.raptorx.trade/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -56692,9 +56656,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "firstSeen": "2026-11-30",
     "country": "",
     "alsoIn": []
@@ -56704,7 +56666,7 @@
     "source": "antler",
     "name": "Relocal",
     "description": "Source and relocate top healthcare professionals from abroad. We assist the end-to-end process from hiring to immigration support.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6aba10cfc39309fb148a92f7_portfolio%252Fcompany%252F3719919e-dc4f-458e-9867-b10ccc89fdf7%252F1790578772216-relocal%2520logo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbda3f8c4003bf7f1042e.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.relocaljobs.com/",
     "location": "Malaysia",
     "region": "",
@@ -56739,7 +56701,7 @@
     "source": "antler",
     "name": "Revo",
     "description": "AI Designed for Hiring Teams",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0c163ba4ee50bb716906c1_portfolio%252Fcompany%252F574e289d-c9ca-48a1-b6b0-d8bebfae49ab%252F1779176958973-CompressJPEG.Online_img(300x192).png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F0ae6a1dbc73d805be54f.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://revoglobal.com/",
     "location": "Singapore",
     "region": "",
@@ -56774,7 +56736,7 @@
     "source": "antler",
     "name": "RubiLabs",
     "description": "Building a risk reasoning engine for institutional due diligence",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0fe5a0fa953087f166ec78_teams%252F35c36f10-57ad-4ec1-93f7-7ff6e731a382%252Flogos%252FFb-Profile.jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbcd4819afd840909724b.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://rubilabs.io/",
     "location": "Japan",
     "region": "",
@@ -56811,8 +56773,8 @@
     "source": "antler",
     "name": "RYDR Aero",
     "description": "Hybrid-electric aircrafts for personal mobility",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6abdfc8ade5f2f15b1070e7a_portfolio%252Fcompany%252F441ed195-3681-4b6a-942c-ea480a88ad9d%252F1790835733482-RYDR-Logo-Black-Clearspace.png",
-    "website": "https://rydraero.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbc1200e211f8cebf32f0.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://rydraero.com/",
     "location": "Australia",
     "region": "",
     "subregion": "",
@@ -56846,7 +56808,7 @@
     "source": "antler",
     "name": "Scandy's",
     "description": "Authentic Swedish candy in Malaysia",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6aba0f7e37de0957f14a1209_portfolio%252Fcompany%252F770e84c9-2090-45cb-9942-77c38b7905da%252F1790578392732-Scandy%2527s%2520logo.webp",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff7eda00a9cedd2618ca4.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.scandys.co/",
     "location": "Malaysia",
     "region": "",
@@ -56881,8 +56843,8 @@
     "source": "antler",
     "name": "Selqo",
     "description": "AI sales agent for SMBs",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6b040864e54f28f2589aa9d4_teams%252Fbafe39ef-c707-4801-a74b-737d6dca10f3%252Flogos%252FLogo_white_small.jpeg",
-    "website": "https://selqo.ai",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa5fd7925130ac6495ef2.jpg&w=1668&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://selqo.ai/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -56905,9 +56867,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "firstSeen": "2026-11-23",
     "country": "",
     "alsoIn": []
@@ -56917,12 +56877,13 @@
     "source": "antler",
     "name": "Sixminute",
     "description": "AI time capture for law firms",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ad4f95c449696240dcd3f06_portfolio%252Fcompany%252Ff272406f-501f-4103-b4df-9a4e6c256259%252F1792341060167-unison_os_logo.jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F58d8ddea211e8d71d07b.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://sixminute.ai/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
+      "Continental Europe (Amsterdam/Berlin)",
       "Enterprise Software & SaaS"
     ],
     "year": 2026,
@@ -56941,9 +56902,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -56952,7 +56911,7 @@
     "source": "antler",
     "name": "Smart Tissues",
     "description": "develops regenerative wound care materials that accelerate healing while reducing infection risk",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0fe3f76b7f52f3c6c07ab0_portfolio%252Fcompany%252F9c50f61c-05cb-45de-ac0c-74a5085c49bb%252F1779163285363-Copy%2520of%2520Vertical%2520logo%2520(1).jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F6f3ebe80b4814e4928a9.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.smart-tissues.com/",
     "location": "Japan",
     "region": "",
@@ -56987,7 +56946,7 @@
     "source": "antler",
     "name": "SnappyCompliance",
     "description": "SnappyCompliance fast-tracks robotics certification to get hardware out of the lab and into revenue.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0fe5a4c1dbff116b996b5a_teams%252F9d218f91-a0fa-4485-a6b6-8ac6573594e9%252Flogos%252Fsnappycompliance_logo.jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F03bd54a028a80ece5998.jpg&w=2560&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://snappycompliance.com/",
     "location": "Japan",
     "region": "",
@@ -57022,7 +56981,7 @@
     "source": "antler",
     "name": "Solarpunk Technology",
     "description": "Agentic Operations & Decision making for Perishable Trade",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69cc6dd9280ae98211d33e50_teams%252F3d68a43b-17c3-48c1-9a0a-9a0e4dcdf4bc%252Flogos%252Fsolarpunk%2520red%2520dark.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F914ec4fe3c0d1ae7bcd7.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://solarpunk.technology/",
     "location": "Malaysia",
     "region": "",
@@ -57057,12 +57016,14 @@
     "source": "antler",
     "name": "Steggo",
     "description": "Battlefield radio interception and wartime intelligence",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ad62f163cad5367f7766953_teams%252F0a68faa5-0f0f-4eab-a3c6-7f8578c7c3ab%252Flogos%252Fsteggo-no-bg.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F272d44eee11a0cea2e91.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.steggo.ai/",
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Defence & Dual-Use"
+    ],
     "year": 2026,
     "program": "Antler",
     "programSlugs": [
@@ -57079,9 +57040,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -57090,8 +57049,8 @@
     "source": "antler",
     "name": "Supercurve Inc.",
     "description": "Marketing team on demand",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a21e9fd006f5acc0c162165_teams%252Fba68890e-47a7-421e-bb57-de8f4101edbe%252Flogos%252Fsupercurve_Avatar%2520(1).png",
-    "website": "https://supercurve.ai",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F089b8c90db9f58dc43a9.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://supercurve.ai/",
     "location": "Canada",
     "region": "",
     "subregion": "",
@@ -57125,8 +57084,8 @@
     "source": "antler",
     "name": "Surgepay",
     "description": "Surgepay",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6abc9ede593ea20e124aa0d6_teams%252Fc46eac66-5bf8-450a-bade-9421a41a7385%252Flogos%252Ficon.png",
-    "website": "https://surgepay.xyz",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2b6e924383d86c6fd9e3.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://surgepay.xyz/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -57149,9 +57108,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -57160,8 +57117,8 @@
     "source": "antler",
     "name": "Takumi Engineering",
     "description": "Sensing technology for intelligent machines",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6abca6b01c00b7bb8e522960_portfolio%252Fcompany%252F0b639e0e-ae85-4798-9aa2-f7bc0499cf0c%252F1790748325434-Screenshot%25202026-09-30%2520160220%2520(1).png",
-    "website": "https://www.takumiengineering.com.au",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3ac6dd1fb6509fae97fc.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://www.takumiengineering.com.au/",
     "location": "Australia",
     "region": "",
     "subregion": "",
@@ -57195,7 +57152,7 @@
     "source": "antler",
     "name": "Telios",
     "description": "Telios is a technology company specializing in the digitization and asset management of renewable energy infrastructure, with a primary focus on Independent Power Producer (IPP) assets across Africa.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69b27b0add40f8e688eb2144_portfolio%252Fcompany%252Fcbee00bf-7468-4dc5-88e5-3d49ea4b5268%252F1773303308744-WhatsApp%2520Image%25202026-03-11%2520at%25203.41.41%2520PM.jpeg",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd13c7992785107322999.png&w=1280&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://telios.app/",
     "location": "Nigeria",
     "region": "",
@@ -57230,7 +57187,7 @@
     "source": "antler",
     "name": "ThreadChain",
     "description": "ThreadChain is AI software that turns a clothing sketch or photo into all the technical documents a factory needs to manufacture the garment — and matches you with the right manufacturer to make it.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a5357cbd02345c98503a5af_teams%252F29c33510-531e-4b88-93b5-8cef852b08e3%252Flogos%252Fzoomed%2520in%2520favicon.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2c6d560594d0649d1ace.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.threadchain.pro/",
     "location": "Nigeria",
     "region": "",
@@ -57265,8 +57222,8 @@
     "source": "antler",
     "name": "TinyTubeBio",
     "description": "Lab Automation",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a233aa4f217154d6a510861_teams%252F5ea8051c-6d0e-4e88-868b-a2b6a78fa302%252Flogos%252Fs-blob-v1-IMAGE-gB_9-wA45IA.png",
-    "website": "https://tinytubebio.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fca12ada5ce8f0d73be3a.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://tinytubebio.com/",
     "location": "Canada",
     "region": "",
     "subregion": "",
@@ -57300,7 +57257,7 @@
     "source": "antler",
     "name": "TrustClub",
     "description": "Trust-based infrastructure that unlocks economic opportunity for the underserved.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69b95bee092a45a911d3e005_teams%252F5abfe8ce-3cd9-4ce2-a1ac-476330b868c8%252Flogos%252FTCLogo-IconOnly-Positive.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ffc318e4de723e7847a56.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://trustclub.app/",
     "location": "United Kingdom",
     "region": "",
@@ -57335,7 +57292,7 @@
     "source": "antler",
     "name": "Typework",
     "description": "We make unscalable businesses scalable, with AI agents that serve your customers, run your operations, and find your next deal by talking to each other",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0181c5bf6798fb02303a70_teams%252F5ccccc20-347d-483b-ac26-691d5b72b265%252Flogos%252FLogo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F050992cf2046625cfe93.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.typework.ai/",
     "location": "Singapore",
     "region": "",
@@ -57370,7 +57327,7 @@
     "source": "antler",
     "name": "Urumi.AI",
     "description": "The first Agentic AI eCommerce platform, reimagining and rebuilding online commerce for the AI era, starting with WooCommerce stores.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/698ddb1a1b536bcaf792406f_teams%252F10d3c65d-7a79-4bff-9cfe-8d26730f26f0%252Flogos%252FUrumi-logo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fe904a7c3d281beb20933.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://urumi.ai/",
     "location": "",
     "region": "",
@@ -57394,9 +57351,7 @@
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {
-      "country": ""
-    },
+    "extra": {},
     "country": "",
     "alsoIn": []
   },
@@ -57405,8 +57360,8 @@
     "source": "antler",
     "name": "Verixus Labs",
     "description": "Verixus Labs is the AI-powered operating system for biomanufacturing.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a0181ce12c89d98b6767140_teams%252F6d717618-ea6d-471f-9567-9f96429e214e%252Flogos%252FLogoopaque.png",
-    "website": "http://www.verixuslabs.com",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F93f77172de5d134c4f66.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "http://www.verixuslabs.com/",
     "location": "United Kingdom",
     "region": "",
     "subregion": "",
@@ -57440,7 +57395,7 @@
     "source": "antler",
     "name": "Viable",
     "description": "Web apps for non-technical entrepreneurs, built with AI and humans",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ade9d46e14fcae63ea531c8_teams%252F5314d79f-7027-4844-851e-cdd391751943%252Flogos%252FLogo.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fadb3572ecae3860f2158.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://#",
     "location": "Singapore",
     "region": "",
@@ -57475,7 +57430,7 @@
     "source": "antler",
     "name": "Wavelength",
     "description": "An AI-powered dating app that screens compatibility at scale so users only meet the matches truly worth their time.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69dc93fb6dbe7a3dd8001108_portfolio%252Fcompany%252Fe21c34e4-b637-4c42-be5d-00c3657fe8da%252F1776063358024-Untitled%2520(300%2520x%2520300%2520px).png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F9f6b5874f9a93f1b2975.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.heywavelength.com/",
     "location": "India",
     "region": "",
@@ -57510,7 +57465,7 @@
     "source": "antler",
     "name": "Wise Applications",
     "description": "AI Operating System in automotive R&D for test fleet management, compliance and audit-traceability.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/69a94ca56f257f4ca3e4f7f7_teams%252Fef700286-17a9-4849-bce6-1450f8cd592e%252Flogos%252FFleetwise-Logo-Icon-nopad.png",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ffd2ccd12193b56d56ee1.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
     "website": "https://www.wiseapplications.ai/fleetwise",
     "location": "Malaysia",
     "region": "",
@@ -57545,13 +57500,47 @@
     "source": "antler",
     "name": "Zahlo",
     "description": "Zahlo is a payment provider built around your brand that grows with you.",
-    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6ac89e4886706b45a79af22a_teams%252F19832075-75f0-4fbb-8c59-43882dcdcd2a%252Flogos%252FZahlo-Logo.png",
-    "website": "https://zahlo.eu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fda8ca467f207ba7b1559.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "website": "https://zahlo.eu/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
+      "Continental Europe (Amsterdam/Berlin)",
       "Fintech"
+    ],
+    "year": 2026,
+    "program": "Antler",
+    "programSlugs": [
+      "antler"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "antler-elix3r",
+    "source": "antler",
+    "name": "Elix3r",
+    "description": "Premium non-alcoholic adult beverage brand redefining social drinking in Africa",
+    "logo": "https://cdn.prod.website-files.com/68d622fc073c7e5dead1105e/6a4b7808fd75004986e204b4_teams%252Fac4039e8-29db-49d1-ae36-34c3330d6b61%252Flogos%252FGemini_Generated_Image_njueuhnjueuhnjue.png",
+    "website": "https://#",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ConsumerTech"
     ],
     "year": 2026,
     "program": "Antler",
@@ -57572,8 +57561,11 @@
     "extra": {
       "country": ""
     },
+    "firstSeen": "2026-11-19",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-02"
   },
   {
     "id": "500-amity-robotics-pte-ltd",
@@ -63366,7 +63358,7 @@
     "logo": "https://cdn.a16zspeedrun.com/platform/companies/b359a1e8-9c68-4410-8564-a8311ffd9797/logos/icon.png",
     "website": "https://codos.ai/",
     "sourceUrl": "https://speedrun.a16z.com/companies/codos",
-    "location": "San Francisco, California",
+    "location": "London, United Kingdom",
     "region": "",
     "subregion": "",
     "tags": [
@@ -63405,7 +63397,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "United States",
+    "country": "United Kingdom",
     "alsoIn": []
   },
   {

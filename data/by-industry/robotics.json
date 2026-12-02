@@ -1504,7 +1504,8 @@
       "Automotive",
       "Autonomous Trucking",
       "Robotics",
-      "AI"
+      "AI",
+      "Self-Driving Vehicles"
     ],
     "year": 2019,
     "program": "YC Winter 2019",
@@ -1516,7 +1517,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
+    "teamSize": 20,
     "isHiring": false,
     "stage": "Growth",
     "founders": [
@@ -5149,7 +5150,7 @@
     "id": "yc-morphoai",
     "source": "yc",
     "name": "MorphoAI",
-    "description": "Software tool for designing robots and machines ",
+    "description": "Hardware foundation models to invent new mechanical products",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b6d184a7985bf94fb06fe3645712c7af87070512.png",
     "website": "https://morpho.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/morphoai",
@@ -5302,7 +5303,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "DART",
@@ -8860,6 +8861,64 @@
     "alsoIn": []
   },
   {
+    "id": "yc-bayworks",
+    "source": "yc",
+    "name": "Bayworks",
+    "description": "Intelligence that keeps America’s vehicles running",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/55429f385c4236607558b3361f53a3e2676a6d8b.png",
+    "website": "https://bayworks.app",
+    "sourceUrl": "https://www.ycombinator.com/companies/bayworks",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Industrials",
+      "Automotive",
+      "Robotics",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": true,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Kaustubh Bansal",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/kaustubh-bansal/",
+        "twitter": "https://x.com/bansal_kaustubh",
+        "bio": "Co-founder of Bayworks. Built SOTA voice AI at Sarvam- India’s frontier AI lab (backed by Khosla) and deployed it across the Indian government and public enterprises and previously worked in automotive retail lending. Studied engineering at BITS Pilani.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8c7c9cd1b27475b1241965339b0e45f7035d6d33.jpg"
+      },
+      {
+        "name": "Shubham Goyal",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/shubham-goyal-633201211/",
+        "twitter": "https://x.com/shubhamgl2003",
+        "bio": "Co-founder of Bayworks. Built the credit underwriting engine at Navi, a $2B fintech, powering $10M+ in daily disbursals and the first version of the mobile app at Scapia ($500M fintech), now used by millions. Studied CS at BITS Pilani.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cf18143fe77265bb957169f896cf8c8a123aa923.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-chempilot-ai",
     "source": "yc",
     "name": "ChemPilot.ai",
@@ -9006,7 +9065,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 5,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -9851,7 +9910,7 @@
     "id": "yc-axonnic",
     "source": "yc",
     "name": "Axonnic",
-    "description": "Human-AI symbiosis ",
+    "description": "Capturing Human Skill",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f269fdfc703083f216ecc708a1d72e1eec821657.png",
     "website": "https://www.axonnic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/axonnic",

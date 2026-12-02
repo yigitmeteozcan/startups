@@ -48392,11 +48392,11 @@
     "programSlugs": [
       "yc-summer-2015"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 65,
     "isHiring": false,
     "stage": "Growth",
@@ -101490,7 +101490,8 @@
       "Automotive",
       "Autonomous Trucking",
       "Robotics",
-      "AI"
+      "AI",
+      "Self-Driving Vehicles"
     ],
     "year": 2019,
     "program": "YC Winter 2019",
@@ -101502,7 +101503,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
+    "teamSize": 20,
     "isHiring": false,
     "stage": "Growth",
     "founders": [
@@ -146685,18 +146686,21 @@
     "id": "yc-greywing",
     "source": "yc",
     "name": "Greywing",
-    "description": "The Operating System for Maritime",
+    "description": "AI for maritime crew change, airfare tracking, and port intelligence",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c83d7cd944c66a4565ddeaebe43111f7196d0a98.png",
-    "website": "https://grey-wing.com/",
+    "website": "https://www.grey-wing.com",
     "sourceUrl": "https://www.ycombinator.com/companies/greywing",
     "location": "Singapore, Singapore; Remote",
     "region": "Singapore",
     "subregion": "",
     "tags": [
       "Supply Chain and Logistics",
-      "Hard Tech",
       "SaaS",
-      "Maritime"
+      "Travel",
+      "Logistics",
+      "Maritime",
+      "AI",
+      "Hard Tech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -149788,7 +149792,7 @@
     "name": "Launcher Labs",
     "description": "Maker of consumer crypto apps: Launchcaster, Frameboard, Maindrop",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e56a52d50196a3fadf19519ee785a84f12b589b3.png",
-    "website": "",
+    "website": "https://newsletter.jaymehoffman.com/four-years-of-pivots",
     "sourceUrl": "https://www.ycombinator.com/companies/launcher-labs",
     "location": "Austin, TX, USA; Remote",
     "region": "United States of America",
@@ -149966,7 +149970,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/aa92dfb25b5a61583fdba17aadbf892376cab5ff.png",
     "website": "https://www.slash.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/slash",
-    "location": "Minneapolis, MN, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -155278,11 +155282,11 @@
     "programSlugs": [
       "yc-winter-2021"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 11,
     "isHiring": false,
     "stage": "Early",
@@ -165511,8 +165515,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/49d23ad85cfad5340e0dde3d661cd1903f74ac16.png",
     "website": "https://www.usekaya.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/kaya",
-    "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Remote",
-    "region": "Malaysia",
+    "location": "London, England, United Kingdom; Remote",
+    "region": "United Kingdom",
     "subregion": "",
     "tags": [
       "Marketing",
@@ -165552,7 +165556,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "Malaysia",
+    "country": "United Kingdom",
     "alsoIn": []
   },
   {
@@ -205912,7 +205916,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 13,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -226908,7 +226912,7 @@
     "id": "yc-alaan",
     "source": "yc",
     "name": "Alaan",
-    "description": "Ai-native finance platform for the Middle East",
+    "description": "AI-native finance platform for the Middle East",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fc9ff5bdd231134886435b1360a606fccec68c2c.png",
     "website": "https://www.alaan.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/alaan",
@@ -236241,7 +236245,7 @@
     "id": "yc-subsets",
     "source": "yc",
     "name": "Subsets",
-    "description": "AI-driven Retention Automation for subscription media businesses.",
+    "description": "The intelligence layer built for subscription businesses.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ef940e88fb60e59b177570256531952d8e4b1322.png",
     "website": "https://www.subsets.com",
     "sourceUrl": "https://www.ycombinator.com/companies/subsets",
@@ -236263,7 +236267,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 7,
+    "teamSize": 18,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -245477,7 +245481,7 @@
     "id": "yc-tempo-tempo-new",
     "source": "yc",
     "name": "Tempo",
-    "description": "Visual Editor for React, powered by AI",
+    "description": "The only canvas that works directly with production code",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/860f478b7cd2ea33eefb86e90c9c693abef2997f.png",
     "website": "https://www.tempo.new",
     "sourceUrl": "https://www.ycombinator.com/companies/tempo-2",
@@ -245500,7 +245504,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -262091,7 +262095,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 10,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Growth",
     "formerNames": [
       "Embedchain Inc",
@@ -266652,7 +266656,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -281365,7 +281369,7 @@
     "id": "yc-aviro",
     "source": "yc",
     "name": "Aviro",
-    "description": "RL Environments for Long Horizon Work",
+    "description": "Environments for Long Horizon Work",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3625aa6dc8b9ca3fedb43ca1043c7246c8185306.png",
     "website": "https://www.aviro.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/aviro",
@@ -289418,7 +289422,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Platter",
@@ -290916,8 +290920,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1e885d9503dffbb01e24f5bd3a78965979764099.png",
     "website": "https://www.frekil.com",
     "sourceUrl": "https://www.ycombinator.com/companies/frekil",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
+    "location": "Bengaluru, KA, India",
+    "region": "India",
     "subregion": "",
     "tags": [
       "Healthcare",
@@ -290964,7 +290968,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "United States",
+    "country": "India",
     "alsoIn": []
   },
   {
@@ -291433,13 +291437,13 @@
     "programSlugs": [
       "yc-spring-2025"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 6,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "mrge"
@@ -293718,7 +293722,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -296179,7 +296183,7 @@
     "id": "yc-morphoai",
     "source": "yc",
     "name": "MorphoAI",
-    "description": "Software tool for designing robots and machines ",
+    "description": "Hardware foundation models to invent new mechanical products",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b6d184a7985bf94fb06fe3645712c7af87070512.png",
     "website": "https://morpho.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/morphoai",
@@ -296239,15 +296243,19 @@
     "id": "yc-eloquent-ai",
     "source": "yc",
     "name": "Eloquent AI",
-    "description": "The AI Operator for Financial Services",
+    "description": "AI Operators for financial services, from the front office to the…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/af87e3855cde7932b789b7149e717ec9f587f704.png",
-    "website": "https://www.eloquentai.co/",
+    "website": "https://eloquentai.co",
     "sourceUrl": "https://www.ycombinator.com/companies/eloquent-ai",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Fintech",
+      "Compliance",
+      "Customer Support",
+      "Automation",
+      "AI Assistant",
       "Enterprise",
       "AI"
     ],
@@ -296261,7 +296269,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 12,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -296996,7 +297004,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/67f8fa73a583138ab0060e99d6a10e8341a0d040.png",
     "website": "https://mindfort.ai/?utm_source=ycombinator&utm_medium=referral&utm_campaign=yc",
     "sourceUrl": "https://www.ycombinator.com/companies/mindfort",
-    "location": "Los Angeles, CA, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -297846,7 +297854,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 10,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Cravd",
@@ -299055,7 +299063,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "DART",
@@ -300089,7 +300097,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/918421e6cceeb8c0fe7223230f5345ddad2d5145.png",
     "website": "https://video.golpoai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/golpo",
-    "location": "Stockton, CA, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -300205,7 +300213,7 @@
     "id": "yc-bidflow",
     "source": "yc",
     "name": "Bidflow",
-    "description": "Revolutionizing the Construction Industry",
+    "description": "Revolutionizing the Electrification Buildout",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb5bdff2af780675e7950b4a0fb5dcad2dfdc802.png",
     "website": "https://usebidflow.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bidflow",
@@ -300218,17 +300226,17 @@
       "Supply Chain",
       "Infrastructure"
     ],
-    "year": 2026,
-    "program": "YC Winter 2026",
+    "year": 2025,
+    "program": "YC Summer 2025",
     "programSlugs": [
-      "yc-winter-2026"
+      "yc-summer-2025"
     ],
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 1,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -307804,8 +307812,8 @@
     "id": "yc-duranium",
     "source": "yc",
     "name": "Duranium",
-    "description": "Reshoring critical metal production",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2a84608596d6e85a1a64227a175491ef9496eb22.png",
+    "description": "Building the next great American light-metals company (Mg + Al)",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/99fff96a7fb66bcc337e5595bee8c8f3cc5459d3.png",
     "website": "https://www.duranium.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/duranium",
     "location": "San Francisco, CA, USA",
@@ -307814,8 +307822,11 @@
     "tags": [
       "Industrials",
       "Manufacturing and Robotics",
+      "Hard Tech",
       "Manufacturing",
+      "Climate",
       "Advanced Materials",
+      "Defense",
       "ClimateTech"
     ],
     "year": 2025,
@@ -307828,7 +307839,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 12,
+    "teamSize": 14,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -313563,7 +313574,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -328331,19 +328342,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-veriad",
+    "id": "yc-agentmart",
     "source": "yc",
-    "name": "Veriad",
-    "description": "AI operating system for advertising",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eaa1f350e1d2268092bb11e534ea52120e4c5b0f.png",
-    "website": "https://veriad.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
+    "name": "Agentmart",
+    "description": "AI agent marketplace",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
+    "website": "https://agentmart.to",
+    "sourceUrl": "https://www.ycombinator.com/companies/agentmart",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Marketing",
-      "Advertising",
+      "Consumer",
+      "Marketplace",
       "AI"
     ],
     "year": 2026,
@@ -328360,6 +328371,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "Veriad",
       "Supafax"
     ],
     "founders": [
@@ -328386,6 +328398,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-02",
     "country": "United Kingdom",
     "alsoIn": []
   },
@@ -335709,7 +335722,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -336121,7 +336134,7 @@
     "source": "yc",
     "name": "tday.com",
     "description": "AI-recorded Screen Studio style editable demos",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/735cfe5f722d1d60f5e7b418440e30eae3a15f2b.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png",
     "website": "https://tday.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tdaycom",
     "location": "San Francisco, CA, USA",
@@ -337024,7 +337037,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 13,
+    "teamSize": 14,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -339065,57 +339078,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-uno-wallet",
-    "source": "yc",
-    "name": "Uno Wallet",
-    "description": "The AI mobile wallet that replaces Apple Pay",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
-    "website": "https://myunowallet.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Fintech",
-      "Payments",
-      "Consumer",
-      "Infrastructure",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Mordi Shadpour",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
-        "twitter": "https://x.com/MordiShadpour",
-        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "yc-revnu",
     "source": "yc",
     "name": "Revnu",
@@ -340065,7 +340027,7 @@
     "id": "yc-reasonblocks",
     "source": "yc",
     "name": "ReasonBlocks",
-    "description": "Specialized models that make your AI agents cheaper and more reliable.",
+    "description": "Jet: a fast AI assistant that uses your Mac.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d73e9cbe0885e3d783faf674783100f13336068b.png",
     "website": "https://reasonblocks.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/reasonblocks",
@@ -341051,7 +341013,7 @@
     "id": "yc-fire-wallet",
     "source": "yc",
     "name": "Fire Wallet",
-    "description": "Fire Wallet is a privacy-first crypto wallet designed to just work,…",
+    "description": "Fire Wallet is an end-to-end encrypted payments platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b24edcd9c30661e9d4cf818ec14536902f2b2c41.png",
     "website": "https://fire.co",
     "sourceUrl": "https://www.ycombinator.com/companies/fire-wallet",
@@ -346269,7 +346231,7 @@
     "id": "yc-peer",
     "source": "yc",
     "name": "Peer",
-    "description": "AI-native freight brokerage",
+    "description": "Your AI-native freight partner",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0047fd6626342e5850c5136fd718899a2c8c81cb.png",
     "website": "https://peer-freight.com",
     "sourceUrl": "https://www.ycombinator.com/companies/peer",
@@ -346563,7 +346525,7 @@
     "id": "yc-audora",
     "source": "yc",
     "name": "Audora",
-    "description": "Audora is Audible 2.0, where stories are immersive & fun to listen to",
+    "description": "Audora makes phenomenal audio(books)",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a6302716929368f039c6e25d73d9f3913bfb0475.png",
     "website": "https://audora.art",
     "sourceUrl": "https://www.ycombinator.com/companies/audora",
@@ -347227,7 +347189,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -351124,7 +351086,7 @@
     "id": "yc-isoquant",
     "source": "yc",
     "name": "isoquant",
-    "description": "Recursive self-improvement for 1000x more efficient AI",
+    "description": "Neolab building self-improving infra for faster and data-efficient AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2393ff6f2bb8fa724b4d08301f7b560ba116be78.png",
     "website": "https://isoquant.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/isoquant",
@@ -353217,7 +353179,7 @@
     "id": "yc-neomatter",
     "source": "yc",
     "name": "Neomatter",
-    "description": "Operating system that completes all of a company's legal work",
+    "description": "An AI legal department for every company",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a30dd6a7d86e342da32a42b330195358721c4571.png",
     "website": "https://neomatter.com",
     "sourceUrl": "https://www.ycombinator.com/companies/neomatter",
@@ -353942,6 +353904,7 @@
     "tags": [
       "Industrials",
       "Automotive",
+      "Robotics",
       "AI"
     ],
     "year": 2026,
@@ -354394,7 +354357,7 @@
     "name": "Reific",
     "description": "RL environments for superhuman reasoning over time",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/15150d0dab29e0b9d4c44b12fc87e17632fb4819.png",
-    "website": "https://www.reific.co/",
+    "website": "https://www.reific.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/reific",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -354799,7 +354762,7 @@
     "status": "active",
     "teamSize": 3,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [],
     "social": {
       "linkedin": "",
@@ -355326,7 +355289,7 @@
     "id": "yc-ample-computer",
     "source": "yc",
     "name": "Ample Computer",
-    "description": "The one-shot cloud with everything a web app needs",
+    "description": "The one-shot cloud built for agents to deploy complex web apps",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20a58a6cb709fda329d24b263a54b787cd53d4bc.png",
     "website": "https://ample.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/ample-computer",
@@ -355737,10 +355700,12 @@
     "subregion": "",
     "tags": [
       "Security",
-      "Developer Tools",
       "DevSecOps",
       "Cybersecurity",
-      "AI"
+      "Enterprise",
+      "Defense",
+      "AI",
+      "Developer Tools"
     ],
     "year": 2026,
     "program": "YC Fall 2026",
@@ -355814,7 +355779,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 5,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -356435,7 +356400,7 @@
     "source": "yc",
     "name": "Asakana",
     "description": "Back-office automation for food distributors, no behavior change",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b17bfb784fbfd8ce18bf9fc551a8a6c2a2c68f02.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eb3360232518f9f10f99304c3165d5fec5b2b437.png",
     "website": "https://www.asakana.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/asakana",
     "location": "San Francisco, CA, USA",
@@ -356705,7 +356670,7 @@
     "id": "yc-byteask",
     "source": "yc",
     "name": "ByteAsk",
-    "description": "Software factory for C, C++ and CUDA",
+    "description": "Software factory for high-performance C, C++ and CUDA",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6bcbfe2855ffcd587858880c19e9ea0940b81943.png",
     "website": "https://byteask.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/byteask",
@@ -357069,12 +357034,13 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/754de4c0d947ee0ffec143a04381c7d7cdcc0667.png",
     "website": "https://ravenphone.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ravenphone",
-    "location": "BY, Germany",
-    "region": "Germany",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
     "subregion": "",
     "tags": [
       "Consumer",
       "Consumer Electronics",
+      "Hardware",
       "Telecommunications",
       "AI"
     ],
@@ -357113,7 +357079,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "Germany",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -357175,7 +357141,7 @@
     "id": "yc-dydema",
     "source": "yc",
     "name": "Dydema",
-    "description": "A consumer brain-computer interface you can map to anything.",
+    "description": "Control your computer with your thoughts- no surgery needed.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/85eacc9eef1101a2060cf6b9873797fd43445325.png",
     "website": "https://dydema.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dydema",
@@ -357923,8 +357889,8 @@
     "id": "yc-streamline-systems",
     "source": "yc",
     "name": "Streamline Systems",
-    "description": "Precision navigation for UAVs operating without GPS. ",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/989b85da2420d6592fdbd561cfe2e0802ebf6933.png",
+    "description": "Building the replacement for GPS",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/82130bd236ba22431127a195c03d764c0d0665f9.png",
     "website": "https://streamlinesystems.ltd/",
     "sourceUrl": "https://www.ycombinator.com/companies/streamline-systems",
     "location": "San Francisco, CA, USA",
@@ -358389,7 +358355,7 @@
     "id": "yc-0-security",
     "source": "yc",
     "name": "0.security",
-    "description": "Sovereign AI security agents for enterprise",
+    "description": "Open-source AI security agents for enterprise",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a4a356af2535effc85a23e22046de196453243ce.png",
     "website": "https://0.security",
     "sourceUrl": "https://www.ycombinator.com/companies/0security",
@@ -360068,7 +360034,7 @@
     "id": "yc-shire-intelligence",
     "source": "yc",
     "name": "Shire Intelligence",
-    "description": "Real-time restaurant intelligence",
+    "description": "We automate everything in restaurants except hospitality",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ddb902daa9bf41440f3e332ac02be9ee50de271c.png",
     "website": "https://shireintelligence.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/shire-intelligence",
@@ -360633,8 +360599,8 @@
     "id": "yc-graphide",
     "source": "yc",
     "name": "Graphide",
-    "description": "10× faster CI, kept fast by AI agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa56907d4410eb03b1ada57439dd9c91fc7894bd.png",
+    "description": "Test runners 10x faster than GitHub, built for agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2fd6bbfbf61a8a5516c053fc7c21fbacc61c0337.png",
     "website": "https://graphide.com",
     "sourceUrl": "https://www.ycombinator.com/companies/graphide",
     "location": "San Francisco, CA, USA",
@@ -361451,7 +361417,7 @@
     "id": "yc-axonnic",
     "source": "yc",
     "name": "Axonnic",
-    "description": "Human-AI symbiosis ",
+    "description": "Capturing Human Skill",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f269fdfc703083f216ecc708a1d72e1eec821657.png",
     "website": "https://www.axonnic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/axonnic",
@@ -361802,7 +361768,7 @@
     "source": "yc",
     "name": "Composal",
     "description": "Always-on agents that don't wait to be prompted",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5e1f6f0a97f11c72c78bdc6875df0e065a154770.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ac2d4a8d4cb660315033b9a7fc5173c87146751.png",
     "website": "https://composal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/composal",
     "location": "San Francisco, CA, USA",
@@ -362421,9 +362387,9 @@
     "id": "yc-volaren",
     "source": "yc",
     "name": "Volaren",
-    "description": "AI investment advisor with no minimums",
+    "description": "Your personal AI portfolio manager",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c26b23f13ac476851e47d174fee73ffad833321.png",
-    "website": "https://www.volaren.ai",
+    "website": "https://www.volaren.com",
     "sourceUrl": "https://www.ycombinator.com/companies/volaren",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -362445,7 +362411,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 3,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -363071,7 +363037,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/83235957278f55744117e59eee39de71b5266a09.png",
     "website": "https://ageospatial.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ageospatial",
-    "location": "San Francisco, CA, USA; Remote",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -363122,7 +363088,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/afbe75a6c02bccd51c23fca509a7ba3de70f6920.png",
     "website": "https://buildhabu.com",
     "sourceUrl": "https://www.ycombinator.com/companies/habu",
-    "location": "Phoenix, AZ, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -363678,7 +363644,7 @@
     "id": "yc-hundred",
     "source": "yc",
     "name": "Hundred",
-    "description": "Ending manual inspection for parts in phones, med devices, drones",
+    "description": "Replacing human visual inspection for precision hardware parts",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb93bf36f8b635434211fe78f5b4192e14187067.png",
     "website": "http://hundred.systems/",
     "sourceUrl": "https://www.ycombinator.com/companies/hundred",
@@ -363802,15 +363768,21 @@
     "id": "yc-stasis",
     "source": "yc",
     "name": "STASIS",
-    "description": "The WHOOP for 16 billion eyes",
+    "description": "Smart glasses reading the brain via eye movements",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/670dd0e2fb9cb21d4541907259f19468dcbf4a1f.png",
-    "website": "https://www.get-stasis.com/",
+    "website": "https://www.wearstasis.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/stasis",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Consumer",
+      "Consumer Electronics",
+      "Hard Tech",
+      "Neurotechnology",
+      "Digital health",
+      "Defense",
+      "AI",
       "Hardware",
       "Sports Tech",
       "Consumer Health Services",
@@ -364324,7 +364296,7 @@
     "id": "yc-adside-ai",
     "source": "yc",
     "name": "Adside.ai",
-    "description": "AI agency that manages paid ads on Meta, Google, LinkedIn, etc. ",
+    "description": "Ads agency on Meta, Google, LinkedIn, etc. ran by a swarm of agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4e762367db2ece01156d1933d40f463f680d2397.png",
     "website": "https://adside.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/adsideai",
@@ -364666,7 +364638,7 @@
     "name": "FlashDrive",
     "description": "One shared drive for your team and all your AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e4b1526f0ce9816796dbacd939133d13844d1067.png",
-    "website": "https://flashdrive.ai",
+    "website": "https://flashdrive.com",
     "sourceUrl": "https://www.ycombinator.com/companies/flashdrive",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -365456,6 +365428,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
+    "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -365781,7 +365754,7 @@
     "name": "Clusy Inc.",
     "description": "Portable, stateful compute for AI training",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
-    "website": "https://www.clusy.io/",
+    "website": "https://fluid.sh/",
     "sourceUrl": "https://www.ycombinator.com/companies/clusy-inc",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -366171,6 +366144,120 @@
     "firstSeen": "2026-11-19",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-veriad",
+    "source": "yc",
+    "name": "Veriad",
+    "description": "AI operating system for advertising",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eaa1f350e1d2268092bb11e534ea52120e4c5b0f.png",
+    "website": "https://veriad.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
+    "location": "London, England, United Kingdom",
+    "region": "United Kingdom",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Advertising",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Supafax"
+    ],
+    "founders": [
+      {
+        "name": "Rohan Mahendraker",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rohanmahen/",
+        "twitter": "https://x.com/mahendrakerr",
+        "bio": "Rohan is the co-founder and CEO of Veriad. He is a self-taught software engineer and has built and sold compliance software to Fortune 500s. Before Veriad, Rohan was a founding engineer at CoLoop (YC S21), where he built their eval suite and AI agent.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a689f842d39bea432b3837aaa818059e77b62ee8.jpg"
+      },
+      {
+        "name": "Anton Muratov",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antonmuratov/",
+        "bio": "Anton is the co-founder and Chief Commercial Officer of Veriad. He previously closed 7-figure deals with the largest bank in the US, the largest fashion group in the world, and advised Fortune 500s on regulatory policy. Before Veriad he advised YC startups and 9-figure scale-ups on GTM. In a previous life he was a competitive long-distance runner.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0513900b0effe38e04606f4b39789d6f4a06c8c0.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-02"
+  },
+  {
+    "id": "yc-uno-wallet",
+    "source": "yc",
+    "name": "Uno Wallet",
+    "description": "The AI mobile wallet that replaces Apple Pay",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
+    "website": "https://myunowallet.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payments",
+      "Consumer",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Mordi Shadpour",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
+        "twitter": "https://x.com/MordiShadpour",
+        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-02"
   },
   {
     "id": "yc-incandor",
