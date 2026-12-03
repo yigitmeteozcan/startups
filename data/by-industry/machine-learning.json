@@ -10002,7 +10002,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 7,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -12117,7 +12117,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3b44f7b050ecc3ee1451baeb4e0a733b19937955.png",
     "website": "https://www.withkairos.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/kairos",
-    "location": "San Francisco, CA, USA",
+    "location": "Clarksville, MD, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -12588,7 +12588,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 25,
+    "teamSize": 20,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -13954,10 +13954,10 @@
       "Machine Learning",
       "AI"
     ],
-    "year": 2026,
-    "program": "YC Fall 2026",
+    "year": 2027,
+    "program": "YC Winter 2027",
     "programSlugs": [
-      "yc-fall-2026"
+      "yc-winter-2027"
     ],
     "isExit": false,
     "isUnicorn": false,
@@ -14413,7 +14413,7 @@
     "id": "yc-saccade",
     "source": "yc",
     "name": "Saccade",
-    "description": "World's Earliest Test for Alzheimer's Biomarkers",
+    "description": "Building the Earliest Test for Alzheimer's Biomarkers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e30db37d0cbb762632d614afb3918a8e0b4131cb.png",
     "website": "https://saccade.health",
     "sourceUrl": "https://www.ycombinator.com/companies/saccade",
@@ -14464,7 +14464,7 @@
     "id": "yc-truemile",
     "source": "yc",
     "name": "TrueMile",
-    "description": "AI-native trucking company",
+    "description": "AI agents for small trucking companies and independent truckers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94408cc02a79b94fd281d47aabc0056465683df6.png",
     "website": "https://TrueMile.AI/",
     "sourceUrl": "https://www.ycombinator.com/companies/truemile",
@@ -14580,7 +14580,7 @@
     "id": "yc-dualizer",
     "source": "yc",
     "name": "Dualizer",
-    "description": "Agentic physics simulation that debottleneck manufacturing",
+    "description": "Agentic physics simulation that debottlenecks manufacturing",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5dfc06f5151a1bc751d8af0c4298d0e845be5e5d.png",
     "website": "https://dualizer.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dualizer",
@@ -14837,6 +14837,59 @@
       "crunchbase": ""
     },
     "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-nutation-research",
+    "source": "yc",
+    "name": "Nutation Research",
+    "description": "Embodied super-intelligence that learns and behaves like humans",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d694ccd888effd63235cc367d907ba4af470439f.png",
+    "website": "https://www.nutationresearch.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/nutation-research",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Deep Learning",
+      "Machine Learning",
+      "Robotics",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Shiva Mudide",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shiva-mudide-08b22b199/",
+        "twitter": "https://x.com/MudideShiva",
+        "bio": "Caltech Physics '21. MIT PhD (incomplete) '25. Background in generative methods, physics-informed world models, materials discovery, theoretical mechanics of semiconductors, and GPU interconnects. Obsessed with discovery since day 1 (Siemens Finalist: en.wikipedia.org/wiki/Siemens_Competition)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbf96eead587c4519bb7bbd69bc9329acf3b370f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-03",
     "country": "United States",
     "alsoIn": []
   },

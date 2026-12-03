@@ -121,7 +121,7 @@
     "id": "yc-libra-robotics",
     "source": "yc",
     "name": "Libra Robotics",
-    "description": "The robot workforce for infrastructure of the AI era",
+    "description": "Robot Deployment OS",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e588f98ac537da3d55ea3c2b43b0bd505524c7f8.png",
     "website": "https://www.librabots.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/libra-robotics",
@@ -599,13 +599,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-reason-machines",
+    "id": "yc-folsom-ai",
     "source": "yc",
-    "name": "Reason Machines",
-    "description": "Reason is world's most effective agent on cost per task",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ac8d1fbd9622030ddfab1cc9a6fac1907350004f.png",
-    "website": "https://reasonmachines.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/reason-machines",
+    "name": "Folsom AI",
+    "description": "Folsom is world's most effective agent on cost per task",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4c35f227e90639fab12e75d9c7fc67a215c3fd64.png",
+    "website": "https://folsom.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/folsom-ai",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -630,7 +630,8 @@
     "stage": "Early",
     "formerNames": [
       "EasyClaw",
-      "Ara"
+      "Ara",
+      "Reason Machines"
     ],
     "founders": [
       {
@@ -638,7 +639,7 @@
         "role": "Cofounder",
         "linkedin": "https://www.linkedin.com/in/adisinghlink",
         "twitter": "https://x.com/xadisingh",
-        "bio": "co-founder @ Reason Machines EECS @ UC Berkeley, Cybernetics NTNU Prev built a rust based IDE from scratch 21",
+        "bio": "co-founder @ Reason Machines NLP @ UC Berkeley, Prev built a rust based IDE from scratch",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a75d76c8b2550f3b0059c4f6cb04b2eb48e82aa5.jpg"
       },
       {
@@ -657,6 +658,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-03",
     "country": "United States",
     "alsoIn": []
   },
@@ -1336,7 +1338,7 @@
     "source": "yc",
     "name": "Alkera AI",
     "description": "AI platform for enterprise data teams",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eecc1a49c35b3a26973c35ce53d1c3f862a058cb.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/47d99a7eaf882a3aa0e5f1af637e8516a862e100.png",
     "website": "https://alkera.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/alkera-ai",
     "location": "San Francisco, CA, USA",
@@ -1403,7 +1405,7 @@
     "id": "yc-audora",
     "source": "yc",
     "name": "Audora",
-    "description": "Audora makes phenomenal audio(books)",
+    "description": "eBooks with AI for anime & fanfic",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a6302716929368f039c6e25d73d9f3913bfb0475.png",
     "website": "https://audora.art",
     "sourceUrl": "https://www.ycombinator.com/companies/audora",
@@ -1496,65 +1498,6 @@
         "twitter": "https://x.com/yousefhll",
         "bio": "Co-Founder at Gradon (YC F26). I graduated top of my class from UC Berkeley at 19, and then went and got an MS from Stanford. I previously designed software and hardware at Apple (FPGA infrastructure) and AMD (Microblaze V), and then founded a startup building in-store AI shopping assistants for retailers. Before that, my teachings methods as a TA at Berkeley won awards and got published in a paper.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/18f62c8cc62917996227855f8991296782ecadab.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-risklytics",
-    "source": "yc",
-    "name": "Risklytics",
-    "description": "Insurance for Frontier Tech",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/879622d4fa103941586542ac659eaf9b60d897f0.png",
-    "website": "https://www.risklytics.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/risklytics",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Fintech",
-      "Insurance",
-      "Hardware",
-      "Machine Learning",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Fall 2026",
-    "programSlugs": [
-      "yc-fall-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Samuel Gold",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/samuelggold",
-        "twitter": "https://x.com/SamGGld",
-        "bio": "Founder at Risklytics (YC S26). Building a brokerage for frontier tech. On leave from Harvard.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b99591b78044a8c663b7b4eb65a1fe000a6bb179.jpg"
-      },
-      {
-        "name": "Alexander Risio",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/alexanderrisio/",
-        "twitter": "https://x.com/alexrisio",
-        "bio": "Founder at Risklytics (YC S26). Building a new type of insurance brokerage.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dc585a4120c666a66e51d372101b7f5ed304f437.jpg"
       }
     ],
     "social": {
@@ -1730,7 +1673,7 @@
     "id": "yc-isoquant",
     "source": "yc",
     "name": "isoquant",
-    "description": "Neolab building self-improving infra for faster and data-efficient AI",
+    "description": "Neolab serving the fastest inference for consumer AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2393ff6f2bb8fa724b4d08301f7b560ba116be78.png",
     "website": "https://isoquant.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/isoquant",
@@ -2018,7 +1961,7 @@
     "id": "yc-ernd",
     "source": "yc",
     "name": "ernd",
-    "description": "The Credit Card for the AI stack ",
+    "description": "The Credit Card for AI Companies",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0abccc9bf2a6589b531983e558b31a32246f63fb.png",
     "website": "https://ernd.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/ernd",
@@ -2273,7 +2216,7 @@
     "id": "yc-runtime-runtime-si",
     "source": "yc",
     "name": "Runtime",
-    "description": "Fast, Reliable Agentic Robotics",
+    "description": "Agentic Robotics",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/461a9d05728add7a3449b82167ac418e94d301eb.png",
     "website": "https://runtime.si/",
     "sourceUrl": "https://www.ycombinator.com/companies/runtime-si",
@@ -2670,7 +2613,7 @@
     "id": "yc-simulithic",
     "source": "yc",
     "name": "Simulithic",
-    "description": "AI users that test your app on every device and browser",
+    "description": "Simulated users that test every code change on every platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/58a972cb3cb171dd4300267d241cc6705539f906.png",
     "website": "https://simulithic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/simulithic",
@@ -2903,7 +2846,7 @@
     "id": "yc-petrichor",
     "source": "yc",
     "name": "Petrichor",
-    "description": "Wet lab infrastructure that turns AI experiments into training data.",
+    "description": "Data to make models better scientists.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fdb7aea2b5558307f53190af023d8e6a2c7ac3be.png",
     "website": "https://petrichorbio.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/petrichor",
@@ -3125,7 +3068,7 @@
     "id": "yc-saccade",
     "source": "yc",
     "name": "Saccade",
-    "description": "World's Earliest Test for Alzheimer's Biomarkers",
+    "description": "Building the Earliest Test for Alzheimer's Biomarkers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e30db37d0cbb762632d614afb3918a8e0b4131cb.png",
     "website": "https://saccade.health",
     "sourceUrl": "https://www.ycombinator.com/companies/saccade",
@@ -3225,7 +3168,7 @@
     "id": "yc-openscaffold",
     "source": "yc",
     "name": "OpenScaffold",
-    "description": "AI Forward-Deployed Engineer",
+    "description": "AI Engineer for Enterprises",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f7d38b3eee0095a6968f8c9f98029c1e58d352d1.png",
     "website": "https://openscaffold.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/openscaffold",
@@ -3661,7 +3604,7 @@
     "id": "yc-boat",
     "source": "yc",
     "name": "Boat",
-    "description": "Clusters of high-performance cloud computers for agents",
+    "description": "high-performance clusters of cloud computers for agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dd00ca6a15fbe23bc8d3447bda9de39006326892.png",
     "website": "https://boat.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/boat",
@@ -3722,7 +3665,7 @@
     "id": "yc-applied-kinetics",
     "source": "yc",
     "name": "Applied Kinetics",
-    "description": "AI-native manufacturing for data center and energy projects",
+    "description": "AI-native manufacturing for data centers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f64a699ef7ce7501af64a3b0efc5dfecb5d71fd5.png",
     "website": "https://appliedkinetics.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/applied-kinetics",
@@ -3952,7 +3895,7 @@
     "id": "yc-ample-computer",
     "source": "yc",
     "name": "Ample Computer",
-    "description": "The one-shot cloud built for agents to deploy complex web apps",
+    "description": "The one-stop cloud built for agents to deploy ambitious web apps",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20a58a6cb709fda329d24b263a54b787cd53d4bc.png",
     "website": "https://ample.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/ample-computer",
@@ -5282,7 +5225,7 @@
     "id": "yc-truemile",
     "source": "yc",
     "name": "TrueMile",
-    "description": "AI-native trucking company",
+    "description": "AI agents for small trucking companies and independent truckers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94408cc02a79b94fd281d47aabc0056465683df6.png",
     "website": "https://TrueMile.AI/",
     "sourceUrl": "https://www.ycombinator.com/companies/truemile",
@@ -5526,6 +5469,7 @@
       "Developer Tools",
       "Swarm AI",
       "Open Source",
+      "Infrastructure",
       "AI"
     ],
     "year": 2026,
@@ -6721,7 +6665,7 @@
     "id": "yc-twentyfour26",
     "source": "yc",
     "name": "twentyfour26",
-    "description": "Autonomous factories in America making machined parts in 24 hours.",
+    "description": "Autonomous factories in America making machined parts under 24 hours.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ceb91f5325b460f109e85bc25abd1618a24863cb.png",
     "website": "https://twentyfour26.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/twentyfour26",
@@ -7830,7 +7774,7 @@
     "id": "yc-pomerado",
     "source": "yc",
     "name": "Pomerado",
-    "description": "Turn any website into an MCP for your agents, in minutes",
+    "description": "Turn any website into a deterministic API for your agents, in minutes",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d4ea3739a0bbffad42b3f827b3d69b5ad605a8f.png",
     "website": "https://www.pomerado.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/pomerado",
@@ -8851,7 +8795,7 @@
     "id": "yc-synara",
     "source": "yc",
     "name": "Synara",
-    "description": "AI agents that watch every security camera and respond, 24/7",
+    "description": "AI agents for physical security and incident response.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dd7f562c2b84a1527d622d32cb773ab28925d85e.png",
     "website": "https://synaraops.com",
     "sourceUrl": "https://www.ycombinator.com/companies/synara",
@@ -8874,7 +8818,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 21,
     "isHiring": false,
     "stage": "Early",
     "founders": [],
@@ -9305,7 +9249,7 @@
     "id": "yc-dualizer",
     "source": "yc",
     "name": "Dualizer",
-    "description": "Agentic physics simulation that debottleneck manufacturing",
+    "description": "Agentic physics simulation that debottlenecks manufacturing",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5dfc06f5151a1bc751d8af0c4298d0e845be5e5d.png",
     "website": "https://dualizer.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dualizer",
@@ -10937,7 +10881,7 @@
     "id": "yc-volaren",
     "source": "yc",
     "name": "Volaren",
-    "description": "Your personal AI portfolio manager",
+    "description": "Personal agent for retail investors",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c26b23f13ac476851e47d174fee73ffad833321.png",
     "website": "https://www.volaren.com",
     "sourceUrl": "https://www.ycombinator.com/companies/volaren",
@@ -11053,7 +10997,7 @@
     "id": "yc-elithia",
     "source": "yc",
     "name": "Elithia",
-    "description": "AI-native agency for the best expert witness reports",
+    "description": "AI-native expert witness reports",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20436ab063ed4eb9cfc3c31dc2982dbc3d245463.png",
     "website": "https://elithia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/elithia",
@@ -12315,6 +12259,59 @@
     "alsoIn": []
   },
   {
+    "id": "yc-nutation-research",
+    "source": "yc",
+    "name": "Nutation Research",
+    "description": "Embodied super-intelligence that learns and behaves like humans",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d694ccd888effd63235cc367d907ba4af470439f.png",
+    "website": "https://www.nutationresearch.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/nutation-research",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Deep Learning",
+      "Machine Learning",
+      "Robotics",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Shiva Mudide",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shiva-mudide-08b22b199/",
+        "twitter": "https://x.com/MudideShiva",
+        "bio": "Caltech Physics '21. MIT PhD (incomplete) '25. Background in generative methods, physics-informed world models, materials discovery, theoretical mechanics of semiconductors, and GPU interconnects. Obsessed with discovery since day 1 (Siemens Finalist: en.wikipedia.org/wiki/Siemens_Competition)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbf96eead587c4519bb7bbd69bc9329acf3b370f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-03",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-stasis",
     "source": "yc",
     "name": "STASIS",
@@ -12683,7 +12680,7 @@
     "id": "yc-mnemonic-labs",
     "source": "yc",
     "name": "Mnemonic Labs",
-    "description": "Anthropic x Medallion Fund",
+    "description": "Neolab building an AI-Native Jane Street",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e5f7a89d552157aad112afb87b14467de9e747dd.png",
     "website": "https://mnemoniclabs.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/mnemonic-labs",
@@ -13022,7 +13019,7 @@
     "id": "yc-maritime",
     "source": "yc",
     "name": "Maritime",
-    "description": "The managed cloud for AI agents.",
+    "description": "The managed cloud for AI agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d8ff801ef7e9094077a292c8bed3e86ce7e01f00.png",
     "website": "https://maritime.sh/",
     "sourceUrl": "https://www.ycombinator.com/companies/maritime",
@@ -13395,7 +13392,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Kyvore",
@@ -13432,7 +13429,7 @@
     "id": "yc-cesara",
     "source": "yc",
     "name": "Cesara",
-    "description": "The world’s first agentic revenue cycle firm for health systems.",
+    "description": "The world’s first agentic trust layer for health systems.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/180f52381396ddece16d163f3ca2e8585f872871.png",
     "website": "https://cesara.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cesara",
@@ -13763,6 +13760,70 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-reason-machines",
+    "source": "yc",
+    "name": "Reason Machines",
+    "description": "Reason is world's most effective agent on cost per task",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ac8d1fbd9622030ddfab1cc9a6fac1907350004f.png",
+    "website": "https://reasonmachines.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/reason-machines",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Productivity",
+      "Developer Tools",
+      "Enterprise Software",
+      "Cloud Computing"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "EasyClaw",
+      "Ara"
+    ],
+    "founders": [
+      {
+        "name": "Adi Singh",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/adisinghlink",
+        "twitter": "https://x.com/xadisingh",
+        "bio": "co-founder @ Reason Machines EECS @ UC Berkeley, Cybernetics NTNU Prev built a rust based IDE from scratch 21",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a75d76c8b2550f3b0059c4f6cb04b2eb48e82aa5.jpg"
+      },
+      {
+        "name": "Sven Myhre",
+        "role": "Co-founder",
+        "linkedin": "https://www.linkedin.com/in/svemyh",
+        "twitter": "https://x.com/svemyh",
+        "bio": "Co-founder of Reason Machines (YC F26) - Studied EECS at UC Berkeley as a NORAM Scholar and Cybernetics & Robotics at NTNU. Built AI models deployed to production at F100, and was president of Cogito, Norway’s largest learned society for AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3e1a100780f991674aa7c8a4ab6ee51d406bc22f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-03"
   },
   {
     "id": "yc-mantle",

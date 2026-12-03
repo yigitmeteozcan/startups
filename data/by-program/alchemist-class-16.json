@@ -415,47 +415,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-mycrophone",
-    "source": "alchemist",
-    "name": "Mycrophone",
-    "description": " ",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2017,
-    "program": "Alchemist Class 16",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Andrew Livingston",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-blitzz",
     "source": "alchemist",
     "name": "Blitzz",
@@ -485,6 +444,92 @@
       },
       {
         "name": "Keyur Patel",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-sparkflows-inc",
+    "source": "alchemist",
+    "name": "Sparkflows Inc.",
+    "description": "Self-Serve Agentic AI & Automations",
+    "logo": "",
+    "website": "",
+    "location": "Santa Clara, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "Alchemist Class 16",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "11-50",
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-tooso",
+    "source": "alchemist",
+    "name": "Tooso",
+    "description": "Tooso provides eCommerce websites with AI search technology that understands users’ intentions and learns from their behavior.\n\n",
+    "logo": "",
+    "website": "",
+    "location": "San Francisco, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "Alchemist Class 16",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Ciro Greco",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacopo Tagliabue",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mattia Pavoni",
         "role": "",
         "linkedin": ""
       }
@@ -548,64 +593,13 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-tooso",
+    "id": "alchemist-mycrophone",
     "source": "alchemist",
-    "name": "Tooso",
-    "description": "Tooso provides eCommerce websites with AI search technology that understands users’ intentions and learns from their behavior.\n\n",
+    "name": "Mycrophone",
+    "description": " ",
     "logo": "",
     "website": "",
-    "location": "San Francisco, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2017,
-    "program": "Alchemist Class 16",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Ciro Greco",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Jacopo Tagliabue",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Mattia Pavoni",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-sparkflows-inc",
-    "source": "alchemist",
-    "name": "Sparkflows Inc.",
-    "description": "Self-Serve Agentic AI & Automations",
-    "logo": "",
-    "website": "",
-    "location": "Santa Clara, CA, USA",
+    "location": "",
     "region": "",
     "subregion": "",
     "tags": [],
@@ -619,8 +613,14 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSizeRange": "11-50",
-    "founders": [],
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Andrew Livingston",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -628,9 +628,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "USA"
+      "country": ""
     },
-    "country": "United States",
+    "country": "",
     "alsoIn": []
   }
 ]

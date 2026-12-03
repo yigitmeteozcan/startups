@@ -4086,13 +4086,15 @@
     "source": "techstars",
     "name": "Cup Carrier Media",
     "description": "Cup Carrier Media provides handy advertising for better engagement. Providing 40x the engagement, Cup Carrier Media is changing sports sponsorships and out-of-home marketing with unique Portable Billboard(tm) drink carriers and a connected digital engagement",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_56359aecfc500f4bb8de06810.png",
+    "logo": "https://www.techstars.com/os/api/photo/profile-photos/company-logos/9c3bcdde-ca7f-40ae-9753-2bcc09962eef/1796198621473-p6gk38kfwc9.png",
     "website": "https://cupcarrier.meida",
     "location": "Calgary, Alberta, Canada",
     "region": "Americas",
     "subregion": "North America",
     "tags": [
-      "Marketing tech"
+      "Adtech",
+      "Marketing tech",
+      "Technology, media and telecommunications"
     ],
     "year": 2023,
     "program": "The Minnesota Twins Accelerator by Techstars",
@@ -4105,7 +4107,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/cupcarrier-media",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -13768,18 +13770,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-hatchways",
+    "id": "yc-bento-onbento-com",
     "source": "yc",
-    "name": "Hatchways",
-    "description": "We make engineering interviewing look more like real work.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/55a1d205a4314f3f88f9fbc01e898edd5701e951.png",
-    "website": "http://www.hatchways.io",
-    "sourceUrl": "https://www.ycombinator.com/companies/hatchways",
+    "name": "Bento",
+    "description": "Where creators go to land brand deals. ",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2d34abb238cfe6ec46a11f0616cf4d15b2cc59b2.png",
+    "website": "https://www.onbento.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/onbento",
     "location": "Toronto, ON, Canada",
     "region": "Canada",
     "subregion": "",
     "tags": [
-      "Recruiting and Talent",
+      "Consumer",
+      "Job and Career Services",
       "Workflow Automation",
       "Recruiting",
       "HR Tech",
@@ -13795,9 +13798,12 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
+    "formerNames": [
+      "Hatchways"
+    ],
     "founders": [
       {
         "name": "Shums Kassam",
@@ -13821,6 +13827,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-03",
     "country": "Canada",
     "alsoIn": []
   },
@@ -18152,6 +18159,65 @@
     "alsoIn": []
   },
   {
+    "id": "yc-the-synthesis-company",
+    "source": "yc",
+    "name": "The Synthesis Company",
+    "description": "100x faster scientific evidence synthesis",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d6a51673dedea69c94b613e8ff39365709721bdd.png",
+    "website": "https://thesynthesis.company",
+    "sourceUrl": "https://www.ycombinator.com/companies/the-synthesis-company",
+    "location": "Edmonton, AB, Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "langjit",
+      "Zenbase AI"
+    ],
+    "founders": [
+      {
+        "name": "Cyrus Nouroozi",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/cyrusnewday",
+        "twitter": "https://twitter.com/CyrusNewDay",
+        "bio": "Previous cofounder @ The Synthesis Company of California, core contributor @ Stanford NLP's DSPy, AI Researcher @ Nous Research, cofounder @ Wombo.ai. He's been called bottled lightning, a 95th percentile AI researcher (after 4 months of self-studying), and a beautiful soul. He enjoys the little moments in a day with coffee, ecstatic dance, and tai chi.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d576d4346acbf45fbb4ae0aadba7a8c33c73e92e.jpg"
+      },
+      {
+        "name": "Amir Mehr",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/amir--mehr/",
+        "twitter": "https://twitter.com/ammirsm",
+        "bio": "With a Master’s in Computer Science from the University of Calgary and as a key contributor to StanfordNLP's DSPy project, Amir has deep expertise in AI and software engineering. He played a crucial role in engineering at HubMeta and OVOU. His early success running a profitable web hosting business in high school showcases his technical acumen and entrepreneurial drive.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/43ee1f41d3f47ead4f434713f094c8a0369af56a.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
     "id": "yc-stempad",
     "source": "yc",
     "name": "Stempad",
@@ -18921,11 +18987,70 @@
     "alsoIn": []
   },
   {
+    "id": "yc-hatchways",
+    "source": "yc",
+    "name": "Hatchways",
+    "description": "We make engineering interviewing look more like real work.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/55a1d205a4314f3f88f9fbc01e898edd5701e951.png",
+    "website": "http://www.hatchways.io",
+    "sourceUrl": "https://www.ycombinator.com/companies/hatchways",
+    "location": "Toronto, ON, Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Recruiting and Talent",
+      "Workflow Automation",
+      "Recruiting",
+      "HR Tech",
+      "Talent Acquisition"
+    ],
+    "year": 2019,
+    "program": "YC Summer 2019",
+    "programSlugs": [
+      "yc-summer-2019"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 8,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Shums Kassam",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shumskassam/",
+        "bio": "Co-founder/CTO of Hatchways (S19), Co-founder/CTO of Blynk (acquired by Kik), grad from UofT EngSci",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/173e2e3bc0fee2a15dcc9e1cb8eb8d0ae845ea1e.jpg"
+      },
+      {
+        "name": "Jaclyn Ling",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jaclynling/",
+        "bio": "Co-founder of Hatchways. Prev. co-founder of Blynk (acq. by Kik). I focus on product + sales.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/154cbe9486c0ec21779685f3c1c125cda5ff8f5b.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-03"
+  },
+  {
     "id": "antler-abivo",
     "source": "antler",
     "name": "ABIVO",
     "description": "AI collections staff that can call, text, and email clients ensuring timely follow-ups and reducing overdue invoices.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F361d18e92c691e49fae2.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F361d18e92c691e49fae2.png&w=1080&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://abivo.ai/",
     "location": "Canada",
     "region": "",
@@ -18960,7 +19085,7 @@
     "source": "antler",
     "name": "AlphaShine",
     "description": "Digital subscription based for car detailing",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F32939d75709424596e92.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F32939d75709424596e92.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.alphashine.ca/",
     "location": "Canada",
     "region": "",
@@ -18995,7 +19120,7 @@
     "source": "antler",
     "name": "ARKI",
     "description": "AI search for architects and engineers to leverage internal data for automating future work",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2984b613fd61dda0a2d9.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2984b613fd61dda0a2d9.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.getarki.com/",
     "location": "Canada",
     "region": "",
@@ -19030,7 +19155,7 @@
     "source": "antler",
     "name": "Assyro AI",
     "description": "AI-Native Compliance Infrastructure for Life Sciences",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F492ff68943791830611c.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F492ff68943791830611c.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://assyro.com/",
     "location": "Canada",
     "region": "",
@@ -19065,7 +19190,7 @@
     "source": "antler",
     "name": "avo",
     "description": "Intelligent systems for crypto trading.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4800d77031037c660af9.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4800d77031037c660af9.png&w=1080&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.avo.so/",
     "location": "Canada",
     "region": "",
@@ -19100,7 +19225,7 @@
     "source": "antler",
     "name": "Bidblox",
     "description": "AI-Powered processor of drawing specs to organize material list and scope of work.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4709f57c33816bb3a670.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4709f57c33816bb3a670.png&w=828&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.bidblox.ai/",
     "location": "Canada",
     "region": "",
@@ -19135,7 +19260,7 @@
     "source": "antler",
     "name": "Cache",
     "description": "The commerce layer that turns influencer closets into storefronts.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa1a30b74fa1a7eb97598.png&w=750&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa1a30b74fa1a7eb97598.png&w=750&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://cacheinyourcloset.com/",
     "location": "Canada",
     "region": "",
@@ -19170,7 +19295,7 @@
     "source": "antler",
     "name": "CattleOS",
     "description": "Agentic AI for Cattle Management",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa9e6c6932f715b182bb4.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa9e6c6932f715b182bb4.png&w=1080&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://cattleos.com/",
     "location": "Canada",
     "region": "",
@@ -19205,7 +19330,7 @@
     "source": "antler",
     "name": "CentralAgent",
     "description": "CentralAgent autonomously tracks your company's domain knowledge to help your teams just like your principal engineer",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Face31501104fc41a60dc.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Face31501104fc41a60dc.png&w=1080&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://centralagent.ai/",
     "location": "Canada",
     "region": "",
@@ -19240,7 +19365,7 @@
     "source": "antler",
     "name": "Chexy",
     "description": "Tenant-facing payments platform that allows renters to earn rewards & build credit on rent and other every day payments.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F992cfe2f90ddb7a13c9b.jpg&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F992cfe2f90ddb7a13c9b.jpg&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.chexy.co/",
     "location": "Canada",
     "region": "",
@@ -19275,7 +19400,7 @@
     "source": "antler",
     "name": "Connect -X",
     "description": "Connect-X is an AI-driven Virtual Power Plant (VPP) platform designed to help multi-unit residential buildings, commercial facilities, and other building types optimize energy use, reduce costs, and generate new revenue streams through seamless participation in energy markets.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F313921f9dc0dd910ee28.png&w=1280&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F313921f9dc0dd910ee28.png&w=1280&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.connectex.io/",
     "location": "Canada",
     "region": "",
@@ -19310,7 +19435,7 @@
     "source": "antler",
     "name": "DataBiomes",
     "description": "Creating AI Agents that run locally on consumer CPU's",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F07757759a30824cf559f.png&w=1280&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F07757759a30824cf559f.png&w=1280&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://databiomes.com/",
     "location": "Canada",
     "region": "",
@@ -19346,7 +19471,7 @@
     "source": "antler",
     "name": "Doksi Inc.",
     "description": "Agentic workflows to create articles, guides, and videos by providing a URL and a prompt.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc28e4d6411943918ccde.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc28e4d6411943918ccde.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.doksi.ai/",
     "location": "Canada",
     "region": "",
@@ -19381,7 +19506,7 @@
     "source": "antler",
     "name": "Ezee Assist",
     "description": "AI support assistant that enables multi-location businesses to manage various locations from an organized central hub.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3ce88e1a3be652cf856e.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3ce88e1a3be652cf856e.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.ezeeassist.com/",
     "location": "Canada",
     "region": "",
@@ -19416,7 +19541,7 @@
     "source": "antler",
     "name": "Fermi Dev",
     "description": "AI Operational Brain for Legacy Enterprises",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd0d5c7d2c921ec9a5b75.png&w=1280&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd0d5c7d2c921ec9a5b75.png&w=1280&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://fermi.dev/",
     "location": "Canada",
     "region": "",
@@ -19451,7 +19576,7 @@
     "source": "antler",
     "name": "Flagpost AI Inc",
     "description": "AI-native operating system for sell-side M&A advisors",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc2acc4523911a79022a3.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc2acc4523911a79022a3.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://flagpost.ai/",
     "location": "Canada",
     "region": "",
@@ -19486,7 +19611,7 @@
     "source": "antler",
     "name": "Framecast",
     "description": "AI-Native Underwriting for Commercial Real Estate Deal Analysis.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F39623d2c7c1f9b5fa293.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F39623d2c7c1f9b5fa293.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://framecast.ai/",
     "location": "Canada",
     "region": "",
@@ -19521,7 +19646,7 @@
     "source": "antler",
     "name": "Genuine Taste",
     "description": "Cell agriculture company focused on fat production",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F17b6e148beb508366d28.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F17b6e148beb508366d28.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://genuinetaste.co/",
     "location": "Canada",
     "region": "",
@@ -19556,7 +19681,7 @@
     "source": "antler",
     "name": "HighPath",
     "description": "Highpath is the agentic finance platform to plan, raise, and operate with confidence.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc45d79ba03cb7ff4c273.png&w=750&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc45d79ba03cb7ff4c273.png&w=750&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.highpath.io/",
     "location": "Canada",
     "region": "",
@@ -19591,7 +19716,7 @@
     "source": "antler",
     "name": "Hiyd AI",
     "description": "Add health tracking to any classic watch.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F68573fc050fc5a9616ae.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F68573fc050fc5a9616ae.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://hiyd.ai/?v=84de8e2b14bb",
     "location": "Canada",
     "region": "",
@@ -19626,7 +19751,7 @@
     "source": "antler",
     "name": "Merchkit",
     "description": "AI product data enrichment & automation for product catalogs",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Facee7cc1d438b75291d5.png&w=750&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Facee7cc1d438b75291d5.png&w=750&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.merchkit.com/",
     "location": "Canada",
     "region": "",
@@ -19662,7 +19787,7 @@
     "source": "antler",
     "name": "Mycroft",
     "description": "End-to-end autonomous cybersecurity platform powered by AI Agents.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fcfcef724230d07629b87.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fcfcef724230d07629b87.png&w=828&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://mycroft.io/",
     "location": "Canada",
     "region": "",
@@ -19697,7 +19822,7 @@
     "source": "antler",
     "name": "Narrative AI",
     "description": "Fashion Operating System",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb765735c7d563bcb47e2.png&w=750&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb765735c7d563bcb47e2.png&w=750&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.joinnarrative.ai/",
     "location": "Canada",
     "region": "",
@@ -19732,7 +19857,7 @@
     "source": "antler",
     "name": "NetNow",
     "description": "Digitizing credit applications and verification process",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc333eab930a58507ed2e.png&w=1080&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc333eab930a58507ed2e.png&w=1080&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.netnow.io/",
     "location": "Canada",
     "region": "",
@@ -19767,7 +19892,7 @@
     "source": "antler",
     "name": "Numr Inc.",
     "description": "Using AI to understand customer feelings, we create focused strategies to raise sales and lower churn",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F0caf3e76baf5574f2038.png&w=750&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F0caf3e76baf5574f2038.png&w=750&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.numrcxm.com/",
     "location": "Canada",
     "region": "",
@@ -19802,7 +19927,7 @@
     "source": "antler",
     "name": "Nuron.AI",
     "description": "Streamlines visa workflows using AI-powered automation technology.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbbdabbd1ec7693c75afe.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbbdabbd1ec7693c75afe.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://nuronai.org/",
     "location": "Canada",
     "region": "",
@@ -19837,7 +19962,7 @@
     "source": "antler",
     "name": "Openwealth",
     "description": "Compliance-aware wealth platform enabling financial advisors to manage crypto and tokenized securities",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd7bfe9677c902b56656e.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd7bfe9677c902b56656e.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://openwealth.fi/",
     "location": "Canada",
     "region": "",
@@ -19872,7 +19997,7 @@
     "source": "antler",
     "name": "Power Dime",
     "description": "AI-enabled SaaS platform that helps Data Centers buy Carbon-free Power",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ffceb6efbc04ec13df500.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ffceb6efbc04ec13df500.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://powerdime.io/",
     "location": "Canada",
     "region": "",
@@ -19909,7 +20034,7 @@
     "source": "antler",
     "name": "Pulse",
     "description": "Builds algorithms to monitor and create high-quality datasets.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd090cede14a1091ddb35.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd090cede14a1091ddb35.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.getpulse.ai/",
     "location": "Canada",
     "region": "",
@@ -19944,7 +20069,7 @@
     "source": "antler",
     "name": "Satellica",
     "description": "AI Infrastructure for Customer-Driven Decisions",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fab86d370ed46eeead543.png&w=1280&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fab86d370ed46eeead543.png&w=1280&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://www.satellica.io/",
     "location": "Canada",
     "region": "",
@@ -19979,7 +20104,7 @@
     "source": "antler",
     "name": "shuriii",
     "description": "The mobile-first District Operating System for K-12 district and school leaders to collaborate and do their entire job on the go from one place.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff18795e5784ee6b4930d.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff18795e5784ee6b4930d.png&w=828&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://shuriii.com/",
     "location": "Canada",
     "region": "",
@@ -20014,7 +20139,7 @@
     "source": "antler",
     "name": "Supercurve Inc.",
     "description": "Marketing team on demand",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F089b8c90db9f58dc43a9.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F089b8c90db9f58dc43a9.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://supercurve.ai/",
     "location": "Canada",
     "region": "",
@@ -20049,7 +20174,7 @@
     "source": "antler",
     "name": "Tariff Sense",
     "description": "AI-Native customs compliance platform automating tariff classification and rule updates for Canadian and U.S exports.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8bed76a9ab888720f13c.png&w=828&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8bed76a9ab888720f13c.png&w=828&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://tariff-sense.com/",
     "location": "Canada",
     "region": "",
@@ -20084,7 +20209,7 @@
     "source": "antler",
     "name": "TinyTubeBio",
     "description": "Lab Automation",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fca12ada5ce8f0d73be3a.png&w=640&q=80&dpl=dpl_7ZcwP7X46SsnhjyePs3WNbYHLxTb",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fca12ada5ce8f0d73be3a.png&w=640&q=80&dpl=dpl_21dPxYyhsjc9znreMyZFwbMQqzUY",
     "website": "https://tinytubebio.com/",
     "location": "Canada",
     "region": "",
@@ -24132,6 +24257,52 @@
     "alsoIn": []
   },
   {
+    "id": "alchemist-rocketbrew",
+    "source": "alchemist",
+    "name": "Rocketbrew",
+    "description": "GenAI for personalized sales outbound.",
+    "logo": "",
+    "website": "",
+    "location": "Vancouver, BC, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Alchemist Class 30",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Heidi Ye",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rachel Wong",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
     "id": "alchemist-pairity",
     "source": "alchemist",
     "name": "Pairity",
@@ -24195,52 +24366,6 @@
       },
       {
         "name": "Michael Kovacs",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Canada"
-    },
-    "country": "Canada",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-rocketbrew",
-    "source": "alchemist",
-    "name": "Rocketbrew",
-    "description": "GenAI for personalized sales outbound.",
-    "logo": "",
-    "website": "",
-    "location": "Vancouver, BC, Canada",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Alchemist Class 30",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Heidi Ye",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Rachel Wong",
         "role": "",
         "linkedin": ""
       }

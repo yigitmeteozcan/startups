@@ -4498,7 +4498,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/sweetling-health",
@@ -4538,7 +4538,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/anekoai",
@@ -25290,7 +25290,7 @@
     "id": "yc-pulse-runpulse-com",
     "source": "yc",
     "name": "Pulse",
-    "description": "Production-grade unstructured document extraction",
+    "description": "AI infrastructure for enterprise documents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/04b962a4bd6f50a02f91de8a67e62a48a1f09373.png",
     "website": "https://www.runpulse.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/pulse-3",
@@ -25310,7 +25310,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 22,
+    "teamSize": 25,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -25505,7 +25505,7 @@
     "id": "yc-thunder-compute",
     "source": "yc",
     "name": "Thunder Compute",
-    "description": "The GPU sandbox company",
+    "description": "The GPU cloud for agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2623539c5a9dddb54681db96f38cf2be0f9428d9.png",
     "website": "https://www.thundercompute.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thunder-compute",
@@ -27997,7 +27997,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3b44f7b050ecc3ee1451baeb4e0a733b19937955.png",
     "website": "https://www.withkairos.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/kairos",
-    "location": "San Francisco, CA, USA",
+    "location": "Clarksville, MD, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -28127,7 +28127,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 7,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -29504,7 +29504,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 25,
+    "teamSize": 20,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -34845,7 +34845,7 @@
     "id": "yc-runtime-runtime-si",
     "source": "yc",
     "name": "Runtime",
-    "description": "Fast, Reliable Agentic Robotics",
+    "description": "Agentic Robotics",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/461a9d05728add7a3449b82167ac418e94d301eb.png",
     "website": "https://runtime.si/",
     "sourceUrl": "https://www.ycombinator.com/companies/runtime-si",
@@ -34972,7 +34972,7 @@
     "id": "yc-simulithic",
     "source": "yc",
     "name": "Simulithic",
-    "description": "AI users that test your app on every device and browser",
+    "description": "Simulated users that test every code change on every platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/58a972cb3cb171dd4300267d241cc6705539f906.png",
     "website": "https://simulithic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/simulithic",
@@ -35195,7 +35195,7 @@
     "id": "yc-boat",
     "source": "yc",
     "name": "Boat",
-    "description": "Clusters of high-performance cloud computers for agents",
+    "description": "high-performance clusters of cloud computers for agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dd00ca6a15fbe23bc8d3447bda9de39006326892.png",
     "website": "https://boat.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/boat",
@@ -35256,7 +35256,7 @@
     "id": "yc-ample-computer",
     "source": "yc",
     "name": "Ample Computer",
-    "description": "The one-shot cloud built for agents to deploy complex web apps",
+    "description": "The one-stop cloud built for agents to deploy ambitious web apps",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20a58a6cb709fda329d24b263a54b787cd53d4bc.png",
     "website": "https://ample.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/ample-computer",
@@ -35696,6 +35696,66 @@
     "alsoIn": []
   },
   {
+    "id": "yc-agent-relay",
+    "source": "yc",
+    "name": "Agent Relay",
+    "description": "Slack for your team's agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/819b1618d86a223b725a999a980a27a830ef8441.png",
+    "website": "https://agentrelay.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/agent-relay",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Developer Tools",
+      "Swarm AI",
+      "Open Source",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Will Washburn",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/willwashburn/",
+        "twitter": "https://www.x.com/willwashburn/",
+        "bio": "Previously built Tailwind, where I spent 14 years scaling a marketing SaaS for small businesses to eight-figure ARR, 50K+ paying customers, 1M+ users, 60+ people, and a Series A. Now building Agent Relay so teams' coding agents can coordinate directly. We run 50+ agents in parallel ourselves.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/efe4cdae0af5c22d84fc43200a16f0065e005482.jpg"
+      },
+      {
+        "name": "Khaliq Gant",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/khaliqgant/",
+        "twitter": "https://x.com/khaliqgant",
+        "bio": "Previously Founding Engineer at Nango (W23) and Lead Engineer at Overview (W19). Cornell & Columbia grad. Former collegiate basketball player. Was paralyzed from neck down, fought way back to be able to walk again.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6ffbf3a452a716aa224b41a276d64c2534501ec2.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-invertix",
     "source": "yc",
     "name": "Invertix",
@@ -35926,7 +35986,7 @@
     "id": "yc-pomerado",
     "source": "yc",
     "name": "Pomerado",
-    "description": "Turn any website into an MCP for your agents, in minutes",
+    "description": "Turn any website into a deterministic API for your agents, in minutes",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d4ea3739a0bbffad42b3f827b3d69b5ad605a8f.png",
     "website": "https://www.pomerado.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/pomerado",
@@ -36667,7 +36727,7 @@
     "id": "yc-maritime",
     "source": "yc",
     "name": "Maritime",
-    "description": "The managed cloud for AI agents.",
+    "description": "The managed cloud for AI agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d8ff801ef7e9094077a292c8bed3e86ce7e01f00.png",
     "website": "https://maritime.sh/",
     "sourceUrl": "https://www.ycombinator.com/companies/maritime",
@@ -36838,6 +36898,55 @@
     },
     "extra": {},
     "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-agentweb",
+    "source": "yc",
+    "name": "AgentWeb",
+    "description": "we build reliable web infrastructure for agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/310af8be6716bda42d3990b8a4fb00b6a0980776.png",
+    "website": "https://www.agentweb.us",
+    "sourceUrl": "https://www.ycombinator.com/companies/agentweb",
+    "location": "London, England, United Kingdom",
+    "region": "United Kingdom",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "APIs"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Andrey Marey",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/andreymarey",
+        "twitter": "https://x.com/Andrey__HQ",
+        "bio": "CEO & co-founder of AgentWeb. Previously the youngest ML engineer at Group-IB, where I built a fraud detection model that hit 98.4% accuracy from keystroke timing. Won NVIDIA's GTC hackathon by building a world model for training physical AI. Stable Diffusion engineer at Integrail, one of the first companies helping businesses build their own AI agents back in 2023. Math & CS at Santa Clara University.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/481d6fbaeec84293d6e2a18abcb02bd53ff11320.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-03",
+    "country": "United Kingdom",
     "alsoIn": []
   },
   {

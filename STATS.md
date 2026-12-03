@@ -1,21 +1,21 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-02._
+_Auto-generated from the dataset on 2026-12-03._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,229** |
+| Total companies | **23,236** |
 | 🦄 Unicorns ($1B+) | **121** |
 | 💰 Exits | **2921** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,039** |
-| Current session | **71** |
+| 👤 Founder profiles | **22,049** |
+| Current session | **64** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,420 |
+| yc | 6,427 |
 | plugandplay | 5,575 |
 | techstars | 5,205 |
 | 500 | 2,243 |
@@ -53,30 +53,30 @@ _Auto-generated from the dataset on 2026-12-02._
 2016  ████████████░░░░░░░░░░░░░░░░ 824
 2017  █████████████░░░░░░░░░░░░░░░ 890
 2018  ██████████████░░░░░░░░░░░░░░ 959
-2019  █████████████████░░░░░░░░░░░ 1148
+2019  █████████████████░░░░░░░░░░░ 1149
 2020  ██████████████████░░░░░░░░░░ 1219
 2021  ███████████████████████░░░░░ 1519
 2022  ██████████████████████████░░ 1691
 2023  ███████████████████████████░ 1787
 2024  ████████████████████████████ 1852
 2025  █████████████████████░░░░░░░ 1421
-2026  ███████████████████░░░░░░░░░ 1251
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 23
+2026  ███████████████████░░░░░░░░░ 1252
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 28
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12151
+1. **United States** — 12152
 2. **Japan** — 2821
-3. **United Kingdom** — 1233
-4. **Canada** — 821
-5. **India** — 521
-6. **Singapore** — 480
+3. **United Kingdom** — 1234
+4. **Canada** — 823
+5. **India** — 522
+6. **Singapore** — 479
 7. **Germany** — 388
 8. **France** — 367
 9. **South Korea** — 357
 10. **Turkey** — 271
-11. **Israel** — 245
+11. **Israel** — 246
 12. **Australia** — 238
 13. **Mexico** — 224
 14. **United Arab Emirates** — 170
@@ -111,24 +111,24 @@ _Auto-generated from the dataset on 2026-12-02._
 9. **YC Winter 2023** — 274
 10. **YC Winter 2024** — 248
 11. **YC Summer 2024** — 248
-12. **YC Fall 2026** — 240
+12. **YC Fall 2026** — 241
 13. **Techstars Boston Accelerator** — 239
 14. **YC Summer 2022** — 233
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2956
-2. **AI** — 1954
-3. **SaaS** — 1758
+1. **Fintech** — 2957
+2. **AI** — 1957
+3. **SaaS** — 1759
 4. **Artificial intelligence and machine learning** — 1676
 5. **Mobile** — 1164
-6. **Consumer** — 1128
+6. **Consumer** — 1129
 7. **Healthcare** — 1015
-8. **Infrastructure** — 767
-9. **Developer Tools** — 751
-10. **Industrials** — 713
+8. **Infrastructure** — 769
+9. **Developer Tools** — 752
+10. **Industrials** — 714
 11. **Health & Longevity** — 656
-12. **Engineering, Product and Design** — 636
+12. **Engineering, Product and Design** — 637
 13. **Insurtech** — 553
 14. **Climate tech** — 539
 15. **Health** — 537
@@ -140,19 +140,19 @@ _Auto-generated from the dataset on 2026-12-02._
 
 ## By region
 1. **Americas** — 5660
-2. **United States of America** — 4797
+2. **United States of America** — 4798
 3. **Asia** — 3072
 4. **Europe** — 1027
 5. **North America** — 902
 6. **EMEA** — 806
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 225
-10. **India** — 218
-11. **Canada** — 214
+9. **United Kingdom** — 226
+10. **India** — 219
+11. **Canada** — 216
 12. **Latin America** — 163
 13. **Middle East** — 157
-14. **Unspecified** — 117
+14. **Unspecified** — 118
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
@@ -162,12 +162,12 @@ _Auto-generated from the dataset on 2026-12-02._
 21. **Oceania** — 75
 22. **Remote** — 74
 23. **Brazil** — 69
-24. **Singapore** — 53
-25. **Nigeria** — 46
-26. **Israel** — 34
+24. **Singapore** — 52
+25. **Nigeria** — 45
+26. **Israel** — 35
 27. **Indonesia** — 30
-28. **Colombia** — 29
-29. **Spain** — 21
+28. **Colombia** — 28
+29. **Spain** — 23
 30. **Sweden** — 20
 31. **Argentina** — 19
 32. **Netherlands** — 17
@@ -183,11 +183,11 @@ _Auto-generated from the dataset on 2026-12-02._
 42. **Kenya** — 10
 43. **Ireland** — 8
 44. **Philippines** — 8
-45. **Peru** — 8
-46. **Norway** — 8
-47. **Hong Kong** — 7
-48. **Poland** — 7
-49. **Malaysia** — 7
+45. **Malaysia** — 8
+46. **Peru** — 8
+47. **Norway** — 8
+48. **Hong Kong** — 7
+49. **Poland** — 7
 50. **China** — 6
 51. **Slovenia** — 6
 52. **Austria** — 5
