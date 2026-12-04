@@ -5878,7 +5878,7 @@
     "source": "yc",
     "name": "Taskade",
     "description": "One prompt. One app. One living workspace for teams.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6b44dce0d7c87c47de6b97a5c0517675320527da.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/708ca16f2dd5f9f61559248b40fbaa0c017aeb06.png",
     "website": "https://www.taskade.com",
     "sourceUrl": "https://www.ycombinator.com/companies/taskade",
     "location": "San Francisco, CA, USA",
@@ -9945,8 +9945,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/36b2967ecdee30281d3d29d5db5d7f53cf62c2dc.png",
     "website": "https://heptabase.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/heptabase",
-    "location": "Manchester, England, United Kingdom; Remote",
-    "region": "United Kingdom",
+    "location": "Taipei, Taiwan; Remote",
+    "region": "Taiwan",
     "subregion": "",
     "tags": [
       "Consumer",
@@ -10002,7 +10002,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "United Kingdom",
+    "country": "Taiwan",
     "alsoIn": []
   },
   {
@@ -12111,11 +12111,11 @@
     "programSlugs": [
       "yc-winter-2023"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 10,
     "isHiring": false,
     "stage": "Growth",
@@ -14330,7 +14330,7 @@
     "id": "yc-dench-com",
     "source": "yc",
     "name": "Dench.com",
-    "description": "Workspace for your AI Agents, Build any Workflow.",
+    "description": "Find your next customers, run outreach, send gifts, keep deals moving",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ef306ea6f1d72c351b58047f5bd3c1644904cbd2.png",
     "website": "https://dench.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dench-com",
@@ -14339,10 +14339,13 @@
     "subregion": "",
     "tags": [
       "Productivity",
-      "Workflow Automation",
-      "Open Source",
+      "Customer Success",
+      "Sales",
+      "Marketing",
       "CRM",
       "AI",
+      "Workflow Automation",
+      "Open Source",
       "AI Assistant"
     ],
     "year": 2024,
@@ -15895,7 +15898,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -17536,13 +17539,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-folsom-ai",
+    "id": "yc-reason",
     "source": "yc",
-    "name": "Folsom AI",
-    "description": "Folsom is world's most effective agent on cost per task",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4c35f227e90639fab12e75d9c7fc67a215c3fd64.png",
-    "website": "https://folsom.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/folsom-ai",
+    "name": "Reason",
+    "description": "Reason is world's most effective agent on cost per task",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/80ac9348b9d9b90ddf5f16dfc542f3dd101c2985.png",
+    "website": "https://reason.bot",
+    "sourceUrl": "https://www.ycombinator.com/companies/reason",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -17568,7 +17571,8 @@
     "formerNames": [
       "EasyClaw",
       "Ara",
-      "Reason Machines"
+      "Reason Machines",
+      "Folsom AI"
     ],
     "founders": [
       {
@@ -17595,7 +17599,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "firstSeen": "2026-12-03",
+    "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": []
   },
@@ -18777,6 +18781,72 @@
     "firstSeen": "2026-11-22",
     "country": "Australia",
     "alsoIn": []
+  },
+  {
+    "id": "yc-folsom-ai",
+    "source": "yc",
+    "name": "Folsom AI",
+    "description": "Folsom is world's most effective agent on cost per task",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4c35f227e90639fab12e75d9c7fc67a215c3fd64.png",
+    "website": "https://folsom.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/folsom-ai",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Productivity",
+      "Developer Tools",
+      "Enterprise Software",
+      "Cloud Computing"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "EasyClaw",
+      "Ara",
+      "Reason Machines"
+    ],
+    "founders": [
+      {
+        "name": "Adi Singh",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/adisinghlink",
+        "twitter": "https://x.com/xadisingh",
+        "bio": "co-founder @ Reason Machines NLP @ UC Berkeley, Prev built a rust based IDE from scratch",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a75d76c8b2550f3b0059c4f6cb04b2eb48e82aa5.jpg"
+      },
+      {
+        "name": "Sven Myhre",
+        "role": "Co-founder",
+        "linkedin": "https://www.linkedin.com/in/svemyh",
+        "twitter": "https://x.com/svemyh",
+        "bio": "Co-founder of Reason Machines (YC F26) - Studied EECS at UC Berkeley as a NORAM Scholar and Cybernetics & Robotics at NTNU. Built AI models deployed to production at F100, and was president of Cogito, Norway’s largest learned society for AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3e1a100780f991674aa7c8a4ab6ee51d406bc22f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-03",
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-04"
   },
   {
     "id": "yc-reason-machines",

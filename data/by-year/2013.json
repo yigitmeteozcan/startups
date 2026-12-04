@@ -10115,6 +10115,55 @@
     "alsoIn": []
   },
   {
+    "id": "yc-posthaven",
+    "source": "yc",
+    "name": "Posthaven",
+    "description": "Blog site.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dadfd893cb8a2bb5204d99ca26213f9c31bc5378.png",
+    "website": "http://posthaven.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/posthaven",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Content"
+    ],
+    "year": 2013,
+    "program": "YC Winter 2013",
+    "programSlugs": [
+      "yc-winter-2013"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Brett Gibson",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/brettdgibson/",
+        "twitter": "https://twitter.com/brettdg",
+        "bio": "Managing Partner at Initialized Capital. Previously wrote software at YC, and founded YC cos Posterous, Posthaven, Slinkset.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a5c26ede71475b4a82fca661cbfdd9655f735acc.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-04",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "500-algolia",
     "source": "500",
     "name": "Algolia",
@@ -15011,92 +15060,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-brightfunnel",
-    "source": "alchemist",
-    "name": "BrightFunnel",
-    "description": "\"Splunk for CMOs\" - revenue insights across marketing data silos.",
-    "logo": "",
-    "website": "",
-    "location": "California, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 4",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "51-100",
-    "founders": [
-      {
-        "name": "Nadim",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Nisheeth",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Ranjan",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-appslingr",
-    "source": "alchemist",
-    "name": "AppSlingr",
-    "description": "A Technology Company that Lets People Access Any of their Files, and Use Any Application, on Any Device",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 5",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-assemblage-acquired-cisco",
     "source": "alchemist",
     "name": "Assemblage (acquired Cisco)",
@@ -15121,6 +15084,87 @@
     "founders": [
       {
         "name": "Cathrine Andersen",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-qorvo",
+    "source": "alchemist",
+    "name": "Qorvo",
+    "description": "  ",
+    "logo": "",
+    "website": "",
+    "location": "Mountain View, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 4",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "founders": [
+      {
+        "name": "Don Metzger",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-mohound",
+    "source": "alchemist",
+    "name": "Mohound",
+    "description": "App Marketing Platform with ROI Analysis and Integrated Big-Data Analysis for Automated Decision Making",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 4",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Iván Valdés",
         "role": "",
         "linkedin": ""
       }
@@ -15202,46 +15246,6 @@
     "founders": [
       {
         "name": "Brad Rydzewski",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-qorvo",
-    "source": "alchemist",
-    "name": "Qorvo",
-    "description": "  ",
-    "logo": "",
-    "website": "",
-    "location": "Mountain View, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 4",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "founders": [
-      {
-        "name": "Don Metzger",
         "role": "",
         "linkedin": ""
       }
@@ -15504,47 +15508,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-mohound",
-    "source": "alchemist",
-    "name": "Mohound",
-    "description": "App Marketing Platform with ROI Analysis and Integrated Big-Data Analysis for Automated Decision Making",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2013,
-    "program": "Alchemist Class 4",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Iván Valdés",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-cirrosecure-acq-palo-alto-networks",
     "source": "alchemist",
     "name": "CirroSecure (acq Palo Alto Networks)",
@@ -15624,6 +15587,92 @@
         "linkedin": ""
       }
     ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-brightfunnel",
+    "source": "alchemist",
+    "name": "BrightFunnel",
+    "description": "\"Splunk for CMOs\" - revenue insights across marketing data silos.",
+    "logo": "",
+    "website": "",
+    "location": "California, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 4",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "51-100",
+    "founders": [
+      {
+        "name": "Nadim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nisheeth",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ranjan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-appslingr",
+    "source": "alchemist",
+    "name": "AppSlingr",
+    "description": "A Technology Company that Lets People Access Any of their Files, and Use Any Application, on Any Device",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2013,
+    "program": "Alchemist Class 5",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",

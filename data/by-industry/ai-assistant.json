@@ -4477,7 +4477,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 8,
     "isHiring": false,
     "stage": "Early",
@@ -6636,7 +6636,7 @@
     "id": "yc-dench-com",
     "source": "yc",
     "name": "Dench.com",
-    "description": "Workspace for your AI Agents, Build any Workflow.",
+    "description": "Find your next customers, run outreach, send gifts, keep deals moving",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ef306ea6f1d72c351b58047f5bd3c1644904cbd2.png",
     "website": "https://dench.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dench-com",
@@ -6645,10 +6645,13 @@
     "subregion": "",
     "tags": [
       "Productivity",
-      "Workflow Automation",
-      "Open Source",
+      "Customer Success",
+      "Sales",
+      "Marketing",
       "CRM",
       "AI",
+      "Workflow Automation",
+      "Open Source",
       "AI Assistant"
     ],
     "year": 2024,
@@ -7251,7 +7254,7 @@
     "id": "yc-capy",
     "source": "yc",
     "name": "Capy",
-    "description": "The IDE for the parallel age",
+    "description": "Agent swarms for your engineering team",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/632fea3abffd6f4ca17133e97e8ebb9eb1a9f356.png",
     "website": "https://capy.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/capy",
@@ -7273,7 +7276,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 7,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -8035,7 +8038,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -8602,7 +8605,7 @@
     "id": "yc-evie",
     "source": "yc",
     "name": "Evie",
-    "description": "TikTok for Sports Betting",
+    "description": "Autopilot for Prediction Markets",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/322e036fa9ab0e06f47840b20ad078b02e03e79b.png",
     "website": "https://apps.apple.com/app/apple-store/id6761323087?pt=128695024&ct=anish&mt=",
     "sourceUrl": "https://www.ycombinator.com/companies/evie",
@@ -8752,7 +8755,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 8,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -8959,7 +8962,7 @@
     "source": "yc",
     "name": "item",
     "description": "The AI-Native CRM that works for you",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/489b44af8e973c25eda472f6d5b28122caeafb54.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0dc9a4072c5449ebbe48e612ae44c1ac5f33dee4.png",
     "website": "https://item.app",
     "sourceUrl": "https://www.ycombinator.com/companies/item",
     "location": "San Francisco, CA, USA",
@@ -9597,6 +9600,72 @@
     },
     "extra": {},
     "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-zomma",
+    "source": "yc",
+    "name": "Zomma",
+    "description": "Backtested AI Agents for Financial Services",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/019855257e473ab4938156b12e16e4a3214a2f51.png",
+    "website": "https://zommalabs.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/zomma",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "Enterprise",
+      "AI",
+      "AI Assistant",
+      "Robotic Process Automation",
+      "Workflow Automation"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 5,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Jihyun Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/kimjihyun/",
+        "twitter": "https://x.com/jihprobs",
+        "bio": "Founder at Zomma (YC S26). Launched $1B Hedge Fund as the Founding Team and Head of Product. Scaled Asia's largest wealth tech (now $10B+ AUM). Second time founder. Ex-Goldman Sachs. Cornell and NYU Abu Dhabi.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/67617ac3a534465e42aa00e5e395beaed235f970.jpg"
+      },
+      {
+        "name": "Varun Arumugam",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/varunarumugam/",
+        "bio": "Founder at Zomma (YC S26). Previously Founding ML Engineer at Bronco AI building agents for chip design verification. SWE at Apple on verification infrastructure. MS and BS in Electrical and Computer Engineering from UT Austin.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/526b6e3a7761d998cfb1049aab57c89fa1f3cd11.jpg"
+      },
+      {
+        "name": "Cashel Fitzgerald",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/cashelfitzgerald",
+        "bio": "Co-founder at Zomma. Master's in Computer Science from Cornell. Built SOTA aerial object detection systems at Modern Intelligence. Previously engineered backend systems at 8am supporting $300M+ annual revenue and $20B+ yearly transactions. Trains VLMs for computer use.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/69c3f4c9b45abfcd2073a8a53036f40eba0a1ce1.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
     "alsoIn": []
   },
   {

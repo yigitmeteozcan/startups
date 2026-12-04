@@ -8229,7 +8229,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 8,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Supersheets"
@@ -9478,7 +9478,7 @@
     "id": "yc-hyperdesk",
     "source": "yc",
     "name": "Hyperdesk",
-    "description": "Improve performance marketing with your agents.",
+    "description": "The ATS for humans and agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ba744fd34833ae425b2e5eead3763e6d10c264fc.png",
     "website": "https://www.hyperdesk.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/hyperdesk",
@@ -9487,8 +9487,9 @@
     "subregion": "",
     "tags": [
       "SaaS",
-      "Marketing",
-      "AI"
+      "HR Tech",
+      "AI",
+      "Marketing"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -10749,6 +10750,74 @@
     "alsoIn": []
   },
   {
+    "id": "yc-dench-com",
+    "source": "yc",
+    "name": "Dench.com",
+    "description": "Find your next customers, run outreach, send gifts, keep deals moving",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ef306ea6f1d72c351b58047f5bd3c1644904cbd2.png",
+    "website": "https://dench.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/dench-com",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Productivity",
+      "Customer Success",
+      "Sales",
+      "Marketing",
+      "CRM",
+      "AI",
+      "Workflow Automation",
+      "Open Source",
+      "AI Assistant"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 6,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Merse",
+      "Merse Originals, Inc.",
+      "Dench"
+    ],
+    "founders": [
+      {
+        "name": "Mark Rachapoom",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/markrachapoom/",
+        "twitter": "https://www.twitter.com/markrachapoom",
+        "bio": "Co-Founder & CEO of Dench (dench.com); Founded Merse; Vercel AI Accelerator; Previously developed a top-ranking iOS app, reaching #3 on the App Store.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8339589ffeff0106c972f2c1f6007982bf97032a.jpg"
+      },
+      {
+        "name": "Kumar Abhirup",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/kumareth",
+        "twitter": "https://twitter.com/kumareth",
+        "bio": "Founder of Dench.com, formerly Merse. Worked alongside Naval Ravikant as engineer at Airchat. Sold my first company Beam (Substack for Texting) at the age of 16.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f2425f44553622613beb7926bf732200feb36c8.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-typa",
     "source": "yc",
     "name": "Typa",
@@ -11021,7 +11090,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -12701,7 +12770,7 @@
     "source": "yc",
     "name": "tday.com",
     "description": "AI-recorded Screen Studio style editable demos",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/612c81cbcb458b2889995999f344e54e5f6cc30d.png",
     "website": "https://tday.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tdaycom",
     "location": "San Francisco, CA, USA",
@@ -13504,6 +13573,61 @@
     },
     "extra": {},
     "country": "Czechia",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-mogura",
+    "source": "yc",
+    "name": "Mogura",
+    "description": "Get your product discovered and chosen by AI agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b46db3a8d47cd2db188b49d8ece7776e39c30a1.png",
+    "website": "https://mogura.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/mogura",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Daisuke Fujiwara",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/fujiwaradaisuke/",
+        "twitter": "https://x.com/dicefujiwara",
+        "bio": "Co-Founder at Mogura (F26). Previously at Mercor. BA Computer Science from Minerva University.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/81c647ca92d93fddd74b8252b1b32802afb0779f.jpg"
+      },
+      {
+        "name": "Enes Akyuz",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/enes--akyuz/",
+        "twitter": "https://x.com/eakyuz0681",
+        "bio": "Co-founder at Mogura (YC F26). Previously founding engineer at Andera, and Legion Health (YC S21). Studied CS at Minerva University.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/02b9da63276c522ce58052c0d440d4b3ef174367.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-04",
+    "country": "United States",
     "alsoIn": []
   },
   {

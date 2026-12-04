@@ -2075,7 +2075,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f23007b7bbf72d015d806b6e02a0a3432a5c5266.png",
     "website": "http://getsomatic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/somatic",
-    "location": "Miami Beach, FL, USA",
+    "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -2217,7 +2217,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 6,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Mobius"
@@ -4885,6 +4885,69 @@
     "alsoIn": []
   },
   {
+    "id": "yc-prox",
+    "source": "yc",
+    "name": "Prox",
+    "description": "Coming soon",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/98f30fc74152325f6e0cd4158a192d0c292aefd1.png",
+    "website": "https://useprox.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/prox",
+    "location": "Hawthorne, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Robotics",
+      "Defense"
+    ],
+    "year": 2025,
+    "program": "YC Fall 2025",
+    "programSlugs": [
+      "yc-fall-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "DART",
+      "Stealth",
+      "Dart Labs"
+    ],
+    "founders": [
+      {
+        "name": "Dima Yanovsky",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/yanovsk/",
+        "twitter": "https://x.com/yanovskyd",
+        "bio": "mit '25",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1650d391fc2ac0d8c718b1da7c24334235295877.jpg"
+      },
+      {
+        "name": "Gregory Makodzeba",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/gregory-makodzeba/",
+        "twitter": "https://www.x.com/youfelll",
+        "bio": "> founded Rektoff (built security systems protecting >$100B; clients: Solana) > co-founded Defence Tech Community > Head of Deployments at Runtime Verification (among clients: NASA, Boeing)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aa9d3c45e6f32c18695807e61009287a9f22b96b.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-parametric",
     "source": "yc",
     "name": "Parametric",
@@ -6422,7 +6485,7 @@
     "id": "yc-libra-robotics",
     "source": "yc",
     "name": "Libra Robotics",
-    "description": "Robot Deployment OS",
+    "description": "Robot Deployment Engine",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e588f98ac537da3d55ea3c2b43b0bd505524c7f8.png",
     "website": "https://www.librabots.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/libra-robotics",
@@ -6602,7 +6665,7 @@
     "id": "yc-most-robotic",
     "source": "yc",
     "name": "Most Robotic",
-    "description": "Research lab building the most robotic household in the world",
+    "description": "Robotics research lab",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/16ccadcbd2ec474ed470efbc872763f4a7984ec0.png",
     "website": "https://mostrobotic.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/most-robotic",
@@ -6625,7 +6688,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 1,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [

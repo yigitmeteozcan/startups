@@ -877,7 +877,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 7,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Miracle Health"
@@ -11798,7 +11798,7 @@
     "id": "yc-hyperdesk",
     "source": "yc",
     "name": "Hyperdesk",
-    "description": "Improve performance marketing with your agents.",
+    "description": "The ATS for humans and agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ba744fd34833ae425b2e5eead3763e6d10c264fc.png",
     "website": "https://www.hyperdesk.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/hyperdesk",
@@ -11807,8 +11807,9 @@
     "subregion": "",
     "tags": [
       "SaaS",
-      "Marketing",
-      "AI"
+      "HR Tech",
+      "AI",
+      "Marketing"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -15910,11 +15911,11 @@
     "programSlugs": [
       "yc-winter-2023"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 10,
     "isHiring": false,
     "stage": "Growth",

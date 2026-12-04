@@ -1,25 +1,25 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-03._
+_Auto-generated from the dataset on 2026-12-04._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,236** |
-| 🦄 Unicorns ($1B+) | **121** |
-| 💰 Exits | **2921** |
+| Total companies | **23,335** |
+| 🦄 Unicorns ($1B+) | **122** |
+| 💰 Exits | **2926** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,049** |
+| 👤 Founder profiles | **22,054** |
 | Current session | **64** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,427 |
-| plugandplay | 5,575 |
+| yc | 6,430 |
+| plugandplay | 5,668 |
 | techstars | 5,205 |
 | 500 | 2,243 |
-| antler | 1,096 |
+| antler | 1,099 |
 | sosv | 792 |
 | ef | 546 |
 | alchemist | 514 |
@@ -47,7 +47,7 @@ _Auto-generated from the dataset on 2026-12-03._
 2010  ██░░░░░░░░░░░░░░░░░░░░░░░░░░ 160
 2011  ████░░░░░░░░░░░░░░░░░░░░░░░░ 265
 2012  ██████░░░░░░░░░░░░░░░░░░░░░░ 380
-2013  ██████░░░░░░░░░░░░░░░░░░░░░░ 374
+2013  ██████░░░░░░░░░░░░░░░░░░░░░░ 375
 2014  ████████░░░░░░░░░░░░░░░░░░░░ 518
 2015  ███████████░░░░░░░░░░░░░░░░░ 754
 2016  ████████████░░░░░░░░░░░░░░░░ 824
@@ -60,49 +60,49 @@ _Auto-generated from the dataset on 2026-12-03._
 2023  ███████████████████████████░ 1787
 2024  ████████████████████████████ 1852
 2025  █████████████████████░░░░░░░ 1421
-2026  ███████████████████░░░░░░░░░ 1252
+2026  ███████████████████░░░░░░░░░ 1254
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 28
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12152
-2. **Japan** — 2821
-3. **United Kingdom** — 1234
-4. **Canada** — 823
-5. **India** — 522
-6. **Singapore** — 479
-7. **Germany** — 388
-8. **France** — 367
-9. **South Korea** — 357
+1. **United States** — 12186
+2. **Japan** — 2851
+3. **United Kingdom** — 1233
+4. **Canada** — 825
+5. **India** — 521
+6. **Singapore** — 483
+7. **Germany** — 393
+8. **France** — 368
+9. **South Korea** — 361
 10. **Turkey** — 271
-11. **Israel** — 246
+11. **Israel** — 247
 12. **Australia** — 238
-13. **Mexico** — 224
+13. **Mexico** — 225
 14. **United Arab Emirates** — 170
-15. **Indonesia** — 134
+15. **Netherlands** — 134
 
 ## Top cities
-1. **Tokyo** — 2844
-2. **Silicon Valley** — 1578
+1. **Tokyo** — 2880
+2. **Silicon Valley** — 1600
 3. **New York City** — 410
 4. **London** — 316
 5. **San Francisco** — 183
-6. **Los Angeles** — 137
+6. **Los Angeles** — 138
 7. **Boston** — 123
 8. **Seattle** — 120
-9. **Paris** — 115
+9. **Paris** — 116
 10. **Chicago** — 114
 11. **Austin** — 110
 12. **Toronto** — 99
-13. **Alberta** — 94
+13. **Alberta** — 96
 14. **Brooklyn** — 85
 15. **Boulder** — 81
 
 ## Top programs
-1. **Plug and Play** — 5575
+1. **Plug and Play** — 5668
 2. **500 Global** — 1403
-3. **Antler** — 1096
+3. **Antler** — 1099
 4. **Entrepreneur First** — 546
 5. **YC Winter 2022** — 398
 6. **YC Summer 2021** — 390
@@ -111,48 +111,48 @@ _Auto-generated from the dataset on 2026-12-03._
 9. **YC Winter 2023** — 274
 10. **YC Winter 2024** — 248
 11. **YC Summer 2024** — 248
-12. **YC Fall 2026** — 241
+12. **YC Fall 2026** — 243
 13. **Techstars Boston Accelerator** — 239
 14. **YC Summer 2022** — 233
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2957
-2. **AI** — 1957
-3. **SaaS** — 1759
-4. **Artificial intelligence and machine learning** — 1676
+1. **Fintech** — 2961
+2. **AI** — 1958
+3. **SaaS** — 1760
+4. **Artificial intelligence and machine learning** — 1677
 5. **Mobile** — 1164
-6. **Consumer** — 1129
+6. **Consumer** — 1130
 7. **Healthcare** — 1015
 8. **Infrastructure** — 769
-9. **Developer Tools** — 752
+9. **Developer Tools** — 754
 10. **Industrials** — 714
-11. **Health & Longevity** — 656
-12. **Engineering, Product and Design** — 637
-13. **Insurtech** — 553
+11. **Health & Longevity** — 660
+12. **Engineering, Product and Design** — 638
+13. **Insurtech** — 557
 14. **Climate tech** — 539
 15. **Health** — 537
 16. **Healthtech** — 486
-17. **Deeptech** — 475
-18. **E-commerce** — 471
-19. **Energy** — 459
-20. **Brand & Retail** — 437
+17. **Deeptech** — 482
+18. **Energy** — 472
+19. **E-commerce** — 471
+20. **Brand & Retail** — 439
 
 ## By region
-1. **Americas** — 5660
-2. **United States of America** — 4798
-3. **Asia** — 3072
+1. **Americas** — 5692
+2. **United States of America** — 4803
+3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902
-6. **EMEA** — 806
+6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 226
-10. **India** — 219
+9. **United Kingdom** — 225
+10. **India** — 218
 11. **Canada** — 216
 12. **Latin America** — 163
 13. **Middle East** — 157
-14. **Unspecified** — 118
+14. **Unspecified** — 117
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
@@ -213,30 +213,30 @@ _Auto-generated from the dataset on 2026-12-03._
 72. **Romania** — 2
 73. **Bulgaria** — 2
 74. **Georgia** — 2
-75. **Jordan** — 2
-76. **Nepal** — 1
-77. **Bangladesh** — 1
-78. **Russia** — 1
-79. **Hungary** — 1
-80. **Latvia** — 1
-81. **Puerto Rico** — 1
-82. **Iceland** — 1
-83. **Greece** — 1
-84. **Iraq** — 1
-85. **Kyrgyzstan** — 1
-86. **Tanzania** — 1
-87. **Algeria** — 1
-88. **Lithuania** — 1
-89. **Ivory Coast** — 1
-90. **Zambia** — 1
-91. **Ecuador** — 1
-92. **Cyprus** — 1
-93. **Costa Rica** — 1
-94. **Uganda** — 1
-95. **Bahrain** — 1
-96. **Venezuela** — 1
-97. **Ethiopia** — 1
-98. **Taiwan** — 1
+75. **Taiwan** — 2
+76. **Jordan** — 2
+77. **Nepal** — 1
+78. **Bangladesh** — 1
+79. **Russia** — 1
+80. **Hungary** — 1
+81. **Latvia** — 1
+82. **Puerto Rico** — 1
+83. **Iceland** — 1
+84. **Greece** — 1
+85. **Iraq** — 1
+86. **Kyrgyzstan** — 1
+87. **Tanzania** — 1
+88. **Algeria** — 1
+89. **Lithuania** — 1
+90. **Ivory Coast** — 1
+91. **Zambia** — 1
+92. **Ecuador** — 1
+93. **Cyprus** — 1
+94. **Costa Rica** — 1
+95. **Uganda** — 1
+96. **Bahrain** — 1
+97. **Venezuela** — 1
+98. **Ethiopia** — 1
 99. **Uruguay** — 1
 100. **Democratic Republic of the Congo** — 1
 101. **Cayman Islands** — 1
