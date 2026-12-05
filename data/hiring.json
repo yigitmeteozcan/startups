@@ -13492,64 +13492,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-rutter",
-    "source": "yc",
-    "name": "Rutter",
-    "description": "The Unified API for Business Financial Data",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/58546f561c6a3cd285083ee0d5e1c3c9c285fcb2.png",
-    "website": "https://rutter.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/rutter",
-    "location": "New York City, NY, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Engineering, Product and Design",
-      "Developer Tools",
-      "Fintech"
-    ],
-    "year": 2019,
-    "program": "YC Summer 2019",
-    "programSlugs": [
-      "yc-summer-2019"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 24,
-    "isHiring": true,
-    "stage": "Growth",
-    "formerNames": [
-      "Lang API",
-      "Omnition",
-      "Prowess"
-    ],
-    "founders": [
-      {
-        "name": "Eric Yu",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/eric-yu-9b5262116/",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92e7da1e5fbcf004508eadcb63e14c53b3006b9d.jpg"
-      },
-      {
-        "name": "Peter Zhou",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/peter-zhou-0aa986110/",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3b13f6b2c10877741cecc26e4f114e2b3ce4f96c.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "yc-directshifts",
     "source": "yc",
     "name": "DirectShifts",
@@ -15892,7 +15834,7 @@
     "id": "yc-postera",
     "source": "yc",
     "name": "PostEra",
-    "description": "Medicinal Chemistry powered by Machine Learning",
+    "description": "PostEra is building an AI-first biotech. We use Proton, our AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f01f8ef89abde929fff3e9924c177906b679828.png",
     "website": "https://postera.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/postera",
@@ -24912,6 +24854,57 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-bluumbio",
+    "source": "yc",
+    "name": "BLUUMBIO",
+    "description": "We make bacteria and plants that clean up pollution.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6ab459fbbd7388fc0c0bce2a0543bcf07bd6fdc4.png",
+    "website": "http://www.bluumbio.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/bluumbio",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Industrial Bio",
+      "Biotech",
+      "Sustainability"
+    ],
+    "year": 2021,
+    "program": "YC Summer 2021",
+    "programSlugs": [
+      "yc-summer-2021"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 5,
+    "isHiring": true,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Katherine French",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/katherine-french-a8452b1b4/",
+        "bio": "I am a biologist dedicated to developing new technologies that harness nature to clean up the environment. I completed my PhD in the Department of Plant Sciences at Oxford University in 2016. Since then, I have worked at UC Berkeley and Lawrence Berkeley National Lab to engineer organisms for bioremediation and to understand the environmental effects of genetically engineered bacteria and plants. BluumBio combines my passion for sustainability with my commitment to bioinovation.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5932058fd8d3a8eabcdd9590c5770ca4c0963183.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ]
   },
   {
     "id": "yc-rivia-ai",
@@ -36797,58 +36790,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-miracle",
-    "source": "yc",
-    "name": "Miracle",
-    "description": "Accelerate clinical trials with real-time, actionable insights",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4bbcd93f0821e31fecead8f052d145aebf375360.png",
-    "website": "http://www.miracleml.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/miracle",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Healthcare",
-      "Drug Discovery and Delivery",
-      "SaaS",
-      "Biotech"
-    ],
-    "year": 2023,
-    "program": "YC Winter 2023",
-    "programSlugs": [
-      "yc-winter-2023"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 7,
-    "isHiring": true,
-    "stage": "Early",
-    "formerNames": [
-      "Miracle Health"
-    ],
-    "founders": [
-      {
-        "name": "Jin Kim",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/jinkimx10/",
-        "bio": "Founder & CEO of Miracle | Former US Archery Team | MIT",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e97bf55bc790777059bb0e762555118288873f5b.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "yc-reflex",
     "source": "yc",
     "name": "Reflex",
@@ -39695,7 +39636,9 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Human Resources",
       "SaaS",
+      "Recruiting",
       "HR Tech",
       "AI",
       "Marketing"
@@ -43264,6 +43207,66 @@
     },
     "extra": {},
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-decoda-health",
+    "source": "yc",
+    "name": "Decoda Health",
+    "description": "The all-in-one EMR built for med spas and elective care",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7f3b1efd47e85f38279cafba940ec0988913d113.png",
+    "website": "https://decodahealth.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/decoda-health",
+    "location": "Toronto, ON, Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Healthcare IT",
+      "SaaS",
+      "Digital health",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 19,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Heal Financial"
+    ],
+    "founders": [
+      {
+        "name": "Daniyal Afzal",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/daniyalafzal",
+        "bio": "Cofounder @ Decoda Health (YC S23)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5c5240e8e3feb87f9d68a9df8c83c9f8b0b8f763.jpg"
+      },
+      {
+        "name": "Kevin Cheng",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/kevincheng97",
+        "bio": "Co-founder of Decoda Health (S23)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c67c471e5b015c8ffc97b7cde0d6868c7d867c4d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
     "alsoIn": []
   },
   {
@@ -76305,7 +76308,7 @@
     "source": "yc",
     "name": "Copperlane",
     "description": "Agentic Mortgage Origination",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f6c74fb63a006045b5124e1949931ca658a4aafd.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0ae7cb47cf482b475cfbdace70f9b4bccc53fc4e.png",
     "website": "https://www.copperlane.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/copperlane",
     "location": "San Francisco, CA, USA",
@@ -76313,7 +76316,9 @@
     "subregion": "",
     "tags": [
       "Fintech",
-      "Credit and Lending"
+      "Credit and Lending",
+      "Lending",
+      "AI Assistant"
     ],
     "year": 2026,
     "program": "YC Winter 2026",
@@ -76325,7 +76330,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 4,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -78788,7 +78793,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 5,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -83060,6 +83065,66 @@
         "twitter": "https://x.com/kstanuj",
         "bio": "19, Founder & CTO @ Edviro (YC S26). Prev. at RTX. Scaled a digital presence agency to 20k revenue in high school. Programming since age 9",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96aabcf62bd08eff9921363a085eb3a930988175.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-experiential-labs",
+    "source": "yc",
+    "name": "Experiential Labs",
+    "description": "Open source AI gateway that turns your traffic into better models",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/716e828c9efd6efe6da64574ff67dd5bfa0c2a25.png",
+    "website": "https://experientiallabs.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/experiential-labs",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Reinforcement Learning",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Resolute Labs"
+    ],
+    "founders": [
+      {
+        "name": "Kion Fallah",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/kfallah",
+        "twitter": "https://x.com/okfallah",
+        "bio": "Co-founder and CEO of Experiential Labs. Previously Staff Research Scientist at Waabi leading the mixed reality simulation team. PhD in Machine Learning from Georgia Tech focused on synthetic data.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eb099f2fb8bbfee19779eae1dae81307ea85d07d.jpg"
+      },
+      {
+        "name": "Silen Naihin",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/silen-naihin",
+        "twitter": "https://twitter.com/silennai",
+        "bio": "Built and grew AutoGPT to 160k stars. Did AI for science at the DOE. Previously cofounded Stackwise (was in W24) and various founding AI eng roles. Did continual learning, interp, and evals research.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b68b10165c34092f3bb0c78caccfa5794a625212.jpg"
       }
     ],
     "social": {

@@ -1,15 +1,15 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-04._
+_Auto-generated from the dataset on 2026-12-05._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,335** |
+| Total companies | **23,336** |
 | 🦄 Unicorns ($1B+) | **122** |
-| 💰 Exits | **2926** |
+| 💰 Exits | **2930** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **22,054** |
-| Current session | **64** |
+| Current session | **65** |
 
 ## By source
 
@@ -17,7 +17,7 @@ _Auto-generated from the dataset on 2026-12-04._
 |---|---|
 | yc | 6,430 |
 | plugandplay | 5,668 |
-| techstars | 5,205 |
+| techstars | 5,206 |
 | 500 | 2,243 |
 | antler | 1,099 |
 | sosv | 792 |
@@ -60,13 +60,13 @@ _Auto-generated from the dataset on 2026-12-04._
 2023  ███████████████████████████░ 1787
 2024  ████████████████████████████ 1852
 2025  █████████████████████░░░░░░░ 1421
-2026  ███████████████████░░░░░░░░░ 1254
+2026  ███████████████████░░░░░░░░░ 1255
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 28
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12186
+1. **United States** — 12187
 2. **Japan** — 2851
 3. **United Kingdom** — 1233
 4. **Canada** — 825
@@ -88,7 +88,7 @@ _Auto-generated from the dataset on 2026-12-04._
 3. **New York City** — 410
 4. **London** — 316
 5. **San Francisco** — 183
-6. **Los Angeles** — 138
+6. **Los Angeles** — 139
 7. **Boston** — 123
 8. **Seattle** — 120
 9. **Paris** — 116
@@ -118,12 +118,12 @@ _Auto-generated from the dataset on 2026-12-04._
 
 ## Top industries
 1. **Fintech** — 2961
-2. **AI** — 1958
+2. **AI** — 1959
 3. **SaaS** — 1760
 4. **Artificial intelligence and machine learning** — 1677
 5. **Mobile** — 1164
 6. **Consumer** — 1130
-7. **Healthcare** — 1015
+7. **Healthcare** — 1016
 8. **Infrastructure** — 769
 9. **Developer Tools** — 754
 10. **Industrials** — 714
@@ -139,7 +139,7 @@ _Auto-generated from the dataset on 2026-12-04._
 20. **Brand & Retail** — 439
 
 ## By region
-1. **Americas** — 5692
+1. **Americas** — 5693
 2. **United States of America** — 4803
 3. **Asia** — 3113
 4. **Europe** — 1027
