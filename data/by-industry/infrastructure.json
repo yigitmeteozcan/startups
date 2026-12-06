@@ -30710,7 +30710,8 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Infrastructure"
+      "Infrastructure",
+      "AI"
     ],
     "year": 2026,
     "program": "YC Winter 2026",
@@ -30722,7 +30723,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -31424,7 +31425,7 @@
     "id": "yc-the-token-company",
     "source": "yc",
     "name": "The Token Company",
-    "description": "Compression middleware that improves LLM outputs",
+    "description": "Continual Learning",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4b6d23e94e331354b9f326725df83ff557b97c1a.png",
     "website": "https://thetokencompany.com",
     "sourceUrl": "https://www.ycombinator.com/companies/the-token-company",
@@ -31444,7 +31445,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 4,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -31570,6 +31571,55 @@
         "linkedin": "https://www.linkedin.com/in/wasi-ahmed05/",
         "bio": "Founder @ Maven | CS @ UC Berkeley | Prev Amazon",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/98c75b042730b4b0557b8c1e9ce893902f796dbf.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-polymorph",
+    "source": "yc",
+    "name": "Polymorph",
+    "description": "Self-Deploying Custom Security Tooling and Agent Platform",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/af2182548989fa235c8008d9a0adbb85f447cb83.png",
+    "website": "https://usepolymorph.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/polymorph",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Security",
+      "Security Orchestration, Automation and Response (SOAR)",
+      "Cybersecurity",
+      "Infrastructure"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Andrew Sy",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/andrew-sy",
+        "bio": "Building Polymorph previously built Scale AI's ML inference infra (10mil+ calls/day), ex-Meta, Opal",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/798d2b4a0f31fa8e88a40756a446823e81195ffa.jpg"
       }
     ],
     "social": {
@@ -32122,7 +32172,9 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Infrastructure"
+      "Infrastructure",
+      "Cloud Computing",
+      "AI"
     ],
     "year": 2026,
     "program": "YC Spring 2026",
@@ -32134,7 +32186,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 1,
+    "teamSize": 8,
     "isHiring": true,
     "stage": "Growth",
     "founders": [
@@ -36951,13 +37003,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-clusy-inc",
+    "id": "yc-fluid",
     "source": "yc",
-    "name": "Clusy Inc.",
-    "description": "Portable, stateful compute for AI training",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
+    "name": "Fluid",
+    "description": "Portable, stateful compute for AI workloads",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png",
     "website": "https://fluid.sh/",
-    "sourceUrl": "https://www.ycombinator.com/companies/clusy-inc",
+    "sourceUrl": "https://www.ycombinator.com/companies/fluid",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -36975,15 +37027,19 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
+    "formerNames": [
+      "Clusy Inc."
+    ],
     "founders": [
       {
         "name": "Ju Lin",
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/linju/",
         "twitter": "https://x.com/urjr1",
-        "bio": "Founder/CEO at Clusy Inc. Previously co-founder & CTO at EmoBay Limited. Graduated from Imperial College London and The Hong Kong Polytechnic University. Before startups, I worked on satellite, aerodynamics and NLP research, built Formula Student race cars and spent plenty of time on tennis courts",
+        "bio": "Founder/CEO at Fluid. Prev. CS at Imperial and Aero at HKPolyU. Before startups, I worked on satellite, aerodynamics and NLP research, built Formula Student race cars and spent plenty of time on tennis courts",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db80210fe6b10978378864e1b528a59079803cf3.jpg"
       },
       {
@@ -36999,7 +37055,7 @@
         "role": "Founder/CTO",
         "linkedin": "https://www.linkedin.com/in/eldar-hasanov",
         "twitter": "https://x.com/eldar_hsnv",
-        "bio": "Co-founder & CTO at Clusy. Studied CS at UC Berkeley and earned an MSc from Imperial College London. Previously published research on distributed AI training infrastructure with NVIDIA, researched LLM architectures at USC, and applied ML to interstellar dust analysis with NASA.",
+        "bio": "Founder & CTO at Fluid. Studied CS at UC Berkeley and did an MSc in Computing from Imperial College London. Previously published research on distributed AI training infrastructure with NVIDIA, researched novel LLM architectures at USC, and applied ML to interstellar dust analysis with NASA.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3c585c271b276bedbb7c045c83e662bb68709483.jpg"
       }
     ],

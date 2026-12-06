@@ -410,27 +410,34 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-ejenta",
+    "id": "alchemist-avid-secure-inc",
     "source": "alchemist",
-    "name": "Ejenta",
-    "description": "Applying NASA-licensed AI to remote health monitoring",
+    "name": "Avid Secure Inc.",
+    "description": "Combines the power of AI and automation to simplify compliance, governance, and security monitoring for public cloud.",
     "logo": "",
     "website": "",
-    "location": "San Francisco, CA, USA",
+    "location": "Fremont, CA, USA",
     "region": "",
     "subregion": "",
     "tags": [],
-    "year": 2018,
+    "year": 2017,
     "program": "Alchemist Class 20",
     "programSlugs": [
       "alchemist"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
-    "founders": [],
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Nikhil Gupta",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -479,10 +486,10 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-tangent-ai",
+    "id": "alchemist-nunetz-inc",
     "source": "alchemist",
-    "name": "Tangent.ai",
-    "description": "Enabling Personalization for a Cookie-Less World",
+    "name": "Nunetz, Inc.",
+    "description": "Platform for collecting, visualizing, and analyzing big medical data",
     "logo": "",
     "website": "",
     "location": "San Francisco, CA, USA",
@@ -499,96 +506,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSizeRange": "11-50",
-    "founders": [
-      {
-        "name": "Mayank Kumar",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-gridline-ai",
-    "source": "alchemist",
-    "name": "Gridline AI",
-    "description": "AI-Powered platform to connect energy projects to financing companies, automating the financial due diligence processes. ",
-    "logo": "",
-    "website": "",
-    "location": "Palo Alto, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2018,
-    "program": "Alchemist Class 20",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Team: Michele Lunati",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-avid-secure-inc",
-    "source": "alchemist",
-    "name": "Avid Secure Inc.",
-    "description": "Combines the power of AI and automation to simplify compliance, governance, and security monitoring for public cloud.",
-    "logo": "",
-    "website": "",
-    "location": "Fremont, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2017,
-    "program": "Alchemist Class 20",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Nikhil Gupta",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -648,10 +566,10 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-nunetz-inc",
+    "id": "alchemist-ejenta",
     "source": "alchemist",
-    "name": "Nunetz, Inc.",
-    "description": "Platform for collecting, visualizing, and analyzing big medical data",
+    "name": "Ejenta",
+    "description": "Applying NASA-licensed AI to remote health monitoring",
     "logo": "",
     "website": "",
     "location": "San Francisco, CA, USA",
@@ -669,6 +587,47 @@
     "isCurrentSession": false,
     "status": "active",
     "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-tangent-ai",
+    "source": "alchemist",
+    "name": "Tangent.ai",
+    "description": "Enabling Personalization for a Cookie-Less World",
+    "logo": "",
+    "website": "",
+    "location": "San Francisco, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "Alchemist Class 20",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "11-50",
+    "founders": [
+      {
+        "name": "Mayank Kumar",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -713,6 +672,47 @@
       "country": ""
     },
     "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-gridline-ai",
+    "source": "alchemist",
+    "name": "Gridline AI",
+    "description": "AI-Powered platform to connect energy projects to financing companies, automating the financial due diligence processes. ",
+    "logo": "",
+    "website": "",
+    "location": "Palo Alto, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "Alchemist Class 20",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Team: Michele Lunati",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
     "alsoIn": []
   }
 ]

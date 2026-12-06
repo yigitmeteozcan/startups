@@ -1,6 +1,6 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-05._
+_Auto-generated from the dataset on 2026-12-06._
 
 | Metric | Count |
 |---|---|
@@ -118,13 +118,13 @@ _Auto-generated from the dataset on 2026-12-05._
 
 ## Top industries
 1. **Fintech** — 2961
-2. **AI** — 1959
+2. **AI** — 1961
 3. **SaaS** — 1760
 4. **Artificial intelligence and machine learning** — 1677
 5. **Mobile** — 1164
 6. **Consumer** — 1130
 7. **Healthcare** — 1016
-8. **Infrastructure** — 769
+8. **Infrastructure** — 770
 9. **Developer Tools** — 754
 10. **Industrials** — 714
 11. **Health & Longevity** — 660

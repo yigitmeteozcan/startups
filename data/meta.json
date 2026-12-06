@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:49:26.788Z",
+  "generatedAt": "2026-12-06T15:51:09.785Z",
   "sources": [
     {
       "name": "500",
@@ -7,7 +7,7 @@
       "site": "https://500.co/portfolio",
       "count": 2243,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
       "note": "1 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -16,8 +16,8 @@
       "site": "https://www.ycombinator.com/companies",
       "count": 6430,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
-      "note": "15 no longer listed upstream (kept, flagged listed:false)"
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
+      "note": "16 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "plugandplay",
@@ -34,8 +34,8 @@
       "site": "https://www.techstars.com/portfolio",
       "count": 5206,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
-      "note": "1 new; 16 no longer listed upstream (kept, flagged listed:false)"
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
+      "note": "16 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "antler",
@@ -43,7 +43,7 @@
       "site": "https://www.antler.co/portfolio",
       "count": 1099,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
       "note": "28 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -52,7 +52,7 @@
       "site": "https://sosv.com/portfolio/",
       "count": 792,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
       "note": "1 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -61,7 +61,7 @@
       "site": "https://www.joinef.com/portfolio/",
       "count": 546,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
       "note": "2 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -70,7 +70,7 @@
       "site": "https://www.alchemistaccelerator.com/portfolio",
       "count": 514,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
       "note": "1 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -79,7 +79,7 @@
       "site": "https://speedrun.a16z.com/companies",
       "count": 322,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
       "note": "1 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -87,9 +87,9 @@
       "label": "İTÜ Çekirdek",
       "site": "https://girisimler.itucekirdek.com/",
       "count": 229,
-      "status": "live",
+      "status": "cached",
       "lastLiveFetch": "2026-12-05T15:49:26.788Z",
-      "note": ""
+      "note": "İTÜ Çekirdek directory returned no startups"
     },
     {
       "name": "sparklabs",
@@ -97,7 +97,7 @@
       "site": "https://www.sparklabs.co.kr/en/portfolio",
       "count": 186,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
       "note": ""
     },
     {
@@ -106,7 +106,7 @@
       "site": "https://fi.co/graduates",
       "count": 101,
       "status": "live",
-      "lastLiveFetch": "2026-12-05T15:49:26.788Z",
+      "lastLiveFetch": "2026-12-06T15:51:09.785Z",
       "note": ""
     }
   ],
@@ -4795,7 +4795,7 @@
       {
         "name": "AI",
         "slug": "ai",
-        "count": 1959,
+        "count": 1961,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ai.json"
       },
       {
@@ -4831,7 +4831,7 @@
       {
         "name": "Infrastructure",
         "slug": "infrastructure",
-        "count": 769,
+        "count": 770,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/infrastructure.json"
       },
       {
@@ -5075,16 +5075,16 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/marketing.json"
       },
       {
+        "name": "Cybersecurity",
+        "slug": "cybersecurity",
+        "count": 245,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cybersecurity.json"
+      },
+      {
         "name": "Health Tech",
         "slug": "health-tech",
         "count": 245,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/health-tech.json"
-      },
-      {
-        "name": "Cybersecurity",
-        "slug": "cybersecurity",
-        "count": 244,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cybersecurity.json"
       },
       {
         "name": "Enterprise & AI",
@@ -5207,16 +5207,16 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/real-estate-and-construction.json"
       },
       {
+        "name": "Security",
+        "slug": "security",
+        "count": 166,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/security.json"
+      },
+      {
         "name": "Retail",
         "slug": "retail",
         "count": 166,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/retail.json"
-      },
-      {
-        "name": "Security",
-        "slug": "security",
-        "count": 165,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/security.json"
       },
       {
         "name": "Mobility tech",
@@ -5651,16 +5651,16 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/augmented-reality.json"
       },
       {
+        "name": "Cloud Computing",
+        "slug": "cloud-computing",
+        "count": 66,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cloud-computing.json"
+      },
+      {
         "name": "Beauty",
         "slug": "beauty",
         "count": 65,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/beauty.json"
-      },
-      {
-        "name": "Cloud Computing",
-        "slug": "cloud-computing",
-        "count": 65,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cloud-computing.json"
       },
       {
         "name": "Automotive",
@@ -6221,6 +6221,12 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nonprofit.json"
       },
       {
+        "name": "Databases",
+        "slug": "databases",
+        "count": 27,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/databases.json"
+      },
+      {
         "name": "Customer Success",
         "slug": "customer-success",
         "count": 27,
@@ -6243,12 +6249,6 @@
         "slug": "dev-tools-devops",
         "count": 27,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/dev-tools-devops.json"
-      },
-      {
-        "name": "Databases",
-        "slug": "databases",
-        "count": 26,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/databases.json"
       },
       {
         "name": "Banking as a Service",
@@ -7727,6 +7727,12 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/weather.json"
       },
       {
+        "name": "Security Orchestration, Automation and Response (SOAR)",
+        "slug": "security-orchestration-automation-and-response-soar",
+        "count": 3,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/security-orchestration-automation-and-response-soar.json"
+      },
+      {
         "name": "Cultured Meat",
         "slug": "cultured-meat",
         "count": 3,
@@ -7899,12 +7905,6 @@
         "slug": "iot-security",
         "count": 2,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/iot-security.json"
-      },
-      {
-        "name": "Security Orchestration, Automation and Response (SOAR)",
-        "slug": "security-orchestration-automation-and-response-soar",
-        "count": 2,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/security-orchestration-automation-and-response-soar.json"
       },
       {
         "name": "Autonomous Shipping",

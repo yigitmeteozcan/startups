@@ -978,7 +978,7 @@
     "id": "yc-datanode",
     "source": "yc",
     "name": "DataNode",
-    "description": "Quant models for the physical world",
+    "description": "Quantitative models for physical markets",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/92a9fbb5f568a74e91b6062e29764cec118e28b3.png",
     "website": "https://datanodelabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/datanode",
@@ -1031,13 +1031,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-clusy-inc",
+    "id": "yc-fluid",
     "source": "yc",
-    "name": "Clusy Inc.",
-    "description": "Portable, stateful compute for AI training",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
+    "name": "Fluid",
+    "description": "Portable, stateful compute for AI workloads",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png",
     "website": "https://fluid.sh/",
-    "sourceUrl": "https://www.ycombinator.com/companies/clusy-inc",
+    "sourceUrl": "https://www.ycombinator.com/companies/fluid",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -1055,15 +1055,19 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
+    "formerNames": [
+      "Clusy Inc."
+    ],
     "founders": [
       {
         "name": "Ju Lin",
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/linju/",
         "twitter": "https://x.com/urjr1",
-        "bio": "Founder/CEO at Clusy Inc. Previously co-founder & CTO at EmoBay Limited. Graduated from Imperial College London and The Hong Kong Polytechnic University. Before startups, I worked on satellite, aerodynamics and NLP research, built Formula Student race cars and spent plenty of time on tennis courts",
+        "bio": "Founder/CEO at Fluid. Prev. CS at Imperial and Aero at HKPolyU. Before startups, I worked on satellite, aerodynamics and NLP research, built Formula Student race cars and spent plenty of time on tennis courts",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db80210fe6b10978378864e1b528a59079803cf3.jpg"
       },
       {
@@ -1079,7 +1083,7 @@
         "role": "Founder/CTO",
         "linkedin": "https://www.linkedin.com/in/eldar-hasanov",
         "twitter": "https://x.com/eldar_hsnv",
-        "bio": "Co-founder & CTO at Clusy. Studied CS at UC Berkeley and earned an MSc from Imperial College London. Previously published research on distributed AI training infrastructure with NVIDIA, researched LLM architectures at USC, and applied ML to interstellar dust analysis with NASA.",
+        "bio": "Founder & CTO at Fluid. Studied CS at UC Berkeley and did an MSc in Computing from Imperial College London. Previously published research on distributed AI training infrastructure with NVIDIA, researched novel LLM architectures at USC, and applied ML to interstellar dust analysis with NASA.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3c585c271b276bedbb7c045c83e662bb68709483.jpg"
       }
     ],
