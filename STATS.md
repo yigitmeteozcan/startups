@@ -1,15 +1,15 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-06._
+_Auto-generated from the dataset on 2026-12-07._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,336** |
+| Total companies | **23,346** |
 | 🦄 Unicorns ($1B+) | **122** |
-| 💰 Exits | **2930** |
+| 💰 Exits | **2931** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,054** |
-| Current session | **65** |
+| 👤 Founder profiles | **22,058** |
+| Current session | **56** |
 
 ## By source
 
@@ -18,8 +18,8 @@ _Auto-generated from the dataset on 2026-12-06._
 | yc | 6,430 |
 | plugandplay | 5,668 |
 | techstars | 5,206 |
-| 500 | 2,243 |
-| antler | 1,099 |
+| 500 | 2,244 |
+| antler | 1,108 |
 | sosv | 792 |
 | ef | 546 |
 | alchemist | 514 |
@@ -59,27 +59,27 @@ _Auto-generated from the dataset on 2026-12-06._
 2022  ██████████████████████████░░ 1691
 2023  ███████████████████████████░ 1787
 2024  ████████████████████████████ 1852
-2025  █████████████████████░░░░░░░ 1421
+2025  █████████████████████░░░░░░░ 1422
 2026  ███████████████████░░░░░░░░░ 1255
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 28
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12187
+1. **United States** — 12188
 2. **Japan** — 2851
-3. **United Kingdom** — 1233
-4. **Canada** — 825
+3. **United Kingdom** — 1234
+4. **Canada** — 824
 5. **India** — 521
 6. **Singapore** — 483
-7. **Germany** — 393
+7. **Germany** — 392
 8. **France** — 368
 9. **South Korea** — 361
 10. **Turkey** — 271
 11. **Israel** — 247
 12. **Australia** — 238
 13. **Mexico** — 225
-14. **United Arab Emirates** — 170
+14. **United Arab Emirates** — 171
 15. **Netherlands** — 134
 
 ## Top cities
@@ -102,7 +102,7 @@ _Auto-generated from the dataset on 2026-12-06._
 ## Top programs
 1. **Plug and Play** — 5668
 2. **500 Global** — 1403
-3. **Antler** — 1099
+3. **Antler** — 1108
 4. **Entrepreneur First** — 546
 5. **YC Winter 2022** — 398
 6. **YC Summer 2021** — 390
@@ -117,10 +117,10 @@ _Auto-generated from the dataset on 2026-12-06._
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2961
+1. **Fintech** — 2964
 2. **AI** — 1961
 3. **SaaS** — 1760
-4. **Artificial intelligence and machine learning** — 1677
+4. **Artificial intelligence and machine learning** — 1678
 5. **Mobile** — 1164
 6. **Consumer** — 1130
 7. **Healthcare** — 1016
@@ -140,25 +140,25 @@ _Auto-generated from the dataset on 2026-12-06._
 
 ## By region
 1. **Americas** — 5693
-2. **United States of America** — 4803
+2. **United States of America** — 4804
 3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 225
+9. **United Kingdom** — 226
 10. **India** — 218
-11. **Canada** — 216
+11. **Canada** — 215
 12. **Latin America** — 163
 13. **Middle East** — 157
-14. **Unspecified** — 117
+14. **Unspecified** — 116
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
 18. **France** — 80
-19. **Germany** — 77
-20. **Mexico** — 77
+19. **Mexico** — 77
+20. **Germany** — 76
 21. **Oceania** — 75
 22. **Remote** — 74
 23. **Brazil** — 69
@@ -202,15 +202,15 @@ _Auto-generated from the dataset on 2026-12-06._
 61. **New Zealand** — 3
 62. **Estonia** — 3
 63. **Belgium** — 3
-64. **Finland** — 3
-65. **East Asia** — 3
-66. **Japan** — 2
-67. **Portugal** — 2
-68. **Senegal** — 2
-69. **Ukraine** — 2
-70. **Croatia** — 2
-71. **Italy** — 2
-72. **Romania** — 2
+64. **Romania** — 3
+65. **Finland** — 3
+66. **East Asia** — 3
+67. **Japan** — 2
+68. **Portugal** — 2
+69. **Senegal** — 2
+70. **Ukraine** — 2
+71. **Croatia** — 2
+72. **Italy** — 2
 73. **Bulgaria** — 2
 74. **Georgia** — 2
 75. **Taiwan** — 2

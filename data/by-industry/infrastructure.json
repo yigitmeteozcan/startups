@@ -8719,7 +8719,9 @@
     ],
     "year": 2024,
     "program": "Techstars Founder Catalyst Alabama, Techstars WaterTech & Sustainability",
-    "programSlugs": [],
+    "programSlugs": [
+      "tuscaloosa"
+    ],
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8757,7 +8759,9 @@
     ],
     "year": 2024,
     "program": "Techstars Founder Catalyst Alabama, Techstars WaterTech & Sustainability",
-    "programSlugs": [],
+    "programSlugs": [
+      "tuscaloosa"
+    ],
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8798,7 +8802,9 @@
     ],
     "year": 2024,
     "program": "Techstars Founder Catalyst Alabama, Techstars WaterTech & Sustainability",
-    "programSlugs": [],
+    "programSlugs": [
+      "tuscaloosa"
+    ],
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22995,55 +23001,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-hegel-ai",
-    "source": "yc",
-    "name": "Hegel AI",
-    "description": "Open source tools for developing generative AI applications",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d4c1505ac12ec772ffd315c1efa3139c51ae9e35.png",
-    "website": "https://hegel-ai.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/hegel-ai",
-    "location": "New York City, NY, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Infrastructure"
-    ],
-    "year": 2023,
-    "program": "YC Summer 2023",
-    "programSlugs": [
-      "yc-summer-2023"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Moxi: Model Exchange Infrastructure"
-    ],
-    "founders": [
-      {
-        "name": "Kevin Tse",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/kevin-tse-35051367",
-        "bio": "Building open-source developer tools for large language models at Hegel AI. Happy to connect and chat about how your company is using AI and LLMs!",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4bb49f02a2ada149717f9ffc989cc10d608f0233.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "yc-hiro",
     "source": "yc",
     "name": "Hiro",
@@ -28963,7 +28920,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/907a43235986d6f57ceffcf97d5210b7d662533b.png",
     "website": "https://www.riverbank.sh/",
     "sourceUrl": "https://www.ycombinator.com/companies/riverbank",
-    "location": "Boston, MA, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -32883,7 +32840,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3cd0619758d7e852f6674fba763a0d1167fa4a69.png",
     "website": "https://agentphone.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/agentphone",
-    "location": "San Francisco, CA, USA",
+    "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -36557,7 +36514,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cd6be2cf6a34817d94716dd43cba7de917787b78.png",
     "website": "https://www.useterse.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/useterse",
-    "location": "New York City, NY, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -37069,6 +37026,57 @@
     "firstSeen": "2026-11-30",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-hegel-ai",
+    "source": "yc",
+    "name": "Hegel AI",
+    "description": "Open source tools for developing generative AI applications",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d4c1505ac12ec772ffd315c1efa3139c51ae9e35.png",
+    "website": "https://hegel-ai.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/hegel-ai",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Moxi: Model Exchange Infrastructure"
+    ],
+    "founders": [
+      {
+        "name": "Kevin Tse",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/kevin-tse-35051367",
+        "bio": "Building open-source developer tools for large language models at Hegel AI. Happy to connect and chat about how your company is using AI and LLMs!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4bb49f02a2ada149717f9ffc989cc10d608f0233.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-07"
   },
   {
     "id": "yc-uno-wallet",

@@ -21495,7 +21495,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/obsidiasemi",
@@ -21535,7 +21535,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/sunzuai",
@@ -21575,7 +21575,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/shepherd-space-systems",
@@ -21615,7 +21615,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/pikkolo-assembly",
@@ -21657,7 +21657,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/patrol-6",
@@ -21699,7 +21699,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/getnaviapp",
@@ -27805,7 +27805,9 @@
     ],
     "year": 2025,
     "program": "USC and Techstars Accelerator, USC and Techstars University Catalyst",
-    "programSlugs": [],
+    "programSlugs": [
+      "los-angeles-university-catalyst"
+    ],
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -31447,6 +31449,44 @@
     "extra": {
       "city": "Somerville",
       "state_province": "Massachusetts",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "techstars-docufi",
+    "source": "techstars",
+    "name": "docufi",
+    "description": "AI for high finance to automate investment materials",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_fd105946f5345fc187adf390b.png",
+    "website": "https://docufi.ai",
+    "location": "Longwood, Florida, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Techstars Miami powered by J.P. Morgan",
+    "programSlugs": [
+      "miami-jp-morgan"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Longwood",
+      "state_province": "Florida",
       "country": "United States"
     },
     "country": "United States",
@@ -35603,7 +35643,8 @@
     "year": 2024,
     "program": "Techstars Columbus Powered by The Ohio State University, Techstars Founder Catalyst Alabama",
     "programSlugs": [
-      "ohio-state-university-accelerator"
+      "ohio-state-university-accelerator",
+      "tuscaloosa"
     ],
     "isExit": false,
     "isUnicorn": false,
