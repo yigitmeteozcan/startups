@@ -2373,7 +2373,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 100,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -3108,7 +3108,7 @@
     "id": "yc-curvenote",
     "source": "yc",
     "name": "Curvenote",
-    "description": "Communication and publishing tools for scientists",
+    "description": "The scientific content management system for R&D teams",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/56f531ce89455eab6a0bf0b30ef439c5d9cd9b78.png",
     "website": "https://curvenote.com",
     "sourceUrl": "https://www.ycombinator.com/companies/curvenote",
@@ -3120,7 +3120,8 @@
       "Healthcare IT",
       "Documents",
       "Developer Tools",
-      "SaaS"
+      "SaaS",
+      "Biotech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -3132,7 +3133,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 8,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -8173,62 +8174,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-firstsupport-ai",
-    "source": "yc",
-    "name": "FirstSupport.ai",
-    "description": "AI Assistant for Customer Support",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/190c3ac06e53c62124919e1986a344ec51b69fea.png",
-    "website": "https://firstsupport.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/firstsupport-ai",
-    "location": "Bandung, West Java, Indonesia; Remote",
-    "region": "Indonesia",
-    "subregion": "",
-    "tags": [
-      "Operations",
-      "SaaS",
-      "Customer Support",
-      "AI",
-      "AI Assistant"
-    ],
-    "year": 2021,
-    "program": "YC Winter 2021",
-    "programSlugs": [
-      "yc-winter-2021"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 4,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Chatbiz.id",
-      "Chatbiz",
-      "Arbofinance"
-    ],
-    "founders": [
-      {
-        "name": "Terry Djony",
-        "role": "Founder",
-        "linkedin": "",
-        "twitter": "https://twitter.com/Terry_Djony",
-        "bio": "I'm Terry. > grew up in a small city (Lampung) in Indonesia > at age 13, taught myself software engineering by reading books and building CMS > got into top tech university in Indonesia > built my first company, a chatbot development agency, during third year of college > chose to drop out of uni & focus on tech startup full-time since 2021",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83ff3e7903bfce986b87b9b552ca8955cd2ae49b.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "Indonesia",
-    "alsoIn": []
-  },
-  {
     "id": "yc-purpose-finance",
     "source": "yc",
     "name": "Purpose Finance",
@@ -9994,7 +9939,7 @@
     "status": "active",
     "teamSize": 95,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "founders": [
       {
         "name": "Evyatar Ben Artzi",
@@ -13103,8 +13048,8 @@
     "id": "yc-ontop",
     "source": "yc",
     "name": "Ontop",
-    "description": "Simplifying hiring and payments for the global workforce",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5dbb79988f18a52e0b199ca7f510d224c687729f.png",
+    "description": "How global talent gets paid",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7d3e04a281612b8c346c20d0640d191c68639f5b.png",
     "website": "https://www.getontop.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ontop",
     "location": "Miami, FL, USA; Remote",
@@ -13112,8 +13057,9 @@
     "subregion": "",
     "tags": [
       "Fintech",
-      "SaaS",
-      "HR Tech"
+      "Payments",
+      "HR Tech",
+      "SaaS"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -13125,9 +13071,9 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 186,
+    "teamSize": 128,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "TOP"
     ],
@@ -19441,5 +19387,63 @@
     "extra": {},
     "country": "Brazil",
     "alsoIn": []
+  },
+  {
+    "id": "yc-firstsupport-ai",
+    "source": "yc",
+    "name": "FirstSupport.ai",
+    "description": "AI Assistant for Customer Support",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/190c3ac06e53c62124919e1986a344ec51b69fea.png",
+    "website": "https://firstsupport.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/firstsupport-ai",
+    "location": "Bandung, West Java, Indonesia; Remote",
+    "region": "Indonesia",
+    "subregion": "",
+    "tags": [
+      "Operations",
+      "SaaS",
+      "Customer Support",
+      "AI",
+      "AI Assistant"
+    ],
+    "year": 2021,
+    "program": "YC Winter 2021",
+    "programSlugs": [
+      "yc-winter-2021"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Chatbiz.id",
+      "Chatbiz",
+      "Arbofinance"
+    ],
+    "founders": [
+      {
+        "name": "Terry Djony",
+        "role": "Founder",
+        "linkedin": "",
+        "twitter": "https://twitter.com/Terry_Djony",
+        "bio": "I'm Terry. > grew up in a small city (Lampung) in Indonesia > at age 13, taught myself software engineering by reading books and building CMS > got into top tech university in Indonesia > built my first company, a chatbot development agency, during third year of college > chose to drop out of uni & focus on tech startup full-time since 2021",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83ff3e7903bfce986b87b9b552ca8955cd2ae49b.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Indonesia",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
   }
 ]

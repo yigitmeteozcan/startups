@@ -1947,13 +1947,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-wordware",
+    "id": "yc-sauna",
     "source": "yc",
-    "name": "Wordware",
+    "name": "Sauna",
     "description": "AI agents you can rely on",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
-    "website": "https://wordware.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/wordware",
+    "website": "https://www.sauna.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/sauna",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -1962,7 +1962,8 @@
       "AIOps",
       "Developer Tools",
       "Infrastructure",
-      "AI"
+      "AI",
+      "AI Assistant"
     ],
     "year": 2024,
     "program": "YC Summer 2024",
@@ -1974,9 +1975,12 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
+    "teamSize": 20,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
+    "formerNames": [
+      "Wordware"
+    ],
     "founders": [
       {
         "name": "Filip Kozera",
@@ -2002,6 +2006,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": []
   },
@@ -3931,7 +3936,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -4149,5 +4154,66 @@
     "firstSeen": "2026-11-30",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-wordware",
+    "source": "yc",
+    "name": "Wordware",
+    "description": "AI agents you can rely on",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
+    "website": "https://wordware.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/wordware",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "AIOps",
+      "Developer Tools",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 15,
+    "isHiring": true,
+    "stage": "Growth",
+    "founders": [
+      {
+        "name": "Filip Kozera",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rafaell0pez/",
+        "twitter": "https://twitter.com/kozerafilip",
+        "bio": "Cofounder and CEO at Wordware -- an IDE for Natural Language Programming and Agent Orchestration. Previously I cofounded and exited KRISTALIC, which tried to augment the human memory. Before that, I studied Deep Learning at Cambridge. The most interesting fact about me outside of work is that I travelled to 103 countries and was part of multiple high-altitude mountaineering expeditions and rescue operations in Kyrgyzstan and Nepal. I also do sailing, paragliding, kitesurfing and boxing.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/97f0e2d2b3e5ed0937b9bcde43b6fc1d4d8b1177.jpg"
+      },
+      {
+        "name": "Robert Chandler",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/robertjhchandler",
+        "twitter": "https://twitter.com/bertie_ai",
+        "bio": "Robert Chandler is a founder & CTO at Wordware. He started his career as an early engineer at a self-driving car startup, Five AI, which was acquired by Bosch. Here he lead the Offline Perception team which accelerated the dev-test cycle through automated ground truthing and was awarded 5+ patents in the process. He has been in the AI space for over a decade since studying Information Engineering at the University of Cambridge.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a1a5c68c003591a1edfc51c175f2295bc1c399a6.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
   }
 ]

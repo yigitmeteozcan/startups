@@ -9806,7 +9806,7 @@
     "status": "acquired",
     "teamSize": 35,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Foobar",
       "Command Bar",
@@ -19579,13 +19579,13 @@
     "programSlugs": [
       "yc-summer-2023"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 10,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -33153,7 +33153,7 @@
     "id": "yc-paradev-formerly-superset",
     "source": "yc",
     "name": "Paradev (formerly Superset)",
-    "description": "Building self-improving software",
+    "description": "Open-source app for running Claude Code, Codex and other coding…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/paradev",
@@ -36080,6 +36080,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
+    "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
     "founders": [

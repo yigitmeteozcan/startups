@@ -1178,62 +1178,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-firstsupport-ai",
-    "source": "yc",
-    "name": "FirstSupport.ai",
-    "description": "AI Assistant for Customer Support",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/190c3ac06e53c62124919e1986a344ec51b69fea.png",
-    "website": "https://firstsupport.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/firstsupport-ai",
-    "location": "Bandung, West Java, Indonesia; Remote",
-    "region": "Indonesia",
-    "subregion": "",
-    "tags": [
-      "Operations",
-      "SaaS",
-      "Customer Support",
-      "AI",
-      "AI Assistant"
-    ],
-    "year": 2021,
-    "program": "YC Winter 2021",
-    "programSlugs": [
-      "yc-winter-2021"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 4,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Chatbiz.id",
-      "Chatbiz",
-      "Arbofinance"
-    ],
-    "founders": [
-      {
-        "name": "Terry Djony",
-        "role": "Founder",
-        "linkedin": "",
-        "twitter": "https://twitter.com/Terry_Djony",
-        "bio": "I'm Terry. > grew up in a small city (Lampung) in Indonesia > at age 13, taught myself software engineering by reading books and building CMS > got into top tech university in Indonesia > built my first company, a chatbot development agency, during third year of college > chose to drop out of uni & focus on tech startup full-time since 2021",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83ff3e7903bfce986b87b9b552ca8955cd2ae49b.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "Indonesia",
-    "alsoIn": []
-  },
-  {
     "id": "yc-platypus",
     "source": "yc",
     "name": "Platypus",
@@ -2539,7 +2483,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 20,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -6518,6 +6462,70 @@
     "alsoIn": []
   },
   {
+    "id": "yc-sauna",
+    "source": "yc",
+    "name": "Sauna",
+    "description": "AI agents you can rely on",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
+    "website": "https://www.sauna.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/sauna",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "AIOps",
+      "Developer Tools",
+      "Infrastructure",
+      "AI",
+      "AI Assistant"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 20,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Wordware"
+    ],
+    "founders": [
+      {
+        "name": "Filip Kozera",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rafaell0pez/",
+        "twitter": "https://twitter.com/kozerafilip",
+        "bio": "Cofounder and CEO at Wordware -- an IDE for Natural Language Programming and Agent Orchestration. Previously I cofounded and exited KRISTALIC, which tried to augment the human memory. Before that, I studied Deep Learning at Cambridge. The most interesting fact about me outside of work is that I travelled to 103 countries and was part of multiple high-altitude mountaineering expeditions and rescue operations in Kyrgyzstan and Nepal. I also do sailing, paragliding, kitesurfing and boxing.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/97f0e2d2b3e5ed0937b9bcde43b6fc1d4d8b1177.jpg"
+      },
+      {
+        "name": "Robert Chandler",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/robertjhchandler",
+        "twitter": "https://twitter.com/bertie_ai",
+        "bio": "Robert Chandler is a founder & CTO at Wordware. He started his career as an early engineer at a self-driving car startup, Five AI, which was acquired by Bosch. Here he lead the Offline Perception team which accelerated the dev-test cycle through automated ground truthing and was awarded 5+ patents in the process. He has been in the AI space for over a decade since studying Information Engineering at the University of Cambridge.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a1a5c68c003591a1edfc51c175f2295bc1c399a6.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-08",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-zuni",
     "source": "yc",
     "name": "Zuni",
@@ -9938,7 +9946,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -10331,6 +10339,64 @@
     "firstSeen": "2026-11-22",
     "country": "Australia",
     "alsoIn": []
+  },
+  {
+    "id": "yc-firstsupport-ai",
+    "source": "yc",
+    "name": "FirstSupport.ai",
+    "description": "AI Assistant for Customer Support",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/190c3ac06e53c62124919e1986a344ec51b69fea.png",
+    "website": "https://firstsupport.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/firstsupport-ai",
+    "location": "Bandung, West Java, Indonesia; Remote",
+    "region": "Indonesia",
+    "subregion": "",
+    "tags": [
+      "Operations",
+      "SaaS",
+      "Customer Support",
+      "AI",
+      "AI Assistant"
+    ],
+    "year": 2021,
+    "program": "YC Winter 2021",
+    "programSlugs": [
+      "yc-winter-2021"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Chatbiz.id",
+      "Chatbiz",
+      "Arbofinance"
+    ],
+    "founders": [
+      {
+        "name": "Terry Djony",
+        "role": "Founder",
+        "linkedin": "",
+        "twitter": "https://twitter.com/Terry_Djony",
+        "bio": "I'm Terry. > grew up in a small city (Lampung) in Indonesia > at age 13, taught myself software engineering by reading books and building CMS > got into top tech university in Indonesia > built my first company, a chatbot development agency, during third year of college > chose to drop out of uni & focus on tech startup full-time since 2021",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83ff3e7903bfce986b87b9b552ca8955cd2ae49b.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Indonesia",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
   },
   {
     "id": "yc-bron",

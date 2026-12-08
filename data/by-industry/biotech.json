@@ -2612,11 +2612,11 @@
     "programSlugs": [
       "yc-winter-2020"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
@@ -3249,6 +3249,69 @@
     },
     "extra": {},
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-curvenote",
+    "source": "yc",
+    "name": "Curvenote",
+    "description": "The scientific content management system for R&D teams",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/56f531ce89455eab6a0bf0b30ef439c5d9cd9b78.png",
+    "website": "https://curvenote.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/curvenote",
+    "location": "Calgary, AB, Canada; Remote",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Healthcare IT",
+      "Documents",
+      "Developer Tools",
+      "SaaS",
+      "Biotech"
+    ],
+    "year": 2021,
+    "program": "YC Winter 2021",
+    "programSlugs": [
+      "yc-winter-2021"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 8,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "iooxa"
+    ],
+    "founders": [
+      {
+        "name": "Rowan Cockett",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rowancockett/",
+        "twitter": "https://twitter.com/rowancockett",
+        "bio": "I started and sold my previous web-based 3d visualization startup while I was finishing my PhD in computational geophysics. I then ran the cloud team at Seequent ($1.05B exit, 2021). I am interested in the intersection of education, industry, and research, and am on a mission to make powerful scientific data, visualization and communication tools accessible through the web. Curvenote is part of my mission to reimagine collective knowledge creation for modern science.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/290b72b6b33300d443ad710a96d742742f0fe015.jpg"
+      },
+      {
+        "name": "Steve Purves",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/stevejpurves/",
+        "twitter": "https://twitter.com/stevejpurves",
+        "bio": "An engineer with 20+ years industry experience building software for scientists and engineers. Deep technical expertise in computer vision, data science and machine learning. Led product development and R&D teams and managed multi-year R&D projects with Oil & Gas majors. In 2013, he founded a consultancy and leading distributed technical teams in both startups and enterprise in energy, healthcare, finance and electronic manufacturing. Founding member of an open geoscience society.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fe498a475aaef1f6025878290e9eef2203602554.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
     "alsoIn": []
   },
   {

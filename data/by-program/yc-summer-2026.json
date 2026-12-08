@@ -785,13 +785,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-archal",
+    "id": "yc-sensor-dev",
     "source": "yc",
-    "name": "Archal",
-    "description": "API sandboxes, built for AI agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
-    "website": "https://www.archal.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/archal",
+    "name": "Sensor.dev",
+    "description": "AI code & security review for teams that ship fast",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa2be69e0a4bda8be2e6a1a3878137bb1b86988d.png",
+    "website": "https://sensor.dev",
+    "sourceUrl": "https://www.ycombinator.com/companies/sensordev",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -815,7 +815,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Archal Labs"
+      "Archal Labs",
+      "Archal"
     ],
     "founders": [
       {
@@ -823,7 +824,7 @@
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/aidantiruvan/",
         "twitter": "https://x.com/AidanTiruvan",
-        "bio": "Founder at Archal; API sandboxes built for AI agents Prev ML research at Scale AI & NASA",
+        "bio": "Founder at Sensor.dev; AI code & security review for teams that ship fast Prev ML research at Scale AI & NASA",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d8e1a01ea012584fc41d1ef014c296c0bbdbd00.jpg"
       }
     ],
@@ -834,6 +835,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": []
   },
@@ -4718,7 +4720,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -7325,8 +7327,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ad1b7cce12014a7746a7f8b912560717f6e2f037.png",
     "website": "https://ooakdata.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ooak-data",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
+    "location": "Paris, Île-de-France, France",
+    "region": "France",
     "subregion": "",
     "tags": [
       "Reinforcement Learning",
@@ -7370,7 +7372,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "United States",
+    "country": "France",
     "alsoIn": []
   },
   {
@@ -9048,7 +9050,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 1,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Financial Datasets, Inc."
@@ -11173,7 +11175,7 @@
     "id": "yc-dock",
     "source": "yc",
     "name": "Dock",
-    "description": "AI agents that run your business.",
+    "description": "Hire AI agents for business work.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94f67a762d3f3ae2966b1300c5b2c0c8e7e007de.png",
     "website": "https://trydock.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/dock",
@@ -13261,5 +13263,60 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-archal",
+    "source": "yc",
+    "name": "Archal",
+    "description": "API sandboxes, built for AI agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
+    "website": "https://www.archal.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/archal",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Developer Tools",
+      "API",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Archal Labs"
+    ],
+    "founders": [
+      {
+        "name": "Aidan Tiruvan",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/aidantiruvan/",
+        "twitter": "https://x.com/AidanTiruvan",
+        "bio": "Founder at Archal; API sandboxes built for AI agents Prev ML research at Scale AI & NASA",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d8e1a01ea012584fc41d1ef014c296c0bbdbd00.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
   }
 ]

@@ -1,21 +1,21 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-07._
+_Auto-generated from the dataset on 2026-12-08._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,346** |
+| Total companies | **23,351** |
 | 🦄 Unicorns ($1B+) | **122** |
-| 💰 Exits | **2931** |
+| 💰 Exits | **2935** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,058** |
+| 👤 Founder profiles | **22,066** |
 | Current session | **56** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,430 |
+| yc | 6,435 |
 | plugandplay | 5,668 |
 | techstars | 5,206 |
 | 500 | 2,244 |
@@ -56,24 +56,24 @@ _Auto-generated from the dataset on 2026-12-07._
 2019  █████████████████░░░░░░░░░░░ 1149
 2020  ██████████████████░░░░░░░░░░ 1219
 2021  ███████████████████████░░░░░ 1519
-2022  ██████████████████████████░░ 1691
+2022  ██████████████████████████░░ 1693
 2023  ███████████████████████████░ 1787
-2024  ████████████████████████████ 1852
+2024  ████████████████████████████ 1853
 2025  █████████████████████░░░░░░░ 1422
-2026  ███████████████████░░░░░░░░░ 1255
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 28
+2026  ███████████████████░░░░░░░░░ 1256
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 29
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12188
+1. **United States** — 12192
 2. **Japan** — 2851
 3. **United Kingdom** — 1234
-4. **Canada** — 824
+4. **Canada** — 825
 5. **India** — 521
 6. **Singapore** — 483
-7. **Germany** — 392
-8. **France** — 368
+7. **Germany** — 391
+8. **France** — 370
 9. **South Korea** — 361
 10. **Turkey** — 271
 11. **Israel** — 247
@@ -104,33 +104,33 @@ _Auto-generated from the dataset on 2026-12-07._
 2. **500 Global** — 1403
 3. **Antler** — 1108
 4. **Entrepreneur First** — 546
-5. **YC Winter 2022** — 398
+5. **YC Winter 2022** — 399
 6. **YC Summer 2021** — 390
 7. **YC Winter 2021** — 335
 8. **Techstars New York City Accelerator** — 279
 9. **YC Winter 2023** — 274
-10. **YC Winter 2024** — 248
-11. **YC Summer 2024** — 248
+10. **YC Summer 2024** — 249
+11. **YC Winter 2024** — 248
 12. **YC Fall 2026** — 243
 13. **Techstars Boston Accelerator** — 239
-14. **YC Summer 2022** — 233
+14. **YC Summer 2022** — 234
 15. **YC Winter 2020** — 229
 
 ## Top industries
 1. **Fintech** — 2964
-2. **AI** — 1961
-3. **SaaS** — 1760
+2. **AI** — 1965
+3. **SaaS** — 1762
 4. **Artificial intelligence and machine learning** — 1678
 5. **Mobile** — 1164
-6. **Consumer** — 1130
+6. **Consumer** — 1133
 7. **Healthcare** — 1016
-8. **Infrastructure** — 770
-9. **Developer Tools** — 754
-10. **Industrials** — 714
+8. **Infrastructure** — 773
+9. **Developer Tools** — 756
+10. **Industrials** — 717
 11. **Health & Longevity** — 660
 12. **Engineering, Product and Design** — 638
 13. **Insurtech** — 557
-14. **Climate tech** — 539
+14. **Climate tech** — 540
 15. **Health** — 537
 16. **Healthtech** — 486
 17. **Deeptech** — 482
@@ -140,7 +140,7 @@ _Auto-generated from the dataset on 2026-12-07._
 
 ## By region
 1. **Americas** — 5693
-2. **United States of America** — 4804
+2. **United States of America** — 4808
 3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902
@@ -149,18 +149,18 @@ _Auto-generated from the dataset on 2026-12-07._
 8. **South Asia** — 264
 9. **United Kingdom** — 226
 10. **India** — 218
-11. **Canada** — 215
+11. **Canada** — 216
 12. **Latin America** — 163
 13. **Middle East** — 157
 14. **Unspecified** — 116
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
-18. **France** — 80
+18. **France** — 82
 19. **Mexico** — 77
-20. **Germany** — 76
-21. **Oceania** — 75
-22. **Remote** — 74
+20. **Oceania** — 75
+21. **Germany** — 75
+22. **Remote** — 73
 23. **Brazil** — 69
 24. **Singapore** — 52
 25. **Nigeria** — 45

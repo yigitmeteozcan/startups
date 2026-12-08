@@ -13250,7 +13250,7 @@
     "status": "active",
     "teamSize": 1200,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "topCompany": true,
     "founders": [
       {
@@ -25126,13 +25126,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-wordware",
+    "id": "yc-sauna",
     "source": "yc",
-    "name": "Wordware",
+    "name": "Sauna",
     "description": "AI agents you can rely on",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
-    "website": "https://wordware.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/wordware",
+    "website": "https://www.sauna.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/sauna",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -25141,7 +25141,8 @@
       "AIOps",
       "Developer Tools",
       "Infrastructure",
-      "AI"
+      "AI",
+      "AI Assistant"
     ],
     "year": 2024,
     "program": "YC Summer 2024",
@@ -25153,9 +25154,12 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
+    "teamSize": 20,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
+    "formerNames": [
+      "Wordware"
+    ],
     "founders": [
       {
         "name": "Filip Kozera",
@@ -25181,6 +25185,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": []
   },
@@ -26336,7 +26341,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Casixty"
@@ -28320,7 +28325,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 12,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -31270,13 +31275,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-archal",
+    "id": "yc-sensor-dev",
     "source": "yc",
-    "name": "Archal",
-    "description": "API sandboxes, built for AI agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
-    "website": "https://www.archal.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/archal",
+    "name": "Sensor.dev",
+    "description": "AI code & security review for teams that ship fast",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa2be69e0a4bda8be2e6a1a3878137bb1b86988d.png",
+    "website": "https://sensor.dev",
+    "sourceUrl": "https://www.ycombinator.com/companies/sensordev",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -31300,7 +31305,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Archal Labs"
+      "Archal Labs",
+      "Archal"
     ],
     "founders": [
       {
@@ -31308,7 +31314,7 @@
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/aidantiruvan/",
         "twitter": "https://x.com/AidanTiruvan",
-        "bio": "Founder at Archal; API sandboxes built for AI agents Prev ML research at Scale AI & NASA",
+        "bio": "Founder at Sensor.dev; AI code & security review for teams that ship fast Prev ML research at Scale AI & NASA",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d8e1a01ea012584fc41d1ef014c296c0bbdbd00.jpg"
       }
     ],
@@ -31319,6 +31325,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": []
   },
@@ -31883,7 +31890,7 @@
     "id": "yc-korso",
     "source": "yc",
     "name": "Korso",
-    "description": "In Development",
+    "description": "All-in-one revenue system for agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fd03c9be7cf358b8834377c00d3855af56d7f064.png",
     "website": "https://korsoai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/korso",
@@ -31891,10 +31898,11 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Infrastructure",
-      "Developer Tools",
+      "Sales",
       "SaaS",
-      "AI"
+      "AI",
+      "Infrastructure",
+      "Developer Tools"
     ],
     "year": 2026,
     "program": "YC Spring 2026",
@@ -36385,8 +36393,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e0ab38690d05797c7ccebecaf6f40e8c72b69516.png",
     "website": "https://acyclic.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/acyclic",
-    "location": "London, England, United Kingdom",
-    "region": "United Kingdom",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
     "subregion": "",
     "tags": [
       "Infrastructure",
@@ -36433,7 +36441,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "United Kingdom",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -37026,6 +37034,178 @@
     "firstSeen": "2026-11-30",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-jog",
+    "source": "yc",
+    "name": "Jog",
+    "description": "Jog is a faster, cheaper, and more reliable way to run CI",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/05e03cbffbbc1ccb7c2c0043db69175044eede1e.png",
+    "website": "https://usejog.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/jog",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Matt Gapp",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/matthewgapp",
+        "twitter": "https://x.com/mattgapp",
+        "bio": "Co-founder & CEO of Jog. Before Jog, Matt founded Nobie to rebuild Excel for agents, where CI cost the team over $50K a month. Earlier he built and sold Waffles, an options trading tool. He was an engineer at Census (acquired by Fivetran), where he met Nathan, and started his career in M&A at J.P. Morgan in SF. He has contributed recursive CTEs to Apache DataFusion.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dda65c7dca2cdb16262439d2e09d8810075976a7.jpg"
+      },
+      {
+        "name": "Nathan Jaremko",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/njaremko/",
+        "twitter": "https://www.x.com/njaremko",
+        "bio": "Co-Founder & CTO at Jog. Prev founding engineer at Nobie, built a better Excel. Prev Staff Engineer at Census.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f7970f5568e02a1da70a56f14347b2d9e03b4f20.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-08",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-wordware",
+    "source": "yc",
+    "name": "Wordware",
+    "description": "AI agents you can rely on",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
+    "website": "https://wordware.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/wordware",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "AIOps",
+      "Developer Tools",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 15,
+    "isHiring": true,
+    "stage": "Growth",
+    "founders": [
+      {
+        "name": "Filip Kozera",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rafaell0pez/",
+        "twitter": "https://twitter.com/kozerafilip",
+        "bio": "Cofounder and CEO at Wordware -- an IDE for Natural Language Programming and Agent Orchestration. Previously I cofounded and exited KRISTALIC, which tried to augment the human memory. Before that, I studied Deep Learning at Cambridge. The most interesting fact about me outside of work is that I travelled to 103 countries and was part of multiple high-altitude mountaineering expeditions and rescue operations in Kyrgyzstan and Nepal. I also do sailing, paragliding, kitesurfing and boxing.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/97f0e2d2b3e5ed0937b9bcde43b6fc1d4d8b1177.jpg"
+      },
+      {
+        "name": "Robert Chandler",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/robertjhchandler",
+        "twitter": "https://twitter.com/bertie_ai",
+        "bio": "Robert Chandler is a founder & CTO at Wordware. He started his career as an early engineer at a self-driving car startup, Five AI, which was acquired by Bosch. Here he lead the Offline Perception team which accelerated the dev-test cycle through automated ground truthing and was awarded 5+ patents in the process. He has been in the AI space for over a decade since studying Information Engineering at the University of Cambridge.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a1a5c68c003591a1edfc51c175f2295bc1c399a6.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
+  },
+  {
+    "id": "yc-archal",
+    "source": "yc",
+    "name": "Archal",
+    "description": "API sandboxes, built for AI agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
+    "website": "https://www.archal.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/archal",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Developer Tools",
+      "API",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Archal Labs"
+    ],
+    "founders": [
+      {
+        "name": "Aidan Tiruvan",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/aidantiruvan/",
+        "twitter": "https://x.com/AidanTiruvan",
+        "bio": "Founder at Archal; API sandboxes built for AI agents Prev ML research at Scale AI & NASA",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d8e1a01ea012584fc41d1ef014c296c0bbdbd00.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
   },
   {
     "id": "yc-hegel-ai",

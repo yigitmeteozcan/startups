@@ -4461,9 +4461,9 @@
     "id": "yc-memfault",
     "source": "yc",
     "name": "Memfault",
-    "description": "First IoT reliability platform for debugging, monitoring, OTA updates",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/69aff41aabfb54d70629bb4411a828953bd10011.png",
-    "website": "https://memfault.com",
+    "description": "Understand how your devices really perform once they leave the lab",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/694a80e7e5b196d31b850f29b7556f3c1328d74f.png",
+    "website": "https://nrfcloud.nordicsemi.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/memfault",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -4486,7 +4486,7 @@
     "status": "acquired",
     "teamSize": 80,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Inc"
     ],
@@ -8608,7 +8608,7 @@
     "id": "yc-curvenote",
     "source": "yc",
     "name": "Curvenote",
-    "description": "Communication and publishing tools for scientists",
+    "description": "The scientific content management system for R&D teams",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/56f531ce89455eab6a0bf0b30ef439c5d9cd9b78.png",
     "website": "https://curvenote.com",
     "sourceUrl": "https://www.ycombinator.com/companies/curvenote",
@@ -8620,7 +8620,8 @@
       "Healthcare IT",
       "Documents",
       "Developer Tools",
-      "SaaS"
+      "SaaS",
+      "Biotech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -8632,7 +8633,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 8,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -12772,7 +12773,7 @@
     "source": "yc",
     "name": "SnapTrade",
     "description": "Plaid for trading",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4b0254a9a5db6150bdd38c4f4f6c5e4e98ac8c8e.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b885be266500441faed35bf0a42f335c62c60b2.png",
     "website": "https://snaptrade.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/snaptrade",
     "location": "Fredericton, NB, Canada",
@@ -22947,13 +22948,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-wordware",
+    "id": "yc-sauna",
     "source": "yc",
-    "name": "Wordware",
+    "name": "Sauna",
     "description": "AI agents you can rely on",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
-    "website": "https://wordware.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/wordware",
+    "website": "https://www.sauna.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/sauna",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -22962,7 +22963,8 @@
       "AIOps",
       "Developer Tools",
       "Infrastructure",
-      "AI"
+      "AI",
+      "AI Assistant"
     ],
     "year": 2024,
     "program": "YC Summer 2024",
@@ -22974,9 +22976,12 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
+    "teamSize": 20,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
+    "formerNames": [
+      "Wordware"
+    ],
     "founders": [
       {
         "name": "Filip Kozera",
@@ -23002,6 +23007,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": []
   },
@@ -30265,13 +30271,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-archal",
+    "id": "yc-sensor-dev",
     "source": "yc",
-    "name": "Archal",
-    "description": "API sandboxes, built for AI agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
-    "website": "https://www.archal.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/archal",
+    "name": "Sensor.dev",
+    "description": "AI code & security review for teams that ship fast",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa2be69e0a4bda8be2e6a1a3878137bb1b86988d.png",
+    "website": "https://sensor.dev",
+    "sourceUrl": "https://www.ycombinator.com/companies/sensordev",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -30295,7 +30301,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Archal Labs"
+      "Archal Labs",
+      "Archal"
     ],
     "founders": [
       {
@@ -30303,7 +30310,7 @@
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/aidantiruvan/",
         "twitter": "https://x.com/AidanTiruvan",
-        "bio": "Founder at Archal; API sandboxes built for AI agents Prev ML research at Scale AI & NASA",
+        "bio": "Founder at Sensor.dev; AI code & security review for teams that ship fast Prev ML research at Scale AI & NASA",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d8e1a01ea012584fc41d1ef014c296c0bbdbd00.jpg"
       }
     ],
@@ -30314,6 +30321,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": []
   },
@@ -30321,7 +30329,7 @@
     "id": "yc-paradev-formerly-superset",
     "source": "yc",
     "name": "Paradev (formerly Superset)",
-    "description": "Building self-improving software",
+    "description": "Open-source app for running Claude Code, Codex and other coding…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/paradev",
@@ -30565,7 +30573,7 @@
     "id": "yc-korso",
     "source": "yc",
     "name": "Korso",
-    "description": "In Development",
+    "description": "All-in-one revenue system for agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fd03c9be7cf358b8834377c00d3855af56d7f064.png",
     "website": "https://korsoai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/korso",
@@ -30573,10 +30581,11 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Infrastructure",
-      "Developer Tools",
+      "Sales",
       "SaaS",
-      "AI"
+      "AI",
+      "Infrastructure",
+      "Developer Tools"
     ],
     "year": 2026,
     "program": "YC Spring 2026",
@@ -34412,6 +34421,122 @@
     "firstSeen": "2026-11-24",
     "country": "",
     "alsoIn": []
+  },
+  {
+    "id": "yc-wordware",
+    "source": "yc",
+    "name": "Wordware",
+    "description": "AI agents you can rely on",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
+    "website": "https://wordware.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/wordware",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "AIOps",
+      "Developer Tools",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 15,
+    "isHiring": true,
+    "stage": "Growth",
+    "founders": [
+      {
+        "name": "Filip Kozera",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rafaell0pez/",
+        "twitter": "https://twitter.com/kozerafilip",
+        "bio": "Cofounder and CEO at Wordware -- an IDE for Natural Language Programming and Agent Orchestration. Previously I cofounded and exited KRISTALIC, which tried to augment the human memory. Before that, I studied Deep Learning at Cambridge. The most interesting fact about me outside of work is that I travelled to 103 countries and was part of multiple high-altitude mountaineering expeditions and rescue operations in Kyrgyzstan and Nepal. I also do sailing, paragliding, kitesurfing and boxing.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/97f0e2d2b3e5ed0937b9bcde43b6fc1d4d8b1177.jpg"
+      },
+      {
+        "name": "Robert Chandler",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/robertjhchandler",
+        "twitter": "https://twitter.com/bertie_ai",
+        "bio": "Robert Chandler is a founder & CTO at Wordware. He started his career as an early engineer at a self-driving car startup, Five AI, which was acquired by Bosch. Here he lead the Offline Perception team which accelerated the dev-test cycle through automated ground truthing and was awarded 5+ patents in the process. He has been in the AI space for over a decade since studying Information Engineering at the University of Cambridge.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a1a5c68c003591a1edfc51c175f2295bc1c399a6.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
+  },
+  {
+    "id": "yc-archal",
+    "source": "yc",
+    "name": "Archal",
+    "description": "API sandboxes, built for AI agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png",
+    "website": "https://www.archal.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/archal",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Developer Tools",
+      "API",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Archal Labs"
+    ],
+    "founders": [
+      {
+        "name": "Aidan Tiruvan",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/aidantiruvan/",
+        "twitter": "https://x.com/AidanTiruvan",
+        "bio": "Founder at Archal; API sandboxes built for AI agents Prev ML research at Scale AI & NASA",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d8e1a01ea012584fc41d1ef014c296c0bbdbd00.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
   },
   {
     "id": "yc-folsom-ai",

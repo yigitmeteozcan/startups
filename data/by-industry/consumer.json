@@ -33643,13 +33643,13 @@
     "programSlugs": [
       "yc-summer-2019"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 60,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Gather Presence"
@@ -42336,13 +42336,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-olympian-motors",
+    "id": "yc-olympus-auto",
     "source": "yc",
-    "name": "Olympian Motors",
-    "description": "Next-generation, modular electric vehicles",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/295a828c811272d963b3ebd52d4f226bb1023827.png",
-    "website": "https://olympianmotors.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/olympian-motors",
+    "name": "Olympus Auto",
+    "description": "Iconic electric vehicles built with open-source EV platform",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dca44b25936a83e96e6a0e66f91e9bd769ecfd37.png",
+    "website": "https://olympus.auto",
+    "sourceUrl": "https://www.ycombinator.com/companies/olympus-auto",
     "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
@@ -42368,6 +42368,9 @@
     "teamSize": 10,
     "isHiring": true,
     "stage": "Early",
+    "formerNames": [
+      "Olympian Motors"
+    ],
     "founders": [
       {
         "name": "Jasmine Sungu",
@@ -42381,7 +42384,7 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/eren-canarslan/",
         "twitter": "https://x.com/ErenCanarslanX",
-        "bio": "Building the next-generation electric vehicles at Olympian. Prior to Olympian Motors, Eren was working at Qualcomm, focused on autonomous driving, electric vehicles and satellites. Previously, Eren worked at multiple VC funds in New York and investment banks in Europe. He started his professional career at Ford Motors R&D department as an electrical engineer. He holds an MBA degree from Columbia University, and a BSc Degree in Electronics Engineering.",
+        "bio": "Building the next-generation electric vehicles at Olympus. Prior to Olympus, Eren was working at Qualcomm, focused on autonomous driving, electric vehicles and satellites. Previously, Eren worked at multiple VC funds in New York and investment banks in Europe. He started his professional career at Ford Motors R&D department as an electrical engineer. He holds an MBA degree from Columbia University, and a BSc Degree in Electronics Engineering.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3c0a7af09ccacfcfb03b189ffa23f6b9841ec85f.jpg"
       }
     ],
@@ -42392,6 +42395,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": []
   },
@@ -44188,6 +44192,63 @@
     },
     "extra": {},
     "country": "Nigeria",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-lumier",
+    "source": "yc",
+    "name": "Lumier",
+    "description": "Fully Agentic Video Studio",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f6d967826769987c08b5a10402619dcf07df6066.png",
+    "website": "https://www.lumier.ai/?utm_source=ycombinator&utm_medium=referral",
+    "sourceUrl": "https://www.ycombinator.com/companies/lumier",
+    "location": "Toronto, ON, Canada; Remote",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Video",
+      "Marketing",
+      "Advertising",
+      "AI"
+    ],
+    "year": 2022,
+    "program": "YC Summer 2022",
+    "programSlugs": [
+      "yc-summer-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 6,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Caddie",
+      "Caddie AI",
+      "Superbar (Formerly Caddie)",
+      "Superbar"
+    ],
+    "founders": [
+      {
+        "name": "Alan Nowogrodski",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alannowogrodski/",
+        "bio": "Alan is the Founder and CEO of Lumier. He has twenty years of experience in product and growth. Previously VP of Product and Technology at NinjaCat, a leader in marketing analytics, and Head of Product for mobile and payments at FreshBooks.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/595c768c02a79f3c835377da826ddd1916a9f51e.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-08",
+    "country": "Canada",
     "alsoIn": []
   },
   {
@@ -47125,11 +47186,11 @@
     "alsoIn": []
   },
   {
-    "id": "yc-fractal-labs",
+    "id": "yc-basalt-fractal-labs-gg",
     "source": "yc",
-    "name": "Fractal Labs",
+    "name": "basalt",
     "description": "",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/62ed66cf02e4f3325860639cb82fd47ea3c68dc0.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2cae558e80ffde31d823cbbbad52d5d8787776ff.png",
     "website": "https://fractal-labs.gg/",
     "sourceUrl": "https://www.ycombinator.com/companies/fractal-labs",
     "location": "New York City, NY, USA",
@@ -47153,7 +47214,8 @@
     "stage": "Early",
     "formerNames": [
       "DaLMatian.ai",
-      "DaLMatian"
+      "DaLMatian",
+      "Fractal Labs"
     ],
     "founders": [
       {
@@ -48684,13 +48746,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-wordware",
+    "id": "yc-sauna",
     "source": "yc",
-    "name": "Wordware",
+    "name": "Sauna",
     "description": "AI agents you can rely on",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
-    "website": "https://wordware.ai/",
-    "sourceUrl": "https://www.ycombinator.com/companies/wordware",
+    "website": "https://www.sauna.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/sauna",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -48699,7 +48761,8 @@
       "AIOps",
       "Developer Tools",
       "Infrastructure",
-      "AI"
+      "AI",
+      "AI Assistant"
     ],
     "year": 2024,
     "program": "YC Summer 2024",
@@ -48711,9 +48774,12 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
+    "teamSize": 20,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
+    "formerNames": [
+      "Wordware"
+    ],
     "founders": [
       {
         "name": "Filip Kozera",
@@ -48739,6 +48805,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": []
   },
@@ -54382,7 +54449,7 @@
     "id": "yc-paradev-formerly-superset",
     "source": "yc",
     "name": "Paradev (formerly Superset)",
-    "description": "Building self-improving software",
+    "description": "Open-source app for running Claude Code, Codex and other coding…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/paradev",
@@ -57179,6 +57246,129 @@
     "firstSeen": "2026-11-22",
     "country": "Australia",
     "alsoIn": []
+  },
+  {
+    "id": "yc-olympian-motors",
+    "source": "yc",
+    "name": "Olympian Motors",
+    "description": "Next-generation, modular electric vehicles",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/295a828c811272d963b3ebd52d4f226bb1023827.png",
+    "website": "https://olympianmotors.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/olympian-motors",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Industrials",
+      "Automotive",
+      "Consumer",
+      "Manufacturing",
+      "Climate",
+      "Transportation",
+      "Electric Vehicles"
+    ],
+    "year": 2022,
+    "program": "YC Winter 2022",
+    "programSlugs": [
+      "yc-winter-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 10,
+    "isHiring": true,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Jasmine Sungu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jasmine-sungu-208681101/",
+        "bio": "Previously a Business Development Lead at Cisco. Prior to that, Jasmine worked at IBM & EY as a managing consultant in the automotive and mobility industry. She started her career at Merrill Lynch as a BD analyst. She holds a BA in Economics from NYU.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/24fa97d6f2de8f28ef90a1fc0679b90a8cf34fcb.jpg"
+      },
+      {
+        "name": "Eren Canarslan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eren-canarslan/",
+        "twitter": "https://x.com/ErenCanarslanX",
+        "bio": "Building the next-generation electric vehicles at Olympian. Prior to Olympian Motors, Eren was working at Qualcomm, focused on autonomous driving, electric vehicles and satellites. Previously, Eren worked at multiple VC funds in New York and investment banks in Europe. He started his professional career at Ford Motors R&D department as an electrical engineer. He holds an MBA degree from Columbia University, and a BSc Degree in Electronics Engineering.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3c0a7af09ccacfcfb03b189ffa23f6b9841ec85f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
+  },
+  {
+    "id": "yc-wordware",
+    "source": "yc",
+    "name": "Wordware",
+    "description": "AI agents you can rely on",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ff410def03c8c58c3adc7db9615becc8164804e3.png",
+    "website": "https://wordware.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/wordware",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "AIOps",
+      "Developer Tools",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 15,
+    "isHiring": true,
+    "stage": "Growth",
+    "founders": [
+      {
+        "name": "Filip Kozera",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rafaell0pez/",
+        "twitter": "https://twitter.com/kozerafilip",
+        "bio": "Cofounder and CEO at Wordware -- an IDE for Natural Language Programming and Agent Orchestration. Previously I cofounded and exited KRISTALIC, which tried to augment the human memory. Before that, I studied Deep Learning at Cambridge. The most interesting fact about me outside of work is that I travelled to 103 countries and was part of multiple high-altitude mountaineering expeditions and rescue operations in Kyrgyzstan and Nepal. I also do sailing, paragliding, kitesurfing and boxing.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/97f0e2d2b3e5ed0937b9bcde43b6fc1d4d8b1177.jpg"
+      },
+      {
+        "name": "Robert Chandler",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/robertjhchandler",
+        "twitter": "https://twitter.com/bertie_ai",
+        "bio": "Robert Chandler is a founder & CTO at Wordware. He started his career as an early engineer at a self-driving car startup, Five AI, which was acquired by Bosch. Here he lead the Offline Perception team which accelerated the dev-test cycle through automated ground truthing and was awarded 5+ patents in the process. He has been in the AI space for over a decade since studying Information Engineering at the University of Cambridge.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a1a5c68c003591a1edfc51c175f2295bc1c399a6.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-08"
   },
   {
     "id": "yc-uno-wallet",
