@@ -2770,7 +2770,7 @@
     "programSlugs": [
       "nyc"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -13250,7 +13250,7 @@
     "status": "active",
     "teamSize": 1200,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "topCompany": true,
     "founders": [
       {
@@ -16391,7 +16391,7 @@
     "id": "yc-signadot",
     "source": "yc",
     "name": "Signadot",
-    "description": "Scalable validation infrastructure for AI agents",
+    "description": "The verification platform for software factories",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/768c0b0d1a92b7adab11c2cc4c95cefa19ffdf27.png",
     "website": "https://www.signadot.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/signadot",
@@ -17403,7 +17403,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 75,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -25156,7 +25156,7 @@
     "status": "active",
     "teamSize": 20,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Wordware"
     ],
@@ -28147,7 +28147,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -29566,7 +29566,7 @@
     "source": "yc",
     "name": "Bolna AI",
     "description": "Voice AI to enable India's next billion",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0b089abe00badc05c8bba9c5210bd4a34f636170.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3323699a2c4feb846706c427d62225e081e6b8a6.png",
     "website": "https://bolna.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
     "location": "Bengaluru, KA, India",
@@ -32896,6 +32896,57 @@
     "alsoIn": []
   },
   {
+    "id": "yc-uno-wallet",
+    "source": "yc",
+    "name": "Uno Wallet",
+    "description": "The AI mobile wallet that replaces Apple Pay",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
+    "website": "https://myunowallet.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payments",
+      "Consumer",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Mordi Shadpour",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
+        "twitter": "https://x.com/MordiShadpour",
+        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-elbic-formerly-kugelaudio",
     "source": "yc",
     "name": "elbic (formerly KugelAudio)",
@@ -33973,7 +34024,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -34450,7 +34501,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0df819d609df4c8e15ebdc21bbc1f518d56e52d8.png",
     "website": "https://subvysion.com",
     "sourceUrl": "https://www.ycombinator.com/companies/subvysion",
-    "location": "San Francisco, CA, USA",
+    "location": "Philadelphia, PA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -37257,59 +37308,6 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-07"
-  },
-  {
-    "id": "yc-uno-wallet",
-    "source": "yc",
-    "name": "Uno Wallet",
-    "description": "The AI mobile wallet that replaces Apple Pay",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
-    "website": "https://myunowallet.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Fintech",
-      "Payments",
-      "Consumer",
-      "Infrastructure",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Mordi Shadpour",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
-        "twitter": "https://x.com/MordiShadpour",
-        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": [],
-    "listed": false,
-    "delistedAt": "2026-12-02"
   },
   {
     "id": "yc-kugelaudio",

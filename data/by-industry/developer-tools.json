@@ -4486,7 +4486,7 @@
     "status": "acquired",
     "teamSize": 80,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Inc"
     ],
@@ -6181,7 +6181,7 @@
     "id": "yc-signadot",
     "source": "yc",
     "name": "Signadot",
-    "description": "Scalable validation infrastructure for AI agents",
+    "description": "The verification platform for software factories",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/768c0b0d1a92b7adab11c2cc4c95cefa19ffdf27.png",
     "website": "https://www.signadot.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/signadot",
@@ -12630,11 +12630,11 @@
     "programSlugs": [
       "yc-winter-2022"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 12,
     "isHiring": false,
     "stage": "Early",
@@ -13632,7 +13632,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -18259,7 +18259,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 29,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Growth",
     "formerNames": [
       "Escape - GraphQL Security",
@@ -21408,6 +21408,75 @@
     "alsoIn": []
   },
   {
+    "id": "yc-lemonslice",
+    "source": "yc",
+    "name": "LemonSlice",
+    "description": "Give your voice agents a face",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/05eb67ac8202d3dd3c90fdda089940b58b254645.png",
+    "website": "https://www.lemonslice.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/lemonslice",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools",
+      "Generative AI",
+      "Video",
+      "AI",
+      "Consumer"
+    ],
+    "year": 2024,
+    "program": "YC Winter 2024",
+    "programSlugs": [
+      "yc-winter-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 8,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Infinity AI",
+      "Lemon Slice"
+    ],
+    "founders": [
+      {
+        "name": "Lina Colucci",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/lina-colucci",
+        "twitter": "https://twitter.com/lina_colucci",
+        "bio": "I previously co-founded a profitable ML company that made $10 million. I received my PhD from MIT and Harvard. I am originally from Brazil and love dancing, playing music, and blogging/vlogging. I've always loved the intersection of tech and the arts. One of my first inventions was re-designing the traditional ballet point shoe for the 21st century. Follow along my YC vlog at: bit.ly/lina-youtube-channel",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cc23dc2b24638346f05aa233220f98f95a7ce26b.jpg"
+      },
+      {
+        "name": "Sidney Primas",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/sidneyprimas",
+        "bio": "ML Engineering + Product. Prior to Infinity, I co-founded Edge Analytics, an ML consulting company that we grew to 12 mostly PhD-level engineers and $3M/year in revenue. Prior to that, went to MIT to get PhD in ML algorithms for medical imaging. Dropped out. Originally from Switzerland.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8ccbd9f873ed8dddae436bff326aaa71e32818a.jpg"
+      },
+      {
+        "name": "Andrew Weitz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/andrewjweitz/",
+        "bio": "Over 10 years of experience working on AI/ML and synthetic media. Previously, I co-founded and led machine learning at Edge Analytics, a boutique consulting firm that developed algorithms and shipped products for startups and Fortune 500 tech companies, reaching $3M/year in revenue. I received my PhD in Bioengineering from Stanford University, where I performed research in medical imaging and computational neuroscience.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/953f5e14e25e5c0149ad0845a5a202533925d18e.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-decipher-ai",
     "source": "yc",
     "name": "Decipher AI",
@@ -22978,7 +23047,7 @@
     "status": "active",
     "teamSize": 20,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Wordware"
     ],
@@ -24971,11 +25040,14 @@
     "subregion": "",
     "tags": [
       "Engineering, Product and Design",
+      "AIOps",
       "Developer Tools",
+      "Collaboration",
+      "No-code",
+      "AI",
       "Productivity",
       "Data Engineering",
-      "Automation",
-      "AI"
+      "Automation"
     ],
     "year": 2024,
     "program": "YC Fall 2024",
@@ -27645,7 +27717,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -29323,9 +29395,9 @@
     "id": "yc-radius",
     "source": "yc",
     "name": "Radius",
-    "description": "Code and browse in the same place",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbe7084af8a106e89b75c980e855e0e9ac2aaedf.png",
-    "website": "https://www.radiusbrowser.com",
+    "description": "The super-app for work",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png",
+    "website": "https://radius.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/radiusbrowser",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -30329,7 +30401,7 @@
     "id": "yc-paradev-formerly-superset",
     "source": "yc",
     "name": "Paradev (formerly Superset)",
-    "description": "Open-source app for running Claude Code, Codex and other coding…",
+    "description": "Run an army of coding agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/paradev",
@@ -31280,7 +31352,7 @@
     "id": "yc-hoplite",
     "source": "yc",
     "name": "Hoplite",
-    "description": "Effortlessly deploy cloud software factories.",
+    "description": "Deploy a swarm of coding agents on the cloud",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/087c3f8fd341b06cc103d1bfc1f15c78f2464f4a.png",
     "website": "https://hoplite.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/hoplite",
@@ -32274,6 +32346,57 @@
     },
     "extra": {},
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-sisyphus-labs",
+    "source": "yc",
+    "name": "Sisyphus Labs",
+    "description": "Dori, the super-agent that works like you",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/29d898ded39cb627b002cd47aca595680de5c4e4.png",
+    "website": "https://sisyphuslabs.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/sisyphus-labs",
+    "location": "Seoul, Seoul, South Korea",
+    "region": "South Korea",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Developer Tools",
+      "Open Source",
+      "AI Assistant"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Yeongyu Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/y30ngyu/",
+        "twitter": "https://x.com/q_yeon_gyu_kim",
+        "bio": "Founder at Sisyphus Labs. Built oh-my-openagent (71K+ stars, 3.8M downloads). The guy who got third-party harnesses banned from coding plans.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d2cc3f4db71dd5e506acde36bbe3e91b8c71dca9.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-09",
+    "country": "South Korea",
     "alsoIn": []
   },
   {

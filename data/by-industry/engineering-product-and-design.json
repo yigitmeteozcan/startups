@@ -9806,7 +9806,7 @@
     "status": "acquired",
     "teamSize": 35,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Foobar",
       "Command Bar",
@@ -15014,7 +15014,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -23145,7 +23145,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/db5295154418cf383d1fd6006f379854b772ebda.png",
     "website": "https://camelai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/camelai",
-    "location": "San Francisco, CA, USA",
+    "location": "Dallas, TX, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -26803,11 +26803,14 @@
     "subregion": "",
     "tags": [
       "Engineering, Product and Design",
+      "AIOps",
       "Developer Tools",
+      "Collaboration",
+      "No-code",
+      "AI",
       "Productivity",
       "Data Engineering",
-      "Automation",
-      "AI"
+      "Automation"
     ],
     "year": 2024,
     "program": "YC Fall 2024",
@@ -31900,9 +31903,9 @@
     "id": "yc-radius",
     "source": "yc",
     "name": "Radius",
-    "description": "Code and browse in the same place",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbe7084af8a106e89b75c980e855e0e9ac2aaedf.png",
-    "website": "https://www.radiusbrowser.com",
+    "description": "The super-app for work",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png",
+    "website": "https://radius.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/radiusbrowser",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -32562,7 +32565,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Embassi"
@@ -33153,7 +33156,7 @@
     "id": "yc-paradev-formerly-superset",
     "source": "yc",
     "name": "Paradev (formerly Superset)",
-    "description": "Open-source app for running Claude Code, Codex and other coding…",
+    "description": "Run an army of coding agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/paradev",
@@ -34499,7 +34502,7 @@
     "id": "yc-hoplite",
     "source": "yc",
     "name": "Hoplite",
-    "description": "Effortlessly deploy cloud software factories.",
+    "description": "Deploy a swarm of coding agents on the cloud",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/087c3f8fd341b06cc103d1bfc1f15c78f2464f4a.png",
     "website": "https://hoplite.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/hoplite",
@@ -35010,6 +35013,57 @@
     },
     "extra": {},
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-sisyphus-labs",
+    "source": "yc",
+    "name": "Sisyphus Labs",
+    "description": "Dori, the super-agent that works like you",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/29d898ded39cb627b002cd47aca595680de5c4e4.png",
+    "website": "https://sisyphuslabs.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/sisyphus-labs",
+    "location": "Seoul, Seoul, South Korea",
+    "region": "South Korea",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Developer Tools",
+      "Open Source",
+      "AI Assistant"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Yeongyu Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/y30ngyu/",
+        "twitter": "https://x.com/q_yeon_gyu_kim",
+        "bio": "Founder at Sisyphus Labs. Built oh-my-openagent (71K+ stars, 3.8M downloads). The guy who got third-party harnesses banned from coding plans.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d2cc3f4db71dd5e506acde36bbe3e91b8c71dca9.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-09",
+    "country": "South Korea",
     "alsoIn": []
   },
   {

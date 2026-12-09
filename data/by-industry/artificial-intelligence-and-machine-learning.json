@@ -15238,7 +15238,7 @@
     "programSlugs": [
       "nyc"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -23860,7 +23860,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/pinto-robotics",
@@ -23898,7 +23898,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/oscaraidata",
@@ -23937,7 +23937,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/2daloop",
@@ -44645,120 +44645,6 @@
     "alsoIn": []
   },
   {
-    "id": "techstars-cantaloupe-ai",
-    "source": "techstars",
-    "name": "Cantaloupe AI",
-    "description": "Cantaloupe AI is an instant AI-powered pre-screening tool that screens applicants via a quick voice-based interview, assessing personality, adaptability, and role compatibility.",
-    "logo": "https://apimg.techstars.com/profiles/1742073591166_217364.png",
-    "website": "https://trycantaloupe.com",
-    "location": "New Orleans, Louisiana, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Artificial intelligence and machine learning",
-      "HRtech",
-      "Impact investing"
-    ],
-    "year": 2025,
-    "program": "Techstars Workforce Development Accelerator",
-    "programSlugs": [
-      "workforce-development"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/cantaloupeai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/cantaloupe-ai"
-    },
-    "extra": {
-      "city": "New Orleans",
-      "state_province": "Louisiana",
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "techstars-bestfit",
-    "source": "techstars",
-    "name": "BestFit",
-    "description": "BestFit is a web platform reimagining the social safety net for college students.",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5ebe640f34a60d726700006d/original/favicon.png",
-    "website": "https://best-fit.app",
-    "location": "New York City, Georgia, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Artificial intelligence and machine learning",
-      "Edtech"
-    ],
-    "year": 2020,
-    "program": "Techstars Impact powered by Cox Enterprises",
-    "programSlugs": [
-      "impact-cox"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/bestfit-app",
-      "twitter": "https://twitter.com/bestfit_app",
-      "facebook": "https://facebook.com/findyourbestfitcollege",
-      "crunchbase": "https://crunchbase.com/organization/bestfit"
-    },
-    "extra": {
-      "city": "New York City",
-      "state_province": "Georgia",
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "techstars-bachplace",
-    "source": "techstars",
-    "name": "BachPlace",
-    "description": "For bachelorette planners that need help planning and staying organized, we provide an online planning tool and marketplace.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_00540ae514a8c2b3f2e714650.jpg",
-    "website": "https://bachplace.com",
-    "location": "Valley Stream, New York, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Artificial intelligence and machine learning"
-    ],
-    "year": 2023,
-    "program": "Techstars Atlanta powered by J.P. Morgan",
-    "programSlugs": [
-      "atlanta-jp-morgan"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/bachplace",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/bachplace"
-    },
-    "extra": {
-      "city": "Valley Stream",
-      "state_province": "New York",
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "techstars-sqor-ai",
     "source": "techstars",
     "name": "SQOR.ai",
@@ -45263,6 +45149,120 @@
     "extra": {
       "city": "Houston",
       "state_province": "Texas",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "techstars-cantaloupe-ai",
+    "source": "techstars",
+    "name": "Cantaloupe AI",
+    "description": "Cantaloupe AI is an instant AI-powered pre-screening tool that screens applicants via a quick voice-based interview, assessing personality, adaptability, and role compatibility.",
+    "logo": "https://apimg.techstars.com/profiles/1742073591166_217364.png",
+    "website": "https://trycantaloupe.com",
+    "location": "New Orleans, Louisiana, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "HRtech",
+      "Impact investing"
+    ],
+    "year": 2025,
+    "program": "Techstars Workforce Development Accelerator",
+    "programSlugs": [
+      "workforce-development"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/cantaloupeai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/cantaloupe-ai"
+    },
+    "extra": {
+      "city": "New Orleans",
+      "state_province": "Louisiana",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "techstars-bestfit",
+    "source": "techstars",
+    "name": "BestFit",
+    "description": "BestFit is a web platform reimagining the social safety net for college students.",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5ebe640f34a60d726700006d/original/favicon.png",
+    "website": "https://best-fit.app",
+    "location": "New York City, Georgia, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Edtech"
+    ],
+    "year": 2020,
+    "program": "Techstars Impact powered by Cox Enterprises",
+    "programSlugs": [
+      "impact-cox"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/bestfit-app",
+      "twitter": "https://twitter.com/bestfit_app",
+      "facebook": "https://facebook.com/findyourbestfitcollege",
+      "crunchbase": "https://crunchbase.com/organization/bestfit"
+    },
+    "extra": {
+      "city": "New York City",
+      "state_province": "Georgia",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "techstars-bachplace",
+    "source": "techstars",
+    "name": "BachPlace",
+    "description": "For bachelorette planners that need help planning and staying organized, we provide an online planning tool and marketplace.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_00540ae514a8c2b3f2e714650.jpg",
+    "website": "https://bachplace.com",
+    "location": "Valley Stream, New York, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Artificial intelligence and machine learning"
+    ],
+    "year": 2023,
+    "program": "Techstars Atlanta powered by J.P. Morgan",
+    "programSlugs": [
+      "atlanta-jp-morgan"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/bachplace",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/bachplace"
+    },
+    "extra": {
+      "city": "Valley Stream",
+      "state_province": "New York",
       "country": "United States"
     },
     "country": "United States",

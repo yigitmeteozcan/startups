@@ -14181,7 +14181,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 75,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -16484,7 +16484,7 @@
     "status": "active",
     "teamSize": 80,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "founders": [
       {
         "name": "Austin Esecson",
@@ -24277,7 +24277,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 20,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Harmoney"
@@ -24559,7 +24559,7 @@
     "name": "Embedded Labs",
     "description": "Enteprise AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a802faddbe0dc27bf5879f66fe3da6f447e0bcfd.png",
-    "website": "https://getironleap.io/",
+    "website": "https://embeddedlabs.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/embedded-labs",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -31902,7 +31902,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 7,
+    "teamSize": 17,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -46217,7 +46217,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
@@ -51660,9 +51660,11 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Consumer",
+      "Developer Tools",
+      "Generative AI",
       "Video",
-      "AI"
+      "AI",
+      "Consumer"
     ],
     "year": 2024,
     "program": "YC Winter 2024",
@@ -51951,13 +51953,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-gloglo",
+    "id": "yc-parabolic-bio",
     "source": "yc",
-    "name": "GloGlo",
+    "name": "Parabolic Bio",
     "description": "Solving autoimmune diseases with AI, starting with type 1 diabetes.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bf27e2b5fff1afcb51538ca47d0ce384847305c2.png",
-    "website": "https://gloglo.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/gloglo",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ad95261a7e3eb5ec9677bd012530e48e0c3dceaa.png",
+    "website": "https://parabolic.bio",
+    "sourceUrl": "https://www.ycombinator.com/companies/parabolic-bio",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -51966,10 +51968,7 @@
       "Therapeutics",
       "AI-powered Drug Discovery",
       "Biotech",
-      "AI",
-      "Consumer",
-      "Consumer Health Services",
-      "E-commerce"
+      "AI"
     ],
     "year": 2024,
     "program": "YC Winter 2024",
@@ -51986,7 +51985,8 @@
     "stage": "Early",
     "formerNames": [
       "Markprompt",
-      "14.ai"
+      "14.ai",
+      "GloGlo"
     ],
     "founders": [
       {
@@ -51995,7 +51995,7 @@
         "linkedin": "https://linkedin.com/in/marie-schneegans",
         "twitter": "https://twitter.com/marieschneegans",
         "bio": "co-founder GloGlo.com: curing autoimmune diseases with AI, starting with type 1 diabetes",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85a05fccd160477dc3140f8def1392421375435a.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/30768cdd697479a2d9102090b33dbb5083fce60c.jpg"
       },
       {
         "name": "Michael Fester",
@@ -52013,6 +52013,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-09",
     "country": "United States",
     "alsoIn": []
   },
@@ -53069,12 +53070,12 @@
     "id": "yc-superagent",
     "source": "yc",
     "name": "Superagent",
-    "description": "Security for AI-native developers",
+    "description": "Defend your software from attacks",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a5fb7dd012389ddf81869040550578bb786988ed.png",
     "website": "https://superagent.sh/",
     "sourceUrl": "https://www.ycombinator.com/companies/superagent",
     "location": "San Francisco, CA, USA",
-    "region": "United States of America",
+    "region": "Unspecified",
     "subregion": "",
     "tags": [
       "Security",
@@ -54208,8 +54209,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/020f142d48a9efde3733971776a68c441557dfe7.png",
     "website": "https://getdiana.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/diana",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
+    "location": "Mexico City, CDMX, Mexico",
+    "region": "Mexico",
     "subregion": "",
     "tags": [
       "Productivity",
@@ -54251,7 +54252,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "United States",
+    "country": "Mexico",
     "alsoIn": []
   },
   {
@@ -55227,7 +55228,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/db5295154418cf383d1fd6006f379854b772ebda.png",
     "website": "https://camelai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/camelai",
-    "location": "San Francisco, CA, USA",
+    "location": "Dallas, TX, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -58872,7 +58873,7 @@
     "status": "active",
     "teamSize": 20,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Wordware"
     ],
@@ -64032,7 +64033,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/25c55eb31d984b6e1d9f11620ead41083180bcf4.png",
     "website": "https://www.propaya.com",
     "sourceUrl": "https://www.ycombinator.com/companies/propaya",
-    "location": "San Francisco, CA, USA",
+    "location": "Aurora, IL, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -68750,11 +68751,14 @@
     "subregion": "",
     "tags": [
       "Engineering, Product and Design",
+      "AIOps",
       "Developer Tools",
+      "Collaboration",
+      "No-code",
+      "AI",
       "Productivity",
       "Data Engineering",
-      "Automation",
-      "AI"
+      "Automation"
     ],
     "year": 2024,
     "program": "YC Fall 2024",
@@ -79605,7 +79609,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -85478,7 +85482,7 @@
     "source": "yc",
     "name": "Bolna AI",
     "description": "Voice AI to enable India's next billion",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0b089abe00badc05c8bba9c5210bd4a34f636170.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3323699a2c4feb846706c427d62225e081e6b8a6.png",
     "website": "https://bolna.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/bolna-ai",
     "location": "Bengaluru, KA, India",
@@ -87606,9 +87610,9 @@
     "id": "yc-radius",
     "source": "yc",
     "name": "Radius",
-    "description": "Code and browse in the same place",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbe7084af8a106e89b75c980e855e0e9ac2aaedf.png",
-    "website": "https://www.radiusbrowser.com",
+    "description": "The super-app for work",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png",
+    "website": "https://radius.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/radiusbrowser",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -87782,7 +87786,7 @@
     "id": "yc-leadbay",
     "source": "yc",
     "name": "Leadbay",
-    "description": "Any data and qualification on companies + people",
+    "description": "One MCP/API to find any information on companies and people.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37ac409b36b40159c5b6860f03b4e792466ac32c.png",
     "website": "https://leadbay.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/leadbay",
@@ -87842,8 +87846,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5c1d7fe830232f3ad92055c328a9c623fe69050a.png",
     "website": "https://www.patentwatch.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/patent-watch",
-    "location": "Bucharest, Romania",
-    "region": "Romania",
+    "location": "Toronto, ON, Canada",
+    "region": "Canada",
     "subregion": "",
     "tags": [
       "SaaS",
@@ -87887,7 +87891,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "Romania",
+    "country": "Canada",
     "alsoIn": []
   },
   {
@@ -91936,7 +91940,7 @@
     "id": "yc-paradev-formerly-superset",
     "source": "yc",
     "name": "Paradev (formerly Superset)",
-    "description": "Open-source app for running Claude Code, Codex and other coding…",
+    "description": "Run an army of coding agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/paradev",
@@ -93124,6 +93128,62 @@
     },
     "extra": {},
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-fixture",
+    "source": "yc",
+    "name": "Fixture",
+    "description": "Agentic GTM suite and AI-native CRM to find, win, and grow accounts",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/254f079e6b0c874fa6ce2878fd0a9d39b229bdd5.png",
+    "website": "https://www.fixture.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/fixture",
+    "location": "",
+    "region": "Remote",
+    "subregion": "",
+    "tags": [
+      "Sales",
+      "CRM",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 5,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Matt Riley",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/matthewriley/",
+        "twitter": "http://twitter.com/matthewriley",
+        "bio": "Founder or Fixture (w26). Previously a Visiting Partner at YC (w25, s25) and Founder of Swiftype (w12), which was acquired by Elastic (NYSE: ESTC) in Nov 2017. Early engineer at Scribd (s06).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6556b4f3b5d090a3de2f6a422119596f81b4a48.jpg"
+      },
+      {
+        "name": "Quin Hoxie",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/qhoxie",
+        "bio": "Founder or Fixture (W26). Previously Tech Lead for Elasticsearch, Founder @swiftype (acq. by @elastic, YC W12)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e78db7a0a58ec9f6f4680ab9fc20f6f26138964.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "",
     "alsoIn": []
   },
   {
@@ -94855,6 +94915,61 @@
     "alsoIn": []
   },
   {
+    "id": "yc-arga-labs",
+    "source": "yc",
+    "name": "Arga Labs",
+    "description": "Full-stack infrastructure to test and train self-improving agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6e3d9a7c1d8ec13bb1565520e7fc7a6ca3a8fa82.png",
+    "website": "https://www.argalabs.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/arga-labs",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 6,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Phillip Li",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/phillip-li-a28a84217/",
+        "twitter": "https://x.com/PhillipLii",
+        "bio": "Co-founder & CEO @ Arga Labs. Built an internal dev tool to simplify making changes to Amazon.com - saves 10+ recurring weeks / year of SDE time, and prevented VP escalations due to bug issues. Before that, I was a fencer on the Canadian Junior National Team and researched neuroscience at UBC",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6315d398b8ad4e31c2cd6813106cd8c7197b1d5.jpg"
+      },
+      {
+        "name": "Akira Tong",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/akira-tong",
+        "twitter": "https://x.com/akkkkiira",
+        "bio": "Co-founder, CTO @ Arga Labs Prev. SDE @ Stripe, quant @ GS Skipped high school, graduated @ 19 Pro player for Identity V, quit because I had to finish my finals :(",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/34882fa6d2511ba39680952d296af114887b5492.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-stablebrowse",
     "source": "yc",
     "name": "StableBrowse",
@@ -95953,6 +96068,57 @@
     "alsoIn": []
   },
   {
+    "id": "yc-uno-wallet",
+    "source": "yc",
+    "name": "Uno Wallet",
+    "description": "The AI mobile wallet that replaces Apple Pay",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
+    "website": "https://myunowallet.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payments",
+      "Consumer",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Mordi Shadpour",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
+        "twitter": "https://x.com/MordiShadpour",
+        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-revnu",
     "source": "yc",
     "name": "Revnu",
@@ -96811,7 +96977,7 @@
     "id": "yc-hoplite",
     "source": "yc",
     "name": "Hoplite",
-    "description": "Effortlessly deploy cloud software factories.",
+    "description": "Deploy a swarm of coding agents on the cloud",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/087c3f8fd341b06cc103d1bfc1f15c78f2464f4a.png",
     "website": "https://hoplite.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/hoplite",
@@ -99881,76 +100047,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-definite",
-    "source": "yc",
-    "name": "Definite",
-    "description": "Connect operational data with finance to see what drives the numbers.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ea163685b0ad74eaec6a19637a061cdb5e63acae.png",
-    "website": "https://www.usedefinite.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/definite",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Finance and Accounting",
-      "Fintech",
-      "SaaS",
-      "Finance",
-      "AI"
-    ],
-    "year": 2027,
-    "program": "YC Winter 2027",
-    "programSlugs": [
-      "yc-winter-2027"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 4,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Ledgix",
-      "Bylaw"
-    ],
-    "founders": [
-      {
-        "name": "Gurshabd Singh Varaich",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/gvaraich/",
-        "twitter": "https://x.com/gurshabdv",
-        "bio": "Founder & CEO at Definite (YC F26). Previous SWE intern at BitGo (pre-execution wallet policy and approval controls). Studied CS at UWaterloo",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f208520804de89eb57bd0ffaecc678ab08e70e04.jpg"
-      },
-      {
-        "name": "Mazin Al-Ani",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/mazinalani/",
-        "bio": "Founder at Definite (YC F26). Previously SWE intern at Optiver (quantitative trading systems) and Boosted.ai (agentic AI platform for financial analysts). Studied CS at University of Waterloo.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/61a124dc48094fbc0085b19ae79a8f71f1cc6f19.jpg"
-      },
-      {
-        "name": "Farhan Ur Rehman",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/farhan-ur-rehman/",
-        "twitter": "https://x.com/re__farhan",
-        "bio": "Founder at Definite (YC F26). Previous SWE at Meta (Instagram reels recommendation). Studied Statistics at University of Waterloo.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbb1704fb2da8fe5afeb297c7a36c7091072108e.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "yc-callbook-ai",
     "source": "yc",
     "name": "Callbook AI",
@@ -100117,7 +100213,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5fd1252bd802d29775f848bb916f4456301ae679.png",
     "website": "https://snowstone.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/snowstone",
-    "location": "San Francisco, CA, USA",
+    "location": "Boston, MA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -101449,8 +101545,8 @@
     "id": "yc-denta",
     "source": "yc",
     "name": "Denta",
-    "description": "Fortune 500 Dental Benefits",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8126dcec05004e9a335df14d0116cf4774a61b06.png",
+    "description": "Health Insurance for Startups",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c26bdd95eafb9b5942a1ad7fef0edf31f5aff974.png",
     "website": "https://denta.com",
     "sourceUrl": "https://www.ycombinator.com/companies/denta",
     "location": "San Francisco, CA, USA",
@@ -101690,7 +101786,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -102933,7 +103029,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b832a1e965bc59dfbc18a9817802870d7264332.png",
     "website": "https://toven.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/tovenai",
-    "location": "San Francisco, CA, USA",
+    "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -105935,7 +106031,7 @@
     "id": "yc-biomes",
     "source": "yc",
     "name": "Biomes",
-    "description": "Deploying AI",
+    "description": "Deploying AI & Monetizing Data",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94d176145d186c79d54010141c3f4a8935baf276.png",
     "website": "https://biomes.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/biomes",
@@ -112423,6 +112519,57 @@
     "alsoIn": []
   },
   {
+    "id": "yc-asterline",
+    "source": "yc",
+    "name": "Asterline",
+    "description": "Autonomous AI research for prediction markets",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8bb5c8006bb267072326386987df5ec025fd190a.png",
+    "website": "https://asterlinetrading.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/asterline",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Asset Management",
+      "Trading",
+      "AI",
+      "Finance"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Andrew Boova",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/andrewboova/",
+        "twitter": "https://x.com/andrewboova",
+        "bio": "CEO of Asterline, prev. CS at Purdue",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cb70c8a13747a77d41d28df08eb76515af24b40d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-render",
     "source": "yc",
     "name": "Render",
@@ -112580,6 +112727,146 @@
     "firstSeen": "2026-12-03",
     "country": "Spain",
     "alsoIn": []
+  },
+  {
+    "id": "yc-gloglo",
+    "source": "yc",
+    "name": "GloGlo",
+    "description": "Solving autoimmune diseases with AI, starting with type 1 diabetes.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bf27e2b5fff1afcb51538ca47d0ce384847305c2.png",
+    "website": "https://gloglo.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/gloglo",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Therapeutics",
+      "AI-powered Drug Discovery",
+      "Biotech",
+      "AI",
+      "Consumer",
+      "Consumer Health Services",
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "YC Winter 2024",
+    "programSlugs": [
+      "yc-winter-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Markprompt",
+      "14.ai"
+    ],
+    "founders": [
+      {
+        "name": "Marie Schneegans",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/marie-schneegans",
+        "twitter": "https://twitter.com/marieschneegans",
+        "bio": "co-founder GloGlo.com: curing autoimmune diseases with AI, starting with type 1 diabetes",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85a05fccd160477dc3140f8def1392421375435a.jpg"
+      },
+      {
+        "name": "Michael Fester",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/michaelfester",
+        "twitter": "https://twitter.com/michaelfester",
+        "bio": "Co-founder GloGlo.com. Previously, co-founder of Snips (AI voice platform, acquired by Sonos). Maths at Cambridge.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f1b9466bb4e820a48afa4b5e44d74254b46152d1.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-09"
+  },
+  {
+    "id": "yc-definite",
+    "source": "yc",
+    "name": "Definite",
+    "description": "Connect operational data with finance to see what drives the numbers.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ea163685b0ad74eaec6a19637a061cdb5e63acae.png",
+    "website": "https://www.usedefinite.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/definite",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Finance and Accounting",
+      "Fintech",
+      "SaaS",
+      "Finance",
+      "AI"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Ledgix",
+      "Bylaw"
+    ],
+    "founders": [
+      {
+        "name": "Gurshabd Singh Varaich",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/gvaraich/",
+        "twitter": "https://x.com/gurshabdv",
+        "bio": "Founder & CEO at Definite (YC F26). Previous SWE intern at BitGo (pre-execution wallet policy and approval controls). Studied CS at UWaterloo",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f208520804de89eb57bd0ffaecc678ab08e70e04.jpg"
+      },
+      {
+        "name": "Mazin Al-Ani",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/mazinalani/",
+        "bio": "Founder at Definite (YC F26). Previously SWE intern at Optiver (quantitative trading systems) and Boosted.ai (agentic AI platform for financial analysts). Studied CS at University of Waterloo.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/61a124dc48094fbc0085b19ae79a8f71f1cc6f19.jpg"
+      },
+      {
+        "name": "Farhan Ur Rehman",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/farhan-ur-rehman/",
+        "twitter": "https://x.com/re__farhan",
+        "bio": "Founder at Definite (YC F26). Previous SWE at Meta (Instagram reels recommendation). Studied Statistics at University of Waterloo.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbb1704fb2da8fe5afeb297c7a36c7091072108e.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-09"
   },
   {
     "id": "yc-firstsupport-ai",
@@ -112867,59 +113154,6 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": [],
-    "listed": false,
-    "delistedAt": "2026-12-02"
-  },
-  {
-    "id": "yc-uno-wallet",
-    "source": "yc",
-    "name": "Uno Wallet",
-    "description": "The AI mobile wallet that replaces Apple Pay",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
-    "website": "https://myunowallet.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Fintech",
-      "Payments",
-      "Consumer",
-      "Infrastructure",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Mordi Shadpour",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
-        "twitter": "https://x.com/MordiShadpour",
-        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-02"

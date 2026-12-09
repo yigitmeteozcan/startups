@@ -938,7 +938,7 @@
     "status": "active",
     "teamSize": 95,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Evyatar Ben Artzi",
@@ -1933,20 +1933,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-cembla",
+    "id": "yc-statular",
     "source": "yc",
-    "name": "Cembla",
-    "description": "AI for legal & government",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/41b0a27e54d4ae8ccb5d6d44522528df85b7ed7a.png",
-    "website": "https://cembla.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/cembla",
+    "name": "Statular",
+    "description": "Intake, drafting, and estate administration in one software platform.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/df2238c459f7ae5a09ee77bf1b865a0caae6603b.png",
+    "website": "https://statular.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/statular",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Legal",
-      "SaaS",
-      "GovTech"
+      "SaaS"
     ],
     "year": 2023,
     "program": "YC Summer 2023",
@@ -1963,7 +1962,8 @@
     "stage": "Early",
     "formerNames": [
       "Taylor",
-      "Taylor AI"
+      "Taylor AI",
+      "Cembla"
     ],
     "founders": [
       {
@@ -1989,6 +1989,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-09",
     "country": "United States",
     "alsoIn": []
   },
@@ -3460,8 +3461,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5c1d7fe830232f3ad92055c328a9c623fe69050a.png",
     "website": "https://www.patentwatch.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/patent-watch",
-    "location": "Bucharest, Romania",
-    "region": "Romania",
+    "location": "Toronto, ON, Canada",
+    "region": "Canada",
     "subregion": "",
     "tags": [
       "SaaS",
@@ -3505,7 +3506,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "Romania",
+    "country": "Canada",
     "alsoIn": []
   },
   {
@@ -4562,6 +4563,68 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-cembla",
+    "source": "yc",
+    "name": "Cembla",
+    "description": "AI for legal & government",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/41b0a27e54d4ae8ccb5d6d44522528df85b7ed7a.png",
+    "website": "https://cembla.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/cembla",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Legal",
+      "SaaS",
+      "GovTech"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Taylor",
+      "Taylor AI"
+    ],
+    "founders": [
+      {
+        "name": "Brian Kim",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/brian-kim-463a50142",
+        "twitter": "https://twitter.com/brian_j_kim",
+        "bio": "S23",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8df0ed53ec7dd20d9732a35304d67b041ac9175e.jpg"
+      },
+      {
+        "name": "Benjamin Anderson",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/andersonbcdefg",
+        "bio": "CTO",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4d46e310dd7ebda152ee67370014aad907ff6fc2.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-09"
   },
   {
     "id": "yc-mage-legal",

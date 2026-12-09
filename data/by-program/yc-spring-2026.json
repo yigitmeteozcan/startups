@@ -1111,7 +1111,7 @@
     "id": "yc-paradev-formerly-superset",
     "source": "yc",
     "name": "Paradev (formerly Superset)",
-    "description": "Open-source app for running Claude Code, Codex and other coding…",
+    "description": "Run an army of coding agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9c4aa01fc589ba1d208558f7b720c6081f672b08.png",
     "website": "https://paradev.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/paradev",
@@ -4423,14 +4423,16 @@
     "id": "yc-arga-labs",
     "source": "yc",
     "name": "Arga Labs",
-    "description": "Real-world sandboxes to test and train AI agents",
+    "description": "Full-stack infrastructure to test and train self-improving agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6e3d9a7c1d8ec13bb1565520e7fc7a6ca3a8fa82.png",
     "website": "https://www.argalabs.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/arga-labs",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "AI"
+    ],
     "year": 2026,
     "program": "YC Spring 2026",
     "programSlugs": [
@@ -4539,7 +4541,8 @@
     "subregion": "",
     "tags": [
       "Industrials",
-      "Manufacturing and Robotics"
+      "Manufacturing and Robotics",
+      "Robotics"
     ],
     "year": 2026,
     "program": "YC Spring 2026",
@@ -5998,7 +6001,7 @@
     "source": "yc",
     "name": "Alchemize",
     "description": "Building AI Native Customs Brokerages",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f82ae07ea418af65738a5555df328a4907b4da13.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b37cf0bda4ed5fcf3f29fd944b0bbb0ebc3c8d8d.png",
     "website": "https://tryalchemize.com",
     "sourceUrl": "https://www.ycombinator.com/companies/alchemize",
     "location": "San Francisco, CA, USA",
@@ -9076,6 +9079,57 @@
     "alsoIn": []
   },
   {
+    "id": "yc-uno-wallet",
+    "source": "yc",
+    "name": "Uno Wallet",
+    "description": "The AI mobile wallet that replaces Apple Pay",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
+    "website": "https://myunowallet.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payments",
+      "Consumer",
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Mordi Shadpour",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
+        "twitter": "https://x.com/MordiShadpour",
+        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-revnu",
     "source": "yc",
     "name": "Revnu",
@@ -10720,59 +10774,6 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
-  },
-  {
-    "id": "yc-uno-wallet",
-    "source": "yc",
-    "name": "Uno Wallet",
-    "description": "The AI mobile wallet that replaces Apple Pay",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
-    "website": "https://myunowallet.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/uno-wallet",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Fintech",
-      "Payments",
-      "Consumer",
-      "Infrastructure",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Mordi Shadpour",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/mordi-shadpour",
-        "twitter": "https://x.com/MordiShadpour",
-        "bio": "Co-founder & CEO of Uno Wallet | MBA @ Harvard Building the AI that automates your financial life, starting with the decision everyone gets wrong 50 times a month: which card to tap. Bloomberg Terminal. California native, based in the Bay Area.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/845444df2aded4c1492d125d61ff8d68a63131cd.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": [],
-    "listed": false,
-    "delistedAt": "2026-12-02"
   },
   {
     "id": "yc-incandor",

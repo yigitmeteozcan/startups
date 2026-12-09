@@ -5669,7 +5669,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/verde-biomaterials",
@@ -5709,7 +5709,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/nanofreeze",
@@ -11125,6 +11125,43 @@
     "alsoIn": []
   },
   {
+    "id": "techstars-washbnb",
+    "source": "techstars",
+    "name": "Washbnb",
+    "description": "Eliminates laundry for Airbnb hosts.",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/61180c6fd368830007597e05/original/favicon.png",
+    "website": "https://washbnb.com",
+    "location": "Milwaukee, Wisconsin, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Climate tech"
+    ],
+    "year": 2021,
+    "program": "Techstars Atlanta powered by Cox Enterprises",
+    "programSlugs": [
+      "atlanta-cox"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/washbnb",
+      "twitter": "https://twitter.com/washbnb",
+      "facebook": "https://facebook.com/washbnb/",
+      "crunchbase": "https://crunchbase.com/organization/washbnb"
+    },
+    "extra": {
+      "city": "Milwaukee",
+      "state_province": "Wisconsin",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "techstars-arch-pet-food",
     "source": "techstars",
     "name": "Arch Pet Food",
@@ -11163,43 +11200,6 @@
     "alsoIn": [
       "plugandplay"
     ]
-  },
-  {
-    "id": "techstars-washbnb",
-    "source": "techstars",
-    "name": "Washbnb",
-    "description": "Eliminates laundry for Airbnb hosts.",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/61180c6fd368830007597e05/original/favicon.png",
-    "website": "https://washbnb.com",
-    "location": "Milwaukee, Wisconsin, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Climate tech"
-    ],
-    "year": 2021,
-    "program": "Techstars Atlanta powered by Cox Enterprises",
-    "programSlugs": [
-      "atlanta-cox"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/washbnb",
-      "twitter": "https://twitter.com/washbnb",
-      "facebook": "https://facebook.com/washbnb/",
-      "crunchbase": "https://crunchbase.com/organization/washbnb"
-    },
-    "extra": {
-      "city": "Milwaukee",
-      "state_province": "Wisconsin",
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
   },
   {
     "id": "techstars-carbon-analytics",
