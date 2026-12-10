@@ -24883,7 +24883,7 @@
     "status": "acquired",
     "teamSize": 65,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Harrison Steed",
@@ -32078,7 +32078,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 25,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Growth",
     "formerNames": [
       "Beacons AI"
@@ -54070,60 +54070,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-lumina",
-    "source": "yc",
-    "name": "Lumina",
-    "description": "AI+human powered automation on job-community platform with 1.5M…",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/79b74bf1a8009a0f4c3b0fd036ff57515ff6760b.png",
-    "website": "https://www.lumibot.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/lumina",
-    "location": "Singapore, Singapore; Remote",
-    "region": "Singapore",
-    "subregion": "",
-    "tags": [
-      "Operations",
-      "AIOps",
-      "Marketplace",
-      "SaaS",
-      "Community",
-      "Automation"
-    ],
-    "year": 2022,
-    "program": "YC Winter 2022",
-    "programSlugs": [
-      "yc-winter-2022"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 12,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "TazkerAI / Lumina"
-    ],
-    "founders": [
-      {
-        "name": "Aswin Andrison",
-        "role": "Founder",
-        "linkedin": "http://linkedin.com/in/aandrison",
-        "bio": "Aswin co-founded TazkerAI on the back of Lumina (YC W22), an autonomous AI+human-powered workflow automation for the physical industry. Prior to that, he co-founded STOQO, a pioneer fresh-produce supplier for 40,000 restaurants with 1,500-strong workforce and USD 13M raised from top investors (Accel, Monk's Hill and AlphaJWC, etc). Before startups, Aswin consulted at McKinsey, IBM and Honeywell. He graduated computer science / chemical eng. from UNSW and MBA from London Business School and MIT.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0ce9fdf159a142e46711946b2bb326804278cfe8.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "Singapore",
-    "alsoIn": []
-  },
-  {
     "id": "yc-trellus",
     "source": "yc",
     "name": "Trellus",
@@ -60237,7 +60183,7 @@
     "id": "yc-stream",
     "source": "yc",
     "name": "Stream",
-    "description": "The AI Claims Workbench automating insurance claims ",
+    "description": "AI for injury claims defense",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4afa12f148d4692ca9eb6839e409ffa30655b470.png",
     "website": "http://www.stream.claims",
     "sourceUrl": "https://www.ycombinator.com/companies/stream",
@@ -66759,11 +66705,11 @@
     "programSlugs": [
       "yc-winter-2023"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
@@ -72206,7 +72152,7 @@
     "id": "yc-respan",
     "source": "yc",
     "name": "Respan",
-    "description": "Open-source, extensible AI gateway with observability and evals",
+    "description": "Real-time foundation models and gateway infrastructure",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/511c79fc4e10857bff72dd38626234991f19c62c.png",
     "website": "https://respan.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/respan",
@@ -72215,11 +72161,14 @@
     "subregion": "",
     "tags": [
       "Infrastructure",
+      "Machine Learning",
+      "Computer Vision",
+      "Open Source",
+      "AI",
       "AIOps",
       "Developer Tools",
       "SaaS",
-      "Monitoring",
-      "AI"
+      "Monitoring"
     ],
     "year": 2024,
     "program": "YC Winter 2024",
@@ -72231,8 +72180,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 17,
-    "isHiring": true,
+    "teamSize": 16,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Keywords AI"
@@ -81218,7 +81167,7 @@
     "alsoIn": []
   },
   {
-    "id": "yc-saffron",
+    "id": "yc-saffron-trysaffron-ai",
     "source": "yc",
     "name": "Saffron",
     "description": "Helping your company find 10x engineers. ",
@@ -83854,6 +83803,62 @@
     "alsoIn": []
   },
   {
+    "id": "yc-lumina",
+    "source": "yc",
+    "name": "Lumina",
+    "description": "AI+human powered automation on job-community platform with 1.5M…",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/79b74bf1a8009a0f4c3b0fd036ff57515ff6760b.png",
+    "website": "https://www.lumibot.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/lumina",
+    "location": "Singapore, Singapore; Remote",
+    "region": "Singapore",
+    "subregion": "",
+    "tags": [
+      "Operations",
+      "AIOps",
+      "Marketplace",
+      "SaaS",
+      "Community",
+      "Automation"
+    ],
+    "year": 2022,
+    "program": "YC Winter 2022",
+    "programSlugs": [
+      "yc-winter-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 12,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "TazkerAI / Lumina"
+    ],
+    "founders": [
+      {
+        "name": "Aswin Andrison",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/aandrison",
+        "bio": "Aswin co-founded TazkerAI on the back of Lumina (YC W22), an autonomous AI+human-powered workflow automation for the physical industry. Prior to that, he co-founded STOQO, a pioneer fresh-produce supplier for 40,000 restaurants with 1,500-strong workforce and USD 13M raised from top investors (Accel, Monk's Hill and AlphaJWC, etc). Before startups, Aswin consulted at McKinsey, IBM and Honeywell. He graduated computer science / chemical eng. from UNSW and MBA from London Business School and MIT.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0ce9fdf159a142e46711946b2bb326804278cfe8.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Singapore",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
+  },
+  {
     "id": "yc-cembla",
     "source": "yc",
     "name": "Cembla",
@@ -86029,9 +86034,9 @@
     "source": "500",
     "name": "Klipy AI",
     "description": "Developer of Klipy AI, a supervised AI agent platform for small revenue teams. The product captures every customer conversation across email, calls, and chat, builds the deal history and CRM record automatically, decides the next commercial move, and drafts it for the seller to approve.",
-    "logo": "https://founder-hub-public.s3.amazonaws.com/e07a3004-ebc9-4d57-9896-aace6ebaef2a.png",
+    "logo": "https://founder-hub-public.s3.amazonaws.com/0e65a029-b068-49d6-b9eb-277c37e0182f.png",
     "website": "https://klipy.ai",
-    "location": "",
+    "location": "South Korea",
     "region": "",
     "subregion": "",
     "tags": [
@@ -86072,9 +86077,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": ""
+      "country": "South Korea"
     },
-    "country": "",
+    "country": "South Korea",
     "alsoIn": []
   },
   {

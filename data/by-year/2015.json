@@ -16664,7 +16664,7 @@
     "status": "acquired",
     "teamSize": 65,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Harrison Steed",
@@ -32060,6 +32060,43 @@
     "alsoIn": []
   },
   {
+    "id": "alchemist-pomello",
+    "source": "alchemist",
+    "name": "Pomello",
+    "description": "Data-Driven Culture Measurement and Analytics Platform",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "Alchemist Class 11",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "stage": "Seed",
+    "teamSizeRange": "11-50",
+    "totalRaised": 1500000,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
     "id": "alchemist-nanovms",
     "source": "alchemist",
     "name": "NanoVMs",
@@ -32090,43 +32127,6 @@
         "linkedin": ""
       }
     ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-pomello",
-    "source": "alchemist",
-    "name": "Pomello",
-    "description": "Data-Driven Culture Measurement and Analytics Platform",
-    "logo": "",
-    "website": "",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2015,
-    "program": "Alchemist Class 11",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": true,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "acquired",
-    "stage": "Seed",
-    "teamSizeRange": "11-50",
-    "totalRaised": 1500000,
-    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -32235,28 +32235,34 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-nascent-objects-inc",
+    "id": "alchemist-proxloop",
     "source": "alchemist",
-    "name": "Nascent Objects Inc.",
-    "description": "Modular Consumer Hardware Maker",
+    "name": "Proxloop",
+    "description": "We empower retailers to create authentic relationships with customers in-store. Our tools generates actionable insights for retailers so they can personalize the shopper's experience and simultaneously, make it possible for businesses to produce and deliver real-time, customized digital marketing to customers. \r\n\r\nOur vision is to personalize your everyday experiences.",
     "logo": "",
     "website": "",
-    "location": "",
+    "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
     "tags": [],
     "year": 2015,
-    "program": "Alchemist Class 10",
+    "program": "Alchemist Class 12",
     "programSlugs": [
       "alchemist"
     ],
-    "isExit": true,
+    "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "acquired",
+    "status": "active",
     "teamSizeRange": "1-10",
-    "founders": [],
+    "founders": [
+      {
+        "name": "Currently",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -32264,9 +32270,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": ""
+      "country": "USA"
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -32312,6 +32318,41 @@
       "country": "Canada"
     },
     "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-nascent-objects-inc",
+    "source": "alchemist",
+    "name": "Nascent Objects Inc.",
+    "description": "Modular Consumer Hardware Maker",
+    "logo": "",
+    "website": "",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "Alchemist Class 10",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
     "alsoIn": []
   },
   {
@@ -32384,47 +32425,6 @@
       },
       {
         "name": "Surya Prakash Kompali",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-proxloop",
-    "source": "alchemist",
-    "name": "Proxloop",
-    "description": "We empower retailers to create authentic relationships with customers in-store. Our tools generates actionable insights for retailers so they can personalize the shopper's experience and simultaneously, make it possible for businesses to produce and deliver real-time, customized digital marketing to customers. \r\n\r\nOur vision is to personalize your everyday experiences.",
-    "logo": "",
-    "website": "",
-    "location": "San Francisco, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2015,
-    "program": "Alchemist Class 12",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Currently",
         "role": "",
         "linkedin": ""
       }

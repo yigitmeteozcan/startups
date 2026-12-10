@@ -3109,7 +3109,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 30,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -6674,18 +6674,18 @@
     "alsoIn": []
   },
   {
-    "id": "yc-trueplace",
+    "id": "yc-aldro",
     "source": "yc",
-    "name": "Trueplace",
-    "description": "Supercharging humans",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8ac66a4d432434bcfa3584f3b5edb68a3103a350.png",
-    "website": "https://trueplace.ca/",
-    "sourceUrl": "https://www.ycombinator.com/companies/trueplace",
+    "name": "Aldro",
+    "description": "Accounting for small businesses ",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0bf2c617a66578356a7181be2d587de122658678.png",
+    "website": "https://aldro.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/aldro",
     "location": "Vancouver, BC, Canada",
     "region": "Canada",
     "subregion": "",
     "tags": [
-      "Consumer"
+      "Finance and Accounting"
     ],
     "year": 2022,
     "program": "YC Winter 2022",
@@ -6698,9 +6698,10 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "Trueplace",
       "Argo",
       "Inden"
     ],
@@ -6719,6 +6720,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "Canada",
     "alsoIn": []
   },
@@ -7065,18 +7067,18 @@
     "alsoIn": []
   },
   {
-    "id": "yc-blockscope",
+    "id": "yc-substrate-substrateco-xyz",
     "source": "yc",
-    "name": "Blockscope",
-    "description": "Palantir for Web3",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3b82c758ebac11667f3da0075088a57d8d7852c8.png",
-    "website": "https://www.blockscope.co/",
-    "sourceUrl": "https://www.ycombinator.com/companies/blockscope",
+    "name": "Substrate",
+    "description": "Open-source agentic Slack: a workspace for you and your agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1a7a0c5a77bec9b367d2cab271bad0a877233086.png",
+    "website": "https://substrateco.xyz/",
+    "sourceUrl": "https://www.ycombinator.com/companies/substrateco",
     "location": "Toronto, ON, Canada",
     "region": "Canada",
     "subregion": "",
     "tags": [
-      "Infrastructure",
+      "Productivity",
       "Cryptocurrency"
     ],
     "year": 2022,
@@ -7093,7 +7095,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "https://www.blockscope.co/"
+      "https://www.blockscope.co/",
+      "Blockscope"
     ],
     "founders": [
       {
@@ -7107,7 +7110,7 @@
         "name": "Maharshi Patel",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/maharshipatel1997/",
-        "bio": "Maharshi is a software engineer at Blockscope.",
+        "bio": "Maharshi is a software engineer at Substrate.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/39edf8f6b180217d682fe9dfe1037b61f1cb12e2.jpg"
       }
     ],
@@ -7118,6 +7121,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "Canada",
     "alsoIn": []
   },
@@ -8831,6 +8835,116 @@
     "extra": {},
     "country": "Canada",
     "alsoIn": []
+  },
+  {
+    "id": "yc-trueplace",
+    "source": "yc",
+    "name": "Trueplace",
+    "description": "Supercharging humans",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8ac66a4d432434bcfa3584f3b5edb68a3103a350.png",
+    "website": "https://trueplace.ca/",
+    "sourceUrl": "https://www.ycombinator.com/companies/trueplace",
+    "location": "Vancouver, BC, Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2022,
+    "program": "YC Winter 2022",
+    "programSlugs": [
+      "yc-winter-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Argo",
+      "Inden"
+    ],
+    "founders": [
+      {
+        "name": "Jovan Choongh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jovanchoongh/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5694501c2b71cac0ce1fb6eb10d0faf52f303782.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
+  },
+  {
+    "id": "yc-blockscope",
+    "source": "yc",
+    "name": "Blockscope",
+    "description": "Palantir for Web3",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3b82c758ebac11667f3da0075088a57d8d7852c8.png",
+    "website": "https://www.blockscope.co/",
+    "sourceUrl": "https://www.ycombinator.com/companies/blockscope",
+    "location": "Toronto, ON, Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Cryptocurrency"
+    ],
+    "year": 2022,
+    "program": "YC Summer 2022",
+    "programSlugs": [
+      "yc-summer-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "https://www.blockscope.co/"
+    ],
+    "founders": [
+      {
+        "name": "Adit Patel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pateladit/",
+        "bio": "Adit Patel is a cofounder & CEO at Blockscope. After building multiple projects in the Web3 space, it was abundantly clear to us that interacting with on-chain data is an unnecessarily complex process. We are building out a Web3 Data Platform that enables all types of individuals, developers, portfolio managers, institutions or even crypto newcomers to capture, analyze and understand any on-chain data! Easy to use crypto tools for all.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/956bfcb705a303bf213dcde3e1f3c9875f360566.jpg"
+      },
+      {
+        "name": "Maharshi Patel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maharshipatel1997/",
+        "bio": "Maharshi is a software engineer at Blockscope.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/39edf8f6b180217d682fe9dfe1037b61f1cb12e2.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
   },
   {
     "id": "yc-superbar",

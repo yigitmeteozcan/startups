@@ -16484,7 +16484,7 @@
     "status": "active",
     "teamSize": 80,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Austin Esecson",
@@ -21158,7 +21158,7 @@
     "id": "yc-alrighty",
     "source": "yc",
     "name": "Alrighty",
-    "description": "Email that only shows you what matters.",
+    "description": "The smart inbox that only shows you what matters.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b4dd92fd129337a5cc1b3409b9d8bd4faa271160.png",
     "website": "https://alrighty.me",
     "sourceUrl": "https://www.ycombinator.com/companies/alrighty",
@@ -22740,7 +22740,7 @@
     "source": "yc",
     "name": "Exa",
     "description": "Web search rebuilt for LLMs",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a54e5c11b9f296fb3be7980c9aaaf6ddd2f0c8c.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d0c2bcdd36bc7779d0b9490c7a2c94f02027d877.png",
     "website": "https://exa.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/exa",
     "location": "San Francisco, CA, USA",
@@ -27706,11 +27706,11 @@
     "programSlugs": [
       "yc-winter-2022"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 25,
     "isHiring": false,
     "stage": "Growth",
@@ -51308,7 +51308,7 @@
     "id": "yc-respan",
     "source": "yc",
     "name": "Respan",
-    "description": "Open-source, extensible AI gateway with observability and evals",
+    "description": "Real-time foundation models and gateway infrastructure",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/511c79fc4e10857bff72dd38626234991f19c62c.png",
     "website": "https://respan.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/respan",
@@ -51317,11 +51317,14 @@
     "subregion": "",
     "tags": [
       "Infrastructure",
+      "Machine Learning",
+      "Computer Vision",
+      "Open Source",
+      "AI",
       "AIOps",
       "Developer Tools",
       "SaaS",
-      "Monitoring",
-      "AI"
+      "Monitoring"
     ],
     "year": 2024,
     "program": "YC Winter 2024",
@@ -51333,8 +51336,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 17,
-    "isHiring": true,
+    "teamSize": 16,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Keywords AI"
@@ -52193,9 +52196,9 @@
     "id": "yc-parallel",
     "source": "yc",
     "name": "Parallel",
-    "description": "AI agents for healthcare admin",
+    "description": "AI agents that run hospitals' hardest workflows",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/49003875f2b0e7d5e2b5e10ad67e7b43f3aeb43f.png",
-    "website": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "website": "https://www.beparallel.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/parallel",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -52203,6 +52206,7 @@
     "tags": [
       "Healthcare",
       "Healthcare IT",
+      "Health Tech",
       "Automation",
       "AI"
     ],
@@ -52216,8 +52220,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
-    "isHiring": false,
+    "teamSize": 40,
+    "isHiring": true,
     "stage": "Growth",
     "formerNames": [
       "Kiosk"
@@ -57007,7 +57011,7 @@
     "id": "yc-inspectmind-ai",
     "source": "yc",
     "name": "InspectMind AI",
-    "description": "AI agent for construction drawings review",
+    "description": "AI that catches costly errors in construction plans before they're…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/380201f9cadb6a3d51cb0328080b2378d425269f.png",
     "website": "https://www.inspectmind.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/inspectmind-ai",
@@ -59036,20 +59040,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-stardrift",
+    "id": "yc-saffron-saffron-sh",
     "source": "yc",
-    "name": "Stardrift",
-    "description": "AI travel planner",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png",
-    "website": "https://stardrift.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/stardrift",
+    "name": "Saffron",
+    "description": "The code host for your team & agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/12fb972ed68181641ef50822503baf6b741acff1.png",
+    "website": "https://saffron.sh",
+    "sourceUrl": "https://www.ycombinator.com/companies/saffron-sh",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Consumer",
-      "Travel, Leisure and Tourism",
-      "Travel",
+      "Infrastructure",
+      "Developer Tools",
       "AI"
     ],
     "year": 2024,
@@ -59062,20 +59065,21 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
-    "isHiring": true,
+    "teamSize": 2,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Kopfkino",
-      "Moonglow"
+      "Moonglow",
+      "Stardrift"
     ],
     "founders": [
       {
         "name": "Leila Clark",
-        "role": "Founder/CTO",
+        "role": "Founder/CEO",
         "linkedin": "https://linkedin.com/in/leila-clark-898548131",
         "twitter": "https://twitter.com/leilavclark",
-        "bio": "I'm building Stardrift, an AI travel planner. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
+        "bio": "I'm building Saffron, the code host for your team and agents. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92afbdf0901089c77e92e9b291480a2863e5931d.jpg"
       }
     ],
@@ -59086,6 +59090,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "United States",
     "alsoIn": []
   },
@@ -59359,7 +59364,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Aviary"
@@ -67746,8 +67751,8 @@
     "id": "yc-luthor",
     "source": "yc",
     "name": "Luthor",
-    "description": "Real-time governance for enterprise communications",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bb20b2bce4f5e0cb26cffa31072a6cc5d7bc7145.png",
+    "description": "Marketing compliance for regulated financial services",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c687e9c53f69754b200d7b0e656e3d88e6966a6.png",
     "website": "https://luthor.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/luthor",
     "location": "San Francisco, CA, USA",
@@ -68007,8 +68012,8 @@
     "id": "yc-unusual",
     "source": "yc",
     "name": "Unusual",
-    "description": "Market to AI agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cd15b298040da78745561fe92b10fb7b1c25f4d5.png",
+    "description": "Win your AI audience",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png",
     "website": "https://unusual.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/unusual",
     "location": "San Francisco, CA, USA",
@@ -68029,7 +68034,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -76415,7 +76420,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -82752,7 +82757,7 @@
     "id": "yc-autosana",
     "source": "yc",
     "name": "Autosana",
-    "description": "AI agents for E2E testing across mobile & web",
+    "description": "AI infra to ship mobile apps at scale",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5c7dda83aa113d5017c2cb187435ccccb356bd6a.png",
     "website": "https://autosana.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/autosana",
@@ -82775,7 +82780,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -90561,7 +90566,7 @@
     "id": "yc-cumulus-labs",
     "source": "yc",
     "name": "Cumulus Labs",
-    "description": "The Fastest Multimodal Inference OS",
+    "description": "GPU cloud with custom inference SLAs",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a985c19aae7a6332fcfc82b7724dd2f4276053d2.png",
     "website": "https://cumuluslabs.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cumulus-labs",
@@ -98140,7 +98145,7 @@
     "id": "yc-speko",
     "source": "yc",
     "name": "Speko",
-    "description": "AI Phone Agents for Business Calls",
+    "description": "Complete Voice AI Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a79212fefd832b4ac7d28da1ad3a7bc206dffaa1.png",
     "website": "https://speko.com",
     "sourceUrl": "https://www.ycombinator.com/companies/speko",
@@ -111874,7 +111879,7 @@
     "source": "yc",
     "name": "Plyxl",
     "description": "The fastest, most affordable way to get custom business software",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1d468d354f426da820fcb703f4377d877510140e.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d98ead5cd6239952b003efe7971b53be6c33e2a.png",
     "website": "https://plyxl.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/plyxl",
     "location": "San Francisco, CA, USA",
@@ -112727,6 +112732,62 @@
     "firstSeen": "2026-12-03",
     "country": "Spain",
     "alsoIn": []
+  },
+  {
+    "id": "yc-stardrift",
+    "source": "yc",
+    "name": "Stardrift",
+    "description": "AI travel planner",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png",
+    "website": "https://stardrift.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/stardrift",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Travel, Leisure and Tourism",
+      "Travel",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Kopfkino",
+      "Moonglow"
+    ],
+    "founders": [
+      {
+        "name": "Leila Clark",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/leila-clark-898548131",
+        "twitter": "https://twitter.com/leilavclark",
+        "bio": "I'm building Stardrift, an AI travel planner. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92afbdf0901089c77e92e9b291480a2863e5931d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
   },
   {
     "id": "yc-gloglo",
@@ -113677,6 +113738,64 @@
     },
     "firstSeen": "2026-11-25",
     "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "speedrun-entropia",
+    "source": "speedrun",
+    "name": "Entropia",
+    "description": "Make wonder possible.",
+    "logo": "https://speedrun.a16z.com/static/profiles/logos/8bf43202-2bc6-4de8-91ff-ad316299e4d0.png",
+    "website": "https://worldos.cc/",
+    "sourceUrl": "https://speedrun.a16z.com/companies/entropia",
+    "location": "Stanford, California",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Creator Platform/UGC",
+      "Consumer platform",
+      "Consumer",
+      "AI Generative Media",
+      "Media / Entertainment / Creator Economy"
+    ],
+    "year": 2024,
+    "program": "a16z speedrun SR003",
+    "programSlugs": [
+      "a16z-speedrun"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "teamSize": 10,
+    "founders": [
+      {
+        "name": "Srijon Sheikh",
+        "role": "Founder & CPO",
+        "linkedin": "https://linkedin.com/in/sheikhsrijon"
+      },
+      {
+        "name": "Wanrong He",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/wanrong-he",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/10379b83-efe1-4764-bf8a-ddae0d0381ba/images/ec6999e86o779398dc72e537527fd84e_2_0nHLmYw.jpeg"
+      },
+      {
+        "name": "Zhizhuo Zhou",
+        "role": "Co-founder",
+        "linkedin": "https://linkedin.com/in/zhizhuo",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/259681d4-02b9-4551-8e06-be82916ec018/images/zhizhuo_2021.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/entropia-inc",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
     "alsoIn": []
   },
   {

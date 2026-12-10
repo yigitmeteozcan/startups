@@ -3291,20 +3291,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-stardrift",
+    "id": "yc-saffron-saffron-sh",
     "source": "yc",
-    "name": "Stardrift",
-    "description": "AI travel planner",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png",
-    "website": "https://stardrift.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/stardrift",
+    "name": "Saffron",
+    "description": "The code host for your team & agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/12fb972ed68181641ef50822503baf6b741acff1.png",
+    "website": "https://saffron.sh",
+    "sourceUrl": "https://www.ycombinator.com/companies/saffron-sh",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Consumer",
-      "Travel, Leisure and Tourism",
-      "Travel",
+      "Infrastructure",
+      "Developer Tools",
       "AI"
     ],
     "year": 2024,
@@ -3317,20 +3316,21 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
-    "isHiring": true,
+    "teamSize": 2,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Kopfkino",
-      "Moonglow"
+      "Moonglow",
+      "Stardrift"
     ],
     "founders": [
       {
         "name": "Leila Clark",
-        "role": "Founder/CTO",
+        "role": "Founder/CEO",
         "linkedin": "https://linkedin.com/in/leila-clark-898548131",
         "twitter": "https://twitter.com/leilavclark",
-        "bio": "I'm building Stardrift, an AI travel planner. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
+        "bio": "I'm building Saffron, the code host for your team and agents. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92afbdf0901089c77e92e9b291480a2863e5931d.jpg"
       }
     ],
@@ -3341,6 +3341,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "United States",
     "alsoIn": []
   },
@@ -3782,7 +3783,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Aviary"
@@ -5720,7 +5721,7 @@
     "alsoIn": []
   },
   {
-    "id": "yc-substrate",
+    "id": "yc-substrate-substrate-cc",
     "source": "yc",
     "name": "Substrate",
     "description": "Artificial Intelligence for your medical billing team",
@@ -14407,6 +14408,62 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-stardrift",
+    "source": "yc",
+    "name": "Stardrift",
+    "description": "AI travel planner",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png",
+    "website": "https://stardrift.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/stardrift",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Travel, Leisure and Tourism",
+      "Travel",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Kopfkino",
+      "Moonglow"
+    ],
+    "founders": [
+      {
+        "name": "Leila Clark",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/leila-clark-898548131",
+        "twitter": "https://twitter.com/leilavclark",
+        "bio": "I'm building Stardrift, an AI travel planner. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92afbdf0901089c77e92e9b291480a2863e5931d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
   },
   {
     "id": "yc-wordware",

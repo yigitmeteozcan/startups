@@ -1,28 +1,28 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-09._
+_Auto-generated from the dataset on 2026-12-10._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,357** |
+| Total companies | **23,365** |
 | 🦄 Unicorns ($1B+) | **122** |
-| 💰 Exits | **2939** |
+| 💰 Exits | **2943** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,075** |
+| 👤 Founder profiles | **22,085** |
 | Current session | **48** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,439 |
+| yc | 6,445 |
 | plugandplay | 5,668 |
 | techstars | 5,206 |
 | 500 | 2,244 |
-| antler | 1,110 |
+| antler | 1,111 |
 | sosv | 792 |
 | ef | 546 |
-| alchemist | 514 |
+| alchemist | 515 |
 | speedrun | 322 |
 | itucekirdek | 229 |
 | sparklabs | 186 |
@@ -55,26 +55,26 @@ _Auto-generated from the dataset on 2026-12-09._
 2018  ██████████████░░░░░░░░░░░░░░ 959
 2019  █████████████████░░░░░░░░░░░ 1149
 2020  ██████████████████░░░░░░░░░░ 1219
-2021  ███████████████████████░░░░░ 1519
-2022  ██████████████████████████░░ 1693
+2021  ███████████████████████░░░░░ 1520
+2022  ██████████████████████████░░ 1696
 2023  ███████████████████████████░ 1788
-2024  ████████████████████████████ 1854
-2025  █████████████████████░░░░░░░ 1423
+2024  ████████████████████████████ 1855
+2025  ██████████████████████░░░░░░ 1425
 2026  ███████████████████░░░░░░░░░ 1256
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 30
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12194
+1. **United States** — 12197
 2. **Japan** — 2851
-3. **United Kingdom** — 1234
-4. **Canada** — 826
+3. **United Kingdom** — 1235
+4. **Canada** — 828
 5. **India** — 521
 6. **Singapore** — 483
 7. **Germany** — 391
 8. **France** — 371
-9. **South Korea** — 362
+9. **South Korea** — 363
 10. **Turkey** — 271
 11. **Israel** — 247
 12. **Australia** — 238
@@ -102,30 +102,30 @@ _Auto-generated from the dataset on 2026-12-09._
 ## Top programs
 1. **Plug and Play** — 5668
 2. **500 Global** — 1403
-3. **Antler** — 1110
+3. **Antler** — 1111
 4. **Entrepreneur First** — 546
-5. **YC Winter 2022** — 399
+5. **YC Winter 2022** — 400
 6. **YC Summer 2021** — 390
-7. **YC Winter 2021** — 335
+7. **YC Winter 2021** — 336
 8. **Techstars New York City Accelerator** — 279
 9. **YC Winter 2023** — 274
-10. **YC Winter 2024** — 249
-11. **YC Summer 2024** — 249
+10. **YC Summer 2024** — 250
+11. **YC Winter 2024** — 249
 12. **YC Fall 2026** — 243
 13. **Techstars Boston Accelerator** — 239
-14. **YC Summer 2022** — 234
+14. **YC Summer 2022** — 235
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2964
-2. **AI** — 1969
+1. **Fintech** — 2965
+2. **AI** — 1971
 3. **SaaS** — 1763
 4. **Artificial intelligence and machine learning** — 1678
 5. **Mobile** — 1164
-6. **Consumer** — 1133
-7. **Healthcare** — 1018
-8. **Infrastructure** — 773
-9. **Developer Tools** — 758
+6. **Consumer** — 1134
+7. **Healthcare** — 1019
+8. **Infrastructure** — 775
+9. **Developer Tools** — 759
 10. **Industrials** — 717
 11. **Health & Longevity** — 660
 12. **Engineering, Product and Design** — 639
@@ -140,7 +140,7 @@ _Auto-generated from the dataset on 2026-12-09._
 
 ## By region
 1. **Americas** — 5693
-2. **United States of America** — 4809
+2. **United States of America** — 4812
 3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902
@@ -148,8 +148,8 @@ _Auto-generated from the dataset on 2026-12-09._
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
 9. **United Kingdom** — 226
-10. **India** — 218
-11. **Canada** — 217
+10. **Canada** — 219
+11. **India** — 218
 12. **Latin America** — 163
 13. **Middle East** — 157
 14. **Unspecified** — 117
@@ -163,7 +163,7 @@ _Auto-generated from the dataset on 2026-12-09._
 22. **Remote** — 73
 23. **Brazil** — 69
 24. **Singapore** — 52
-25. **Nigeria** — 45
+25. **Nigeria** — 44
 26. **Israel** — 35
 27. **Indonesia** — 30
 28. **Colombia** — 28
@@ -179,7 +179,7 @@ _Auto-generated from the dataset on 2026-12-09._
 38. **Egypt** — 13
 39. **Switzerland** — 13
 40. **Australia & NZ** — 13
-41. **Pakistan** — 11
+41. **Pakistan** — 12
 42. **Kenya** — 10
 43. **Ireland** — 8
 44. **Philippines** — 8
@@ -187,8 +187,8 @@ _Auto-generated from the dataset on 2026-12-09._
 46. **Peru** — 8
 47. **Norway** — 8
 48. **Hong Kong** — 7
-49. **Poland** — 7
-50. **China** — 6
+49. **China** — 7
+50. **Poland** — 7
 51. **Slovenia** — 6
 52. **Austria** — 5
 53. **Turkey** — 5

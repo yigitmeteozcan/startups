@@ -3945,7 +3945,7 @@
     "status": "active",
     "teamSize": 300,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Nicholas Wagner",
@@ -10983,7 +10983,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 30,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -22888,11 +22888,11 @@
     "programSlugs": [
       "yc-summer-2021"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
@@ -32728,9 +32728,9 @@
     "id": "yc-parallel",
     "source": "yc",
     "name": "Parallel",
-    "description": "AI agents for healthcare admin",
+    "description": "AI agents that run hospitals' hardest workflows",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/49003875f2b0e7d5e2b5e10ad67e7b43f3aeb43f.png",
-    "website": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "website": "https://www.beparallel.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/parallel",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -32738,6 +32738,7 @@
     "tags": [
       "Healthcare",
       "Healthcare IT",
+      "Health Tech",
       "Automation",
       "AI"
     ],
@@ -32751,8 +32752,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
-    "isHiring": false,
+    "teamSize": 40,
+    "isHiring": true,
     "stage": "Growth",
     "formerNames": [
       "Kiosk"
@@ -35944,7 +35945,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 5,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -36108,6 +36109,63 @@
       "crunchbase": ""
     },
     "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-valkai",
+    "source": "yc",
+    "name": "Valkai",
+    "description": "Valkai is an AI-powered workspace designed for life sciences teams",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/121062e55a8bde25b1939ebfcb44d123ec566fa5.png",
+    "website": "https://www.valkai.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/valkai",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Medical Devices",
+      "Biotech"
+    ],
+    "year": 2025,
+    "program": "YC Winter 2025",
+    "programSlugs": [
+      "yc-winter-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 17,
+    "isHiring": false,
+    "stage": "Growth",
+    "founders": [
+      {
+        "name": "Vignesh Rajendran",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/vigneshprajendran/",
+        "twitter": "https://x.com/vpr125",
+        "bio": "Vignesh is the co-founder and CEO of Valkai. He studied Computer Science at Princeton with a focus on NLP. Vignesh has deep expertise in enterprise AI solutions as he spent 3 years leading product at LILT - a Series C, Sequoia-backed enterprise translation startup and sold to life sciences teams. He has authored 2 research papers in computational biology, and co-founded a startup in college that was acquired.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6cde32575cfd6807d938759f2bd84ce8ffed3ae1.jpg"
+      },
+      {
+        "name": "Steven Takeshita",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/stakeshita/",
+        "bio": "Steven is the co-founder and CTO of Valkai. He studied Computer Science at Princeton with a focus on ML. Steven has deep expertise in enterprise AI spending 3 years at Arena, a Series B company, launching an AI powered sales rep enablement platform and recommender system across Fortune 500 companies. Prior he worked at Microsoft. He also has authored 2 research papers in pharmacology.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a07ef56b8bb7a38b058fe1ffd6ccc748674221c0.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "United States",
     "alsoIn": []
   },
@@ -39577,7 +39635,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -41001,7 +41059,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [

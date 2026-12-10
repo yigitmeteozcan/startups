@@ -109,19 +109,18 @@
     "alsoIn": []
   },
   {
-    "id": "yc-udhaar-app",
+    "id": "yc-rupin",
     "source": "yc",
-    "name": "Udhaar App",
-    "description": "We're Khatabook / OkCredit for Pakistan",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c65e57759d0ba9c7f2f132cd48a606ba9a1bb245.png",
-    "website": "https://udhaar.pk/",
-    "sourceUrl": "https://www.ycombinator.com/companies/udhaar-app",
+    "name": "Rupin",
+    "description": "Licensed wallet for SMEs in Pakistan, merging banking and bookkeeping.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0e6f5c8b9d88b44ea884df22e8e4434a4cdbbb7b.png",
+    "website": "https://rupin.pk/",
+    "sourceUrl": "https://www.ycombinator.com/companies/rupin",
     "location": "Karachi, Sindh, Pakistan; Sindh, Pakistan",
     "region": "Pakistan",
     "subregion": "",
     "tags": [
-      "Fintech",
-      "Payments"
+      "Fintech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -133,9 +132,12 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 32,
+    "teamSize": 86,
     "isHiring": false,
     "stage": "Early",
+    "formerNames": [
+      "Udhaar App"
+    ],
     "founders": [
       {
         "name": "Fahad Kamr",
@@ -158,6 +160,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "Pakistan",
     "alsoIn": []
   },
@@ -634,5 +637,60 @@
     "alsoIn": [
       "speedrun"
     ]
+  },
+  {
+    "id": "yc-udhaar-app",
+    "source": "yc",
+    "name": "Udhaar App",
+    "description": "We're Khatabook / OkCredit for Pakistan",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c65e57759d0ba9c7f2f132cd48a606ba9a1bb245.png",
+    "website": "https://udhaar.pk/",
+    "sourceUrl": "https://www.ycombinator.com/companies/udhaar-app",
+    "location": "Karachi, Sindh, Pakistan; Sindh, Pakistan",
+    "region": "Pakistan",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payments"
+    ],
+    "year": 2021,
+    "program": "YC Winter 2021",
+    "programSlugs": [
+      "yc-winter-2021"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 32,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Fahad Kamr",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/fahadk/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c5ca081868f0f9e3de59e4d13d6ade5a05534b9b.jpg"
+      },
+      {
+        "name": "Shahjahan Warraich",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shahw/",
+        "twitter": "https://twitter.com/shahjahanw",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/399435e470c33bd5f49de4da1512740f0ac3208a.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Pakistan",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
   }
 ]

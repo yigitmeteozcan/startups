@@ -25216,7 +25216,7 @@
   {
     "id": "yc-styleup",
     "source": "yc",
-    "name": "StyleUp",
+    "name": "StyleUP",
     "description": "StyleUp brings effortless joy to getting dressed with daily,…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0b9e6ef382c45610608bd2bdb72d905cd6a41486.png",
     "website": "",
@@ -30139,7 +30139,7 @@
     "status": "active",
     "teamSize": 100,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Kai Stinchcombe",
@@ -48448,7 +48448,7 @@
     "status": "acquired",
     "teamSize": 65,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Harrison Steed",
@@ -52470,7 +52470,7 @@
     "status": "acquired",
     "teamSize": 11,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Derek Richardson",
@@ -53690,7 +53690,7 @@
     "status": "active",
     "teamSize": 300,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Nicholas Wagner",
@@ -57572,7 +57572,7 @@
     "source": "yc",
     "name": "Seneca Systems",
     "description": "Constituent system-of-record and service request management software…",
-    "logo": "https://www.ycombinator.com/company/thumb/missing.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c8713802e10b140f2aa94c64d409264b3844124.png",
     "website": "https://www.senecagov.com",
     "sourceUrl": "https://www.ycombinator.com/companies/seneca-systems",
     "location": "San Francisco, CA, USA; Redwood City, CA, USA",
@@ -91938,7 +91938,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 100,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Growth",
     "founders": [
       {
@@ -92544,7 +92544,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 30,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -100304,7 +100304,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 25,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Growth",
     "formerNames": [
       "Beacons AI"
@@ -127203,7 +127203,7 @@
     "status": "active",
     "teamSize": 40,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Ratchet",
       "bnk.dev"
@@ -145497,19 +145497,18 @@
     "alsoIn": []
   },
   {
-    "id": "yc-udhaar-app",
+    "id": "yc-rupin",
     "source": "yc",
-    "name": "Udhaar App",
-    "description": "We're Khatabook / OkCredit for Pakistan",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c65e57759d0ba9c7f2f132cd48a606ba9a1bb245.png",
-    "website": "https://udhaar.pk/",
-    "sourceUrl": "https://www.ycombinator.com/companies/udhaar-app",
+    "name": "Rupin",
+    "description": "Licensed wallet for SMEs in Pakistan, merging banking and bookkeeping.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0e6f5c8b9d88b44ea884df22e8e4434a4cdbbb7b.png",
+    "website": "https://rupin.pk/",
+    "sourceUrl": "https://www.ycombinator.com/companies/rupin",
     "location": "Karachi, Sindh, Pakistan; Sindh, Pakistan",
     "region": "Pakistan",
     "subregion": "",
     "tags": [
-      "Fintech",
-      "Payments"
+      "Fintech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -145521,9 +145520,12 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 32,
+    "teamSize": 86,
     "isHiring": false,
     "stage": "Early",
+    "formerNames": [
+      "Udhaar App"
+    ],
     "founders": [
       {
         "name": "Fahad Kamr",
@@ -145546,6 +145548,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "Pakistan",
     "alsoIn": []
   },
@@ -146485,7 +146488,7 @@
     "status": "active",
     "teamSize": 80,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Austin Esecson",
@@ -161311,7 +161314,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Crowdware Labs Private Limited"
@@ -169984,7 +169987,7 @@
     "id": "yc-alrighty",
     "source": "yc",
     "name": "Alrighty",
-    "description": "Email that only shows you what matters.",
+    "description": "The smart inbox that only shows you what matters.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b4dd92fd129337a5cc1b3409b9d8bd4faa271160.png",
     "website": "https://alrighty.me",
     "sourceUrl": "https://www.ycombinator.com/companies/alrighty",
@@ -173717,11 +173720,11 @@
     "programSlugs": [
       "yc-summer-2021"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
@@ -179678,7 +179681,7 @@
     "source": "yc",
     "name": "Exa",
     "description": "Web search rebuilt for LLMs",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a54e5c11b9f296fb3be7980c9aaaf6ddd2f0c8c.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d0c2bcdd36bc7779d0b9490c7a2c94f02027d877.png",
     "website": "https://exa.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/exa",
     "location": "San Francisco, CA, USA",
@@ -182338,60 +182341,6 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-lumina",
-    "source": "yc",
-    "name": "Lumina",
-    "description": "AI+human powered automation on job-community platform with 1.5M…",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/79b74bf1a8009a0f4c3b0fd036ff57515ff6760b.png",
-    "website": "https://www.lumibot.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/lumina",
-    "location": "Singapore, Singapore; Remote",
-    "region": "Singapore",
-    "subregion": "",
-    "tags": [
-      "Operations",
-      "AIOps",
-      "Marketplace",
-      "SaaS",
-      "Community",
-      "Automation"
-    ],
-    "year": 2022,
-    "program": "YC Winter 2022",
-    "programSlugs": [
-      "yc-winter-2022"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 12,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "TazkerAI / Lumina"
-    ],
-    "founders": [
-      {
-        "name": "Aswin Andrison",
-        "role": "Founder",
-        "linkedin": "http://linkedin.com/in/aandrison",
-        "bio": "Aswin co-founded TazkerAI on the back of Lumina (YC W22), an autonomous AI+human-powered workflow automation for the physical industry. Prior to that, he co-founded STOQO, a pioneer fresh-produce supplier for 40,000 restaurants with 1,500-strong workforce and USD 13M raised from top investors (Accel, Monk's Hill and AlphaJWC, etc). Before startups, Aswin consulted at McKinsey, IBM and Honeywell. He graduated computer science / chemical eng. from UNSW and MBA from London Business School and MIT.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0ce9fdf159a142e46711946b2bb326804278cfe8.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "Singapore",
     "alsoIn": []
   },
   {
@@ -196768,18 +196717,18 @@
     "alsoIn": []
   },
   {
-    "id": "yc-trueplace",
+    "id": "yc-aldro",
     "source": "yc",
-    "name": "Trueplace",
-    "description": "Supercharging humans",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8ac66a4d432434bcfa3584f3b5edb68a3103a350.png",
-    "website": "https://trueplace.ca/",
-    "sourceUrl": "https://www.ycombinator.com/companies/trueplace",
+    "name": "Aldro",
+    "description": "Accounting for small businesses ",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0bf2c617a66578356a7181be2d587de122658678.png",
+    "website": "https://aldro.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/aldro",
     "location": "Vancouver, BC, Canada",
     "region": "Canada",
     "subregion": "",
     "tags": [
-      "Consumer"
+      "Finance and Accounting"
     ],
     "year": 2022,
     "program": "YC Winter 2022",
@@ -196792,9 +196741,10 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "Trueplace",
       "Argo",
       "Inden"
     ],
@@ -196813,6 +196763,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "Canada",
     "alsoIn": []
   },
@@ -198310,11 +198261,11 @@
     "programSlugs": [
       "yc-winter-2022"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 25,
     "isHiring": false,
     "stage": "Growth",
@@ -204092,7 +204043,7 @@
     "id": "yc-stream",
     "source": "yc",
     "name": "Stream",
-    "description": "The AI Claims Workbench automating insurance claims ",
+    "description": "AI for injury claims defense",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4afa12f148d4692ca9eb6839e409ffa30655b470.png",
     "website": "http://www.stream.claims",
     "sourceUrl": "https://www.ycombinator.com/companies/stream",
@@ -214597,18 +214548,18 @@
     "alsoIn": []
   },
   {
-    "id": "yc-blockscope",
+    "id": "yc-substrate-substrateco-xyz",
     "source": "yc",
-    "name": "Blockscope",
-    "description": "Palantir for Web3",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3b82c758ebac11667f3da0075088a57d8d7852c8.png",
-    "website": "https://www.blockscope.co/",
-    "sourceUrl": "https://www.ycombinator.com/companies/blockscope",
+    "name": "Substrate",
+    "description": "Open-source agentic Slack: a workspace for you and your agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1a7a0c5a77bec9b367d2cab271bad0a877233086.png",
+    "website": "https://substrateco.xyz/",
+    "sourceUrl": "https://www.ycombinator.com/companies/substrateco",
     "location": "Toronto, ON, Canada",
     "region": "Canada",
     "subregion": "",
     "tags": [
-      "Infrastructure",
+      "Productivity",
       "Cryptocurrency"
     ],
     "year": 2022,
@@ -214625,7 +214576,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "https://www.blockscope.co/"
+      "https://www.blockscope.co/",
+      "Blockscope"
     ],
     "founders": [
       {
@@ -214639,7 +214591,7 @@
         "name": "Maharshi Patel",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/maharshipatel1997/",
-        "bio": "Maharshi is a software engineer at Blockscope.",
+        "bio": "Maharshi is a software engineer at Substrate.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/39edf8f6b180217d682fe9dfe1037b61f1cb12e2.jpg"
       }
     ],
@@ -214650,6 +214602,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "Canada",
     "alsoIn": []
   },
@@ -226164,11 +226117,11 @@
     "programSlugs": [
       "yc-winter-2023"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
@@ -226417,7 +226370,7 @@
     "status": "active",
     "teamSize": 28,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Ianai Urwicz",
@@ -227591,14 +227544,15 @@
     "id": "yc-shekel-mobility",
     "source": "yc",
     "name": "Shekel Mobility",
-    "description": "B2B marketplace for Auto Dealers in Africa",
+    "description": "Financial and trade infrastructure for Africa's car dealers",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/317b78e8b020f4585c1d370268635374dbd5c4a4.png",
     "website": "https://www.shekelmobility.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/shekel-mobility",
-    "location": "Lagos, LA, Nigeria; San Francisco, CA, USA",
-    "region": "Nigeria",
+    "location": "Delaware City, DE, USA; San Francisco, CA, USA",
+    "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Infrastructure",
       "Fintech",
       "Neobank"
     ],
@@ -227612,7 +227566,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 18,
+    "teamSize": 30,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -227648,7 +227602,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "country": "Nigeria",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -251462,7 +251416,7 @@
     "id": "yc-respan",
     "source": "yc",
     "name": "Respan",
-    "description": "Open-source, extensible AI gateway with observability and evals",
+    "description": "Real-time foundation models and gateway infrastructure",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/511c79fc4e10857bff72dd38626234991f19c62c.png",
     "website": "https://respan.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/respan",
@@ -251471,11 +251425,14 @@
     "subregion": "",
     "tags": [
       "Infrastructure",
+      "Machine Learning",
+      "Computer Vision",
+      "Open Source",
+      "AI",
       "AIOps",
       "Developer Tools",
       "SaaS",
-      "Monitoring",
-      "AI"
+      "Monitoring"
     ],
     "year": 2024,
     "program": "YC Winter 2024",
@@ -251487,8 +251444,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 17,
-    "isHiring": true,
+    "teamSize": 16,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Keywords AI"
@@ -252587,9 +252544,9 @@
     "id": "yc-parallel",
     "source": "yc",
     "name": "Parallel",
-    "description": "AI agents for healthcare admin",
+    "description": "AI agents that run hospitals' hardest workflows",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/49003875f2b0e7d5e2b5e10ad67e7b43f3aeb43f.png",
-    "website": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+    "website": "https://www.beparallel.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/parallel",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -252597,6 +252554,7 @@
     "tags": [
       "Healthcare",
       "Healthcare IT",
+      "Health Tech",
       "Automation",
       "AI"
     ],
@@ -252610,8 +252568,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 15,
-    "isHiring": false,
+    "teamSize": 40,
+    "isHiring": true,
     "stage": "Growth",
     "formerNames": [
       "Kiosk"
@@ -260510,7 +260468,7 @@
     "id": "yc-inspectmind-ai",
     "source": "yc",
     "name": "InspectMind AI",
-    "description": "AI agent for construction drawings review",
+    "description": "AI that catches costly errors in construction plans before they're…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/380201f9cadb6a3d51cb0328080b2378d425269f.png",
     "website": "https://www.inspectmind.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/inspectmind-ai",
@@ -263961,20 +263919,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-stardrift",
+    "id": "yc-saffron-saffron-sh",
     "source": "yc",
-    "name": "Stardrift",
-    "description": "AI travel planner",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png",
-    "website": "https://stardrift.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/stardrift",
+    "name": "Saffron",
+    "description": "The code host for your team & agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/12fb972ed68181641ef50822503baf6b741acff1.png",
+    "website": "https://saffron.sh",
+    "sourceUrl": "https://www.ycombinator.com/companies/saffron-sh",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Consumer",
-      "Travel, Leisure and Tourism",
-      "Travel",
+      "Infrastructure",
+      "Developer Tools",
       "AI"
     ],
     "year": 2024,
@@ -263987,20 +263944,21 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
-    "isHiring": true,
+    "teamSize": 2,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Kopfkino",
-      "Moonglow"
+      "Moonglow",
+      "Stardrift"
     ],
     "founders": [
       {
         "name": "Leila Clark",
-        "role": "Founder/CTO",
+        "role": "Founder/CEO",
         "linkedin": "https://linkedin.com/in/leila-clark-898548131",
         "twitter": "https://twitter.com/leilavclark",
-        "bio": "I'm building Stardrift, an AI travel planner. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
+        "bio": "I'm building Saffron, the code host for your team and agents. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92afbdf0901089c77e92e9b291480a2863e5931d.jpg"
       }
     ],
@@ -264011,6 +263969,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "United States",
     "alsoIn": []
   },
@@ -264571,7 +264530,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Aviary"
@@ -266617,7 +266576,7 @@
     "alsoIn": []
   },
   {
-    "id": "yc-substrate",
+    "id": "yc-substrate-substrate-cc",
     "source": "yc",
     "name": "Substrate",
     "description": "Artificial Intelligence for your medical billing team",
@@ -277917,8 +277876,8 @@
     "id": "yc-luthor",
     "source": "yc",
     "name": "Luthor",
-    "description": "Real-time governance for enterprise communications",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bb20b2bce4f5e0cb26cffa31072a6cc5d7bc7145.png",
+    "description": "Marketing compliance for regulated financial services",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c687e9c53f69754b200d7b0e656e3d88e6966a6.png",
     "website": "https://luthor.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/luthor",
     "location": "San Francisco, CA, USA",
@@ -278353,8 +278312,8 @@
     "id": "yc-unusual",
     "source": "yc",
     "name": "Unusual",
-    "description": "Market to AI agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cd15b298040da78745561fe92b10fb7b1c25f4d5.png",
+    "description": "Win your AI audience",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png",
     "website": "https://unusual.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/unusual",
     "location": "San Francisco, CA, USA",
@@ -278375,7 +278334,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -285134,7 +285093,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 5,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -286816,6 +286775,63 @@
       "crunchbase": ""
     },
     "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-valkai",
+    "source": "yc",
+    "name": "Valkai",
+    "description": "Valkai is an AI-powered workspace designed for life sciences teams",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/121062e55a8bde25b1939ebfcb44d123ec566fa5.png",
+    "website": "https://www.valkai.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/valkai",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Medical Devices",
+      "Biotech"
+    ],
+    "year": 2025,
+    "program": "YC Winter 2025",
+    "programSlugs": [
+      "yc-winter-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 17,
+    "isHiring": false,
+    "stage": "Growth",
+    "founders": [
+      {
+        "name": "Vignesh Rajendran",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/vigneshprajendran/",
+        "twitter": "https://x.com/vpr125",
+        "bio": "Vignesh is the co-founder and CEO of Valkai. He studied Computer Science at Princeton with a focus on NLP. Vignesh has deep expertise in enterprise AI solutions as he spent 3 years leading product at LILT - a Series C, Sequoia-backed enterprise translation startup and sold to life sciences teams. He has authored 2 research papers in computational biology, and co-founded a startup in college that was acquired.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6cde32575cfd6807d938759f2bd84ce8ffed3ae1.jpg"
+      },
+      {
+        "name": "Steven Takeshita",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/stakeshita/",
+        "bio": "Steven is the co-founder and CTO of Valkai. He studied Computer Science at Princeton with a focus on ML. Steven has deep expertise in enterprise AI spending 3 years at Arena, a Series B company, launching an AI powered sales rep enablement platform and recommender system across Fortune 500 companies. Prior he worked at Microsoft. He also has authored 2 research papers in pharmacology.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a07ef56b8bb7a38b058fe1ffd6ccc748674221c0.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-10",
     "country": "United States",
     "alsoIn": []
   },
@@ -289849,7 +289865,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 10,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "SAMMY"
@@ -290702,7 +290718,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 14,
+    "teamSize": 21,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -293596,7 +293612,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -304992,7 +305008,7 @@
     "id": "yc-autosana",
     "source": "yc",
     "name": "Autosana",
-    "description": "AI agents for E2E testing across mobile & web",
+    "description": "AI infra to ship mobile apps at scale",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5c7dda83aa113d5017c2cb187435ccccb356bd6a.png",
     "website": "https://autosana.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/autosana",
@@ -305015,7 +305031,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -308632,6 +308648,58 @@
     "alsoIn": []
   },
   {
+    "id": "yc-sotto",
+    "source": "yc",
+    "name": "sotto",
+    "description": "A ring you whisper to. It types wherever your cursor is.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bf528c0d9a195215a8a1af2433c51f6e80c5b81f.png",
+    "website": "https://sottoring.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/sotto",
+    "location": "Shenzhen, Guangdong, China",
+    "region": "China",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Consumer Products"
+    ],
+    "year": 2025,
+    "program": "YC Summer 2025",
+    "programSlugs": [
+      "yc-summer-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Mobile Operator"
+    ],
+    "founders": [
+      {
+        "name": "Filippo Facioni",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/filippo-facioni-678b08181/",
+        "twitter": "https://x.com/tryhardfifi",
+        "bio": "put your ring where your mouth is sottoring.com",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/634191fdbb05d1fce78006bff1358c039d802392.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-10",
+    "country": "China",
+    "alsoIn": []
+  },
+  {
     "id": "yc-luminal",
     "source": "yc",
     "name": "Luminal",
@@ -310221,7 +310289,7 @@
     "source": "yc",
     "name": "Aspect",
     "description": "Intelligent media storage for creative teams.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/815d0ff1058841ad5ec2314755cc2f91d92a6472.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d0d4faa7b1c690e60e92d7e44861ed40561befcf.png",
     "website": "https://aspect.inc",
     "sourceUrl": "https://www.ycombinator.com/companies/aspect-inc",
     "location": "New York City, NY, USA",
@@ -312294,7 +312362,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 6,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -321307,7 +321375,7 @@
     "id": "yc-cumulus-labs",
     "source": "yc",
     "name": "Cumulus Labs",
-    "description": "The Fastest Multimodal Inference OS",
+    "description": "GPU cloud with custom inference SLAs",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a985c19aae7a6332fcfc82b7724dd2f4276053d2.png",
     "website": "https://cumuluslabs.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cumulus-labs",
@@ -326417,7 +326485,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -326988,7 +327056,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -331671,7 +331739,7 @@
     "alsoIn": []
   },
   {
-    "id": "yc-saffron",
+    "id": "yc-saffron-trysaffron-ai",
     "source": "yc",
     "name": "Saffron",
     "description": "Helping your company find 10x engineers. ",
@@ -343377,7 +343445,7 @@
     "id": "yc-speko",
     "source": "yc",
     "name": "Speko",
-    "description": "AI Phone Agents for Business Calls",
+    "description": "Complete Voice AI Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a79212fefd832b4ac7d28da1ad3a7bc206dffaa1.png",
     "website": "https://speko.com",
     "sourceUrl": "https://www.ycombinator.com/companies/speko",
@@ -343991,7 +344059,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -356627,7 +356695,7 @@
     "id": "yc-truemile",
     "source": "yc",
     "name": "TrueMile",
-    "description": "AI agents for small trucking companies and independent truckers.",
+    "description": "Instinct for small trucking companies and independent truckers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94408cc02a79b94fd281d47aabc0056465683df6.png",
     "website": "https://TrueMile.AI/",
     "sourceUrl": "https://www.ycombinator.com/companies/truemile",
@@ -356651,7 +356719,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -357867,7 +357935,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -364822,7 +364890,7 @@
     "source": "yc",
     "name": "Plyxl",
     "description": "The fastest, most affordable way to get custom business software",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1d468d354f426da820fcb703f4377d877510140e.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d98ead5cd6239952b003efe7971b53be6c33e2a.png",
     "website": "https://plyxl.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/plyxl",
     "location": "San Francisco, CA, USA",
@@ -366524,6 +366592,283 @@
     "firstSeen": "2026-12-03",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-udhaar-app",
+    "source": "yc",
+    "name": "Udhaar App",
+    "description": "We're Khatabook / OkCredit for Pakistan",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c65e57759d0ba9c7f2f132cd48a606ba9a1bb245.png",
+    "website": "https://udhaar.pk/",
+    "sourceUrl": "https://www.ycombinator.com/companies/udhaar-app",
+    "location": "Karachi, Sindh, Pakistan; Sindh, Pakistan",
+    "region": "Pakistan",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payments"
+    ],
+    "year": 2021,
+    "program": "YC Winter 2021",
+    "programSlugs": [
+      "yc-winter-2021"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 32,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Fahad Kamr",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/fahadk/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c5ca081868f0f9e3de59e4d13d6ade5a05534b9b.jpg"
+      },
+      {
+        "name": "Shahjahan Warraich",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shahw/",
+        "twitter": "https://twitter.com/shahjahanw",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/399435e470c33bd5f49de4da1512740f0ac3208a.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Pakistan",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
+  },
+  {
+    "id": "yc-lumina",
+    "source": "yc",
+    "name": "Lumina",
+    "description": "AI+human powered automation on job-community platform with 1.5M…",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/79b74bf1a8009a0f4c3b0fd036ff57515ff6760b.png",
+    "website": "https://www.lumibot.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/lumina",
+    "location": "Singapore, Singapore; Remote",
+    "region": "Singapore",
+    "subregion": "",
+    "tags": [
+      "Operations",
+      "AIOps",
+      "Marketplace",
+      "SaaS",
+      "Community",
+      "Automation"
+    ],
+    "year": 2022,
+    "program": "YC Winter 2022",
+    "programSlugs": [
+      "yc-winter-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 12,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "TazkerAI / Lumina"
+    ],
+    "founders": [
+      {
+        "name": "Aswin Andrison",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/aandrison",
+        "bio": "Aswin co-founded TazkerAI on the back of Lumina (YC W22), an autonomous AI+human-powered workflow automation for the physical industry. Prior to that, he co-founded STOQO, a pioneer fresh-produce supplier for 40,000 restaurants with 1,500-strong workforce and USD 13M raised from top investors (Accel, Monk's Hill and AlphaJWC, etc). Before startups, Aswin consulted at McKinsey, IBM and Honeywell. He graduated computer science / chemical eng. from UNSW and MBA from London Business School and MIT.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0ce9fdf159a142e46711946b2bb326804278cfe8.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Singapore",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
+  },
+  {
+    "id": "yc-trueplace",
+    "source": "yc",
+    "name": "Trueplace",
+    "description": "Supercharging humans",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8ac66a4d432434bcfa3584f3b5edb68a3103a350.png",
+    "website": "https://trueplace.ca/",
+    "sourceUrl": "https://www.ycombinator.com/companies/trueplace",
+    "location": "Vancouver, BC, Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2022,
+    "program": "YC Winter 2022",
+    "programSlugs": [
+      "yc-winter-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Argo",
+      "Inden"
+    ],
+    "founders": [
+      {
+        "name": "Jovan Choongh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jovanchoongh/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5694501c2b71cac0ce1fb6eb10d0faf52f303782.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
+  },
+  {
+    "id": "yc-blockscope",
+    "source": "yc",
+    "name": "Blockscope",
+    "description": "Palantir for Web3",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3b82c758ebac11667f3da0075088a57d8d7852c8.png",
+    "website": "https://www.blockscope.co/",
+    "sourceUrl": "https://www.ycombinator.com/companies/blockscope",
+    "location": "Toronto, ON, Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Cryptocurrency"
+    ],
+    "year": 2022,
+    "program": "YC Summer 2022",
+    "programSlugs": [
+      "yc-summer-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "https://www.blockscope.co/"
+    ],
+    "founders": [
+      {
+        "name": "Adit Patel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pateladit/",
+        "bio": "Adit Patel is a cofounder & CEO at Blockscope. After building multiple projects in the Web3 space, it was abundantly clear to us that interacting with on-chain data is an unnecessarily complex process. We are building out a Web3 Data Platform that enables all types of individuals, developers, portfolio managers, institutions or even crypto newcomers to capture, analyze and understand any on-chain data! Easy to use crypto tools for all.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/956bfcb705a303bf213dcde3e1f3c9875f360566.jpg"
+      },
+      {
+        "name": "Maharshi Patel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maharshipatel1997/",
+        "bio": "Maharshi is a software engineer at Blockscope.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/39edf8f6b180217d682fe9dfe1037b61f1cb12e2.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Canada",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
+  },
+  {
+    "id": "yc-stardrift",
+    "source": "yc",
+    "name": "Stardrift",
+    "description": "AI travel planner",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png",
+    "website": "https://stardrift.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/stardrift",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Travel, Leisure and Tourism",
+      "Travel",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Kopfkino",
+      "Moonglow"
+    ],
+    "founders": [
+      {
+        "name": "Leila Clark",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/leila-clark-898548131",
+        "twitter": "https://twitter.com/leilavclark",
+        "bio": "I'm building Stardrift, an AI travel planner. Before this, I was a software engineer at Jane Street. I graduated from Princeton with highest honors in Computer Science.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/92afbdf0901089c77e92e9b291480a2863e5931d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-10"
   },
   {
     "id": "yc-cembla",
