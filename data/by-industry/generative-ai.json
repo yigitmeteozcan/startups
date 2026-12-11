@@ -1985,8 +1985,8 @@
     "id": "yc-openlayer",
     "source": "yc",
     "name": "Openlayer",
-    "description": "The fastest way to ship airtight AI",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/35b3b987d05aeeeea2e5ed41eb9bc474ea3d6529.png",
+    "description": "The complete AI governance platform.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e4bcde17a1c35fc1fa8968cd91793167f71bb07c.png",
     "website": "https://openlayer.com",
     "sourceUrl": "https://www.ycombinator.com/companies/openlayer",
     "location": "San Francisco, CA, USA",
@@ -1996,9 +1996,10 @@
       "Engineering, Product and Design",
       "AIOps",
       "Developer Tools",
+      "DevOps",
+      "AI",
       "Generative AI",
-      "Machine Learning",
-      "AI"
+      "Machine Learning"
     ],
     "year": 2021,
     "program": "YC Summer 2021",
@@ -2010,7 +2011,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 24,
+    "teamSize": 25,
     "isHiring": false,
     "stage": "Growth",
     "formerNames": [
@@ -4611,7 +4612,7 @@
     "id": "yc-fini",
     "source": "yc",
     "name": "Fini",
-    "description": "Fini | Automate 80% of enterprise support with AI agents",
+    "description": "Fini AI is Cursor for customer support",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b044a080c88a5aedab72016a60feff3dd053fc64.png",
     "website": "https://www.usefini.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fini",
@@ -4620,10 +4621,13 @@
     "subregion": "",
     "tags": [
       "Operations",
+      "Customer Service",
+      "Customer Support",
+      "AI",
+      "Conversational AI",
       "Generative AI",
       "Machine Learning",
-      "SaaS",
-      "AI"
+      "SaaS"
     ],
     "year": 2022,
     "program": "YC Summer 2022",
@@ -4635,7 +4639,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 14,
+    "teamSize": 25,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -14609,6 +14613,59 @@
     "alsoIn": []
   },
   {
+    "id": "yc-standard-signal",
+    "source": "yc",
+    "name": "Standard Signal",
+    "description": "Quant hedge fund where AI researches and executes every trade…",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4a8bb04e2bfc061803541bd6c36efdf20229704c.png",
+    "website": "https://standardsignal.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/standard-signal",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Asset Management",
+      "Generative AI",
+      "Reinforcement Learning",
+      "Finance",
+      "Trading",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Michael Royzen",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/michaelroyzen/",
+        "twitter": "https://twitter.com/michaelroyzen",
+        "bio": "Founder & CEO at Standard Signal (YC P26), building the first hedge fund where AI runs everything from research to the actual trade execution end-to-end. Previously co-founder & CEO at Phind (YC S22), where I built the first AI search engine and trained LLMs that beat GPT-4 on HumanEval (2024) and had the #1-ranked open-source coding model on Hugging Face for 6 months in 2023. UT Austin Turing Scholar '22 Previously an undergrad NLP researcher, as well as ML at Lyft, Cloudflare, and Microsoft.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/706f8f788e198ff32880b7ca40d15459d1f60a6e.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-illume-labs",
     "source": "yc",
     "name": "Illume Labs",
@@ -15278,7 +15335,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {

@@ -8391,11 +8391,11 @@
     "programSlugs": [
       "yc-winter-2011"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 140,
     "isHiring": false,
     "stage": "Growth",
@@ -93340,7 +93340,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 10,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -110437,11 +110437,11 @@
     "id": "yc-topkey",
     "source": "yc",
     "name": "Topkey",
-    "description": "Topkey is the all-in-one financial operating platform that simplifies expense management for hospitality managers.",
+    "description": "Topkey is building the AI-native financial operating system for property management and hospitality companies.\r\n\r\nOur platform brings expense management, corporate cards, banking*, accounts payable, bookkeeping, trust accounting, revenue reconciliation, and owner statements into one connected system.\r\n\r\nWe're using AI to automate complex financial workflows, from processing invoices and categorizing transactions to reconciling accounts and accelerating the month-end close.\r\n\r\nTopkey serves 360+ property managers representing 53,000+ properties and is backed by Felicis, a16z, and Y Combinator.\r\n\r\n*Topkey is a financial technology company and is not an FDIC-insured bank. Banking services provided by Thread Bank, Member FDIC.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/23de4d79ee063eb46469a86ed476601d26b20f0e.png",
     "website": "https://www.topkey.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/topkey",
-    "location": "San Francisco, CA, USA",
+    "location": "Austin, TX, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -116345,8 +116345,8 @@
     "id": "yc-openlayer",
     "source": "yc",
     "name": "Openlayer",
-    "description": "The fastest way to ship airtight AI",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/35b3b987d05aeeeea2e5ed41eb9bc474ea3d6529.png",
+    "description": "The complete AI governance platform.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e4bcde17a1c35fc1fa8968cd91793167f71bb07c.png",
     "website": "https://openlayer.com",
     "sourceUrl": "https://www.ycombinator.com/companies/openlayer",
     "location": "San Francisco, CA, USA",
@@ -116356,9 +116356,10 @@
       "Engineering, Product and Design",
       "AIOps",
       "Developer Tools",
+      "DevOps",
+      "AI",
       "Generative AI",
-      "Machine Learning",
-      "AI"
+      "Machine Learning"
     ],
     "year": 2021,
     "program": "YC Summer 2021",
@@ -116370,7 +116371,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 24,
+    "teamSize": 25,
     "isHiring": false,
     "stage": "Growth",
     "formerNames": [
@@ -124404,7 +124405,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 9,
+    "teamSize": 25,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -127042,7 +127043,7 @@
     "id": "yc-aviator",
     "source": "yc",
     "name": "Aviator",
-    "description": "Google-level engineering productivity suite",
+    "description": "Code review, merge queue and releases for teams shipping with AI…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/678a075ba845be1f92622449400b609811c48c31.png",
     "website": "https://aviator.co",
     "sourceUrl": "https://www.ycombinator.com/companies/aviator",
@@ -139394,7 +139395,7 @@
     "id": "yc-olympus-auto",
     "source": "yc",
     "name": "Olympus Auto",
-    "description": "Iconic electric vehicles built with open-source EV platform",
+    "description": "Next-gen electric vehicles with an open-source platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dca44b25936a83e96e6a0e66f91e9bd769ecfd37.png",
     "website": "https://olympus.auto",
     "sourceUrl": "https://www.ycombinator.com/companies/olympus-auto",
@@ -140903,7 +140904,8 @@
     "tags": [
       "Healthcare",
       "Medical Devices",
-      "Health Tech"
+      "Health Tech",
+      "Biotech"
     ],
     "year": 2022,
     "program": "YC Winter 2022",
@@ -143499,7 +143501,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 21,
     "isHiring": false,
     "stage": "Early",
@@ -166054,63 +166056,6 @@
     "alsoIn": []
   },
   {
-    "id": "yc-inlet",
-    "source": "yc",
-    "name": "Inlet",
-    "description": "AI timekeeping for legal professionals.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/947ea79d41ed24389e0a80ad75da05f02c0c5dd7.png",
-    "website": "https://inletai.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/inlet-2",
-    "location": "New York City, NY, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Legal"
-    ],
-    "year": 2023,
-    "program": "YC Summer 2023",
-    "programSlugs": [
-      "yc-summer-2023"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": true,
-    "stage": "Early",
-    "formerNames": [
-      "Switchboard",
-      "Inlet AI"
-    ],
-    "founders": [
-      {
-        "name": "Sean Adler",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/sean-adler-b5872446",
-        "bio": "Sean is co-founder and CEO of Inlet. 10+ years writing code and building AI products at startups. Previously at AKASA (Head of NLP) and ASAPP (ML Engineer).",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5890f351a075303f2fa291f3c938ae1b13d70b1d.jpg"
-      },
-      {
-        "name": "Adam Miller",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/adam-miller-14940631",
-        "bio": "Co-founder and CTO of Inlet. Previously lead product and machine learning teams at Gridspace, where we built best-in-class voicebots to automate complex contact center workflows. Now building Inlet. Would love to talk, just reach out!",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/53df97d189df46d2c3c7730b53350f96c0b2940a.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "yc-rankai",
     "source": "yc",
     "name": "Rankai",
@@ -168091,7 +168036,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 11,
+    "teamSize": 12,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -193326,7 +193271,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 9,
+    "teamSize": 12,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -198068,7 +198013,7 @@
     "id": "yc-struct-struct-ai",
     "source": "yc",
     "name": "Struct",
-    "description": "Struct keeps prod running",
+    "description": "Agent-native observability, 10x cheaper & 20x faster than Datadog",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f292fd64c9e2943d040e390cd2700e19b243bb8c.png",
     "website": "https://struct.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/struct-ai",
@@ -205306,7 +205251,7 @@
     "source": "yc",
     "name": "Corsair",
     "description": "OpenRouter for Integrations",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/669230895e9a350309e4b696d01d846593838da1.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/65079743757b7a74c894e399a82a9f19d2ba970e.png",
     "website": "https://www.corsair.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/corsair",
     "location": "New York City, NY, USA; Remote",
@@ -213832,7 +213777,7 @@
     "id": "yc-prox",
     "source": "yc",
     "name": "Prox",
-    "description": "Coming soon",
+    "description": "Robotics deployment for critical industries.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/98f30fc74152325f6e0cd4158a192d0c292aefd1.png",
     "website": "https://useprox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/prox",
@@ -216849,7 +216794,7 @@
     "id": "yc-magnitude",
     "source": "yc",
     "name": "Magnitude",
-    "description": "Run open models as fast as your hardware allows",
+    "description": "Run powerful open models on the hardware you already own",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d75c6fc87f7aedd2c005292797d52930e29e7759.png",
     "website": "https://magnitude.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/magnitude",
@@ -218483,7 +218428,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -233427,7 +233372,7 @@
     "id": "yc-cumulus-labs",
     "source": "yc",
     "name": "Cumulus Labs",
-    "description": "GPU cloud with custom inference SLAs",
+    "description": "GPU cloud with SOTA inference SLAs",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a985c19aae7a6332fcfc82b7724dd2f4276053d2.png",
     "website": "https://cumuluslabs.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cumulus-labs",
@@ -240707,7 +240652,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 1,
+    "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -241025,7 +240970,7 @@
     "id": "yc-standard-signal",
     "source": "yc",
     "name": "Standard Signal",
-    "description": "Hedge fund where AI researches and executes every trade end-to-end",
+    "description": "Quant hedge fund where AI researches and executes every trade…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4a8bb04e2bfc061803541bd6c36efdf20229704c.png",
     "website": "https://standardsignal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/standard-signal",
@@ -241034,7 +240979,12 @@
     "subregion": "",
     "tags": [
       "Fintech",
-      "Asset Management"
+      "Asset Management",
+      "Generative AI",
+      "Reinforcement Learning",
+      "Finance",
+      "Trading",
+      "AI"
     ],
     "year": 2026,
     "program": "YC Spring 2026",
@@ -246359,7 +246309,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -256134,7 +256084,7 @@
     "name": "LATO",
     "description": "Predict how market participants behave",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/78429e3a8867e93ea2df52fc422fdbd447685774.png",
-    "website": "https://www.latolabs.io/",
+    "website": "https://www.lato.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/lato",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -258391,7 +258341,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -266292,7 +266242,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "AgriCore"
@@ -271681,7 +271631,7 @@
     "source": "yc",
     "name": "Plyxl",
     "description": "The fastest, most affordable way to get custom business software",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d98ead5cd6239952b003efe7971b53be6c33e2a.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f65701b7b3ec652f67244e65092f71115afeeba0.png",
     "website": "https://plyxl.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/plyxl",
     "location": "San Francisco, CA, USA",
@@ -272104,11 +272054,11 @@
     "id": "yc-godpack",
     "source": "yc",
     "name": "Godpack",
-    "description": "Internet money.",
+    "description": "Gamified shopping",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/efed4a76a2a7ec64512d28d0184feb711e11215b.png",
     "website": "http://godpack.com",
     "sourceUrl": "https://www.ycombinator.com/companies/godpack",
-    "location": "New York City, NY, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [

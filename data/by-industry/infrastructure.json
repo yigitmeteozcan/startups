@@ -3546,7 +3546,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/gravtech-solutions",
@@ -3814,7 +3814,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "",
@@ -3976,7 +3976,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/saro-robotics",
@@ -4016,7 +4016,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/kenyi-technologies",
@@ -4058,7 +4058,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/indexless",
@@ -4098,7 +4098,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/halophase",
@@ -4139,7 +4139,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "",
@@ -4180,7 +4180,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/utilyst",
@@ -4221,7 +4221,7 @@
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
-    "isCurrentSession": true,
+    "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/synapsethermal",
@@ -4232,6 +4232,50 @@
     "extra": {
       "city": "Birmingham",
       "state_province": "Alabama",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "techstars-mayimflow",
+    "source": "techstars",
+    "name": "MayimFlow",
+    "description": "For operators of water- and liquid-dependent infrastructure who only discover failures after damage occurs, MayimFlow predicts leaks and cooling failures before they happen using non-invasive sensors, ML, and AI.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_3f85645dc6cfdda5d90b4caa1.png",
+    "website": "https://mayimflow.com",
+    "location": "Redwood City, California, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Cleantech",
+      "Climate tech",
+      "Energy",
+      "Impact investing",
+      "Infrastructure",
+      "Internet of Things",
+      "SaaS"
+    ],
+    "year": 2026,
+    "program": "Techstars Alabama EnergyTech Accelerator",
+    "programSlugs": [
+      "alabama-power"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/mayimflow",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Redwood City",
+      "state_province": "California",
       "country": "United States"
     },
     "country": "United States",
@@ -16413,7 +16457,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 10,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -23556,7 +23600,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 11,
+    "teamSize": 12,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -28754,7 +28798,7 @@
     "id": "yc-magnitude",
     "source": "yc",
     "name": "Magnitude",
-    "description": "Run open models as fast as your hardware allows",
+    "description": "Run powerful open models on the hardware you already own",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d75c6fc87f7aedd2c005292797d52930e29e7759.png",
     "website": "https://magnitude.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/magnitude",
@@ -30730,7 +30774,7 @@
     "id": "yc-cumulus-labs",
     "source": "yc",
     "name": "Cumulus Labs",
-    "description": "GPU cloud with custom inference SLAs",
+    "description": "GPU cloud with SOTA inference SLAs",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a985c19aae7a6332fcfc82b7724dd2f4276053d2.png",
     "website": "https://cumuluslabs.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cumulus-labs",
@@ -31929,7 +31973,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 1,
+    "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -37039,8 +37083,8 @@
     "id": "yc-agentweb",
     "source": "yc",
     "name": "AgentWeb",
-    "description": "we build reliable web infrastructure for agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/310af8be6716bda42d3990b8a4fb00b6a0980776.png",
+    "description": "Reliable web infrastructure for agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3926d7d8d9dc348a5d9110f3fa88d2e9350fdae8.png",
     "website": "https://www.agentweb.us",
     "sourceUrl": "https://www.ycombinator.com/companies/agentweb",
     "location": "London, England, United Kingdom",

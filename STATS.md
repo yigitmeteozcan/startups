@@ -1,15 +1,15 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-10._
+_Auto-generated from the dataset on 2026-12-11._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,365** |
+| Total companies | **23,370** |
 | 🦄 Unicorns ($1B+) | **122** |
-| 💰 Exits | **2943** |
+| 💰 Exits | **2945** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **22,085** |
-| Current session | **48** |
+| Current session | **0** |
 
 ## By source
 
@@ -19,7 +19,7 @@ _Auto-generated from the dataset on 2026-12-10._
 | plugandplay | 5,668 |
 | techstars | 5,206 |
 | 500 | 2,244 |
-| antler | 1,111 |
+| antler | 1,116 |
 | sosv | 792 |
 | ef | 546 |
 | alchemist | 515 |
@@ -66,10 +66,10 @@ _Auto-generated from the dataset on 2026-12-10._
 ```
 
 ## Top countries
-1. **United States** — 12197
+1. **United States** — 12198
 2. **Japan** — 2851
 3. **United Kingdom** — 1235
-4. **Canada** — 828
+4. **Canada** — 827
 5. **India** — 521
 6. **Singapore** — 483
 7. **Germany** — 391
@@ -102,7 +102,7 @@ _Auto-generated from the dataset on 2026-12-10._
 ## Top programs
 1. **Plug and Play** — 5668
 2. **500 Global** — 1403
-3. **Antler** — 1111
+3. **Antler** — 1116
 4. **Entrepreneur First** — 546
 5. **YC Winter 2022** — 400
 6. **YC Summer 2021** — 390
@@ -118,13 +118,13 @@ _Auto-generated from the dataset on 2026-12-10._
 
 ## Top industries
 1. **Fintech** — 2965
-2. **AI** — 1971
+2. **AI** — 1972
 3. **SaaS** — 1763
-4. **Artificial intelligence and machine learning** — 1678
+4. **Artificial intelligence and machine learning** — 1679
 5. **Mobile** — 1164
 6. **Consumer** — 1134
 7. **Healthcare** — 1019
-8. **Infrastructure** — 775
+8. **Infrastructure** — 776
 9. **Developer Tools** — 759
 10. **Industrials** — 717
 11. **Health & Longevity** — 660
@@ -134,13 +134,13 @@ _Auto-generated from the dataset on 2026-12-10._
 15. **Health** — 537
 16. **Healthtech** — 486
 17. **Deeptech** — 482
-18. **Energy** — 472
+18. **Energy** — 473
 19. **E-commerce** — 471
 20. **Brand & Retail** — 439
 
 ## By region
 1. **Americas** — 5693
-2. **United States of America** — 4812
+2. **United States of America** — 4811
 3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902
@@ -152,7 +152,7 @@ _Auto-generated from the dataset on 2026-12-10._
 11. **India** — 218
 12. **Latin America** — 163
 13. **Middle East** — 157
-14. **Unspecified** — 117
+14. **Unspecified** — 118
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
