@@ -1,5 +1,75 @@
 [
   {
+    "id": "yc-gusto",
+    "source": "yc",
+    "name": "Gusto",
+    "description": "Growing the small business economy with technology and heart",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6ce7845c2e268525f5f04915212ac0a106fb7e3d.png",
+    "website": "https://gusto.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/gusto",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "Payroll",
+      "Health Insurance",
+      "Human Resources"
+    ],
+    "year": 2012,
+    "program": "YC Winter 2012",
+    "programSlugs": [
+      "yc-winter-2012"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3000,
+    "isHiring": true,
+    "stage": "Growth",
+    "topCompany": true,
+    "formerNames": [
+      "ZenPayroll"
+    ],
+    "founders": [
+      {
+        "name": "Josh Reeves",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/joshuareeves/",
+        "twitter": "https://twitter.com/joshuareeves",
+        "bio": "We're on a multi-decade mission at Gusto to create a world where work empowers a better life. Building for the long term. [We're hiring!]",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f45b714f1a5a4d72b07eb1642b780e526c9e1968.jpg"
+      },
+      {
+        "name": "Edward Kim",
+        "role": "Founder/Empowering Gusto's Engineering Team",
+        "linkedin": "https://www.linkedin.com/in/edawerd/",
+        "twitter": "https://twitter.com/edawerd",
+        "bio": "Co-founder and Head of Engineering at Gusto",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4ea8dd8ffb89ba6fdf88b43c6a412cbed6b5d304.jpg"
+      },
+      {
+        "name": "Tomer London",
+        "role": "Founder/; Empowering Gusto's Product and Design Teams",
+        "linkedin": "https://www.linkedin.com/in/tomerlondon/",
+        "twitter": "https://twitter.com/tomerlondon",
+        "bio": "Co-founder at Gusto (YC W12). Optimist. Family guy.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/526023c6e05105d40ba9e67c80d3128d675cf72b.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-trustegg",
     "source": "yc",
     "name": "TrustEgg",
@@ -2690,18 +2760,19 @@
     "id": "yc-retape",
     "source": "yc",
     "name": "Retape",
-    "description": "AI Operating System for Debt Settlement",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ae3ba43742d4dcd5a5ed43d8813d3cab2253bd1f.png",
+    "description": "AI-native CRM for Debt Settlement",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5658c46b65487eafb37c3af90177667c8bf967a1.png",
     "website": "https://www.retape.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/retape",
-    "location": "Bengaluru, KA, India; Remote",
+    "location": "Bengaluru, KA, India",
     "region": "India",
     "subregion": "",
     "tags": [
-      "Sales",
-      "Generative AI",
       "SaaS",
-      "Finance"
+      "Finance",
+      "AI",
+      "Sales",
+      "Generative AI"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -2713,7 +2784,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [

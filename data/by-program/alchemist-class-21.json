@@ -244,13 +244,13 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-mechanica-ai",
+    "id": "alchemist-aero-systems-west",
     "source": "alchemist",
-    "name": "Mechanica AI",
-    "description": "Real-Time AI for Industrial Production",
+    "name": "Aero Systems West",
+    "description": "Builds Hardware and Software to Make Drone Operations — Not Just Drone Flight — Truly Autonomous",
     "logo": "",
     "website": "",
-    "location": "Amsterdam, Netherlands",
+    "location": "Morgan Hill, CA, USA",
     "region": "",
     "subregion": "",
     "tags": [],
@@ -259,12 +259,11 @@
     "programSlugs": [
       "alchemist"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
+    "status": "acquired",
     "founders": [],
     "social": {
       "linkedin": "",
@@ -273,9 +272,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Netherlands"
+      "country": "USA"
     },
-    "country": "Netherlands",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -330,41 +329,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-opcomm",
-    "source": "alchemist",
-    "name": "OpComm",
-    "description": "Perioperative Microcollaboration and Workflow App. Team: Jacob Brandon, MD (Indiana University School of Medicine); Corbin Frye, MD (General Surgery Resident, Washington University School of Medicine)",
-    "logo": "",
-    "website": "",
-    "location": "St. Louis, MO, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2018,
-    "program": "Alchemist Class 21",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-safemode",
     "source": "alchemist",
     "name": "SafeMode",
@@ -400,13 +364,13 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-wisdom",
+    "id": "alchemist-mechanica-ai",
     "source": "alchemist",
-    "name": "Wisdom",
-    "description": "Customer Experience Management platform (CXM) that's changing the way product teams explore, find, and fix broken customer experiences online. Wisdom uses ML to flag where users struggle, with a short video clip.",
+    "name": "Mechanica AI",
+    "description": "Real-Time AI for Industrial Production",
     "logo": "",
     "website": "",
-    "location": "San Francisco, CA, USA",
+    "location": "Amsterdam, Netherlands",
     "region": "",
     "subregion": "",
     "tags": [],
@@ -421,23 +385,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Technical CEO.",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "2 prior data startups.",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Writes about Unicode.",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -445,9 +393,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "USA"
+      "country": "Netherlands"
     },
-    "country": "United States",
+    "country": "Netherlands",
     "alsoIn": []
   },
   {
@@ -489,6 +437,41 @@
         "linkedin": ""
       }
     ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-opcomm",
+    "source": "alchemist",
+    "name": "OpComm",
+    "description": "Perioperative Microcollaboration and Workflow App. Team: Jacob Brandon, MD (Indiana University School of Medicine); Corbin Frye, MD (General Surgery Resident, Washington University School of Medicine)",
+    "logo": "",
+    "website": "",
+    "location": "St. Louis, MO, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "Alchemist Class 21",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -548,13 +531,13 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-aero-systems-west",
+    "id": "alchemist-wisdom",
     "source": "alchemist",
-    "name": "Aero Systems West",
-    "description": "Builds Hardware and Software to Make Drone Operations — Not Just Drone Flight — Truly Autonomous",
+    "name": "Wisdom",
+    "description": "Customer Experience Management platform (CXM) that's changing the way product teams explore, find, and fix broken customer experiences online. Wisdom uses ML to flag where users struggle, with a short video clip.",
     "logo": "",
     "website": "",
-    "location": "Morgan Hill, CA, USA",
+    "location": "San Francisco, CA, USA",
     "region": "",
     "subregion": "",
     "tags": [],
@@ -563,12 +546,29 @@
     "programSlugs": [
       "alchemist"
     ],
-    "isExit": true,
+    "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "acquired",
-    "founders": [],
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Technical CEO.",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "2 prior data startups.",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Writes about Unicode.",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",

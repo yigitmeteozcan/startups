@@ -1,21 +1,21 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-11._
+_Auto-generated from the dataset on 2026-12-12._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,370** |
+| Total companies | **23,372** |
 | 🦄 Unicorns ($1B+) | **122** |
 | 💰 Exits | **2945** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,085** |
+| 👤 Founder profiles | **22,086** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,445 |
+| yc | 6,447 |
 | plugandplay | 5,668 |
 | techstars | 5,206 |
 | 500 | 2,244 |
@@ -59,20 +59,20 @@ _Auto-generated from the dataset on 2026-12-11._
 2022  ██████████████████████████░░ 1696
 2023  ███████████████████████████░ 1788
 2024  ████████████████████████████ 1855
-2025  ██████████████████████░░░░░░ 1425
+2025  ██████████████████████░░░░░░ 1426
 2026  ███████████████████░░░░░░░░░ 1256
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 30
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 31
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12198
+1. **United States** — 12201
 2. **Japan** — 2851
 3. **United Kingdom** — 1235
 4. **Canada** — 827
 5. **India** — 521
 6. **Singapore** — 483
-7. **Germany** — 391
+7. **Germany** — 390
 8. **France** — 371
 9. **South Korea** — 363
 10. **Turkey** — 271
@@ -117,14 +117,14 @@ _Auto-generated from the dataset on 2026-12-11._
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2965
-2. **AI** — 1972
+1. **Fintech** — 2966
+2. **AI** — 1974
 3. **SaaS** — 1763
 4. **Artificial intelligence and machine learning** — 1679
 5. **Mobile** — 1164
-6. **Consumer** — 1134
-7. **Healthcare** — 1019
-8. **Infrastructure** — 776
+6. **Consumer** — 1135
+7. **Healthcare** — 1021
+8. **Infrastructure** — 777
 9. **Developer Tools** — 759
 10. **Industrials** — 717
 11. **Health & Longevity** — 660
@@ -140,7 +140,7 @@ _Auto-generated from the dataset on 2026-12-11._
 
 ## By region
 1. **Americas** — 5693
-2. **United States of America** — 4811
+2. **United States of America** — 4814
 3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902
@@ -159,7 +159,7 @@ _Auto-generated from the dataset on 2026-12-11._
 18. **France** — 83
 19. **Mexico** — 77
 20. **Oceania** — 75
-21. **Germany** — 75
+21. **Germany** — 74
 22. **Remote** — 73
 23. **Brazil** — 69
 24. **Singapore** — 52

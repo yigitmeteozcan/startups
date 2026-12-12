@@ -223,10 +223,10 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-nascent-objects-inc",
+    "id": "alchemist-positron-dynamics",
     "source": "alchemist",
-    "name": "Nascent Objects Inc.",
-    "description": "Modular Consumer Hardware Maker",
+    "name": "Positron Dynamics",
+    "description": "-",
     "logo": "",
     "website": "",
     "location": "",
@@ -238,13 +238,18 @@
     "programSlugs": [
       "alchemist"
     ],
-    "isExit": true,
+    "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "acquired",
-    "teamSizeRange": "1-10",
-    "founders": [],
+    "status": "active",
+    "founders": [
+      {
+        "name": "Bala Ramamurthy",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -304,10 +309,10 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-positron-dynamics",
+    "id": "alchemist-nascent-objects-inc",
     "source": "alchemist",
-    "name": "Positron Dynamics",
-    "description": "-",
+    "name": "Nascent Objects Inc.",
+    "description": "Modular Consumer Hardware Maker",
     "logo": "",
     "website": "",
     "location": "",
@@ -319,18 +324,13 @@
     "programSlugs": [
       "alchemist"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
-    "founders": [
-      {
-        "name": "Bala Ramamurthy",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
+    "status": "acquired",
+    "teamSizeRange": "1-10",
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",

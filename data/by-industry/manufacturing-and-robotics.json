@@ -2549,7 +2549,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 25,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "slip",
@@ -5757,7 +5757,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 5,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -7238,7 +7238,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 4,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -8246,7 +8246,7 @@
     "id": "yc-moving-atoms",
     "source": "yc",
     "name": "Moving Atoms",
-    "description": "Scan to 3D Model",
+    "description": "AI Scan to BIM",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ee4bd602221f77fc05dda940b7202523dd2b9d10.png",
     "website": "https://movingatoms.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/moving-atoms",
@@ -10211,9 +10211,11 @@
     "tags": [
       "Industrials",
       "Manufacturing and Robotics",
-      "Developer Tools",
+      "Hard Tech",
       "Hardware",
       "Robotics",
+      "Electronics",
+      "Developer Tools",
       "Aerospace"
     ],
     "year": 2027,
