@@ -1,21 +1,21 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-12._
+_Auto-generated from the dataset on 2026-12-13._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,372** |
+| Total companies | **23,373** |
 | 🦄 Unicorns ($1B+) | **122** |
 | 💰 Exits | **2945** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,086** |
+| 👤 Founder profiles | **22,088** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,447 |
+| yc | 6,448 |
 | plugandplay | 5,668 |
 | techstars | 5,206 |
 | 500 | 2,244 |
@@ -59,14 +59,14 @@ _Auto-generated from the dataset on 2026-12-12._
 2022  ██████████████████████████░░ 1696
 2023  ███████████████████████████░ 1788
 2024  ████████████████████████████ 1855
-2025  ██████████████████████░░░░░░ 1426
+2025  ██████████████████████░░░░░░ 1427
 2026  ███████████████████░░░░░░░░░ 1256
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 31
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12201
+1. **United States** — 12202
 2. **Japan** — 2851
 3. **United Kingdom** — 1235
 4. **Canada** — 827
@@ -118,15 +118,15 @@ _Auto-generated from the dataset on 2026-12-12._
 
 ## Top industries
 1. **Fintech** — 2966
-2. **AI** — 1974
+2. **AI** — 1976
 3. **SaaS** — 1763
 4. **Artificial intelligence and machine learning** — 1679
 5. **Mobile** — 1164
 6. **Consumer** — 1135
 7. **Healthcare** — 1021
-8. **Infrastructure** — 777
+8. **Infrastructure** — 778
 9. **Developer Tools** — 759
-10. **Industrials** — 717
+10. **Industrials** — 718
 11. **Health & Longevity** — 660
 12. **Engineering, Product and Design** — 639
 13. **Insurtech** — 557
@@ -140,7 +140,7 @@ _Auto-generated from the dataset on 2026-12-12._
 
 ## By region
 1. **Americas** — 5693
-2. **United States of America** — 4814
+2. **United States of America** — 4815
 3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902

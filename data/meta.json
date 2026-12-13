@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:28:01.511Z",
+  "generatedAt": "2026-12-13T21:58:57.728Z",
   "sources": [
     {
       "name": "500",
@@ -7,26 +7,26 @@
       "site": "https://500.co/portfolio",
       "count": 2244,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": "2 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "yc",
       "label": "Y Combinator",
       "site": "https://www.ycombinator.com/companies",
-      "count": 6447,
+      "count": 6448,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
-      "note": "2 new; 31 no longer listed upstream (kept, flagged listed:false)"
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
+      "note": "1 new; 32 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "plugandplay",
       "label": "Plug and Play",
       "site": "https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups",
       "count": 5668,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-04T15:05:00.625Z",
-      "note": "returned no usable companies"
+      "status": "live",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
+      "note": ""
     },
     {
       "name": "techstars",
@@ -34,7 +34,7 @@
       "site": "https://www.techstars.com/portfolio",
       "count": 5206,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": "16 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -43,7 +43,7 @@
       "site": "https://www.antler.co/portfolio",
       "count": 1116,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": "32 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -52,7 +52,7 @@
       "site": "https://sosv.com/portfolio/",
       "count": 792,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": "1 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -61,7 +61,7 @@
       "site": "https://www.joinef.com/portfolio/",
       "count": 546,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": "2 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -70,7 +70,7 @@
       "site": "https://www.alchemistaccelerator.com/portfolio",
       "count": 515,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": "2 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -79,7 +79,7 @@
       "site": "https://speedrun.a16z.com/companies",
       "count": 322,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": "1 no longer listed upstream (kept, flagged listed:false)"
     },
     {
@@ -88,7 +88,7 @@
       "site": "https://girisimler.itucekirdek.com/",
       "count": 229,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": ""
     },
     {
@@ -97,7 +97,7 @@
       "site": "https://www.sparklabs.co.kr/en/portfolio",
       "count": 186,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": ""
     },
     {
@@ -106,16 +106,16 @@
       "site": "https://fi.co/graduates",
       "count": 101,
       "status": "live",
-      "lastLiveFetch": "2026-12-12T22:28:01.511Z",
+      "lastLiveFetch": "2026-12-13T21:58:57.728Z",
       "note": ""
     }
   ],
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
-  "total": 23372,
+  "total": 23373,
   "endpoints": {
     "all": {
-      "count": 23372,
+      "count": 23373,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.csv",
       "xlsx": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.xlsx"
@@ -137,17 +137,17 @@
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/current.json"
     },
     "hiring": {
-      "count": 1468,
+      "count": 1469,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.json"
     },
     "new": {
-      "count": 164,
+      "count": 165,
       "days": 30,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.json",
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml"
     },
     "founders": {
-      "count": 22086,
+      "count": 22088,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/founders.json"
     },
     "leaderboard": {
@@ -165,7 +165,7 @@
       {
         "name": "yc",
         "slug": "yc",
-        "count": 6447,
+        "count": 6448,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/yc.json"
       },
       {
@@ -263,7 +263,7 @@
       {
         "name": "2025",
         "slug": "2025",
-        "count": 1426,
+        "count": 1427,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2025.json"
       },
       {
@@ -583,7 +583,7 @@
       {
         "name": "YC Summer 2025",
         "slug": "yc-summer-2025",
-        "count": 170,
+        "count": 171,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/yc-summer-2025.json"
       },
       {
@@ -3459,7 +3459,7 @@
       {
         "name": "United States of America",
         "slug": "united-states-of-america",
-        "count": 4814,
+        "count": 4815,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-region/united-states-of-america.json"
       },
       {
@@ -4073,7 +4073,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 12201,
+        "count": 12202,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-states.json"
       },
       {
@@ -4795,7 +4795,7 @@
       {
         "name": "AI",
         "slug": "ai",
-        "count": 1974,
+        "count": 1976,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ai.json"
       },
       {
@@ -4831,7 +4831,7 @@
       {
         "name": "Infrastructure",
         "slug": "infrastructure",
-        "count": 777,
+        "count": 778,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/infrastructure.json"
       },
       {
@@ -4843,7 +4843,7 @@
       {
         "name": "Industrials",
         "slug": "industrials",
-        "count": 717,
+        "count": 718,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/industrials.json"
       },
       {
@@ -4909,7 +4909,7 @@
       {
         "name": "Enterprise Software & SaaS",
         "slug": "enterprise-software-saas",
-        "count": 429,
+        "count": 430,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-software-saas.json"
       },
       {
@@ -5041,7 +5041,7 @@
       {
         "name": "Machine Learning",
         "slug": "machine-learning",
-        "count": 258,
+        "count": 259,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/machine-learning.json"
       },
       {
@@ -5173,7 +5173,7 @@
       {
         "name": "Open Source",
         "slug": "open-source",
-        "count": 186,
+        "count": 187,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/open-source.json"
       },
       {
@@ -5209,7 +5209,7 @@
       {
         "name": "Security",
         "slug": "security",
-        "count": 166,
+        "count": 167,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/security.json"
       },
       {
@@ -5299,7 +5299,7 @@
       {
         "name": "Enterprise",
         "slug": "enterprise",
-        "count": 141,
+        "count": 142,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise.json"
       },
       {
@@ -5341,7 +5341,7 @@
       {
         "name": "HealthTech & Biotech",
         "slug": "healthtech-biotech",
-        "count": 121,
+        "count": 122,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/healthtech-biotech.json"
       },
       {
@@ -5743,7 +5743,7 @@
       {
         "name": "Reinforcement Learning",
         "slug": "reinforcement-learning",
-        "count": 57,
+        "count": 58,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/reinforcement-learning.json"
       },
       {
@@ -6179,6 +6179,12 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nanotechnology.json"
       },
       {
+        "name": "Data Labeling",
+        "slug": "data-labeling",
+        "count": 29,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/data-labeling.json"
+      },
+      {
         "name": "Semiconductors",
         "slug": "semiconductors",
         "count": 29,
@@ -6189,12 +6195,6 @@
         "slug": "genomics",
         "count": 28,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/genomics.json"
-      },
-      {
-        "name": "Data Labeling",
-        "slug": "data-labeling",
-        "count": 28,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/data-labeling.json"
       },
       {
         "name": "eSports",
@@ -6323,6 +6323,12 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/energy-utilities.json"
       },
       {
+        "name": "Music",
+        "slug": "music",
+        "count": 23,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/music.json"
+      },
+      {
         "name": "Solar Power",
         "slug": "solar-power",
         "count": 23,
@@ -6357,12 +6363,6 @@
         "slug": "web-development",
         "count": 22,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/web-development.json"
-      },
-      {
-        "name": "Music",
-        "slug": "music",
-        "count": 22,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/music.json"
       },
       {
         "name": "Neurotechnology",
@@ -7349,6 +7349,12 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/dating.json"
       },
       {
+        "name": "Next-gen Network Security",
+        "slug": "next-gen-network-security",
+        "count": 6,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/next-gen-network-security.json"
+      },
+      {
         "name": "Chat",
         "slug": "chat",
         "count": 6,
@@ -7547,12 +7553,6 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cloud-workload-protection.json"
       },
       {
-        "name": "Next-gen Network Security",
-        "slug": "next-gen-network-security",
-        "count": 5,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/next-gen-network-security.json"
-      },
-      {
         "name": "Cashierless Checkout",
         "slug": "cashierless-checkout",
         "count": 5,
@@ -7707,6 +7707,12 @@
         "slug": "food-software",
         "count": 5,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/food-software.json"
+      },
+      {
+        "name": "Enterprise/Infra",
+        "slug": "enterprise-infra",
+        "count": 5,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-infra.json"
       },
       {
         "name": "Blockchain / Crypto",
@@ -8007,12 +8013,6 @@
         "slug": "gambling",
         "count": 4,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/gambling.json"
-      },
-      {
-        "name": "Enterprise/Infra",
-        "slug": "enterprise-infra",
-        "count": 4,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-infra.json"
       },
       {
         "name": "Bio",
