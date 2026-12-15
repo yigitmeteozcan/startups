@@ -1,21 +1,21 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-13._
+_Auto-generated from the dataset on 2026-12-15._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,373** |
+| Total companies | **23,375** |
 | 🦄 Unicorns ($1B+) | **122** |
-| 💰 Exits | **2945** |
+| 💰 Exits | **2946** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,088** |
+| 👤 Founder profiles | **22,090** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,448 |
+| yc | 6,449 |
 | plugandplay | 5,668 |
 | techstars | 5,206 |
 | 500 | 2,244 |
@@ -25,7 +25,7 @@ _Auto-generated from the dataset on 2026-12-13._
 | alchemist | 515 |
 | speedrun | 322 |
 | itucekirdek | 229 |
-| sparklabs | 186 |
+| sparklabs | 187 |
 | founderinstitute | 101 |
 
 ## Companies by first session year
@@ -55,26 +55,26 @@ _Auto-generated from the dataset on 2026-12-13._
 2018  ██████████████░░░░░░░░░░░░░░ 959
 2019  █████████████████░░░░░░░░░░░ 1149
 2020  ██████████████████░░░░░░░░░░ 1219
-2021  ███████████████████████░░░░░ 1520
+2021  ███████████████████████░░░░░ 1521
 2022  ██████████████████████████░░ 1696
 2023  ███████████████████████████░ 1788
 2024  ████████████████████████████ 1855
 2025  ██████████████████████░░░░░░ 1427
 2026  ███████████████████░░░░░░░░░ 1256
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 31
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 32
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12202
+1. **United States** — 12204
 2. **Japan** — 2851
-3. **United Kingdom** — 1235
-4. **Canada** — 827
+3. **United Kingdom** — 1236
+4. **Canada** — 826
 5. **India** — 521
 6. **Singapore** — 483
 7. **Germany** — 390
-8. **France** — 371
-9. **South Korea** — 363
+8. **France** — 370
+9. **South Korea** — 364
 10. **Turkey** — 271
 11. **Israel** — 247
 12. **Australia** — 238
@@ -117,14 +117,14 @@ _Auto-generated from the dataset on 2026-12-13._
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2966
-2. **AI** — 1976
-3. **SaaS** — 1763
-4. **Artificial intelligence and machine learning** — 1679
+1. **Fintech** — 2967
+2. **AI** — 1977
+3. **SaaS** — 1765
+4. **Artificial intelligence and machine learning** — 1681
 5. **Mobile** — 1164
 6. **Consumer** — 1135
-7. **Healthcare** — 1021
-8. **Infrastructure** — 778
+7. **Healthcare** — 1022
+8. **Infrastructure** — 780
 9. **Developer Tools** — 759
 10. **Industrials** — 718
 11. **Health & Longevity** — 660
@@ -135,20 +135,20 @@ _Auto-generated from the dataset on 2026-12-13._
 16. **Healthtech** — 486
 17. **Deeptech** — 482
 18. **Energy** — 473
-19. **E-commerce** — 471
+19. **E-commerce** — 472
 20. **Brand & Retail** — 439
 
 ## By region
 1. **Americas** — 5693
-2. **United States of America** — 4815
+2. **United States of America** — 4817
 3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 226
-10. **Canada** — 219
+9. **United Kingdom** — 227
+10. **Canada** — 218
 11. **India** — 218
 12. **Latin America** — 163
 13. **Middle East** — 157
@@ -156,7 +156,7 @@ _Auto-generated from the dataset on 2026-12-13._
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
-18. **France** — 83
+18. **France** — 82
 19. **Mexico** — 77
 20. **Oceania** — 75
 21. **Germany** — 74
@@ -176,8 +176,8 @@ _Auto-generated from the dataset on 2026-12-13._
 35. **Chile** — 16
 36. **South Korea** — 14
 37. **Denmark** — 14
-38. **Egypt** — 13
-39. **Switzerland** — 13
+38. **Switzerland** — 14
+39. **Egypt** — 13
 40. **Australia & NZ** — 13
 41. **Pakistan** — 12
 42. **Kenya** — 10
@@ -195,17 +195,17 @@ _Auto-generated from the dataset on 2026-12-13._
 54. **Panama** — 5
 55. **Vietnam** — 5
 56. **Saudi Arabia** — 4
-57. **Czechia** — 3
-58. **Ghana** — 3
-59. **Morocco** — 3
-60. **South Africa** — 3
-61. **New Zealand** — 3
-62. **Estonia** — 3
-63. **Belgium** — 3
-64. **Finland** — 3
-65. **East Asia** — 3
-66. **Japan** — 2
-67. **Portugal** — 2
+57. **Ghana** — 3
+58. **Morocco** — 3
+59. **South Africa** — 3
+60. **New Zealand** — 3
+61. **Estonia** — 3
+62. **Belgium** — 3
+63. **Finland** — 3
+64. **East Asia** — 3
+65. **Japan** — 2
+66. **Portugal** — 2
+67. **Czechia** — 2
 68. **Senegal** — 2
 69. **Ukraine** — 2
 70. **Croatia** — 2

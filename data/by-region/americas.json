@@ -5964,43 +5964,6 @@
     "alsoIn": []
   },
   {
-    "id": "techstars-owlet-baby-care",
-    "source": "techstars",
-    "name": "Owlet Baby Care",
-    "description": "Owlet's baby monitoring ecosystem works together seamlessly to give your family easier days and nights.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_4e1928ce3f6a977877094e23f.jpg",
-    "website": "https://owletcare.com",
-    "location": "Lehi, Utah, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Digital health",
-      "Healthtech",
-      "Internet of Things"
-    ],
-    "year": 2013,
-    "program": "R/GA Accelerator, powered by Techstars",
-    "programSlugs": [],
-    "isExit": true,
-    "isUnicorn": true,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/owlet-care-monitors",
-      "twitter": "https://twitter.com/owletbabycare",
-      "facebook": "https://facebook.com/OwletBabyMonitors",
-      "crunchbase": "https://crunchbase.com/organization/owlet"
-    },
-    "extra": {
-      "city": "Lehi",
-      "state_province": "Utah",
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "techstars-milk-moovement",
     "source": "techstars",
     "name": "Milk Moovement",
@@ -6041,6 +6004,43 @@
     "alsoIn": [
       "sosv"
     ]
+  },
+  {
+    "id": "techstars-owlet-baby-care",
+    "source": "techstars",
+    "name": "Owlet Baby Care",
+    "description": "Owlet's baby monitoring ecosystem works together seamlessly to give your family easier days and nights.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_4e1928ce3f6a977877094e23f.jpg",
+    "website": "https://owletcare.com",
+    "location": "Lehi, Utah, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Digital health",
+      "Healthtech",
+      "Internet of Things"
+    ],
+    "year": 2013,
+    "program": "R/GA Accelerator, powered by Techstars",
+    "programSlugs": [],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/owlet-care-monitors",
+      "twitter": "https://twitter.com/owletbabycare",
+      "facebook": "https://facebook.com/OwletBabyMonitors",
+      "crunchbase": "https://crunchbase.com/organization/owlet"
+    },
+    "extra": {
+      "city": "Lehi",
+      "state_province": "Utah",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "techstars-traive",
@@ -12347,7 +12347,7 @@
     "programSlugs": [
       "anywhere"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -38834,12 +38834,15 @@
     "source": "techstars",
     "name": "AMROK",
     "description": "AMROK brings mission autonomy to spacecraft through onboard software and a platform to develop, test, and deploy new capabilities.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_0adc27f4275be7e85d075a2d7.png",
+    "logo": "https://www.techstars.com/os/api/photo/profile-photos/company-logos/8b2574bb-3ec0-4aea-8c3a-4b218dab85f5/1797290746351-qwbbn25bv2d.png",
     "website": "https://amrok.space",
     "location": "Orlando, Florida, United States",
     "region": "Americas",
     "subregion": "North America",
     "tags": [
+      "Artificial intelligence and machine learning",
+      "Infrastructure",
+      "Robotics and Drones",
       "Space tech"
     ],
     "year": 2026,
@@ -44395,14 +44398,18 @@
     "id": "techstars-bestdefense-io",
     "source": "techstars",
     "name": "BestDefense.io",
-    "description": "We stress test your infrastructure abilities to scale, evaluate your security posture through automated vulnerability and pen tests, and track/alert network threats in real-time.",
+    "description": "We automatically find and fix security vulnerabilities across our customers' SaaS applications, API's, Networks, Infrastructure and Endpoints, to help them become compliant faster and stay compliant. We aim to provide continuous and proactive security.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_5351fbbdbe00fa1cb64f50cba.png",
     "website": "https://bestdefense.io",
     "location": "Clearwater, Florida, United States",
     "region": "Americas",
     "subregion": "North America",
     "tags": [
-      "Cybersecurity"
+      "Artificial intelligence and machine learning",
+      "Cloudtech and DevOps",
+      "Cybersecurity",
+      "Infrastructure",
+      "SaaS"
     ],
     "year": 2025,
     "program": "Techstars Anywhere Accelerator",
@@ -51084,13 +51091,16 @@
     "id": "techstars-tablender",
     "source": "techstars",
     "name": "Tablender",
-    "description": "Tablender simplifies database management for non-technical users with an AI-assisted, spreadsheet-like UI that merges multiple data sources into a unified system.",
+    "description": "Tablender automates complex reconciliations for financial institutions and other highly regulated industries. Unlike AI copilots, Tablender delivers 100% precision through deterministic execution, combining AI flexibility with the reliability financial op",
     "logo": "https://apimg.techstars.com/profiles/1741706350418_380915.png",
     "website": "https://tablender.com",
     "location": "New York City, New York, United States",
     "region": "Americas",
     "subregion": "North America",
     "tags": [
+      "Big Data",
+      "Fintech",
+      "SaaS",
       "Artificial intelligence and machine learning"
     ],
     "year": 2025,
