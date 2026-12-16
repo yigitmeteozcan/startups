@@ -1,10 +1,12 @@
 [
   {
+    "id": "yc-roark",
     "source": "yc",
     "name": "Roark",
     "description": "Test, monitor, and improve your voice agents",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7eeed88cf20d9f39f503ec2708b6bf85e2e7e652.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f767546eea69824b40dd475b83ae01dafa05b12.png",
     "website": "https://roark.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/roark",
     "location": "Mosta, Malta",
     "region": "Malta",
     "subregion": "",
@@ -22,13 +24,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Roark AI"
+    ],
+    "founders": [
+      {
+        "name": "James Zammit",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/zammitjames",
+        "twitter": "https://x.com/zammitjames",
+        "bio": "James Zammit (CEO) is an infrastructure and AI engineer with 10+ years of experience. Previously a Senior Engineer at AngelList, he built core portfolio infrastructure as the company grew from $10B to $124B in assets under management, and led the development of Relay, an AI-powered portfolio manager processing thousands of financial documents each month. He also co-founded a startup showcased at Google I/O 2016 in partnership with Firebase, and received scholarships from Meta and Apple.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7c1041ab46bdf1f351b525d1b02e5c949bb10518.jpg"
+      },
+      {
+        "name": "Daniel Gauci",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/gaucidaniel/",
+        "bio": "Daniel Gauci (CTO) is a software engineer with 10+ years of experience. Previously a Senior Engineer at Akiflow (YC S20), he helped scale the company to $1.5M ARR and over 10,000 customers. Daniel spent seven years at Casumo, leading the development of a mobile app used by millions of players, significantly contributing to the company’s growth to over $50M ARR.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/045f1f81ef3751897dcbae72acf3a1197e3b9d3d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
-    "extra": {}
+    "extra": {},
+    "country": "Malta",
+    "alsoIn": []
   }
 ]

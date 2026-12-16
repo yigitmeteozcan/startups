@@ -66,28 +66,28 @@ _Auto-generated from the dataset on 2026-12-16._
 ```
 
 ## Top countries
-1. **United States** — 12210
+1. **United States** — 12206
 2. **Japan** — 2851
-3. **United Kingdom** — 1236
+3. **United Kingdom** — 1237
 4. **Canada** — 826
-5. **India** — 521
+5. **India** — 520
 6. **Singapore** — 484
 7. **Germany** — 390
 8. **France** — 370
 9. **South Korea** — 364
-10. **Turkey** — 271
+10. **Turkey** — 272
 11. **Israel** — 247
 12. **Australia** — 237
 13. **Mexico** — 225
 14. **United Arab Emirates** — 171
-15. **Netherlands** — 134
+15. **Netherlands** — 135
 
 ## Top cities
 1. **Tokyo** — 2880
 2. **Silicon Valley** — 1600
 3. **New York City** — 410
 4. **London** — 316
-5. **San Francisco** — 183
+5. **San Francisco** — 184
 6. **Los Angeles** — 139
 7. **Boston** — 123
 8. **Seattle** — 120
@@ -118,36 +118,36 @@ _Auto-generated from the dataset on 2026-12-16._
 
 ## Top industries
 1. **Fintech** — 2967
-2. **AI** — 1984
-3. **SaaS** — 1766
-4. **Artificial intelligence and machine learning** — 1682
+2. **AI** — 1986
+3. **SaaS** — 1767
+4. **Artificial intelligence and machine learning** — 1683
 5. **Mobile** — 1164
 6. **Consumer** — 1135
 7. **Healthcare** — 1022
-8. **Infrastructure** — 783
-9. **Developer Tools** — 760
+8. **Infrastructure** — 784
+9. **Developer Tools** — 761
 10. **Industrials** — 719
 11. **Health & Longevity** — 660
 12. **Engineering, Product and Design** — 639
 13. **Insurtech** — 557
 14. **Climate tech** — 540
 15. **Health** — 537
-16. **Healthtech** — 486
+16. **Healthtech** — 487
 17. **Deeptech** — 482
 18. **Energy** — 474
-19. **E-commerce** — 472
+19. **E-commerce** — 473
 20. **Brand & Retail** — 439
 
 ## By region
-1. **Americas** — 5694
-2. **United States of America** — 4821
-3. **Asia** — 3113
+1. **Americas** — 5695
+2. **United States of America** — 4817
+3. **Asia** — 3112
 4. **Europe** — 1027
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 227
+9. **United Kingdom** — 228
 10. **Canada** — 218
 11. **India** — 218
 12. **Latin America** — 163
@@ -170,7 +170,7 @@ _Auto-generated from the dataset on 2026-12-16._
 29. **Spain** — 23
 30. **Sweden** — 20
 31. **Argentina** — 19
-32. **Netherlands** — 17
+32. **Netherlands** — 18
 33. **Australia** — 17
 34. **United Arab Emirates** — 17
 35. **Chile** — 16
@@ -190,8 +190,8 @@ _Auto-generated from the dataset on 2026-12-16._
 49. **China** — 7
 50. **Poland** — 7
 51. **Slovenia** — 6
-52. **Austria** — 5
-53. **Turkey** — 5
+52. **Turkey** — 6
+53. **Austria** — 5
 54. **Panama** — 5
 55. **Vietnam** — 5
 56. **Saudi Arabia** — 4
@@ -239,6 +239,7 @@ _Auto-generated from the dataset on 2026-12-16._
 98. **Ethiopia** — 1
 99. **Uruguay** — 1
 100. **Democratic Republic of the Congo** — 1
-101. **Cayman Islands** — 1
-102. **Americas - United States** — 1
-103. **Global** — 1
+101. **Malta** — 1
+102. **Cayman Islands** — 1
+103. **Americas - United States** — 1
+104. **Global** — 1
