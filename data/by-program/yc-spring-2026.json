@@ -1650,7 +1650,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "MyMX"
@@ -2643,54 +2643,6 @@
         "linkedin": "https://www.linkedin.com/in/andrew-e-kurtz/",
         "bio": "I spent the last 9 years as a mechanical engineer working on a wide variety of aerospace products. Now building better test equipment with Nine Fives",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/396d9cf39bf31b1e84877f58de6d522a30909c63.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-standard-gaussian",
-    "source": "yc",
-    "name": "Standard Gaussian",
-    "description": "World models for finance",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9778771a5d790c8f95eaa5d5c9133478794b49da.png",
-    "website": "http://standardgaussian.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/standard-gaussian",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 3,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Andustry"
-    ],
-    "founders": [
-      {
-        "name": "Het Dave",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/hetdave",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8a8b1d05d3d5d0d9f52e4509c33739a9c558da1c.jpg"
       }
     ],
     "social": {
@@ -5908,7 +5860,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 10,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -7880,7 +7832,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -8459,7 +8411,7 @@
     "source": "yc",
     "name": "Arzana",
     "description": "Adaptive AI built for manufacturers",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4785fcf24308f1fcad59fe3eda9fea668524c25f.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7f5c5f58137b685964885cb5b5bbb2e43b20cfda.png",
     "website": "https://www.arzana.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/arzana",
     "location": "New York City, NY, USA",
@@ -8478,7 +8430,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 13,
+    "teamSize": 15,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -8577,7 +8529,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/35883346a2e401f4b3b0ca990dda1b700900858b.png",
     "website": "https://characterquilt.com",
     "sourceUrl": "https://www.ycombinator.com/companies/characterquilt",
-    "location": "San Francisco, CA, USA",
+    "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -10784,6 +10736,56 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-standard-gaussian",
+    "source": "yc",
+    "name": "Standard Gaussian",
+    "description": "World models for finance",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9778771a5d790c8f95eaa5d5c9133478794b49da.png",
+    "website": "http://standardgaussian.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/standard-gaussian",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Andustry"
+    ],
+    "founders": [
+      {
+        "name": "Het Dave",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/hetdave",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8a8b1d05d3d5d0d9f52e4509c33739a9c558da1c.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
   },
   {
     "id": "yc-incandor",

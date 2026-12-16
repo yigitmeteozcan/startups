@@ -3945,7 +3945,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 40,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Growth",
     "founders": [
       {
@@ -9004,19 +9004,19 @@
     "id": "yc-cosine",
     "source": "yc",
     "name": "Cosine",
-    "description": "Fully Agentic SWE",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
+    "description": "Sovereign AI models and agents for regulated industries",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6c9b95b543b97267492096cd80d7e86a7c524d05.png",
     "website": "http://www.cosine.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/cosine",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Developer Tools",
       "Generative AI",
       "Machine Learning",
-      "NLP",
-      "AI"
+      "AI",
+      "Developer Tools",
+      "NLP"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -9028,8 +9028,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 12,
-    "isHiring": true,
+    "teamSize": 35,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Buildt"
@@ -12811,7 +12811,7 @@
     "id": "yc-velum-labs",
     "source": "yc",
     "name": "Velum Labs",
-    "description": "The OS for data quality across any stack",
+    "description": "Ultra-fast AI inference in your own cloud.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4835d7d3adbc5c3756ca811175142dfc73c7ddbe.png",
     "website": "https://www.velum-labs.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/velum-labs",
@@ -12819,7 +12819,9 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Infrastructure",
       "Machine Learning",
+      "AI",
       "Data Engineering"
     ],
     "year": 2026,

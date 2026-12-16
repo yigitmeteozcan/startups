@@ -2147,21 +2147,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-opslane",
+    "id": "yc-macbox",
     "source": "yc",
-    "name": "Opslane",
-    "description": "AI Code Review tool that runs your app",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
-    "website": "https://opslane.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/opslane",
+    "name": "Macbox",
+    "description": "A Mac cloud for coding agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/93383af9af78e1ef2e1d839b949626a7df39fdf8.png",
+    "website": "https://macbox.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/macbox",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Infrastructure",
       "Developer Tools",
-      "Open Source",
-      "Enterprise",
       "DevOps",
       "AI"
     ],
@@ -2180,6 +2178,7 @@
     "stage": "Early",
     "formerNames": [
       "TBD",
+      "Opslane",
       "Octopipe"
     ],
     "founders": [
@@ -2199,6 +2198,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-16",
     "country": "United States",
     "alsoIn": []
   },
@@ -2903,6 +2903,64 @@
     "alsoIn": []
   },
   {
+    "id": "yc-opslane",
+    "source": "yc",
+    "name": "Opslane",
+    "description": "AI Code Review tool that runs your app",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
+    "website": "https://opslane.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/opslane",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Developer Tools",
+      "Open Source",
+      "Enterprise",
+      "DevOps",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "TBD",
+      "Octopipe"
+    ],
+    "founders": [
+      {
+        "name": "Abhishek Ray",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/abhishek-ray-29210145",
+        "twitter": "https://twitter.com/abhishekray07",
+        "bio": "Co-founder @ Opslane. Abhishek was an early engineer at Robinhood and Quora. He was at Robinhood for 5 years where he helped scale infrastructure from ~1M to 20M+ customers. He saw firsthand how challenging incident response can be when critical information is spread across 6 different observability tools.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/93e52b105731f064e9682974b7c5ad2b3332f869.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
+  },
+  {
     "id": "500-alphaus",
     "source": "500",
     "name": "Alphaus",
@@ -3058,6 +3116,53 @@
     "alsoIn": []
   },
   {
+    "id": "500-amixr-io",
+    "source": "500",
+    "name": "Amixr.io",
+    "description": "Developer of IT incident management system intended to help engineering teams all around the world to stop hassling with IT operations, adopt new DevOps best practices and focus on making new products.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/6b5c3a2f-90e9-4b83-b342-cb5a4b72ce66.png",
+    "website": "https://amixr.io",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "DevOps"
+    ],
+    "year": 2020,
+    "program": "GA 26",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Matvey Kukuy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ildar Iskhakov",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "500-whoapi",
     "source": "500",
     "name": "WhoAPI",
@@ -3090,53 +3195,6 @@
       },
       {
         "name": "Goran Duskic",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-amixr-io",
-    "source": "500",
-    "name": "Amixr.io",
-    "description": "Developer of IT incident management system intended to help engineering teams all around the world to stop hassling with IT operations, adopt new DevOps best practices and focus on making new products.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/6b5c3a2f-90e9-4b83-b342-cb5a4b72ce66.png",
-    "website": "https://amixr.io",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "DevOps"
-    ],
-    "year": 2020,
-    "program": "GA 26",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Matvey Kukuy",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Ildar Iskhakov",
         "role": "",
         "linkedin": ""
       }

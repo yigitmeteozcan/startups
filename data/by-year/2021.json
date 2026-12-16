@@ -5013,14 +5013,18 @@
     "description": "Nicslab, a fabless chip company, developing electronic and photonic integrated circuits for future optical solutions in data centers, AI, and quantum computing.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/60b131c7aa65f600077c51f9/original/nicslab.jpg",
     "website": "https://nicslab.com",
-    "location": "Sydney, New South Wales, Australia",
-    "region": "Oceania",
-    "subregion": "Oceania",
+    "location": "Rochester, New York, United States",
+    "region": "Americas",
+    "subregion": "North America",
     "tags": [
+      "Advanced Manufacturing",
       "Artificial intelligence and machine learning",
+      "Energy",
+      "Industrials",
+      "Infrastructure",
+      "Technology, media and telecommunications",
       "Cleantech",
       "Climate tech",
-      "Infrastructure",
       "Internet of Things",
       "Robotics and Drones"
     ],
@@ -5039,11 +5043,11 @@
       "crunchbase": "https://crunchbase.com/organization/nicslab"
     },
     "extra": {
-      "city": "Sydney",
-      "state_province": "New South Wales",
-      "country": "Australia"
+      "city": "Rochester",
+      "state_province": "New York",
+      "country": "United States"
     },
-    "country": "Australia",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -26615,9 +26619,9 @@
     "id": "yc-enode",
     "source": "yc",
     "name": "Enode",
-    "description": "Energy Orchestration Platform",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d173e80b5b8cf1006b5c3b5baa37e052acecc8c5.png",
-    "website": "http://www.enode.com",
+    "description": "Orchestrating energy for the next grid",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/33a09f2968d286df3329cfea5f712f8f08f22dae.png",
+    "website": "https://enode.com",
     "sourceUrl": "https://www.ycombinator.com/companies/enode",
     "location": "Oslo, Oslo, Norway; Remote",
     "region": "Norway",
@@ -26641,7 +26645,7 @@
     "status": "active",
     "teamSize": 70,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Enode AS"
     ],
@@ -27112,21 +27116,22 @@
     ]
   },
   {
-    "id": "yc-homebase",
+    "id": "yc-flowmingo",
     "source": "yc",
-    "name": "Homebase",
-    "description": "Personalized rent-to-own real estate financing using technology in SEA",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/40f593ffbf87115d864ecfbdee92baad6860322a.png",
-    "website": "http://www.gethomebase.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/homebase",
+    "name": "Flowmingo",
+    "description": "Free yet powerful AI interviewer & ATS that comes with free candidates",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbe69802647a00dd3a26f28417de31d3ca744e23.png",
+    "website": "https://flowmingo.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/flowmingo",
     "location": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
     "region": "Singapore",
     "subregion": "",
     "tags": [
-      "Real Estate and Construction",
-      "Housing and Real Estate",
-      "Fintech",
-      "Proptech"
+      "Recruiting and Talent",
+      "SaaS",
+      "Recruiting",
+      "HR Tech",
+      "AI"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -27142,14 +27147,15 @@
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
-      "Princep Pte Ltd."
+      "Princep Pte Ltd.",
+      "Homebase"
     ],
     "founders": [
       {
         "name": "Jun Yuan Tan",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/jy-tan/",
-        "bio": "JY is the Co-founder and CEO of Homebase. Before this, he was CEO & Co-founder of Reprice Technologies, a VC-backed software company, and Atlantis Lab, a VC-backed blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and has completed all 3 levels of CFA.",
+        "bio": "JY is the Co-founder and CEO of Flowmingo. Before this, he was CEO & Co-founder of Homebase, a real-estate financing company that has raised more than $30M; Reprice Technologies, a VC-backed software company; and Atlantis Lab, a blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and is a CFA Charterholder.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
       }
     ],
@@ -27160,6 +27166,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-16",
     "country": "Singapore",
     "alsoIn": []
   },
@@ -45069,7 +45076,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Supernote",
@@ -48920,7 +48927,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 16,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "genei",
@@ -59186,6 +59193,60 @@
     "alsoIn": []
   },
   {
+    "id": "yc-homebase",
+    "source": "yc",
+    "name": "Homebase",
+    "description": "Personalized rent-to-own real estate financing using technology in SEA",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/40f593ffbf87115d864ecfbdee92baad6860322a.png",
+    "website": "http://www.gethomebase.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/homebase",
+    "location": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
+    "region": "Singapore",
+    "subregion": "",
+    "tags": [
+      "Real Estate and Construction",
+      "Housing and Real Estate",
+      "Fintech",
+      "Proptech"
+    ],
+    "year": 2021,
+    "program": "YC Winter 2021",
+    "programSlugs": [
+      "yc-winter-2021"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 20,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Princep Pte Ltd."
+    ],
+    "founders": [
+      {
+        "name": "Jun Yuan Tan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jy-tan/",
+        "bio": "JY is the Co-founder and CEO of Homebase. Before this, he was CEO & Co-founder of Reprice Technologies, a VC-backed software company, and Atlantis Lab, a VC-backed blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and has completed all 3 levels of CFA.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Singapore",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
+  },
+  {
     "id": "yc-udhaar-app",
     "source": "yc",
     "name": "Udhaar App",
@@ -59303,7 +59364,7 @@
     "source": "antler",
     "name": "Ad Auris",
     "description": "United States",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8f72c539b1f31ae973a6.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8f72c539b1f31ae973a6.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.ad-auris.com/",
     "location": "",
     "region": "",
@@ -59338,7 +59399,7 @@
     "source": "antler",
     "name": "Afterefx",
     "description": "Alternative Data for Every Investor",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F19d65807fca40ba512d9.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F19d65807fca40ba512d9.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://afterefx.com/",
     "location": "Sweden",
     "region": "",
@@ -59373,7 +59434,7 @@
     "source": "antler",
     "name": "Alpha Impact",
     "description": "A platform allowing novice cryptocurrency enthusiasts to securely and safely follow the trades of industry veterans.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff7d585c4cb8c678e0c60.jpg&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff7d585c4cb8c678e0c60.jpg&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://alphaimpact.fi/",
     "location": "Singapore",
     "region": "",
@@ -59408,7 +59469,7 @@
     "source": "antler",
     "name": "Andisor",
     "description": "Andisor is an AI-powered Merchandise Intelligence Platform that helps retailers protect and grow margin by reducing process inefficiencies and making better ranging decisions.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F1510985663e2be8b850f.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F1510985663e2be8b850f.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "http://www.andisor.com/",
     "location": "Australia",
     "region": "",
@@ -59444,7 +59505,7 @@
     "source": "antler",
     "name": "ApniBus",
     "description": "A just-in-time booking, ticketing and fleet solution for the 30 million daily intercity travelers",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F832d08b384e530f41418.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F832d08b384e530f41418.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://apnibus.com/",
     "location": "India",
     "region": "",
@@ -59480,7 +59541,7 @@
     "source": "antler",
     "name": "Armada Brands",
     "description": "Armada acquires high performing ecommerce brands. We continue the legacy of the brand founder and invest new capital to grow the brands.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4921f0b67c655d48184a.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4921f0b67c655d48184a.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.armada-brands.com/",
     "location": "Singapore",
     "region": "",
@@ -59516,14 +59577,14 @@
     "source": "antler",
     "name": "Boober",
     "description": "Boober was built around on-demand, in-person lactation support with over 4,000 parents matched to care in the NYC area.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd0af489aeed7ee9a3a65.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd0af489aeed7ee9a3a65.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://getboober.com/",
     "location": "United States",
     "region": "",
     "subregion": "",
     "tags": [
-      "USHealthTech & Biotech2021",
-      "HealthTech & Biotech"
+      "HealthTech & Biotech",
+      "USHealthTech & Biotech2021"
     ],
     "year": 2021,
     "program": "Antler",
@@ -59552,14 +59613,14 @@
     "source": "antler",
     "name": "Breyta",
     "description": "Accelerate revenue by unifying product, customer and billing data.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb01c2e3b1eb2c0ee3522.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb01c2e3b1eb2c0ee3522.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://breyta.io/",
     "location": "Norway",
     "region": "",
     "subregion": "",
     "tags": [
-      "NorwayEnterprise Software & SaaS2021",
-      "Enterprise Software & SaaS"
+      "Enterprise Software & SaaS",
+      "NorwayEnterprise Software & SaaS2021"
     ],
     "year": 2021,
     "program": "Antler",
@@ -59588,14 +59649,14 @@
     "source": "antler",
     "name": "CalcTree",
     "description": "Engineers want to optimise their calculations to produce the most efficient designs possible. CalcTree is a platform to help them succeed. We let engineers transform tools they already love into intelligent, trusted calculations.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc6d91b5c9a91dbeb2461.png&w=750&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc6d91b5c9a91dbeb2461.png&w=750&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.calctree.com/",
     "location": "Australia",
     "region": "",
     "subregion": "",
     "tags": [
-      "AustraliaReal Estate & PropTech2021",
-      "Real Estate & PropTech"
+      "Real Estate & PropTech",
+      "AustraliaReal Estate & PropTech2021"
     ],
     "year": 2021,
     "program": "Antler",
@@ -59624,14 +59685,14 @@
     "source": "antler",
     "name": "Causiq",
     "description": "Revealing your true marketing performance - online and offline",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbd895aa23dd77d0fbe94.jpg&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbd895aa23dd77d0fbe94.jpg&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://causiq.com/",
     "location": "Sweden",
     "region": "",
     "subregion": "",
     "tags": [
-      "SwedenEnterprise Software & SaaS2021",
-      "Enterprise Software & SaaS"
+      "Enterprise Software & SaaS",
+      "SwedenEnterprise Software & SaaS2021"
     ],
     "year": 2021,
     "program": "Antler",
@@ -59660,14 +59721,14 @@
     "source": "antler",
     "name": "Churpy",
     "description": "Churpy is on mission to connect developers with an aggregated API for both financial data and payment processing. We are expanding across the African continent after connecting to the leading banks APIs in Kenya.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F0802b635db36d3be2525.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F0802b635db36d3be2525.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://churpy.co/",
     "location": "Kenya",
     "region": "",
     "subregion": "",
     "tags": [
-      "KenyaFintech2021",
-      "Fintech"
+      "Fintech",
+      "KenyaFintech2021"
     ],
     "year": 2021,
     "program": "Antler",
@@ -59696,14 +59757,14 @@
     "source": "antler",
     "name": "Circulate",
     "description": "B2B marketplace for sustainable packaging",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F100aa7c6f8e74d76bbb8.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F100aa7c6f8e74d76bbb8.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://circulate8.com/",
     "location": "Sweden",
     "region": "",
     "subregion": "",
     "tags": [
-      "SwedenEnergy & ClimateTech2021",
-      "Energy & ClimateTech"
+      "Energy & ClimateTech",
+      "SwedenEnergy & ClimateTech2021"
     ],
     "year": 2021,
     "program": "Antler",
@@ -59732,14 +59793,14 @@
     "source": "antler",
     "name": "codedamn",
     "description": "Learn coding with your personal AI powered tutor and 100+ interactive courses. Become job ready 10x faster.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd62a0fbafb5f52fb71d4.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd62a0fbafb5f52fb71d4.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://codedamn.com/",
     "location": "India",
     "region": "",
     "subregion": "",
     "tags": [
-      "IndiaConsumerTech2021",
-      "ConsumerTech"
+      "ConsumerTech",
+      "IndiaConsumerTech2021"
     ],
     "year": 2021,
     "program": "Antler",
@@ -59768,7 +59829,7 @@
     "source": "antler",
     "name": "Copia (fka Kinship)",
     "description": "Strong relationships are critical for business success, happiness and health, yet hard to cultivate given the demands on our time, and isolating effects of social media and remote working. Enter Kinship, a relationship tool that empowers users to systemize their ability to create meaningful relationships, so as to drive more sales and, in turn providing companies with a competitive advantage.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2f0d06df6d8156e37e68.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2f0d06df6d8156e37e68.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://copiawealthstudios.com/",
     "location": "United States",
     "region": "",
@@ -59804,7 +59865,7 @@
     "source": "antler",
     "name": "Dawaai",
     "description": "Online pharmacy in Pakistan",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F47abbe8d62ee92a8e70e.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F47abbe8d62ee92a8e70e.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://dawaai.pk/",
     "location": "",
     "region": "",
@@ -59840,7 +59901,7 @@
     "source": "antler",
     "name": "EnSpice",
     "description": "Enspice offers nutrient enhanced spices with 13 vitamins and 8 minerals. They also promote food equity by providing a nutrient-dense meal for a malnourished child for each Enspice that is sold.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F38941f4eb9242a0a928c.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F38941f4eb9242a0a928c.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.enspice.com/",
     "location": "United States",
     "region": "",
@@ -59876,7 +59937,7 @@
     "source": "antler",
     "name": "Flintworks",
     "description": "At Flintworks we have developed a Virtual Reality toolkit that increases the efficacy of clinician-led therapy for complex mental health disorders such as Post Traumatic Stress Disorder (PTSD).",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F6f04a611c2b089627da2.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F6f04a611c2b089627da2.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://flintworks.co/",
     "location": "Australia",
     "region": "",
@@ -59912,7 +59973,7 @@
     "source": "antler",
     "name": "FlowSpace UK",
     "description": "FlowSpace is a workspace booking platform for hybrid teams.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fe933cd0ce208286b21d5.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fe933cd0ce208286b21d5.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://flowspace.co/",
     "location": "United Kingdom",
     "region": "",
@@ -59948,7 +60009,7 @@
     "source": "antler",
     "name": "For Youth",
     "description": "For Youth is an online platform for science-backed anti-ageing therapies.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5bdf91f83ecd95532fe0.png&w=1080&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5bdf91f83ecd95532fe0.png&w=1080&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.foryouth.co/",
     "location": "Singapore",
     "region": "",
@@ -59984,7 +60045,7 @@
     "source": "antler",
     "name": "Frich",
     "description": "Frich makes financial literacy social.  We help GenZ achieve their financial goals by giving them access to their peers financial habits and allowing them to build better financial literacy as a community.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa20e2d81c197b06f6b19.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa20e2d81c197b06f6b19.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.getfrich.com/",
     "location": "United States",
     "region": "",
@@ -60020,7 +60081,7 @@
     "source": "antler",
     "name": "Further",
     "description": "Further is a platform that enables retail investors to access venture capital funds and be a part of the fast-growing startups that they invest in.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd1df976a982cc03fb535.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd1df976a982cc03fb535.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://joinfurther.com/",
     "location": "United Kingdom",
     "region": "",
@@ -60056,7 +60117,7 @@
     "source": "antler",
     "name": "HoneyCoin",
     "description": "Blockchain-powered, stablecoin-based social commerce platform for African Creators and Gen Z / Millenials.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd32103007bd22a1628b9.png&w=750&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd32103007bd22a1628b9.png&w=750&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://honeycoin.app/",
     "location": "Kenya",
     "region": "",
@@ -60092,7 +60153,7 @@
     "source": "antler",
     "name": "Hulcan",
     "description": "Hulcan is a founder-led luxury group that builds and operates innovative brands across media, ecommerce, retail and fashion for a new generation of consumers.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5196610ff4312120169a.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5196610ff4312120169a.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://us.heat.io/",
     "location": "United Kingdom",
     "region": "",
@@ -60128,7 +60189,7 @@
     "source": "antler",
     "name": "Hustle",
     "description": "Hustle is a commerce platform that enables anyone to sell what they want (physical products, digital products, or services), how they want (online or offline), and when they want (create and edit hustles on demand)",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd09c3f6c1a3444ef33d1.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd09c3f6c1a3444ef33d1.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://hustlesasa.com/",
     "location": "Kenya",
     "region": "",
@@ -60164,7 +60225,7 @@
     "source": "antler",
     "name": "Hymeth",
     "description": "Enabling the societal transformation from fossil fuel to green hydrogen",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F805baece25d27de456c2.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F805baece25d27de456c2.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://hymeth.com/",
     "location": "Denmark",
     "region": "",
@@ -60200,7 +60261,7 @@
     "source": "antler",
     "name": "Hypertype",
     "description": "The smartest sales email communications ever using AI and human interactions",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa7a2f819b7cb09f18460.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa7a2f819b7cb09f18460.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://hypertype.co/",
     "location": "Sweden",
     "region": "",
@@ -60236,7 +60297,7 @@
     "source": "antler",
     "name": "Jinx",
     "description": "JinxDrinx is an elevated alternative to large-batch mixed drinks helping to mitigate risk in party settings.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F586cd70af2add4b3f550.jpg&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F586cd70af2add4b3f550.jpg&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.jinxdrinx.com/",
     "location": "United States",
     "region": "",
@@ -60272,7 +60333,7 @@
     "source": "antler",
     "name": "Just Dabao",
     "description": "Just Dabao is the leading green marketplace dedicated to solving food waste in SEA.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F52e3f112c80ded015de8.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F52e3f112c80ded015de8.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://justdabao.com/",
     "location": "Singapore",
     "region": "",
@@ -60308,7 +60369,7 @@
     "source": "antler",
     "name": "Kalda",
     "description": "Kalda is an LGBTQ+ mental health app providing video therapy sessions and therapeutic journaling.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F75e8c84c57e1bb3c39a6.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F75e8c84c57e1bb3c39a6.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.kalda.co/",
     "location": "United Kingdom",
     "region": "",
@@ -60344,7 +60405,7 @@
     "source": "antler",
     "name": "Lagrange",
     "description": "AI-enabled platform to reduce supply chain uncertainties and disruptions, automatically scan your distribution network, and identifies areas for improvement",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F32affc604dad1a59b198.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F32affc604dad1a59b198.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.lagrange.ai/",
     "location": "Australia",
     "region": "",
@@ -60380,7 +60441,7 @@
     "source": "antler",
     "name": "Laiout",
     "description": "Automated floor plans in seconds",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff8b4d785675d106f6d01.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff8b4d785675d106f6d01.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://laiout.co/",
     "location": "Norway",
     "region": "",
@@ -60416,7 +60477,7 @@
     "source": "antler",
     "name": "Lectrium",
     "description": "Easy installation platform for electric vehicle home chargers in the US",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdfe322f87c0b916e7968.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdfe322f87c0b916e7968.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://lectrium.io/",
     "location": "Norway",
     "region": "",
@@ -60452,7 +60513,7 @@
     "source": "antler",
     "name": "Legitify",
     "description": "Digital-first notarisation workflows that simplify processes, empower cross-border deals, and drive innovation.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc8698160a4e2829d18e6.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc8698160a4e2829d18e6.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.legitify.eu/",
     "location": "Sweden",
     "region": "",
@@ -60488,7 +60549,7 @@
     "source": "antler",
     "name": "Linguix",
     "description": "Linguix leverages technology to help people become better writers. By giving you the right recommendations based on context, Linguix makes sentences clear, smooth, and correct through a variety of tools and capabilities including a grammar checker and corrector, writing coaches, paraphrases and templates.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd1b7feb333896e5c70d9.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd1b7feb333896e5c70d9.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://linguix.com/",
     "location": "United States",
     "region": "",
@@ -60524,7 +60585,7 @@
     "source": "antler",
     "name": "Mainteny",
     "description": "Mainteny helps facility management companies increase profit and service quality by providing digital tools for their everyday work",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff67c3aa9af4fa97e3974.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff67c3aa9af4fa97e3974.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://mainteny.com/",
     "location": "Norway",
     "region": "",
@@ -60560,7 +60621,7 @@
     "source": "antler",
     "name": "Metabob",
     "description": "Metabob is your all-in-one assistant to track and improve developer productivity by drawing on the experience of millions of software developers with their AI-assisted static code analysis.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2c26e4a4a9476e8aaec7.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2c26e4a4a9476e8aaec7.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://metabob.com/",
     "location": "United States",
     "region": "",
@@ -60596,7 +60657,7 @@
     "source": "antler",
     "name": "Mitigrate",
     "description": "Flood risk management and prevention software in insurance",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F99053077560d8b32ffda.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F99053077560d8b32ffda.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://mitigrate.com/",
     "location": "Norway",
     "region": "",
@@ -60632,7 +60693,7 @@
     "source": "antler",
     "name": "Multiply",
     "description": "One workspace for all the apps and people you work with",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F90983a61468ecd6a1777.jpg&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F90983a61468ecd6a1777.jpg&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://multiply.co/",
     "location": "Sweden",
     "region": "",
@@ -60668,7 +60729,7 @@
     "source": "antler",
     "name": "Nife",
     "description": "Nife is an enterprise application deployment and orchestration platform provider that is transforming how users experience the internet.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F566bba0383a009e69416.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F566bba0383a009e69416.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://nife.io/",
     "location": "Singapore",
     "region": "",
@@ -60704,7 +60765,7 @@
     "source": "antler",
     "name": "Nubo",
     "description": "Nubo was built to give developers the tools to build the fastest, most reliable, and most powerful applications by allowing you to deploy applications to multiple regions and multiple cloud providers in one go.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F65f24b952a53bcae4372.png&w=828&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F65f24b952a53bcae4372.png&w=828&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://nubo.app/",
     "location": "United States",
     "region": "",
@@ -60740,7 +60801,7 @@
     "source": "antler",
     "name": "Our Leg Up",
     "description": "We fast tracks Aussies looking to purchase by 5 years, and offer established homeowners a return on often inaccessible equity - without any cash outlay",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdb7928e3441b70f24274.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdb7928e3441b70f24274.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.ourlegup.com/",
     "location": "Australia",
     "region": "",
@@ -60778,7 +60839,7 @@
     "source": "antler",
     "name": "Payd",
     "description": "We work with employers to enable their employees to access earned salary on demand in between paydays.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc6d84012ff2183db3b99.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc6d84012ff2183db3b99.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.justpayd.com/",
     "location": "Singapore",
     "region": "",
@@ -60814,7 +60875,7 @@
     "source": "antler",
     "name": "PeakPath",
     "description": "Personalized coaching powered by biometric data from wearables",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa6352e82b19aff6dfb37.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa6352e82b19aff6dfb37.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://nudgelabs.com/",
     "location": "Sweden",
     "region": "",
@@ -60850,7 +60911,7 @@
     "source": "antler",
     "name": "Peccala",
     "description": "Peccala is a crypto asset manager offering AI-powered trading strategies to everyday investors.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F77b7ef5c2c4276de828f.png&w=1080&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F77b7ef5c2c4276de828f.png&w=1080&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://peccala.com/",
     "location": "",
     "region": "",
@@ -60885,7 +60946,7 @@
     "source": "antler",
     "name": "Quest",
     "description": "Quest is a request-based peer-to-peer platform where users can get assistance conveniently and quickly",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc555cb171fcfef9fc468.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc555cb171fcfef9fc468.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://quest-inc.co/",
     "location": "Singapore",
     "region": "",
@@ -60923,7 +60984,7 @@
     "source": "antler",
     "name": "Qweebi",
     "description": "Enabling kids to engage with STEM in a ‘learn by doing’ approach on a planetary scale",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fe99510c3266b36c2b7b9.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fe99510c3266b36c2b7b9.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.qweebi.com/",
     "location": "Singapore",
     "region": "",
@@ -60959,7 +61020,7 @@
     "source": "antler",
     "name": "Reach",
     "description": "Reach Alts provides access to top-tier global private markets, without the fuss.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdec984f14c53d7aa9a73.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdec984f14c53d7aa9a73.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.reachalts.com.au/",
     "location": "Australia",
     "region": "",
@@ -60995,7 +61056,7 @@
     "source": "antler",
     "name": "Sahha",
     "description": "Sahha is a behavioural data API specialising in providing objective mental health analysis and insights",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff7aa6b3bbec74e8e26e8.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff7aa6b3bbec74e8e26e8.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://sahha.ai/",
     "location": "Australia",
     "region": "",
@@ -61031,7 +61092,7 @@
     "source": "antler",
     "name": "Sapyen",
     "description": "Global at-home male fertility testing that delivers home comfort with lab accuracy — trusted by the world’s leading IVF clinics.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2f3474a7f418977cdb14.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2f3474a7f418977cdb14.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.sapyen.co/",
     "location": "Australia",
     "region": "",
@@ -61067,7 +61128,7 @@
     "source": "antler",
     "name": "Shapemaker",
     "description": "Shapemaker is an industry first automated design solution powered by AI to optimise new telecom towers and analyse existing structures at scale.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F880e945bec2b549a90b4.png&w=1080&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F880e945bec2b549a90b4.png&w=1080&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://shapemaker.io/",
     "location": "Norway",
     "region": "",
@@ -61103,7 +61164,7 @@
     "source": "antler",
     "name": "Sloyd",
     "description": "Automated, AI-driven 3D creation for video game development and the metaverse",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5d63563ef6cbc45ecffd.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5d63563ef6cbc45ecffd.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://sloyd.ai/",
     "location": "Norway",
     "region": "",
@@ -61141,7 +61202,7 @@
     "source": "antler",
     "name": "Sonomo",
     "description": "Investing in music royalties",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5785a7b466a98dff5cd5.png&w=1280&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F5785a7b466a98dff5cd5.png&w=1280&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.sonomo.com/",
     "location": "Netherlands",
     "region": "",
@@ -61177,7 +61238,7 @@
     "source": "antler",
     "name": "Sparkel",
     "description": "Sparkel is a collaborative web platform where building materials are ordered directly from the design.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F7f226f221b654c78ee34.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F7f226f221b654c78ee34.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://sparkel.io/",
     "location": "Norway",
     "region": "",
@@ -61213,7 +61274,7 @@
     "source": "antler",
     "name": "Storify.me",
     "description": "storify.me is a performance-driven creator's network that connects brands with creators of micro content. The platform applies predictive analytics to rank and remunerate creators according to their ability to influence purchase decisions.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F57c32530c188ff6c1f10.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F57c32530c188ff6c1f10.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://storify.me/",
     "location": "Singapore",
     "region": "",
@@ -61249,7 +61310,7 @@
     "source": "antler",
     "name": "Tactiq (US)",
     "description": "Tactiq is an AI note taker for Google Meets, Zoom, and Teams transcribed live and summarized instantly.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F17e772b7d230fc83d6ce.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F17e772b7d230fc83d6ce.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://tactiq.io/",
     "location": "United States",
     "region": "",
@@ -61285,7 +61346,7 @@
     "source": "antler",
     "name": "Two",
     "description": "BNPL for B2B",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3a649a9f99d4eb0cf031.png&w=1080&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3a649a9f99d4eb0cf031.png&w=1080&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://two.inc/",
     "location": "Norway",
     "region": "",
@@ -61321,7 +61382,7 @@
     "source": "antler",
     "name": "Vero Technologies",
     "description": "Vero gives banks, captives, and specialty lenders the technology and operational support to scale floor plan portfolios, cut risk, and deliver a modern dealer experience.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2fd6a2b4623adbd558df.png&w=1080&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2fd6a2b4623adbd558df.png&w=1080&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.vero-technologies.com/",
     "location": "United States",
     "region": "",
@@ -61357,7 +61418,7 @@
     "source": "antler",
     "name": "Vocal Clarity",
     "description": "Vocal Clarity combines parametric synthesis with artificial intelligence to recreate the human voice with all of its richness. The result is clean speech with superior objective and subjective quality.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F580abce76029a45ce192.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F580abce76029a45ce192.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.vocalclarity.ai/",
     "location": "United States",
     "region": "",
@@ -61394,7 +61455,7 @@
     "source": "antler",
     "name": "Vyro",
     "description": "Vyro is an AI-powered automotive SaaS platform helping manufacturers and dealers around the world to sell smarter.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdbf1c4e85e1509e27898.png&w=828&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fdbf1c4e85e1509e27898.png&w=828&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.vyro.co/",
     "location": "Australia",
     "region": "",
@@ -61430,7 +61491,7 @@
     "source": "antler",
     "name": "Zibra",
     "description": "An \"over-the-top\" digital wallet that helps you take control of your spending and drives your dollar further.",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc62e882b8b9fc68509cb.png&w=640&q=80&dpl=dpl_8nw1Gg64KgkCq15oo96yc2Zxqsvu",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc62e882b8b9fc68509cb.png&w=640&q=80&dpl=dpl_FCSYwdn9eRNho3r29qgQCJi8N5Aj",
     "website": "https://www.simplyzibra.com.au/",
     "location": "Australia",
     "region": "",
@@ -66234,60 +66295,6 @@
     ]
   },
   {
-    "id": "500-cybavo",
-    "source": "500",
-    "name": "CYBAVO",
-    "description": "Operator of a crypto custody firm intended to provide advanced digital asset custody by developing a custom operating system. The company provides blockchain security solutions via a patented encryption technology, and a highly secure sandboxed environment to deliver its suite of solutions, thereby helping clients easily manage digital assets and prevent malicious attacks, theft, and loss.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/742c8ef2-b350-4a60-b88f-676e46e1351b.png",
-    "website": "https://www.cybavo.com",
-    "location": "Singapore",
-    "region": "South Asia",
-    "subregion": "",
-    "tags": [
-      "Crypto",
-      "Real Estate",
-      "B2A"
-    ],
-    "year": 2021,
-    "program": "GA 28",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Paul Fan",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Zeus Wang",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Tim",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "https://linkedin.com/company/cybavo",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Singapore"
-    },
-    "country": "Singapore",
-    "alsoIn": []
-  },
-  {
     "id": "500-plerk",
     "source": "500",
     "name": "Plerk",
@@ -66392,6 +66399,60 @@
     "alsoIn": [
       "plugandplay"
     ]
+  },
+  {
+    "id": "500-cybavo",
+    "source": "500",
+    "name": "CYBAVO",
+    "description": "Operator of a crypto custody firm intended to provide advanced digital asset custody by developing a custom operating system. The company provides blockchain security solutions via a patented encryption technology, and a highly secure sandboxed environment to deliver its suite of solutions, thereby helping clients easily manage digital assets and prevent malicious attacks, theft, and loss.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/742c8ef2-b350-4a60-b88f-676e46e1351b.png",
+    "website": "https://www.cybavo.com",
+    "location": "Singapore",
+    "region": "South Asia",
+    "subregion": "",
+    "tags": [
+      "Crypto",
+      "Real Estate",
+      "B2A"
+    ],
+    "year": 2021,
+    "program": "GA 28",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Paul Fan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Zeus Wang",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/cybavo",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Singapore"
+    },
+    "country": "Singapore",
+    "alsoIn": []
   },
   {
     "id": "ef-opply",
@@ -70494,239 +70555,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-portals",
-    "source": "alchemist",
-    "name": "Portals",
-    "description": "Platform for Creators to Host their Communities on with Subscription and Sponsorship Components for Monetization",
-    "logo": "",
-    "website": "",
-    "location": "Palo Alto, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Alchemist Class 29",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Usman Hanif",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Eric Zhou",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Caleb Finn",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-copyright-delta",
-    "source": "alchemist",
-    "name": "Copyright Delta",
-    "description": "Verified Data and IP for AI",
-    "logo": "",
-    "website": "",
-    "location": "Amsterdam, Netherlands",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Alchemist Class 28",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "11-50",
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Netherlands"
-    },
-    "country": "Netherlands",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-werbot",
-    "source": "alchemist",
-    "name": "Werbot",
-    "description": "1Password for Servers - Easy Server Access Sharing, Control and Audit",
-    "logo": "",
-    "website": "",
-    "location": "Middletown, DE, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Alchemist Class 29",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Inna Ponamarchuk",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Dmitry Shurco",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-navigateio-inc",
-    "source": "alchemist",
-    "name": "NavigateIO Inc.",
-    "description": "Self Contained Location Intelligence in GPS-Denied Areas for Public Safety, Military, Construction, Warehousing, Industrial and AR/VR",
-    "logo": "",
-    "website": "",
-    "location": "Santa Rosa, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Alchemist Class 30",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "founders": [
-      {
-        "name": "Sukhi Lamba",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Karthik Sundaresan",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-jsight",
-    "source": "alchemist",
-    "name": "JSight",
-    "description": "Open Source API Documentation Platform that Automatically Ensures that the API Documentation is Complete, Up to Date, and Useful",
-    "logo": "",
-    "website": "",
-    "location": "Delaware, OH 43015, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Alchemist Class 29",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "11-50",
-    "founders": [
-      {
-        "name": "Ivan Martynov",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Konstantin Malyshev",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Maxim Reznizkii",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Andrei Ivaniv",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-engagelively",
     "source": "alchemist",
     "name": "engageLively",
@@ -70828,47 +70656,6 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-userlove",
-    "source": "alchemist",
-    "name": "UserLove",
-    "description": "Generative AI for customer support - automating 47% of customer service tickets.",
-    "logo": "",
-    "website": "",
-    "location": "San Francisco, CA, USA",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Alchemist Class 32",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Hasan Khan",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "USA"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "alchemist-flyhound",
     "source": "alchemist",
     "name": "Flyhound",
@@ -70915,18 +70702,18 @@
     "alsoIn": []
   },
   {
-    "id": "alchemist-rocketbrew",
+    "id": "alchemist-copyright-delta",
     "source": "alchemist",
-    "name": "Rocketbrew",
-    "description": "GenAI for personalized sales outbound.",
+    "name": "Copyright Delta",
+    "description": "Verified Data and IP for AI",
     "logo": "",
     "website": "",
-    "location": "Vancouver, BC, Canada",
+    "location": "Amsterdam, Netherlands",
     "region": "",
     "subregion": "",
     "tags": [],
     "year": 2021,
-    "program": "Alchemist Class 30",
+    "program": "Alchemist Class 28",
     "programSlugs": [
       "alchemist"
     ],
@@ -70935,19 +70722,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Heidi Ye",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Rachel Wong",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
+    "teamSizeRange": "11-50",
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -70955,55 +70731,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Canada"
+      "country": "Netherlands"
     },
-    "country": "Canada",
-    "alsoIn": []
-  },
-  {
-    "id": "alchemist-deriskly-limited",
-    "source": "alchemist",
-    "name": "Deriskly Limited",
-    "description": "Leveraging AI to Help Companies Prevent Legal Disputes by Detecting and Assessing Risks in Documents, Emails, Social Media & Web",
-    "logo": "",
-    "website": "",
-    "location": "Oxford, UK",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Alchemist Class 29",
-    "programSlugs": [
-      "alchemist"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Dr Mimi Zou",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Tatiana Botskina",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "UK"
-    },
-    "country": "United Kingdom",
+    "country": "Netherlands",
     "alsoIn": []
   },
   {
@@ -71184,6 +70914,337 @@
       },
       {
         "name": "Eduardo Rebelo",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-deriskly-limited",
+    "source": "alchemist",
+    "name": "Deriskly Limited",
+    "description": "Leveraging AI to Help Companies Prevent Legal Disputes by Detecting and Assessing Risks in Documents, Emails, Social Media & Web",
+    "logo": "",
+    "website": "",
+    "location": "Oxford, UK",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Alchemist Class 29",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Dr Mimi Zou",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tatiana Botskina",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "UK"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-rocketbrew",
+    "source": "alchemist",
+    "name": "Rocketbrew",
+    "description": "GenAI for personalized sales outbound.",
+    "logo": "",
+    "website": "",
+    "location": "Vancouver, BC, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Alchemist Class 30",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Heidi Ye",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rachel Wong",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-userlove",
+    "source": "alchemist",
+    "name": "UserLove",
+    "description": "Generative AI for customer support - automating 47% of customer service tickets.",
+    "logo": "",
+    "website": "",
+    "location": "San Francisco, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Alchemist Class 32",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Hasan Khan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-jsight",
+    "source": "alchemist",
+    "name": "JSight",
+    "description": "Open Source API Documentation Platform that Automatically Ensures that the API Documentation is Complete, Up to Date, and Useful",
+    "logo": "",
+    "website": "",
+    "location": "Delaware, OH 43015, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Alchemist Class 29",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "11-50",
+    "founders": [
+      {
+        "name": "Ivan Martynov",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Konstantin Malyshev",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Maxim Reznizkii",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrei Ivaniv",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-navigateio-inc",
+    "source": "alchemist",
+    "name": "NavigateIO Inc.",
+    "description": "Self Contained Location Intelligence in GPS-Denied Areas for Public Safety, Military, Construction, Warehousing, Industrial and AR/VR",
+    "logo": "",
+    "website": "",
+    "location": "Santa Rosa, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Alchemist Class 30",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "founders": [
+      {
+        "name": "Sukhi Lamba",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Karthik Sundaresan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-portals",
+    "source": "alchemist",
+    "name": "Portals",
+    "description": "Platform for Creators to Host their Communities on with Subscription and Sponsorship Components for Monetization",
+    "logo": "",
+    "website": "",
+    "location": "Palo Alto, CA, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Alchemist Class 29",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Usman Hanif",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eric Zhou",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Caleb Finn",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "USA"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "alchemist-werbot",
+    "source": "alchemist",
+    "name": "Werbot",
+    "description": "1Password for Servers - Easy Server Access Sharing, Control and Audit",
+    "logo": "",
+    "website": "",
+    "location": "Middletown, DE, USA",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Alchemist Class 29",
+    "programSlugs": [
+      "alchemist"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSizeRange": "1-10",
+    "founders": [
+      {
+        "name": "Inna Ponamarchuk",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dmitry Shurco",
         "role": "",
         "linkedin": ""
       }

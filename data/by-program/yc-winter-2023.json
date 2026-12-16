@@ -1909,7 +1909,7 @@
     "status": "active",
     "teamSize": 25,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Nabil Jallouli",
@@ -2141,7 +2141,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Recomp",
@@ -5367,19 +5367,19 @@
     "id": "yc-cosine",
     "source": "yc",
     "name": "Cosine",
-    "description": "Fully Agentic SWE",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
+    "description": "Sovereign AI models and agents for regulated industries",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6c9b95b543b97267492096cd80d7e86a7c524d05.png",
     "website": "http://www.cosine.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/cosine",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Developer Tools",
       "Generative AI",
       "Machine Learning",
-      "NLP",
-      "AI"
+      "AI",
+      "Developer Tools",
+      "NLP"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -5391,8 +5391,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 12,
-    "isHiring": true,
+    "teamSize": 35,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Buildt"

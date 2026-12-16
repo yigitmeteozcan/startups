@@ -22,7 +22,7 @@
       "seattle"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
@@ -4765,14 +4765,18 @@
     "description": "Nicslab, a fabless chip company, developing electronic and photonic integrated circuits for future optical solutions in data centers, AI, and quantum computing.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/60b131c7aa65f600077c51f9/original/nicslab.jpg",
     "website": "https://nicslab.com",
-    "location": "Sydney, New South Wales, Australia",
-    "region": "Oceania",
-    "subregion": "Oceania",
+    "location": "Rochester, New York, United States",
+    "region": "Americas",
+    "subregion": "North America",
     "tags": [
+      "Advanced Manufacturing",
       "Artificial intelligence and machine learning",
+      "Energy",
+      "Industrials",
+      "Infrastructure",
+      "Technology, media and telecommunications",
       "Cleantech",
       "Climate tech",
-      "Infrastructure",
       "Internet of Things",
       "Robotics and Drones"
     ],
@@ -4791,11 +4795,11 @@
       "crunchbase": "https://crunchbase.com/organization/nicslab"
     },
     "extra": {
-      "city": "Sydney",
-      "state_province": "New South Wales",
-      "country": "Australia"
+      "city": "Rochester",
+      "state_province": "New York",
+      "country": "United States"
     },
-    "country": "Australia",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -18082,9 +18086,9 @@
     "id": "yc-enode",
     "source": "yc",
     "name": "Enode",
-    "description": "Energy Orchestration Platform",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d173e80b5b8cf1006b5c3b5baa37e052acecc8c5.png",
-    "website": "http://www.enode.com",
+    "description": "Orchestrating energy for the next grid",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/33a09f2968d286df3329cfea5f712f8f08f22dae.png",
+    "website": "https://enode.com",
     "sourceUrl": "https://www.ycombinator.com/companies/enode",
     "location": "Oslo, Oslo, Norway; Remote",
     "region": "Norway",
@@ -18108,7 +18112,7 @@
     "status": "active",
     "teamSize": 70,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Enode AS"
     ],
@@ -24515,6 +24519,67 @@
     "alsoIn": []
   },
   {
+    "id": "yc-tensorfuse",
+    "source": "yc",
+    "name": "Tensorfuse",
+    "description": "Agent swarms for hill-climbing science and R&D problems",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/179dd2b4b95fea4caeb4b10b756ce196f2672ac5.png",
+    "website": "https://tensorfuse.io/",
+    "sourceUrl": "https://www.ycombinator.com/companies/tensorfuse",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Winter 2024",
+    "programSlugs": [
+      "yc-winter-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 6,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "10K",
+      "Whip"
+    ],
+    "founders": [
+      {
+        "name": "Samagra Sharma",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/samagra-sharma-4476bb135",
+        "twitter": "https://twitter.com/samagra_sharma",
+        "bio": "Samagra is the Co-Founder and CEO of Tensorfuse. Samagra has deep expertise in deploying production Machine Learning systems owing to his work on Multimodal Content Generation at Adobe Research and ML systems for network telemetry at UCSB. Samagra is a published AI researcher and holds a patent on Multimodal Content Generation. Additionally, Samagra authored the Java implementation of \"AI: A Modern Approach,\" a widely used AI textbook in over 1,500 universities around the globe.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b226f7221bc738b972c9b764fbb77d4b19c4e00c.jpg"
+      },
+      {
+        "name": "Agam Jain",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/agam-jn",
+        "twitter": "https://twitter.com/agam_jn",
+        "bio": "Agam is co-founder and CPO at Tensorfuse, a platform for deploying swarms of ai agents to hill-climb hard science and r&d problems Before becoming a founder, as a Systems Engineer at Qualcomm, he filed a USPTO patent on an image upscaler that improved display quality by 30% and is being used in millions of phones powered by qualcomm snapdragon chips. He also co-authored IEEE and Elsevier papers on nanowire FET modeling from research at IIT Bombay",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7541673210889241fb3e5f078a4a07a5f223d3fd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-16",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-trieve",
     "source": "yc",
     "name": "Trieve",
@@ -25641,21 +25706,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-opslane",
+    "id": "yc-macbox",
     "source": "yc",
-    "name": "Opslane",
-    "description": "AI Code Review tool that runs your app",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
-    "website": "https://opslane.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/opslane",
+    "name": "Macbox",
+    "description": "A Mac cloud for coding agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/93383af9af78e1ef2e1d839b949626a7df39fdf8.png",
+    "website": "https://macbox.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/macbox",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Infrastructure",
       "Developer Tools",
-      "Open Source",
-      "Enterprise",
       "DevOps",
       "AI"
     ],
@@ -25674,6 +25737,7 @@
     "stage": "Early",
     "formerNames": [
       "TBD",
+      "Opslane",
       "Octopipe"
     ],
     "founders": [
@@ -25693,6 +25757,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-16",
     "country": "United States",
     "alsoIn": []
   },
@@ -29910,6 +29975,63 @@
     "alsoIn": []
   },
   {
+    "id": "yc-velum-labs",
+    "source": "yc",
+    "name": "Velum Labs",
+    "description": "Ultra-fast AI inference in your own cloud.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4835d7d3adbc5c3756ca811175142dfc73c7ddbe.png",
+    "website": "https://www.velum-labs.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/velum-labs",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Machine Learning",
+      "AI",
+      "Data Engineering"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Benjamin Muñoz-Cerro",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/benjamzc/",
+        "bio": "CEO @Velum Labs | stanford quantum computing | harvard physics",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/840111d90db1dffc5c3e02d8728a42622fc82b0c.jpg"
+      },
+      {
+        "name": "Alen Rubilar-Muñoz",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/000alen/",
+        "twitter": "https://x.com/000alen",
+        "bio": "CTO @ Velum Labs | ml swe | aspiring mathematician | hackathon winner | world citizen",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9019d7f13c58bfa58a7c0e71f53084bca1d3b444.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-sf-tensor",
     "source": "yc",
     "name": "SF Tensor",
@@ -31901,12 +32023,13 @@
     "name": "Wayco",
     "description": "AI operator for medlegal cases",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/00d9df2c4df7159bbd9cfe29bf68638efb2f8ed3.png",
-    "website": "https://wayco.ai",
+    "website": "https://casehelp.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/wayco",
     "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Legal",
       "Infrastructure"
     ],
     "year": 2026,
@@ -31919,7 +32042,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 4,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -32210,7 +32333,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "MyMX"
@@ -37436,6 +37559,64 @@
     "alsoIn": []
   },
   {
+    "id": "yc-opslane",
+    "source": "yc",
+    "name": "Opslane",
+    "description": "AI Code Review tool that runs your app",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
+    "website": "https://opslane.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/opslane",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Developer Tools",
+      "Open Source",
+      "Enterprise",
+      "DevOps",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "TBD",
+      "Octopipe"
+    ],
+    "founders": [
+      {
+        "name": "Abhishek Ray",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/abhishek-ray-29210145",
+        "twitter": "https://twitter.com/abhishekray07",
+        "bio": "Co-founder @ Opslane. Abhishek was an early engineer at Robinhood and Quora. He was at Robinhood for 5 years where he helped scale infrastructure from ~1M to 20M+ customers. He saw firsthand how challenging incident response can be when critical information is spread across 6 different observability tools.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/93e52b105731f064e9682974b7c5ad2b3332f869.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
+  },
+  {
     "id": "yc-blockscope",
     "source": "yc",
     "name": "Blockscope",
@@ -38570,154 +38751,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-shortcut",
-    "source": "500",
-    "name": "Shortcut",
-    "description": "Developer of an online platform for wholesalers to manage online orders. The company provides a platform that enables any wholesaler to manage B2B transactions, inventory and create digital catalogs.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/5bc4e169-72c8-4ab6-a471-e24524302770.png",
-    "website": "https://www.autonomous.ai",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Infrastructure"
-    ],
-    "year": 2013,
-    "program": "GA 7",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Duy Huynh",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-salido",
-    "source": "500",
-    "name": "Salido",
-    "description": "Developer of a restaurant operating system platform designed to manage customer data easily. The company's platform is a cloud-based application that offers a point of sale, CRM, advanced reports, labor management and kitchen supply management, enabling restaurant owners to manage and keep track of their data accurately.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/a33858b2-346a-45e2-bec3-e406b8d74dad.png",
-    "website": "https://salido.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Data & Analytics",
-      "Infrastructure"
-    ],
-    "year": 2014,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Casey Cohen",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "David Guilfoyle",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Matthew Gaines",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Shu Chowdhury",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-lettuce",
-    "source": "500",
-    "name": "Lettuce",
-    "description": "Developer of order management system for small and medium sized businesses. The company develops management system with a mobile sales application enabling user's business to capture, track and process orders anywhere in real time.",
-    "logo": "",
-    "website": "https://lettuceapps.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Content",
-      "Infrastructure"
-    ],
-    "year": 2012,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Frank Jones",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Raad Mobrem",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-yaydoo",
     "source": "500",
     "name": "Yaydoo",
@@ -38954,6 +38987,154 @@
       "country": "British Virgin Islands"
     },
     "country": "British Virgin Islands",
+    "alsoIn": []
+  },
+  {
+    "id": "500-shortcut",
+    "source": "500",
+    "name": "Shortcut",
+    "description": "Developer of an online platform for wholesalers to manage online orders. The company provides a platform that enables any wholesaler to manage B2B transactions, inventory and create digital catalogs.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/5bc4e169-72c8-4ab6-a471-e24524302770.png",
+    "website": "https://www.autonomous.ai",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure"
+    ],
+    "year": 2013,
+    "program": "GA 7",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Duy Huynh",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-salido",
+    "source": "500",
+    "name": "Salido",
+    "description": "Developer of a restaurant operating system platform designed to manage customer data easily. The company's platform is a cloud-based application that offers a point of sale, CRM, advanced reports, labor management and kitchen supply management, enabling restaurant owners to manage and keep track of their data accurately.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/a33858b2-346a-45e2-bec3-e406b8d74dad.png",
+    "website": "https://salido.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Data & Analytics",
+      "Infrastructure"
+    ],
+    "year": 2014,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Casey Cohen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "David Guilfoyle",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Gaines",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shu Chowdhury",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-lettuce",
+    "source": "500",
+    "name": "Lettuce",
+    "description": "Developer of order management system for small and medium sized businesses. The company develops management system with a mobile sales application enabling user's business to capture, track and process orders anywhere in real time.",
+    "logo": "",
+    "website": "https://lettuceapps.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Content",
+      "Infrastructure"
+    ],
+    "year": 2012,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Frank Jones",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Raad Mobrem",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
     "alsoIn": []
   },
   {

@@ -582,19 +582,17 @@
     "alsoIn": []
   },
   {
-    "id": "yc-reworkd",
+    "id": "yc-docket",
     "source": "yc",
-    "name": "Reworkd",
-    "description": "The simplest way to extract web data at scale",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
-    "website": "https://reworkd.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
+    "name": "Docket",
+    "description": "",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
+    "website": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/docket-2",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Generative AI",
-      "Open Source",
       "AI"
     ],
     "year": 2023,
@@ -608,9 +606,10 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 1,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
+      "Reworkd",
       "Reworkd AI"
     ],
     "founders": [
@@ -619,7 +618,7 @@
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/srijansubedi",
         "twitter": "https://twitter.com/SrijanSubedii",
-        "bio": "Co-founder at Reworkd AI. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "bio": "Founder at Docket. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
       }
     ],
@@ -630,6 +629,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-16",
     "country": "United States",
     "alsoIn": []
   },
@@ -2049,7 +2049,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Homies"
@@ -3046,7 +3046,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
@@ -10884,7 +10884,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
@@ -12906,6 +12906,60 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-reworkd",
+    "source": "yc",
+    "name": "Reworkd",
+    "description": "The simplest way to extract web data at scale",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
+    "website": "https://reworkd.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Generative AI",
+      "Open Source",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Reworkd AI"
+    ],
+    "founders": [
+      {
+        "name": "Srijan Subedi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/srijansubedi",
+        "twitter": "https://twitter.com/SrijanSubedii",
+        "bio": "Co-founder at Reworkd AI. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
   },
   {
     "id": "yc-cembla",

@@ -64208,11 +64208,11 @@
     "programSlugs": [
       "yc-winter-2017"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 8,
     "isHiring": false,
     "stage": "Growth",
@@ -80318,7 +80318,7 @@
     "id": "yc-biorender",
     "source": "yc",
     "name": "BioRender",
-    "description": "'Figma/Canva for scientists’",
+    "description": "Visual source of truth for science and medicine",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/138dca9effd2082047d4791576a13931007cfa2b.png",
     "website": "https://www.biorender.com",
     "sourceUrl": "https://www.ycombinator.com/companies/biorender",
@@ -97021,7 +97021,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 17,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Growth",
     "formerNames": [
       "Aiwa Health"
@@ -115319,7 +115319,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 10,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Wisdom",
@@ -121493,7 +121493,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 40,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Growth",
     "founders": [
       {
@@ -147464,9 +147464,9 @@
     "id": "yc-enode",
     "source": "yc",
     "name": "Enode",
-    "description": "Energy Orchestration Platform",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d173e80b5b8cf1006b5c3b5baa37e052acecc8c5.png",
-    "website": "http://www.enode.com",
+    "description": "Orchestrating energy for the next grid",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/33a09f2968d286df3329cfea5f712f8f08f22dae.png",
+    "website": "https://enode.com",
     "sourceUrl": "https://www.ycombinator.com/companies/enode",
     "location": "Oslo, Oslo, Norway; Remote",
     "region": "Norway",
@@ -147490,7 +147490,7 @@
     "status": "active",
     "teamSize": 70,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Enode AS"
     ],
@@ -147961,21 +147961,22 @@
     ]
   },
   {
-    "id": "yc-homebase",
+    "id": "yc-flowmingo",
     "source": "yc",
-    "name": "Homebase",
-    "description": "Personalized rent-to-own real estate financing using technology in SEA",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/40f593ffbf87115d864ecfbdee92baad6860322a.png",
-    "website": "http://www.gethomebase.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/homebase",
+    "name": "Flowmingo",
+    "description": "Free yet powerful AI interviewer & ATS that comes with free candidates",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbe69802647a00dd3a26f28417de31d3ca744e23.png",
+    "website": "https://flowmingo.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/flowmingo",
     "location": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
     "region": "Singapore",
     "subregion": "",
     "tags": [
-      "Real Estate and Construction",
-      "Housing and Real Estate",
-      "Fintech",
-      "Proptech"
+      "Recruiting and Talent",
+      "SaaS",
+      "Recruiting",
+      "HR Tech",
+      "AI"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -147991,14 +147992,15 @@
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
-      "Princep Pte Ltd."
+      "Princep Pte Ltd.",
+      "Homebase"
     ],
     "founders": [
       {
         "name": "Jun Yuan Tan",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/jy-tan/",
-        "bio": "JY is the Co-founder and CEO of Homebase. Before this, he was CEO & Co-founder of Reprice Technologies, a VC-backed software company, and Atlantis Lab, a VC-backed blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and has completed all 3 levels of CFA.",
+        "bio": "JY is the Co-founder and CEO of Flowmingo. Before this, he was CEO & Co-founder of Homebase, a real-estate financing company that has raised more than $30M; Reprice Technologies, a VC-backed software company; and Atlantis Lab, a blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and is a CFA Charterholder.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
       }
     ],
@@ -148009,6 +148011,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-16",
     "country": "Singapore",
     "alsoIn": []
   },
@@ -166034,7 +166037,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Supernote",
@@ -169954,7 +169957,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 16,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "genei",
@@ -196745,7 +196748,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 8,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Trueplace",
@@ -199631,7 +199634,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 1,
     "isHiring": false,
     "stage": "Growth",
@@ -206285,7 +206288,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 1,
     "isHiring": false,
     "stage": "Early",
@@ -210134,7 +210137,7 @@
     "source": "yc",
     "name": "Sytex",
     "description": "Project management platform for Field Infrastructure.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/911263357a6383968942bb9fe2d9288aa036b92e.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0595b5ecdd47539ff1dc20bc02d580ec6b278fcc.png",
     "website": "https://www.sytex.io",
     "sourceUrl": "https://www.ycombinator.com/companies/sytex",
     "location": "Córdoba, Cordoba, Argentina; Remote",
@@ -218608,7 +218611,7 @@
     "status": "active",
     "teamSize": 25,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Nabil Jallouli",
@@ -218840,7 +218843,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Recomp",
@@ -222066,19 +222069,19 @@
     "id": "yc-cosine",
     "source": "yc",
     "name": "Cosine",
-    "description": "Fully Agentic SWE",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
+    "description": "Sovereign AI models and agents for regulated industries",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6c9b95b543b97267492096cd80d7e86a7c524d05.png",
     "website": "http://www.cosine.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/cosine",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Developer Tools",
       "Generative AI",
       "Machine Learning",
-      "NLP",
-      "AI"
+      "AI",
+      "Developer Tools",
+      "NLP"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -222090,8 +222093,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 12,
-    "isHiring": true,
+    "teamSize": 35,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Buildt"
@@ -233445,19 +233448,17 @@
     "alsoIn": []
   },
   {
-    "id": "yc-reworkd",
+    "id": "yc-docket",
     "source": "yc",
-    "name": "Reworkd",
-    "description": "The simplest way to extract web data at scale",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
-    "website": "https://reworkd.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
+    "name": "Docket",
+    "description": "",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
+    "website": "",
+    "sourceUrl": "https://www.ycombinator.com/companies/docket-2",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Generative AI",
-      "Open Source",
       "AI"
     ],
     "year": 2023,
@@ -233471,9 +233472,10 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 1,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
+      "Reworkd",
       "Reworkd AI"
     ],
     "founders": [
@@ -233482,7 +233484,7 @@
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/srijansubedi",
         "twitter": "https://twitter.com/SrijanSubedii",
-        "bio": "Co-founder at Reworkd AI. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "bio": "Founder at Docket. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
       }
     ],
@@ -233493,6 +233495,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-16",
     "country": "United States",
     "alsoIn": []
   },
@@ -234912,7 +234915,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Homies"
@@ -235909,7 +235912,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
@@ -244031,7 +244034,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
@@ -249460,7 +249463,7 @@
     "id": "yc-paradigm",
     "source": "yc",
     "name": "Paradigm",
-    "description": "A reimagined workspace with AI at its core",
+    "description": "The knowledge layer for financial firms",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b01e48fa9c53000ae3242b4b927c1866aa68a75d.png",
     "website": "https://www.paradigmai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/paradigm",
@@ -249478,7 +249481,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 12,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -249743,7 +249746,7 @@
     "id": "yc-octolane-ai",
     "source": "yc",
     "name": "Octolane AI",
-    "description": "Revenue Superintelligence",
+    "description": "Self-driving AI CRM",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d3f8f07a6a85c0db7e2a9151a433206e153ae0db.png",
     "website": "https://www.octolane.com",
     "sourceUrl": "https://www.ycombinator.com/companies/octolane-ai",
@@ -251031,7 +251034,7 @@
     "id": "yc-cloudcruise",
     "source": "yc",
     "name": "CloudCruise",
-    "description": "The developer platform for fast and reliable browser agents",
+    "description": "The developer platform for deterministic computer use",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/71e4ab89282d96cbbe0eb42a1883f2331e1c77c3.png",
     "website": "https://cloudcruise.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cloudcruise",
@@ -254108,20 +254111,18 @@
     "alsoIn": []
   },
   {
-    "id": "yc-whip",
+    "id": "yc-tensorfuse",
     "source": "yc",
-    "name": "Whip",
-    "description": "A social feed for interactive AI Creations",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/67c055fb6b37674bee00462ed6a2c2e6292f35b1.png",
-    "website": "https://whip.run/",
-    "sourceUrl": "https://www.ycombinator.com/companies/whip",
+    "name": "Tensorfuse",
+    "description": "Agent swarms for hill-climbing science and R&D problems",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/179dd2b4b95fea4caeb4b10b756ce196f2672ac5.png",
+    "website": "https://tensorfuse.io/",
+    "sourceUrl": "https://www.ycombinator.com/companies/tensorfuse",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Consumer",
-      "Social",
-      "Social Network",
+      "Infrastructure",
       "AI"
     ],
     "year": 2024,
@@ -254139,8 +254140,7 @@
     "stage": "Early",
     "formerNames": [
       "10K",
-      "TensorFuse",
-      "Tensorfuse"
+      "Whip"
     ],
     "founders": [
       {
@@ -254156,7 +254156,7 @@
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/agam-jn",
         "twitter": "https://twitter.com/agam_jn",
-        "bio": "Agam is co-founder and CPO at Whip, a social platform for AI mini-apps. He also built Tensorfuse, a serverless GPU platform on customers' own AWS used by 70+ companies. Before becoming a founder, as a Systems Engineer at Qualcomm, he filed a USPTO patent on an image upscaler that improved display quality by 30% and is being used in millions of phones powered by qualcomm snapdragon chips. He also co-authored IEEE and Elsevier papers on nanowire FET modeling from research at IIT Bombay",
+        "bio": "Agam is co-founder and CPO at Tensorfuse, a platform for deploying swarms of ai agents to hill-climb hard science and r&d problems Before becoming a founder, as a Systems Engineer at Qualcomm, he filed a USPTO patent on an image upscaler that improved display quality by 30% and is being used in millions of phones powered by qualcomm snapdragon chips. He also co-authored IEEE and Elsevier papers on nanowire FET modeling from research at IIT Bombay",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7541673210889241fb3e5f078a4a07a5f223d3fd.jpg"
       }
     ],
@@ -254167,6 +254167,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-16",
     "country": "United States",
     "alsoIn": []
   },
@@ -257679,7 +257680,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
@@ -263579,6 +263580,7 @@
     "tags": [
       "Fintech",
       "Insurance",
+      "Finance",
       "AI"
     ],
     "year": 2024,
@@ -268625,21 +268627,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-opslane",
+    "id": "yc-macbox",
     "source": "yc",
-    "name": "Opslane",
-    "description": "AI Code Review tool that runs your app",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
-    "website": "https://opslane.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/opslane",
+    "name": "Macbox",
+    "description": "A Mac cloud for coding agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/93383af9af78e1ef2e1d839b949626a7df39fdf8.png",
+    "website": "https://macbox.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/macbox",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Infrastructure",
       "Developer Tools",
-      "Open Source",
-      "Enterprise",
       "DevOps",
       "AI"
     ],
@@ -268658,6 +268658,7 @@
     "stage": "Early",
     "formerNames": [
       "TBD",
+      "Opslane",
       "Octopipe"
     ],
     "founders": [
@@ -268677,6 +268678,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-16",
     "country": "United States",
     "alsoIn": []
   },
@@ -276152,7 +276154,7 @@
     "id": "yc-crouton",
     "source": "yc",
     "name": "Crouton",
-    "description": "The living map of your organization",
+    "description": "The first platform for forward-deployed ops",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/49776f5bec547c5f4a2891fe129c0428f2f4dbba.png",
     "website": "https://usecrouton.com",
     "sourceUrl": "https://www.ycombinator.com/companies/crouton",
@@ -277605,9 +277607,9 @@
     "id": "yc-issen",
     "source": "yc",
     "name": "ISSEN",
-    "description": "AI realtime voice companion for language learning",
+    "description": "AI voice tutor for speaking practice in 50+ languages",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7cd641f60601d1542af5d677938a1afb3b727537.png",
-    "website": "https://issen.com",
+    "website": "https://www.issen.com",
     "sourceUrl": "https://www.ycombinator.com/companies/issen",
     "location": "New York City, NY, USA",
     "region": "United States of America",
@@ -277628,7 +277630,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 1,
+    "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -280697,7 +280699,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
@@ -292763,7 +292765,7 @@
     "id": "yc-sim",
     "source": "yc",
     "name": "Sim",
-    "description": "Build autonomous AI agents for enterprise systems",
+    "description": "Translate company workflows into background agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4376dcee0d9f629b17716a4c480cf0b33c46b8c6.png",
     "website": "https://sim.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/sim",
@@ -298660,7 +298662,7 @@
     "alsoIn": []
   },
   {
-    "id": "yc-docket",
+    "id": "yc-docket-docketqa-com",
     "source": "yc",
     "name": "Docket",
     "description": "AI agents for web testing",
@@ -299132,7 +299134,7 @@
     "source": "yc",
     "name": "GETASAP",
     "description": "AI-Native Fresh Produce Logistics",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/642bff7a1b26de3309aed7fc5200498a8dca5180.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/904c5fda827e4867b1bd9597727bcb8d738106e6.png",
     "website": "https://www.getasap.us",
     "sourceUrl": "https://www.ycombinator.com/companies/getasap",
     "location": "San Francisco, CA, USA",
@@ -306118,13 +306120,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-eden-edenhq-com",
+    "id": "yc-jevonian",
     "source": "yc",
-    "name": "Eden",
+    "name": "Jevonian",
     "description": "AI deployment for regulated industries",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png",
-    "website": "https://www.edenhq.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/edenhq",
+    "website": "https://www.jevonian.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/jevonian",
     "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
@@ -306146,6 +306148,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "Eden",
       "Quotain"
     ],
     "founders": [
@@ -306162,7 +306165,7 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/jasonjche/",
         "twitter": "https://x.com/jasonjche",
-        "bio": "Co-Founder of Quotain",
+        "bio": "Co-Founder of Jevonian",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5f0b492b3125d1038aa9cd8df15ad200559f2f2f.jpg"
       }
     ],
@@ -306173,7 +306176,7 @@
       "crunchbase": ""
     },
     "extra": {},
-    "firstSeen": "2026-12-13",
+    "firstSeen": "2026-12-16",
     "country": "United States",
     "alsoIn": []
   },
@@ -311310,7 +311313,7 @@
     "id": "yc-velum-labs",
     "source": "yc",
     "name": "Velum Labs",
-    "description": "The OS for data quality across any stack",
+    "description": "Ultra-fast AI inference in your own cloud.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4835d7d3adbc5c3756ca811175142dfc73c7ddbe.png",
     "website": "https://www.velum-labs.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/velum-labs",
@@ -311318,7 +311321,9 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Infrastructure",
       "Machine Learning",
+      "AI",
       "Data Engineering"
     ],
     "year": 2026,
@@ -327588,7 +327593,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -327849,7 +327854,7 @@
     "id": "yc-sila",
     "source": "yc",
     "name": "Sila",
-    "description": "Sila Intelligence is the AI deployment company that helps companies put agents to work across every team with our product Sila, a multiplayer agent workspace that gives each company one unified layer of intelligence and communication. \r\n\r\nYour team works together with agents to achieve your most ambitious goals. We handle every update as the frontier of AI advances, so your company never has to worry about keeping up. \r\n\r\nOur mission is to bring superintelligence to every company that grows alongside your people and mission.",
+    "description": "Sila is the AI deployment company that puts agents to work across your entire business. With Soah, your teams and agents work side by side in one shared workspace, building intelligence that grows with your people to achieve your most ambitious goals, together.\r\n\r\nWe handle every update as the frontier of AI advances, so your company never has to worry about keeping up. Our mission is to bring superintelligence to every company that grows alongside your people and mission.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png",
     "website": "https://silahq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sila",
@@ -328028,7 +328033,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7a4b2fb5aaa99f5f795d2aa898508681eae26222.png",
     "website": "https://www.atlia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/atlia",
-    "location": "San Francisco, CA, USA",
+    "location": "San Diego, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -329787,12 +329792,13 @@
     "name": "Wayco",
     "description": "AI operator for medlegal cases",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/00d9df2c4df7159bbd9cfe29bf68638efb2f8ed3.png",
-    "website": "https://wayco.ai",
+    "website": "https://casehelp.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/wayco",
     "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Legal",
       "Infrastructure"
     ],
     "year": 2026,
@@ -329805,7 +329811,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 4,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -330610,7 +330616,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 4,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "MyMX"
@@ -331922,54 +331928,6 @@
         "linkedin": "https://www.linkedin.com/in/andrew-e-kurtz/",
         "bio": "I spent the last 9 years as a mechanical engineer working on a wide variety of aerospace products. Now building better test equipment with Nine Fives",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/396d9cf39bf31b1e84877f58de6d522a30909c63.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-standard-gaussian",
-    "source": "yc",
-    "name": "Standard Gaussian",
-    "description": "World models for finance",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9778771a5d790c8f95eaa5d5c9133478794b49da.png",
-    "website": "http://standardgaussian.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/standard-gaussian",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 3,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Andustry"
-    ],
-    "founders": [
-      {
-        "name": "Het Dave",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/hetdave",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8a8b1d05d3d5d0d9f52e4509c33739a9c558da1c.jpg"
       }
     ],
     "social": {
@@ -335614,7 +335572,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 10,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -337813,7 +337771,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -338512,7 +338470,7 @@
     "source": "yc",
     "name": "Arzana",
     "description": "Adaptive AI built for manufacturers",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4785fcf24308f1fcad59fe3eda9fea668524c25f.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7f5c5f58137b685964885cb5b5bbb2e43b20cfda.png",
     "website": "https://www.arzana.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/arzana",
     "location": "New York City, NY, USA",
@@ -338531,7 +338489,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 13,
+    "teamSize": 15,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -338630,7 +338588,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/35883346a2e401f4b3b0ca990dda1b700900858b.png",
     "website": "https://characterquilt.com",
     "sourceUrl": "https://www.ycombinator.com/companies/characterquilt",
-    "location": "San Francisco, CA, USA",
+    "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -343435,7 +343393,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -346280,7 +346238,7 @@
     "name": "Peer",
     "description": "Your AI-native freight partner",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0047fd6626342e5850c5136fd718899a2c8c81cb.png",
-    "website": "https://peer-freight.com",
+    "website": "https://peerfreight.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/peer",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -353517,7 +353475,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e1683f4d302e40ce6dad6719b268139065b19753.png",
     "website": "https://www.conifer.build",
     "sourceUrl": "https://www.ycombinator.com/companies/conifer",
-    "location": "San Francisco, CA, USA",
+    "location": "Princeton, NJ, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -355427,7 +355385,7 @@
     "id": "yc-biomes",
     "source": "yc",
     "name": "Biomes",
-    "description": "Deploying AI & Monetizing Data",
+    "description": "Autonomous Data Vendor",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94d176145d186c79d54010141c3f4a8935baf276.png",
     "website": "https://biomes.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/biomes",
@@ -362231,7 +362189,7 @@
     "id": "yc-axiomat",
     "source": "yc",
     "name": "Axiomat",
-    "description": "The formal verification layer for enterprise AI",
+    "description": "AI that never hallucinates.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/055d5eb77fe15a90ba20297eccc4c483c285165a.png",
     "website": "https://www.axiomat.com",
     "sourceUrl": "https://www.ycombinator.com/companies/axiomat",
@@ -366411,7 +366369,7 @@
     "id": "yc-opsis",
     "source": "yc",
     "name": "Opsis",
-    "description": "Autocomplete everywhere that knows your work",
+    "description": "Autocomplete. Everything.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/68d1e3671ef21f82881eeb96c48d1c56a455a01c.png",
     "website": "https://opsis.app",
     "sourceUrl": "https://www.ycombinator.com/companies/opsis",
@@ -366722,6 +366680,349 @@
     "firstSeen": "2026-12-03",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-homebase",
+    "source": "yc",
+    "name": "Homebase",
+    "description": "Personalized rent-to-own real estate financing using technology in SEA",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/40f593ffbf87115d864ecfbdee92baad6860322a.png",
+    "website": "http://www.gethomebase.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/homebase",
+    "location": "Singapore, Singapore; Ho Chi Minh City, Vietnam",
+    "region": "Singapore",
+    "subregion": "",
+    "tags": [
+      "Real Estate and Construction",
+      "Housing and Real Estate",
+      "Fintech",
+      "Proptech"
+    ],
+    "year": 2021,
+    "program": "YC Winter 2021",
+    "programSlugs": [
+      "yc-winter-2021"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 20,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Princep Pte Ltd."
+    ],
+    "founders": [
+      {
+        "name": "Jun Yuan Tan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jy-tan/",
+        "bio": "JY is the Co-founder and CEO of Homebase. Before this, he was CEO & Co-founder of Reprice Technologies, a VC-backed software company, and Atlantis Lab, a VC-backed blockchain development & advisory firm. JY studied computer science at University of Pennsylvania, business at University of Manchester and has completed all 3 levels of CFA.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15a3f092a25d2da10328c8ae964062aa6830cdb.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "Singapore",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
+  },
+  {
+    "id": "yc-reworkd",
+    "source": "yc",
+    "name": "Reworkd",
+    "description": "The simplest way to extract web data at scale",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
+    "website": "https://reworkd.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Generative AI",
+      "Open Source",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Reworkd AI"
+    ],
+    "founders": [
+      {
+        "name": "Srijan Subedi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/srijansubedi",
+        "twitter": "https://twitter.com/SrijanSubedii",
+        "bio": "Co-founder at Reworkd AI. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
+  },
+  {
+    "id": "yc-whip",
+    "source": "yc",
+    "name": "Whip",
+    "description": "A social feed for interactive AI Creations",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/67c055fb6b37674bee00462ed6a2c2e6292f35b1.png",
+    "website": "https://whip.run/",
+    "sourceUrl": "https://www.ycombinator.com/companies/whip",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Social",
+      "Social Network",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Winter 2024",
+    "programSlugs": [
+      "yc-winter-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 6,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "10K",
+      "TensorFuse",
+      "Tensorfuse"
+    ],
+    "founders": [
+      {
+        "name": "Samagra Sharma",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/samagra-sharma-4476bb135",
+        "twitter": "https://twitter.com/samagra_sharma",
+        "bio": "Samagra is the Co-Founder and CEO of Tensorfuse. Samagra has deep expertise in deploying production Machine Learning systems owing to his work on Multimodal Content Generation at Adobe Research and ML systems for network telemetry at UCSB. Samagra is a published AI researcher and holds a patent on Multimodal Content Generation. Additionally, Samagra authored the Java implementation of \"AI: A Modern Approach,\" a widely used AI textbook in over 1,500 universities around the globe.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b226f7221bc738b972c9b764fbb77d4b19c4e00c.jpg"
+      },
+      {
+        "name": "Agam Jain",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/agam-jn",
+        "twitter": "https://twitter.com/agam_jn",
+        "bio": "Agam is co-founder and CPO at Whip, a social platform for AI mini-apps. He also built Tensorfuse, a serverless GPU platform on customers' own AWS used by 70+ companies. Before becoming a founder, as a Systems Engineer at Qualcomm, he filed a USPTO patent on an image upscaler that improved display quality by 30% and is being used in millions of phones powered by qualcomm snapdragon chips. He also co-authored IEEE and Elsevier papers on nanowire FET modeling from research at IIT Bombay",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7541673210889241fb3e5f078a4a07a5f223d3fd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
+  },
+  {
+    "id": "yc-opslane",
+    "source": "yc",
+    "name": "Opslane",
+    "description": "AI Code Review tool that runs your app",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
+    "website": "https://opslane.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/opslane",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Infrastructure",
+      "Developer Tools",
+      "Open Source",
+      "Enterprise",
+      "DevOps",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "TBD",
+      "Octopipe"
+    ],
+    "founders": [
+      {
+        "name": "Abhishek Ray",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/abhishek-ray-29210145",
+        "twitter": "https://twitter.com/abhishekray07",
+        "bio": "Co-founder @ Opslane. Abhishek was an early engineer at Robinhood and Quora. He was at Robinhood for 5 years where he helped scale infrastructure from ~1M to 20M+ customers. He saw firsthand how challenging incident response can be when critical information is spread across 6 different observability tools.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/93e52b105731f064e9682974b7c5ad2b3332f869.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
+  },
+  {
+    "id": "yc-eden-edenhq-com",
+    "source": "yc",
+    "name": "Eden",
+    "description": "AI deployment for regulated industries",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png",
+    "website": "https://www.edenhq.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/edenhq",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Enterprise",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "YC Summer 2025",
+    "programSlugs": [
+      "yc-summer-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Quotain"
+    ],
+    "founders": [
+      {
+        "name": "Alexander Talamonti",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexander-talamonti/",
+        "twitter": "https://x.com/AlexTalamonti",
+        "bio": "Co-founder & CEO of Quotain",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/968119083ca0060c9e14535e3d8b4e46c4a5a1ee.jpg"
+      },
+      {
+        "name": "Jason He",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jasonjche/",
+        "twitter": "https://x.com/jasonjche",
+        "bio": "Co-Founder of Quotain",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5f0b492b3125d1038aa9cd8df15ad200559f2f2f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-13",
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
+  },
+  {
+    "id": "yc-standard-gaussian",
+    "source": "yc",
+    "name": "Standard Gaussian",
+    "description": "World models for finance",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9778771a5d790c8f95eaa5d5c9133478794b49da.png",
+    "website": "http://standardgaussian.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/standard-gaussian",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "YC Spring 2026",
+    "programSlugs": [
+      "yc-spring-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Andustry"
+    ],
+    "founders": [
+      {
+        "name": "Het Dave",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/hetdave",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8a8b1d05d3d5d0d9f52e4509c33739a9c558da1c.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
   },
   {
     "id": "yc-quotain",

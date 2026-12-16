@@ -1020,7 +1020,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 10,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Wisdom",
@@ -2492,7 +2492,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 16,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "genei",
@@ -5812,19 +5812,19 @@
     "id": "yc-cosine",
     "source": "yc",
     "name": "Cosine",
-    "description": "Fully Agentic SWE",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
+    "description": "Sovereign AI models and agents for regulated industries",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6c9b95b543b97267492096cd80d7e86a7c524d05.png",
     "website": "http://www.cosine.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/cosine",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Developer Tools",
       "Generative AI",
       "Machine Learning",
-      "NLP",
-      "AI"
+      "AI",
+      "Developer Tools",
+      "NLP"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -5836,8 +5836,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 12,
-    "isHiring": true,
+    "teamSize": 35,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Buildt"
@@ -7744,58 +7744,6 @@
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-reworkd",
-    "source": "yc",
-    "name": "Reworkd",
-    "description": "The simplest way to extract web data at scale",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
-    "website": "https://reworkd.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Generative AI",
-      "Open Source",
-      "AI"
-    ],
-    "year": 2023,
-    "program": "YC Summer 2023",
-    "programSlugs": [
-      "yc-summer-2023"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 1,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Reworkd AI"
-    ],
-    "founders": [
-      {
-        "name": "Srijan Subedi",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/srijansubedi",
-        "twitter": "https://twitter.com/SrijanSubedii",
-        "bio": "Co-founder at Reworkd AI. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
     "alsoIn": []
   },
   {
@@ -12366,9 +12314,9 @@
     "id": "yc-issen",
     "source": "yc",
     "name": "ISSEN",
-    "description": "AI realtime voice companion for language learning",
+    "description": "AI voice tutor for speaking practice in 50+ languages",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7cd641f60601d1542af5d677938a1afb3b727537.png",
-    "website": "https://issen.com",
+    "website": "https://www.issen.com",
     "sourceUrl": "https://www.ycombinator.com/companies/issen",
     "location": "New York City, NY, USA",
     "region": "United States of America",
@@ -12389,7 +12337,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 1,
+    "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -15697,5 +15645,59 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-reworkd",
+    "source": "yc",
+    "name": "Reworkd",
+    "description": "The simplest way to extract web data at scale",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
+    "website": "https://reworkd.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/reworkd",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Generative AI",
+      "Open Source",
+      "AI"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Reworkd AI"
+    ],
+    "founders": [
+      {
+        "name": "Srijan Subedi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/srijansubedi",
+        "twitter": "https://twitter.com/SrijanSubedii",
+        "bio": "Co-founder at Reworkd AI. Combined major in Science at UBC. Previously worked at STEMCELL Technologies and Heart Lung Innovation as a Clinical Researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6d05d7ab7f00e36bfc1345ced4b47de0c1d85e5.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-16"
   }
 ]

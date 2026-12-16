@@ -1,29 +1,29 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-15._
+_Auto-generated from the dataset on 2026-12-16._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,375** |
-| 🦄 Unicorns ($1B+) | **122** |
-| 💰 Exits | **2946** |
+| Total companies | **23,383** |
+| 🦄 Unicorns ($1B+) | **123** |
+| 💰 Exits | **2947** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,090** |
+| 👤 Founder profiles | **22,103** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,449 |
+| yc | 6,454 |
 | plugandplay | 5,668 |
 | techstars | 5,206 |
 | 500 | 2,244 |
-| antler | 1,116 |
+| antler | 1,118 |
 | sosv | 792 |
 | ef | 546 |
 | alchemist | 515 |
-| speedrun | 322 |
+| speedrun | 323 |
 | itucekirdek | 229 |
 | sparklabs | 187 |
 | founderinstitute | 101 |
@@ -55,29 +55,29 @@ _Auto-generated from the dataset on 2026-12-15._
 2018  ██████████████░░░░░░░░░░░░░░ 959
 2019  █████████████████░░░░░░░░░░░ 1149
 2020  ██████████████████░░░░░░░░░░ 1219
-2021  ███████████████████████░░░░░ 1521
+2021  ███████████████████████░░░░░ 1522
 2022  ██████████████████████████░░ 1696
-2023  ███████████████████████████░ 1788
-2024  ████████████████████████████ 1855
-2025  ██████████████████████░░░░░░ 1427
+2023  ███████████████████████████░ 1789
+2024  ████████████████████████████ 1857
+2025  ██████████████████████░░░░░░ 1429
 2026  ███████████████████░░░░░░░░░ 1256
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 32
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12204
+1. **United States** — 12210
 2. **Japan** — 2851
 3. **United Kingdom** — 1236
 4. **Canada** — 826
 5. **India** — 521
-6. **Singapore** — 483
+6. **Singapore** — 484
 7. **Germany** — 390
 8. **France** — 370
 9. **South Korea** — 364
 10. **Turkey** — 271
 11. **Israel** — 247
-12. **Australia** — 238
+12. **Australia** — 237
 13. **Mexico** — 225
 14. **United Arab Emirates** — 171
 15. **Netherlands** — 134
@@ -102,15 +102,15 @@ _Auto-generated from the dataset on 2026-12-15._
 ## Top programs
 1. **Plug and Play** — 5668
 2. **500 Global** — 1403
-3. **Antler** — 1116
+3. **Antler** — 1118
 4. **Entrepreneur First** — 546
 5. **YC Winter 2022** — 400
 6. **YC Summer 2021** — 390
-7. **YC Winter 2021** — 336
+7. **YC Winter 2021** — 337
 8. **Techstars New York City Accelerator** — 279
 9. **YC Winter 2023** — 274
-10. **YC Summer 2024** — 250
-11. **YC Winter 2024** — 249
+10. **YC Summer 2024** — 251
+11. **YC Winter 2024** — 250
 12. **YC Fall 2026** — 243
 13. **Techstars Boston Accelerator** — 239
 14. **YC Summer 2022** — 235
@@ -118,15 +118,15 @@ _Auto-generated from the dataset on 2026-12-15._
 
 ## Top industries
 1. **Fintech** — 2967
-2. **AI** — 1977
-3. **SaaS** — 1765
-4. **Artificial intelligence and machine learning** — 1681
+2. **AI** — 1984
+3. **SaaS** — 1766
+4. **Artificial intelligence and machine learning** — 1682
 5. **Mobile** — 1164
 6. **Consumer** — 1135
 7. **Healthcare** — 1022
-8. **Infrastructure** — 780
-9. **Developer Tools** — 759
-10. **Industrials** — 718
+8. **Infrastructure** — 783
+9. **Developer Tools** — 760
+10. **Industrials** — 719
 11. **Health & Longevity** — 660
 12. **Engineering, Product and Design** — 639
 13. **Insurtech** — 557
@@ -134,13 +134,13 @@ _Auto-generated from the dataset on 2026-12-15._
 15. **Health** — 537
 16. **Healthtech** — 486
 17. **Deeptech** — 482
-18. **Energy** — 473
+18. **Energy** — 474
 19. **E-commerce** — 472
 20. **Brand & Retail** — 439
 
 ## By region
-1. **Americas** — 5693
-2. **United States of America** — 4817
+1. **Americas** — 5694
+2. **United States of America** — 4821
 3. **Asia** — 3113
 4. **Europe** — 1027
 5. **North America** — 902
@@ -158,11 +158,11 @@ _Auto-generated from the dataset on 2026-12-15._
 17. **Southeast Asia** — 93
 18. **France** — 82
 19. **Mexico** — 77
-20. **Oceania** — 75
+20. **Oceania** — 74
 21. **Germany** — 74
 22. **Remote** — 73
 23. **Brazil** — 69
-24. **Singapore** — 52
+24. **Singapore** — 53
 25. **Nigeria** — 44
 26. **Israel** — 35
 27. **Indonesia** — 30
