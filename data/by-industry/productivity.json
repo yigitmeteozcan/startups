@@ -7262,9 +7262,9 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 200,
+    "teamSize": 250,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "founders": [
       {
         "name": "Jin Chang",
@@ -10684,8 +10684,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 12,
-    "isHiring": false,
+    "teamSize": 20,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -11809,13 +11809,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-overlord",
+    "id": "yc-forfeit",
     "source": "yc",
-    "name": "Overlord",
-    "description": "AI Accountability Partner",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6794908867671327914d0ac60da63f7da4549e15.png",
-    "website": "https://www.overlord.app/",
-    "sourceUrl": "https://www.ycombinator.com/companies/overlord",
+    "name": "Forfeit",
+    "description": "App that takes your money if you don't complete your habits",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/049beea0492bf4c74484095f7567de3f0b53d3cf.png",
+    "website": "https://www.forfeit.app/",
+    "sourceUrl": "https://www.ycombinator.com/companies/forfeit",
     "location": "New York City, NY, USA; Remote",
     "region": "United States of America",
     "subregion": "",
@@ -11841,12 +11841,12 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Forfeit"
+      "Overlord"
     ],
     "founders": [
       {
         "name": "Josh Mitchell",
-        "role": "Founder",
+        "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/josh-mitchell-252b2a182/",
         "bio": "Grew up in a village near Manchester, England. Was really into building 3D printers/CNC machines as a kid, went to Stanford for 2 years, and dropped out to do YC.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/16c6dc917072fe61e3dc4038a3e1b4c0da3e14c3.jpg"
@@ -11866,6 +11866,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-17",
     "country": "United States",
     "alsoIn": []
   },
@@ -17308,7 +17309,7 @@
     "id": "yc-sila",
     "source": "yc",
     "name": "Sila",
-    "description": "Sila is the AI deployment company that puts agents to work across your entire business. With Soah, your teams and agents work side by side in one shared workspace, building intelligence that grows with your people to achieve your most ambitious goals, together.\r\n\r\nWe handle every update as the frontier of AI advances, so your company never has to worry about keeping up. Our mission is to bring superintelligence to every company that grows alongside your people and mission.",
+    "description": "Sila is the AI deployment company that puts agents to work across your entire business with Soah, a shared company workspace where your teams and agents work side by side to reach your most ambitious goals.\r\n\r\nWe become your long-term AI partner as the frontier advances, so your business accelerates with it. Our mission: bring superintelligence to every company that grows alongside your people and mission.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png",
     "website": "https://silahq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sila",
@@ -17692,7 +17693,7 @@
     "status": "active",
     "teamSize": 14,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Andrew Lee",
@@ -18846,6 +18847,69 @@
     "alsoIn": []
   },
   {
+    "id": "yc-overlord",
+    "source": "yc",
+    "name": "Overlord",
+    "description": "AI Accountability Partner",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6794908867671327914d0ac60da63f7da4549e15.png",
+    "website": "https://www.overlord.app/",
+    "sourceUrl": "https://www.ycombinator.com/companies/overlord",
+    "location": "New York City, NY, USA; Remote",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Home and Personal",
+      "Mental Health Tech",
+      "Fitness",
+      "Productivity",
+      "Digital health"
+    ],
+    "year": 2023,
+    "program": "YC Winter 2023",
+    "programSlugs": [
+      "yc-winter-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Forfeit"
+    ],
+    "founders": [
+      {
+        "name": "Josh Mitchell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/josh-mitchell-252b2a182/",
+        "bio": "Grew up in a village near Manchester, England. Was really into building 3D printers/CNC machines as a kid, went to Stanford for 2 years, and dropped out to do YC.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/16c6dc917072fe61e3dc4038a3e1b4c0da3e14c3.jpg"
+      },
+      {
+        "name": "Eddie Raven",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eddie-raven-1a7b6a24b/",
+        "bio": "Went straight into industry as a software engineer after graduating high school. Now working on Forfeit.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8fbad398cc7019459fc6ee915ab93b74abb4a88.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
+  },
+  {
     "id": "yc-folsom-ai",
     "source": "yc",
     "name": "Folsom AI",
@@ -19619,54 +19683,6 @@
       "country": "Saudi Arabia"
     },
     "country": "Saudi Arabia",
-    "alsoIn": []
-  },
-  {
-    "id": "500-geckoboard",
-    "source": "500",
-    "name": "Geckoboard",
-    "description": "Developer of a live television dashboard designed to assist everyone in a team in focusing on metrics that matter to a business. The company's dashboard platform is used to collect business information from many online services, and summarize it to distill the key messages and displays on the screen, enabling businesses to be honest and effective by using data to set clear goals.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/6951b165-4fab-4574-9d84-28867007f931.png",
-    "website": "https://www.geckoboard.com",
-    "location": "United Kingdom",
-    "region": "Europe",
-    "subregion": "",
-    "tags": [
-      "Data & Analytics",
-      "Productivity"
-    ],
-    "year": 2011,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Paul Joyce",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Rob Hudson",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United Kingdom"
-    },
-    "country": "United Kingdom",
     "alsoIn": []
   },
   {
@@ -20946,48 +20962,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-timeblocks",
-    "source": "500",
-    "name": "TimeBlocks",
-    "description": "Developer of a time management platform intended to manage daily and long-term plans. The company's platform offers a calendar library utilizing a structure-based drag-and-drop technology that eliminates the need for multiple page transitions to sync the current schedule and planned events in one place, enabling users to manage their schedules quicker than conventional calendar applications.",
-    "logo": "https://founder-hub-public.s3.amazonaws.com/b43d0a1d-a76d-42ea-8144-e2f6b5108949.png",
-    "website": "https://day2life.com",
-    "location": "South Korea",
-    "region": "Southeast Asia",
-    "subregion": "",
-    "tags": [
-      "Productivity"
-    ],
-    "year": 2015,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Wonil Park",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "South Korea"
-    },
-    "country": "South Korea",
-    "alsoIn": []
-  },
-  {
     "id": "500-memory",
     "source": "500",
     "name": "Memory",
@@ -21362,6 +21336,195 @@
     "alsoIn": []
   },
   {
+    "id": "500-don-na",
+    "source": "500",
+    "name": "Don.na",
+    "description": "Developer of an artificial intelligence software. The company is the creator of Donna, a mobile personal assistant that anticipates individual needs.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/9f1a3ec7-bb48-4345-8105-1516e64269d4.png",
+    "website": "https://incredible.io",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Productivity"
+    ],
+    "year": 2011,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Arshad Tayyeb",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Scott San Filippo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Spence Murray",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kevin Cheng",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-sunrise-atelier",
+    "source": "500",
+    "name": "Sunrise Atelier",
+    "description": "Provider of a free calender application for mobile devices. The company has developed a mobile application that is made for Google Calendar users, providing real-time synchronization, quick-add event tools, time-zone support and Facebook events and birthdays.",
+    "logo": "",
+    "website": "https://sunrise.am",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Productivity"
+    ],
+    "year": 2013,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jeremy Le Van",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pierre Valade",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-regulus",
+    "source": "500",
+    "name": "Regulus",
+    "description": "Recruiting automation",
+    "logo": "",
+    "website": "https://regulus-technologies.co.jp",
+    "location": "Japan",
+    "region": "North Asia",
+    "subregion": "",
+    "tags": [
+      "Productivity",
+      "HR Tech"
+    ],
+    "year": 2017,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Max Koenig",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Japan"
+    },
+    "country": "Japan",
+    "alsoIn": []
+  },
+  {
+    "id": "500-taskdock",
+    "source": "500",
+    "name": "TaskDock",
+    "description": "Developer of a solution that helps integrate applications such as Word, Excel, PowerPoint, and the web with mobile devices.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/cdc7d061-d66c-4970-9259-01e7aadad4c2.png",
+    "website": "https://versly.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Productivity"
+    ],
+    "year": 2010,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Erik Eccles",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "500-ce-140",
     "source": "500",
     "name": "CE 140",
@@ -21409,21 +21572,20 @@
     "alsoIn": []
   },
   {
-    "id": "500-atexto",
+    "id": "500-worklife",
     "source": "500",
-    "name": "Atexto",
-    "description": "Provider of transcription services intended to offer speech-to-text transcriptions. The company's platform offers audio transcription service to train, test and tune voice machines, creating folders for each file or project and accessing live visibility about transcript progression and downloading them when they are ready, enabling companies to access their platform to load recording files to transcribe at any time and at a low cost.",
+    "name": "WorkLife",
+    "description": "Provider of a Web application to conduct meetings. The company provides a virtual meeting platform that lets co-workers collaborate in real time on things like documents, notes, agendas, and tasks.",
     "logo": "",
-    "website": "https://ww.atexto.com",
+    "website": "https://worklife.com",
     "location": "United States",
     "region": "North America",
     "subregion": "",
     "tags": [
-      "Developer Tools",
       "Productivity"
     ],
-    "year": 2017,
-    "program": "Lucha 8",
+    "year": 2015,
+    "program": "500 Global",
     "programSlugs": [
       "500"
     ],
@@ -21434,7 +21596,17 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Esteban Gorupicz",
+        "name": "Dave Bryand",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dave Kashen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Val Agostino",
         "role": "",
         "linkedin": ""
       }
@@ -21449,7 +21621,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "yc"
+    ]
   },
   {
     "id": "500-prodsmart",
@@ -21540,6 +21714,64 @@
       "country": "United States"
     },
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-peoplise",
+    "source": "500",
+    "name": "Peoplise",
+    "description": "Provider of a cloud-based recruitment platform designed to help HR practitioners to utilize digital and analytical technologies. The company's platform to help in talent acquisition process and create the better teams for business with lower turn-over, higher performance, enabling users to target the candidates via employer-branded advertisements and video-enabled digital screening.",
+    "logo": "https://founder-hub-public.s3.amazonaws.com/54d61cd1-3439-4113-a7fd-c7ab41db5f89.png",
+    "website": "https://www.peoplise.com",
+    "location": "Turkey",
+    "region": "Middle East & Africa",
+    "subregion": "",
+    "tags": [
+      "Data & Analytics",
+      "Productivity"
+    ],
+    "year": 2017,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Cagatay Guney",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Guclu Ozenci",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Ali Ozenci",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alexandra Bilici",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "country": "Turkey",
     "alsoIn": []
   },
   {
@@ -21689,64 +21921,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-peoplise",
-    "source": "500",
-    "name": "Peoplise",
-    "description": "Provider of a cloud-based recruitment platform designed to help HR practitioners to utilize digital and analytical technologies. The company's platform to help in talent acquisition process and create the better teams for business with lower turn-over, higher performance, enabling users to target the candidates via employer-branded advertisements and video-enabled digital screening.",
-    "logo": "https://founder-hub-public.s3.amazonaws.com/54d61cd1-3439-4113-a7fd-c7ab41db5f89.png",
-    "website": "https://www.peoplise.com",
-    "location": "Turkey",
-    "region": "Middle East & Africa",
-    "subregion": "",
-    "tags": [
-      "Data & Analytics",
-      "Productivity"
-    ],
-    "year": 2017,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Cagatay Guney",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Guclu Ozenci",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Mehmet Ali Ozenci",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Alexandra Bilici",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Turkey"
-    },
-    "country": "Turkey",
-    "alsoIn": []
-  },
-  {
     "id": "500-avocode",
     "source": "500",
     "name": "Avocode",
@@ -21806,16 +21980,17 @@
     "alsoIn": []
   },
   {
-    "id": "500-don-na",
+    "id": "500-geckoboard",
     "source": "500",
-    "name": "Don.na",
-    "description": "Developer of an artificial intelligence software. The company is the creator of Donna, a mobile personal assistant that anticipates individual needs.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/9f1a3ec7-bb48-4345-8105-1516e64269d4.png",
-    "website": "https://incredible.io",
-    "location": "United States",
-    "region": "North America",
+    "name": "Geckoboard",
+    "description": "Developer of a live television dashboard designed to assist everyone in a team in focusing on metrics that matter to a business. The company's dashboard platform is used to collect business information from many online services, and summarize it to distill the key messages and displays on the screen, enabling businesses to be honest and effective by using data to set clear goals.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/6951b165-4fab-4574-9d84-28867007f931.png",
+    "website": "https://www.geckoboard.com",
+    "location": "United Kingdom",
+    "region": "Europe",
     "subregion": "",
     "tags": [
+      "Data & Analytics",
       "Productivity"
     ],
     "year": 2011,
@@ -21830,22 +22005,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Arshad Tayyeb",
+        "name": "Paul Joyce",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Scott San Filippo",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Spence Murray",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Kevin Cheng",
+        "name": "Rob Hudson",
         "role": "",
         "linkedin": ""
       }
@@ -21857,152 +22022,22 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "United States"
+      "country": "United Kingdom"
     },
-    "country": "United States",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   },
   {
-    "id": "500-sunrise-atelier",
+    "id": "500-timeblocks",
     "source": "500",
-    "name": "Sunrise Atelier",
-    "description": "Provider of a free calender application for mobile devices. The company has developed a mobile application that is made for Google Calendar users, providing real-time synchronization, quick-add event tools, time-zone support and Facebook events and birthdays.",
-    "logo": "",
-    "website": "https://sunrise.am",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Productivity"
-    ],
-    "year": 2013,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Jeremy Le Van",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Pierre Valade",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-taskdock",
-    "source": "500",
-    "name": "TaskDock",
-    "description": "Developer of a solution that helps integrate applications such as Word, Excel, PowerPoint, and the web with mobile devices.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/cdc7d061-d66c-4970-9259-01e7aadad4c2.png",
-    "website": "https://versly.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Productivity"
-    ],
-    "year": 2010,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Erik Eccles",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-regulus",
-    "source": "500",
-    "name": "Regulus",
-    "description": "Recruiting automation",
-    "logo": "",
-    "website": "https://regulus-technologies.co.jp",
-    "location": "Japan",
-    "region": "North Asia",
-    "subregion": "",
-    "tags": [
-      "Productivity",
-      "HR Tech"
-    ],
-    "year": 2017,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Max Koenig",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Japan"
-    },
-    "country": "Japan",
-    "alsoIn": []
-  },
-  {
-    "id": "500-worklife",
-    "source": "500",
-    "name": "WorkLife",
-    "description": "Provider of a Web application to conduct meetings. The company provides a virtual meeting platform that lets co-workers collaborate in real time on things like documents, notes, agendas, and tasks.",
-    "logo": "",
-    "website": "https://worklife.com",
-    "location": "United States",
-    "region": "North America",
+    "name": "TimeBlocks",
+    "description": "Developer of a time management platform intended to manage daily and long-term plans. The company's platform offers a calendar library utilizing a structure-based drag-and-drop technology that eliminates the need for multiple page transitions to sync the current schedule and planned events in one place, enabling users to manage their schedules quicker than conventional calendar applications.",
+    "logo": "https://founder-hub-public.s3.amazonaws.com/b43d0a1d-a76d-42ea-8144-e2f6b5108949.png",
+    "website": "https://day2life.com",
+    "location": "South Korea",
+    "region": "Southeast Asia",
     "subregion": "",
     "tags": [
       "Productivity"
@@ -22019,17 +22054,52 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Dave Bryand",
+        "name": "Wonil Park",
         "role": "",
         "linkedin": ""
-      },
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "South Korea"
+    },
+    "country": "South Korea",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
+  },
+  {
+    "id": "500-atexto",
+    "source": "500",
+    "name": "Atexto",
+    "description": "Provider of transcription services intended to offer speech-to-text transcriptions. The company's platform offers audio transcription service to train, test and tune voice machines, creating folders for each file or project and accessing live visibility about transcript progression and downloading them when they are ready, enabling companies to access their platform to load recording files to transcribe at any time and at a low cost.",
+    "logo": "",
+    "website": "https://ww.atexto.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools",
+      "Productivity"
+    ],
+    "year": 2017,
+    "program": "Lucha 8",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
       {
-        "name": "Dave Kashen",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Val Agostino",
+        "name": "Esteban Gorupicz",
         "role": "",
         "linkedin": ""
       }
@@ -22044,9 +22114,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [
-      "yc"
-    ]
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   },
   {
     "id": "500-deal-connect",
@@ -22089,6 +22159,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   }
 ]

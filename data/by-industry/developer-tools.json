@@ -4146,7 +4146,7 @@
     "status": "acquired",
     "teamSize": 25,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Doppler Technologies",
       "Inc."
@@ -35024,8 +35024,8 @@
     "programSlugs": [
       "500"
     ],
-    "isExit": false,
-    "stage": "Series B",
+    "isExit": true,
+    "stage": "Exited",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -36079,53 +36079,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-cesanta",
-    "source": "500",
-    "name": "Cesanta",
-    "description": "Developer of an embeddable communication technology intended to connect clients' products online. The company offers software libraries and embedded tools that enable applications, devices, and machines to connect and communicate in a reliable, secure, and scalable way, helping clients integrate thousands of commercial products into their IoT devices.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/f6cee392-96ed-4e3d-b041-7605ef80d1ae.png",
-    "website": "https://cesanta.com",
-    "location": "Ireland",
-    "region": "Europe",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2016,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Anatoly (Toly) Lebedev",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Sergey Lyubka",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Ireland"
-    },
-    "country": "Ireland",
-    "alsoIn": []
-  },
-  {
     "id": "500-circleci",
     "source": "500",
     "name": "CircleCI",
@@ -36950,49 +36903,6 @@
       "country": "Thailand"
     },
     "country": "Thailand",
-    "alsoIn": []
-  },
-  {
-    "id": "500-incognito-technologies",
-    "source": "500",
-    "name": "Incognito Technologies",
-    "description": "Provider of information technology services intended for effective quality assurance in the field of system solutions. The company manages the information technology infrastructure from concept to completion and develops industry-specific enterprise resource planning, enabling clients to access information technology products and services that comply with the latest trends in the market.",
-    "logo": "",
-    "website": "https://inctech.in",
-    "location": "India",
-    "region": "Southeast Asia",
-    "subregion": "",
-    "tags": [
-      "Cybersecurity",
-      "Developer Tools"
-    ],
-    "year": 2020,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Robin Zhong",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "India"
-    },
-    "country": "India",
     "alsoIn": []
   },
   {
@@ -39489,6 +39399,711 @@
     "alsoIn": []
   },
   {
+    "id": "500-cloudpipes",
+    "source": "500",
+    "name": "Cloudpipes",
+    "description": "Developer of a workflow automation service platform designed to connect various cloud applications. The company's platform bridges the integration challenges between custom or package applications deployed within a customer data center and new SaaS applications deployed in the cloud that applies integration between cloud services without coding, enabling users to integrate all the data from cloud application to one.",
+    "logo": "",
+    "website": "https://www.cloudpipes.com",
+    "location": "United Kingdom",
+    "region": "Europe",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2018,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Boris Raicheff",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "500-sqoot",
+    "source": "500",
+    "name": "Sqoot",
+    "description": "Provider of an online source for daily deals. The company's product enables websites and applications to build with deals.",
+    "logo": "",
+    "website": "https://sqoot.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Content",
+      "Developer Tools"
+    ],
+    "year": 2012,
+    "program": "GA 4",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Avand Amiri",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mo Yehia",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-little-eye",
+    "source": "500",
+    "name": "Little Eye",
+    "description": "Developer of analysis software for developers and testers of Android applications. The company provides a performance-analysis platform enabling developers to measure, analyze and optimize Android apps. The platform generates performance reports and does not require setup or coding - users plug their device in and begin profiling.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/b366530e-7ec6-44e4-948a-62c9e8d15eb8.png",
+    "website": "https://littleeye.co",
+    "location": "India",
+    "region": "Southeast Asia",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2013,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Aditya Kulkarni",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Giridhar Murthy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lakshman Kakkirala",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "India"
+    },
+    "country": "India",
+    "alsoIn": []
+  },
+  {
+    "id": "500-edools",
+    "source": "500",
+    "name": "Edools",
+    "description": "Operator of an online learning platform. The company delivers an online platform that takes care of management videos and documents, students management, e-commerce integration, scalability, customization of appearance and provides an API for integration with third party services.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/5b096d34-d7fd-4f88-94a2-74cb4206977d.png",
+    "website": "https://edools.com",
+    "location": "Brazil",
+    "region": "Brazil",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2015,
+    "program": "GA 13",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Bernardo Kircove",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Maurilio Alberone",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rafael Carvalho",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Brazil"
+    },
+    "country": "Brazil",
+    "alsoIn": []
+  },
+  {
+    "id": "500-japan",
+    "source": "500",
+    "name": "Japan",
+    "description": "Provider of cloud telephony tools. The company offers cloud telephony and SMS API tools used to connect calls and messages through the cloud.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/1bcfed8c-4a6a-44b0-9ba6-97ecedc822f7.png",
+    "website": "https://fullcourt.co",
+    "location": "Singapore",
+    "region": "South Asia",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2012,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Takashi Kosumi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Singapore"
+    },
+    "country": "Singapore",
+    "alsoIn": []
+  },
+  {
+    "id": "500-chalkable",
+    "source": "500",
+    "name": "Chalkable",
+    "description": "Developer of administration software. The company is engaged in the development of automated means of accountability to integrate the curriculum and mission standards of private schools and non-profit organizations.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/d23f6fdc-a9fa-4f97-bf4b-7ba5f922b30d.png",
+    "website": "https://www.huntersystems.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools",
+      "Education"
+    ],
+    "year": 2012,
+    "program": "GA 4",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Michael Levy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Zoli Honig",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-iconfinder",
+    "source": "500",
+    "name": "Iconfinder",
+    "description": "Provider of an icon search engine designed to offer customized icon design. The company's icon search engine gives access to a library of icons through subscription, enabling web designers and developers to use graphical computer icons.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/7360c3fe-241d-4741-b0ca-76ec08695018.png",
+    "website": "https://iconfinder.com",
+    "location": "Denmark",
+    "region": "Europe",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2013,
+    "program": "GA 5",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Martin LeBlanc",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Steffen Thilsted",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
+    "alsoIn": []
+  },
+  {
+    "id": "500-unbounce",
+    "source": "500",
+    "name": "Unbounce",
+    "description": "Provider of an online platform designed to increase website and campaign conversions. The company's platform provides tools to build custom landing pages, which increase website and campaign conversions and helps marketers to quickly create, launch and test high-converting landing pages, popups, and sticky bars without developers, enabling them to create better marketing experiences.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/ee27fbe6-3800-4fb3-8d90-fb388160f63e.png",
+    "website": "https://unbounce.com",
+    "location": "Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Data & Analytics",
+      "Developer Tools"
+    ],
+    "year": 2011,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Carl Schmidt",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Carter Gilchrist",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jason Murphy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Justin Stacey",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Oli Gardner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rick Perreault",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "500-speek",
+    "source": "500",
+    "name": "Speek",
+    "description": "Provider of an alternative service to conference calls for both web and mobile users. The company provides a conference calling services with a visual interface, which uses a personal and business link instead of a phone number for conference calls.",
+    "logo": "",
+    "website": "https://speek.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2012,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Danny Boice",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John Bracken",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-cloudability",
+    "source": "500",
+    "name": "Cloudability",
+    "description": "Provider of a financial management tool for monitoring and analyzing cloud expenses. The company's platform aggregates expenditures into accessible and comprehensive reports that identify and allocate cloud costs using the most accurate, precise data in real-time thus scale efficiently and confidently with enterprise-scale analysis and machine learning which empower teams to optimize and be agile while staying accountable recommendations via SMS and email.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/f6400742-3c0e-4da5-978f-ec3481ed7379.png",
+    "website": "https://cloudability.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools",
+      "Fintech"
+    ],
+    "year": 2012,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jon Frisby",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mat Ellis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "J.R. Storment",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ]
+  },
+  {
+    "id": "500-snips",
+    "source": "500",
+    "name": "Snips",
+    "description": "Provider of an artificial intelligence based voice platform designed to solve the problem of how humans and machines communicate with each other. The company's platform uses on-device Automated Speech Recognition and offers hotword detection, speech recognition, natural language understanding and dialog management, enabling application developers and businesses to get an understanding of user's context by analyzing their location, calendar, emails, contacts and more.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/b5989f0f-5449-400e-a665-4e7988894305.png",
+    "website": "https://snips.ai",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2015,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mael Primet",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Fester",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rand Hindi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-monkeylearn",
+    "source": "500",
+    "name": "MonkeyLearn",
+    "description": "Developer of a cloud platform for artificial intelligence technologies. The company develops a cloud platform which offers artificial intelligence technologies for developers, startups, small and medium-sized enterprises.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/dc497ae9-2a9c-413e-bff5-9890577f8f2e.png",
+    "website": "https://monkeylearn.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2015,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ernesto Rodriguez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Martín Alcalá Rubí",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Raul Garreta",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-vessel",
+    "source": "500",
+    "name": "Vessel",
+    "description": "Provider of an online real time monitoring tool for applications. The company provides a developer platform that allows developers to beta distribute mobile applications, collect real time crash reports and enable in application desk for their mobile applications.",
+    "logo": "",
+    "website": "https://vessel.io",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Data & Analytics",
+      "Developer Tools"
+    ],
+    "year": 2014,
+    "program": "GA 9",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Devendra Laulkar",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Koustubha Deshpande",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-populr-me",
+    "source": "500",
+    "name": "Populr.me",
+    "description": "Provider of an online publishing platform to create & share single Web pages. The company has developed a visual editor with a drag & drop interface where users can create one-pagers with media such as text, images, video recordings, files, embeddable services with YouTube, JotForm and SlideShare.",
+    "logo": "",
+    "website": "https://populr.me",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2013,
+    "program": "GA 7",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jared Scheel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicholas Holland",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Nelson",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "500-keen-io",
     "source": "500",
     "name": "Keen.io",
@@ -39695,53 +40310,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-hall",
-    "source": "500",
-    "name": "Hall",
-    "description": "Provider of a cross-platform, cross-device messaging service to businesses. The company's platform provides SMS-like messaging services that run across all mobile devices in real-time.",
-    "logo": "",
-    "website": "https://hall.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2012,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Brett Hellman",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Ron Adams",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-chain",
     "source": "500",
     "name": "Chain",
@@ -39772,152 +40340,6 @@
       },
       {
         "name": "Devon Gundry",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-almabase",
-    "source": "500",
-    "name": "Almabase",
-    "description": "Developer of an alumni networking platform. The company's SaaS platform enables colleges, schools and universities to build their own alumni network through an alumni website to build, nurture and strengthen the mutual relationship.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/54aa19ff-1244-4964-b013-4b8a08c6023e.png",
-    "website": "https://almabase.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2016,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Srihari Maneru",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Kalyan Varma",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-import2",
-    "source": "500",
-    "name": "Import2",
-    "description": "Provider of team communication tool. The company's tool brings all business information from various cloud services together in one place for collaboration on your team documents, tasks and contacts.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/bf8f8470-a10d-4a53-8f18-468c524d575b.png",
-    "website": "https://import2.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2011,
-    "program": "GA 3",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Anton Litvinenko",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Mark Kofman",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-thrivecom",
-    "source": "500",
-    "name": "ThriveCom",
-    "description": "Provider of a platform to help application developers to onboard and verify users. The company's platform helps in bringing phone verification to web and mobile applications easily.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/a408b59a-bde3-4cc2-8088-e7ef7266cf11.png",
-    "website": "https://ringcaptcha.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2015,
-    "program": "GA 13",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Nicolás Messina",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Mariano Fernandez",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Martín Cócaro",
         "role": "",
         "linkedin": ""
       }
@@ -40014,49 +40436,6 @@
       },
       {
         "name": "Michael Borohovski",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-atexto",
-    "source": "500",
-    "name": "Atexto",
-    "description": "Provider of transcription services intended to offer speech-to-text transcriptions. The company's platform offers audio transcription service to train, test and tune voice machines, creating folders for each file or project and accessing live visibility about transcript progression and downloading them when they are ready, enabling companies to access their platform to load recording files to transcribe at any time and at a low cost.",
-    "logo": "",
-    "website": "https://ww.atexto.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools",
-      "Productivity"
-    ],
-    "year": 2017,
-    "program": "Lucha 8",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Esteban Gorupicz",
         "role": "",
         "linkedin": ""
       }
@@ -40178,53 +40557,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-torbit",
-    "source": "500",
-    "name": "Torbit",
-    "description": "Provider of a cloud-based website accelerator. The company provides tools to help businesses measure website performance and quantify how speed impacts their revenue.",
-    "logo": "",
-    "website": "https://torbit.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2011,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Jon Fox",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Josh Fraser",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-shopline",
     "source": "500",
     "name": "Shopline",
@@ -40329,6 +40661,61 @@
     "alsoIn": []
   },
   {
+    "id": "500-sendgrid",
+    "source": "500",
+    "name": "SendGrid",
+    "description": "Provider of mobile and cloud-based email service platform designed to deliver customer communication that drives engagement and business growth. The company's email service platform integrates via API, SMTP or builds and sends email campaigns using online email marketing tools, enabling enterprises to increase email deliverability, to access actionable insight and scale itself to meet any volume of email.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/a857ce58-2ca9-49f4-ab2d-4a354d25e9d2.png",
+    "website": "https://sendgrid.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Content",
+      "Developer Tools"
+    ],
+    "year": 2010,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Isaac Saldana",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jose Lopez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim Jenkins",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ]
+  },
+  {
     "id": "500-newoldstamp",
     "source": "500",
     "name": "Newoldstamp",
@@ -40360,6 +40747,351 @@
       },
       {
         "name": "Helga Zabalkanska",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-stamplay",
+    "source": "500",
+    "name": "Stamplay",
+    "description": "Developer of a cloud-based application programming interface platform designed to automate business operation. The company's platform facilitates digitize operation by creating workflows that map to real business processes and eliminate the lag between getting information from one department to the next, enabling developers from different sectors like, consumer support, sales, operation, marketing, human resource and finance to create web applications without writing back-end codes and eliminate manual work.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/9e4ac0b0-a9c7-42a1-84af-01fb041eea07.png",
+    "website": "https://stamplay.com",
+    "location": "United Kingdom",
+    "region": "Europe",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2015,
+    "program": "GA 14",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Giuliano Lacobelli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicola Mattina",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "500-moonfruit",
+    "source": "500",
+    "name": "MoonFruit",
+    "description": "Developer and designer of websites. The company is engaged in the designing, customization, styling and layout of websites that reflects a particular company's brand.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/2c43e0fe-9a5c-4056-af1a-93d8fe1bcc3a.png",
+    "website": "https://moonfruit.com",
+    "location": "United Kingdom",
+    "region": "Europe",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2010,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Eirik Pettersen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Wendy Tan White",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joe White",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "500-hall",
+    "source": "500",
+    "name": "Hall",
+    "description": "Provider of a cross-platform, cross-device messaging service to businesses. The company's platform provides SMS-like messaging services that run across all mobile devices in real-time.",
+    "logo": "",
+    "website": "https://hall.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2012,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Brett Hellman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ron Adams",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-thrivecom",
+    "source": "500",
+    "name": "ThriveCom",
+    "description": "Provider of a platform to help application developers to onboard and verify users. The company's platform helps in bringing phone verification to web and mobile applications easily.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/a408b59a-bde3-4cc2-8088-e7ef7266cf11.png",
+    "website": "https://ringcaptcha.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2015,
+    "program": "GA 13",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Nicolás Messina",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mariano Fernandez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Martín Cócaro",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-rakam",
+    "source": "500",
+    "name": "rakam",
+    "description": "Provider of a Saas-based full-stack analytics platform designed to extract, aggregate and analyze custom datasets. The company's analytics platform builds custom reports and custom dashboards as per individual needs, enabling businesses to map, organize and monitor customer data and improve sales and profitability.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/fc7e933c-223b-4904-8ad3-9a5a2eb241e9.png",
+    "website": "https://rakam.io",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Data & Analytics",
+      "Developer Tools"
+    ],
+    "year": 2017,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Nurkan Kirkan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Burak Emre Kabakçi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-torbit",
+    "source": "500",
+    "name": "Torbit",
+    "description": "Provider of a cloud-based website accelerator. The company provides tools to help businesses measure website performance and quantify how speed impacts their revenue.",
+    "logo": "",
+    "website": "https://torbit.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2011,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jon Fox",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Josh Fraser",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-voxeet",
+    "source": "500",
+    "name": "Voxeet",
+    "description": "Developer of real-time collaboration platform (cPaaS) designed to help businesses build better voice communication applications. The company's proprietary platform offers highly secure, crystal clear 3D surround-sound, audio, video experience, screen sharing, presentation mode, broadcasting, call recording, translation, messaging, scheduling and more, providing businesses with the building blocks to build great user experiences with clear audio.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/2b433e62-1281-4ad2-970d-c2cdbde93bc1.png",
+    "website": "https://voxeet.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2016,
+    "program": "GA 18",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Stephane Giraudie",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Benoit Senard",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Larry Fornallaz",
         "role": "",
         "linkedin": ""
       }
@@ -40427,106 +41159,6 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
-  },
-  {
-    "id": "500-rakam",
-    "source": "500",
-    "name": "rakam",
-    "description": "Provider of a Saas-based full-stack analytics platform designed to extract, aggregate and analyze custom datasets. The company's analytics platform builds custom reports and custom dashboards as per individual needs, enabling businesses to map, organize and monitor customer data and improve sales and profitability.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/fc7e933c-223b-4904-8ad3-9a5a2eb241e9.png",
-    "website": "https://rakam.io",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Data & Analytics",
-      "Developer Tools"
-    ],
-    "year": 2017,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Nurkan Kirkan",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Burak Emre Kabakçi",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-voxeet",
-    "source": "500",
-    "name": "Voxeet",
-    "description": "Developer of real-time collaboration platform (cPaaS) designed to help businesses build better voice communication applications. The company's proprietary platform offers highly secure, crystal clear 3D surround-sound, audio, video experience, screen sharing, presentation mode, broadcasting, call recording, translation, messaging, scheduling and more, providing businesses with the building blocks to build great user experiences with clear audio.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/2b433e62-1281-4ad2-970d-c2cdbde93bc1.png",
-    "website": "https://voxeet.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2016,
-    "program": "GA 18",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Stephane Giraudie",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Benoit Senard",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Larry Fornallaz",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
     "alsoIn": []
   },
   {
@@ -40708,53 +41340,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-simless",
-    "source": "500",
-    "name": "Simless",
-    "description": "Developer of a communication platform for selecting and switching cellular networks designed to simplify cellular services. The company's communication platform connect devices to different cellular networks without keeping any requirements to purchase, manage and swap multiple subscriber identity module cards, enabling mobile operators, device manufacturers and subscribers to avail affordable and reliable connectivity services.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/ae2a1cec-09d0-4e66-9d16-565d8dde4e06.png",
-    "website": "https://simless.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2016,
-    "program": "GA 17",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Sam King",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Izzo Wane",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-skygiraffe",
     "source": "500",
     "name": "Skygiraffe",
@@ -40799,6 +41384,53 @@
       "country": "Israel"
     },
     "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "500-simless",
+    "source": "500",
+    "name": "Simless",
+    "description": "Developer of a communication platform for selecting and switching cellular networks designed to simplify cellular services. The company's communication platform connect devices to different cellular networks without keeping any requirements to purchase, manage and swap multiple subscriber identity module cards, enabling mobile operators, device manufacturers and subscribers to avail affordable and reliable connectivity services.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/ae2a1cec-09d0-4e66-9d16-565d8dde4e06.png",
+    "website": "https://simless.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2016,
+    "program": "GA 17",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sam King",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Izzo Wane",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -41086,74 +41718,19 @@
     "alsoIn": []
   },
   {
-    "id": "500-cloudability",
+    "id": "500-humanoid",
     "source": "500",
-    "name": "Cloudability",
-    "description": "Provider of a financial management tool for monitoring and analyzing cloud expenses. The company's platform aggregates expenditures into accessible and comprehensive reports that identify and allocate cloud costs using the most accurate, precise data in real-time thus scale efficiently and confidently with enterprise-scale analysis and machine learning which empower teams to optimize and be agile while staying accountable recommendations via SMS and email.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/f6400742-3c0e-4da5-978f-ec3481ed7379.png",
-    "website": "https://cloudability.com",
+    "name": "Humanoid",
+    "description": "Developer of a human brainpower API (Application Programming Interface) that enables engineers to create tasks and send instructions to humans. The company offers computer programmers a way to use human intelligence in software applications.",
+    "logo": "",
+    "website": "https://speakertext.com",
     "location": "United States",
     "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools",
-      "Fintech"
-    ],
-    "year": 2012,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Jon Frisby",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Mat Ellis",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "J.R. Storment",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": [
-      "techstars"
-    ]
-  },
-  {
-    "id": "500-testfairy",
-    "source": "500",
-    "name": "TestFairy",
-    "description": "Developer of an online application testing platform designed to integrate bug-tracking and update user experience. The company's online application testing platform allows users a seamless branded corporate experience for downloading apps and reporting bugs, enabling users to update their application continuously with various technical reforms.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/57f90097-9c55-4b9d-8afa-666c7475e83c.png",
-    "website": "https://testfairy.com",
-    "location": "Israel",
-    "region": "Middle East & Africa",
     "subregion": "",
     "tags": [
       "Developer Tools"
     ],
-    "year": 2015,
+    "year": 2010,
     "program": "500 Global",
     "programSlugs": [
       "500"
@@ -41165,70 +41742,22 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Gil Megidish",
+        "name": "Randall Briggs",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Yair Bar-On",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Israel"
-    },
-    "country": "Israel",
-    "alsoIn": []
-  },
-  {
-    "id": "500-silk-labs",
-    "source": "500",
-    "name": "Silk Labs",
-    "description": "Developer of an on-device artificial intelligence platform designed to make connected products a little more human. The company's on-device artificial intelligence platform develops software products which helps in providing technology and fabrics to connect devices together, enabling hardware manufacturers to easily and quickly offer a new class of intelligent products to their customers.",
-    "logo": "",
-    "website": "https://silklabs.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools",
-      "Infrastructure"
-    ],
-    "year": 2015,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Moran Altarac",
+        "name": "Matt Mireles",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Andreas Gal",
+        "name": "Matt Swanson",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Michael Vines",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Sean Gallavan",
+        "name": "Tyler Kieft",
         "role": "",
         "linkedin": ""
       }
@@ -41295,6 +41824,111 @@
       "country": "Singapore"
     },
     "country": "Singapore",
+    "alsoIn": []
+  },
+  {
+    "id": "500-silk-labs",
+    "source": "500",
+    "name": "Silk Labs",
+    "description": "Developer of an on-device artificial intelligence platform designed to make connected products a little more human. The company's on-device artificial intelligence platform develops software products which helps in providing technology and fabrics to connect devices together, enabling hardware manufacturers to easily and quickly offer a new class of intelligent products to their customers.",
+    "logo": "",
+    "website": "https://silklabs.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools",
+      "Infrastructure"
+    ],
+    "year": 2015,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Moran Altarac",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andreas Gal",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Vines",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sean Gallavan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-testfairy",
+    "source": "500",
+    "name": "TestFairy",
+    "description": "Developer of an online application testing platform designed to integrate bug-tracking and update user experience. The company's online application testing platform allows users a seamless branded corporate experience for downloading apps and reporting bugs, enabling users to update their application continuously with various technical reforms.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/57f90097-9c55-4b9d-8afa-666c7475e83c.png",
+    "website": "https://testfairy.com",
+    "location": "Israel",
+    "region": "Middle East & Africa",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2015,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gil Megidish",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yair Bar-On",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
     "alsoIn": []
   },
   {
@@ -41746,63 +42380,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-humanoid",
-    "source": "500",
-    "name": "Humanoid",
-    "description": "Developer of a human brainpower API (Application Programming Interface) that enables engineers to create tasks and send instructions to humans. The company offers computer programmers a way to use human intelligence in software applications.",
-    "logo": "",
-    "website": "https://speakertext.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2010,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Randall Briggs",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Matt Mireles",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Matt Swanson",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Tyler Kieft",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-binpress",
     "source": "500",
     "name": "Binpress",
@@ -41981,19 +42558,19 @@
     "alsoIn": []
   },
   {
-    "id": "500-lightyear",
+    "id": "500-divshot",
     "source": "500",
-    "name": "Lightyear",
-    "description": "Provider of an online platform intended to offer assistance regarding blockchain transactions. The company's online platform acts as a global payments and currency exchange network with a focus on the developing world, enabling its clients to receive assistance regarding cross currency and cross asset payments.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/929fd612-b7bf-4176-a765-971a8fe57684.png",
-    "website": "https://www.lightyear.io",
+    "name": "Divshot",
+    "description": "Provider of a browser-based, front-end development platform for responsive web applications. The company has developed a web application interface for designing webpages and exporting them to HTML5/CSS3.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/7bbc410b-b599-405b-944b-5359f92a7214.png",
+    "website": "https://divshot.com",
     "location": "United States",
     "region": "North America",
     "subregion": "",
     "tags": [
       "Developer Tools"
     ],
-    "year": 2017,
+    "year": 2013,
     "program": "500 Global",
     "programSlugs": [
       "500"
@@ -42005,7 +42582,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Brit Yonge",
+        "name": "Jake Johnson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Bleigh",
         "role": "",
         "linkedin": ""
       }
@@ -42119,19 +42701,19 @@
     ]
   },
   {
-    "id": "500-cloudpipes",
+    "id": "500-cesanta",
     "source": "500",
-    "name": "Cloudpipes",
-    "description": "Developer of a workflow automation service platform designed to connect various cloud applications. The company's platform bridges the integration challenges between custom or package applications deployed within a customer data center and new SaaS applications deployed in the cloud that applies integration between cloud services without coding, enabling users to integrate all the data from cloud application to one.",
-    "logo": "",
-    "website": "https://www.cloudpipes.com",
-    "location": "United Kingdom",
+    "name": "Cesanta",
+    "description": "Developer of an embeddable communication technology intended to connect clients' products online. The company offers software libraries and embedded tools that enable applications, devices, and machines to connect and communicate in a reliable, secure, and scalable way, helping clients integrate thousands of commercial products into their IoT devices.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/f6cee392-96ed-4e3d-b041-7605ef80d1ae.png",
+    "website": "https://cesanta.com",
+    "location": "Ireland",
     "region": "Europe",
     "subregion": "",
     "tags": [
       "Developer Tools"
     ],
-    "year": 2018,
+    "year": 2016,
     "program": "500 Global",
     "programSlugs": [
       "500"
@@ -42143,7 +42725,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Boris Raicheff",
+        "name": "Anatoly (Toly) Lebedev",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sergey Lyubka",
         "role": "",
         "linkedin": ""
       }
@@ -42155,27 +42742,29 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "United Kingdom"
+      "country": "Ireland"
     },
-    "country": "United Kingdom",
-    "alsoIn": []
+    "country": "Ireland",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   },
   {
-    "id": "500-sqoot",
+    "id": "500-incognito-technologies",
     "source": "500",
-    "name": "Sqoot",
-    "description": "Provider of an online source for daily deals. The company's product enables websites and applications to build with deals.",
+    "name": "Incognito Technologies",
+    "description": "Provider of information technology services intended for effective quality assurance in the field of system solutions. The company manages the information technology infrastructure from concept to completion and develops industry-specific enterprise resource planning, enabling clients to access information technology products and services that comply with the latest trends in the market.",
     "logo": "",
-    "website": "https://sqoot.com",
-    "location": "United States",
-    "region": "North America",
+    "website": "https://inctech.in",
+    "location": "India",
+    "region": "Southeast Asia",
     "subregion": "",
     "tags": [
-      "Content",
+      "Cybersecurity",
       "Developer Tools"
     ],
-    "year": 2012,
-    "program": "GA 4",
+    "year": 2020,
+    "program": "500 Global",
     "programSlugs": [
       "500"
     ],
@@ -42186,12 +42775,56 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Avand Amiri",
+        "name": "Robin Zhong",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "India"
+    },
+    "country": "India",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
+  },
+  {
+    "id": "500-almabase",
+    "source": "500",
+    "name": "Almabase",
+    "description": "Developer of an alumni networking platform. The company's SaaS platform enables colleges, schools and universities to build their own alumni network through an alumni website to build, nurture and strengthen the mutual relationship.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/54aa19ff-1244-4964-b013-4b8a08c6023e.png",
+    "website": "https://almabase.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2016,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Srihari Maneru",
         "role": "",
         "linkedin": ""
       },
       {
-        "name": "Mo Yehia",
+        "name": "Kalyan Varma",
         "role": "",
         "linkedin": ""
       }
@@ -42206,7 +42839,147 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
+  },
+  {
+    "id": "500-import2",
+    "source": "500",
+    "name": "Import2",
+    "description": "Provider of team communication tool. The company's tool brings all business information from various cloud services together in one place for collaboration on your team documents, tasks and contacts.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/bf8f8470-a10d-4a53-8f18-468c524d575b.png",
+    "website": "https://import2.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2011,
+    "program": "GA 3",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Anton Litvinenko",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mark Kofman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
+  },
+  {
+    "id": "500-atexto",
+    "source": "500",
+    "name": "Atexto",
+    "description": "Provider of transcription services intended to offer speech-to-text transcriptions. The company's platform offers audio transcription service to train, test and tune voice machines, creating folders for each file or project and accessing live visibility about transcript progression and downloading them when they are ready, enabling companies to access their platform to load recording files to transcribe at any time and at a low cost.",
+    "logo": "",
+    "website": "https://ww.atexto.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools",
+      "Productivity"
+    ],
+    "year": 2017,
+    "program": "Lucha 8",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Esteban Gorupicz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
+  },
+  {
+    "id": "500-lightyear",
+    "source": "500",
+    "name": "Lightyear",
+    "description": "Provider of an online platform intended to offer assistance regarding blockchain transactions. The company's online platform acts as a global payments and currency exchange network with a focus on the developing world, enabling its clients to receive assistance regarding cross currency and cross asset payments.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/929fd612-b7bf-4176-a765-971a8fe57684.png",
+    "website": "https://www.lightyear.io",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2017,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Brit Yonge",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   },
   {
     "id": "500-shoppr-usetrace-com",
@@ -42253,767 +43026,8 @@
       "country": "Finland"
     },
     "country": "Finland",
-    "alsoIn": []
-  },
-  {
-    "id": "500-little-eye",
-    "source": "500",
-    "name": "Little Eye",
-    "description": "Developer of analysis software for developers and testers of Android applications. The company provides a performance-analysis platform enabling developers to measure, analyze and optimize Android apps. The platform generates performance reports and does not require setup or coding - users plug their device in and begin profiling.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/b366530e-7ec6-44e4-948a-62c9e8d15eb8.png",
-    "website": "https://littleeye.co",
-    "location": "India",
-    "region": "Southeast Asia",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2013,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Aditya Kulkarni",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Giridhar Murthy",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Lakshman Kakkirala",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "India"
-    },
-    "country": "India",
-    "alsoIn": []
-  },
-  {
-    "id": "500-edools",
-    "source": "500",
-    "name": "Edools",
-    "description": "Operator of an online learning platform. The company delivers an online platform that takes care of management videos and documents, students management, e-commerce integration, scalability, customization of appearance and provides an API for integration with third party services.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/5b096d34-d7fd-4f88-94a2-74cb4206977d.png",
-    "website": "https://edools.com",
-    "location": "Brazil",
-    "region": "Brazil",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2015,
-    "program": "GA 13",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Bernardo Kircove",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Maurilio Alberone",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Rafael Carvalho",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Brazil"
-    },
-    "country": "Brazil",
-    "alsoIn": []
-  },
-  {
-    "id": "500-japan",
-    "source": "500",
-    "name": "Japan",
-    "description": "Provider of cloud telephony tools. The company offers cloud telephony and SMS API tools used to connect calls and messages through the cloud.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/1bcfed8c-4a6a-44b0-9ba6-97ecedc822f7.png",
-    "website": "https://fullcourt.co",
-    "location": "Singapore",
-    "region": "South Asia",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2012,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Takashi Kosumi",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Singapore"
-    },
-    "country": "Singapore",
-    "alsoIn": []
-  },
-  {
-    "id": "500-chalkable",
-    "source": "500",
-    "name": "Chalkable",
-    "description": "Developer of administration software. The company is engaged in the development of automated means of accountability to integrate the curriculum and mission standards of private schools and non-profit organizations.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/d23f6fdc-a9fa-4f97-bf4b-7ba5f922b30d.png",
-    "website": "https://www.huntersystems.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools",
-      "Education"
-    ],
-    "year": 2012,
-    "program": "GA 4",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Michael Levy",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Zoli Honig",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-divshot",
-    "source": "500",
-    "name": "Divshot",
-    "description": "Provider of a browser-based, front-end development platform for responsive web applications. The company has developed a web application interface for designing webpages and exporting them to HTML5/CSS3.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/7bbc410b-b599-405b-944b-5359f92a7214.png",
-    "website": "https://divshot.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2013,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Jake Johnson",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Michael Bleigh",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-unbounce",
-    "source": "500",
-    "name": "Unbounce",
-    "description": "Provider of an online platform designed to increase website and campaign conversions. The company's platform provides tools to build custom landing pages, which increase website and campaign conversions and helps marketers to quickly create, launch and test high-converting landing pages, popups, and sticky bars without developers, enabling them to create better marketing experiences.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/ee27fbe6-3800-4fb3-8d90-fb388160f63e.png",
-    "website": "https://unbounce.com",
-    "location": "Canada",
-    "region": "Canada",
-    "subregion": "",
-    "tags": [
-      "Data & Analytics",
-      "Developer Tools"
-    ],
-    "year": 2011,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Carl Schmidt",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Carter Gilchrist",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Jason Murphy",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Justin Stacey",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Oli Gardner",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Rick Perreault",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Canada"
-    },
-    "country": "Canada",
-    "alsoIn": []
-  },
-  {
-    "id": "500-speek",
-    "source": "500",
-    "name": "Speek",
-    "description": "Provider of an alternative service to conference calls for both web and mobile users. The company provides a conference calling services with a visual interface, which uses a personal and business link instead of a phone number for conference calls.",
-    "logo": "",
-    "website": "https://speek.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2012,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Danny Boice",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "John Bracken",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-iconfinder",
-    "source": "500",
-    "name": "Iconfinder",
-    "description": "Provider of an icon search engine designed to offer customized icon design. The company's icon search engine gives access to a library of icons through subscription, enabling web designers and developers to use graphical computer icons.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/7360c3fe-241d-4741-b0ca-76ec08695018.png",
-    "website": "https://iconfinder.com",
-    "location": "Denmark",
-    "region": "Europe",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2013,
-    "program": "GA 5",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Martin LeBlanc",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Steffen Thilsted",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Denmark"
-    },
-    "country": "Denmark",
-    "alsoIn": []
-  },
-  {
-    "id": "500-sendgrid",
-    "source": "500",
-    "name": "SendGrid",
-    "description": "Provider of mobile and cloud-based email service platform designed to deliver customer communication that drives engagement and business growth. The company's email service platform integrates via API, SMTP or builds and sends email campaigns using online email marketing tools, enabling enterprises to increase email deliverability, to access actionable insight and scale itself to meet any volume of email.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/a857ce58-2ca9-49f4-ab2d-4a354d25e9d2.png",
-    "website": "https://sendgrid.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Content",
-      "Developer Tools"
-    ],
-    "year": 2010,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Isaac Saldana",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Jose Lopez",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Tim Jenkins",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": [
-      "techstars"
-    ]
-  },
-  {
-    "id": "500-snips",
-    "source": "500",
-    "name": "Snips",
-    "description": "Provider of an artificial intelligence based voice platform designed to solve the problem of how humans and machines communicate with each other. The company's platform uses on-device Automated Speech Recognition and offers hotword detection, speech recognition, natural language understanding and dialog management, enabling application developers and businesses to get an understanding of user's context by analyzing their location, calendar, emails, contacts and more.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/b5989f0f-5449-400e-a665-4e7988894305.png",
-    "website": "https://snips.ai",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2015,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Mael Primet",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Michael Fester",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Rand Hindi",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-monkeylearn",
-    "source": "500",
-    "name": "MonkeyLearn",
-    "description": "Developer of a cloud platform for artificial intelligence technologies. The company develops a cloud platform which offers artificial intelligence technologies for developers, startups, small and medium-sized enterprises.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/dc497ae9-2a9c-413e-bff5-9890577f8f2e.png",
-    "website": "https://monkeylearn.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2015,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Ernesto Rodriguez",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Martín Alcalá Rubí",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Raul Garreta",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-vessel",
-    "source": "500",
-    "name": "Vessel",
-    "description": "Provider of an online real time monitoring tool for applications. The company provides a developer platform that allows developers to beta distribute mobile applications, collect real time crash reports and enable in application desk for their mobile applications.",
-    "logo": "",
-    "website": "https://vessel.io",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Data & Analytics",
-      "Developer Tools"
-    ],
-    "year": 2014,
-    "program": "GA 9",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Devendra Laulkar",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Koustubha Deshpande",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-stamplay",
-    "source": "500",
-    "name": "Stamplay",
-    "description": "Developer of a cloud-based application programming interface platform designed to automate business operation. The company's platform facilitates digitize operation by creating workflows that map to real business processes and eliminate the lag between getting information from one department to the next, enabling developers from different sectors like, consumer support, sales, operation, marketing, human resource and finance to create web applications without writing back-end codes and eliminate manual work.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/9e4ac0b0-a9c7-42a1-84af-01fb041eea07.png",
-    "website": "https://stamplay.com",
-    "location": "United Kingdom",
-    "region": "Europe",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2015,
-    "program": "GA 14",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Giuliano Lacobelli",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Nicola Mattina",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United Kingdom"
-    },
-    "country": "United Kingdom",
-    "alsoIn": []
-  },
-  {
-    "id": "500-populr-me",
-    "source": "500",
-    "name": "Populr.me",
-    "description": "Provider of an online publishing platform to create & share single Web pages. The company has developed a visual editor with a drag & drop interface where users can create one-pagers with media such as text, images, video recordings, files, embeddable services with YouTube, JotForm and SlideShare.",
-    "logo": "",
-    "website": "https://populr.me",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2013,
-    "program": "GA 7",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Jared Scheel",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Nicholas Holland",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Daniel Nelson",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-moonfruit",
-    "source": "500",
-    "name": "MoonFruit",
-    "description": "Developer and designer of websites. The company is engaged in the designing, customization, styling and layout of websites that reflects a particular company's brand.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/2c43e0fe-9a5c-4056-af1a-93d8fe1bcc3a.png",
-    "website": "https://moonfruit.com",
-    "location": "United Kingdom",
-    "region": "Europe",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2010,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Eirik Pettersen",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Wendy Tan White",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Joe White",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United Kingdom"
-    },
-    "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   }
 ]

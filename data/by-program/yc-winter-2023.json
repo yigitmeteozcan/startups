@@ -3847,9 +3847,9 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 40,
+    "teamSize": 90,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Techstyle",
       "VoxPop"
@@ -7669,13 +7669,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-overlord",
+    "id": "yc-forfeit",
     "source": "yc",
-    "name": "Overlord",
-    "description": "AI Accountability Partner",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6794908867671327914d0ac60da63f7da4549e15.png",
-    "website": "https://www.overlord.app/",
-    "sourceUrl": "https://www.ycombinator.com/companies/overlord",
+    "name": "Forfeit",
+    "description": "App that takes your money if you don't complete your habits",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/049beea0492bf4c74484095f7567de3f0b53d3cf.png",
+    "website": "https://www.forfeit.app/",
+    "sourceUrl": "https://www.ycombinator.com/companies/forfeit",
     "location": "New York City, NY, USA; Remote",
     "region": "United States of America",
     "subregion": "",
@@ -7701,12 +7701,12 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Forfeit"
+      "Overlord"
     ],
     "founders": [
       {
         "name": "Josh Mitchell",
-        "role": "Founder",
+        "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/josh-mitchell-252b2a182/",
         "bio": "Grew up in a village near Manchester, England. Was really into building 3D printers/CNC machines as a kid, went to Stanford for 2 years, and dropped out to do YC.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/16c6dc917072fe61e3dc4038a3e1b4c0da3e14c3.jpg"
@@ -7726,6 +7726,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-17",
     "country": "United States",
     "alsoIn": []
   },
@@ -9325,9 +9326,9 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 60,
+    "teamSize": 86,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "SPRX Technologies",
       "SPRX"
@@ -16162,5 +16163,68 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-overlord",
+    "source": "yc",
+    "name": "Overlord",
+    "description": "AI Accountability Partner",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6794908867671327914d0ac60da63f7da4549e15.png",
+    "website": "https://www.overlord.app/",
+    "sourceUrl": "https://www.ycombinator.com/companies/overlord",
+    "location": "New York City, NY, USA; Remote",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Home and Personal",
+      "Mental Health Tech",
+      "Fitness",
+      "Productivity",
+      "Digital health"
+    ],
+    "year": 2023,
+    "program": "YC Winter 2023",
+    "programSlugs": [
+      "yc-winter-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Forfeit"
+    ],
+    "founders": [
+      {
+        "name": "Josh Mitchell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/josh-mitchell-252b2a182/",
+        "bio": "Grew up in a village near Manchester, England. Was really into building 3D printers/CNC machines as a kid, went to Stanford for 2 years, and dropped out to do YC.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/16c6dc917072fe61e3dc4038a3e1b4c0da3e14c3.jpg"
+      },
+      {
+        "name": "Eddie Raven",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eddie-raven-1a7b6a24b/",
+        "bio": "Went straight into industry as a software engineer after graduating high school. Now working on Forfeit.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8fbad398cc7019459fc6ee915ab93b74abb4a88.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   }
 ]

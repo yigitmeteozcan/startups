@@ -266,7 +266,7 @@
     "status": "acquired",
     "teamSize": 890,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "founders": [
       {
         "name": "ADHEMAR MILANI NETO",
@@ -3542,58 +3542,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-quero-educacao",
-    "source": "500",
-    "name": "Quero Educação",
-    "description": "Developer of an education platform designed to connect students with educational institutions. The company offers a marketplace for finding scholarships and courses, a digital enrollment platform, a payment processing system, marketing and recruitment tools, data analytics and financial services, enabling students to find and enroll in higher education.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/ab6d3063-b801-4db4-8a76-62d8cd5af36d.png",
-    "website": "https://sobre.quero.com",
-    "location": "Brazil",
-    "region": "Brazil",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2017,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Bernardo de Padua",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Lucas Gomes",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Fernando Siqueira",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Brazil"
-    },
-    "country": "Brazil",
-    "alsoIn": []
-  },
-  {
     "id": "500-queroquitar",
     "source": "500",
     "name": "QueroQuitar",
@@ -3814,48 +3762,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-sambaads",
-    "source": "500",
-    "name": "SambaAds",
-    "description": "Provider of a video distribution network platform intended to recommend videos for publishers and websites. The company's video distribution network platform includes media buyers access to video views on local (Brazilian) premium publishers in the form of standard and interactive formats, enabling users to produce videos and inke to any type of content produced.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/563cdb30-ab1c-448a-8989-d60f432ac0fc.png",
-    "website": "https://www.ycontent.com.br",
-    "location": "Brazil",
-    "region": "Brazil",
-    "subregion": "",
-    "tags": [
-      "Data & Analytics"
-    ],
-    "year": 2013,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Rodrigo Paolucci",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Brazil"
-    },
-    "country": "Brazil",
-    "alsoIn": []
-  },
-  {
     "id": "500-edools",
     "source": "500",
     "name": "Edools",
@@ -3906,5 +3812,101 @@
     },
     "country": "Brazil",
     "alsoIn": []
+  },
+  {
+    "id": "500-sambaads",
+    "source": "500",
+    "name": "SambaAds",
+    "description": "Provider of a video distribution network platform intended to recommend videos for publishers and websites. The company's video distribution network platform includes media buyers access to video views on local (Brazilian) premium publishers in the form of standard and interactive formats, enabling users to produce videos and inke to any type of content produced.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/563cdb30-ab1c-448a-8989-d60f432ac0fc.png",
+    "website": "https://www.ycontent.com.br",
+    "location": "Brazil",
+    "region": "Brazil",
+    "subregion": "",
+    "tags": [
+      "Data & Analytics"
+    ],
+    "year": 2013,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Rodrigo Paolucci",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Brazil"
+    },
+    "country": "Brazil",
+    "alsoIn": []
+  },
+  {
+    "id": "500-quero-educacao",
+    "source": "500",
+    "name": "Quero Educação",
+    "description": "Developer of an education platform designed to connect students with educational institutions. The company offers a marketplace for finding scholarships and courses, a digital enrollment platform, a payment processing system, marketing and recruitment tools, data analytics and financial services, enabling students to find and enroll in higher education.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/ab6d3063-b801-4db4-8a76-62d8cd5af36d.png",
+    "website": "https://sobre.quero.com",
+    "location": "Brazil",
+    "region": "Brazil",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2017,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Bernardo de Padua",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lucas Gomes",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Fernando Siqueira",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Brazil"
+    },
+    "country": "Brazil",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   }
 ]

@@ -12142,7 +12142,7 @@
     "name": "MBX",
     "description": "A global multi-brand beauty and personal care startup.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5fd0f7b4450afa7af62792ef63d6c3e6a3025a3.png",
-    "website": "http://us.memebox.com",
+    "website": "http://mbx.co",
     "sourceUrl": "https://www.ycombinator.com/companies/mbx",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -12150,7 +12150,8 @@
     "tags": [
       "Consumer",
       "Apparel and Cosmetics",
-      "Beauty"
+      "Beauty",
+      "Consumer Products"
     ],
     "year": 2014,
     "program": "YC Winter 2014",
@@ -12164,7 +12165,7 @@
     "status": "active",
     "teamSize": 150,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Memebox"
     ],
@@ -25929,17 +25930,19 @@
     "id": "yc-ajaib",
     "source": "yc",
     "name": "Ajaib",
-    "description": "Consumer fintech for Indonesia",
+    "description": "Consumer fintech for Southeast Asia",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e1bf471cb1ca823b88101b2542b323bf09e743d5.png",
     "website": "https://www.ajaib.co.id/",
     "sourceUrl": "https://www.ycombinator.com/companies/ajaib",
-    "location": "Jakarta, Jakarta, Indonesia; Remote",
+    "location": "Jakarta, Jakarta, Indonesia",
     "region": "Indonesia",
     "subregion": "",
     "tags": [
       "Fintech",
-      "Banking and Exchange",
-      "Consumer"
+      "Crypto / Web3",
+      "Consumer",
+      "Investing",
+      "Banking and Exchange"
     ],
     "year": 2018,
     "program": "YC Summer 2018",
@@ -25951,7 +25954,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 300,
+    "teamSize": 500,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -44999,13 +45002,13 @@
     "alsoIn": []
   },
   {
-    "id": "yc-overlord",
+    "id": "yc-forfeit",
     "source": "yc",
-    "name": "Overlord",
-    "description": "AI Accountability Partner",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6794908867671327914d0ac60da63f7da4549e15.png",
-    "website": "https://www.overlord.app/",
-    "sourceUrl": "https://www.ycombinator.com/companies/overlord",
+    "name": "Forfeit",
+    "description": "App that takes your money if you don't complete your habits",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/049beea0492bf4c74484095f7567de3f0b53d3cf.png",
+    "website": "https://www.forfeit.app/",
+    "sourceUrl": "https://www.ycombinator.com/companies/forfeit",
     "location": "New York City, NY, USA; Remote",
     "region": "United States of America",
     "subregion": "",
@@ -45031,12 +45034,12 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Forfeit"
+      "Overlord"
     ],
     "founders": [
       {
         "name": "Josh Mitchell",
-        "role": "Founder",
+        "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/josh-mitchell-252b2a182/",
         "bio": "Grew up in a village near Manchester, England. Was really into building 3D printers/CNC machines as a kid, went to Stanford for 2 years, and dropped out to do YC.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/16c6dc917072fe61e3dc4038a3e1b4c0da3e14c3.jpg"
@@ -45056,6 +45059,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-17",
     "country": "United States",
     "alsoIn": []
   },
@@ -57063,6 +57067,74 @@
     "alsoIn": []
   },
   {
+    "id": "yc-calmea",
+    "source": "yc",
+    "name": "calmea",
+    "description": "Making every bed on earth monitor your health.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c78f88801c1c970f2d2a16ac7278b18b6a1bb515.png",
+    "website": "https://www.calmea.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/calmea",
+    "location": "ZH, Switzerland",
+    "region": "Switzerland",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Consumer Health and Wellness",
+      "Hardware",
+      "Sleep Tech",
+      "Consumer"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 4,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "calmea AG"
+    ],
+    "founders": [
+      {
+        "name": "Alexander Breuss",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexander-breuss/",
+        "bio": "Founder/CEO at calmea AG. PhD and postdoc in sleep robotics at ETH Zurich. Previously awarded the highly competitive BRIDGE fellowship (SNSF-Innosuisse). Degrees in Robotics and Computer Science from ETH Zurich. Early career as medical software developer.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/032ed47b04e434ae8633015f45b242f7428cb017.jpg"
+      },
+      {
+        "name": "Manuel Fujs",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/manuel-fujs/",
+        "bio": "Co-Founder & CTO at calmea, building contactless sleep monitoring into beds. Hardware-to-ML engineer: sensors, firmware, signal processing. Ex sleep researcher at ETH Zurich, EE from TU Munich.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ca49a00e74c1cf45044299344c346e2cb42837e8.jpg"
+      },
+      {
+        "name": "Leo Küng",
+        "role": "Founder/CCO",
+        "linkedin": "https://www.linkedin.com/in/leo-andrin-kueng/",
+        "bio": "Co-Founder & CCO at calmea (YC W27). Previously co-founded Selevi Group, building e-commerce ventures and B2B-Websites. Corporate experience as SDR, strategy consultant & innovation manager. BSc in International Business Management from FHNW, MSc Innovation & Entrepreneurship from ZHAW.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e6beccd303e54ea704122dd77ff566de0963e899.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-17",
+    "country": "Switzerland",
+    "alsoIn": []
+  },
+  {
     "id": "yc-opsis",
     "source": "yc",
     "name": "Opsis",
@@ -57120,6 +57192,69 @@
     "firstSeen": "2026-11-22",
     "country": "Australia",
     "alsoIn": []
+  },
+  {
+    "id": "yc-overlord",
+    "source": "yc",
+    "name": "Overlord",
+    "description": "AI Accountability Partner",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6794908867671327914d0ac60da63f7da4549e15.png",
+    "website": "https://www.overlord.app/",
+    "sourceUrl": "https://www.ycombinator.com/companies/overlord",
+    "location": "New York City, NY, USA; Remote",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Home and Personal",
+      "Mental Health Tech",
+      "Fitness",
+      "Productivity",
+      "Digital health"
+    ],
+    "year": 2023,
+    "program": "YC Winter 2023",
+    "programSlugs": [
+      "yc-winter-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Forfeit"
+    ],
+    "founders": [
+      {
+        "name": "Josh Mitchell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/josh-mitchell-252b2a182/",
+        "bio": "Grew up in a village near Manchester, England. Was really into building 3D printers/CNC machines as a kid, went to Stanford for 2 years, and dropped out to do YC.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/16c6dc917072fe61e3dc4038a3e1b4c0da3e14c3.jpg"
+      },
+      {
+        "name": "Eddie Raven",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eddie-raven-1a7b6a24b/",
+        "bio": "Went straight into industry as a software engineer after graduating high school. Now working on Forfeit.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8fbad398cc7019459fc6ee915ab93b74abb4a88.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   },
   {
     "id": "yc-whip",
@@ -59744,49 +59879,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-openphone",
-    "source": "500",
-    "name": "OpenPhone",
-    "description": "Provider of an application software intended to be used for sending and receiving text messages and phone calls.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/49c59b6b-b9c8-496a-94e7-369e37f2c433.png",
-    "website": "https://www.mightytext.net",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Healthcare",
-      "Consumer"
-    ],
-    "year": 2011,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Amit Sangani",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-misterbnb",
     "source": "500",
     "name": "MisterBnB",
@@ -61052,7 +61144,7 @@
       "500"
     ],
     "isExit": true,
-    "stage": "Exited",
+    "stage": "Series B",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -61100,7 +61192,7 @@
       "500"
     ],
     "isExit": true,
-    "stage": "Exited",
+    "stage": "Series B",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -61273,58 +61365,6 @@
       "country": "Saudi Arabia"
     },
     "country": "Saudi Arabia",
-    "alsoIn": []
-  },
-  {
-    "id": "500-storicity",
-    "source": "500",
-    "name": "Storicity",
-    "description": "Developer of a travel planning platform designed to recommend popular tourist destinations. The company's platform creates mobile audio guides through its artificial intelligence (AI) based chatbot that offers information about artifacts, and monuments while also providing assistance with a travel itinerary, enabling domestic and inbound individuals to plan their vacations in an efficient manner.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/0498739b-8e95-4919-8cb5-11e732b2e3bd.png",
-    "website": "https://yodatrip.com",
-    "location": "South Korea",
-    "region": "Southeast Asia",
-    "subregion": "",
-    "tags": [
-      "Consumer"
-    ],
-    "year": 2020,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Gumin Hyun",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Andrew Park",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Seunghoon Choi",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "South Korea"
-    },
-    "country": "South Korea",
     "alsoIn": []
   },
   {
@@ -61851,6 +61891,53 @@
     ]
   },
   {
+    "id": "500-clarity",
+    "source": "500",
+    "name": "Clarity",
+    "description": "Provider of website that connects people with financial advisors. The company connects advisers with advice seekers for one on one calls.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/e772c84e-f97e-450b-9512-62139b61e751.png",
+    "website": "https://clarity.fm",
+    "location": "Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2012,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Dan Martell",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mike Wu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
     "id": "500-rebaja-tus-cuentas",
     "source": "500",
     "name": "Rebaja Tus Cuentas",
@@ -61946,19 +62033,20 @@
     ]
   },
   {
-    "id": "500-clarity",
+    "id": "500-openphone",
     "source": "500",
-    "name": "Clarity",
-    "description": "Provider of website that connects people with financial advisors. The company connects advisers with advice seekers for one on one calls.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/e772c84e-f97e-450b-9512-62139b61e751.png",
-    "website": "https://clarity.fm",
-    "location": "Canada",
-    "region": "Canada",
+    "name": "OpenPhone",
+    "description": "Provider of an application software intended to be used for sending and receiving text messages and phone calls.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/49c59b6b-b9c8-496a-94e7-369e37f2c433.png",
+    "website": "https://www.mightytext.net",
+    "location": "United States",
+    "region": "North America",
     "subregion": "",
     "tags": [
+      "Healthcare",
       "Consumer"
     ],
-    "year": 2012,
+    "year": 2011,
     "program": "500 Global",
     "programSlugs": [
       "500"
@@ -61970,12 +62058,7 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Dan Martell",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Mike Wu",
+        "name": "Amit Sangani",
         "role": "",
         "linkedin": ""
       }
@@ -61987,10 +62070,66 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Canada"
+      "country": "United States"
     },
-    "country": "Canada",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
+  },
+  {
+    "id": "500-storicity",
+    "source": "500",
+    "name": "Storicity",
+    "description": "Developer of a travel planning platform designed to recommend popular tourist destinations. The company's platform creates mobile audio guides through its artificial intelligence (AI) based chatbot that offers information about artifacts, and monuments while also providing assistance with a travel itinerary, enabling domestic and inbound individuals to plan their vacations in an efficient manner.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/0498739b-8e95-4919-8cb5-11e732b2e3bd.png",
+    "website": "https://yodatrip.com",
+    "location": "South Korea",
+    "region": "Southeast Asia",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2020,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gumin Hyun",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrew Park",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Seunghoon Choi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "South Korea"
+    },
+    "country": "South Korea",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-17"
   },
   {
     "id": "speedrun-canto-reality",
