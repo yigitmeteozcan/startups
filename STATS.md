@@ -1,25 +1,25 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-17._
+_Auto-generated from the dataset on 2026-12-18._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,387** |
+| Total companies | **23,393** |
 | 🦄 Unicorns ($1B+) | **123** |
-| 💰 Exits | **2950** |
+| 💰 Exits | **2951** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,108** |
+| 👤 Founder profiles | **22,117** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,456 |
+| yc | 6,461 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | 500 | 2,244 |
-| antler | 1,118 |
+| antler | 1,119 |
 | sosv | 792 |
 | ef | 546 |
 | alchemist | 515 |
@@ -57,16 +57,16 @@ _Auto-generated from the dataset on 2026-12-17._
 2020  ██████████████████░░░░░░░░░░ 1219
 2021  ███████████████████████░░░░░ 1522
 2022  ██████████████████████████░░ 1697
-2023  ███████████████████████████░ 1790
+2023  ███████████████████████████░ 1791
 2024  ████████████████████████████ 1858
-2025  ██████████████████████░░░░░░ 1429
-2026  ███████████████████░░░░░░░░░ 1256
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 33
+2025  ██████████████████████░░░░░░ 1430
+2026  ███████████████████░░░░░░░░░ 1257
+2027  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 35
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12209
+1. **United States** — 12215
 2. **Japan** — 2851
 3. **United Kingdom** — 1238
 4. **Canada** — 826
@@ -102,7 +102,7 @@ _Auto-generated from the dataset on 2026-12-17._
 ## Top programs
 1. **Plug and Play** — 5668
 2. **500 Global** — 1403
-3. **Antler** — 1118
+3. **Antler** — 1119
 4. **Entrepreneur First** — 546
 5. **YC Winter 2022** — 400
 6. **YC Summer 2021** — 390
@@ -118,15 +118,15 @@ _Auto-generated from the dataset on 2026-12-17._
 
 ## Top industries
 1. **Fintech** — 2967
-2. **AI** — 1986
+2. **AI** — 1988
 3. **SaaS** — 1768
 4. **Artificial intelligence and machine learning** — 1685
 5. **Mobile** — 1164
-6. **Consumer** — 1137
-7. **Healthcare** — 1023
-8. **Infrastructure** — 784
+6. **Consumer** — 1138
+7. **Healthcare** — 1024
+8. **Infrastructure** — 785
 9. **Developer Tools** — 761
-10. **Industrials** — 719
+10. **Industrials** — 720
 11. **Health & Longevity** — 660
 12. **Engineering, Product and Design** — 639
 13. **Insurtech** — 557
@@ -140,7 +140,7 @@ _Auto-generated from the dataset on 2026-12-17._
 
 ## By region
 1. **Americas** — 5696
-2. **United States of America** — 4819
+2. **United States of America** — 4825
 3. **Asia** — 3112
 4. **Europe** — 1028
 5. **North America** — 902
@@ -214,28 +214,28 @@ _Auto-generated from the dataset on 2026-12-17._
 73. **Bulgaria** — 2
 74. **Georgia** — 2
 75. **Taiwan** — 2
-76. **Jordan** — 2
-77. **Nepal** — 1
-78. **Bangladesh** — 1
-79. **Russia** — 1
-80. **Hungary** — 1
-81. **Latvia** — 1
-82. **Puerto Rico** — 1
-83. **Iceland** — 1
-84. **Greece** — 1
-85. **Iraq** — 1
-86. **Kyrgyzstan** — 1
-87. **Tanzania** — 1
-88. **Algeria** — 1
-89. **Lithuania** — 1
-90. **Ivory Coast** — 1
-91. **Zambia** — 1
-92. **Ecuador** — 1
-93. **Cyprus** — 1
-94. **Costa Rica** — 1
-95. **Uganda** — 1
-96. **Bahrain** — 1
-97. **Venezuela** — 1
+76. **Nepal** — 1
+77. **Bangladesh** — 1
+78. **Russia** — 1
+79. **Hungary** — 1
+80. **Latvia** — 1
+81. **Puerto Rico** — 1
+82. **Iceland** — 1
+83. **Greece** — 1
+84. **Iraq** — 1
+85. **Kyrgyzstan** — 1
+86. **Tanzania** — 1
+87. **Algeria** — 1
+88. **Lithuania** — 1
+89. **Ivory Coast** — 1
+90. **Zambia** — 1
+91. **Ecuador** — 1
+92. **Cyprus** — 1
+93. **Costa Rica** — 1
+94. **Uganda** — 1
+95. **Bahrain** — 1
+96. **Venezuela** — 1
+97. **Jordan** — 1
 98. **Ethiopia** — 1
 99. **Uruguay** — 1
 100. **Democratic Republic of the Congo** — 1

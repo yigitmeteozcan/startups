@@ -6143,7 +6143,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
@@ -28295,7 +28295,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 7,
+    "teamSize": 8,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -28328,7 +28328,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7c996f3a2f99cc3139f3821e758390c21efe8183.png",
     "website": "https://www.novelcare.com",
     "sourceUrl": "https://www.ycombinator.com/companies/novelcare",
-    "location": "New York City, NY, USA; Remote",
+    "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
@@ -28348,7 +28348,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 12,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -30632,9 +30632,9 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 29,
+    "teamSize": 40,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "founders": [
       {
         "name": "Cydney Kim",
@@ -31087,52 +31087,6 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-certainly-health",
-    "source": "yc",
-    "name": "Certainly Health",
-    "description": "Marketplace to book doctors and avoid surprise bills",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/93fd33b253eec852e7690d78d4114094de9ecc0c.png",
-    "website": "https://certainlyhealth.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/certainly-health",
-    "location": "New York City, NY, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2023,
-    "program": "YC Summer 2023",
-    "programSlugs": [
-      "yc-summer-2023"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Kevin Chiu",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/kevin-chiu-20ba902b",
-        "bio": "Co-founder and CEO of Certainly Health. Previously worked at Uber for 7 years, was a founding member of the Uber Health team which grew to 100m in gross bookings in 2 years.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b2b171bb4d0af3e80087f5489259ca537e1f7ba0.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United States",
     "alsoIn": []
   },
   {
@@ -36052,6 +36006,66 @@
       "crunchbase": ""
     },
     "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-bindwell",
+    "source": "yc",
+    "name": "Bindwell",
+    "description": "Solving molecular discovery",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/27909408e945386b5dab99b0a68f5cede01bee40.png",
+    "website": "https://www.bindwell.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/bindwell",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Therapeutics",
+      "AI-powered Drug Discovery",
+      "Biotech",
+      "AI"
+    ],
+    "year": 2025,
+    "program": "YC Winter 2025",
+    "programSlugs": [
+      "yc-winter-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 24,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Tyler Rose",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/tyler-rose-213299222/",
+        "twitter": "https://x.com/tylerarose0",
+        "bio": "CEO @ Bindwell. Former Wolfram Research, background in ML engineering and comp bio research. Interested in using AI to solve big problems.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2d28622ba9477f5c40e8306b933c64a43edb7383.jpg"
+      },
+      {
+        "name": "Navvye Anand",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/navvye-anand/",
+        "twitter": "https://x.com/navvye",
+        "bio": "Founder @ Bindwell: AI Platform for Pesticide R&D. I'm passionate about bioinformatics and AI, exploring the intersection of biology & natural language processing: ex-Caltech student and World Science Scholar.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/093f5c26dd93e9999e55e5097b6c8e8f2f42373b.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-18",
     "country": "United States",
     "alsoIn": []
   },
@@ -42950,6 +42964,54 @@
     "firstSeen": "2026-12-12",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-certainly-health",
+    "source": "yc",
+    "name": "Certainly Health",
+    "description": "Marketplace to book doctors and avoid surprise bills",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/93fd33b253eec852e7690d78d4114094de9ecc0c.png",
+    "website": "https://certainlyhealth.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/certainly-health",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Kevin Chiu",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/kevin-chiu-20ba902b",
+        "bio": "Co-founder and CEO of Certainly Health. Previously worked at Uber for 7 years, was a founding member of the Uber Health team which grew to 100m in gross bookings in 2 years.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b2b171bb4d0af3e80087f5489259ca537e1f7ba0.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-18"
   },
   {
     "id": "yc-gloglo",
@@ -50356,6 +50418,58 @@
     "alsoIn": []
   },
   {
+    "id": "ef-speakset",
+    "source": "ef",
+    "name": "SpeakSet",
+    "description": "Video care over TV for older patients",
+    "logo": "",
+    "website": "",
+    "location": "London",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": "",
+    "program": "Entrepreneur First",
+    "programSlugs": [
+      "ef"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ewan Marshall",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/ewanmarshall/"
+      },
+      {
+        "name": "Adi Kasliwal",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/adityakasliwal/"
+      },
+      {
+        "name": "Matthew Simmonds",
+        "role": "Cofounder",
+        "linkedin": "https://www.linkedin.com/in/matthew-simmonds-58571238/"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom",
+      "investor": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
     "id": "ef-recornea",
     "source": "ef",
     "name": "Recornea",
@@ -51201,58 +51315,6 @@
       "investor": ""
     },
     "country": "Hong Kong",
-    "alsoIn": []
-  },
-  {
-    "id": "ef-speakset",
-    "source": "ef",
-    "name": "SpeakSet",
-    "description": "Video care over TV for older patients.",
-    "logo": "",
-    "website": "",
-    "location": "London",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": "",
-    "program": "Entrepreneur First",
-    "programSlugs": [
-      "ef"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Ewan Marshall",
-        "role": "CEO",
-        "linkedin": "https://www.linkedin.com/in/ewanmarshall/"
-      },
-      {
-        "name": "Adi Kasliwal",
-        "role": "Cofounder",
-        "linkedin": "https://www.linkedin.com/in/adityakasliwal/"
-      },
-      {
-        "name": "Matthew Simmonds",
-        "role": "Cofounder",
-        "linkedin": "https://www.linkedin.com/in/matthew-simmonds-58571238/"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United Kingdom",
-      "investor": ""
-    },
-    "country": "United Kingdom",
     "alsoIn": []
   },
   {

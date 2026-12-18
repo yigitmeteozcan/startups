@@ -12165,7 +12165,7 @@
     "status": "active",
     "teamSize": 150,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Memebox"
     ],
@@ -16424,7 +16424,7 @@
     "status": "active",
     "teamSize": 100,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Luna",
       "Eight"
@@ -33865,7 +33865,8 @@
       "Consumer",
       "Apparel and Cosmetics",
       "Anti-Aging",
-      "Beauty"
+      "Beauty",
+      "Drug discovery"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -43817,7 +43818,7 @@
     "status": "active",
     "teamSize": 103,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "founders": [
       {
         "name": "Femi Aluko",
@@ -46611,6 +46612,56 @@
     "alsoIn": []
   },
   {
+    "id": "yc-shoparoo-ai",
+    "source": "yc",
+    "name": "Shoparoo AI",
+    "description": "AI Personal Shopper",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/192bb58dc1c36f082ebabc526030468ca6bfd658.png",
+    "website": "https://shoparoo.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/shoparoo-ai",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2023,
+    "program": "YC Summer 2023",
+    "programSlugs": [
+      "yc-summer-2023"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Certainly Health"
+    ],
+    "founders": [
+      {
+        "name": "Kevin Chiu",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/kevin-chiu-20ba902b",
+        "bio": "Previously worked at Uber for 7 years, was a founding member of the Uber Health team which grew to 100m in gross bookings in 2 years. Worked on Certainly Health from Oct 2022 through Oct 2026 before pivoting to Shoparoo",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b2b171bb4d0af3e80087f5489259ca537e1f7ba0.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-18",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-webhound",
     "source": "yc",
     "name": "Webhound",
@@ -47332,8 +47383,8 @@
     "id": "yc-nanocorp",
     "source": "yc",
     "name": "NanoCorp",
-    "description": "Autonomous Companies Run by AI Working While You Sleep.",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d7970f5f9c344788556040b8a81a00a576fcef8.png",
+    "description": "Autonomous companies run by AI agents",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfeba1459ae08605748acdf30a85f3eb68455bf0.png",
     "website": "https://nanocorp.so",
     "sourceUrl": "https://www.ycombinator.com/companies/nanocorp",
     "location": "San Francisco, CA, USA",
@@ -52998,7 +53049,7 @@
     "id": "yc-koyal",
     "source": "yc",
     "name": "Koyal",
-    "description": "Agentic AI Filmmaking Platform",
+    "description": "The AI Film Company",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d6be5eec5520358437374d48ae33d4a26eadd56.png",
     "website": "https://koyal.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/koyal",
@@ -53024,7 +53075,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 12,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -53894,7 +53945,7 @@
     "name": "Mirabelle",
     "description": "A little robot that cooks for the whole family.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cc436980e46cf31db1becb970d45954e22fbef68.png",
-    "website": "https://meetmirabelle.com",
+    "website": "https://mirabelle.com/yc",
     "sourceUrl": "https://www.ycombinator.com/companies/mirabelle",
     "location": "Paris, Île-de-France, France",
     "region": "France",
@@ -60819,7 +60870,7 @@
     "name": "Klutter",
     "description": "Price.com's mission is to maximize savings for consumers.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/bb1e58f8-ea5d-4af5-8e3e-2efac936ba11.png",
-    "website": "https://price.com",
+    "website": "https://www.price.com",
     "location": "United States",
     "region": "North America",
     "subregion": "",

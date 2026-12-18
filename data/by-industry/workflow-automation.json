@@ -580,7 +580,7 @@
     "status": "active",
     "teamSize": 250,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Jin Chang",
@@ -863,7 +863,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Whaleform Inc. (product is Whalesync)"
@@ -4288,6 +4288,64 @@
         "twitter": "https://x.com/immichaellin",
         "bio": "Co-Founder and CTO at FlowManual. Previously SWE intern at Dijie, where he built a video-based landing page that scaled revenue from $3K to $336K MRR and reduced latency from 800ms to 100ms. Published CS researcher at UC Santa Cruz, co-authored paper submitted to IEEE IV 2025.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fbb62b7b30790e8c248f3f80ac177a3bb3c451c.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-qlo",
+    "source": "yc",
+    "name": "Qlo",
+    "description": "Underwrite commercial insurance in Copilot or ChatGPT",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6bdf97a8fbe4a8a51a745ce366d9c6c2bfc6d75c.png",
+    "website": "https://www.getqlo.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/qlo",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Insurance",
+      "Workflow Automation",
+      "Enterprise Software",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Ryan Hu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chenshuohu/",
+        "twitter": "https://x.com/hcsfox",
+        "bio": "Founder of Qlo. Previously bootstrapped a B2B product studio to $500K ARR and built a commercial insurance marketplace that received an acquisition offer from a public insurer. Moved from Taiwan to build in the U.S. Studied Electrical Engineering at National Taiwan University before dropping out.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/088d399ab10b6ca1a2786d60505cd551af8dd69a.jpg"
+      },
+      {
+        "name": "Liv Huang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/livhg",
+        "bio": "Co-Founder at Qlo. Previously Cloud Engineer at CuboAi, building scalable backend infrastructure and driving cross-functional AI adoption. Self-taught engineer with an academic background in Counseling and Educational Psychology.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/78b8b2063eb5fea134f67a8cc93fc8d3c4f45897.jpg"
       }
     ],
     "social": {
