@@ -7353,7 +7353,7 @@
     "status": "active",
     "teamSize": 17,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "API Hero"
     ],
@@ -11265,7 +11265,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 12,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "Brickwise AI"
@@ -11933,20 +11933,22 @@
     "alsoIn": []
   },
   {
-    "id": "yc-agentmart",
+    "id": "yc-veriad",
     "source": "yc",
-    "name": "Agentmart",
-    "description": "AI agent marketplace",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
-    "website": "https://agentmart.to",
-    "sourceUrl": "https://www.ycombinator.com/companies/agentmart",
+    "name": "Veriad",
+    "description": "Agents that map enterprise processes and automate them",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/956abe89871cd9b5c4716a597beff29cfd23d9f1.png",
+    "website": "https://veriad.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Consumer",
-      "Marketplace",
-      "AI"
+      "Enterprise",
+      "Automation",
+      "AI",
+      "Marketing",
+      "Advertising"
     ],
     "year": 2026,
     "program": "YC Winter 2026",
@@ -11962,8 +11964,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Veriad",
-      "Supafax"
+      "Supafax",
+      "Agentmart"
     ],
     "founders": [
       {
@@ -11989,7 +11991,6 @@
       "crunchbase": ""
     },
     "extra": {},
-    "firstSeen": "2026-12-02",
     "country": "United Kingdom",
     "alsoIn": []
   },
@@ -12148,62 +12149,6 @@
         "linkedin": "https://linkedin.com/in/frederic-fooks",
         "bio": "Building Dayjob - autonomous AI agents that run transport operations in real time. Previously built Gaea, an ERP for e-waste recyclers, from scratch. Engineering Science at Oxford. Background in AI and Data Science at Deloitte and Capgemini.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/672e6446b91e743c65620f095583212d40c755e2.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United Kingdom",
-    "alsoIn": []
-  },
-  {
-    "id": "yc-juno",
-    "source": "yc",
-    "name": "Juno",
-    "description": "AI Health Assistant for Chronic Illness",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3a72885d00b3ce4174fa9f0ed74a4a9a2a0a0898.png",
-    "website": "https://junocompanion.com/",
-    "sourceUrl": "https://www.ycombinator.com/companies/juno-chat",
-    "location": "London, England, United Kingdom",
-    "region": "United Kingdom",
-    "subregion": "",
-    "tags": [
-      "Healthcare",
-      "Consumer Health and Wellness"
-    ],
-    "year": 2026,
-    "program": "YC Spring 2026",
-    "programSlugs": [
-      "yc-spring-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 4,
-    "isHiring": true,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Marshall Gould",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/marshall-gould/",
-        "twitter": "https://x.com/MarshallJGould",
-        "bio": "Co-Founder & CEO of Juno. MSc in Genomic Medicine from the University of Oxford, ranked 1st. Author of 3 scientific publications and winner of multiple hackathons.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d16fb61945503259a6d3e1cd7d3a826d26ab4c24.jpg"
-      },
-      {
-        "name": "Isaac Tolley",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/isaactolley/",
-        "twitter": "https://x.com/isaactolley_",
-        "bio": "Co-Founder & CTO of Juno. Previously built medical chatbots for the NHS, Founder's Associate at Mimotype (protein engineering) and neuroscience researcher at UCL. Studied Molecular Biology at UCL, ranked 2nd.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f83139574c6a23af84652520a1767c17eb1e64c.jpg"
       }
     ],
     "social": {
@@ -12898,19 +12843,19 @@
     "alsoIn": []
   },
   {
-    "id": "yc-veriad",
+    "id": "yc-agentmart",
     "source": "yc",
-    "name": "Veriad",
-    "description": "AI operating system for advertising",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eaa1f350e1d2268092bb11e534ea52120e4c5b0f.png",
-    "website": "https://veriad.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
+    "name": "Agentmart",
+    "description": "AI agent marketplace",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
+    "website": "https://agentmart.to",
+    "sourceUrl": "https://www.ycombinator.com/companies/agentmart",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Marketing",
-      "Advertising",
+      "Consumer",
+      "Marketplace",
       "AI"
     ],
     "year": 2026,
@@ -12927,6 +12872,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "Veriad",
       "Supafax"
     ],
     "founders": [
@@ -12953,9 +12899,10 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-02",
     "country": "United Kingdom",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-02"
+    "delistedAt": "2026-12-19"
   }
 ]

@@ -2953,6 +2953,9 @@
     "teamSize": 5,
     "isHiring": false,
     "stage": "Early",
+    "formerNames": [
+      "Prtent"
+    ],
     "founders": [
       {
         "name": "Srihan Balaji",
@@ -4918,18 +4921,20 @@
     "alsoIn": []
   },
   {
-    "id": "yc-sparkles",
+    "id": "yc-taskhorse",
     "source": "yc",
-    "name": "Sparkles",
-    "description": "Make everyone on your team an engineer",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2fa726d414c3f4d378fa6af116bb14e3abb29e0f.png",
-    "website": "https://sparkles.dev",
-    "sourceUrl": "https://www.ycombinator.com/companies/sparkles",
+    "name": "Taskhorse",
+    "description": "AI employees for construction",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cfe5f39d4bf199be66acfc8a3e78923bfb889798.png",
+    "website": "https://taskhorse.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/taskhorse",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Engineering, Product and Design"
+      "Real Estate and Construction",
+      "Construction",
+      "AI"
     ],
     "year": 2026,
     "program": "YC Winter 2026",
@@ -4946,7 +4951,9 @@
     "stage": "Early",
     "formerNames": [
       "Litmus",
-      "Flics"
+      "Flics",
+      "Sparkles",
+      "Taskhorse.ai"
     ],
     "founders": [
       {
@@ -4954,7 +4961,7 @@
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/aidaniilbekirov/",
         "twitter": "https://x.com/aidaniil",
-        "bio": "20 | 🇺🇦 I dropped out of University College London to build Sparkles (W26). Previously worked at Iterate.com (founded by Jonas who was previously the co-founder and CTO of Monzo. Backed by OpenAI, Index etc.) and StructuredAI (F25)",
+        "bio": "Building Taskhorse (YC W26) | 🇺🇦 I dropped out of University College London to start the company. Previously worked at Iterate.com (founded by Jonas who was previously the co-founder and CTO of Monzo. Backed by OpenAI, Index etc.) and StructuredAI (F25)",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f07af39014457a4d2ff63358c4e3ccd33c6c034a.jpg"
       }
     ],
@@ -4965,6 +4972,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-19",
     "country": "United States",
     "alsoIn": []
   },
@@ -9798,20 +9806,22 @@
     "alsoIn": []
   },
   {
-    "id": "yc-agentmart",
+    "id": "yc-veriad",
     "source": "yc",
-    "name": "Agentmart",
-    "description": "AI agent marketplace",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
-    "website": "https://agentmart.to",
-    "sourceUrl": "https://www.ycombinator.com/companies/agentmart",
+    "name": "Veriad",
+    "description": "Agents that map enterprise processes and automate them",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/956abe89871cd9b5c4716a597beff29cfd23d9f1.png",
+    "website": "https://veriad.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Consumer",
-      "Marketplace",
-      "AI"
+      "Enterprise",
+      "Automation",
+      "AI",
+      "Marketing",
+      "Advertising"
     ],
     "year": 2026,
     "program": "YC Winter 2026",
@@ -9827,8 +9837,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Veriad",
-      "Supafax"
+      "Supafax",
+      "Agentmart"
     ],
     "founders": [
       {
@@ -9854,7 +9864,6 @@
       "crunchbase": ""
     },
     "extra": {},
-    "firstSeen": "2026-12-02",
     "country": "United Kingdom",
     "alsoIn": []
   },
@@ -11201,19 +11210,72 @@
     "alsoIn": []
   },
   {
-    "id": "yc-veriad",
+    "id": "yc-sparkles",
     "source": "yc",
-    "name": "Veriad",
-    "description": "AI operating system for advertising",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eaa1f350e1d2268092bb11e534ea52120e4c5b0f.png",
-    "website": "https://veriad.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
+    "name": "Sparkles",
+    "description": "Make everyone on your team an engineer",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2fa726d414c3f4d378fa6af116bb14e3abb29e0f.png",
+    "website": "https://sparkles.dev",
+    "sourceUrl": "https://www.ycombinator.com/companies/sparkles",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Litmus",
+      "Flics"
+    ],
+    "founders": [
+      {
+        "name": "Ai Daniil Bekirov",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/aidaniilbekirov/",
+        "twitter": "https://x.com/aidaniil",
+        "bio": "20 | 🇺🇦 I dropped out of University College London to build Sparkles (W26). Previously worked at Iterate.com (founded by Jonas who was previously the co-founder and CTO of Monzo. Backed by OpenAI, Index etc.) and StructuredAI (F25)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f07af39014457a4d2ff63358c4e3ccd33c6c034a.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-19"
+  },
+  {
+    "id": "yc-agentmart",
+    "source": "yc",
+    "name": "Agentmart",
+    "description": "AI agent marketplace",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
+    "website": "https://agentmart.to",
+    "sourceUrl": "https://www.ycombinator.com/companies/agentmart",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Marketing",
-      "Advertising",
+      "Consumer",
+      "Marketplace",
       "AI"
     ],
     "year": 2026,
@@ -11230,6 +11292,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "Veriad",
       "Supafax"
     ],
     "founders": [
@@ -11256,9 +11319,10 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-02",
     "country": "United Kingdom",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-02"
+    "delistedAt": "2026-12-19"
   }
 ]

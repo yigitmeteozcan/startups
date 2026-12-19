@@ -1277,7 +1277,7 @@
     "status": "active",
     "teamSize": 20,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "1build"
     ],
@@ -4568,6 +4568,62 @@
     "alsoIn": []
   },
   {
+    "id": "yc-taskhorse",
+    "source": "yc",
+    "name": "Taskhorse",
+    "description": "AI employees for construction",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cfe5f39d4bf199be66acfc8a3e78923bfb889798.png",
+    "website": "https://taskhorse.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/taskhorse",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Real Estate and Construction",
+      "Construction",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Litmus",
+      "Flics",
+      "Sparkles",
+      "Taskhorse.ai"
+    ],
+    "founders": [
+      {
+        "name": "Ai Daniil Bekirov",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/aidaniilbekirov/",
+        "twitter": "https://x.com/aidaniil",
+        "bio": "Building Taskhorse (YC W26) | 🇺🇦 I dropped out of University College London to start the company. Previously worked at Iterate.com (founded by Jonas who was previously the co-founder and CTO of Monzo. Backed by OpenAI, Index etc.) and StructuredAI (F25)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f07af39014457a4d2ff63358c4e3ccd33c6c034a.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-19",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-libra-robotics",
     "source": "yc",
     "name": "Libra Robotics",
@@ -5183,7 +5239,7 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0df819d609df4c8e15ebdc21bbc1f518d56e52d8.png",
     "website": "https://subvysion.com",
     "sourceUrl": "https://www.ycombinator.com/companies/subvysion",
-    "location": "Philadelphia, PA, USA",
+    "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [

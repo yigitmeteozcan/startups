@@ -1,21 +1,21 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-18._
+_Auto-generated from the dataset on 2026-12-19._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,393** |
+| Total companies | **23,396** |
 | 🦄 Unicorns ($1B+) | **123** |
-| 💰 Exits | **2951** |
+| 💰 Exits | **2952** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,117** |
+| 👤 Founder profiles | **22,121** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,461 |
+| yc | 6,464 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | 500 | 2,244 |
@@ -49,7 +49,7 @@ _Auto-generated from the dataset on 2026-12-18._
 2012  ██████░░░░░░░░░░░░░░░░░░░░░░ 380
 2013  ██████░░░░░░░░░░░░░░░░░░░░░░ 375
 2014  ████████░░░░░░░░░░░░░░░░░░░░ 518
-2015  ███████████░░░░░░░░░░░░░░░░░ 754
+2015  ███████████░░░░░░░░░░░░░░░░░ 755
 2016  ████████████░░░░░░░░░░░░░░░░ 824
 2017  █████████████░░░░░░░░░░░░░░░ 890
 2018  ██████████████░░░░░░░░░░░░░░ 959
@@ -60,15 +60,15 @@ _Auto-generated from the dataset on 2026-12-18._
 2023  ███████████████████████████░ 1791
 2024  ████████████████████████████ 1858
 2025  ██████████████████████░░░░░░ 1430
-2026  ███████████████████░░░░░░░░░ 1257
-2027  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 35
+2026  ███████████████████░░░░░░░░░ 1258
+2027  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 36
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
 ## Top countries
-1. **United States** — 12215
+1. **United States** — 12219
 2. **Japan** — 2851
-3. **United Kingdom** — 1238
+3. **United Kingdom** — 1237
 4. **Canada** — 826
 5. **India** — 519
 6. **Singapore** — 484
@@ -117,12 +117,12 @@ _Auto-generated from the dataset on 2026-12-18._
 15. **YC Winter 2020** — 229
 
 ## Top industries
-1. **Fintech** — 2967
-2. **AI** — 1988
+1. **Fintech** — 2968
+2. **AI** — 1989
 3. **SaaS** — 1768
 4. **Artificial intelligence and machine learning** — 1685
 5. **Mobile** — 1164
-6. **Consumer** — 1138
+6. **Consumer** — 1139
 7. **Healthcare** — 1024
 8. **Infrastructure** — 785
 9. **Developer Tools** — 761
@@ -140,14 +140,14 @@ _Auto-generated from the dataset on 2026-12-18._
 
 ## By region
 1. **Americas** — 5696
-2. **United States of America** — 4825
+2. **United States of America** — 4829
 3. **Asia** — 3112
 4. **Europe** — 1028
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 228
+9. **United Kingdom** — 227
 10. **Canada** — 218
 11. **India** — 217
 12. **Latin America** — 163

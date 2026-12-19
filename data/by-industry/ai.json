@@ -34782,7 +34782,7 @@
     "status": "active",
     "teamSize": 17,
     "isHiring": false,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "API Hero"
     ],
@@ -39675,7 +39675,7 @@
     "status": "active",
     "teamSize": 15,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Conrad Lilleness",
@@ -50046,7 +50046,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 8,
+    "teamSize": 10,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -82187,7 +82187,7 @@
     "id": "yc-ghosteye",
     "source": "yc",
     "name": "GhostEye",
-    "description": "Your always-on red team.",
+    "description": "Agentic Workforce Security",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5e189bef77c95ad81a23c2a379e641dd9f19e141.png",
     "website": "https://ghosteye.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/ghosteye",
@@ -82210,7 +82210,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 6,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -91144,6 +91144,62 @@
     "alsoIn": []
   },
   {
+    "id": "yc-taskhorse",
+    "source": "yc",
+    "name": "Taskhorse",
+    "description": "AI employees for construction",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cfe5f39d4bf199be66acfc8a3e78923bfb889798.png",
+    "website": "https://taskhorse.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/taskhorse",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Real Estate and Construction",
+      "Construction",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Litmus",
+      "Flics",
+      "Sparkles",
+      "Taskhorse.ai"
+    ],
+    "founders": [
+      {
+        "name": "Ai Daniil Bekirov",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/aidaniilbekirov/",
+        "twitter": "https://x.com/aidaniil",
+        "bio": "Building Taskhorse (YC W26) | 🇺🇦 I dropped out of University College London to start the company. Previously worked at Iterate.com (founded by Jonas who was previously the co-founder and CTO of Monzo. Backed by OpenAI, Index etc.) and StructuredAI (F25)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f07af39014457a4d2ff63358c4e3ccd33c6c034a.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-19",
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "yc-q2q",
     "source": "yc",
     "name": "Q2Q",
@@ -93080,20 +93136,22 @@
     "alsoIn": []
   },
   {
-    "id": "yc-agentmart",
+    "id": "yc-veriad",
     "source": "yc",
-    "name": "Agentmart",
-    "description": "AI agent marketplace",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
-    "website": "https://agentmart.to",
-    "sourceUrl": "https://www.ycombinator.com/companies/agentmart",
+    "name": "Veriad",
+    "description": "Agents that map enterprise processes and automate them",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/956abe89871cd9b5c4716a597beff29cfd23d9f1.png",
+    "website": "https://veriad.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
     "location": "London, England, United Kingdom",
     "region": "United Kingdom",
     "subregion": "",
     "tags": [
-      "Consumer",
-      "Marketplace",
-      "AI"
+      "Enterprise",
+      "Automation",
+      "AI",
+      "Marketing",
+      "Advertising"
     ],
     "year": 2026,
     "program": "YC Winter 2026",
@@ -93109,8 +93167,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Veriad",
-      "Supafax"
+      "Supafax",
+      "Agentmart"
     ],
     "founders": [
       {
@@ -93136,7 +93194,6 @@
       "crunchbase": ""
     },
     "extra": {},
-    "firstSeen": "2026-12-02",
     "country": "United Kingdom",
     "alsoIn": []
   },
@@ -94889,7 +94946,7 @@
     "id": "yc-superlog",
     "source": "yc",
     "name": "Superlog",
-    "description": "Make software self-healing",
+    "description": "Find the bugs your monitoring misses.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/96347d910b359b8008029da5fa69b30000efd6d0.png",
     "website": "https://superlog.sh/",
     "sourceUrl": "https://www.ycombinator.com/companies/superlog",
@@ -112571,7 +112628,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 3,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -113136,8 +113193,8 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
-    "isHiring": false,
+    "teamSize": 5,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -113328,6 +113385,69 @@
     "firstSeen": "2026-12-18",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-agentmart",
+    "source": "yc",
+    "name": "Agentmart",
+    "description": "AI agent marketplace",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png",
+    "website": "https://agentmart.to",
+    "sourceUrl": "https://www.ycombinator.com/companies/agentmart",
+    "location": "London, England, United Kingdom",
+    "region": "United Kingdom",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Marketplace",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Winter 2026",
+    "programSlugs": [
+      "yc-winter-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Veriad",
+      "Supafax"
+    ],
+    "founders": [
+      {
+        "name": "Rohan Mahendraker",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rohanmahen/",
+        "twitter": "https://x.com/mahendrakerr",
+        "bio": "Rohan is the co-founder and CEO of Veriad. He is a self-taught software engineer and has built and sold compliance software to Fortune 500s. Before Veriad, Rohan was a founding engineer at CoLoop (YC S21), where he built their eval suite and AI agent.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a689f842d39bea432b3837aaa818059e77b62ee8.jpg"
+      },
+      {
+        "name": "Anton Muratov",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antonmuratov/",
+        "bio": "Anton is the co-founder and Chief Commercial Officer of Veriad. He previously closed 7-figure deals with the largest bank in the US, the largest fashion group in the world, and advised Fortune 500s on regulatory policy. Before Veriad he advised YC startups and 9-figure scale-ups on GTM. In a previous life he was a competitive long-distance runner.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0513900b0effe38e04606f4b39789d6f4a06c8c0.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-02",
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-19"
   },
   {
     "id": "yc-reworkd",
@@ -114109,67 +114229,6 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-06"
-  },
-  {
-    "id": "yc-veriad",
-    "source": "yc",
-    "name": "Veriad",
-    "description": "AI operating system for advertising",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eaa1f350e1d2268092bb11e534ea52120e4c5b0f.png",
-    "website": "https://veriad.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/veriad",
-    "location": "London, England, United Kingdom",
-    "region": "United Kingdom",
-    "subregion": "",
-    "tags": [
-      "Marketing",
-      "Advertising",
-      "AI"
-    ],
-    "year": 2026,
-    "program": "YC Winter 2026",
-    "programSlugs": [
-      "yc-winter-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": false,
-    "stage": "Early",
-    "formerNames": [
-      "Supafax"
-    ],
-    "founders": [
-      {
-        "name": "Rohan Mahendraker",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/rohanmahen/",
-        "twitter": "https://x.com/mahendrakerr",
-        "bio": "Rohan is the co-founder and CEO of Veriad. He is a self-taught software engineer and has built and sold compliance software to Fortune 500s. Before Veriad, Rohan was a founding engineer at CoLoop (YC S21), where he built their eval suite and AI agent.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a689f842d39bea432b3837aaa818059e77b62ee8.jpg"
-      },
-      {
-        "name": "Anton Muratov",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/antonmuratov/",
-        "bio": "Anton is the co-founder and Chief Commercial Officer of Veriad. He previously closed 7-figure deals with the largest bank in the US, the largest fashion group in the world, and advised Fortune 500s on regulatory policy. Before Veriad he advised YC startups and 9-figure scale-ups on GTM. In a previous life he was a competitive long-distance runner.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0513900b0effe38e04606f4b39789d6f4a06c8c0.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "country": "United Kingdom",
-    "alsoIn": [],
-    "listed": false,
-    "delistedAt": "2026-12-02"
   },
   {
     "id": "yc-neoncoral",
