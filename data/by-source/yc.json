@@ -46484,7 +46484,7 @@
     "status": "active",
     "teamSize": 12,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Confident Cannabis"
     ],
@@ -85826,7 +85826,7 @@
     "status": "active",
     "teamSize": 250,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "JetLenses"
     ],
@@ -116301,7 +116301,7 @@
     "status": "active",
     "teamSize": 20,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "1build"
     ],
@@ -136689,7 +136689,7 @@
     "status": "active",
     "teamSize": 75,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Inspectify (formerly Home Inspections App)"
     ],
@@ -142149,7 +142149,7 @@
     "status": "active",
     "teamSize": 1300,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "topCompany": true,
     "formerNames": [
       "KiranaKart"
@@ -142205,7 +142205,7 @@
     "status": "active",
     "teamSize": 8,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "PingLend"
     ],
@@ -148283,7 +148283,7 @@
     "status": "active",
     "teamSize": 50,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "Quota Lab, Inc."
     ],
@@ -161326,7 +161326,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Crowdware Labs Private Limited"
@@ -218118,7 +218118,7 @@
     "status": "active",
     "teamSize": 17,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "formerNames": [
       "API Hero"
     ],
@@ -226390,7 +226390,7 @@
     "status": "active",
     "teamSize": 28,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Ianai Urwicz",
@@ -255152,7 +255152,7 @@
     "id": "yc-prosights",
     "source": "yc",
     "name": "ProSights",
-    "description": "Data services for finance and operations at PE-backed companies.",
+    "description": "AI value creation partner for private equity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7af3ebc3d01b55f1bcbe3d6c0c7f7edbaae31b20.png",
     "website": "https://prosights.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/prosights",
@@ -258225,7 +258225,7 @@
     "status": "active",
     "teamSize": 6,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Philip Koenig",
@@ -291649,7 +291649,7 @@
     "status": "active",
     "teamSize": 7,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Cornelius Schramm",
@@ -318025,7 +318025,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 2,
+    "teamSize": 8,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -319677,7 +319677,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 6,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -320042,7 +320042,7 @@
     "id": "yc-lexius",
     "source": "yc",
     "name": "Lexius",
-    "description": "AI for Corporate Security Cameras",
+    "description": "Checkout loss prevention for retail",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3f713f0f123c886d7ce59127e88d9c062f767183.png",
     "website": "https://www.lexius.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/lexius",
@@ -320050,7 +320050,10 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Security"
+      "Retail",
+      "SaaS",
+      "Security",
+      "AI"
     ],
     "year": 2026,
     "program": "YC Winter 2026",
@@ -332905,6 +332908,69 @@
     "alsoIn": []
   },
   {
+    "id": "yc-microsandbox",
+    "source": "yc",
+    "name": "microsandbox",
+    "description": "a computer for AI agents, wherever you need it.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/69b72505a52869639763c1ddb9d220f7d77bd84f.png",
+    "website": "https://microsandbox.dev",
+    "sourceUrl": "https://www.ycombinator.com/companies/microsandbox",
+    "location": "Remote",
+    "region": "Remote",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Developer Tools",
+      "Open Source",
+      "Infrastructure"
+    ],
+    "year": 2027,
+    "program": "YC Spring 2027",
+    "programSlugs": [
+      "yc-spring-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Super Rad Company (previously Zerocore AI)",
+      "Super Rad Company"
+    ],
+    "founders": [
+      {
+        "name": "Stephen Akinyemi",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/appcypher",
+        "twitter": "https://x.com/theappcypher",
+        "bio": "previously worked on sandboxes and compilers. i like building open-source tools in rust that make compute portable anywhere.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/911833f9338a2316c74d075fa636eae0b55683b9.jpg"
+      },
+      {
+        "name": "Tochukwu Nkemdilim",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/toksdotdev",
+        "twitter": "https://x.com/toksdotdev",
+        "bio": "previously built WARP at cloudflare across millions of devices, where i led post-quantum encryption adoption. i enjoy working close to the metal and making low-level infrastructure easier to use.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c97f1e2cb4d4802952505998cf26dcf603013783.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-20",
+    "country": "",
+    "alsoIn": []
+  },
+  {
     "id": "yc-zolvo",
     "source": "yc",
     "name": "Zolvo",
@@ -335115,7 +335181,7 @@
     "status": "active",
     "teamSize": 12,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Yugesh Kothari",
@@ -345033,7 +345099,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 4,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [

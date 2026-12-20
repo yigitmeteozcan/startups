@@ -1,21 +1,21 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-19._
+_Auto-generated from the dataset on 2026-12-20._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,396** |
+| Total companies | **23,397** |
 | 🦄 Unicorns ($1B+) | **123** |
 | 💰 Exits | **2952** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,121** |
+| 👤 Founder profiles | **22,123** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,464 |
+| yc | 6,465 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | 500 | 2,244 |
@@ -61,7 +61,7 @@ _Auto-generated from the dataset on 2026-12-19._
 2024  ████████████████████████████ 1858
 2025  ██████████████████████░░░░░░ 1430
 2026  ███████████████████░░░░░░░░░ 1258
-2027  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 36
+2027  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 37
 2018.11  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 ```
 
@@ -118,17 +118,17 @@ _Auto-generated from the dataset on 2026-12-19._
 
 ## Top industries
 1. **Fintech** — 2968
-2. **AI** — 1989
-3. **SaaS** — 1768
+2. **AI** — 1990
+3. **SaaS** — 1769
 4. **Artificial intelligence and machine learning** — 1685
 5. **Mobile** — 1164
 6. **Consumer** — 1139
 7. **Healthcare** — 1024
-8. **Infrastructure** — 785
-9. **Developer Tools** — 761
+8. **Infrastructure** — 786
+9. **Developer Tools** — 762
 10. **Industrials** — 720
 11. **Health & Longevity** — 660
-12. **Engineering, Product and Design** — 639
+12. **Engineering, Product and Design** — 640
 13. **Insurtech** — 557
 14. **Climate tech** — 540
 15. **Health** — 537
@@ -159,8 +159,8 @@ _Auto-generated from the dataset on 2026-12-19._
 18. **France** — 82
 19. **Mexico** — 77
 20. **Oceania** — 74
-21. **Germany** — 74
-22. **Remote** — 73
+21. **Remote** — 74
+22. **Germany** — 74
 23. **Brazil** — 69
 24. **Singapore** — 53
 25. **Nigeria** — 44
