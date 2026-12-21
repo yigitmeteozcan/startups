@@ -115174,7 +115174,7 @@
     "status": "active",
     "teamSize": 10,
     "isHiring": false,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Nick Gulino",
@@ -130510,7 +130510,7 @@
     "name": "Stably AI (Orca)",
     "description": "We make Orca, MIT open source terminal-based agent orchestrator",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7522b24d3853d0b79cebe72798f4a3a33c54ac27.png",
-    "website": "http://onorca.dev/",
+    "website": "http://orca.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/stably-ai-orca",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -130518,10 +130518,12 @@
     "tags": [
       "Engineering, Product and Design",
       "Developer Tools",
+      "Chatbot",
+      "Open Source",
+      "AI",
       "SaaS",
       "DevOps",
-      "Web Development",
-      "AI"
+      "Web Development"
     ],
     "year": 2022,
     "program": "YC Winter 2022",
@@ -145226,7 +145228,7 @@
     "id": "yc-aragorn-ai",
     "source": "yc",
     "name": "Aragorn AI",
-    "description": "Operating system for HR in the AI era",
+    "description": "AI-native People Data Platform: analytics, agents, and integrations",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/71fdeba4362bbaf84ad5daabdcf353ee6cf87f0e.png",
     "website": "https://www.aragorn.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/aragorn-ai",
@@ -149432,7 +149434,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 8,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Miracle Health"
@@ -162594,7 +162596,7 @@
     "id": "yc-baud",
     "source": "yc",
     "name": "Baud",
-    "description": "AI chips purpose-built for media and world models",
+    "description": "AI chips purpose-built for world models and media generation",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2ea89d0878c367c79b3a58c19eb1323a648e3f38.png",
     "website": "https://baudlabs.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/baud",
@@ -182770,7 +182772,7 @@
     "id": "yc-domu-technology-inc",
     "source": "yc",
     "name": "Domu Technology Inc.",
-    "description": "AI Agents for collections",
+    "description": "AI Agents for financial services ",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9f79a6b55a8ecb1f2df2490b9567644b34d67880.png",
     "website": "https://www.domu.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/domu-technology-inc",
@@ -182794,9 +182796,9 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 50,
+    "teamSize": 95,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "founders": [
       {
         "name": "Camila Zancanella",
@@ -184342,9 +184344,9 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 450,
+    "teamSize": 600,
     "isHiring": true,
-    "stage": "Growth",
+    "stage": "Early",
     "formerNames": [
       "Corgi Insurance"
     ],
@@ -214962,21 +214964,24 @@
     "alsoIn": []
   },
   {
-    "id": "yc-bidflow",
+    "id": "yc-wye-power",
     "source": "yc",
-    "name": "Bidflow",
-    "description": "Revolutionizing the Electrification Buildout",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb5bdff2af780675e7950b4a0fb5dcad2dfdc802.png",
-    "website": "https://usebidflow.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/bidflow",
+    "name": "Wye Power",
+    "description": "AI-Enabled Power Equipment Manufacturer",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7a8eeae9079ae55d422877a5ef89e29c35e1d2e1.png",
+    "website": "https://wyepower.co",
+    "sourceUrl": "https://www.ycombinator.com/companies/wye-power",
     "location": "New York City, NY, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "Real Estate and Construction",
-      "Construction",
+      "Industrials",
+      "Manufacturing and Robotics",
+      "Hardware",
+      "Robotics",
       "Supply Chain",
-      "Infrastructure"
+      "Infrastructure",
+      "AI"
     ],
     "year": 2025,
     "program": "YC Summer 2025",
@@ -214988,12 +214993,13 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 1,
+    "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Playdo.ai",
-      "Ghostship"
+      "Ghostship",
+      "Bidflow"
     ],
     "founders": [
       {
@@ -215001,15 +215007,8 @@
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/jc10/",
         "twitter": "https://x.com/jesse_choe10",
-        "bio": "Building something new...",
+        "bio": "CEO @ Wye Power. Previously built AI software for electrical preconstruction. Dropped out of college at 18 and made money dropshipping products from Asia in high school. USACO Platinum qualifier.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/276cdba5f34855dd6f1a2ba04d73fff38c6322eb.jpg"
-      },
-      {
-        "name": "Gautham Ramachandran",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/gautham-ramachandran-74b5712a4/",
-        "bio": "taking care of change orders",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7f61fd9ece592bdfecd3b2104c37e873db832e7d.jpg"
       }
     ],
     "social": {
@@ -215019,6 +215018,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "firstSeen": "2026-12-21",
     "country": "United States",
     "alsoIn": []
   },
@@ -238152,7 +238152,7 @@
     "name": "Turnstone",
     "description": "The best model-agnostic Grokbot alternative",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8528dc5356d34874754177b62c6cd98db803cc06.png",
-    "website": "https://myturnstone.ai",
+    "website": "https://turnstone.bot",
     "sourceUrl": "https://www.ycombinator.com/companies/turnstone",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -239193,7 +239193,7 @@
     "id": "yc-voygr",
     "source": "yc",
     "name": "VOYGR",
-    "description": "The real-world intelligence and action layer",
+    "description": "Real-world place intelligence & actions",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f0f0bf8a667e6a150380872419b6209ced7f1423.png",
     "website": "https://voygr.tech",
     "sourceUrl": "https://www.ycombinator.com/companies/voygr",
@@ -245568,7 +245568,7 @@
     "source": "yc",
     "name": "tday.com",
     "description": "AI-recorded Screen Studio style editable demos",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/11f7488d0548322a82b9ac20d3e104f6d320b6e9.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a90d9708a4625cd02508dc82642cc0d2b2d7de55.png",
     "website": "https://tday.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tdaycom",
     "location": "San Francisco, CA, USA",
@@ -251071,7 +251071,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {
@@ -271391,7 +271391,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 1,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -273270,6 +273270,69 @@
     "firstSeen": "2026-12-03",
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-bidflow",
+    "source": "yc",
+    "name": "Bidflow",
+    "description": "Revolutionizing the Electrification Buildout",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb5bdff2af780675e7950b4a0fb5dcad2dfdc802.png",
+    "website": "https://usebidflow.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/bidflow",
+    "location": "New York City, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Real Estate and Construction",
+      "Construction",
+      "Supply Chain",
+      "Infrastructure"
+    ],
+    "year": 2025,
+    "program": "YC Summer 2025",
+    "programSlugs": [
+      "yc-summer-2025"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 1,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Playdo.ai",
+      "Ghostship"
+    ],
+    "founders": [
+      {
+        "name": "Jesse Choe",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/jc10/",
+        "twitter": "https://x.com/jesse_choe10",
+        "bio": "Building something new...",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/276cdba5f34855dd6f1a2ba04d73fff38c6322eb.jpg"
+      },
+      {
+        "name": "Gautham Ramachandran",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/gautham-ramachandran-74b5712a4/",
+        "bio": "taking care of change orders",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7f61fd9ece592bdfecd3b2104c37e873db832e7d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-21"
   },
   {
     "id": "yc-shape-shapescale",
