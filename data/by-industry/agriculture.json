@@ -38,14 +38,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/farmlogs",
+      "twitter": "https://x.com/farmlogs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/farmlogs"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2011
   },
   {
     "id": "yc-edyn",
@@ -88,7 +89,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/edyn"
     },
     "extra": {},
     "country": "United States",
@@ -135,9 +136,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/terravion",
+      "facebook": "https://www.facebook.com/terravion",
+      "crunchbase": "https://www.crunchbase.com/organization/terravion"
     },
     "extra": {},
     "country": "United States",
@@ -191,7 +192,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/glowing-plant"
     },
     "extra": {},
     "country": "United States",
@@ -201,7 +202,7 @@
     "id": "yc-tule",
     "source": "yc",
     "name": "Tule",
-    "description": "Help farmers make irrigation decisions with sensors / computer vision ",
+    "description": "Help farmers make irrigation decisions with sensors / computer vision",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/62c49ceac2dca396a7612ae66ae36ebcc4791a10.png",
     "website": "http://tuletechnologies.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tule",
@@ -254,11 +255,13 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tule",
+      "github": "https://github.com/tuletech"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-grubmarket",
@@ -284,7 +287,7 @@
       "yc-winter-2015"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -301,14 +304,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/grubmarket-inc-",
+      "twitter": "https://x.com/grubmarket",
+      "facebook": "https://www.facebook.com/grubmarket",
+      "crunchbase": "https://www.crunchbase.com/organization/grubmarket-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "latestNews": {
+      "title": "GrubMarket raises $50M at $3.5B+ valuation to build AI for the $1 trillion food-distribution industry | TechCrunch",
+      "url": "https://techcrunch.com/2025/03/18/grubmarket-raises-50m-at-a-3-5b-valuation-to-build-ai-for-the-1-trillion-food-distribution-industry/",
+      "date": "2025-03-18"
+    }
   },
   {
     "id": "yc-thrive-agritech",
@@ -352,14 +361,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/transcend-lighting",
+      "twitter": "https://x.com/thriveagritech",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/transcend-lighting"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-picktrace",
@@ -406,14 +416,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/picktrace",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/picktrace",
+      "crunchbase": "https://www.crunchbase.com/organization/picktrace"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-inevitable-tech",
@@ -465,14 +476,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/iron-ox",
+      "twitter": "https://x.com/ironoxfarms",
+      "facebook": "https://www.facebook.com/ironoxfarms",
+      "crunchbase": "https://www.crunchbase.com/organization/iron-ox",
+      "github": "https://github.com/iron-ox"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Leading Ag-Tech Startup Iron Ox Closes $53 Million Investment Round Led by Breakthrough Energy Ventures - IronOx",
+      "url": "https://ironox.com/leading-ag-tech-startup-iron-ox-closes-53-million-investment-round-led-by-breakthrough-energy-ventures/",
+      "date": "2021-09-22"
+    }
   },
   {
     "id": "yc-kisan-network",
@@ -521,20 +539,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/kisan-network",
+      "twitter": "https://x.com/kisannetwork",
+      "facebook": "https://www.facebook.com/kisannetwork",
+      "crunchbase": "https://www.crunchbase.com/organization/kisan-network"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-trade",
     "source": "yc",
     "name": "Trade",
-    "description": "We're building Africa's Commodity Exchange. ",
+    "description": "We're building Africa's Commodity Exchange.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.tradeghana.co",
     "sourceUrl": "https://www.ycombinator.com/companies/trade",
@@ -572,7 +591,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/trade"
     },
     "extra": {},
     "country": "United States",
@@ -622,14 +641,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/bountifulag",
+      "twitter": "https://x.com/BountifulAg",
+      "facebook": "https://www.facebook.com/BountifulAg",
+      "crunchbase": "https://www.crunchbase.com/organization/vinsight",
+      "github": "https://github.com/VinsightCo"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "openRoles": 1
   },
   {
     "id": "yc-cowlar",
@@ -680,7 +702,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cowlar"
     },
     "extra": {},
     "country": "United States",
@@ -739,20 +761,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/releaf-africa",
+      "twitter": "https://x.com/ReleafAfrica",
+      "facebook": "https://www.facebook.com/releaf.africa",
+      "crunchbase": "https://www.crunchbase.com/organization/releaf"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "How this Nigerian-American founder raised over $10 million for his agritech startup",
+      "url": "https://techpoint.africa/2023/01/26/releaf-ikenna-nzewi-venture-capital/",
+      "date": "2023-01-26"
+    }
   },
   {
     "id": "yc-entocycle",
     "source": "yc",
     "name": "Entocycle",
-    "description": "Automated factory to produce insect protein for farm animals. ",
+    "description": "Automated factory to produce insect protein for farm animals.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/77b874ac9781fd250a87c93763a6aa583b29734e.png",
     "website": "https://www.entocycle.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/entocycle",
@@ -787,13 +815,18 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Entocycle",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/entocycle"
     },
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "latestNews": {
+      "title": "Entocycle grabs $5 million for its insect breeding technology • TechCrunch",
+      "url": "https://techcrunch.com/2023/01/31/entocycle-grabs-5-million-for-its-insect-breeding-technology/",
+      "date": "2023-01-31"
+    },
     "rounds": [
       {
         "date": "2023-01-31",
@@ -874,14 +907,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/18059383",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pyka"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "World's largest pilotless cargo drone Pyka zips $40M Series B to spread wings in defense — TFN",
+      "url": "https://techfundingnews.com/pyka-raises-40m-to-expand-autonomous-electric-aircraft/",
+      "date": "2024-09-23"
+    }
   },
   {
     "id": "yc-modular-science",
@@ -920,10 +959,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/modular-science",
+      "twitter": "https://x.com/modularscience",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/modular-science"
     },
     "extra": {},
     "country": "United States",
@@ -977,10 +1016,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beanstalk-inc",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beanstalk-16c1"
     },
     "extra": {},
     "country": "United States",
@@ -1039,10 +1078,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ovipost",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ovipost"
     },
     "extra": {},
     "country": "United States",
@@ -1093,14 +1132,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bear-flag-robotics",
+      "twitter": "https://x.com/BFRobotics",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bear-flag-robotics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "John Deere buys autonomous tractor startup Bear Flag Robotics – TechCrunch",
+      "url": "https://techcrunch.com/2021/08/05/john-deere-buys-autonomous-tractor-startup-bear-flag-robotics/",
+      "date": "2021-08-05"
+    }
   },
   {
     "id": "yc-four-growers",
@@ -1147,14 +1191,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/four-growers-inc",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/four-growers"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "YC-backed Four Growers builds robots to help solve greenhouse labor shortages | TechCrunch",
+      "url": "https://techcrunch.com/2024/11/20/yc-backed-four-growers-builds-robots-to-help-solve-greenhouse-labor-shortages/",
+      "date": "2024-11-20"
+    }
   },
   {
     "id": "yc-enveritas",
@@ -1196,14 +1245,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/enveritas",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/enveritas",
+      "github": "https://github.com/enveritas"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-thrive-agric",
@@ -1249,14 +1300,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/thriveagric",
+      "twitter": "https://x.com/thriveagric",
+      "facebook": "https://www.facebook.com/thriveagric",
+      "crunchbase": "https://www.crunchbase.com/organization/thrive-agric",
+      "github": "https://github.com/ThriveAgric"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-boost-biomes",
@@ -1306,7 +1359,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/boost-biomes"
     },
     "extra": {},
     "country": "United States",
@@ -1367,14 +1420,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/urbankisaan",
+      "twitter": "https://x.com/urbankisaan",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/urbankisaan"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Y Combinator Backed UrbanKisaan Receives Investment From BASF VC",
+      "url": "https://inc42.com/buzz/y-combinator-backed-urbankisaan-receives-investment-from-basf-vc/",
+      "date": "2021-07-13"
+    }
   },
   {
     "id": "yc-living-carbon",
@@ -1416,14 +1475,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/living-carbon",
+      "twitter": "https://x.com/living_carbon",
+      "facebook": "https://www.facebook.com/Living-Carbon-100323281604633",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Living Carbon Announces Agreement with Microsoft for 1.4 Million Tonnes of Carbon Removal from Reforestation of Former Mine Lands in Appalachia",
+      "url": "https://finance.yahoo.com/news/living-carbon-announces-agreement-microsoft-120000460.html",
+      "date": "2025-04-21"
+    }
   },
   {
     "id": "yc-milkrun",
@@ -1467,14 +1533,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/milkrun",
+      "twitter": "https://x.com/localmilkrun",
+      "facebook": "https://www.facebook.com/localmilkrun",
+      "crunchbase": "https://www.crunchbase.com/organization/milkrun"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-instacrops",
@@ -1515,14 +1582,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/instacrops",
+      "twitter": "https://x.com/instacrops",
+      "facebook": "https://www.facebook.com/instacrops",
+      "crunchbase": "https://www.crunchbase.com/organization/instacrops"
     },
     "extra": {},
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-micro-meat",
@@ -1585,7 +1653,13 @@
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "New Partnership Will Grow Micro Meat's Cultivated Meat In Outer Space",
+      "url": "https://www.greenqueen.com.hk/micro-meats-cultivated-meat-outer-space/",
+      "date": "2022-10-10"
+    }
   },
   {
     "id": "yc-shinkei-systems",
@@ -1628,14 +1702,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shinkeisystems",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Our 11 favorite companies from YC's S22 Demo Day: Part 1 • TechCrunch",
+      "url": "https://techcrunch.com/2022/09/07/11-favorite-yc-demo-day-s22-startups/",
+      "date": "2022-09-07"
+    }
   },
   {
     "id": "yc-alga-biosciences",
@@ -1691,14 +1772,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alga-biosciences",
+      "twitter": "https://x.com/algabiosciences",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alga-biosciences"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Alga Biosciences wants to help climate change, one bovine burp at a time | TechCrunch",
+      "url": "https://techcrunch.com/2023/04/06/alga-biosciences-series-seed/",
+      "date": "2023-04-06"
+    }
   },
   {
     "id": "yc-hedgehog-hedgehogfoods-com",
@@ -1760,7 +1848,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-ohmic-biosciences",
@@ -1811,14 +1901,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ohmic-biosciences",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-feanix-biotechnologies",
@@ -1865,20 +1956,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/feanix-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-precip",
     "source": "yc",
     "name": "Precip",
-    "description": "High precision AI weather ",
+    "description": "High precision AI weather",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ce5bdc762563a51d03ff83ec08044222b14c450e.png",
     "website": "https://precip.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/precip",
@@ -1923,13 +2016,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/getprecip",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/precip"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-acx",
@@ -1983,14 +2078,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/acxtherapeutics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-silurian",
@@ -2035,22 +2131,30 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/silurianai",
+      "twitter": "https://x.com/SilurianAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/silurian-ai"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2024,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "AI Startups Urge Congress to Preserve Access to Weather Data",
+      "url": "https://www.riskmarketnews.com/ai-startups-urge-congress-to-preserve-access-to-weather-data/",
+      "date": "2025-07-21"
+    }
   },
   {
     "id": "yc-red-barn-robotics",
     "source": "yc",
     "name": "Red Barn Robotics",
-    "description": "A Roomba for weeds on a farm. ",
+    "description": "A Roomba for weeds on a farm.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f9fea0321812586f595ebfa63ebe19d45c322ad2.png",
     "website": "https://www.redbarnrobotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/red-barn-robotics",
@@ -2098,14 +2202,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/red-barn-robotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-nexa-labs",
@@ -2158,14 +2264,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nexafarm",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Diana Hu"
   },
   {
     "id": "yc-brumby",
@@ -2212,7 +2320,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/105884860",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2221,7 +2329,14 @@
     "country": "Australia",
     "alsoIn": [
       "antler"
-    ]
+    ],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny",
+    "latestNews": {
+      "title": "GrazeMate Raises $1.2 Million As 19-Year-Old CEO Automates Cattle Mustering",
+      "url": "https://www.forbes.com.au/news/innovation/grazemate-raises-1-2-million-19-year-old-ceo-cattle-mustering/",
+      "date": "2026-01-13"
+    }
   },
   {
     "id": "yc-shielded",
@@ -2257,14 +2372,15 @@
     "stage": "Early",
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shieldedglobal",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-molagri",
@@ -2315,14 +2431,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/molagri",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Molagri raises $5.8m to build ‘updatable’ biopesticides",
+      "url": "https://agfundernews.com/molagri-raises-5-8m-to-build-updatable-biopesticides",
+      "date": "2026-10-14"
+    }
   },
   {
     "id": "yc-nitroduck",
@@ -2362,7 +2486,8 @@
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/matejzamecnik/",
         "bio": "Co-founder & CEO at Nitroduck (YC F26). Led 21 students to the Grand Prize at iGEM, the world's biggest biotech competition, by making duckweed, the fastest-growing plant on Earth, programmable. Before that, he co-founded Spicy Cells, building bioreactors to grow saffron as plant cell cultures. Researched at CEITEC. MS in Plant Experimental Biology, Masaryk University.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9978d7146b5d09c2ccd6f6adf5c4656de6524dc4.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9978d7146b5d09c2ccd6f6adf5c4656de6524dc4.jpg",
+        "twitter": "https://x.com/jamexnik_"
       },
       {
         "name": "Matúš Grieš",
@@ -2377,18 +2502,21 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/miroslav-rosputinský",
         "bio": "Co-founder & CSO at Nitroduck. Won the iGEM Grand Prize against 330 teams. Research fellow at Weizmann Institute (<1% acceptance) where I engineered cotton to produce spider silk proteins and potatoes to make barnacle adhesive. Built the first metabolic model of a bioplastic-producing bacterium.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea8f7b555ea4affd76f4115d76084067a8bf289d.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea8f7b555ea4affd76f4115d76084067a8bf289d.jpg",
+        "twitter": "https://x.com/bananowski13"
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nitroduck-tech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Grey Baker"
   },
   {
     "id": "yc-lux-foods",
@@ -2449,7 +2577,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Charlie Warren"
   },
   {
     "id": "itucekirdek-beeplant",

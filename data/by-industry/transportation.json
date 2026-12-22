@@ -40,7 +40,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/embark"
     },
     "extra": {},
     "country": "United States",
@@ -156,14 +156,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/remix",
+      "twitter": "https://x.com/remix",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/remix"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-vanhawks",
@@ -220,7 +221,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vanhawks"
     },
     "extra": {},
     "country": "Canada",
@@ -326,13 +327,18 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/fetchtruck",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fetch-6"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Startup that connects users to rental trucks to expand after $3.5M raise",
+      "url": "https://www.bizjournals.com/atlanta/inno/stories/fundings/2022/03/15/startup-connects-rental-trucks-expand-grow-team.html",
+      "date": "2022-03-16"
+    }
   },
   {
     "id": "yc-magicbus",
@@ -392,7 +398,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/magicbus"
     },
     "extra": {},
     "country": "United States",
@@ -446,14 +452,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/meter-feeder-inc",
+      "twitter": "https://x.com/MeterFeeder",
+      "facebook": "https://www.facebook.com/meterfeeder.inc",
+      "crunchbase": "https://www.crunchbase.com/organization/meterfeeder"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Parking platform Meter Feeder lands $2.6 million seed extension round",
+      "url": "https://www.bizjournals.com/pittsburgh/inno/stories/fundings/2022/04/19/parking-platform-meter-feeder-lands-2-6-million.html",
+      "date": "2022-04-20"
+    }
   },
   {
     "id": "yc-bus-com",
@@ -507,17 +519,19 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sharethebus",
+      "github": "https://github.com/Bus-com"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-boom",
     "source": "yc",
     "name": "Boom",
-    "description": "Supersonic passenger airliners and supersonic power turbines ",
+    "description": "Supersonic passenger airliners and supersonic power turbines",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/99fad830d694e292b87e0628e50c052c9f87cf86.png",
     "website": "https://boomsupersonic.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/boom",
@@ -536,7 +550,7 @@
       "yc-winter-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -548,18 +562,27 @@
         "name": "Blake Scholl",
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/blakescholl/",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f35956a9d68593a6bf0cf68a5ba3d5bc03eff25.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f35956a9d68593a6bf0cf68a5ba3d5bc03eff25.jpg",
+        "twitter": "https://x.com/bscholl",
+        "bio": "I was a product manager at Groupon before founding a supersonic jet company."
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boom-technology-inc.",
+      "twitter": "https://x.com/boomsupersonic",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/boom-technology"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Boom fires first Superpower engine core prototype",
+      "url": "https://aviationweek.com/aerospace/emerging-technologies/boom-fires-first-superpower-engine-core-prototype",
+      "date": "2026-11-22"
+    }
   },
   {
     "id": "yc-vango",
@@ -615,8 +638,8 @@
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/ridevango",
+      "crunchbase": "https://www.crunchbase.com/organization/claire"
     },
     "extra": {},
     "country": "United States",
@@ -678,14 +701,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/tokentransit",
+      "twitter": "https://x.com/tokentransit",
+      "facebook": "https://www.facebook.com/tokentransit",
+      "crunchbase": "https://www.crunchbase.com/organization/token-transit"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-pyka",
@@ -748,14 +772,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/18059383",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pyka"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "World's largest pilotless cargo drone Pyka zips $40M Series B to spread wings in defense — TFN",
+      "url": "https://techfundingnews.com/pyka-raises-40m-to-expand-autonomous-electric-aircraft/",
+      "date": "2024-09-23"
+    }
   },
   {
     "id": "yc-wheelstreet",
@@ -856,9 +886,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/skipscooters",
+      "facebook": "https://www.facebook.com/skipscooters",
+      "crunchbase": "https://www.crunchbase.com/organization/skip-scooters"
     },
     "extra": {},
     "country": "United States",
@@ -906,14 +936,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/duffelhq",
+      "twitter": "https://x.com/duffelhq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/duffelhq",
+      "github": "https://github.com/duffelhq"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Grey Baker",
+    "openRoles": 2
   },
   {
     "id": "yc-valo",
@@ -965,14 +999,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ridevalo",
+      "twitter": "https://x.com/ridevalo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/boundary-layer-technologies"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Boundary Layer Technologies reveals prototype of new watercraft",
+      "url": "https://powersportsbusiness.com/latest-news/2023/05/31/boundary-layer-technologies-reveals-prototype-of-new-hydrofoil-watercraft/",
+      "date": "2023-05-31"
+    }
   },
   {
     "id": "yc-pronto",
@@ -1018,10 +1058,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tupronto",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/ProntoMx",
+      "crunchbase": "https://www.crunchbase.com/organization/pronto-app"
     },
     "extra": {},
     "country": "Mexico",
@@ -1142,13 +1182,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/zeoauto",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-atob",
@@ -1189,17 +1230,34 @@
         "twitter": "https://x.com/vignanv8",
         "bio": "I am a co-founder and CEO of AtoB. Building payments for the internet of atoms. Personal website: vignanv.com. Notes to self: Silly and fun things are important. Choose kindness then cleverness.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c280f5c87fd99df1d084e3d0695d5ea233241b85.jpg"
+      },
+      {
+        "name": "Harshita Arora",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/harshita-arora11/",
+        "twitter": "https://twitter.com/aroraharshita33",
+        "bio": "I am a General Partner at YC. Previously, I co-founded AtoB (atob.com). AtoB is modernizing payments infrastructure for trucking and transportation. AtoB serves over 30,000 fleets across the US and has raised over $150 million in venture capital from investors such as General Catalyst, Bloomberg Beta, and Y Combinator (S20). Before AtoB, I built a crypto price tracking & portfolio management iOS app that was featured on the App Store by Apple & was acquired.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85d54276b882910c0cb274bde711bee6759faa8f.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/goatob",
+      "twitter": "https://x.com/atobHQ",
+      "facebook": "https://www.facebook.com/atobHQ",
+      "crunchbase": "https://www.crunchbase.com/organization/atob",
+      "github": "https://github.com/AtoB-Developers"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "openRoles": 4,
+    "latestNews": {
+      "title": "Geotab Launches Geotab Fleet Card with AtoB",
+      "url": "https://www.geotab.com/press-release/geotab-fleet-card/",
+      "date": "2026-09-30"
+    }
   },
   {
     "id": "yc-blissway",
@@ -1257,7 +1315,10 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Aaron Epstein",
+    "openRoles": 10
   },
   {
     "id": "yc-inversion-space",
@@ -1309,14 +1370,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/inversion-space",
+      "twitter": "https://x.com/inversionspace",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/inversion-space"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Startup raises $44 million to deliver items from space to anywhere on Earth",
+      "url": "https://www.axios.com/2024/11/20/inversion-space",
+      "date": "2024-11-20"
+    }
   },
   {
     "id": "yc-tiriel-ai",
@@ -1371,20 +1439,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/tirielai",
+      "twitter": "https://x.com/tirielai",
+      "facebook": "https://www.facebook.com/tirielai",
+      "crunchbase": "https://www.crunchbase.com/organization/tiriel-ai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Harj Taggar"
   },
   {
     "id": "yc-fleetzero",
     "source": "yc",
     "name": "Fleetzero",
-    "description": "Making all ships robots. ",
+    "description": "Making all ships robots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/72afaac30b2857360fd2c20810a8d2c00083b39a.png",
     "website": "https://www.fleetzero.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fleetzero",
@@ -1429,14 +1499,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fleetzero",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Fleetzero begins its search for the first giant ship to convert to battery power – TechCrunch",
+      "url": "https://techcrunch.com/2022/06/30/fleetzero-begins-its-search-for-the-first-giant-ship-to-convert-to-battery-power/",
+      "date": "2022-06-30"
+    }
   },
   {
     "id": "yc-seabound",
@@ -1483,7 +1560,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seabound",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1491,6 +1568,13 @@
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Shipping is one of the world’s dirtiest industries – could this invention finally clean up cargo fleets? | Shipping emissions | The Guardian",
+      "url": "https://www.theguardian.com/environment/2025/jun/26/global-shipping-emissions-invention-clean-up-cargo-fleets-net-zero",
+      "date": "2025-06-25"
+    },
     "rounds": [
       {
         "date": "2025-08-21",
@@ -1559,14 +1643,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shuttlecentral",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/Shuttle-Central-483437205761142",
+      "crunchbase": "https://www.crunchbase.com/organization/shuttle-central"
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Transporte turístico de pasajeros recupera ritmo de crecimiento tras la pandemia",
+      "url": "https://www.eleconomista.com.mx/empresas/Transporte-turistico-de-pasajeros-recupera-ritmo-de-crecimiento-tras-la-pandemia-20220525-0094.html",
+      "date": "2022-05-25"
+    }
   },
   {
     "id": "yc-olympus-auto",
@@ -1622,15 +1713,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/olympian-motors",
+      "twitter": "https://x.com/OlympusAuto_",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/olympian-motors"
     },
     "extra": {},
     "firstSeen": "2026-12-08",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 8
   },
   {
     "id": "yc-fetii",
@@ -1682,14 +1775,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fetii",
+      "twitter": "https://x.com/fetiiai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fetii"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Fetii’s group rideshare app for young people attracts funding from Mark Cuban, YC | TechCrunch",
+      "url": "https://techcrunch.com/2025/02/18/fetiis-group-rideshare-app-for-young-people-has-attracted-funds-from-mark-cuban-yc/",
+      "date": "2025-02-18"
+    }
   },
   {
     "id": "yc-seaflight-technologies",
@@ -1734,14 +1834,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seaflight-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-overflux",
@@ -1793,14 +1895,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/overflux",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-bluedot",
@@ -1850,14 +1954,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bluedottechnologies",
+      "twitter": "https://x.com/thebluedot_co",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "How credit cards are getting in on the electric vehicle spending trend - MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-credit-cards-are-getting-in-on-the-electric-vehicle-spending-trend-11644614659?mod=credit-cards",
+      "date": "2023-02-17"
+    },
     "rounds": [
       {
         "date": "2024-01-22",
@@ -1937,14 +2048,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/terminal-api",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/terminal-4fea"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "Semi-Related Podcast - Integration innovation | Raghav Midha of Terminal",
+      "url": "https://optym.com/semi-related-podcast/integration-innovation-raghav-midha-of-terminal",
+      "date": "2025-04-24"
+    }
   },
   {
     "id": "yc-ontra-mobility",
@@ -1996,14 +2115,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/103812625",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/mobility-solutions-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "latestNews": {
+      "title": "From a MARTA Pilot to a London Tech Investment: AI Transit Planning Software’s Journey Started in Atlanta – Global Atlanta",
+      "url": "https://www.globalatlanta.com/from-a-marta-pilot-to-a-london-tech-investment-ai-transit-planning-softwares-journey-started-in-atlanta/",
+      "date": "2026-11-13"
+    }
   },
   {
     "id": "yc-curo",
@@ -2055,14 +2181,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/curocharging",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-rally-getrally-com",
@@ -2111,14 +2239,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rally-fintech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-flott-hq",
@@ -2168,14 +2298,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/flott-hq",
+      "twitter": "https://x.com/flott_hq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-lunavo",
@@ -2225,14 +2357,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lunavo-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "David Lieb"
   },
   {
     "id": "yc-ailit",
@@ -2283,14 +2417,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ailit-rail",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-olympian-motors",
@@ -2323,7 +2459,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 10,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {

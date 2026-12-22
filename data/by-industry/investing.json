@@ -108,7 +108,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/socialpicks"
     },
     "extra": {},
     "country": "United States",
@@ -158,7 +158,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/octavewealth"
     },
     "extra": {},
     "country": "United States",
@@ -226,7 +226,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mattermark"
     },
     "extra": {},
     "country": "United States",
@@ -280,16 +280,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/wefunder",
+      "twitter": "https://x.com/wefunder",
+      "facebook": "https://www.facebook.com/wefunder",
+      "crunchbase": "https://www.crunchbase.com/organization/wefunder",
+      "github": "https://github.com/Wefunder"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2011,
+    "openRoles": 9,
+    "latestNews": {
+      "title": "Wefunder’s equity crowdfunding platform has officially expanded to the EU • TechCrunch",
+      "url": "https://techcrunch.com/2023/02/15/wefunders-equity-crowdfunding-platform-has-officially-expanded-to-the-eu/",
+      "date": "2023-02-15"
+    }
   },
   {
     "id": "yc-unicornly",
@@ -343,7 +351,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/unicornly"
     },
     "extra": {},
     "country": "United States",
@@ -399,7 +407,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/slicedinvesting"
     },
     "extra": {},
     "country": "United States",
@@ -458,7 +466,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/spark-gift"
     },
     "extra": {},
     "country": "United States",
@@ -468,7 +476,7 @@
     "id": "yc-vest",
     "source": "yc",
     "name": "Vest",
-    "description": "Bringing wider access to financial derivatives. ",
+    "description": "Bringing wider access to financial derivatives.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fd4b6f473c25066fa0c35c5798c0454e3791144f.png",
     "website": "http://www.vestfin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vest",
@@ -512,14 +520,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vest-financial",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vest"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012,
+    "latestNews": {
+      "title": "Vest Launches a First-of-Its-Kind ETF to Offset Risk of Rising Interest Rates",
+      "url": "https://www.accesswire.com/viewarticle.aspx?id=738065",
+      "date": "2023-02-06"
+    }
   },
   {
     "id": "yc-quantierra",
@@ -557,9 +571,9 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/quantierra",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/quantierra"
     },
     "extra": {},
     "country": "United States",
@@ -615,14 +629,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/7792920",
+      "twitter": "https://x.com/openinvestco",
+      "facebook": "https://www.facebook.com/openinvestco",
+      "crunchbase": "https://www.crunchbase.com/organization/openinvest"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-human-interest",
@@ -648,7 +663,7 @@
       "yc-summer-2015"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -680,14 +695,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/humaninterest",
+      "twitter": "https://x.com/humaninteresthq",
+      "facebook": "https://www.facebook.com/humaninterestco",
+      "crunchbase": "https://www.crunchbase.com/organization/captain401",
+      "github": "https://github.com/captain401"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "partner": "Tyler Bosmeny",
+    "latestNews": {
+      "title": "Retirement Tech Startup Human Interest Notches $1.33 Billion Valuation - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2024-07-17/retirement-tech-startup-human-interest-notches-1-33-billion-valuation",
+      "date": "2024-07-17"
+    }
   },
   {
     "id": "yc-pit-ai",
@@ -732,7 +755,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pit-ai-technologies"
     },
     "extra": {},
     "country": "United States",
@@ -742,7 +765,7 @@
     "id": "yc-arthena",
     "source": "yc",
     "name": "Arthena",
-    "description": "Quantitative Investment in Art Assets ",
+    "description": "Quantitative Investment in Art Assets",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9d4656eb8a75c7b4647f36ee77604160755543cd.png",
     "website": "https://www.arthena.com",
     "sourceUrl": "https://www.ycombinator.com/companies/arthena",
@@ -784,13 +807,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/arthenaart",
+      "facebook": "https://www.facebook.com/arthenaart",
+      "crunchbase": "https://www.crunchbase.com/organization/arthena",
+      "github": "https://github.com/arthena"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "id": "yc-ledger-investing",
@@ -830,14 +855,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ledger-investing",
+      "twitter": "https://x.com/LedgerInvesting",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ledger-investing",
+      "github": "https://github.com/LedgerInvesting"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Ledger Investing raises $75 million in Series B led by WestCap | by Julien Brissonneau | Ledger Investing | Medium",
+      "url": "https://medium.com/ledger-investing/ledger-investing-raises-75-million-in-series-b-led-by-westcap-168443c659e3",
+      "date": "2022-06-22"
+    }
   },
   {
     "id": "yc-piggy",
@@ -896,9 +928,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/savewithpiggy",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/piggy"
     },
     "extra": {},
     "country": "India",
@@ -908,7 +940,7 @@
     "id": "yc-groww",
     "source": "yc",
     "name": "Groww",
-    "description": "Making financial services simple, transparent and delightful. ",
+    "description": "Making financial services simple, transparent and delightful.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0ae62cb1672e8223d9b0ae2e5b7ecde4ae763c5e.png",
     "website": "https://groww.in",
     "sourceUrl": "https://www.ycombinator.com/companies/groww",
@@ -926,7 +958,7 @@
       "yc-winter-2018"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "public",
@@ -961,14 +993,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/groww.in",
+      "twitter": "https://x.com/_groww",
+      "facebook": "https://www.facebook.com/growwapp",
+      "crunchbase": "https://www.crunchbase.com/organization/groww",
+      "github": "https://github.com/Groww"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Groww Q2 results: Net profit up 54% to Rs 725 crore; derivatives income dips 14% on CAS",
+      "url": "https://www.financialexpress.com/business/industry-groww-q2-results-net-profit-up-54-to-rs-725-crore-derivatives-income-dips-14-on-cas-4361076/",
+      "date": "2026-10-14"
+    }
   },
   {
     "id": "yc-ajaib",
@@ -994,7 +1034,7 @@
       "yc-summer-2018"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -1017,14 +1057,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ajaib-id",
+      "twitter": "https://x.com/ajaib_investasi",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ajaib",
+      "github": "https://github.com/ajaibid"
     },
     "extra": {},
     "country": "Indonesia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Ajaib rolls out priority service as total users double YoY",
+      "url": "https://www.techinasia.com/ajaib-rolls-priority-services-total-users-double-yoy",
+      "date": "2022-10-11"
+    }
   },
   {
     "id": "yc-bhrd",
@@ -1073,9 +1120,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/letsBHRD",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bhrd"
     },
     "extra": {},
     "country": "Canada",
@@ -1130,20 +1177,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alpacadb-inc-",
+      "twitter": "https://x.com/AlpacaHQ",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alpacadb",
+      "github": "https://github.com/alpacahq"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "openRoles": 5,
+    "latestNews": {
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "date": "2026-12-02"
+    }
   },
   {
     "id": "yc-spring-in-africa",
     "source": "yc",
     "name": "Spring in Africa",
-    "description": "Investing in innovation ",
+    "description": "Investing in innovation",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/626fd22b786f76632e2cc82d33ca1f9e32d00011.png",
     "website": "https://springinafrica.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spring-in-africa",
@@ -1190,13 +1245,19 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/walletscompany",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Wallets Africa Introduces Spring: A Multi-Currency Wallet | TechCabal",
+      "url": "https://techcabal.com/2023/10/19/wallet-africa-introduces-spring-a-multi-currency-wallet/",
+      "date": "2023-10-19"
+    }
   },
   {
     "id": "yc-lofty",
@@ -1249,14 +1310,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/loftyai",
+      "twitter": "https://x.com/lofty_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Bitcoin drops 8% in a week as volatility spikes to near one-year high: CNBC Crypto World - YouTube",
+      "url": "https://youtu.be/jankz8epmaE?si=Zw3E4LI7-FTwO6bZ&t=151",
+      "date": "2024-03-22"
+    }
   },
   {
     "id": "yc-spenny",
@@ -1297,14 +1364,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spenny",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "CRED Acquires Savings And Investment Platform Spenny | Entrepreneur",
+      "url": "https://www.entrepreneur.com/en-in/news-and-trends/cred-acquires-savings-and-investment-platform-spenny/454679",
+      "date": "2023-06-23"
+    }
   },
   {
     "id": "yc-easyplan",
@@ -1355,11 +1427,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/easyplan"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Y Combinator Backed Easyplan Acquired By Neobanking Startup Jupiter",
+      "url": "https://inc42.com/buzz/y-combinator-backed-easyplan-acquired-by-neobanking-startup-jupiter/",
+      "date": "2021-06-28"
+    }
   },
   {
     "id": "yc-finary-com",
@@ -1406,14 +1483,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/finaryhq",
+      "twitter": "https://x.com/finaryhq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/finary-9c9e",
+      "github": "https://github.com/finary-wealth"
     },
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2020,
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "Parisian fintech Finary picks up €2.1 million from its community in 21 minutes - Tech.eu",
+      "url": "https://tech.eu/2022/03/30/parisian-fintech-finary-picks-up-eur21-million-from-its-community-in-21-minutes",
+      "date": "2022-03-30"
+    },
     "rounds": [
       {
         "date": "2025-09-18",
@@ -1520,14 +1605,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/hypertrader",
+      "twitter": "https://x.com/HyperTraderApp",
+      "facebook": "https://www.facebook.com/HyperTraderApp",
+      "crunchbase": "https://www.crunchbase.com/organization/hyperlinq"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-aqua",
@@ -1577,14 +1663,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/investwithaqua",
+      "twitter": "https://x.com/investwithaqua",
+      "facebook": "https://www.facebook.com/investwithaqua",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Step aside NFTs, Aqua thinks modern investors should dive into private equity – TechCrunch",
+      "url": "https://techcrunch.com/2021/11/02/step-aside-nfts-aqua-thinks-modern-investors-should-dive-into-private-equity/",
+      "date": "2021-11-02"
+    }
   },
   {
     "id": "yc-levo",
@@ -1635,14 +1728,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/levomx",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/levofintech",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-infina",
@@ -1686,14 +1780,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/infinavn",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "How Infina Plans To Become The Robinhood Of Vietnam",
+      "url": "https://www.forbes.com/sites/davidprosser/2022/02/08/how-infina-plans-to-become-the-robinhood-of-vietnam/?sh=6c93698b5a71",
+      "date": "2022-02-12"
+    }
   },
   {
     "id": "yc-female-invest",
@@ -1741,14 +1842,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/17986786",
+      "twitter": "https://x.com/femaleinvest",
+      "facebook": "https://www.facebook.com/FemaleInvest",
+      "crunchbase": "https://www.crunchbase.com/organization/female-invest"
     },
     "extra": {},
     "country": "Denmark",
     "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Exclusive: Fintech Startup Female Invest Raises $11.2m, Plots US Growth - Business Insider",
+      "url": "https://www.businessinsider.com/fintech-startup-female-invest-raises-equity-plots-us-growth-2024-7",
+      "date": "2024-07-29"
+    },
     "rounds": [
       {
         "date": "2024-07-29",
@@ -1827,14 +1935,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/stock-unlock",
+      "twitter": "https://x.com/stock_unlock",
+      "facebook": "https://www.facebook.com/StockUnlockOfficial",
+      "crunchbase": "https://www.crunchbase.com/organization/stock-unlock"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Diana Hu"
   },
   {
     "id": "yc-soon",
@@ -1877,14 +1987,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/soonfinance",
+      "twitter": "https://x.com/soonfinance",
+      "facebook": "https://www.facebook.com/soonfintech",
+      "crunchbase": "https://www.crunchbase.com/organization/soonapp"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Soon wants to put your sleepy cash to work in high-powered short-term investments - Utah Business",
+      "url": "https://www.utahbusiness.com/soon-wants-to-put-your-sleepy-cash-to-work-in-high-powered-short-term-investments/",
+      "date": "2022-04-15"
+    }
   },
   {
     "id": "yc-anfin",
@@ -1926,14 +2042,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/anfin-vn",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/anfin.vn",
+      "crunchbase": "https://www.crunchbase.com/organization/anfin"
     },
     "extra": {},
     "country": "Vietnam",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Y Combinator leads Vietnam fintech startup’s $4.8m round",
+      "url": "https://www.techinasia.com/vietnam-fintech-anfin-raised-48m-led-combinator",
+      "date": "2022-06-23"
+    }
   },
   {
     "id": "yc-benson",
@@ -1976,7 +2098,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-amal-invest",
@@ -2019,13 +2142,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/amalinvest",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/amalinvest"
     },
     "extra": {},
     "country": "Bahrain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-tai",
@@ -2070,14 +2195,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/taicopilot",
+      "twitter": "https://x.com/Tragen_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-gosats",
@@ -2125,14 +2251,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gosats",
+      "twitter": "https://x.com/gosatsapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gosats"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Harj Taggar",
+    "openRoles": 9,
+    "latestNews": {
+      "title": "GoSats raises $5M in Series A round led by Konvoy | YourStory",
+      "url": "https://yourstory.com/2026/04/funding-gosats-5m-series-a-round-konvoy",
+      "date": "2026-04-06"
+    }
   },
   {
     "id": "yc-weltio",
@@ -2185,14 +2319,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/weltio",
+      "twitter": "https://x.com/WeltioApp",
+      "facebook": "https://www.facebook.com/weltioapp",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-drahim",
@@ -2240,8 +2375,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/drahim/",
+      "twitter": "https://x.com/drahimapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2249,7 +2384,8 @@
     "country": "Saudi Arabia",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2021
   },
   {
     "id": "yc-no-cap",
@@ -2316,14 +2452,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nocapso",
+      "twitter": "https://x.com/nocap_so",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Intently raises $3M to launch AI-powered networking tool for startup founders | VentureBeat",
+      "url": "https://venturebeat.com/ai/intently-raises-3m-to-launch-ai-powered-networking-tool-for-startup-founders/",
+      "date": "2024-05-22"
+    }
   },
   {
     "id": "yc-factiq",
@@ -2378,14 +2521,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fact-iq",
+      "twitter": "https://x.com/tryfactiq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "How enterprises are using open source LLMs: 16 examples | VentureBeat",
+      "url": "https://venturebeat.com/ai/how-enterprises-are-using-open-source-llms-16-examples/",
+      "date": "2024-01-29"
+    }
   },
   {
     "id": "yc-wallbit",
@@ -2456,14 +2606,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wallbit",
+      "twitter": "https://x.com/wallbit_app",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wallbit"
     },
     "extra": {},
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-metal-metal-ai",
@@ -2524,14 +2676,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/getmetal",
+      "twitter": "https://x.com/metal__ai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/metal-6dfc",
+      "github": "https://github.com/getmetal"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Metal Raises $5M from Base10 Partners to Transform Private Market Investing with AI",
+      "url": "https://www.metal.ai/blog/seed-fundraise-announcement",
+      "date": "2025-09-11"
+    }
   },
   {
     "id": "yc-metal-metal-so",
@@ -2578,16 +2739,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/raisewithmetal/about",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/metal-515f"
     },
     "extra": {},
     "country": "Pakistan",
     "alsoIn": [
       "speedrun"
-    ]
+    ],
+    "founded": 2024,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-catamaran",
@@ -2642,7 +2805,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/catamaranrisk",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2650,6 +2813,13 @@
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
+    "latestNews": {
+      "title": "CatX Raises US$2.7 Million to Bring More Alternative Capital into the Insurance Sector | Insurtech Insights",
+      "url": "https://www.insurtechinsights.com/catx-raises-us2-7-million-to-bring-more-alternative-capital-into-the-insurance-sector/",
+      "date": "2023-11-24"
+    },
     "rounds": [
       {
         "date": "2023-11-24",
@@ -2707,7 +2877,10 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "David Lieb",
+    "openRoles": 2
   },
   {
     "id": "yc-infinity",
@@ -2757,14 +2930,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/infinityinvest",
+      "twitter": "https://x.com/Infinityapp_in",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "[Exclusive] Y-Combinator-backed Infinity bags $1.9M in pre-seed funding | YourStory",
+      "url": "https://yourstory.com/2025/02/exclusive-y-combinator-cross-border-payments-fintech-startup-infinity-bags-pre-seed-funding",
+      "date": "2025-02-05"
+    }
   },
   {
     "id": "yc-polar",
@@ -2819,14 +3000,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/polarfihq",
+      "twitter": "https://x.com/polarfihq",
+      "facebook": "https://www.facebook.com/profile.php",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-pre",
@@ -2883,14 +3066,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/buildwithpre",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-lucible",
@@ -2942,7 +3127,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-paasa",
@@ -2981,7 +3168,8 @@
         "role": "Founder/CEO",
         "linkedin": "https://linkedin.com/in/nitishsahni",
         "bio": "Invest in global markets from India.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5698052f2c8b615eea9d1b979f9eac883fdc5342.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5698052f2c8b615eea9d1b979f9eac883fdc5342.jpg",
+        "twitter": "https://x.com/nitsahn"
       },
       {
         "name": "Sparsh Sharma",
@@ -2992,14 +3180,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/paasa",
+      "twitter": "https://x.com/paasainvest",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-keye",
@@ -3056,16 +3245,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/keye",
+      "twitter": "https://x.com/keye_co",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/keye"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2024,
+    "partner": "Garry Tan",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "We Built the Diligence Platform We Wish We Had | Jul 29, 2025",
+      "url": "https://www.keye.co/post/keye-we-built-the-diligence-platform-we-wish-we-had",
+      "date": "2025-07-30"
+    }
   },
   {
     "id": "yc-crustdata",
@@ -3124,14 +3321,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/crustdata",
+      "twitter": "https://x.com/crustdata",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Garry Tan",
+    "openRoles": 8,
+    "latestNews": {
+      "title": "Crustdata closes $6M seed round",
+      "url": "https://crustdata.com/blog/crustdata-closes-6m-seed-round",
+      "date": "2025-10-23"
+    }
   },
   {
     "id": "yc-trata",
@@ -3175,14 +3380,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/trata-inc",
+      "twitter": "https://x.com/trytrata",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Brad Flora",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Everyone Wants Debt, Not Equity - Bloomberg",
+      "url": "https://www.bloomberg.com/opinion/articles/2025-03-19/everyone-wants-debt-not-equity",
+      "date": "2025-03-18"
+    }
   },
   {
     "id": "yc-serafis",
@@ -3229,14 +3442,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/serafis",
+      "twitter": "https://x.com/serafis_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025
   },
   {
     "id": "yc-sieve-usesieve-com",
@@ -3278,14 +3492,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/usesieve",
+      "twitter": "https://x.com/usesieve",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-astor",
@@ -3339,14 +3555,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/joinastor",
+      "twitter": "https://x.com/astorinvest",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jon Xu",
+    "latestNews": {
+      "title": "Astor raises $5 million seed round for its AI-based financial advisory service | Fortune",
+      "url": "https://fortune.com/2026/04/23/jjjj/",
+      "date": "2026-04-23"
+    }
   },
   {
     "id": "yc-freeport-markets",
@@ -3397,14 +3620,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/freeportmarkets",
+      "twitter": "https://x.com/freeportmrkts",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/freeport-markets"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-standard-signal",
@@ -3452,13 +3677,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/StandardSignal",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-multiplier",
@@ -3513,14 +3740,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/multiplier-dot-ai",
+      "twitter": "https://x.com/_Multiplier",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/multiplier-dot-ai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "David Lieb",
+    "openRoles": 1
   },
   {
     "id": "yc-tash",
@@ -3587,14 +3817,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tash-cards",
+      "twitter": "https://x.com/tashcards",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-prodigy-research",
@@ -3650,20 +3882,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/prodigy-markets",
+      "twitter": "https://x.com/realProdigyCorp",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-spectre-intelligence",
     "source": "yc",
     "name": "Spectre Intelligence",
-    "description": "We are a multi-strategy trading firm that trains AI traders. ",
+    "description": "We are a multi-strategy trading firm that trains AI traders.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dd275e68bdab3f73081986be229ec8d9f1423ae5.png",
     "website": "https://www.spectreintelligence.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/spectre-intelligence",
@@ -3712,14 +3946,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/spectre-intelligence-ai",
+      "twitter": "https://x.com/spectreintellig",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-lato",
@@ -3768,14 +4004,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lato",
+      "twitter": "https://x.com/lato_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 3
   },
   {
     "id": "yc-arbital",
@@ -3836,20 +4075,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/arbitalxyz",
+      "twitter": "https://x.com/arbital_xyz",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Harshita Arora"
   },
   {
     "id": "yc-financial-datasets",
     "source": "yc",
     "name": "Financial Datasets",
-    "description": "Connect your agent to the stock market ",
+    "description": "Connect your agent to the stock market",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4b4bdae68fdd8f9d994fab11fca6b30709eb7e7c.png",
     "website": "https://financialdatasets.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/financial-datasets",
@@ -3889,14 +4130,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/financial-datasets",
+      "twitter": "https://x.com/findatasets",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Brad Flora",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "The 10 Best Financial APIs for AI Coding Tools (2026)",
+      "url": "https://medium.datadriveninvestor.com/the-10-best-financial-apis-for-ai-coding-tools-2026-21b4caeec56e",
+      "date": "2026-06-18"
+    }
   },
   {
     "id": "yc-pennant",
@@ -3947,14 +4196,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pennant-ai",
+      "twitter": "https://x.com/pennant_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Fortune Term Sheet: Pennant Raises $5M in seed funding",
+      "url": "https://fortune.com/2026/10/21/is-anthropic-ipo-markets-last-hope-2026/",
+      "date": "2026-10-21"
+    }
   },
   {
     "id": "500-ruut",

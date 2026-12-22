@@ -46,7 +46,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/custora"
     },
     "extra": {},
     "country": "United States",
@@ -97,12 +97,18 @@
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/useradar",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "openRoles": 4,
+    "latestNews": {
+      "title": "Radar Reaches A $1 Billion Valuation On The Bet That It Can Supercharge Physical Shops",
+      "url": "https://www.forbes.com/sites/alexyork/2026/05/29/radar-reaches-a-1-billion-valuation-on-bet-it-can-supercharge-physical-shops/",
+      "date": "2026-05-29"
+    }
   },
   {
     "id": "yc-dealyze",
@@ -150,10 +156,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dealyze-inc.",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/dealyze",
+      "github": "https://github.com/dealyze"
     },
     "extra": {},
     "country": "United States",
@@ -220,7 +227,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-caper",
@@ -282,11 +290,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/queuehop"
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Instacart acquires Caper AI, a smart cart and instant checkout startup, for $350M, as it moves deeper into physical retail tech – TechCrunch",
+      "url": "https://techcrunch.com/2021/10/19/instacart-acquires-caper-ai-a-smart-cart-and-instant-checkout-startup-for-350m-as-it-moves-deeper-into-physical-retail-tech/",
+      "date": "2021-10-19"
+    }
   },
   {
     "id": "yc-standard-ai",
@@ -310,7 +323,7 @@
       "yc-summer-2017"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -356,13 +369,16 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/standardAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/standard-cognition",
+      "github": "https://github.com/Standard-Cognition"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "openRoles": 1
   },
   {
     "id": "yc-inokyo",
@@ -407,7 +423,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/inokyo"
     },
     "extra": {},
     "country": "United States",
@@ -417,7 +433,7 @@
     "id": "yc-taobotics",
     "source": "yc",
     "name": "Taobotics",
-    "description": "Autonomous robots for retails. ",
+    "description": "Autonomous robots for retails.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d0e3ce55ca8677b9d988629af543689812cee7b.png",
     "website": "http://www.taobotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/taobotics",
@@ -476,7 +492,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/taobotics"
     },
     "extra": {},
     "country": "China",
@@ -530,7 +546,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/maitian-ai"
     },
     "extra": {},
     "country": "Singapore",
@@ -585,14 +601,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/matagora",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/matagora",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-vori",
@@ -645,14 +662,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/42320781",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/voriteam"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Aaron Epstein",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "This $1.5 Trillion Industry Still Runs on Paper and Fax Machines",
+      "url": "https://www.youtube.com/watch?v=21L-iujzy9U",
+      "date": "2026-05-11"
+    }
   },
   {
     "id": "yc-sprintai",
@@ -700,8 +726,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sprintai",
+      "twitter": "https://x.com/sprintai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -765,14 +791,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/drapr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Gap acquires Berkeley startup that allows customers to try on fits virtually",
+      "url": "https://www.bizjournals.com/sanfrancisco/news/2021/08/26/gap-ecommerce-fitting-room-virtual-drapr.html",
+      "date": "2021-08-26"
+    }
   },
   {
     "id": "yc-swiftsku",
@@ -825,14 +857,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/swiftsku",
+      "twitter": "https://x.com/swiftsku",
+      "facebook": "https://www.facebook.com/swiftsku",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Jared Friedman",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Entrepreneurs earn grand prize at Rice Business Plan Competition",
+      "url": "https://www.eng.auburn.edu/news/2021/06/swiftsku-rice-business-plan-competition.html",
+      "date": "2021-06-29"
+    }
   },
   {
     "id": "yc-rastro",
@@ -890,14 +930,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/101692605",
+      "twitter": "https://x.com/rastroai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-getcho",
@@ -955,14 +997,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/getcho",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/getcho-org"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-metreecs",
@@ -1018,7 +1062,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/metreecs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1026,6 +1070,8 @@
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2024,
+    "partner": "Nicolas Dessaigne",
     "rounds": [
       {
         "date": "2025-10-03",
@@ -1088,14 +1134,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/goodshelfcom",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-theseus-robotics",
@@ -1154,7 +1202,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/theseus-robotics-ag",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1162,6 +1210,8 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
+    "founded": 2026,
+    "partner": "Kulveer Taggar",
     "rounds": [
       {
         "date": "2026-11-23",

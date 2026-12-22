@@ -51,10 +51,11 @@
   let page = 0;
   const selected = new Set();
   const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false };
-  // "New" = first seen in its source portfolio within NEW_DAYS of the data date.
+  // "New" = just joined its accelerator and first listed within NEW_DAYS of the
+  // data date. Old companies that were only listed late have no `newSince`.
   const NEW_DAYS = 30;
   let newCutoff = "9999";
-  const isNew = (c) => !!c.firstSeen && c.firstSeen >= newCutoff;
+  const isNew = (c) => !!c.newSince && c.newSince >= newCutoff && c.listed !== false;
   // Known funding round (Tech.eu, Europe only) in the 12 months before the data date.
   let fundedCutoff = "9999";
   const lastRound = (c) => (c.rounds || [])[0] || null;
@@ -265,6 +266,7 @@
     $("mine-saved").setAttribute("aria-pressed", String(mine === "saved"));
     $("mine-saved").textContent = `Saved (${UI.marks.count("saved").toLocaleString()})`;
     if (fit && !s.sort) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
+    else if (flags.isNew && !s.sort) filtered.sort((a, b) => (a.newSince < b.newSince ? 1 : a.newSince > b.newSince ? -1 : 0));
     sortFiltered(s.sort);
     $("thesis-pill").hidden = !thesis;
     $("thesis-text").textContent = thesis ? `Thesis: ${ThesisMatch.describe(brief)}` : "";
@@ -406,7 +408,7 @@
 
   // ── Inbox ───────────────────────────────────────────────────────────────────
   let pushed = false; // on a phone, "Back" closes the open startup
-  const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isFunded", "Recently raised"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
+  const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isFunded", "Raised past year"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
   function setBox(id) {
     for (const f of FLAGS) setFlag(f, f === id);
     mine = id === "saved" || id === "passed" ? id : "";
@@ -477,7 +479,7 @@
     const title = extLink(c.website, c.name || "(unnamed)") || h("span", {}, c.name || "(unnamed)");
     const badges = [
       c.isUnicorn && h("span", { class: "badge b-uni" }, "Unicorn"),
-      isNew(c) && h("span", { class: "badge b-new", title: `First seen ${c.firstSeen}` }, "New"),
+      isNew(c) && h("span", { class: "badge b-new", title: `Just joined ${sourceLabel(c.source)}, listed since ${c.newSince}` }, "New"),
       c.isExit && h("span", { class: "badge b-exit" }, c.status === "public" ? "Public" : c.status === "acquired" ? "Acquired" : "Exit"),
       c.status === "inactive" && h("span", { class: "badge b-delisted", title: `${sourceLabel(c.source)} lists this company as inactive` }, "Inactive"),
       c.isHiring && hiringBadge(c),
@@ -509,7 +511,7 @@
     });
     const founderLine = founders.length ? h("div", { class: "founders" }, founders) : null;
 
-    const former = (c.formerNames || []).filter((n) => !c.name.toLowerCase().includes(n.toLowerCase()));
+    const former = StartupNote.formerNames(c);
     const soc = c.social || {};
     const socialLinks = [
       extLink(soc.linkedin, "LinkedIn", `${c.name} on LinkedIn`),
@@ -767,7 +769,7 @@
       if (s[f]) out.push(`--${name}`);
     }
     if (thesis) out.push(`--thesis=${quote(thesis)}`);
-    if (s.isNew) out.push(`--since=${newCutoff}`);
+    if (s.isNew) out.push(`--new-since=${newCutoff}`);
     if (s.isFunded) out.push(`--funded-since=${fundedCutoff}`);
     // push.js refuses more than 500 by default; leave room to grow.
     if (data.length > 400) out.push(`--limit=${Math.ceil((data.length * 1.25) / 100) * 100}`);

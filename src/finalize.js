@@ -222,6 +222,10 @@ function canonicalizeTags(companies) {
 
 // Stable, unique id per company: "<source>-<name-slug>", disambiguated by the
 // website domain (then a counter) when two companies in a source share a name.
+// Ids are permanent. This one was made from a website that turned out to be
+// "https://N/A" and is now empty.
+const KEPT_IDS = new Map([['plugandplay-frich', 'plugandplay-frich-n']]);
+
 function assignIds(companies) {
   const baseOf = (c) => `${idSlug(c.source || 'unknown')}-${idSlug(c.name)}`;
   const counts = new Map();
@@ -232,7 +236,7 @@ function assignIds(companies) {
     let id = base;
     if (counts.get(base) > 1) {
       const dom = domainOf(c.website);
-      if (dom) id = `${base}-${idSlug(dom)}`;
+      id = dom ? `${base}-${idSlug(dom)}` : KEPT_IDS.get(base) || base;
     }
     if (used.has(id)) {
       let n = 2;

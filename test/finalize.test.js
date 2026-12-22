@@ -101,3 +101,9 @@ test('Antler tags that glued country, sector and year together become the sector
   const out = splitGluedTags([a(['ConsumerTech', 'CanadaConsumerTech2022']), a(['UKDefence & Dual-Use2025', 'Industrials']), a(['Defence & Dual-Use']), a(['MarsSomething2025']), a(['Web 2024', 'Expo2024'], 'yc')]);
   assert.deepEqual(out.map((c) => c.tags), [['ConsumerTech'], ['Defence & Dual-Use', 'Industrials'], ['Defence & Dual-Use'], ['MarsSomething2025'], ['Web 2024', 'Expo2024']]);
 });
+
+test('an id stays the same when a junk website is cleared', () => {
+  const co = (website) => ({ source: 'plugandplay', name: 'Frich', website, tags: [], founders: [], social: {}, extra: {} });
+  const out = finalizeCompanies([co('https://www.frich.co.jp'), co('https://N/A')]);
+  assert.deepEqual(out.map((c) => [c.id, c.website]), [['plugandplay-frich-frich-co-jp', 'https://www.frich.co.jp'], ['plugandplay-frich-n', '']]);
+});

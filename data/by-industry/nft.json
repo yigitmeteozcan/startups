@@ -23,7 +23,7 @@
       "yc-winter-2018"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -44,14 +44,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/opensea-io",
+      "twitter": "https://x.com/opensea",
+      "facebook": "https://www.facebook.com/projectopensea",
+      "crunchbase": "https://www.crunchbase.com/organization/opensea",
+      "github": "https://github.com/ProjectOpenSea"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "OpenSea launches NFT marketplace on Avalanche • TechCrunch",
+      "url": "https://techcrunch.com/2022/10/11/opensea-launches-nft-marketplace-on-avalanche/",
+      "date": "2022-10-11"
+    }
   },
   {
     "id": "yc-nftscoring",
@@ -107,13 +114,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/singular_xyz",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nftscoring"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-simplehash",
@@ -163,14 +171,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/simplehash",
+      "twitter": "https://x.com/SimpleHashInc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-lyra",
@@ -216,12 +226,13 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/lyrapay_",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   }
 ]

@@ -85,7 +85,7 @@ const page = (c) => `${SITE}startup.html?id=${encodeURIComponent(c.id)}`;
 const siteLink = (file, params) => { const p = new URLSearchParams(Object.entries(params).filter(([, v]) => v !== '' && v != null)); return `${SITE}${file}${String(p) ? `?${p}` : ''}`; };
 
 function line(c, extra = '') {
-  const about = [N.accelerator(c.source), c.year && `${M.yearLabel(c.source).toLowerCase()} ${c.year}`, N.place(c)].filter(Boolean).join(', ');
+  const about = [N.accelerator(c.source), c.year && M.yearText(c, new Date().getFullYear()), N.place(c)].filter(Boolean).join(', ');
   const s = N.signals(c).map((x) => x.text).join('; ');
   const people = (c.founders || []).filter((f) => f && f.name).slice(0, 4).map((f) => f.name).join(', ');
   return [
@@ -125,7 +125,7 @@ const TOOLS = [
       status: { type: 'string', enum: ['active', 'exited', 'unicorn'], description: 'active leaves out sold, listed and closed startups' },
       hiring: bool('Only startups with open roles (known for Y Combinator)'),
       raised_since: str('Only startups with a known European round on or after this date, YYYY-MM-DD'),
-      new_since: str('Only startups added to a portfolio on or after this date, YYYY-MM-DD'),
+      new_since: str('Only startups that recently joined an accelerator and were first listed on or after this date, YYYY-MM-DD'),
       sort: { type: 'string', enum: ['relevance', 'newest', 'name'], description: 'Default: relevance' },
       limit: LIMIT, offset: OFFSET,
     },
@@ -148,7 +148,7 @@ const TOOLS = [
         if (a.status === 'unicorn' && !c.isUnicorn) continue;
         if (a.hiring === true && !c.isHiring) continue;
         if (since && !((c.rounds || [])[0] && c.rounds[0].date >= since)) continue;
-        if (fresh && !(c.firstSeen && c.firstSeen >= fresh)) continue;
+        if (fresh && !(c.newSince && c.newSince >= fresh)) continue;
         if (themes.length) { const t = M.themesOf(c.tags); if (!themes.some((x) => t.has(x))) continue; }
         let score = (c.isUnicorn || c.topCompany ? 2 : 0) + (c.isHiring ? 1 : 0);
         if (terms.length) {
@@ -161,7 +161,7 @@ const TOOLS = [
         out.push({ c, score });
       }
       const byNew = (x, y) => (Number(y.c.year) || 0) - (Number(x.c.year) || 0);
-      out.sort(a.sort === 'name' ? (x, y) => x.c.name.localeCompare(y.c.name) : a.sort === 'newest' ? (x, y) => String(y.c.firstSeen || '').localeCompare(String(x.c.firstSeen || '')) || byNew(x, y) : (x, y) => y.score - x.score || byNew(x, y));
+      out.sort(a.sort === 'name' ? (x, y) => x.c.name.localeCompare(y.c.name) : a.sort === 'newest' ? (x, y) => String(y.c.newSince || '').localeCompare(String(x.c.newSince || '')) || byNew(x, y) : (x, y) => y.score - x.score || byNew(x, y));
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = out.slice(skip, skip + n);
       if (!out.length) return 'No startup matches. Try fewer words or filters.';

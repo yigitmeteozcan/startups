@@ -48,22 +48,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/10368877",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/algosurg"
     },
     "extra": {},
     "country": "India",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2018
   },
   {
     "id": "yc-allotrope-medical",
     "source": "yc",
     "name": "Allotrope Medical",
-    "description": "Advancing surgical precision through safe electrical stimulation. ",
+    "description": "Advancing surgical precision through safe electrical stimulation.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.allotropemed.com",
     "sourceUrl": "https://www.ycombinator.com/companies/allotrope-medical",
@@ -102,11 +103,17 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/allotrope-medical"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Northgate® Technologies Inc Announces Acquisition of Allotrope Medical™ Inc. | NTI Northgate Technologies",
+      "url": "https://www.ntisurgical.com/news/northgate-technologies-inc-announces-acquisition-allotrope-medical-inc",
+      "date": "2023-04-05"
+    }
   },
   {
     "id": "yc-illuminant-surgical",
@@ -157,14 +164,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/illuminant-surgical",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/illuminant-surgical"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-preload",
@@ -224,13 +232,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/preloadbionics",
+      "twitter": "https://x.com/preloadai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "David Lieb",
+    "openRoles": 10
   }
 ]

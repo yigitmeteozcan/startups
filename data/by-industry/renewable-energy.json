@@ -43,14 +43,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/zeitview",
+      "twitter": "https://x.com/zeitview",
+      "facebook": "https://www.facebook.com/Zeitview",
+      "crunchbase": "https://www.crunchbase.com/organization/dronebase",
+      "github": "https://github.com/DroneBase"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "latestNews": {
+      "title": "Zeitview nets $60M for inspection analysis, led by Climate Investment",
+      "url": "https://www.axios.com/pro/climate-deals/2025/03/05/zeitview-climate-investment-inspections-dronebase",
+      "date": "2025-03-04"
+    }
   },
   {
     "id": "yc-raptor-maps",
@@ -99,14 +106,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/raptor-maps-inc.",
+      "twitter": "https://x.com/RaptorMaps",
+      "facebook": "https://www.facebook.com/raptormaps",
+      "crunchbase": "https://www.crunchbase.com/organization/raptor-maps",
+      "github": "https://github.com/RaptorMaps"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Raptor Maps Closes $22M Series B",
+      "url": "https://www.axios.com/pro/climate-deals/2022/04/13/raptor-maps-closes-22m-series-b",
+      "date": "2022-04-13"
+    }
   },
   {
     "id": "yc-waterfx",
@@ -153,9 +167,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/AaronMandell",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/waterfx"
     },
     "extra": {},
     "country": "United States",
@@ -203,7 +217,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/green-energy-exchange"
     },
     "extra": {},
     "country": "United States",
@@ -258,9 +272,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/traverseAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/traverse-technologies"
     },
     "extra": {},
     "country": "Singapore",
@@ -303,7 +317,8 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/maximilian-isensee-621711175/",
         "bio": "Renewable energy engineer. Co-founder of climate NGO \"Protect Our Winters Germany\". Former start-up consultant at Karlsruhe Institute of Technology. Working on solving climate change.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b466718f13c023c9a3c0a1a132025b002554355.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b466718f13c023c9a3c0a1a132025b002554355.jpg",
+        "active": false
       },
       {
         "name": "Christoph Drexler",
@@ -311,25 +326,41 @@
         "linkedin": "https://www.linkedin.com/in/christoph-drexler-78173a87/",
         "twitter": "https://twitter.com/zembobembo",
         "bio": "Graduated in mechanical engineering at Technical University of Munich. Delved into aerodynamics in master thesis optimizing Kitekraft's airfoils. Heavy interest in sustainability and technological advances tackling climate change, to which the solutions lie in the \"We\", not in the \"I\".",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83a06e83d3e655aaa73923b07dd029fa26dabd62.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83a06e83d3e655aaa73923b07dd029fa26dabd62.jpg",
+        "active": false
       },
       {
         "name": "André Frirdich",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/andr%C3%A9-frirdich-42257715b/",
         "bio": "Aerodynamics engineer, graduated from Technical University of Munich. Focused on aircraft, helicopter, and wind turbine technology. Wrote master thesis about flying wind turbine aerodynamics optimization. Personal motivation powered by the vision of changing the world's energy generation.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83d6fdbba09c9df90224676d54424126b464fb9f.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83d6fdbba09c9df90224676d54424126b464fb9f.jpg",
+        "active": false
+      },
+      {
+        "name": "Florian Stappenbeck (Bauer)",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/floba/",
+        "bio": "Electrical and control engineer. Electrical Engineering PhD on \"Multidisciplinary Optimization of Drag Power Kites\" from Technical University of Munich. Published more than a dozen of research papers about flying wind turbine technology. Inventor of 5 patents pending. Passionate about renewable energies and anything that flies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f97c61896e1d3043a8fbaa3da84001a2e9981e42.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/kitekraft",
+      "twitter": "https://x.com/kiteKRAFT_tech",
+      "facebook": "https://www.facebook.com/kitekraft.tech",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
     "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Kitekraft Blog: Kitekraft Connects Flying Wind Turbine Demonstrator to Public Grid",
+      "url": "https://www.kitekraft.de/blog/kitekraft-connects-flying-wind-turbine-demonstrator-to-public-grid",
+      "date": "2023-11-06"
+    },
     "rounds": [
       {
         "date": "2022-12-12",
@@ -394,14 +425,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/moxion-power-co",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/moxion-power-co",
+      "github": "https://github.com/moxion-power"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Moxion nails $100M Series B to replace noxious diesel generators with silent batteries • TechCrunch",
+      "url": "https://techcrunch.com/2022/09/28/moxion-nails-100m-series-b-to-replace-noxious-diesel-generators-with-silent-batteries/",
+      "date": "2022-09-28"
+    }
   },
   {
     "id": "yc-nira-energy",
@@ -463,14 +501,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/74744310",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 3
   },
   {
     "id": "yc-kapacity-io",
@@ -528,14 +569,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kapacity-io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Kapacity.io is using AI to drive energy and emissions savings for real estate",
+      "url": "https://techcrunch.com/2021/08/23/kapacity-io-is-using-ai-to-drive-energy-and-emissions-savings-for-real-estate/",
+      "date": "2021-08-23"
+    }
   },
   {
     "id": "yc-jasmine-energy",
@@ -601,14 +648,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/jasmine-energy",
+      "twitter": "https://x.com/jasmine_energy",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Jasmine-Energy"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Jasmine launches energy trading app",
+      "url": "https://www.axios.com/pro/climate-deals/2023/07/31/jasmine-energy-trading-app",
+      "date": "2023-07-31"
+    }
   },
   {
     "id": "yc-coperniq",
@@ -659,14 +714,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/69833957",
+      "twitter": "https://x.com/coperniqinc",
+      "facebook": "https://www.facebook.com/Coperniq",
+      "crunchbase": "https://www.crunchbase.com/organization/coperniq"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Coperniq raises $4M seed round to bring SaaS to solar installers | TechCrunch",
+      "url": "https://techcrunch.com/2023/11/06/coperniq-seed-round",
+      "date": "2023-11-06"
+    }
   },
   {
     "id": "yc-ruuf",
@@ -723,14 +785,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ruufsolar",
+      "twitter": "https://x.com/Ruufsolar",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ruuf-c403"
     },
     "extra": {},
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Ruuf entra a Y Combinator | DFMAS",
+      "url": "https://dfmas.df.cl/df-mas/punto-de-partida/la-startup-de-paneles-solares-ruuf-logra-entrar-a-y-combinator",
+      "date": "2022-11-18"
+    }
   },
   {
     "id": "yc-line-build",
@@ -782,14 +851,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/line-build",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Our favorite startups from YC’s Summer 2023 Demo Day, Day 1 | TechCrunch",
+      "url": "https://techcrunch.com/2023/09/06/ycombinator-demo-day-one-summer-2023/",
+      "date": "2023-09-06"
+    }
   },
   {
     "id": "yc-vista-power",
@@ -833,18 +909,29 @@
         "linkedin": "https://linkedin.com/in/maximkraft",
         "twitter": "https://twitter.com/2001kraft",
         "bio": "I care deeply about space, sustainability, and using economics and engineering to build a future worth living in for all humankind. In 2023, I co-founded Vista Power (fka. Vista Space) to help businesses use clean energy to save money on energy bills for $0 upfront. Previously, I worked on profit improvement at Starlink, built supply chain analytics tooling at Rocket Lab, and ran a software startup called Tour (acquired), which I co-founded in high school.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cd4c7e3020f5390eae55ee60de1b4dc3091258c6.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cd4c7e3020f5390eae55ee60de1b4dc3091258c6.jpg",
+        "active": false
+      },
+      {
+        "name": "Petar Matejic",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/petar-matejic",
+        "bio": "I love building stuff.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6b5aed90516451fbda1ec3660bccaaf33bd3601d.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/vista-power",
+      "twitter": "https://x.com/vista_power",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-rewbi",
@@ -887,14 +974,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rewbi",
+      "twitter": "https://x.com/rewbienergy",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-astro",
@@ -938,20 +1027,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/astro-energy-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-voxel-energy",
     "source": "yc",
     "name": "Voxel Energy",
-    "description": "Energy independent data centers with solar and repurposed batteries. ",
+    "description": "Energy independent data centers with solar and repurposed batteries.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/74fcdd0e430ec52b7926e6bf7ffe4e4cbb1b2571.png",
     "website": "https://voxelenergy.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/voxel-energy",
@@ -1004,14 +1095,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/voxel-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-meteoric",
@@ -1063,14 +1156,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meteoric-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-ryhla",
@@ -1115,6 +1210,13 @@
         "twitter": "https://x.com/sara_elbaghdadi",
         "bio": "CEO of Ryhla (F26) Stanford. Ecole Polytechnique. Building grid intelligence.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/453f92cd3fd74a54541cea0ad956ac5d0eb9d791.jpg"
+      },
+      {
+        "name": "Yassine Guennoun",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/yassine-guennoun/",
+        "bio": "CTO @ Ryhla. Stanford MS, École Polytechnique (X22) Building grid intelligence",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3adff5a0ea80a08c974a908ccfe07993b79c2284.jpg"
       }
     ],
     "social": {
@@ -1125,13 +1227,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-rise-reforming",
     "source": "yc",
     "name": "Rise Reforming",
-    "description": "We turn waste gases into supply-secure chemicals ",
+    "description": "We turn waste gases into supply-secure chemicals",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b908857ac82ef0d2a3b793f89fa198298587f8a.png",
     "website": "https://rise-reforming.com/home",
     "sourceUrl": "https://www.ycombinator.com/companies/rise-reforming",
@@ -1184,7 +1287,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/risereforming",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1193,7 +1296,9 @@
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2024,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-aikido-technologies",
@@ -1250,13 +1355,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aikido-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Nicolas Dessaigne"
   }
 ]

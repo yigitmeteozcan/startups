@@ -37,6 +37,7 @@
 <script src="ui.js" defer></script>
 <script src="match.js" defer></script>
 <script src="find.js" defer></script>
+<script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
 <script src="live.js" defer></script>
@@ -51,6 +52,7 @@
 <div class="menubar" id="menubar">
   <a class="mb-brand" href="./"><span class="glyph" aria-hidden="true"></span><b>Startup Portfolios</b></a>
   <nav class="mb-nav" aria-label="Sections">
+    <a href="today.html">Today</a>
     <a href="./" aria-current="page">Startups</a>
     <a href="thesis.html">Thesis match</a>
     <a href="investors.html">Investors</a>
@@ -130,7 +132,7 @@
       <button type="button" class="toggle" data-flag="isBCorp" aria-pressed="false">B Corps</button>
       <button type="button" class="toggle" data-flag="hasFounders" aria-pressed="false">Has founders</button>
       <button type="button" class="toggle" data-flag="isHiring" aria-pressed="false" hidden>Hiring now</button>
-      <button type="button" class="toggle" data-flag="isNew" aria-pressed="false" hidden>New this month</button>
+      <button type="button" class="toggle" data-flag="isNew" aria-pressed="false" hidden title="Just joined an accelerator and first listed in the last 30 days. Older startups that were listed late are left out">New this month</button>
       <button type="button" class="toggle" data-flag="isFunded" aria-pressed="false" hidden>Raised in the last year</button>
       <button type="button" class="btn btn-link" id="reset">Reset filters</button>
     </div>

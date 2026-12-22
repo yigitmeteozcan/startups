@@ -24,7 +24,7 @@
       "yc-winter-2014"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -41,14 +41,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/snapdocs",
+      "twitter": "https://x.com/snapdocs",
+      "facebook": "https://www.facebook.com/snapdocs",
+      "crunchbase": "https://www.crunchbase.com/organization/snapdocs",
+      "github": "https://github.com/snapdocs"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-new-story",
@@ -102,14 +104,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/new-story-homes",
+      "twitter": "https://x.com/NewStoryHomes",
+      "facebook": "https://www.facebook.com/newstoryhomes",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "latestNews": {
+      "title": "How an 11-Foot-Tall 3-D Printer Is Helping to Create a Community - The New York Times",
+      "url": "https://www.nytimes.com/2021/09/28/business/3D-printing-homes.html",
+      "date": "2021-09-28"
+    }
   },
   {
     "id": "yc-starcity",
@@ -184,7 +192,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-social-construct",
@@ -229,20 +238,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/social-construct-company",
+      "twitter": "https://x.com/socialconstco",
+      "facebook": "https://www.facebook.com/socialconstructco",
+      "crunchbase": "https://www.crunchbase.com/organization/social-construct-company"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-culdesac",
     "source": "yc",
     "name": "Culdesac",
-    "description": "We build cities for people, not cars. ",
+    "description": "We build cities for people, not cars.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/496d0ff1f20ae199837eebe1bfef35fa059329d0.png",
     "website": "http://culdesac.com",
     "sourceUrl": "https://www.ycombinator.com/companies/culdesac",
@@ -285,14 +295,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/liveculdesac",
+      "twitter": "https://x.com/culdesac",
+      "facebook": "https://www.facebook.com/LiveC",
+      "crunchbase": "https://www.crunchbase.com/organization/culdesac-f070",
+      "github": "https://github.com/culdesac-labs"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Culdesac | Culdesac - Announcing our $30M Series A",
+      "url": "https://culdesac.com/blog/post/announcing-our-30m-series-a",
+      "date": "2022-01-20"
+    }
   },
   {
     "id": "yc-pippin-rent-the-backyard",
@@ -350,20 +367,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/pippinxyz",
+      "twitter": "https://x.com/rentthebackyard",
+      "facebook": "https://www.facebook.com/Rent-the-Backyard-836777590016210",
+      "crunchbase": "https://www.crunchbase.com/organization/rentthebackyard"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Startup Builds ADUs Fast, Then Delivers Them by Crane – NBC Bay Area",
+      "url": "https://www.nbcbayarea.com/investigations/consumer/startup-builds-adus-fast-then-delivers-them-by-crane/2828317/",
+      "date": "2022-03-03"
+    }
   },
   {
     "id": "yc-kopa",
     "source": "yc",
     "name": "Kopa",
-    "description": "Find furnished rentals and compatible housemates for 1-12 month stays ",
+    "description": "Find furnished rentals and compatible housemates for 1-12 month stays",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/80319ec48a17a03d4ed9021a68910f6cb0be0976.png",
     "website": "https://www.kopa.co",
     "sourceUrl": "https://www.ycombinator.com/companies/kopa",
@@ -406,14 +429,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/kopahq",
+      "twitter": "https://x.com/kopahq",
+      "facebook": "https://www.facebook.com/kopahq",
+      "crunchbase": "https://www.crunchbase.com/organization/kopa",
+      "github": "https://github.com/KopaHQ"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-cityfurnish",
@@ -462,14 +487,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/cityfurnish",
+      "twitter": "https://x.com/cityfurnish",
+      "facebook": "https://www.facebook.com/cityFurnishRental",
+      "crunchbase": "https://www.crunchbase.com/organization/cityfurnish"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "openRoles": 13,
+    "latestNews": {
+      "title": "Furniture Rental Startup Cityfurnish Bags Funding From Northern Arc Capital, Others",
+      "url": "https://inc42.com/startups/furniture-rental-startup-cityfurnish-bags-funding-from-northern-arc-capital-others/",
+      "date": "2022-11-17"
+    }
   },
   {
     "id": "yc-zerodown",
@@ -517,13 +549,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/zerodownhq",
+      "facebook": "https://www.facebook.com/zerodownhq",
+      "crunchbase": "https://www.crunchbase.com/organization/zerodown"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-green-canopy-node",
@@ -577,16 +610,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/green-canopy-node",
+      "twitter": "https://twitter.com/nodeeco",
+      "facebook": "https://facebook.com/artificialintuition/",
+      "crunchbase": "https://crunchbase.com/organization/node-d51b"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "techstars"
-    ]
+    ],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Green Canopy NODE Showcases Mass Timber Model Home, Revolutionizing Construction and Advancing Sustainable Building Practices — Green Canopy NODE",
+      "url": "https://www.greencanopynode.com/blog/green-canopy-node-showcases-mass-timber-model-home",
+      "date": "2023-03-27"
+    }
   },
   {
     "id": "yc-sakneen",
@@ -636,20 +675,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/sakneen",
+      "twitter": "https://x.com/sakneen_",
+      "facebook": "https://www.facebook.com/sakneen",
+      "crunchbase": "",
+      "github": "https://github.com/Sakneen"
     },
     "extra": {},
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-tangobuilder",
     "source": "yc",
     "name": "TANGObuilder",
-    "description": "TANGObuilder automates structural engineers jobs. ",
+    "description": "TANGObuilder automates structural engineers jobs.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/90fa39364fe12db10124f53867cf0001a6382a3c.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/tangobuilder",
@@ -700,14 +741,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/tangobuilder",
+      "twitter": "https://x.com/tangobuilder",
+      "facebook": "https://www.facebook.com/tangobuilder",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "TANGObuilder Automates And Optimizes Structural Design For Construction - Forbes",
+      "url": "https://www.forbes.com/sites/frederickdaso/2021/01/29/tangobuilder-automates-and-optimizes-structural-design-for-construction-firms/?sh=1ca518803043",
+      "date": "2021-06-30"
+    }
   },
   {
     "id": "yc-atmos",
@@ -776,20 +823,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/atmosxr",
+      "twitter": "https://x.com/buildatmos",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "YC, Khosla-backed Atmos lands $12.5M to design custom dream homes • TechCrunch",
+      "url": "https://techcrunch.com/2022/11/15/yc-khosla-backed-atmos-lands-12-5m-to-help-people-design-their-dream-homes-real-estate/",
+      "date": "2022-11-15"
+    }
   },
   {
     "id": "yc-gobuild-fka-brick",
     "source": "yc",
     "name": "GoBuild (fka Brick)",
-    "description": "The payments solution for small scale construction. ",
+    "description": "The payments solution for small scale construction.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dec4438ef7997107996b03f943e7910cbffed97e.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/gobuild-fka-brick",
@@ -838,13 +892,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Brick_App",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-botbuilt",
@@ -894,14 +949,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/botbuilt",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Aaron Epstein",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "Durham’s BotBuilt Using Robotic Arms To Revolutionize Affordable Housing – GrepBeat",
+      "url": "https://grepbeat.com/2022/12/08/durhams-botbuilt-using-robotic-arms-to-revolutionize-affordable-housing/",
+      "date": "2022-12-08"
+    }
   },
   {
     "id": "yc-jupe",
@@ -957,14 +1020,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/jupe-inc",
+      "twitter": "https://x.com/JupeInc",
+      "facebook": "https://www.facebook.com/jupethereitis",
+      "crunchbase": "https://www.crunchbase.com/organization/jupe"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Jupe wants to solve for X, where X is the 1.5B people without adequate shelter – TechCrunch",
+      "url": "https://techcrunch.com/2021/12/07/jupe-series-a/",
+      "date": "2021-12-07"
+    }
   },
   {
     "id": "yc-flatx",
@@ -1019,14 +1088,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/flatxco",
+      "twitter": "https://x.com/FlatxCo",
+      "facebook": "https://www.facebook.com/flatx.co",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-assembly-hoa",
@@ -1082,14 +1153,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/assemblyhoa",
+      "twitter": "https://x.com/AssemblyHOA",
+      "facebook": "https://www.facebook.com/people/Assembly-HOA-Management/100090034425034",
+      "crunchbase": "https://www.crunchbase.com/organization/assembly-ad9b"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Brad Flora",
+    "openRoles": 15
   },
   {
     "id": "yc-tire-swing",
@@ -1140,14 +1214,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tire-swing",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tire-swing"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Grey Baker"
   },
   {
     "id": "yc-habu",
@@ -1196,14 +1272,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/buildhabu",
+      "twitter": "https://x.com/BuildHABU",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "500-efreshli",

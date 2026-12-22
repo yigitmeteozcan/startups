@@ -105,7 +105,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/whirl"
     },
     "extra": {},
     "country": "United States",
@@ -155,14 +155,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/entry1",
+      "twitter": "https://x.com/getentry_com",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-siphox-health",
@@ -219,14 +220,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/siphox-inc",
+      "twitter": "https://x.com/siphoxhealth",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/siphox"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Jared Friedman",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "Bringing lab testing to the home | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/2024/siphox-brings-lab-testing-home-1114",
+      "date": "2024-11-13"
+    }
   },
   {
     "id": "yc-peakpath",
@@ -295,7 +304,9 @@
     },
     "extra": {},
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-graypass",
@@ -345,13 +356,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/graypass",
+      "twitter": "https://x.com/graypassinc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Max Kolysh",
+    "latestNews": {
+      "title": "GrayPass Introduces Post-Login Security to Check Who Is Still in Control Before Critical Actions | Markets Insider",
+      "url": "https://markets.businessinsider.com/news/stocks/graypass-introduces-post-login-security-to-check-who-is-still-in-control-before-critical-actions-1036654166",
+      "date": "2026-10-22"
+    }
   }
 ]

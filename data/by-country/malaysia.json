@@ -58,11 +58,13 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/dah-makan",
+      "github": "https://github.com/popmeals"
     },
     "extra": {},
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "openRoles": 2
   },
   {
     "id": "yc-allsome-fulfillment",
@@ -112,16 +114,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/allsome",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/allsomeglobal",
+      "crunchbase": "https://www.crunchbase.com/organization/5688-global-limited"
     },
     "extra": {},
     "country": "Malaysia",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "founded": 2018
   },
   {
     "id": "yc-borong",
@@ -166,14 +169,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/borong-malaysia",
+      "twitter": "https://x.com/dropeeofficial",
+      "facebook": "https://www.facebook.com/dropeeofficial",
+      "crunchbase": "https://www.crunchbase.com/organization/dropee-com"
     },
     "extra": {},
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "YC alum Dropee, a Malaysia B2B wholesale platform, lands $7M Series A – TechCrunch",
+      "url": "https://techcrunch.com/2022/01/19/yc-alum-dropee-a-malaysia-b2b-wholesale-platform-lands-7m-series-a/",
+      "date": "2022-01-19"
+    }
   },
   {
     "id": "yc-briohr",
@@ -220,14 +231,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/briohr",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/briohr",
+      "crunchbase": "https://www.crunchbase.com/organization/briohr",
+      "github": "https://github.com/BrioHR"
     },
     "extra": {},
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-pandai",
@@ -283,16 +296,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/pandai/",
+      "twitter": "https://x.com/pandaiofficial",
+      "facebook": "https://www.facebook.com/pandaiofficial",
+      "crunchbase": "https://www.crunchbase.com/organization/pandai-org"
     },
     "extra": {},
     "country": "Malaysia",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Tech in Asia - Connecting Asia's startup ecosystem",
+      "url": "https://www.techinasia.com/pandai-seed-funding",
+      "date": "2022-01-05"
+    }
   },
   {
     "id": "yc-axross-pte-ltd",
@@ -338,14 +357,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/axross-sg",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 8
   },
   {
     "id": "yc-yezza",
@@ -392,14 +414,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/yezza",
+      "twitter": "https://x.com/yezza_io",
+      "facebook": "https://www.facebook.com/yezza",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-durioo",
@@ -441,14 +465,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/durioocom",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/durioo-dc5f"
     },
     "extra": {},
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Malaysia's Durioo+ raises $2.85M in seed round led by Y Combinator and Gobi Partners - TechNode Global",
+      "url": "https://technode.global/2023/03/01/malaysias-durioo-raises-2-85m-in-seed-round-led-by-y-combinator-and-gobi-partners/",
+      "date": "2023-03-01"
+    }
   },
   {
     "id": "antler-aurelia-insights-sdn-bhd",
@@ -804,7 +835,7 @@
     "id": "antler-ncspeech",
     "source": "antler",
     "name": "NCSpeech",
-    "description": "Building Production-Grade Speech AI  for Real-World Applications",
+    "description": "Building Production-Grade Speech AI for Real-World Applications",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F76be8ca4074cabc93331.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://ncspeech.org/",
     "location": "Malaysia",
@@ -1881,7 +1912,7 @@
     "id": "500-rainmarket",
     "source": "500",
     "name": "Rainmarket",
-    "description": "We are Southeast Asia’s first financial markets infrastructure operator.\nWe are here to structure the unstructured, and to bridge the data and information gap. ",
+    "description": "We are Southeast Asia’s first financial markets infrastructure operator.\nWe are here to structure the unstructured, and to bridge the data and information gap.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/0c52d1cf-25ae-4d82-aa4f-94cdc7bf15ee.png",
     "website": "https://digitalmedianusantara.com",
     "location": "Malaysia",
@@ -2617,7 +2648,7 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "jimmy how",
+        "name": "Jimmy How",
         "role": "",
         "linkedin": ""
       },
@@ -3280,9 +3311,9 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/pandai/",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/pandaiofficial",
+      "facebook": "https://www.facebook.com/pandaiofficial",
+      "crunchbase": "https://www.crunchbase.com/organization/pandai-org"
     },
     "extra": {
       "country": "Malaysia"
@@ -3761,7 +3792,7 @@
         "linkedin": ""
       },
       {
-        "name": "SYANKARAN KALAI ARASU",
+        "name": "Syankaran Kalai Arasu",
         "role": "",
         "linkedin": ""
       },
@@ -3850,7 +3881,7 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "takeshi suma",
+        "name": "Takeshi Suma",
         "role": "",
         "linkedin": ""
       }

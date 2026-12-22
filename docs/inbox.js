@@ -48,7 +48,7 @@ window.Inbox = (() => {
         last && [euros(last.amountEur) || last.stage || "Raised", fmt(last.date, { day: undefined })].join(", "),
       ].filter(Boolean);
       const b = h("button", { type: "button", class: `mail${saved ? " is-saved" : ""}`, "aria-current": c === current ? "true" : null, dataset: { id: c.id } },
-        hooks.isNew(c) && !marks.has("opened", c.id) && h("span", { class: "mail-dot", title: "New this month" }),
+        hooks.isNew(c) && !marks.has("opened", c.id) && h("span", { class: "mail-dot", title: "Just joined its accelerator" }),
         h("span", { class: "mail-top" }, h("b", {}, c.name), h("span", {}, saved && "★ ", c.year ? String(c.year) : "")),
         h("span", { class: "mail-sub" }, [M.ACCELERATOR_NAMES[c.source] || c.source, c.country].filter(Boolean).join(" · ")),
         c.description && h("span", { class: "mail-text" }, c.description),

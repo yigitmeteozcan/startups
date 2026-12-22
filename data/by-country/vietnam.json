@@ -162,11 +162,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nano-technologies"
     },
     "extra": {},
     "country": "Vietnam",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-redbean",
@@ -220,7 +221,8 @@
     },
     "extra": {},
     "country": "Vietnam",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-anfin",
@@ -262,14 +264,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/anfin-vn",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/anfin.vn",
+      "crunchbase": "https://www.crunchbase.com/organization/anfin"
     },
     "extra": {},
     "country": "Vietnam",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Y Combinator leads Vietnam fintech startup’s $4.8m round",
+      "url": "https://www.techinasia.com/vietnam-fintech-anfin-raised-48m-led-combinator",
+      "date": "2022-06-23"
+    }
   },
   {
     "id": "yc-marathon-education",
@@ -316,14 +324,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/marathon-education",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Vietnam",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "[Updated] Vietnamese edtech startup Marathon secures $5.1m in Vulcan Capital-led round",
+      "url": "https://www.dealstreetasia.com/stories/new-york-based-vulcan-capital-invests-in-vietnamese-edtech-startup-marathon-307649",
+      "date": "2023-01-05"
+    }
   },
   {
     "id": "yc-gimo",
@@ -364,14 +378,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gimojsc",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/gimo.vn",
+      "crunchbase": "https://www.crunchbase.com/organization/gimo"
     },
     "extra": {},
     "country": "Vietnam",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Vietnam's GIMO raises $17.1M in funding led by TNB Aura to fuel expansion - TechNode Global",
+      "url": "https://technode.global/2023/07/24/vietnams-gimo-raises-17-1m-in-funding-led-by-tnb-aura-to-fuel-expansion/",
+      "date": "2023-07-23"
+    }
   },
   {
     "id": "antler-aircity",
@@ -713,7 +734,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/joininflow",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1012,7 +1033,7 @@
     "name": "Yessa",
     "description": "Audio fantasies for women, by women",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8d3058abc627ce5a10e4.png&w=828&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
-    "website": "https://#",
+    "website": "",
     "location": "Vietnam",
     "region": "",
     "subregion": "",
@@ -1047,7 +1068,7 @@
     "name": "yoosay",
     "description": "Vietnam",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F41adb2b6c129b11e82fa.png&w=828&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
-    "website": "https://#",
+    "website": "",
     "location": "",
     "region": "",
     "subregion": "",
@@ -1414,7 +1435,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1505,7 +1526,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/opencommerce",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""

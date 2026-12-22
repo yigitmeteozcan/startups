@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:01:45.153Z",
+  "generatedAt": "2026-12-22T17:10:49.163Z",
   "sources": [
     {
       "name": "500",
@@ -121,11 +121,11 @@
       "xlsx": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.xlsx"
     },
     "unicorns": {
-      "count": 130,
+      "count": 197,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/unicorns.json"
     },
     "exits": {
-      "count": 2952,
+      "count": 2979,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/exits.json"
     },
     "bCorps": {
@@ -142,15 +142,23 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.csv"
     },
     "new": {
-      "count": 179,
+      "count": 30,
       "days": 30,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.csv",
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml"
     },
     "founders": {
-      "count": 22126,
+      "count": 22156,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/founders.json"
+    },
+    "jobs": {
+      "count": 6381,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/jobs.json"
+    },
+    "news": {
+      "count": 4827,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/news.json"
     },
     "funding": {
       "count": 10807,
@@ -168,6 +176,10 @@
       "count": 2502,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json",
       "credit": "Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu"
+    },
+    "feed": {
+      "days": 30,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/feed.json"
     },
     "weekly": {
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/weekly.json"
@@ -4111,7 +4123,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 12221,
+        "count": 12223,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-states.json"
       },
       {
@@ -4141,7 +4153,7 @@
       {
         "name": "Singapore",
         "slug": "singapore",
-        "count": 484,
+        "count": 487,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/singapore.json"
       },
       {
@@ -4159,7 +4171,7 @@
       {
         "name": "South Korea",
         "slug": "south-korea",
-        "count": 364,
+        "count": 365,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/south-korea.json"
       },
       {

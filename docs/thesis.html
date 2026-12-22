@@ -27,6 +27,7 @@
 <script src="ui.js" defer></script>
 <script src="match.js" defer></script>
 <script src="find.js" defer></script>
+<script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
 <script src="live.js" defer></script>
@@ -38,6 +39,7 @@
 <div class="menubar" id="menubar">
   <a class="mb-brand" href="./"><span class="glyph" aria-hidden="true"></span><b>Startup Portfolios</b></a>
   <nav class="mb-nav" aria-label="Sections">
+    <a href="today.html">Today</a>
     <a href="./">Startups</a>
     <a href="thesis.html" aria-current="page">Thesis match</a>
     <a href="investors.html">Investors</a>
@@ -97,7 +99,7 @@
         <select id="accelerator" aria-label="Accelerator"><option value="">Any accelerator</option></select>
         <input type="text" id="words" aria-label="Must mention one of these words" placeholder="Must mention… (voice)" autocomplete="off" />
         <button type="button" class="toggle" id="hiring" aria-pressed="false">Hiring now</button>
-        <button type="button" class="toggle" id="fresh" aria-pressed="false" title="Added to this dataset in the last 30 days. Save the link and come back to it">New this month</button>
+        <button type="button" class="toggle" id="fresh" aria-pressed="false" title="Just joined an accelerator and first listed in the last 30 days. Older startups that were listed late are left out">New this month</button>
         <button type="button" class="toggle" id="confirmed" aria-pressed="false" title="Hide startups where the data leaves something open">Confirmed only</button>
       </div>
     </div>
@@ -112,6 +114,7 @@
     <span class="count toolbar-left" id="count" role="status" aria-live="polite"></span>
     <div class="toolbar-actions">
       <a class="btn btn-ink" id="to-explorer" href="./" title="Open these startups in the explorer to send them to Sheets, Airtable, Notion or monday.com"><span class="hide-sm">Add to</span><span class="cap">pipeline</span></a>
+      <span id="follow-here"></span>
       <button type="button" class="btn" id="btn-link" disabled>Copy link</button>
       <button type="button" class="btn" id="btn-csv" disabled><span class="hide-sm">Download</span>CSV</button>
     </div>

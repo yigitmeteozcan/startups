@@ -29,10 +29,10 @@ function buildLive({ companies = [], rounds = [], events = [], labels = {}, now 
 
   // New companies, grouped by the day they appeared and their country.
   const groups = new Map();
-  const fresh = companies.filter((c) => c.firstSeen && c.firstSeen > since && c.firstSeen <= today && c.listed !== false);
+  const fresh = companies.filter((c) => c.newSince && c.newSince > since && c.newSince <= today && c.listed !== false);
   for (const c of fresh) {
-    const key = `${c.firstSeen}|${c.country || ''}`;
-    if (!groups.has(key)) groups.set(key, { date: c.firstSeen, country: c.country || '', list: [] });
+    const key = `${c.newSince}|${c.country || ''}`;
+    if (!groups.has(key)) groups.set(key, { date: c.newSince, country: c.country || '', list: [] });
     groups.get(key).list.push(c);
   }
   const added = [...groups.values()]

@@ -55,7 +55,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pretty-padded-room"
     },
     "extra": {},
     "country": "United States",
@@ -106,14 +106,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spire-inc-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/spire-3",
+      "github": "https://github.com/spire-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "id": "yc-athelas",
@@ -139,7 +141,7 @@
       "yc-summer-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -161,14 +163,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/athelas",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/athelas",
+      "github": "https://github.com/getathelas"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 102,
+    "latestNews": {
+      "title": "Commure: The AI Operating System for Healthcare",
+      "url": "https://www.youtube.com/watch?v=p9qa1IO0Jsw",
+      "date": "2025-10-29"
+    }
   },
   {
     "id": "yc-blueberry-pediatrics",
@@ -220,12 +230,13 @@
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/blueberrypediatrics",
+      "crunchbase": "https://www.crunchbase.com/organization/blueberry-pediatrics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-dear-brightly",
@@ -275,14 +286,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/dearbrightly",
+      "twitter": "https://x.com/dearbrightly",
+      "facebook": "https://www.facebook.com/dearbrightly",
+      "crunchbase": "https://www.crunchbase.com/organization/dearbrightly"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-heydoctor",
@@ -334,8 +346,8 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "twitter": "https://x.com/heydoctorco",
+      "facebook": "https://www.facebook.com/heydoctorco",
       "crunchbase": ""
     },
     "extra": {},
@@ -395,14 +407,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mindsethealth",
+      "twitter": "https://x.com/mindsethealth",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Melbourne brothers build $77m business Mindset Health from hypnotherapy apps",
+      "url": "https://www.afr.com/technology/melbourne-brothers-build-a-77m-business-from-hypnotherapy-apps-20230306-p5cpsk",
+      "date": "2023-03-20"
+    }
   },
   {
     "id": "yc-brave-care",
@@ -474,19 +493,25 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "twitter": "https://x.com/bravecare",
+      "facebook": "https://www.facebook.com/bravecare",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Portland pediatric clinic operator raises $25M to fuel national expansion",
+      "url": "https://www.bizjournals.com/portland/news/2021/10/07/brave-care-25m.html",
+      "date": "2021-10-07"
+    }
   },
   {
     "id": "yc-ringmd",
     "source": "yc",
     "name": "RingMD",
-    "description": "We work with governments to implement telemedicine programs.  ",
+    "description": "We work with governments to implement telemedicine programs.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ac5b54658f5442de91f1200c526663ccf9721ace.png",
     "website": "https://www.ring.md",
     "sourceUrl": "https://www.ycombinator.com/companies/ringmd",
@@ -522,20 +547,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/ringmd",
+      "twitter": "https://x.com/ringmd",
+      "facebook": "https://www.facebook.com/RingMD",
+      "crunchbase": "https://www.crunchbase.com/organization/ringmd",
+      "github": "https://github.com/RingMD"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "id": "yc-jeevam-health",
     "source": "yc",
     "name": "Jeevam Health",
-    "description": "Digital holistic care for complex chronic conditions ",
+    "description": "Digital holistic care for complex chronic conditions",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a11681b8399f0e26f6957a87b153da16738b2f26.png",
     "website": "https://www.jeevamhealth.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/jeevam-health",
@@ -585,20 +612,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/jeevam-health",
+      "twitter": "https://x.com/JeevamH",
+      "facebook": "https://www.facebook.com/jeevamhealth",
+      "crunchbase": "https://www.crunchbase.com/organization/jeevam-health"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-synapticure",
     "source": "yc",
     "name": "Synapticure",
-    "description": "We deliver personalized medicine for neurodegenerative  patients",
+    "description": "We deliver personalized medicine for neurodegenerative patients",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/723a180116227882e144a10e0844486b6a17d2af.png",
     "website": "http://www.synapticure.com",
     "sourceUrl": "https://www.ycombinator.com/companies/synapticure",
@@ -656,14 +684,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/71207928",
+      "twitter": "https://x.com/synapticure",
+      "facebook": "https://www.facebook.com/synapticure",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Lilly Expands Digital Health Site to Include Alzheimer’s Disease - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2025-03-27/lilly-expands-digital-health-site-to-include-alzheimer-s-disease",
+      "date": "2025-03-26"
+    }
   },
   {
     "id": "yc-gradia-health",
@@ -726,7 +760,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Gradia Health: Integrated Concierge Care Platform Closes $4.2 Million In Funding",
+      "url": "https://pulse2.com/gradia-health-4-2-million-funding/",
+      "date": "2023-07-12"
+    }
   },
   {
     "id": "yc-phoenix",
@@ -778,14 +819,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/phoenix-health-canada",
+      "twitter": "https://x.com/risewithphoenix",
+      "facebook": "https://www.facebook.com/risewithphoenix",
+      "crunchbase": "https://www.crunchbase.com/organization/phoenix-310f"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Phoenix secures equity funding from Valspring, venture debt from CIBC for prescription drug service geared to men | BetaKit",
+      "url": "https://betakit.com/phoenix-secures-equity-funding-from-valspring-venture-debt-from-cibc-for-prescription-drug-service-geared-to-men/",
+      "date": "2025-03-13"
+    }
   },
   {
     "id": "yc-lobby",
@@ -836,7 +884,8 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-legion-health",
@@ -895,14 +944,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/legionhealth",
+      "twitter": "https://x.com/LegionHealth",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/legion-health",
+      "github": "https://github.com/legionhealth"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Garry Tan",
+    "openRoles": 154,
+    "latestNews": {
+      "title": "Legion Health raises $17M Series A for insurer-covered virtual psychiatry",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/01/legion-health-raise-sandbox-ai-prescriptions",
+      "date": "2026-12-01"
+    }
   },
   {
     "id": "yc-hive-health",
@@ -946,14 +1004,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/our-hive-health",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Philippines",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Transforming Healthcare Access for SMEs: Announcing our $6.5M raise | Hive Health",
+      "url": "https://www.ourhivehealth.com/blog/hive-health-pre-series-a-fundraising-2024",
+      "date": "2024-07-29"
+    }
   },
   {
     "id": "yc-mable",
@@ -1008,14 +1073,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/mable-health",
+      "twitter": "https://x.com/mablehealth",
+      "facebook": "https://www.facebook.com/mablehealth",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Introducing Mable. Revolutionizing Migraine Care, through the Power of DNA.",
+      "url": "https://www.trymable.com/blog/introducing-mable-revolutionizing-migraine-care-through-the-power-of-dna",
+      "date": "2022-07-27"
+    }
   },
   {
     "id": "yc-ruth-health",
@@ -1067,14 +1138,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/ruthhealthco",
+      "twitter": "https://x.com/ruthhealthco",
+      "facebook": "https://www.facebook.com/ruthhealthco",
+      "crunchbase": "https://www.crunchbase.com/organization/ruth-health"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Ruth Health Raises $2.4M For Post-Pregnancy Telehealth - dot.LA",
+      "url": "https://dot.la/ruth-health-post-pregnancy-telehealth-2657225217.html",
+      "date": "2022-04-28"
+    }
   },
   {
     "id": "yc-spot-health",
@@ -1117,14 +1194,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spotkits",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/spot-health"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 3
   },
   {
     "id": "yc-mederva",
@@ -1178,20 +1257,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/mederva-health",
+      "twitter": "https://x.com/mederva",
+      "facebook": "https://www.facebook.com/mederva",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-ankr-health",
     "source": "yc",
     "name": "Ankr Health",
-    "description": "Virtualizing brick-mortar infrastructures of clinics w/ generative AI ",
+    "description": "Virtualizing brick-mortar infrastructures of clinics w/ generative AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/738a0e8e9247989b32b94788e51091aaba9b1e5b.png",
     "website": "https://ankr.us",
     "sourceUrl": "https://www.ycombinator.com/companies/ankr-health",
@@ -1238,14 +1318,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/ankr-us",
+      "twitter": "https://x.com/Ankr_us",
+      "facebook": "https://www.facebook.com/ankr.live",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "openRoles": 10
   },
   {
     "id": "yc-clinikally",
@@ -1291,14 +1373,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/clinikally",
+      "twitter": "https://x.com/arjunssoin",
+      "facebook": "https://www.facebook.com/ClinikallyOfficial",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "openRoles": 18,
+    "latestNews": {
+      "title": "Clinically Becomes First Indian Startup Featured by Perplexity with Sonar API Integration",
+      "url": "https://digitalterminal.in/startup/clinically-becomes-first-indian-startup-featured-by-perplexity-with-sonar-api-integration",
+      "date": "2025-07-23"
+    }
   },
   {
     "id": "yc-dr-treat",
@@ -1340,37 +1429,42 @@
         "name": "Rakesh Tondon",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/rakesh-tondon-2524b91/",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4c3ea3336e8c31b8a405f3ea89661f4655cd2980.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4c3ea3336e8c31b8a405f3ea89661f4655cd2980.jpg",
+        "active": false
       },
       {
         "name": "Hetal Shah",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/hetal-shah-9096002/",
         "bio": "Founder and operator with experience across consumer tech, retail, and healthcare. I started my career in advertising before moving into tech at AdMob and Google, and later co-founded Dr. Treat, a veterinary healthcare startup that grew to two clinics and $9M ARR before being acquired in 2025. I’m now building Metto, an AI-assisted commerce platform for retailers. I also advise early-stage founders on product, positioning, brand, and go-to-market.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/715b76f042247d4d940ac08505e3c5a2e8869279.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/715b76f042247d4d940ac08505e3c5a2e8869279.jpg",
+        "active": false
       },
       {
-        "name": "charlie bowman",
+        "name": "Charlie Bowman",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/charlie-bowman-38288bb",
-        "avatar": "https:///avatars/thumb/missing.png"
+        "avatar": "https:///avatars/thumb/missing.png",
+        "active": false
       }
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/rakeshtondon",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-almond-almondobgyn-com",
     "source": "yc",
     "name": "Almond",
-    "description": "We make it easy to get great ObGyn care  in-person and over telehealth",
+    "description": "We make it easy to get great ObGyn care in-person and over telehealth",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4c35bd0b00b8f8b7f91cc07954a3f36515544f2e.png",
     "website": "https://www.almondobgyn.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/almond",
@@ -1417,14 +1511,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/almond-obgyn",
+      "twitter": "https://x.com/AlmondObGyn",
+      "facebook": "https://www.facebook.com/almondobgyn",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Meet Almond. First Full-Service, Tech-Enabled OB-GYN In The Country",
+      "url": "https://www.forbes.com/sites/cherylrobinson/2024/08/15/meet-almond-the-first-full-service-tech-enabled-ob-gyn-in-the-country/",
+      "date": "2024-08-15"
+    }
   },
   {
     "id": "yc-kivo-health",
@@ -1478,14 +1578,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/kivo-health",
+      "twitter": "https://x.com/kivohealth",
+      "facebook": "https://www.facebook.com/kivohealth",
+      "crunchbase": "https://www.crunchbase.com/organization/kivo-health"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Tom Blomfield",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Kivo Health nabs $10M for lung disease",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/10/23/kivo-health-10m-lung-disease-copd",
+      "date": "2026-10-23"
+    }
   },
   {
     "id": "yc-lifestylerx",
@@ -1556,7 +1664,8 @@
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-copper-health",
@@ -1601,24 +1710,35 @@
         "linkedin": "https://linkedin.com/in/joanne-wang-156ba9154",
         "twitter": "https://x.com/joannewang_",
         "bio": "Cofounder & CEO of Epsilab (F26). 2nd time YC founder - previously built Copper Health (W24).",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5fe6e2dc1c69e7f2236bd873498e0dfd4c1a6280.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5fe6e2dc1c69e7f2236bd873498e0dfd4c1a6280.jpg",
+        "active": false
+      },
+      {
+        "name": "Tommy Guo",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/thomasguo",
+        "bio": "Tommy is the co-founder & CTO of Copper Health. He was Stripe's first new grad hire in NYC. As a senior software engineer at Stripe, he worked on search infrastructure and led a team to redesign Stripe's API to accept multiple currencies. Tommy studied Computer Science at NYU.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c87e5dfe36de33052fefdbaf18373f5bba3f739f.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/copperhealth",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-lucis",
     "source": "yc",
     "name": "Lucis",
-    "description": "Function Health for Europe ",
+    "description": "Function Health for Europe",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c7c86075dc463745a297d1580339e2396abc55ba.png",
     "website": "https://www.lucis.life",
     "sourceUrl": "https://www.ycombinator.com/companies/lucis",
@@ -1669,14 +1789,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lucis-life",
+      "twitter": "https://x.com/lucis_life",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "Lucis raises $20M Series A to expand AI-driven preventive healthcare platform - Tech.eu",
+      "url": "https://tech.eu/2026/05/26/lucis-raises-20m-series-a-to-expand-ai-driven-preventive-healthcare-platform/",
+      "date": "2026-05-26"
+    },
     "rounds": [
       {
         "date": "2026-05-26",
@@ -1712,7 +1840,7 @@
     "id": "yc-gentle-health",
     "source": "yc",
     "name": "Gentle Health",
-    "description": "The healthcare you want without the hassle ",
+    "description": "The healthcare you want without the hassle",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e55b2321392235ecf805f12c1f1d0f0b8d948308.png",
     "website": "https://gentle.health",
     "sourceUrl": "https://www.ycombinator.com/companies/gentle-health",
@@ -1773,7 +1901,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-ronanrx-inc",
@@ -1827,13 +1957,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ronanrx",
+      "twitter": "https://x.com/Ronan_RX",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny"
   }
 ]

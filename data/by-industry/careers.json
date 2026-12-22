@@ -48,20 +48,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/pathrise",
+      "twitter": "https://x.com/pathriseio",
+      "facebook": "https://www.facebook.com/pathriseio",
+      "crunchbase": "https://www.crunchbase.com/organization/pathrise",
+      "github": "https://github.com/pathrise-eng"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-key-values",
     "source": "yc",
     "name": "Key Values",
-    "description": "Helping software developers find teams that share their values. ",
+    "description": "Helping software developers find teams that share their values.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/69b6a37b7adaa6a16d3c4640af935a47c7002a49.png",
     "website": "https://www.keyvalues.com",
     "sourceUrl": "https://www.ycombinator.com/companies/key-values",
@@ -98,7 +100,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/key-values"
     },
     "extra": {},
     "country": "United States",
@@ -108,7 +110,7 @@
     "id": "yc-careertu",
     "source": "yc",
     "name": "CareerTu",
-    "description": "Online school for Chinese to learn in-demand digital skills ",
+    "description": "Online school for Chinese to learn in-demand digital skills",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4253a70d7c0fe82758e7435bcfbf24852b902a4b.png",
     "website": "https://careertu.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/careertu",
@@ -156,14 +158,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/careertu",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-codecrafters",
@@ -213,14 +216,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/codecraftersio",
+      "twitter": "https://x.com/codecraftersio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "TechCrunch | CodeCrafters wants to challenge seasoned developers with hard-to-build projects",
+      "url": "https://techcrunch.com/2024/11/19/codecrafters-wants-to-challenge-seasoned-developers-with-hard-to-build-projects/",
+      "date": "2024-11-19"
+    }
   },
   {
     "id": "yc-pluto",
@@ -282,13 +292,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/talentpluto-inc",
+      "twitter": "https://x.com/talentpluto",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/talentpluto"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Brad Flora",
+    "openRoles": 1
   }
 ]

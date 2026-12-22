@@ -25,7 +25,7 @@
       "yc-winter-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -44,14 +44,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/relativity",
+      "twitter": "https://x.com/relativityspace",
+      "facebook": "https://www.facebook.com/relativityspace",
+      "crunchbase": "https://www.crunchbase.com/organization/relativity-space",
+      "github": "https://github.com/RelativitySpace"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Amazon buys Relativity Space launches for next-gen internet satellites",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "yc-tesseract",
@@ -111,13 +119,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/tesseract_space",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tesseract-09e9"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-elodin",
@@ -187,14 +196,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/elodin-systems-inc",
+      "twitter": "https://x.com/elodinsystems",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/elodin-sys"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-wardstone",
@@ -246,13 +258,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wardstone",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Garry Tan",
+    "openRoles": 17
   }
 ]

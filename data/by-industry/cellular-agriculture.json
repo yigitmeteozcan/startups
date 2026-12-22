@@ -3,7 +3,7 @@
     "id": "yc-tule",
     "source": "yc",
     "name": "Tule",
-    "description": "Help farmers make irrigation decisions with sensors / computer vision ",
+    "description": "Help farmers make irrigation decisions with sensors / computer vision",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/62c49ceac2dca396a7612ae66ae36ebcc4791a10.png",
     "website": "http://tuletechnologies.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tule",
@@ -56,11 +56,13 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tule",
+      "github": "https://github.com/tuletech"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-culture-biosciences",
@@ -114,20 +116,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/culture-robotics",
+      "twitter": "https://x.com/culturebiosci",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/culture-robotics",
+      "github": "https://github.com/culturerobotics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Why Investors Just Poured $80M Into This Startup’s Cloud Bioreactor Platform",
+      "url": "https://www.greenqueen.com.hk/culture-biosciences-cloud-bioreactor/",
+      "date": "2021-10-18"
+    }
   },
   {
     "id": "yc-cb-therapeutics",
     "source": "yc",
     "name": "CB Therapeutics",
-    "description": "Fermentation-derived natural products to solve health problems ",
+    "description": "Fermentation-derived natural products to solve health problems",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/95cebc7f272bba7c432325c1ec6e9b828643bcb5.png",
     "website": "http://www.cbthera.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cb-therapeutics",
@@ -169,20 +177,25 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/6455436",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cb-therapeutics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "CB Therapeutics and atai Life Sciences launch TryptageniX",
+      "url": "https://www.globenewswire.com/news-release/2021/12/09/2349577/0/en/CB-Therapeutics-and-atai-Life-Sciences-launch-TryptageniX-to-sustainably-supply-and-develop-clinically-relevant-compounds-to-tackle-the-growing-mental-health-crisis.html",
+      "date": "2022-09-15"
+    }
   },
   {
     "id": "yc-shiru",
     "source": "yc",
     "name": "Shiru",
-    "description": "Shiru leverages ML to create proteins to feed the world sustainably. ",
+    "description": "Shiru leverages ML to create proteins to feed the world sustainably.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/96f8b3ffa1e973f19d7d140a20c5160d4529a01e.png",
     "website": "https://www.shiru.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/shiru",
@@ -222,14 +235,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/shiru-inc",
+      "twitter": "https://x.com/shiruinc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Biotech startup Shiru sprouting plant-based ingredients with new capital infusion – TechCrunch",
+      "url": "https://techcrunch.com/2021/10/27/biotech-startup-shiru-sprouting-plant-based-ingredients-with-new-capital-infusion/",
+      "date": "2021-10-27"
+    }
   },
   {
     "id": "yc-brown-foods",
@@ -287,14 +307,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/brownfoods",
+      "twitter": "https://x.com/BrownFoods1",
+      "facebook": "https://www.facebook.com/Brown-Foods-104185258844761",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "First Lab-Grown Whole Cow’s Milk To Debut In The U.S.",
+      "url": "https://www.forbes.com/sites/daphneewingchow/2025/02/24/first-lab-grown-whole-cows-milk-to-debut-in-the-us/",
+      "date": "2025-02-24"
+    }
   },
   {
     "id": "yc-invert",
@@ -350,14 +376,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/invertinc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "openRoles": 1
   },
   {
     "id": "yc-lux-foods",
@@ -418,6 +447,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Charlie Warren"
   }
 ]

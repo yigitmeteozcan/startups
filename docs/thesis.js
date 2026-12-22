@@ -99,6 +99,9 @@
     }
   }
 
+  const follow = window.Follow.button("thesis", () => M.toParam(t), "", "btn");
+  follow.disabled = true;
+
   // ── Matching ────────────────────────────────────────────────────────────────
   function apply({ keepPage = false } = {}) {
     drawBrief();
@@ -112,6 +115,8 @@
     $("to-funds").hidden = !t.themes.length && !t.places.length && !t.stages.length;
     $("to-funds").href = `investors.html${q}`;
     $("btn-link").disabled = empty;
+    follow.disabled = empty;
+    follow.draw();
     show();
   }
 
@@ -241,6 +246,7 @@
   $("hiring").addEventListener("click", () => change({ hiring: !t.hiring }));
   $("fresh").addEventListener("click", () => change({ fresh: !t.fresh }));
   $("confirmed").addEventListener("click", () => change({ confirmed: !t.confirmed }));
+  $("follow-here").replaceWith(follow);
   $("btn-link").addEventListener("click", async () => {
     const b = $("btn-link");
     try { await navigator.clipboard.writeText(location.href); b.textContent = "Copied"; } catch (_) { b.textContent = "Copy it from the address bar"; }

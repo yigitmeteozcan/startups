@@ -55,7 +55,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/six-times-seven"
     },
     "extra": {},
     "country": "United States",
@@ -65,7 +65,7 @@
     "id": "yc-500friends",
     "source": "yc",
     "name": "500Friends",
-    "description": "the best loyalty and retention marketing partner for CMOs. ",
+    "description": "the best loyalty and retention marketing partner for CMOs.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://500friends.com",
     "sourceUrl": "https://www.ycombinator.com/companies/500friends",
@@ -103,7 +103,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/500friends"
     },
     "extra": {},
     "country": "United States",
@@ -153,7 +153,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/140fire"
     },
     "extra": {},
     "country": "United States",
@@ -223,16 +223,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/crocodoc",
+      "twitter": "https://x.com/crocodoc",
+      "facebook": "https://www.facebook.com/crocodocapp",
+      "crunchbase": "https://www.crunchbase.com/organization/crocodoc"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2007
   },
   {
     "id": "yc-bitplay",
@@ -287,7 +288,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/meetings-io"
     },
     "extra": {},
     "country": "United States",
@@ -340,7 +341,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fabricly"
     },
     "extra": {},
     "country": "United States",
@@ -391,7 +392,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/embed-ly"
     },
     "extra": {},
     "country": "United States",
@@ -456,7 +457,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/creativemarket"
     },
     "extra": {},
     "country": "United States",
@@ -521,7 +522,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nowmov-1d19"
     },
     "extra": {},
     "country": "United States",
@@ -567,14 +568,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/optimizely",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Optimizely acquired by content management company Episerver • TechCrunch",
+      "url": "https://techcrunch.com/2020/09/03/episerver-acquires-optimizely/",
+      "date": "2020-09-03"
+    }
   },
   {
     "id": "yc-launchhear",
@@ -693,7 +699,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zencoder"
     },
     "extra": {},
     "country": "United States",
@@ -762,7 +768,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cue"
     },
     "extra": {},
     "country": "United States",
@@ -872,10 +878,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ownlocal",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ownlocal",
+      "github": "https://github.com/OwnLocal"
     },
     "extra": {},
     "country": "United States",
@@ -931,7 +938,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zenedy"
     },
     "extra": {},
     "country": "United States",
@@ -979,7 +986,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gamador"
     },
     "extra": {},
     "country": "United States",
@@ -1032,7 +1039,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fithub-2355"
     },
     "extra": {},
     "country": "",
@@ -1076,9 +1083,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/cardpool",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cardpool"
     },
     "extra": {},
     "country": "United States",
@@ -1088,7 +1095,7 @@
     "id": "yc-movity",
     "source": "yc",
     "name": "Movity",
-    "description": "Real estate data visualization.  Sold to Trulia Dec…",
+    "description": "Real estate data visualization. Sold to Trulia Dec…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/movity",
@@ -1146,7 +1153,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/movity-com"
     },
     "extra": {},
     "country": "United States",
@@ -1201,7 +1208,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/etacts"
     },
     "extra": {},
     "country": "United States",
@@ -1255,7 +1262,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/data-marketplace"
     },
     "extra": {},
     "country": "United States",
@@ -1301,7 +1308,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/newslabs"
     },
     "extra": {},
     "country": "Ireland",
@@ -1347,7 +1354,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/newcope"
     },
     "extra": {},
     "country": "United States",
@@ -1392,7 +1399,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/infoharmoni"
     },
     "extra": {},
     "country": "United States",
@@ -1437,7 +1444,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/notifo"
     },
     "extra": {},
     "country": "United States",
@@ -1474,7 +1481,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/picplz"
     },
     "extra": {},
     "country": "",

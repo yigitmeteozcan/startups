@@ -70,13 +70,14 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/familyleaf"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2012
   },
   {
     "id": "yc-everyme",
@@ -129,10 +130,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/everyme",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/everyme"
     },
     "extra": {},
     "country": "United States",
@@ -188,7 +189,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/the-fridge"
     },
     "extra": {},
     "country": "United States",
@@ -312,13 +313,18 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/reddit",
+      "facebook": "https://www.facebook.com/reddit",
+      "crunchbase": "https://www.crunchbase.com/organization/reddit"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Reddit’s I.P.O. Is a Content Moderation Success Story - The New York Times",
+      "url": "https://www.nytimes.com/2024/03/21/technology/reddit-ipo-public-content-moderation.html",
+      "date": "2024-03-21"
+    }
   },
   {
     "id": "yc-twitch",
@@ -385,14 +391,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/twitch-tv",
+      "twitter": "https://x.com/twitch",
+      "facebook": "https://www.facebook.com/Twitch",
+      "crunchbase": "https://www.crunchbase.com/organization/twitch"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2006
   },
   {
     "id": "yc-crohnology-by-healthy-labs",
@@ -449,11 +456,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/healthy-labs"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2011
   },
   {
     "id": "yc-9gag",
@@ -519,16 +527,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/9gag",
+      "twitter": "https://x.com/9GAG",
+      "facebook": "https://www.facebook.com/9GAG",
+      "crunchbase": "https://www.crunchbase.com/organization/9gag",
+      "github": "https://github.com/9gag"
     },
     "extra": {},
     "country": "Hong Kong",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2007
   },
   {
     "id": "yc-mednet",
@@ -582,14 +592,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/themednet",
+      "twitter": "https://x.com/themednet",
+      "facebook": "https://www.facebook.com/themednet",
+      "crunchbase": "https://www.crunchbase.com/organization/the-mednet"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "partner": "Jared Friedman",
+    "openRoles": 3
   },
   {
     "id": "yc-muzz",
@@ -635,14 +648,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/11089336",
+      "twitter": "https://x.com/muzz_app",
+      "facebook": "https://www.facebook.com/muzzapp",
+      "crunchbase": "https://www.crunchbase.com/organization/muzmatch",
+      "github": "https://github.com/muzmatch"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "openRoles": 1
   },
   {
     "id": "yc-basement",
@@ -694,7 +710,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/basement-app"
     },
     "extra": {},
     "country": "United States",
@@ -742,7 +758,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/souffleclub",
       "facebook": "",
       "crunchbase": ""
     },
@@ -800,20 +816,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/lineleap",
+      "twitter": "https://x.com/_lineleap",
+      "facebook": "https://www.facebook.com/LineLeap",
+      "crunchbase": "https://www.crunchbase.com/organization/lineleap",
+      "github": "https://github.com/LineLeap"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Aaron Epstein",
+    "openRoles": 1
   },
   {
     "id": "yc-giveaway",
     "source": "yc",
     "name": "GiveAway",
-    "description": "Community driven marketplace for used things ",
+    "description": "Community driven marketplace for used things",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3f3fc45acb7d1dc74b03e0d613505942b4c1b19a.png",
     "website": "http://giveaway.mobi",
     "sourceUrl": "https://www.ycombinator.com/companies/giveaway",
@@ -849,14 +869,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/giveawayglobal",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/giveawayby",
+      "crunchbase": "https://www.crunchbase.com/organization/giveaway-189e"
     },
     "extra": {},
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-here",
@@ -911,14 +932,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/herefm",
+      "twitter": "https://x.com/dumpsapp",
+      "facebook": "https://www.facebook.com/herehq",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-yourquote",
@@ -967,14 +990,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/yourquote",
+      "twitter": "https://x.com/yourquoteapp",
+      "facebook": "https://www.facebook.com/yourquoteapp",
+      "crunchbase": "https://www.crunchbase.com/organization/yourquote"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-cafe",
@@ -1025,14 +1049,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/get-cafe",
+      "twitter": "https://x.com/atcafe_app",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Café helps hybrid organizations schedule in-office time",
+      "url": "https://techcrunch.com/2021/05/28/cafe-helps-hybrid-organizations-schedule-in-office-time/",
+      "date": "2021-05-28"
+    }
   },
   {
     "id": "yc-deep24",
@@ -1080,20 +1110,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ultra-advisor",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "openRoles": 4
   },
   {
     "id": "yc-crowdvolt",
     "source": "yc",
     "name": "CrowdVolt",
-    "description": "The integration layer for live events infrastructure ",
+    "description": "The integration layer for live events infrastructure",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/49d2b2fe60b70ec0fe7e8a8f8b9fc420d26c4098.png",
     "website": "https://crowdvolt.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/crowdvolt",
@@ -1148,14 +1180,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/crowdvolt",
+      "twitter": "https://x.com/CrowdVolt",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "YC-backed CrowdVolt shakes up the secondary ticket market with its bid-ask model | TechCrunch",
+      "url": "https://techcrunch.com/2024/07/16/yc-backed-secondary-ticketing-startup-crowdvolt/",
+      "date": "2024-07-16"
+    }
   },
   {
     "id": "yc-text-ai",
@@ -1217,14 +1257,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/textdotai",
+      "twitter": "https://x.com/textdotai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
+    "openRoles": 1
   },
   {
     "id": "yc-whip",

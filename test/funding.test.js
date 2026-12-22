@@ -165,10 +165,10 @@ test('events: merging keeps past events and the day an event was first seen', ()
 
 test('live bar: only real, recent changes, worded correctly', () => {
   const now = new Date('2026-12-22T12:00:00Z');
-  const co = (o) => ({ id: o.name, source: 'sosv', country: 'China', firstSeen: '2026-12-22', ...o });
+  const co = (o) => ({ id: o.name, source: 'sosv', country: 'China', newSince: '2026-12-22', ...o });
   const live = buildLive({
     now, labels: { sosv: 'SOSV', yc: 'Y Combinator' },
-    companies: [co({ name: 'A' }), co({ name: 'B' }), co({ name: 'C', source: 'yc' }), co({ name: 'Solo', country: 'United States', source: 'yc', firstSeen: '2026-12-21' }), co({ name: 'Old', firstSeen: '2026-11-01' }), co({ name: 'Nowhere', country: '' })],
+    companies: [co({ name: 'A' }), co({ name: 'B' }), co({ name: 'C', source: 'yc' }), co({ name: 'Solo', country: 'United States', source: 'yc', newSince: '2026-12-21' }), co({ name: 'Old', newSince: '2026-11-01' }), co({ name: 'Late', firstSeen: '2026-12-22', newSince: undefined }), co({ name: 'Nowhere', country: '' })],
     rounds: [{ date: '2026-12-21', company: 'Big', country: 'France', amountEur: 90000000, stage: 'Series B' }, { date: '2026-12-20', company: 'Ours', country: 'Germany', amountEur: 1200000, stage: 'Seed', portfolio: ['x'] }, { date: '2026-12-20', company: 'Quiet', country: 'Spain', amountEur: null }, { date: '2026-10-01', company: 'Past', amountEur: 5e6 }],
     events: [{ type: 'funding-call', name: 'Grant', deadline: '2027-01-05', budgetEur: 1e6 }, { type: 'hackathon', name: 'Hack', start: '2026-12-26', end: '2026-12-27', city: 'Izmir' }, { type: 'hackathon', name: 'Gone', start: '2026-12-01' }, { type: 'hackathon', name: 'Far', start: '2027-06-01' }],
   });
@@ -179,8 +179,8 @@ test('live bar: only real, recent changes, worded correctly', () => {
   assert.ok(texts.indexOf('Ours from Germany raised €1.2M (Seed)') < texts.indexOf('Big from France raised €90M (Series B)'), 'companies of this dataset first');
   assert.ok(texts.includes('Grant: apply by 2027-01-05'));
   assert.ok(texts.includes('Hack in Izmir starts 2026-12-26'));
-  assert.ok(!texts.some((t) => /Old|Past|Gone|Far|Quiet|Nowhere/.test(t)));
-  assert.deepEqual(live.totals, { companies: 6, companiesAdded: 5, rounds: 3, raisedEur: 91200000, upcomingEvents: 3 });
+  assert.ok(!texts.some((t) => /Old|Late|Past|Gone|Far|Quiet|Nowhere/.test(t)));
+  assert.deepEqual(live.totals, { companies: 7, companiesAdded: 5, rounds: 3, raisedEur: 91200000, upcomingEvents: 3 });
   assert.equal(buildLive({ now }).items.length, 0, 'nothing new, nothing shown');
   assert.deepEqual([500, 999600, 1500000, 125400000, 2e9].map(euros), ['€1K', '€1M', '€1.5M', '€125M', '€2B']);
 });

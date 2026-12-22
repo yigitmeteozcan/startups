@@ -102,6 +102,7 @@ function renderReadme(meta, stats) {
 
 <p align="center">
   <a href="${SITE}"><b>🔎 Open the live explorer</b></a> ·
+  <a href="${SITE}today.html"><b>📬 What’s new for you</b></a> ·
   <a href="${SITE}thesis.html"><b>🎯 Match your thesis</b></a> ·
   <a href="${SITE}investors.html"><b>🏦 Investors</b></a> ·
   <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a><br>
@@ -254,6 +255,7 @@ ${nFunding ? `## 💶 Funding rounds
 - **Browse** them on the [funding page](${SITE}funding.html): search by investor, filter by country, sector, stage and size, download the CSV.
 - **Get them in Slack or a feed reader:** subscribe to [\`funding.xml\`](${E.funding.atom}) (in Slack with the RSS app: \`/feed subscribe ${E.funding.atom}\`).
 - **Per investor:** the [investor pages](${SITE}investors.html) ([\`funds.json\`](${(E.funds && E.funds.api) || `${B}/funds.json`})) count sectors, countries, stages, usual round size and co-investors for everyone with three or more rounds.
+- **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](${SITE}today.html) and see what came in since your last visit. No account; the list stays in your browser.
 - **As a weekly summary:** [This week](${SITE}week.html) has the biggest rounds, new startups and deadlines, with a text ready to post.
 - **Per company:** \`rounds\` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no \`rounds\`, which does not mean they never raised.
@@ -330,8 +332,9 @@ ${B}/
 | Certified B Corps | [\`b-corps.json\`](${B}/b-corps.json) |
 | Current accelerator session | [\`current.json\`](${B}/current.json) |
 | YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) · [CSV](${B}/hiring.csv) |
-| New — companies added to a portfolio in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
-${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}| Digest of the last 7 and 30 days, with a text ready to post | [\`weekly.json\`](${(E.weekly && E.weekly.api) || `${B}/weekly.json`}) |
+| New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
+${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}${E.jobs ? `| Open jobs at YC companies: title, place, salary, link | [\`jobs.json\`](${E.jobs.api}) |\n` : ''}${E.news ? `| Press coverage of YC companies, newest first | [\`news.json\`](${E.news.api}) |\n` : ''}| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [\`feed.json\`](${(E.feed && E.feed.api) || `${B}/feed.json`}) |
+| Digest of the last 7 and 30 days, with a text ready to post | [\`weekly.json\`](${(E.weekly && E.weekly.api) || `${B}/weekly.json`}) |
 | What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`}) |
@@ -431,8 +434,17 @@ Each company is an object with the following fields:
 | \`isHiring\` | boolean | Hiring right now; open roles are at \`sourceUrl\` + \`/jobs\` (YC) |
 | \`stage\` | string | Stage as the source labels it: \`Early\` / \`Growth\` (YC); \`Pre-Seed\`, \`Seed\`, \`Series A\` … (500, SOSV, Alchemist) |
 | \`topCompany\` | boolean | On YC's top companies list (only present when \`true\`) |
-| \`firstSeen\` | string | Date the company first appeared in its source portfolio (tracked from November 2026 on) |
-| \`social\` | object | \`linkedin\`, \`twitter\`, \`facebook\`, \`crunchbase\` URLs |
+| \`firstSeen\` | string | Date the company first appeared in its source portfolio (tracked from November 2026 on). Accelerators also list old companies late, so this alone does not mean new |
+| \`newSince\` | string | Same date, only present when the company also joined recently (its batch began within half a year, or its year is the current one). Use this for “new startups” |
+| \`founded\` | number | Year the company was founded (YC) |
+| \`openRoles\` | number | Open jobs on its YC page, checked in the last three weeks; the jobs themselves are in \`jobs.json\` |
+| \`latestNews\` | object | Newest press article: \`title\`, \`url\`, \`date\` (YC) |
+| \`partner\` | string | Its YC group partner |
+| \`acquirer\` | string | Who bought it, where the source says |
+| \`websiteStatus\` | string | What the last visit to its website found: \`ok\`, \`moved\` (leads to another company, see \`websiteMovedTo\`), \`parked\` (for sale or unused), \`down\` (failed twice, days apart) or \`unknown\`; \`websiteCheckedAt\` has the date |
+| \`contactEmail\` | string | General address (\`info@\`, \`hello@\` …) the company links on its own homepage. Never a person’s address |
+| \`teamNotes\` | string[] | Lines a source listed as founders that aren’t people |
+| \`social\` | object | \`linkedin\`, \`twitter\`, \`facebook\`, \`crunchbase\`, \`github\` URLs |
 | \`alsoIn\` | string[] | Other portfolios the same company (same website) is in |
 | \`listed\` | boolean | Only present (as \`false\`) when the company no longer appears in its source portfolio — it is kept, never deleted |
 | \`formerNames\` | string[] | Previous names: renames seen in its source portfolio, plus former names YC lists (only present if renamed) |
@@ -512,7 +524,7 @@ Serves the full multi-source dataset from \`data/all.json\` (or from \`DATA_URL\
 
 | Endpoint | Description |
 |---|---|
-| \`GET /portfolio\` | Companies, paginated (\`page\`, \`limit\` ≤ 500) and filterable: \`search\`, \`source\`, \`industry\`, \`tag\`, \`country\`, \`region\`, \`location\`, \`program\`, \`year\`, \`yearFrom\`, \`yearTo\`, \`unicorn\`, \`exit\`, \`bcorp\`, \`current\`, \`hasFounders\`, \`status\` (e.g. \`acquired,public\`), \`hiring\`, \`since\` (\`YYYY-MM-DD\`, first seen on/after), \`fundedSince\` (latest known round on/after), \`thesis\` (plain English, e.g. \`Seed-stage fintech in Turkey, no crypto\`: best fit first, each company with its \`thesisFit\`), \`sort\` (\`name-asc\`, \`name-desc\`, \`year-asc\`, \`year-desc\`) |
+| \`GET /portfolio\` | Companies, paginated (\`page\`, \`limit\` ≤ 500) and filterable: \`search\`, \`source\`, \`industry\`, \`tag\`, \`country\`, \`region\`, \`location\`, \`program\`, \`year\`, \`yearFrom\`, \`yearTo\`, \`unicorn\`, \`exit\`, \`bcorp\`, \`current\`, \`hasFounders\`, \`status\` (e.g. \`acquired,public\`), \`hiring\`, \`since\` (\`YYYY-MM-DD\`, first listed on/after), \`newSince\` (first listed on/after and just joined; what “new” means on the site), \`fundedSince\` (latest known round on/after), \`thesis\` (plain English, e.g. \`Seed-stage fintech in Turkey, no crypto\`: best fit first, each company with its \`thesisFit\`), \`sort\` (\`name-asc\`, \`name-desc\`, \`year-asc\`, \`year-desc\`) |
 | \`GET /portfolio.csv\` / \`GET /portfolio.xlsx\` | Same filters, as a download |
 | \`GET /portfolio/:idOrName\` | One company by id (\`yc-airbnb\`) or name |
 | \`GET /facets\` | Every filter value with counts |

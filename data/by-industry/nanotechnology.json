@@ -37,7 +37,9 @@
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-inuru",
@@ -78,6 +80,9 @@
     },
     "country": "Germany",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "inuru.com",
     "rounds": [
       {
         "date": "2023-10-18",
@@ -138,13 +143,16 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "gitcoatings.com"
   },
   {
     "id": "techstars-interface-fluidics",
     "source": "techstars",
     "name": "Interface Fluidics",
-    "description": "Extreme Condition Fluid analysis for Carbon Sequestration, Hydrogen, and Oil and Gas.  We make fluid analyis accessible through our microfluidic technology platform.",
+    "description": "Extreme Condition Fluid analysis for Carbon Sequestration, Hydrogen, and Oil and Gas. We make fluid analyis accessible through our microfluidic technology platform.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5b858de4c1a4b871c1000014/original/interface_fludics_2017_col_Verical.png",
     "website": "https://interfacefluidics.com",
     "location": "Calgary, Alberta, Canada",
@@ -177,7 +185,10 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@interfacefluidics.com"
   },
   {
     "id": "techstars-mito-material-solutions",
@@ -783,7 +794,7 @@
     "id": "yc-silver",
     "source": "yc",
     "name": "Silver",
-    "description": "Low cost consumer device for toxin detection. ",
+    "description": "Low cost consumer device for toxin detection.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.scansilver.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/silver",
@@ -828,7 +839,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/silver"
     },
     "extra": {},
     "country": "United States",
@@ -881,7 +892,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tl-biolabs"
     },
     "extra": {},
     "country": "United States",
@@ -942,13 +953,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/Arylla_Inc",
+      "facebook": "https://www.facebook.com/aryllainc",
+      "crunchbase": "https://www.crunchbase.com/organization/arylla"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-helix-nanotechnologies",
@@ -992,9 +1004,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/helixnano",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/helixnano"
     },
     "extra": {},
     "country": "United States",
@@ -1097,14 +1109,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/69636574",
+      "twitter": "https://x.com/spotlessCoating",
+      "facebook": "https://www.facebook.com/spotless.materials",
+      "crunchbase": "https://www.crunchbase.com/organization/spotless-materials"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "This Magic Spray Prevents Your Toilet From Getting Skid Marks. You’re Welcome. | Reviews by Wirecutter",
+      "url": "https://www.nytimes.com/wirecutter/reviews/spotless-materials-toilet-coating-review/",
+      "date": "2024-10-01"
+    }
   },
   {
     "id": "yc-nomic-bio",
@@ -1153,14 +1171,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nomicbio",
+      "twitter": "https://x.com/nomicbio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/nplexbio"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Jared Friedman",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "100 Million-Cell AI-Ready Dataset with Single-Cell and Proteomic Data Created by Parse and Nomic",
+      "url": "https://www.genengnews.com/topics/omics/100-million-cell-ai-ready-dataset-with-single-cell-and-proteomic-data-created-by-parse-and-nomic/",
+      "date": "2026-10-30"
+    }
   },
   {
     "id": "yc-keylika",
@@ -1212,14 +1239,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/keylika",
+      "twitter": "https://x.com/keylika_inc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Keylika Develops World's First Buccal Patch for Iron Deficiency Anemia (IDA) | Entrepreneur",
+      "url": "https://www.entrepreneur.com/en-au/news-and-trends/keylika-develops-worlds-first-buccal-patch-for-iron/490791",
+      "date": "2025-04-29"
+    }
   },
   {
     "id": "yc-persist-ai",
@@ -1274,14 +1308,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/persist-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Beyond the $12M: Revolutionizing Drug Formulation Development at Persist AI",
+      "url": "https://www.persist-ai.com/post/beyond-the-12m-revolutionizing-drug-formulation-development-at-persist-ai",
+      "date": "2025-05-19"
+    }
   },
   {
     "id": "yc-invitris",
@@ -1331,13 +1372,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/invitris",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "latestNews": {
+      "title": "Innovation and Start-up Center Biotechnology (IZB) welcomes Invitris - Innovations- und Gründerzentrum Biotechnologie IZB",
+      "url": "https://www.izb-online.de/en/media-library/press-release/press-release-izb-martinsried/innovation-and-start-up-center-biotechnology-izb-welcomes-invitris/",
+      "date": "2023-02-28"
+    }
   }
 ]

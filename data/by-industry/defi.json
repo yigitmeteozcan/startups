@@ -47,13 +47,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/globedx",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-rainbow",
@@ -111,13 +112,20 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/rainbowdotme",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/rainbow-me"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Ethereum’s hippest wallet app Rainbow banks funding from Alexis Ohanian – TechCrunch",
+      "url": "https://techcrunch.com/2022/02/15/web3-mobile-wallet-startup-rainbow-raises-18m-series-a-from-alexis-ohanians-fund/",
+      "date": "2022-02-15"
+    }
   },
   {
     "id": "yc-taofi",
@@ -170,7 +178,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-flux-iflux-app",
@@ -232,13 +241,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ifluxdotapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/blueloop-162e"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-hedgehog-hedgehog-app",
@@ -298,20 +309,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/18763647",
+      "twitter": "https://x.com/HedgehogDotApp",
+      "facebook": "https://www.facebook.com/CryptoHedgeHog",
+      "crunchbase": "https://www.crunchbase.com/organization/hedgehog-3704"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Y Combinator, Dragonfly Back Seed Round for Crypto Trading Dashboard Hedgehog",
+      "url": "https://finance.yahoo.com/finance/news/y-combinator-dragonfly-back-seed-130000317.html",
+      "date": "2021-08-24"
+    }
   },
   {
     "id": "yc-apollo-apollofirst-xyz",
     "source": "yc",
     "name": "Apollo",
-    "description": " Payments & Loyalty Infrastructure ",
+    "description": "Payments & Loyalty Infrastructure",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2ea4e2897740aa14e96c42667cc3be13a0f2c9e8.png",
     "website": "https://www.apollofirst.xyz/",
     "sourceUrl": "https://www.ycombinator.com/companies/apollo-3",
@@ -359,19 +376,21 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/Apollo1HQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "openRoles": 1
   },
   {
     "id": "yc-magna",
     "source": "yc",
     "name": "Magna",
-    "description": "Carta for Web3: token vesting and DeFi investment management. ",
+    "description": "Carta for Web3: token vesting and DeFi investment management.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8d439fe7ad80a3abb806e8faf064081db9c56a21.png",
     "website": "https://magna.so",
     "sourceUrl": "https://www.ycombinator.com/companies/magna",
@@ -419,7 +438,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/magnatokens",
       "facebook": "",
       "crunchbase": ""
     },
@@ -427,7 +446,14 @@
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Token Management Platform Magna Raises $15M Seed Round at $70M Valuation",
+      "url": "https://www.coindesk.com/business/2022/09/15/token-management-platform-magna-raises-15m-seed-round-at-70m-valuation/",
+      "date": "2022-09-15"
+    }
   },
   {
     "id": "yc-cypher",
@@ -475,14 +501,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/79070369",
+      "twitter": "https://x.com/Cypher_HQ_",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/CypherD-IO"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Tom Blomfield",
+    "latestNews": {
+      "title": "The Block: Y Combinator leads $4.3 million round for multichain wallet Cypher",
+      "url": "https://www.theblock.co/post/203711/y-combinator-multichain-wallet-cypher",
+      "date": "2023-01-19"
+    }
   },
   {
     "id": "yc-cashmere",
@@ -546,13 +580,19 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/CashmereWallet",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cashmere-07f3"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Cashmere Raises $3M Seed at $30M Valuation to Build Solana Enterprise Wallet",
+      "url": "https://www.coindesk.com/business/2022/08/08/cashmere-raises-3m-seed-at-30m-valuation-to-build-solana-enterprise-wallet/",
+      "date": "2022-08-08"
+    }
   },
   {
     "id": "yc-ethosx",
@@ -589,7 +629,7 @@
     ],
     "founders": [
       {
-        "name": "Deepanshu .",
+        "name": "Deepanshu",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/deepanshu1/",
         "twitter": "https://twitter.com/deepanshuiitkgp",
@@ -606,14 +646,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ethosx",
+      "twitter": "https://x.com/ethosx_finance",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-notebook-labs",
@@ -676,13 +718,20 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/NotebookLabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Harj Taggar",
+    "latestNews": {
+      "title": "Bain Capital Crypto Leads $3.3M Round for Privacy-Focused Identity Protocol",
+      "url": "https://www.coindesk.com/business/2022/10/27/bain-capital-crypto-leads-33m-round-for-privacy-focused-identity-protocol/",
+      "date": "2022-10-27"
+    }
   },
   {
     "id": "yc-payfura",
@@ -738,13 +787,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/payfura",
+      "twitter": "https://x.com/payfura",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Brad Flora"
   }
 ]

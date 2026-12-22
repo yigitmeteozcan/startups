@@ -182,6 +182,9 @@ modules["match.js"] = (module, exports, load) => {
   // The best evidence for a company's stage: a dated round, then the label its
   // portfolio gives it, then how recently it joined. `sure` is false for the
   // last two kinds of guess; `ids: null` means the data doesn't say.
+  // "joined in 2026"; accelerators list next year's batch ahead: "2027 batch".
+  const yearText = (c, year) => (Number(c.year) > year ? `${c.year} batch` : `${yearLabel(c.source).toLowerCase()} in ${c.year}`);
+
   function stageOf(c, year) {
     for (const r of c.rounds || []) {
       const ids = STAGE_OF[fold(r.stage)];
@@ -193,11 +196,11 @@ modules["match.js"] = (module, exports, load) => {
     // An undated label is only trusted while the company is fairly new.
     if (STAGE_OF[label] && !(old && STAGE_OF[label].some((id) => EARLY.has(id)))) {
       const fresh = joined >= year - 3;
-      return { ids: STAGE_OF[label], sure: fresh && STAGE_OF[label].length === 1, text: fresh ? c.stage : `${c.stage} when listed${joined ? ` (joined in ${joined})` : ", no date"}` };
+      return { ids: STAGE_OF[label], sure: fresh && STAGE_OF[label].length === 1, text: fresh ? c.stage : `${c.stage} when listed${joined ? ` (${yearText(c, year)})` : ", no date"}` };
     }
     if (c.isUnicorn) return { ids: ["growth"], sure: false, text: "Unicorn, so likely later stage" };
     if (label === "growth") return { ids: ["series-b", "growth"], sure: false, text: "Growth stage, per Y Combinator" };
-    if (joined >= year - 1) return { ids: ["pre-seed", "seed"], sure: false, text: `Likely pre-seed or seed: joined in ${joined}` };
+    if (joined >= year - 1) return { ids: ["pre-seed", "seed"], sure: false, text: `Likely pre-seed or seed: ${yearText(c, year)}` };
     if (label === "early" && !old) return { ids: ["pre-seed", "seed", "series-a"], sure: false, text: "Early stage, per Y Combinator" };
     return { ids: null, old, text: "Stage not known" };
   }
@@ -236,7 +239,7 @@ modules["match.js"] = (module, exports, load) => {
     return (c) => {
       if (!criteria && !t.notThemes.length && !t.notPlaces.length && !t.notWords.length) return null;
       if (!investable(c)) return null;
-      if (t.fresh && !(c.firstSeen >= newest)) return null;
+      if (t.fresh && !(c.newSince >= newest)) return null;
       const reasons = [];
       const add = (state, text) => reasons.push({ state, text });
       let text = null;
@@ -248,7 +251,7 @@ modules["match.js"] = (module, exports, load) => {
         if (![c.source, ...(c.alsoIn || [])].some((s) => t.accelerators.includes(s))) return null;
         add("yes", "");
       }
-      if (t.fresh) add("yes", `Added ${c.firstSeen}`);
+      if (t.fresh) add("yes", `Just joined, listed ${c.newSince}`);
       if (unwanted.size && unwanted.has(c.country)) return null;
       if (t.places.length) {
         if (!c.country) add("unknown", "Country not known");
@@ -583,7 +586,7 @@ modules["match.js"] = (module, exports, load) => {
     return out.sort((a, b) => b.score - a.score || b.fund.rounds - a.fund.rounds);
   }
 
-  return { THEMES, STAGES, REGIONS, COUNTRIES, STAGE_OF, ACCELERATOR_NAMES, yearLabel, investable, fold, themesOf, themesOfTag, countriesOf, stageOf, stageLabel, matcher, match, rank, clean, isEmpty, toParam, fromParam, describe, parseThesis, readThesis, fromFund, rankFunds };
+  return { THEMES, STAGES, REGIONS, COUNTRIES, STAGE_OF, ACCELERATOR_NAMES, yearLabel, yearText, investable, fold, themesOf, themesOfTag, countriesOf, stageOf, stageLabel, matcher, match, rank, clean, isEmpty, toParam, fromParam, describe, parseThesis, readThesis, fromFund, rankFunds };
 });
 };
 
@@ -767,7 +770,7 @@ modules["note.js"] = (module, exports, load) => {
     if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
     const press = c.latestNews;
     if (press && press.date >= since(120)) out.push({ kind: "news", text: `In the news, ${month(press.date)}: “${press.title}”`, url: http(press.url) });
-    if (c.firstSeen && c.firstSeen >= since(30)) out.push({ kind: "new", text: `New here since ${Number(c.firstSeen.slice(8))} ${month(c.firstSeen)}` });
+    if (c.newSince && c.newSince >= since(30)) out.push({ kind: "new", text: `Just joined ${accelerator(c.source)}, listed since ${Number(c.newSince.slice(8))} ${month(c.newSince)}` });
     if (c.topCompany) out.push({ kind: "top", text: "On Y Combinator’s list of top companies" });
     if (c.isUnicorn) out.push({ kind: "unicorn", text: "Unicorn" });
     if ((c.alsoIn || []).length) out.push({ kind: "also", text: `Backed by ${c.alsoIn.length + 1} accelerators` });
@@ -786,7 +789,7 @@ modules["note.js"] = (module, exports, load) => {
     const program = c.program && c.program !== accelerator(c.source) ? c.program : "";
     return [
       ["Accelerator", [[accelerator(c.source), program && !program.includes(accelerator(c.source)) ? `(${program})` : ""].filter(Boolean).join(" "), ...(c.alsoIn || []).map(accelerator)].join(", ")],
-      [M.yearLabel(c.source), c.year ? String(c.year) : ""],
+      Number(c.year) > now.getFullYear() ? ["Batch", String(c.year)] : [M.yearLabel(c.source), c.year ? String(c.year) : ""],
       ["Founded", c.founded && c.founded !== Number(c.year) ? String(c.founded) : ""],
       ["Based in", place(c)],
       ["Stage", M.investable(c) && stage.ids ? stage.text : ""],
@@ -895,7 +898,25 @@ modules["note.js"] = (module, exports, load) => {
     return { thesis, list: M.rankFunds(funds, thesis).slice(0, limit) };
   }
 
-  return { signals, facts, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  // The names it had before, each once: "Presto (E la Carte)" and "E la Carte"
+  // are one old name, and the current name is none.
+  function formerNames(c) {
+    const key = (s) => M.fold(s).replace(/[^\p{L}\p{N}]+/gu, "");
+    const seen = new Set([key(c.name), ""]);
+    const out = [];
+    for (const n of c.formerNames || []) {
+      const [, before, inside] = /^([^(]*)(?:\(([^)]*)\)?)?/.exec(n);
+      for (const part of [before, ...(inside || "").split("/")]) {
+        const name = part.trim().replace(/^(formerly|previously|was|also|now|fka|f\.\s?k\.\s?a\.?|dba|yc\s?[a-z]*\d+.*|acquired.*)\b[\s:]*/i, "").replace(/^[\s,.]+|[\s,)]+$/g, "");
+        if (name.length < 2 || seen.has(key(name)) || key(name) + "inc" === key(c.name)) continue;
+        seen.add(key(name));
+        out.push(name);
+      }
+    }
+    return out;
+  }
+
+  return { signals, formerNames, facts, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });
 };
 
@@ -987,7 +1008,7 @@ const page = (c) => `${SITE}startup.html?id=${encodeURIComponent(c.id)}`;
 const siteLink = (file, params) => { const p = new URLSearchParams(Object.entries(params).filter(([, v]) => v !== '' && v != null)); return `${SITE}${file}${String(p) ? `?${p}` : ''}`; };
 
 function line(c, extra = '') {
-  const about = [N.accelerator(c.source), c.year && `${M.yearLabel(c.source).toLowerCase()} ${c.year}`, N.place(c)].filter(Boolean).join(', ');
+  const about = [N.accelerator(c.source), c.year && M.yearText(c, new Date().getFullYear()), N.place(c)].filter(Boolean).join(', ');
   const s = N.signals(c).map((x) => x.text).join('; ');
   const people = (c.founders || []).filter((f) => f && f.name).slice(0, 4).map((f) => f.name).join(', ');
   return [
@@ -1027,7 +1048,7 @@ const TOOLS = [
       status: { type: 'string', enum: ['active', 'exited', 'unicorn'], description: 'active leaves out sold, listed and closed startups' },
       hiring: bool('Only startups with open roles (known for Y Combinator)'),
       raised_since: str('Only startups with a known European round on or after this date, YYYY-MM-DD'),
-      new_since: str('Only startups added to a portfolio on or after this date, YYYY-MM-DD'),
+      new_since: str('Only startups that recently joined an accelerator and were first listed on or after this date, YYYY-MM-DD'),
       sort: { type: 'string', enum: ['relevance', 'newest', 'name'], description: 'Default: relevance' },
       limit: LIMIT, offset: OFFSET,
     },
@@ -1050,7 +1071,7 @@ const TOOLS = [
         if (a.status === 'unicorn' && !c.isUnicorn) continue;
         if (a.hiring === true && !c.isHiring) continue;
         if (since && !((c.rounds || [])[0] && c.rounds[0].date >= since)) continue;
-        if (fresh && !(c.firstSeen && c.firstSeen >= fresh)) continue;
+        if (fresh && !(c.newSince && c.newSince >= fresh)) continue;
         if (themes.length) { const t = M.themesOf(c.tags); if (!themes.some((x) => t.has(x))) continue; }
         let score = (c.isUnicorn || c.topCompany ? 2 : 0) + (c.isHiring ? 1 : 0);
         if (terms.length) {
@@ -1063,7 +1084,7 @@ const TOOLS = [
         out.push({ c, score });
       }
       const byNew = (x, y) => (Number(y.c.year) || 0) - (Number(x.c.year) || 0);
-      out.sort(a.sort === 'name' ? (x, y) => x.c.name.localeCompare(y.c.name) : a.sort === 'newest' ? (x, y) => String(y.c.firstSeen || '').localeCompare(String(x.c.firstSeen || '')) || byNew(x, y) : (x, y) => y.score - x.score || byNew(x, y));
+      out.sort(a.sort === 'name' ? (x, y) => x.c.name.localeCompare(y.c.name) : a.sort === 'newest' ? (x, y) => String(y.c.newSince || '').localeCompare(String(x.c.newSince || '')) || byNew(x, y) : (x, y) => y.score - x.score || byNew(x, y));
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = out.slice(skip, skip + n);
       if (!out.length) return 'No startup matches. Try fewer words or filters.';

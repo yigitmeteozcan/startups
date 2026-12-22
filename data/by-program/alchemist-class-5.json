@@ -3,7 +3,7 @@
     "id": "alchemist-sense-ly",
     "source": "alchemist",
     "name": "Sense.ly",
-    "description": "Patient-frendly tool that helps clinicians better manage their chronically ill patients.\n\n",
+    "description": "Patient-frendly tool that helps clinicians better manage their chronically ill patients.",
     "logo": "",
     "website": "",
     "location": "San Francisco, CA, USA",
@@ -81,7 +81,7 @@
     "id": "alchemist-assemblage-acquired-cisco",
     "source": "alchemist",
     "name": "Assemblage (acquired Cisco)",
-    "description": "Real-time collaboration with extremely simple, one-click tools: Kollaborate.io, Presentation.io and Same.io.\n\n",
+    "description": "Real-time collaboration with extremely simple, one-click tools: Kollaborate.io, Presentation.io and Same.io.",
     "logo": "",
     "website": "",
     "location": "",
@@ -116,13 +116,14 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Cisco"
   },
   {
     "id": "alchemist-frontleaf-acquired-zuora",
     "source": "alchemist",
     "name": "Frontleaf (acquired Zuora)",
-    "description": "Actionable insights to reduce customer churn in the Subscription Economy.\n\n",
+    "description": "Actionable insights to reduce customer churn in the Subscription Economy.",
     "logo": "",
     "website": "",
     "location": "",
@@ -142,8 +143,8 @@
     "teamSizeRange": "1-10",
     "founders": [
       {
-        "name": "Ex-Convio : Tom Krackeler",
-        "role": "",
+        "name": "Tom Krackeler",
+        "role": "Ex-Convio",
         "linkedin": ""
       }
     ],
@@ -157,7 +158,8 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Zuora"
   },
   {
     "id": "alchemist-drone-io",
@@ -221,13 +223,7 @@
     "isCurrentSession": false,
     "status": "acquired",
     "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "CEO",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -238,13 +234,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Palo Alto Networks",
+    "teamNotes": [
+      "CEO"
+    ]
   },
   {
     "id": "alchemist-upshot",
     "source": "alchemist",
     "name": "UPSHOT",
-    "description": "The only mobile reporting app that allows you to *create* new reports on your mobile device.\n\n",
+    "description": "The only mobile reporting app that allows you to *create* new reports on your mobile device.",
     "logo": "",
     "website": "",
     "location": "",

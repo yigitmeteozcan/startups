@@ -37,20 +37,27 @@
         "linkedin": "https://www.linkedin.com/in/rpawell",
         "twitter": "https://twitter.com/rpawell",
         "bio": "My career aim is to use technology to improve health outcomes. See more on my LinkedIn profile.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1ec7eb2c05b850d36f6c41f641ae037e721c12d5.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1ec7eb2c05b850d36f6c41f641ae037e721c12d5.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/indee-/",
+      "twitter": "https://twitter.com/indeelabs",
+      "facebook": "https://facebook.com/indeelabs",
+      "crunchbase": "https://www.crunchbase.com/organization/indee-2"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Indee Labs Announces Strategic Investment from BroadOak BioTools Venture Fund",
+      "url": "https://www.prnewswire.com/news-releases/indee-labs-announces-strategic-investment-from-broadoak-biotools-venture-fund-301794866.html",
+      "date": "2023-04-12"
+    }
   },
   {
     "id": "yc-sixfold-bioscience",
@@ -98,14 +105,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/sixfoldbioscience",
+      "twitter": "https://x.com/sixfold_bio",
+      "facebook": "https://www.facebook.com/Sixfold.bio",
+      "crunchbase": "https://www.crunchbase.com/organization/sixfold-bioscience"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Sixfold Bioscience completes $10.5M USD (£7.8M GBP) seed financing — Sixfold.",
+      "url": "https://www.sixfold.bio/post/sixfold-completes-seed-financing",
+      "date": "2021-12-02"
+    }
   },
   {
     "id": "yc-64x-bio",
@@ -152,14 +165,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/64xbio",
+      "twitter": "https://x.com/64xbio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-perception-biosystems",
@@ -271,7 +285,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-nephrogen",
@@ -306,16 +321,18 @@
     "stage": "Early",
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/nephrogen",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://crunchbase.com/organization/nephrogen"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "techstars"
-    ]
+    ],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-nuntius-therapeutics",
@@ -369,7 +386,9 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-andson-biotech",
@@ -412,14 +431,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/andson-biotech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-whitelab-genomics",
@@ -471,14 +491,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/whitelabgenomics",
+      "twitter": "https://x.com/whitelabg",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2019,
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "How WhiteLab Genomics is using AI to aid gene and cell therapy development • TechCrunch",
+      "url": "https://techcrunch.com/2022/09/12/how-whitelab-genomics-is-using-ai-to-aid-gene-and-cell-therapy-development/",
+      "date": "2022-09-12"
+    },
     "rounds": [
       {
         "date": "2026-10-06",
@@ -558,14 +585,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/modulari-t-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-parcelbio",
@@ -608,7 +636,7 @@
         "name": "David Weinberg",
         "role": "Founder/CEO",
         "linkedin": "https://linkedin.com/in/david-e-weinberg",
-        "bio": "David is the co-founder and CEO of ParcelBio. He was previously VP of RNA Platform at Orbital Therapeutics / Circ Bio, where he led the development of a circular RNA therapeutics platform. Before that, he was Sr. Director of Molecular Research at Freenome, where he built the multiomics diagnostics platform that enabled a blood test for the early detection of cancer​. David obtained his PhD from MIT, was a UCSF Faculty Fellow, and has been honored with Forbes ‘30 Under 30’ and an NIH DP5 Award.",
+        "bio": "David is the co-founder and CEO of ParcelBio. He was previously VP of RNA Platform at Orbital Therapeutics / Circ Bio, where he led the development of a circular RNA therapeutics platform. Before that, he was Sr. Director of Molecular Research at Freenome, where he built the multiomics diagnostics platform that enabled a blood test for the early detection of cancer. David obtained his PhD from MIT, was a UCSF Faculty Fellow, and has been honored with Forbes ‘30 Under 30’ and an NIH DP5 Award.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a22ff6d56783a39898b76e5628fcfd0a63b70433.jpg"
       },
       {
@@ -620,14 +648,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/parcelbio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023
   },
   {
     "id": "yc-kopra-bio",
@@ -675,14 +704,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kopra-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-uncommon-therapeutics",
@@ -739,7 +770,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-finaldose",
@@ -796,14 +829,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/finaldose",
+      "twitter": "https://x.com/LaunchFD2026",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-biodelivera",
@@ -856,13 +891,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/biodelivera",
+      "twitter": "https://x.com/biodelivera",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne"
   }
 ]

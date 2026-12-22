@@ -51,7 +51,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/socialpicks"
     },
     "extra": {},
     "country": "United States",
@@ -110,7 +110,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/spark-gift"
     },
     "extra": {},
     "country": "United States",
@@ -166,14 +166,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/marketfeed-com",
+      "twitter": "https://x.com/marketfeedapp",
+      "facebook": "https://www.facebook.com/marketfeedapp",
+      "crunchbase": "",
+      "github": "https://github.com/marketfeed"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-coinrule",
@@ -225,14 +227,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/coinrule",
+      "twitter": "https://x.com/coinrulehq",
+      "facebook": "https://www.facebook.com/coinrulehq",
+      "crunchbase": "https://www.crunchbase.com/organization/coinrule"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Harj Taggar",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Coinrule Trains AI on 1.7 Million Trading Strategies, Expands to Stocks & ETFs via 7 New Brokers",
+      "url": "https://www.bolsamania.com/nota-de-prensa/mercados/coinrule-trains-ai-on-17-million-trading-strategies-expands-to-stocks-etfs-via-7-new-brokers--21832506.html",
+      "date": "2026-02-24"
+    }
   },
   {
     "id": "yc-conviction",
@@ -287,14 +297,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/convictiontrade",
+      "twitter": "https://x.com/tryconviction",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Harj Taggar",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "The Most Promising Startups To Watch From YC Summer 2025 Batch",
+      "url": "https://www.forbes.com/sites/dariashunina/2025/09/04/the-most-promising-startups-to-watch-from-yc-summer-2025-batch/",
+      "date": "2025-09-04"
+    }
   },
   {
     "id": "yc-multiplier",
@@ -349,20 +367,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/multiplier-dot-ai",
+      "twitter": "https://x.com/_Multiplier",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/multiplier-dot-ai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "David Lieb",
+    "openRoles": 1
   },
   {
     "id": "yc-financial-datasets",
     "source": "yc",
     "name": "Financial Datasets",
-    "description": "Connect your agent to the stock market ",
+    "description": "Connect your agent to the stock market",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4b4bdae68fdd8f9d994fab11fca6b30709eb7e7c.png",
     "website": "https://financialdatasets.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/financial-datasets",
@@ -402,13 +423,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/financial-datasets",
+      "twitter": "https://x.com/findatasets",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Brad Flora",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "The 10 Best Financial APIs for AI Coding Tools (2026)",
+      "url": "https://medium.datadriveninvestor.com/the-10-best-financial-apis-for-ai-coding-tools-2026-21b4caeec56e",
+      "date": "2026-06-18"
+    }
   }
 ]

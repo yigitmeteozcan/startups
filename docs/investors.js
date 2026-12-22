@@ -81,6 +81,7 @@
         f.medianEur && h("div", {}, h("b", {}, euros(f.medianEur)), h("span", {}, "usual round")),
         h("div", { class: "fund-links" },
           h("a", { class: "btn btn-sm btn-ink", href: `thesis.html?${new URLSearchParams({ fund: f.name })}`, title: `Accelerator startups that look like what ${f.name} backs` }, "Startups that fit"),
+          window.Follow.button("investor", () => f.name, f.name),
           h("a", { class: "btn btn-sm", href: `funding.html?${new URLSearchParams({ q: f.name })}` }, "Its rounds"))));
   }
 

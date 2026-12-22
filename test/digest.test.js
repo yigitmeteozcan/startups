@@ -10,8 +10,9 @@ test('digest counts exactly the last seven days', () => {
     now,
     rounds: [round('1'), round('2', { amountEur: 5e6, date: '2026-12-16', accelerators: ['yc'] }), round('3', { amountEur: null, investors: ['ALPHA'] }), round('4', { date: '2026-12-15' }), round('5', { date: '2026-12-23' })],
     companies: [
-      { id: 'a', name: 'A', country: 'United States', source: 'yc', firstSeen: '2026-12-22' },
-      { id: 'b', name: 'B', country: 'Turkey', source: 'antler', firstSeen: '2026-12-15' },
+      { id: 'a', name: 'A', country: 'United States', source: 'yc', newSince: '2026-12-22' },
+      { id: 'b', name: 'B', country: 'Turkey', source: 'antler', newSince: '2026-12-15' },
+      { id: 'd', name: 'Listed late', country: 'Turkey', source: 'antler', firstSeen: '2026-12-22' },
       { id: 'c', name: 'C', country: 'Turkey', source: 'antler' },
     ],
     events: [{ name: 'Call', deadline: '2027-01-05', url: 'https://x.test/call' }, { name: 'Far', deadline: '2027-06-01' }, { name: 'Gone', deadline: '2026-12-01' }],

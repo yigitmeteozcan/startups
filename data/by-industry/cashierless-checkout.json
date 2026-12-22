@@ -60,11 +60,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/orderahead"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "id": "yc-mashgin",
@@ -91,7 +92,7 @@
       "yc-winter-2015"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -113,14 +114,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/mashgin",
+      "twitter": "https://x.com/mashgin",
+      "facebook": "https://www.facebook.com/mashgin",
+      "crunchbase": "https://www.crunchbase.com/organization/mashgin",
+      "github": "https://github.com/mashgin"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "partner": "Brad Flora",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "Mashgin Hits $1.5 Billion Valuation With AI-Powered Self-Checkout System",
+      "url": "https://www.forbes.com/sites/rashishrivastava/2022/05/09/mashgin-hits-15-billion-valuation-with-ai-powered-self-checkout-system/?sh=4a389369176a",
+      "date": "2022-05-09"
+    }
   },
   {
     "id": "yc-caper",
@@ -182,11 +192,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/queuehop"
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Instacart acquires Caper AI, a smart cart and instant checkout startup, for $350M, as it moves deeper into physical retail tech – TechCrunch",
+      "url": "https://techcrunch.com/2021/10/19/instacart-acquires-caper-ai-a-smart-cart-and-instant-checkout-startup-for-350m-as-it-moves-deeper-into-physical-retail-tech/",
+      "date": "2021-10-19"
+    }
   },
   {
     "id": "yc-inokyo",
@@ -231,7 +246,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/inokyo"
     },
     "extra": {},
     "country": "United States",
@@ -241,7 +256,7 @@
     "id": "yc-wibond",
     "source": "yc",
     "name": "Wibond",
-    "description": "Affirm for LATAM ",
+    "description": "Affirm for LATAM",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3f8aca33bbbc7f098e6884aaf05d63f57bdae220.png",
     "website": "https://www.wibond.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/wibond",
@@ -293,6 +308,8 @@
     },
     "extra": {},
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Diana Hu"
   }
 ]

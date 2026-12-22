@@ -37,20 +37,27 @@
         "linkedin": "https://www.linkedin.com/in/rpawell",
         "twitter": "https://twitter.com/rpawell",
         "bio": "My career aim is to use technology to improve health outcomes. See more on my LinkedIn profile.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1ec7eb2c05b850d36f6c41f641ae037e721c12d5.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1ec7eb2c05b850d36f6c41f641ae037e721c12d5.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/indee-/",
+      "twitter": "https://twitter.com/indeelabs",
+      "facebook": "https://facebook.com/indeelabs",
+      "crunchbase": "https://www.crunchbase.com/organization/indee-2"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Indee Labs Announces Strategic Investment from BroadOak BioTools Venture Fund",
+      "url": "https://www.prnewswire.com/news-releases/indee-labs-announces-strategic-investment-from-broadoak-biotools-venture-fund-301794866.html",
+      "date": "2023-04-12"
+    }
   },
   {
     "id": "yc-predxion-bio",
@@ -103,11 +110,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/predxion-bio"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-correlia-biosystems",
@@ -164,10 +172,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/8775625",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/correlia-biosystems"
     },
     "extra": {},
     "country": "United States",
@@ -223,7 +231,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Y Combinator alum Astek wants to revolutionize antibiotics - Technical.ly",
+      "url": "https://technical.ly/2022/01/18/astek-diagnostics-antibiotics-y-combinator/",
+      "date": "2022-01-18"
+    }
   },
   {
     "id": "yc-persist-ai",
@@ -278,13 +292,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/persist-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Beyond the $12M: Revolutionizing Drug Formulation Development at Persist AI",
+      "url": "https://www.persist-ai.com/post/beyond-the-12m-revolutionizing-drug-formulation-development-at-persist-ai",
+      "date": "2025-05-19"
+    }
   }
 ]

@@ -41,7 +41,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bagaveev-corporation"
     },
     "extra": {},
     "country": "United States",
@@ -73,7 +73,7 @@
       "yc-winter-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -92,20 +92,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/relativity",
+      "twitter": "https://x.com/relativityspace",
+      "facebook": "https://www.facebook.com/relativityspace",
+      "crunchbase": "https://www.crunchbase.com/organization/relativity-space",
+      "github": "https://github.com/RelativitySpace"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Amazon buys Relativity Space launches for next-gen internet satellites",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+      "date": "2026-12-10"
+    }
   },
   {
     "id": "yc-boom",
     "source": "yc",
     "name": "Boom",
-    "description": "Supersonic passenger airliners and supersonic power turbines ",
+    "description": "Supersonic passenger airliners and supersonic power turbines",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/99fad830d694e292b87e0628e50c052c9f87cf86.png",
     "website": "https://boomsupersonic.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/boom",
@@ -124,7 +132,7 @@
       "yc-winter-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -136,18 +144,27 @@
         "name": "Blake Scholl",
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/blakescholl/",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f35956a9d68593a6bf0cf68a5ba3d5bc03eff25.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f35956a9d68593a6bf0cf68a5ba3d5bc03eff25.jpg",
+        "twitter": "https://x.com/bscholl",
+        "bio": "I was a product manager at Groupon before founding a supersonic jet company."
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boom-technology-inc.",
+      "twitter": "https://x.com/boomsupersonic",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/boom-technology"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Boom fires first Superpower engine core prototype",
+      "url": "https://aviationweek.com/aerospace/emerging-technologies/boom-fires-first-superpower-engine-core-prototype",
+      "date": "2026-11-22"
+    }
   },
   {
     "id": "yc-astranis",
@@ -172,7 +189,7 @@
       "yc-winter-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -197,14 +214,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/astranis",
+      "twitter": "https://x.com/Astranis",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/astranis"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Jared Friedman",
+    "openRoles": 147,
+    "latestNews": {
+      "title": "Startup Astranis expands SpaceX launch deal to deploy 6 satellites",
+      "url": "https://seekingalpha.com/news/4657228-startup-astranis-expands-spacex-launch-deal-to-deploy-6-satellites",
+      "date": "2026-10-26"
+    }
   },
   {
     "id": "yc-prime-lightworks",
@@ -247,7 +271,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/prime-lightworks"
     },
     "extra": {},
     "country": "United States",
@@ -298,14 +322,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/wrightelectric",
+      "twitter": "https://x.com/weflywright",
+      "facebook": "https://www.facebook.com/weflywright",
+      "crunchbase": "https://www.crunchbase.com/organization/wright-electric"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Wright Electric Targets 1000 Wh/kg Batteries For Electric Aircraft - CleanTechnica",
+      "url": "https://cleantechnica.com/2023/10/05/wright-electric-targets-1000-wh-kg-batteries-for-electric-aircraft/",
+      "date": "2023-10-05"
+    }
   },
   {
     "id": "yc-passerine-aircraft",
@@ -348,7 +379,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/passerine-aircraft-corporation"
     },
     "extra": {},
     "country": "South Africa",
@@ -415,14 +446,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/18059383",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pyka"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "World's largest pilotless cargo drone Pyka zips $40M Series B to spread wings in defense — TFN",
+      "url": "https://techfundingnews.com/pyka-raises-40m-to-expand-autonomous-electric-aircraft/",
+      "date": "2024-09-23"
+    }
   },
   {
     "id": "yc-tesseract",
@@ -482,13 +519,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/tesseract_space",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tesseract-09e9"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-momentus",
@@ -538,14 +576,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/momentusinc",
+      "twitter": "https://x.com/momentusspace",
+      "facebook": "https://www.facebook.com/momentusspace",
+      "crunchbase": "https://www.crunchbase.com/organization/momentus-space"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Caltech tests in-space robotic assembly on Momentus spacecraft",
+      "url": "https://spacenews.com/caltech-tests-in-space-robotic-assembly-on-momentus-spacecraft/",
+      "date": "2026-11-12"
+    }
   },
   {
     "id": "yc-spaceryde",
@@ -593,14 +637,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/spaceryde",
+      "twitter": "https://x.com/Space_Ryde",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/loonify-space"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-jetpack-aviation",
@@ -649,13 +694,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/jetpackaviation",
+      "facebook": "https://www.facebook.com/jetpackaviation",
+      "crunchbase": "https://www.crunchbase.com/organization/jetpack-aviation"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-heart-aerospace",
@@ -701,14 +747,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/heart-aerospace",
+      "twitter": "https://x.com/heartaerospace",
+      "facebook": "https://www.facebook.com/heartaerospace",
+      "crunchbase": "https://www.crunchbase.com/organization/heart-aerospace"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "The Largest Battery-Electric Plane Ever Made Has Flown For The First Time",
+      "url": "https://www.engadget.com/2236248/the-largest-battery-electric-plane-ever-made-has-flown-for-the-first-time/",
+      "date": "2026-08-13"
+    },
     "rounds": [
       {
         "date": "2024-02-01",
@@ -792,7 +845,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/epic-aerospace",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -855,14 +908,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/66684898",
+      "twitter": "https://x.com/flyexosonic",
+      "facebook": "https://www.facebook.com/FlyExosonic",
+      "crunchbase": "https://www.crunchbase.com/organization/exosonic"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Exosonic Completes Quiet Supersonic Airliner Conceptual Review; Closes $4M+ Seed Round",
+      "url": "https://www.exosonic.com/post/exosonic-completes-quiet-supersonic-airliner-conceptual-review-closes-4m-seed-round",
+      "date": "2022-05-06"
+    }
   },
   {
     "id": "yc-farcast",
@@ -909,14 +968,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/utvate",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/utvate"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Telesat invests US$5 million in Farcast to develop fully integrated User Terminals for Telesat Lightspeed satellite network",
+      "url": "https://www.telesat.com/press/press-releases/telesat-invests-us5-million-in-farcast-to-develop-fully-integrated-user-terminals-for-telesat-lightspeed-satellite-network/",
+      "date": "2025-11-04"
+    }
   },
   {
     "id": "yc-talyn-air",
@@ -970,14 +1036,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/talyn-air",
+      "twitter": "https://x.com/TalynAir",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/talyn-air"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-alba-orbital",
@@ -1014,14 +1081,20 @@
     ],
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/alba-orbital",
+      "twitter": "https://x.com/albaorbital",
+      "facebook": "https://www.facebook.com/albaorbital",
+      "crunchbase": "https://www.crunchbase.com/organization/alba-orbital"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Soon 100 PocketQube satellites will be on-orbit for the PocketQube Community – SatNews",
+      "url": "https://news.satnews.com/2025/11/02/soon-100-pocketqube-satellites-will-be-on-orbit-for-the-pocketqube-community/",
+      "date": "2025-11-19"
+    }
   },
   {
     "id": "yc-albedo",
@@ -1073,14 +1146,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/albedo-space",
+      "twitter": "https://x.com/albedo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/albedo"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Albedo to loft Clarity to very low orbit in early 2025 - SpaceNews",
+      "url": "https://spacenews.com/albedo-to-loft-clarity-to-very-low-orbit-in-early-2025/",
+      "date": "2024-06-12"
+    }
   },
   {
     "id": "yc-care-weather",
@@ -1133,14 +1214,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/careweather",
+      "twitter": "https://x.com/CareWeather",
+      "facebook": "https://www.facebook.com/careweather",
+      "crunchbase": "https://www.crunchbase.com/organization/care-weather",
+      "github": "https://github.com/careweather"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "YC’s latest Demo Day shows fascinating wagers on healthcare, chip design, AI and more | TechCrunch",
+      "url": "https://techcrunch.com/2024/04/04/ycs-latest-demo-day-shows-fascinating-wagers-on-healthcare-chip-design-ai-and-more/",
+      "date": "2024-04-04"
+    }
   },
   {
     "id": "yc-stoke-space",
@@ -1191,14 +1280,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/stoke-space",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Aaron Epstein",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Stoke Space ships Nova Pathfinder rocket booster to Cape Canaveral",
+      "url": "https://www.floridatoday.com/story/tech/science/space/2026/11/23/stoke-space-ships-nova-pathfinder-rocket-booster-to-cape-canaveral/92922671007/",
+      "date": "2026-11-23"
+    }
   },
   {
     "id": "yc-regent",
@@ -1249,14 +1346,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/regentcraft",
+      "twitter": "https://x.com/regentcraft",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "REGENT Craft Raises $240M Series B",
+      "url": "https://www.tectonicdefense.com/regent-craft-raises-240m-series-b/",
+      "date": "2026-08-27"
+    }
   },
   {
     "id": "yc-h3x-technologies",
@@ -1299,14 +1403,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/h3x-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Lockheed Martin Backs Megawatt-class Electric Propulsion Developer H3X | FutureFlight",
+      "url": "https://www.futureflight.aero/news-article/2023-03-01/lockheed-martin-backs-megawatt-class-electric-propulsion-developer-h3x",
+      "date": "2023-03-01"
+    }
   },
   {
     "id": "yc-inversion-space",
@@ -1358,14 +1469,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/inversion-space",
+      "twitter": "https://x.com/inversionspace",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/inversion-space"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Startup raises $44 million to deliver items from space to anywhere on Earth",
+      "url": "https://www.axios.com/2024/11/20/inversion-space",
+      "date": "2024-11-20"
+    }
   },
   {
     "id": "yc-odys-aviation",
@@ -1418,14 +1536,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/odys-aviation",
+      "twitter": "https://x.com/OdysAviation",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Diana Hu",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "Odys Aviation, formerly Craft Aerospace, raises $12M for its unique VTOL passenger aircraft – TechCrunch",
+      "url": "https://techcrunch.com/2022/02/10/odys-aviation-formerly-craft-aerospace-raises-12m-for-its-unique-vtol-passenger-aircraft/",
+      "date": "2022-02-10"
+    }
   },
   {
     "id": "yc-kalam-labs",
@@ -1493,14 +1619,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/kalamlabs",
+      "twitter": "https://x.com/kalam_labs",
+      "facebook": "https://www.facebook.com/KalamLab",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 2,
+    "latestNews": {
+      "title": "[Funding alert] Edtech startup Kalam Labs raises pre-seed from Y Combinator, Lightspeed, and FirstCheque",
+      "url": "https://yourstory.com/2021/08/funding-alert-edtech-startup-kalam-labs-raises-pre-seed-y-combinator/amp",
+      "date": "2021-08-16"
+    }
   },
   {
     "id": "yc-transastra-corporation",
@@ -1548,7 +1681,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "TransAstra wants to move satellites—and mine asteroids — Quartz",
+      "url": "https://qz.com/2048691/transastra-wants-to-move-satellites-and-mine-asteroids/",
+      "date": "2021-08-25"
+    }
   },
   {
     "id": "yc-turion-space",
@@ -1608,14 +1748,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/turion-space",
+      "twitter": "https://x.com/TurionSpace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Aaron Epstein",
+    "openRoles": 14,
+    "latestNews": {
+      "title": "Turion Space (S21) satellites will test reconnaissance and refueling technology in GEO",
+      "url": "https://spacenews.com/turion-satellites-will-test-reconnaissance-and-refueling-technology-in-geo/",
+      "date": "2026-11-20"
+    }
   },
   {
     "id": "yc-heo-robotics",
@@ -1665,14 +1813,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/high-earth-orbit-robotics",
+      "twitter": "https://x.com/heorobotics",
+      "facebook": "https://www.facebook.com/heorobotics",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Satellogic Secures 3-Year Agreement with HEO for Non-Earth Imaging",
+      "url": "https://www.satellitetoday.com/imagery-and-sensing/2026/10/30/satellogic-secures-3-year-agreement-with-heo-for-non-earth-imaging/",
+      "date": "2026-10-30"
+    }
   },
   {
     "id": "yc-wyvern",
@@ -1740,14 +1895,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/wyvern-space",
+      "twitter": "https://x.com/WyvernSpace",
+      "facebook": "https://www.facebook.com/WyvernSpace",
+      "crunchbase": "https://www.crunchbase.com/organization/wyvern-d3f9"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Hyperspectral imagery startup Wyvern looks to raise US presence with $6M raise",
+      "url": "https://techcrunch.com/2024/10/17/hyperspectral-imagery-startup-wyvern-looks-to-raise-us-presence-with-6m-raise/",
+      "date": "2024-10-18"
+    }
   },
   {
     "id": "yc-hubble-network",
@@ -1803,14 +1965,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hubblenetwork",
+      "twitter": "https://x.com/hubble_network",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Hubble Network Raises $200 Million, Hits Unicorn Status for Space Bluetooth - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-09-23/startup-hubble-reaches-unicorn-status-for-space-based-bluetooth",
+      "date": "2026-09-23"
+    }
   },
   {
     "id": "yc-beyond-aero",
@@ -1853,17 +2022,31 @@
         "twitter": "https://twitter.com/hugotarle",
         "bio": "Co-Founder and COO, Beyond Aero",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c1a4c38d8fa034a904aaaa01c18b4aa722bdab5b.jpg"
+      },
+      {
+        "name": "Valentin Chomel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/valentinchomel/",
+        "bio": "Co-Founder & CSO",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a0b7a9512c289120f9c3ad27ca21680f9851abb4.jpg"
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/beyondaero",
+      "twitter": "https://x.com/beyond_aero",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beyond-aero"
     },
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Startup Beyond Aero Raises $20 Million for Its Hydrogen-Electric Private Jets",
+      "url": "https://www.wsj.com/articles/startup-beyond-aero-raises-20-million-for-itshydrogen-electric-private-jets-009f52c1",
+      "date": "2024-10-28"
+    },
     "rounds": [
       {
         "date": "2024-10-28",
@@ -1926,14 +2109,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/array-labs",
+      "twitter": "https://x.com/ArrayLabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Jared Friedman",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Exclusive: Array Labs Raises $21M Led by Mitsubishi Electric",
+      "url": "https://www.tectonicdefense.com/exclusive-array-labs-raises-21m-led-by-mitsubishi-electric/",
+      "date": "2026-07-27"
+    }
   },
   {
     "id": "yc-seaflight-technologies",
@@ -1978,14 +2168,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seaflight-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-airhart-aeronautics",
@@ -2027,14 +2219,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/airhart-aeronautics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Airhart Aeronautics raises $15mn Series A to scale avionics and fly-by-wire systems",
+      "url": "https://www.aviationnews-online.com/article/airhart-aeronautics-raises-15mn-series-a-to-scale-avionics-and-fly-by-wire-systems",
+      "date": "2026-11-30"
+    }
   },
   {
     "id": "yc-velontra",
@@ -2079,14 +2279,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/velontra",
+      "twitter": "https://x.com/Velontra",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "An Ohio Hypersonic Engine Manufacturer is Blasting Off — in Business and Into the Atmosphere – TechOhio",
+      "url": "https://weare.techohio.ohio.gov/2022/10/31/an-ohio-hypersonic-engine-manufacturer-is-blasting-off-in-business-and-into-the-atmosphere/",
+      "date": "2022-10-31"
+    }
   },
   {
     "id": "yc-radical",
@@ -2139,14 +2346,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/radicalaero",
+      "twitter": "https://x.com/radicalaero",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Radical thinks the time has come for solar-powered, high-altitude autonomous aircraft | TechCrunch",
+      "url": "https://techcrunch.com/2024/04/24/radical-thinks-the-time-has-come-for-solar-powered-high-altitude-autonomous-aircraft/amp/",
+      "date": "2024-04-24"
+    }
   },
   {
     "id": "yc-stralis-aircraft",
@@ -2198,14 +2413,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/stralis-aircraft",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-singularity",
@@ -2252,14 +2469,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/singularity-defense",
+      "twitter": "https://x.com/singularitydefc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Interceptor Startup Singularity Emerges from Stealth with an $80M Series A at a $400M Valuation",
+      "url": "https://www.tectonicdefense.com/interceptor-startup-singularity-emerges-from-stealth-with-an-80m-series-a-at-a-400m-valuation/",
+      "date": "2026-07-14"
+    }
   },
   {
     "id": "yc-navier-ai",
@@ -2314,14 +2538,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/navier-ai",
+      "twitter": "https://x.com/NavierAI",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "AI engineering startup Navier raises $5.6M seed for hardware design",
+      "url": "https://www.axios.com/pro/enterprise-software-deals/2025/12/15/navier-ai-engineering-hardware-design",
+      "date": "2025-12-15"
+    }
   },
   {
     "id": "yc-basalt-basalt-space",
@@ -2370,14 +2601,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/basaltspace",
+      "twitter": "https://x.com/basaltspace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tyler Bosmeny",
+    "latestNews": {
+      "title": "Basalt Space and Bay Area Rivals Aim to End Starlink's Constellation Monopoly",
+      "url": "https://spacedaily.com/sd-n-basalt-space-and-bay-area-rivals-aim-to-end-starlinks-constellation-monopoly/",
+      "date": "2026-05-05"
+    }
   },
   {
     "id": "yc-astro-mechanica",
@@ -2418,14 +2656,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/astro-mechanica",
+      "twitter": "https://x.com/AstroMechanica",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Harj Taggar",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Exclusive: Astro Mechanica Raises $27.1M for Supersonic Flight - Tectonic Defense",
+      "url": "https://www.tectonicdefense.com/exclusive-astro-mechanica-raises-27-1m-for-supersonic-flight/?oly_enc_id=9796G7341467H2T",
+      "date": "2025-04-17"
+    }
   },
   {
     "id": "yc-elodin",
@@ -2495,14 +2741,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/elodin-systems-inc",
+      "twitter": "https://x.com/elodinsystems",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/elodin-sys"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-spaceium-inc",
@@ -2552,20 +2801,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spaceium-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Brad Flora",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Y Combinator grad Spaceium raises oversubscribed $6.3M for space re-fueling | TechCrunch",
+      "url": "https://techcrunch.com/2025/01/23/space-re-fueling-startup-spacium-raises-6-3-million/",
+      "date": "2025-01-23"
+    }
   },
   {
     "id": "yc-ares-industries",
     "source": "yc",
     "name": "Ares Industries",
-    "description": "Building low-cost cruise missiles ",
+    "description": "Building low-cost cruise missiles",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c1bb6e6d5b88de1027f26cd87fddd83304d2d58e.png",
     "website": "https://aresindustries.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ares-industries",
@@ -2601,14 +2858,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/aresindustries",
+      "twitter": "https://x.com/ares_industries",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-starcloud",
@@ -2673,22 +2932,30 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/starcloudinc",
+      "twitter": "https://x.com/Starcloud_",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/starcloud"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Starcloud raises $170M for space-based data centers, hits $1.1B valuation",
+      "url": "https://www.geekwire.com/2026/orbital-ai-seattle-area-startup-starcloud-hits-1-1b-valuation-to-build-space-based-data-centers/",
+      "date": "2026-03-30"
+    }
   },
   {
     "id": "yc-consus",
     "source": "yc",
     "name": "Consus",
-    "description": "The fastest and cheapest way to use AI with ITAR or CUI data. ",
+    "description": "The fastest and cheapest way to use AI with ITAR or CUI data.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bbe9d08b52107f4ba06be791e9808aa96113cd5f.png",
     "website": "https://www.consus.io",
     "sourceUrl": "https://www.ycombinator.com/companies/consus",
@@ -2726,14 +2993,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/consusindustries",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-apolink",
@@ -2777,14 +3045,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/apolinkHQ",
+      "twitter": "https://x.com/apolinkHQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Pete Koomen",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "Apolink makes contact with first relay satellite - SpaceNews",
+      "url": "https://spacenews.com/apolink-makes-contact-with-first-relay-satellite/",
+      "date": "2026-07-07"
+    }
   },
   {
     "id": "yc-enhanced-radar",
@@ -2837,14 +3113,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/enhanced-radar",
+      "twitter": "https://x.com/EnhancedRadar",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Garry Tan",
+    "latestNews": {
+      "title": "United Airlines Ventures Backs Startup Enhanced Radar",
+      "url": "https://www.flyingmag.com/united-airlines-startup-enhanced-radar/",
+      "date": "2026-05-13"
+    }
   },
   {
     "id": "yc-orbital-operations",
@@ -2891,14 +3174,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/orbital-operations",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "Exclusive: DoD Taps Orbital Operations for Cryogenic Spacecraft Demo",
+      "url": "https://payloadspace.com/exclusive-dod-taps-orbital-operations-for-cryogenic-spacecraft-demo/",
+      "date": "2026-10-23"
+    }
   },
   {
     "id": "yc-reditus-space",
@@ -2949,16 +3240,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/reditus-space",
+      "twitter": "https://x.com/ReditusSpace",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/reditus-space"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "antler"
-    ]
+    ],
+    "founded": 2024,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 5
   },
   {
     "id": "yc-instinct-space",
@@ -3018,14 +3312,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/instinct-space",
+      "twitter": "https://x.com/Instinct__Space",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Instinct Space Unveils Plans for Low-Cost Lunar Landers",
+      "url": "https://payloadspace.com/instinct-space-unveils-plans-for-low-cost-lunar-landers/",
+      "date": "2026-06-17"
+    }
   },
   {
     "id": "yc-groundcontrol",
@@ -3075,14 +3376,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/groundcontrol-software",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/groundcontrol-software"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "David Lieb",
+    "openRoles": 1
   },
   {
     "id": "yc-cascade-space",
@@ -3138,14 +3443,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cascade-space",
+      "twitter": "https://x.com/cascade_space",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tom Blomfield",
+    "openRoles": 1
   },
   {
     "id": "yc-gru-space",
@@ -3190,14 +3498,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/galactic-resource-utilization-space-inc",
+      "twitter": "https://x.com/gru_space",
+      "facebook": "https://www.facebook.com/profile.php",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Brad Flora",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Want to vacation on the moon? GRU Space opens $1M reservations | ChicagoLIVE | FOX 32 Chicago",
+      "url": "https://www.fox32chicago.com/video/fmc-yuavqe6lzh3pa4pq",
+      "date": "2026-01-13"
+    }
   },
   {
     "id": "yc-f4-industries",
@@ -3251,14 +3567,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/f4-industries",
+      "twitter": "https://x.com/F4_Industries",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-wardstone",
@@ -3310,14 +3628,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wardstone",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Garry Tan",
+    "openRoles": 17
   },
   {
     "id": "yc-general-astronautics",
@@ -3359,14 +3680,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/generalastronautics",
+      "twitter": "https://x.com/GenAstronautics",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jon Xu",
+    "openRoles": 3
   },
   {
     "id": "yc-beyond-reach-labs",
@@ -3414,14 +3738,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/beyond-reach-labs-inc",
+      "twitter": "https://x.com/beyondreachlabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Diana Hu",
+    "openRoles": 11,
+    "latestNews": {
+      "title": "Brooklyn-based Beyond Reach Labs inks 16K lease at Industry City - Crain's New York Business",
+      "url": "https://www.crainsnewyork.com/real-estate/commercial/beyond-reach-labs-industry-city-lease-spacex-veteran-20260918/",
+      "date": "2026-09-17"
+    }
   },
   {
     "id": "yc-axionorbital-space",
@@ -3470,14 +3802,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/axion-orbital",
+      "twitter": "https://x.com/axionorbital",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-dispatch",
@@ -3519,14 +3853,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dispatch-space",
+      "twitter": "https://x.com/dispatchspace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tom Blomfield",
+    "openRoles": 5
   },
   {
     "id": "yc-general-aviation-company",
@@ -3575,14 +3912,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/general-aviation-company",
+      "twitter": "https://x.com/tgacinc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-exosat",
@@ -3628,14 +3967,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/exosatorbit",
+      "twitter": "https://x.com/Exosat_",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-skymerse",
@@ -3678,14 +4019,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/skymerse",
+      "twitter": "https://x.com/skymerse",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-ethos-space-resources",
@@ -3739,14 +4082,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ethos-space",
+      "twitter": "https://x.com/ethosspace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-inflection-space-systems",
@@ -3797,14 +4142,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/inflection-space",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Grey Baker",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Exclusive: Inflection Space Systems Books First Orbital Mission",
+      "url": "https://payloadspace.com/exclusive-inflection-space-systems-books-first-orbital-mission/",
+      "date": "2026-11-18"
+    }
   },
   {
     "id": "yc-central-blue",
@@ -3854,14 +4207,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/centralblue",
+      "twitter": "https://x.com/centralblue_inc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Max Kolysh"
   },
   {
     "id": "yc-orca-aerospace",
@@ -3915,14 +4270,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/orcaaerospace",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Exclusive: Orbital Taps Orca Aerospace for Onboard Autonomy Software",
+      "url": "https://payloadspace.com/exclusive-orbital-taps-orca-aerospace-for-onboard-autonomy-software/",
+      "date": "2026-11-05"
+    }
   },
   {
     "id": "yc-ratlog",
@@ -3986,14 +4349,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/103988498",
+      "twitter": "https://x.com/ratlog_space",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Kulveer Taggar"
   },
   {
     "id": "yc-rook-space",
@@ -4031,7 +4396,23 @@
       "Anchor",
       "Rook"
     ],
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bryan Shin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/bryanshin",
+        "twitter": "https://x.com/bryanhshin",
+        "bio": "Founder/CEO at Rook. Previously firmware engineer at Astranis (YC W16) building thermal systems. Before that, software lead at Tesla building propulsion systems for crash testing, and crash safety engineer scaling Tesla's physical testing operations. Studied biomedical engineering at University of Michigan.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/51ea7a0a7f0363a7be71ac4107c280c267347f03.jpg"
+      },
+      {
+        "name": "Quinn Booth",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/quinn-booth/",
+        "bio": "Founder/COO at Rook. Previously Flight Software Engineer at Astranis (YC W16), where he led third-party software integration for U.S. government satellite programs and implemented Secure Boot across the flight fleet. Hardware lead for Artificial Metabolism modular robots published in Science Advances. BS Electrical Engineering from Columbia.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aed51f6559ff3e2bd09883b41f99cb6ed08c2066.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -4041,6 +4422,8 @@
     "extra": {},
     "firstSeen": "2026-11-20",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-11-20",
+    "partner": "Vivian Midha Shen"
   }
 ]

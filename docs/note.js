@@ -53,7 +53,7 @@
     if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
     const press = c.latestNews;
     if (press && press.date >= since(120)) out.push({ kind: "news", text: `In the news, ${month(press.date)}: “${press.title}”`, url: http(press.url) });
-    if (c.firstSeen && c.firstSeen >= since(30)) out.push({ kind: "new", text: `New here since ${Number(c.firstSeen.slice(8))} ${month(c.firstSeen)}` });
+    if (c.newSince && c.newSince >= since(30)) out.push({ kind: "new", text: `Just joined ${accelerator(c.source)}, listed since ${Number(c.newSince.slice(8))} ${month(c.newSince)}` });
     if (c.topCompany) out.push({ kind: "top", text: "On Y Combinator’s list of top companies" });
     if (c.isUnicorn) out.push({ kind: "unicorn", text: "Unicorn" });
     if ((c.alsoIn || []).length) out.push({ kind: "also", text: `Backed by ${c.alsoIn.length + 1} accelerators` });
@@ -72,7 +72,7 @@
     const program = c.program && c.program !== accelerator(c.source) ? c.program : "";
     return [
       ["Accelerator", [[accelerator(c.source), program && !program.includes(accelerator(c.source)) ? `(${program})` : ""].filter(Boolean).join(" "), ...(c.alsoIn || []).map(accelerator)].join(", ")],
-      [M.yearLabel(c.source), c.year ? String(c.year) : ""],
+      Number(c.year) > now.getFullYear() ? ["Batch", String(c.year)] : [M.yearLabel(c.source), c.year ? String(c.year) : ""],
       ["Founded", c.founded && c.founded !== Number(c.year) ? String(c.founded) : ""],
       ["Based in", place(c)],
       ["Stage", M.investable(c) && stage.ids ? stage.text : ""],
@@ -181,5 +181,23 @@
     return { thesis, list: M.rankFunds(funds, thesis).slice(0, limit) };
   }
 
-  return { signals, facts, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  // The names it had before, each once: "Presto (E la Carte)" and "E la Carte"
+  // are one old name, and the current name is none.
+  function formerNames(c) {
+    const key = (s) => M.fold(s).replace(/[^\p{L}\p{N}]+/gu, "");
+    const seen = new Set([key(c.name), ""]);
+    const out = [];
+    for (const n of c.formerNames || []) {
+      const [, before, inside] = /^([^(]*)(?:\(([^)]*)\)?)?/.exec(n);
+      for (const part of [before, ...(inside || "").split("/")]) {
+        const name = part.trim().replace(/^(formerly|previously|was|also|now|fka|f\.\s?k\.\s?a\.?|dba|yc\s?[a-z]*\d+.*|acquired.*)\b[\s:]*/i, "").replace(/^[\s,.]+|[\s,)]+$/g, "");
+        if (name.length < 2 || seen.has(key(name)) || key(name) + "inc" === key(c.name)) continue;
+        seen.add(key(name));
+        out.push(name);
+      }
+    }
+    return out;
+  }
+
+  return { signals, formerNames, facts, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });

@@ -116,7 +116,7 @@ test('YC detail fields, hiring.json and new.json', () => {
   const root = tmpRoot();
   const today = new Date().toISOString().slice(0, 10);
   writeDataset(
-    [yc, company({ name: 'Fresh', firstSeen: today }), company({ name: 'Old', firstSeen: '2001-01-01' })],
+    [yc, company({ name: 'Fresh', firstSeen: today, year: new Date().getFullYear() }), company({ name: 'Old', firstSeen: '2001-01-01', year: 2001 }), company({ name: 'Listed late', firstSeen: today, year: 2013 }), company({ name: 'No year', firstSeen: today, year: '' })],
     { rootDir: root }
   );
   const read = (f) => JSON.parse(fs.readFileSync(path.join(root, 'data', f)));
@@ -131,7 +131,7 @@ test('YC detail fields, hiring.json and new.json', () => {
   assert.equal(meta.endpoints.hiring.count, 1);
   assert.equal(meta.endpoints.new.count, 1);
   const csv = fs.readFileSync(path.join(root, 'data', 'all.csv'), 'utf8').split('\n');
-  assert.match(csv[0], /,status,team_size,is_hiring,stage,top_company,first_seen,team_size_range,total_raised,last_round_date,last_round_stage,last_round_eur,founded,open_roles,yc_partner,acquirer,company_github,website_status,website_checked_at,website_moved_to$/);
+  assert.match(csv[0], /,status,team_size,is_hiring,stage,top_company,first_seen,team_size_range,total_raised,last_round_date,last_round_stage,last_round_eur,founded,open_roles,yc_partner,acquirer,company_github,website_status,website_checked_at,website_moved_to,new_since$/);
 });
 
 test('scoreboard, founder directory and the new-companies Atom feed', () => {
@@ -141,7 +141,7 @@ test('scoreboard, founder directory and the new-companies Atom feed', () => {
     [
       company({ name: 'A', isExit: true, year: 2010, founders: [{ name: 'Ann', role: 'CEO', linkedin: 'https://linkedin.com/in/ann' }] }),
       company({ name: 'B', year: 2020, founders: [{ name: 'Bo', role: '', linkedin: '', active: false }] }),
-      company({ source: 'ef', name: 'C & <Co>', firstSeen: today, description: 'New "thing"', founders: [] }),
+      company({ source: 'ef', name: 'C & <Co>', firstSeen: today, year: new Date().getFullYear(), description: 'New "thing"', founders: [] }),
     ],
     { rootDir: root }
   );

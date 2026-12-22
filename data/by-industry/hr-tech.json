@@ -37,16 +37,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/hireart",
+      "twitter": "https://x.com/hireart",
+      "facebook": "https://www.facebook.com/HireArt",
+      "crunchbase": "https://www.crunchbase.com/organization/hireart",
+      "github": "https://github.com/HireArt"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2012,
+    "latestNews": {
+      "title": "HireArt lands $26.25M to help manage and recruit W2 contractors for clients – TechCrunch",
+      "url": "https://techcrunch.com/2022/07/18/hireart-lands-26-25m-to-help-manage-and-recruit-w2-contractors-for-clients/?tpcc=tcplustwitter",
+      "date": "2022-07-18"
+    }
   },
   {
     "id": "yc-fond",
@@ -100,14 +107,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/fondco",
+      "twitter": "https://x.com/fond",
+      "facebook": "https://www.facebook.com/FondInc",
+      "crunchbase": "https://www.crunchbase.com/organization/fond"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012,
+    "latestNews": {
+      "title": "We’re joining Reward Gateway!",
+      "url": "https://www.fond.co/blog/fond-joining-reward-gateway",
+      "date": "2023-02-28"
+    }
   },
   {
     "id": "yc-microeval",
@@ -168,7 +181,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/microeval"
     },
     "extra": {},
     "country": "United States",
@@ -195,7 +208,7 @@
       "yc-winter-2013"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "acquired",
@@ -223,13 +236,18 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/Zenefits",
+      "facebook": "https://www.facebook.com/Zenefits",
+      "crunchbase": "https://www.crunchbase.com/organization/zenefits"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "TriNet to expand HR cloud-software business by acquiring Zenefits - MarketWatch",
+      "url": "https://www.marketwatch.com/story/trinet-to-expand-hr-cloud-software-business-by-acquiring-zenefits-11640296211",
+      "date": "2022-12-20"
+    }
   },
   {
     "id": "yc-checkr",
@@ -281,14 +299,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/checkr-com",
+      "twitter": "https://x.com/checkr",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/checkr",
+      "github": "https://github.com/checkr"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "openRoles": 5,
+    "latestNews": {
+      "title": "Announcing Checkr.org - Committed to Accelerating the Fair Chance Movement",
+      "url": "https://www.linkedin.com/posts/yanisse_checkr-fairchance-future-activity-6863580155370201088-Jl8B/",
+      "date": "2022-02-18"
+    }
   },
   {
     "id": "yc-higherme",
@@ -336,14 +362,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/higherme",
+      "twitter": "https://x.com/highermejobs",
+      "facebook": "https://www.facebook.com/HigherMe",
+      "crunchbase": "https://www.crunchbase.com/organization/higherme"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-platzi",
@@ -388,22 +415,29 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/school/platzi-inc",
+      "twitter": "https://x.com/platzi",
+      "facebook": "https://www.facebook.com/platzi",
+      "crunchbase": "https://www.crunchbase.com/organization/platzi",
+      "github": "https://github.com/platzi"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2014,
+    "latestNews": {
+      "title": "Interview on LatAm's female founders with Juliane Butty, Director of Startups at Platzi - LatamList",
+      "url": "https://latamlist.com/interview-on-latams-female-founders-with-juliane-butty-director-of-startups-at-platzi/",
+      "date": "2022-12-06"
+    }
   },
   {
     "id": "yc-eden-edenworkplace-com",
     "source": "yc",
     "name": "Eden",
-    "description": "Workplace software for people-centric companies. ",
+    "description": "Workplace software for people-centric companies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f59a6cd72ad7a541111cd58bd8a38bbd6fb95f4.png",
     "website": "https://www.edenworkplace.com",
     "sourceUrl": "https://www.ycombinator.com/companies/eden",
@@ -457,14 +491,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/4861383",
+      "twitter": "https://x.com/edenworkplace",
+      "facebook": "https://www.facebook.com/edenworkplace",
+      "crunchbase": "https://www.crunchbase.com/organization/eden",
+      "github": "https://github.com/edenwizards"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-fountain",
@@ -509,20 +545,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/fountaininc",
+      "twitter": "https://x.com/Fountain_Inc",
+      "facebook": "https://www.facebook.com/fountain.inc",
+      "crunchbase": "",
+      "github": "https://github.com/onboardiq"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Fountain raises $100M to expand its applicant tracking system",
+      "url": "https://techcrunch.com/2022/06/15/fountain-raises-100m-to-expand-its-applicant-tracking-system/",
+      "date": "2022-06-15"
+    }
   },
   {
     "id": "yc-interviewed",
     "source": "yc",
     "name": "Interviewed",
-    "description": "Job simulations and assessments.  See candidates in action doing the…",
+    "description": "Job simulations and assessments. See candidates in action doing the…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/34109dc6ab458d2caa1cccf55b6ec7163db8c41d.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/interviewed",
@@ -573,10 +616,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/interviewed",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/interviewed"
     },
     "extra": {},
     "country": "United States",
@@ -606,7 +649,7 @@
       "yc-summer-2015"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -638,14 +681,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/humaninterest",
+      "twitter": "https://x.com/humaninteresthq",
+      "facebook": "https://www.facebook.com/humaninterestco",
+      "crunchbase": "https://www.crunchbase.com/organization/captain401",
+      "github": "https://github.com/captain401"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "partner": "Tyler Bosmeny",
+    "latestNews": {
+      "title": "Retirement Tech Startup Human Interest Notches $1.33 Billion Valuation - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2024-07-17/retirement-tech-startup-human-interest-notches-1-33-billion-valuation",
+      "date": "2024-07-17"
+    }
   },
   {
     "id": "yc-lattice",
@@ -694,14 +745,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lattice-hq",
+      "twitter": "https://x.com/latticehq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lattice-2"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "The Next Chapter",
+      "url": "https://lattice.com/blog/the-next-chapter",
+      "date": "2023-12-12"
+    }
   },
   {
     "id": "yc-rippling",
@@ -750,14 +807,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rippling",
+      "twitter": "https://x.com/rippling",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rippling",
+      "github": "https://github.com/Rippling"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Garry Tan",
+    "openRoles": 15,
+    "latestNews": {
+      "title": "Rippling raises $450M at a $16.8B valuation, reveals YC is a customer | TechCrunch",
+      "url": "https://techcrunch.com/2025/05/09/rippling-raises-450m-at-a-16-8b-valuation-reveals-yc-is-a-customer/",
+      "date": "2025-05-09"
+    }
   },
   {
     "id": "yc-plane",
@@ -804,14 +870,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/planehr",
+      "twitter": "https://x.com/useplane",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pilot-5"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-lively-inc",
@@ -863,14 +930,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/livelyhsa",
+      "twitter": "https://x.com/Livelyhsa",
+      "facebook": "https://www.facebook.com/livelyhsa",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Lively is building the modern health savings account that puts consumers first – TechCrunch",
+      "url": "https://techcrunch.com/2021/10/13/lively-is-building-the-modern-health-savings-account-that-puts-consumers-first/",
+      "date": "2021-10-13"
+    }
   },
   {
     "id": "yc-candidately",
@@ -924,7 +998,8 @@
         "name": "Daniel Bartakovics",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/bartakovics/",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/32fc814bd26d4ed78797c8da5f52a7a09fe86e2a.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/32fc814bd26d4ed78797c8da5f52a7a09fe86e2a.jpg",
+        "bio": "Co-founder and CMO of Candidately. Previously co-founded Gustav (YC S17), a marketplace that reached over 5,000 staffing firms and was acquired by Fuse Cooperative in 2023. Building staffing software since 2016. Product Designer for 10 years who now also writes code: lead brand, design and growth, and build our website, sales tooling and growth systems."
       },
       {
         "name": "Michael Ströck",
@@ -935,14 +1010,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/candidately",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Candidately announces a strategic investment from Bullhorn Ventures to accelerate the digital client experience for staffing and recruiting teams",
+      "url": "https://www.candidate.ly/blogpost/bullhorn-invests-in-candidately",
+      "date": "2022-08-31"
+    }
   },
   {
     "id": "yc-tequitable",
@@ -984,14 +1065,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tequitable",
+      "twitter": "https://x.com/t_equitable",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tequitable"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "The 100 Women Building America's Most Innovative and Ambitious Businesses | Inc.com",
+      "url": "https://www.inc.com/most-innovative-women-2019.html",
+      "date": "2021-06-29"
+    }
   },
   {
     "id": "yc-tall-poppy",
@@ -1041,14 +1128,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/tallpoppysecurity",
+      "twitter": "https://x.com/tallpoppyhq",
+      "facebook": "https://www.facebook.com/tallpoppyhq",
+      "crunchbase": "https://www.crunchbase.com/organization/tall-poppy"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-nestor",
@@ -1103,14 +1191,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/nestorup",
+      "twitter": "https://x.com/NestorUpHQ",
+      "facebook": "https://www.facebook.com/NestorUp",
+      "crunchbase": "https://www.crunchbase.com/organization/nestor-cc61"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Nestor, a YC-backed company, raises $2 million to help organizations",
+      "url": "https://business-review.eu/business/human-resources/nestor-a-yc-backed-company-raises-2-million-to-help-organizations-239275",
+      "date": "2022-12-07"
+    }
   },
   {
     "id": "yc-ascen",
@@ -1155,14 +1250,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ascen-inc",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ascen-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-deel",
@@ -1219,14 +1315,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/deel",
+      "twitter": "https://x.com/Deel",
+      "facebook": "https://www.facebook.com/GetDeel",
+      "crunchbase": "https://www.crunchbase.com/organization/deel"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "openRoles": 5,
+    "latestNews": {
+      "title": "Tempo Zones Bring Private Stablecoin Payments to Deel",
+      "url": "https://defiprime.com/tempo-zones-private-stablecoin-payments",
+      "date": "2026-10-15"
+    }
   },
   {
     "id": "yc-flo",
@@ -1273,20 +1376,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/joinflo",
+      "twitter": "https://x.com/florecruit",
+      "facebook": "https://www.facebook.com/FloRecruit",
+      "crunchbase": "https://www.crunchbase.com/organization/flo-recruit"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Garry Tan",
+    "latestNews": {
+      "title": "Flo Recruit Launches Performance Management Software Offering, Rebrands as Flo | Law.com",
+      "url": "https://www.law.com/legaltechnews/2026/03/24/flo-recruit-launches-performance-management-software-offering-rebrands-as-flo-/?slreturn=20260324115417",
+      "date": "2026-03-23"
+    }
   },
   {
     "id": "yc-bento-onbento-com",
     "source": "yc",
     "name": "Bento",
-    "description": "Where creators go to land brand deals. ",
+    "description": "Where creators go to land brand deals.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2d34abb238cfe6ec46a11f0616cf4d15b2cc59b2.png",
     "website": "https://www.onbento.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/onbento",
@@ -1334,7 +1444,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/onbento",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1342,7 +1452,9 @@
     "extra": {},
     "firstSeen": "2026-12-03",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Thomson Nguyen"
   },
   {
     "id": "yc-benepass",
@@ -1395,14 +1507,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/benepass",
+      "twitter": "https://x.com/getbenepass",
+      "facebook": "https://www.facebook.com/getbenepass",
+      "crunchbase": "https://www.crunchbase.com/organization/benepass",
+      "github": "https://github.com/benepass"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Flexible benefits startup Benepass raises $20 million",
+      "url": "https://www.axios.com/pro/fintech-deals/2024/01/31/flexible-benefits-startup-benepass-20-million",
+      "date": "2024-01-31"
+    }
   },
   {
     "id": "yc-hiresweet",
@@ -1452,7 +1573,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hiresweet"
     },
     "extra": {},
     "country": "France",
@@ -1511,14 +1632,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/humanlyhr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Humanly acquires CareerArc to connect recruitment marketing with AI hiring",
+      "url": "https://www.geekwire.com/2026/humanly-acquires-careerarc-to-connect-recruitment-marketing-with-ai-hiring/",
+      "date": "2026-10-14"
+    }
   },
   {
     "id": "yc-infeedo-ai",
@@ -1574,14 +1702,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/infeedo",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/infeedo"
     },
     "extra": {},
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "inFeedo gets $12M to help employers find out how their workforce really feels – TechCrunch",
+      "url": "https://techcrunch.com/2022/03/14/infeedo-gets-12m-to-help-employers-find-out-how-their-workforce-really-feels/",
+      "date": "2022-03-14"
+    }
   },
   {
     "id": "yc-gather-teamgather-co",
@@ -1639,14 +1773,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/team-gather",
+      "twitter": "https://x.com/gatherofficial",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Employee experience platform Gather acquired by ChartHop",
+      "url": "https://theygotacquired.com/saas/gather-acquired-by-charthop/",
+      "date": "2022-10-10"
+    }
   },
   {
     "id": "yc-pave-pave-com",
@@ -1670,7 +1810,7 @@
       "yc-summer-2020"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -1691,14 +1831,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/pave-comp",
+      "twitter": "https://x.com/pavecomp",
+      "facebook": "https://www.facebook.com/pavecomp",
+      "crunchbase": "https://www.crunchbase.com/organization/pave-56e7"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Pave: Compensation Startup Raises $100m at $1.6bn Valuation From Index",
+      "url": "https://www.businessinsider.com/pave-compensation-startup-raises-100m-at-16bn-valuation-from-index-2022-6",
+      "date": "2022-06-28"
+    }
   },
   {
     "id": "yc-finch",
@@ -1751,14 +1899,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/finchapi",
+      "twitter": "https://x.com/tryfinch",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "Finch, a unified API for employment systems, announces new funding | VentureBeat",
+      "url": "https://venturebeat.com/data-infrastructure/finch-intuit-ventures-funding/",
+      "date": "2023-06-07"
+    }
   },
   {
     "id": "yc-degrees-of-freedom",
@@ -1832,7 +1988,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-modernloop",
@@ -1886,14 +2043,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/modernloop",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/modernloop",
+      "github": "https://github.com/ModernLoop"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Harj Taggar",
+    "latestNews": {
+      "title": "ModernLoop aims to automate the process of scheduling job candidate interviews – TechCrunch",
+      "url": "https://techcrunch.com/2022/08/23/modernloop-aims-to-automate-the-process-of-scheduling-job-candidate-interviews/",
+      "date": "2022-08-23"
+    }
   },
   {
     "id": "yc-flowmingo",
@@ -1940,15 +2105,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/flowmingo-ai",
+      "twitter": "https://x.com/FlowmingoAI",
+      "facebook": "https://www.facebook.com/p/Flowmingo-AI-61574937291017",
+      "crunchbase": "https://www.crunchbase.com/organization/flowmingo-ai",
+      "github": "https://github.com/flowmingoai"
     },
     "extra": {},
     "firstSeen": "2026-12-16",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Homebase raises $30M to help more people in Southeast Asia become property owners – TechCrunch",
+      "url": "https://techcrunch.com/2021/11/14/homebase-raises-30m-to-help-more-people-in-southeast-asia-become-property-owners/",
+      "date": "2021-11-14"
+    }
   },
   {
     "id": "yc-ontop",
@@ -1994,14 +2166,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ontopai",
+      "twitter": "https://x.com/ontop_hq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/top-e6ff"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Ontop, the startup that's changing how companies hire and pay global talent",
+      "url": "https://contxto.com/en/fintech/ontop-the-startup-thats-changing-how-companies-hire-and-pay-global-talent/",
+      "date": "2026-09-10"
+    }
   },
   {
     "id": "yc-gigs",
@@ -2051,14 +2229,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/meetgigs",
+      "twitter": "https://x.com/gigstel",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
+    "founded": 2020,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 4,
+    "latestNews": {
+      "title": "Exclusive: Cellular connectivity platform Gigs tops $100M in ARR",
+      "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/16/gigs-arr-telecom-connectivity",
+      "date": "2026-12-16"
+    },
     "rounds": [
       {
         "date": "2024-12-12",
@@ -2140,14 +2326,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nowpay",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/NowPayDotCash",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Egypt",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-zaz-os",
@@ -2196,14 +2383,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/zazos",
+      "twitter": "https://x.com/zaz_os",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zazos"
     },
     "extra": {},
     "country": "Brazil",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-advantage-club",
@@ -2250,14 +2438,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/work-advantage",
+      "twitter": "https://x.com/myadvantageclub",
+      "facebook": "https://www.facebook.com/advantageclubindia",
+      "crunchbase": "https://www.crunchbase.com/organization/advantage-club"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Employee Engagement Platform Advantage Club Raises $3.3 Mn",
+      "url": "https://inc42.com/buzz/employee-engagement-platform-advantage-club-raises-3-3-mn/",
+      "date": "2021-11-08"
+    }
   },
   {
     "id": "yc-brite",
@@ -2302,14 +2497,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/getbritehr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Brite Completes Y Combinator, Raises $1.5 Million from Elevation Capital - TechBuzz News - Utah Tech News",
+      "url": "https://www.techbuzz.news/brite-completes-y-combinator-raises-1-5-million-from-elevation-capital/",
+      "date": "2021-10-26"
+    }
   },
   {
     "id": "yc-mindfi",
@@ -2361,14 +2562,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/mindfi.co",
+      "twitter": "https://x.com/mindfico",
+      "facebook": "https://www.facebook.com/mindfico",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "MindFi gets $2M seed to create localized mental wellness programs for APAC markets – TechCrunch",
+      "url": "https://techcrunch.com/2022/02/14/mindfi-gets-2m-seed-to-create-localized-mental-wellness-programs-for-apac-markets/",
+      "date": "2022-02-14"
+    }
   },
   {
     "id": "yc-hirebolt",
@@ -2412,14 +2620,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hireboltt",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 1
   },
   {
     "id": "yc-cafe",
@@ -2470,14 +2680,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/get-cafe",
+      "twitter": "https://x.com/atcafe_app",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Café helps hybrid organizations schedule in-office time",
+      "url": "https://techcrunch.com/2021/05/28/cafe-helps-hybrid-organizations-schedule-in-office-time/",
+      "date": "2021-05-28"
+    }
   },
   {
     "id": "yc-payflow-payflow-es",
@@ -2529,16 +2745,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/payflow-es",
+      "twitter": "https://x.com/payflow_es",
+      "facebook": "https://www.facebook.com/payflow.es",
+      "crunchbase": "https://www.crunchbase.com/organization/payflow"
     },
     "extra": {},
     "country": "Spain",
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Barcelona-based Payflow raises €6 million to expand flexible salary in Iberian and Latam markets - EU-Startups",
+      "url": "https://www.eu-startups.com/2024/07/barcelona-based-payflow-raises-e6-million-to-expand-flexible-salary-in-iberian-and-latam-markets/",
+      "date": "2024-07-24"
+    },
     "rounds": [
       {
         "date": "2025-10-15",
@@ -2666,14 +2890,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/stafbook-com",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Indonesia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "StafBook: HRIS Lokal, Kualitas Global - Genta Nasional",
+      "url": "https://gentanasional.com/stafbook-hris-lokal-kualitas-global/",
+      "date": "2023-11-06"
+    }
   },
   {
     "id": "yc-happl",
@@ -2720,14 +2951,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/happl",
+      "twitter": "https://x.com/joinHappl",
+      "facebook": "https://www.facebook.com/joinhappl",
+      "crunchbase": "https://www.crunchbase.com/organization/tahora"
     },
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "founded": 2020,
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "Happl closes venture investment round led by 6 Degrees Capital and Ascension | Happl",
+      "url": "https://happl.com/blog/happl-closes-venture-investment-round-led-by-6-degrees-capital-and-ascension",
+      "date": "2024-04-08"
+    },
     "rounds": [
       {
         "date": "2026-05-13",
@@ -2793,14 +3031,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/drivingforcehq",
+      "twitter": "https://x.com/drivingforcehq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Y Combinator Company Exits Stealth Mode",
+      "url": "https://www.freightcaviar.com/y-combinator-company-exits-stealth-mode/",
+      "date": "2023-06-23"
+    }
   },
   {
     "id": "yc-complete",
@@ -2845,14 +3090,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/withcomplete",
+      "twitter": "https://x.com/withcomplete",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Brad Flora",
+    "openRoles": 8,
+    "latestNews": {
+      "title": "Complete helps startups think through the ‘why’ and ‘how’ of employee pay – TechCrunch",
+      "url": "https://techcrunch.com/2022/08/22/complete-startups-compensation-salary-benefits-tech-employee-equity-strategy-hiring-retention-philosophy-y-combinator/",
+      "date": "2022-08-22"
+    }
   },
   {
     "id": "yc-talentropy-ai",
@@ -2900,20 +3153,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/hoytrabajas",
+      "twitter": "https://x.com/hoytrabajas",
+      "facebook": "https://www.facebook.com/HoyTrabajasLatam",
+      "crunchbase": "https://www.crunchbase.com/organization/hoy-trabajas"
     },
     "extra": {},
     "country": "Colombia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Diana Hu"
   },
   {
     "id": "yc-quan",
     "source": "yc",
     "name": "Quan",
-    "description": "End-to-end platform to improve wellbeing and team performance. ",
+    "description": "End-to-end platform to improve wellbeing and team performance.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b3573ed35730b92a5b04a47f7fa6fb74e053a4a4.png",
     "website": "https://www.quanwellbeing.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/quan",
@@ -2957,14 +3212,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/quan-wellbeing",
+      "twitter": "https://x.com/quanwellbeing",
+      "facebook": "https://www.facebook.com/quanwellbeing",
+      "crunchbase": "https://www.crunchbase.com/organization/quan"
     },
     "extra": {},
     "country": "Netherlands",
     "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Demo day: how to deliver a winning pitch to investors | Sifted",
+      "url": "https://sifted.eu/articles/demo-day-deliver-a-winning-pitch-to-investors/",
+      "date": "2022-08-07"
+    },
     "rounds": [
       {
         "date": "2025-01-17",
@@ -3048,14 +3309,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dealls",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Indonesia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Ambisi Platform Deall Sejuta Cita Bantu Perusahaan Kurasi Talenta Terbaik | DailySocial.id",
+      "url": "https://dailysocial.id/post/ambisi-platform-deall-sejuta-cita-bantu-perusahaan-kurasi-talenta-terbaik",
+      "date": "2022-11-09"
+    }
   },
   {
     "id": "yc-disclo",
@@ -3103,14 +3371,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/disclo",
+      "twitter": "https://x.com/disclotime",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/disclo"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Hannah Olson",
+      "url": "https://www.forbes.com/profile/hannah-olson/?list=30under30-enterprise-technology/&sh=1340907742ea",
+      "date": "2023-11-28"
+    }
   },
   {
     "id": "yc-juicebox",
@@ -3166,20 +3440,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/juicebox-work",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Harj Taggar",
+    "openRoles": 34,
+    "latestNews": {
+      "title": "Juicebox raises $80M at $850M valuation for AI hiring",
+      "url": "https://www.axios.com/pro/all-deals/2026/03/10/juicebox-ai-hiring-80-million-850-million",
+      "date": "2026-03-10"
+    }
   },
   {
     "id": "yc-peoplebox-ai",
     "source": "yc",
     "name": "Peoplebox.ai",
-    "description": "AI talent platform to hire, manage, and grow your people ",
+    "description": "AI talent platform to hire, manage, and grow your people",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d90945bbd65aa37022870fefcb46d282f82e8624.png",
     "website": "https://www.peoplebox.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/peoplebox",
@@ -3230,13 +3512,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/peopleboxai",
+      "facebook": "https://www.facebook.com/peopleboxai",
+      "crunchbase": "https://www.crunchbase.com/organization/peoplebox-ai",
+      "github": "https://github.com/Peoplebox"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-compup",
@@ -3296,14 +3580,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/getcompup",
+      "twitter": "https://x.com/hire_sure",
+      "facebook": "https://www.facebook.com/be.HireSure",
+      "crunchbase": "https://www.crunchbase.com/organization/hiresure"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "HireSure.ai Bags Funding From Y Combinator To Help Companies Eliminate Pay Disparities",
+      "url": "https://inc42.com/buzz/hiresure-ai-bags-funding-from-y-combinator-to-help-companies-eliminate-pay-disparities/",
+      "date": "2023-02-15"
+    }
   },
   {
     "id": "yc-flexdesk",
@@ -3345,14 +3636,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/flexdesk-workspace",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/flexdesk"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "openRoles": 1
   },
   {
     "id": "yc-hammr",
@@ -3401,14 +3694,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hammr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Harj Taggar"
   },
   {
     "id": "yc-hyperdesk",
@@ -3457,14 +3752,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hyperdesk-com",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 1
   },
   {
     "id": "yc-verata",
@@ -3517,14 +3815,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/verata-insight",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "AiFlow Secures Seed Round Investment | MarTech Cube",
+      "url": "https://www.martechcube.com/aiflow-secures-seed-round-investment/",
+      "date": "2023-04-26"
+    }
   },
   {
     "id": "yc-warp",
@@ -3570,14 +3875,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/warpdotco",
+      "twitter": "https://x.com/warpdotco",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/warp-e7b9"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Harj Taggar",
+    "latestNews": {
+      "title": "How Warp Went From YC to a $60M Series B",
+      "url": "https://www.youtube.com/watch?v=80eZ7DjCGSo",
+      "date": "2026-06-26"
+    }
   },
   {
     "id": "yc-cercli",
@@ -3626,14 +3938,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cercli",
+      "twitter": "https://x.com/cercliHQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Aaron Epstein",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "YC alum Cercli, an AI-powered Rippling for MENA, raises oversubscribed $12M Series A | TechCrunch",
+      "url": "https://techcrunch.com/2025/10/20/yc-alum-cercli-an-ai-powered-rippling-for-mena-raises-oversubscribed-12m-series-a/",
+      "date": "2025-10-21"
+    }
   },
   {
     "id": "yc-serra",
@@ -3673,24 +3993,36 @@
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/alanhlwang",
         "bio": "Co-founder/CEO @ Serra. Former Data Engineer at Disney+. UCLA Stats + Data Science.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d5e8e535f08b4b0844dc4bfc4e16d1c99f22353.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d5e8e535f08b4b0844dc4bfc4e16d1c99f22353.jpg",
+        "active": false
+      },
+      {
+        "name": "Albert Stanley",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/albertjstanley",
+        "bio": "SWE @ Broccoli AI Prev Co-Founder/CTO @ Serra. Former SWE at Amazon, CS grad student at UCLA built and trained neural networks for the prediction of RNA-DNA hybrids in the genome.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d27f33e047fce29bf5570fa553ced9223a0644e3.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/serraio",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Serra-Technologies"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-bolto",
     "source": "yc",
     "name": "Bolto",
-    "description": "AI Powered All-In-One Payroll, HR + Recruiting ",
+    "description": "AI Powered All-In-One Payroll, HR + Recruiting",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2548670025f1af86eae748821647afe6ca71f1e9.png",
     "website": "https://www.bolto.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bolto",
@@ -3742,14 +4074,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/boltohq",
+      "twitter": "https://x.com/boltohq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/onnix-d36a"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Pete Koomen",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Bolto raises $12M to build the first AI-native, all-in-one Recruiting, Payroll, and HR system",
+      "url": "https://www.bolto.com/blog/series-a",
+      "date": "2026-04-21"
+    }
   },
   {
     "id": "yc-affinity",
@@ -3799,14 +4139,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/affinity-training",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/affinity-learning"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-malibou",
@@ -3856,7 +4198,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/malibou-hr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3864,6 +4206,13 @@
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2023,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Malibou: French Payroll Startup Raises $3.3 Million From Breega and YC - Business Insider",
+      "url": "https://www.businessinsider.com/malibou-french-payroll-startup-raises-3-million-from-breega-yc-2024-6",
+      "date": "2024-06-04"
+    },
     "rounds": [
       {
         "date": "2024-06-04",
@@ -3929,14 +4278,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hire-alex",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alexai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Alex: Your AI Recruiting Partner",
+      "url": "https://www.youtube.com/watch?v=3FJV-Gmrpa8",
+      "date": "2025-09-29"
+    }
   },
   {
     "id": "yc-central",
@@ -3994,14 +4351,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/centralhq",
+      "twitter": "https://x.com/CentralHQX",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Central raises $8.6M from First Round Capital & YC",
+      "url": "https://centralhq.com/first",
+      "date": "2025-10-16"
+    }
   },
   {
     "id": "yc-toma",
@@ -4056,14 +4420,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/toma-inc",
+      "twitter": "https://x.com/tomadotcom",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/toma"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
+    "latestNews": {
+      "title": "Car Dealerships Are Replacing Phone Staff With AI Voice Agents",
+      "url": "https://futurism.com/car-dealerships-ai-voice",
+      "date": "2025-06-08"
+    }
   },
   {
     "id": "yc-superunit",
@@ -4117,14 +4489,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/superunit-ai",
+      "twitter": "https://x.com/SuperunitHQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 3
   },
   {
     "id": "yc-modus",
@@ -4167,14 +4542,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/himodus",
+      "twitter": "https://x.com/HiModus",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-youshift",
@@ -4232,14 +4609,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/you-shift",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
+    "openRoles": 4
   },
   {
     "id": "yc-symphony",
@@ -4287,14 +4667,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/talk-to-symphony",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "David Lieb"
   },
   {
     "id": "yc-gale",
@@ -4351,14 +4733,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/galeapp",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman",
+    "openRoles": 1
   },
   {
     "id": "yc-spott",
@@ -4415,7 +4800,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spottai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4423,6 +4808,9 @@
     "extra": {},
     "country": "Belgium",
     "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
+    "openRoles": 1,
     "rounds": [
       {
         "date": "2026-09-22",
@@ -4489,14 +4877,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/openroll",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-tsenta",
@@ -4549,20 +4939,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/tsenta",
+      "twitter": "https://x.com/TsentaAi",
+      "facebook": "https://www.facebook.com/people/Tsenta/61589214140559",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jared Friedman",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Two Indian students build AI startup 'Tsenta' that automates job applications, bags ₹5 Cr from Y Combinator",
+      "url": "https://startuppedia.in/young-entrepreneur/young-entrepreneurs-founded-tsenta-bags-5-cr-from-y-combinator-12117787",
+      "date": "2026-06-30"
+    }
   },
   {
     "id": "yc-saffron-trysaffron-ai",
     "source": "yc",
     "name": "Saffron",
-    "description": "Helping your company find 10x engineers. ",
+    "description": "Helping your company find 10x engineers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d3143a0fc23ce4251d146cce9ebb5799fc664317.png",
     "website": "https://www.trysaffron.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/saffron",
@@ -4617,14 +5015,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/trysaffron",
+      "twitter": "https://x.com/trysaffron",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "David Lieb"
   },
   {
     "id": "yc-lantern-ai",
@@ -4674,14 +5074,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ai-lantern",
+      "twitter": "https://x.com/LanternAI__",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Christopher Golda"
   },
   {
     "id": "yc-hatchways",
@@ -5085,7 +5487,7 @@
     "id": "500-boon",
     "source": "500",
     "name": "Boon",
-    "description": "Boon is the world’s most agile referral hiring platform that scales across your entire community to deliver better hires, faster. ",
+    "description": "Boon is the world’s most agile referral hiring platform that scales across your entire community to deliver better hires, faster.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/0666c160-8904-4597-9098-4a8b8c8cee53.png",
     "website": "https://goboon.co/",
     "location": "United States",
@@ -5219,7 +5621,7 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "jason koo",
+        "name": "Jason Koo",
         "role": "",
         "linkedin": ""
       },
@@ -6489,10 +6891,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/hireart",
+      "twitter": "https://x.com/hireart",
+      "facebook": "https://www.facebook.com/HireArt",
+      "crunchbase": "https://www.crunchbase.com/organization/hireart",
+      "github": "https://github.com/HireArt"
     },
     "extra": {
       "country": "United States"
@@ -7139,7 +7542,7 @@
     "id": "500-nexiu",
     "source": "500",
     "name": "Nexiu",
-    "description": "Nexiu replaces the recruiting operations layer for LatAm's 200M deskless workers — using WhatsApp AI agents to source, screen, and deliver hire-ready candidates in 2 days, not 2 weeks.\n",
+    "description": "Nexiu replaces the recruiting operations layer for LatAm's 200M deskless workers — using WhatsApp AI agents to source, screen, and deliver hire-ready candidates in 2 days, not 2 weeks.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/d4d15f05-37c9-45e3-91fa-259971330bd1.png",
     "website": "https://nexiu.ai/",
     "location": "Mexico",
@@ -7416,7 +7819,7 @@
         "linkedin": ""
       },
       {
-        "name": "MONICA JIMENA BASANTE ROMO",
+        "name": "Monica Jimena Basante Romo",
         "role": "",
         "linkedin": ""
       },
@@ -7651,7 +8054,7 @@
         "linkedin": ""
       },
       {
-        "name": "GABRIEL JEFFERIES",
+        "name": "Gabriel Jefferies",
         "role": "",
         "linkedin": ""
       },
@@ -8134,10 +8537,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/rumarocket",
+      "twitter": "https://twitter.com/rumarocket",
+      "facebook": "https://facebook.com/rumarocket",
+      "crunchbase": "https://www.crunchbase.com/organization/rumarocket"
     },
     "extra": {
       "country": "Philippines"
@@ -8208,7 +8611,7 @@
     "id": "500-slik",
     "source": "500",
     "name": "Slik",
-    "description": "We provide organizations with cloud-based surveys and analytics to measure and improve employee engagement. ",
+    "description": "We provide organizations with cloud-based surveys and analytics to measure and improve employee engagement.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/02db0baa-c905-4bdd-bdcf-100f9eeffc3c.png",
     "website": "https://www.slikpro.com",
     "location": "Argentina",
@@ -10137,9 +10540,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/fullstack",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fullstack-academy"
     },
     "extra": {
       "country": "United States"
@@ -10460,7 +10863,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/teleborder"
     },
     "extra": {
       "country": "United States"

@@ -66,7 +66,8 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/shoptiques",
+      "github": "https://github.com/shoptiques"
     },
     "extra": {},
     "country": "United States",
@@ -130,7 +131,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/99dresses"
     },
     "extra": {},
     "country": "United States",
@@ -178,7 +179,7 @@
         "active": false
       },
       {
-        "name": "Max Sky (CEO, Vault12)",
+        "name": "Max Sky",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/maxskibinsky/",
         "bio": "https://skibinsky.com/about/",
@@ -190,7 +191,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/inporia"
     },
     "extra": {},
     "country": "United States",
@@ -242,10 +243,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/thread-com",
+      "twitter": "https://x.com/thread",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/thread-com",
+      "github": "https://github.com/thread"
     },
     "extra": {},
     "country": "United Kingdom",
@@ -287,17 +289,26 @@
         "linkedin": "https://linkedin.com/in/jaredfriedman",
         "bio": "Jared dropped out Harvard and started Scribd which was in YC's S06 batch. He joined YC in 2015.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72ea194512fa6b6cbd5979e7e4e1e209513aa311.jpg"
+      },
+      {
+        "name": "Erica Clark",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/clarkerican/",
+        "bio": "CTO & Co-Founder of Riveter | Ex-Airbnb, Ex-Middesk. Worked as a Software Engineer at Airbnb. Then joined Middesk as an early engineer. Lead a team of 5 engineers to build out features core to the Middesk Verification product. Currently CTO at Riveter, helping companies define their company strategy.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9c21a7530fca1319b896c42994bcc8694d860f0d.jpg"
       }
     ],
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/TheStyleUp",
+      "crunchbase": "https://www.crunchbase.com/organization/styleup"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-lollipuff",
@@ -342,7 +353,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lollipuff"
     },
     "extra": {},
     "country": "United States",
@@ -352,7 +363,7 @@
     "id": "yc-le-tote",
     "source": "yc",
     "name": "Le Tote",
-    "description": "Subscription service for women's apparel & accessories. ",
+    "description": "Subscription service for women's apparel & accessories.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8e0cd23208b42fd0305ba33c7df60810b6c9d74e.png",
     "website": "http://letote.com",
     "sourceUrl": "https://www.ycombinator.com/companies/le-tote",
@@ -397,7 +408,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/le-tote"
     },
     "extra": {},
     "country": "United States",
@@ -450,7 +461,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/avametric"
     },
     "extra": {},
     "country": "United States",
@@ -562,7 +573,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/restocks"
     },
     "extra": {},
     "country": "United States",
@@ -572,7 +583,7 @@
     "id": "yc-looklive",
     "source": "yc",
     "name": "Looklive",
-    "description": "Looklive is a community and marketplace for fashion.  Users browse…",
+    "description": "Looklive is a community and marketplace for fashion. Users browse…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5671a84b8181044e6ed4e95d3c2c6e4b521099a6.png",
     "website": "https://www.looklive.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/looklive",
@@ -631,11 +642,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/looklive"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-and-comfort",
@@ -682,7 +694,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/and-comfort-san-francisco-california"
     },
     "extra": {},
     "country": "United States",
@@ -752,7 +764,7 @@
     "id": "yc-patternfast-prior-tailornova-couturme",
     "source": "yc",
     "name": "PatternFast (prior: Tailornova/Couturme)",
-    "description": "The fashion product engineering intelligence  ",
+    "description": "The fashion product engineering intelligence",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8f7e8748f2ada643a0c24c1264549c3781e4e8ff.png",
     "website": "http://patternfast.com",
     "sourceUrl": "https://www.ycombinator.com/companies/patternfast-prior-tailornovacouturme",
@@ -785,7 +797,8 @@
       "TAILORNOVA / PatternFast",
       "PatternFast",
       "Tailornova/Couturme",
-      "PatternFast (former Tailornova/Couturme)"
+      "PatternFast (former Tailornova/Couturme)",
+      "Couturme"
     ],
     "founders": [
       {
@@ -800,11 +813,17 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/couturme"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "latestNews": {
+      "title": "New AI Fashion Mass Customization Software Is Poised To Make Billions With Over",
+      "url": "https://bit.ly/Forbescouturme",
+      "date": "2019-04-22"
+    }
   },
   {
     "id": "yc-pershop",
@@ -855,7 +874,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pershop"
     },
     "extra": {},
     "country": "United States",
@@ -910,11 +929,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hype-and-vice"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-depict",
@@ -976,14 +996,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/depict-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "What a 19-Year-Old High School Dropout Is Teaching Big eCommerce Brands",
+      "url": "https://www.pymnts.com/artificial-intelligence-2/2022/what-a-19-year-old-high-school-dropout-is-teaching-big-ecommerce-brands-about-ai-powered-product-recommendations/",
+      "date": "2022-04-12"
+    }
   },
   {
     "id": "yc-ai-fashion",
@@ -1039,14 +1066,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ai-fashion-inc",
+      "twitter": "https://x.com/AIFashionApp",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-ole",
@@ -1098,20 +1126,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/70880054",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/OleshopIL",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Y Combinator-backed Ole delivers luxury fashion items in 50 minutes | TechCrunch",
+      "url": "https://techcrunch.com/2023/11/09/y-combinator-backed-ole-delivers-luxury-fashion-items-in-50-minutes/",
+      "date": "2023-11-09"
+    }
   },
   {
     "id": "yc-fetchr",
     "source": "yc",
     "name": "Fetchr",
-    "description": "The Personal Shopper  in Your Pocket",
+    "description": "The Personal Shopper in Your Pocket",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1a3711a46cd77a69710a4297505d609c4c20e5a2.png",
     "website": "https://www.fetchr.so",
     "sourceUrl": "https://www.ycombinator.com/companies/fetchr",
@@ -1164,14 +1199,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fetchrhq",
+      "twitter": "https://x.com/fetchrhq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "YC’s latest Demo Day shows fascinating wagers on healthcare, chip design, AI and more | TechCrunch",
+      "url": "https://techcrunch.com/2024/04/04/ycs-latest-demo-day-shows-fascinating-wagers-on-healthcare-chip-design-ai-and-more/",
+      "date": "2024-04-04"
+    }
   },
   {
     "id": "500-3d-look",
@@ -3323,9 +3365,10 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/scentbird",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/scentbird",
+      "github": "https://github.com/scentbird"
     },
     "extra": {
       "country": "United States"
@@ -3834,7 +3877,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/le-tote"
     },
     "extra": {
       "country": "United States"

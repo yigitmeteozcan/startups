@@ -4,72 +4,24 @@
   "to": "2026-12-22",
   "label": "16–22 Dec 2026",
   "startups": {
-   "count": 25,
+   "count": 5,
    "countries": [
     [
      "United States",
-     18
-    ],
-    [
-     "Singapore",
-     1
+     3
     ],
     [
      "Switzerland",
-     1
-    ],
-    [
-     "United Kingdom",
      1
     ]
    ],
    "accelerators": [
     [
      "yc",
-     18
-    ],
-    [
-     "antler",
-     3
-    ],
-    [
-     "techstars",
-     2
-    ],
-    [
-     "sosv",
-     1
-    ],
-    [
-     "speedrun",
-     1
+     5
     ]
    ],
    "list": [
-    {
-     "id": "sosv-decisionpoint-technologies",
-     "name": "DecisionPoint Technologies",
-     "country": "United States",
-     "source": "sosv",
-     "description": "Simplifying Complexity. Powering Possibility.",
-     "firstSeen": "2026-12-22"
-    },
-    {
-     "id": "yc-groundbox",
-     "name": "Groundbox",
-     "country": "United States",
-     "source": "yc",
-     "description": "GitHub Actions runners: 70% less than GitHub, about twice as fast",
-     "firstSeen": "2026-12-22"
-    },
-    {
-     "id": "yc-wye-power",
-     "name": "Wye Power",
-     "country": "United States",
-     "source": "yc",
-     "description": "AI-Enabled Power Equipment Manufacturer",
-     "firstSeen": "2026-12-21"
-    },
     {
      "id": "yc-microsandbox",
      "name": "microsandbox",
@@ -85,30 +37,6 @@
      "source": "yc",
      "description": "Infrastructure for Business Hedging on Regulated Exchanges",
      "firstSeen": "2026-12-19"
-    },
-    {
-     "id": "yc-taskhorse",
-     "name": "Taskhorse",
-     "country": "United States",
-     "source": "yc",
-     "description": "AI employees for construction",
-     "firstSeen": "2026-12-19"
-    },
-    {
-     "id": "yc-shapescale",
-     "name": "ShapeScale",
-     "country": "United States",
-     "source": "yc",
-     "description": "3D body scanner for clinics, med spas, and gyms.",
-     "firstSeen": "2026-12-19"
-    },
-    {
-     "id": "antler-zofiq",
-     "name": "zofiQ",
-     "country": "",
-     "source": "antler",
-     "description": "AI agent for MSP's.",
-     "firstSeen": "2026-12-18"
     },
     {
      "id": "yc-pancake",
@@ -127,124 +55,12 @@
      "firstSeen": "2026-12-18"
     },
     {
-     "id": "yc-protent",
-     "name": "Protent",
-     "country": "United States",
-     "source": "yc",
-     "description": "Making the physical world legible to software",
-     "firstSeen": "2026-12-18"
-    },
-    {
-     "id": "yc-bindwell",
-     "name": "Bindwell",
-     "country": "United States",
-     "source": "yc",
-     "description": "Solving molecular discovery",
-     "firstSeen": "2026-12-18"
-    },
-    {
-     "id": "yc-shoparoo-ai",
-     "name": "Shoparoo AI",
-     "country": "United States",
-     "source": "yc",
-     "description": "AI Personal Shopper",
-     "firstSeen": "2026-12-18"
-    },
-    {
      "id": "yc-calmea",
      "name": "calmea",
      "country": "Switzerland",
      "source": "yc",
      "description": "Making every bed on earth monitor your health.",
      "firstSeen": "2026-12-17"
-    },
-    {
-     "id": "yc-forfeit",
-     "name": "Forfeit",
-     "country": "United States",
-     "source": "yc",
-     "description": "App that takes your money if you don't complete your habits",
-     "firstSeen": "2026-12-17"
-    },
-    {
-     "id": "techstars-vortex-iq",
-     "name": "Vortex IQ",
-     "country": "United Kingdom",
-     "source": "techstars",
-     "description": "SaaS platforms for rapid deployment and test solutions on Adobe Commerce, Magento 2 and BigCommerce",
-     "firstSeen": "2026-12-17"
-    },
-    {
-     "id": "techstars-knowrx-health",
-     "name": "KnowRx Health",
-     "country": "United States",
-     "source": "techstars",
-     "description": "Our platform empowers individuals to navigate life's most personal health transitions--starting with menopause--through a personalized, AI-guided menopause care",
-     "firstSeen": "2026-12-17"
-    },
-    {
-     "id": "speedrun-graph-robotics",
-     "name": "Graph Robotics",
-     "country": "United States",
-     "source": "speedrun",
-     "description": "The agentic robotics deployment company.",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "antler-quantus-labs",
-     "name": "Quantus Labs",
-     "country": "",
-     "source": "antler",
-     "description": "We build the infra to make products agent-ready and run commerce in the new agentic era.",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "antler-a-gos",
-     "name": "A-GOS",
-     "country": "",
-     "source": "antler",
-     "description": "Autonomous procurement agent for maritime industry",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-jevonian",
-     "name": "Jevonian",
-     "country": "United States",
-     "source": "yc",
-     "description": "AI deployment for regulated industries",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-macbox",
-     "name": "Macbox",
-     "country": "United States",
-     "source": "yc",
-     "description": "A Mac cloud for coding agents",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-tensorfuse",
-     "name": "Tensorfuse",
-     "country": "United States",
-     "source": "yc",
-     "description": "Agent swarms for hill-climbing science and R&D problems",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-docket",
-     "name": "Docket",
-     "country": "United States",
-     "source": "yc",
-     "description": "",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-flowmingo",
-     "name": "Flowmingo",
-     "country": "Singapore",
-     "source": "yc",
-     "description": "Free yet powerful AI interviewer & ATS that comes with free candidates",
-     "firstSeen": "2026-12-16"
     }
    ]
   },
@@ -514,131 +330,63 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45705096"
    }
   ],
-  "post": "This week in startups, 16–22 Dec 2026\n\n61 funding rounds in Europe, €922M disclosed. The biggest:\n• Powerdot (Portugal): €358M, Debt\n• Enmacc (Germany): €75M\n• Yonder (United Kingdom): €46.7M\n• BEO (Germany): €44M, Series A\n• ORCA Computing (United Kingdom): €38.2M, Series B\n\nMost active investors: Balderton Capital (2), PSV Hafnium (2), QAI Ventures (2), Quantonation (2), Riccardo Zacconi (2)\n\n25 startups new in accelerator portfolios: 18 from the United States, 1 from Singapore, 1 from Switzerland\n\nApply soon:\n• BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2): by 31 Dec\n• BOOST Call for Proposals: by 11 Jan\n• Women TechEU Open Call: by 14 Jan\n\nAll of it, free and open: https://yigitmeteozcan.github.io/startups/week.html\nFunding data: Tech.eu Funding Explorer (CC BY 4.0)"
+  "post": "This week in startups, 16–22 Dec 2026\n\n61 funding rounds in Europe, €922M disclosed. The biggest:\n• Powerdot (Portugal): €358M, Debt\n• Enmacc (Germany): €75M\n• Yonder (United Kingdom): €46.7M\n• BEO (Germany): €44M, Series A\n• ORCA Computing (United Kingdom): €38.2M, Series B\n\nMost active investors: Balderton Capital (2), PSV Hafnium (2), QAI Ventures (2), Quantonation (2), Riccardo Zacconi (2)\n\n5 startups new in accelerator portfolios: 3 from the United States, 1 from Switzerland\n\nApply soon:\n• BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2): by 31 Dec\n• BOOST Call for Proposals: by 11 Jan\n• Women TechEU Open Call: by 14 Jan\n\nAll of it, free and open: https://yigitmeteozcan.github.io/startups/week.html\nFunding data: Tech.eu Funding Explorer (CC BY 4.0)"
  },
  "month": {
   "from": "2026-11-23",
   "to": "2026-12-22",
   "label": "23 Nov – 22 Dec 2026",
   "startups": {
-   "count": 175,
+   "count": 29,
    "countries": [
     [
      "United States",
-     71
-    ],
-    [
-     "Japan",
-     26
-    ],
-    [
-     "Canada",
-     6
-    ],
-    [
-     "South Korea",
-     6
-    ],
-    [
-     "Germany",
-     5
-    ],
-    [
-     "Singapore",
-     5
-    ],
-    [
-     "Netherlands",
-     3
-    ],
-    [
-     "Spain",
-     3
-    ],
-    [
-     "Switzerland",
-     3
-    ],
-    [
-     "United Kingdom",
-     3
-    ],
-    [
-     "New Zealand",
-     2
+     18
     ],
     [
      "Australia",
+     1
+    ],
+    [
+     "South Korea",
+     1
+    ],
+    [
+     "Spain",
+     1
+    ],
+    [
+     "Switzerland",
+     1
+    ],
+    [
+     "United Kingdom",
      1
     ]
    ],
    "accelerators": [
     [
-     "plugandplay",
-     80
-    ],
-    [
      "yc",
-     50
+     20
     ],
     [
      "antler",
-     30
+     4
     ],
     [
      "techstars",
-     7
-    ],
-    [
-     "sosv",
-     2
-    ],
-    [
-     "speedrun",
-     2
-    ],
-    [
-     "500",
-     1
-    ],
-    [
-     "alchemist",
-     1
+     3
     ],
     [
      "ef",
      1
     ],
     [
-     "sparklabs",
+     "speedrun",
      1
     ]
    ],
    "list": [
-    {
-     "id": "sosv-decisionpoint-technologies",
-     "name": "DecisionPoint Technologies",
-     "country": "United States",
-     "source": "sosv",
-     "description": "Simplifying Complexity. Powering Possibility.",
-     "firstSeen": "2026-12-22"
-    },
-    {
-     "id": "yc-groundbox",
-     "name": "Groundbox",
-     "country": "United States",
-     "source": "yc",
-     "description": "GitHub Actions runners: 70% less than GitHub, about twice as fast",
-     "firstSeen": "2026-12-22"
-    },
-    {
-     "id": "yc-wye-power",
-     "name": "Wye Power",
-     "country": "United States",
-     "source": "yc",
-     "description": "AI-Enabled Power Equipment Manufacturer",
-     "firstSeen": "2026-12-21"
-    },
     {
      "id": "yc-microsandbox",
      "name": "microsandbox",
@@ -654,30 +402,6 @@
      "source": "yc",
      "description": "Infrastructure for Business Hedging on Regulated Exchanges",
      "firstSeen": "2026-12-19"
-    },
-    {
-     "id": "yc-taskhorse",
-     "name": "Taskhorse",
-     "country": "United States",
-     "source": "yc",
-     "description": "AI employees for construction",
-     "firstSeen": "2026-12-19"
-    },
-    {
-     "id": "yc-shapescale",
-     "name": "ShapeScale",
-     "country": "United States",
-     "source": "yc",
-     "description": "3D body scanner for clinics, med spas, and gyms.",
-     "firstSeen": "2026-12-19"
-    },
-    {
-     "id": "antler-zofiq",
-     "name": "zofiQ",
-     "country": "",
-     "source": "antler",
-     "description": "AI agent for MSP's.",
-     "firstSeen": "2026-12-18"
     },
     {
      "id": "yc-pancake",
@@ -696,132 +420,12 @@
      "firstSeen": "2026-12-18"
     },
     {
-     "id": "yc-protent",
-     "name": "Protent",
-     "country": "United States",
-     "source": "yc",
-     "description": "Making the physical world legible to software",
-     "firstSeen": "2026-12-18"
-    },
-    {
-     "id": "yc-bindwell",
-     "name": "Bindwell",
-     "country": "United States",
-     "source": "yc",
-     "description": "Solving molecular discovery",
-     "firstSeen": "2026-12-18"
-    },
-    {
-     "id": "yc-shoparoo-ai",
-     "name": "Shoparoo AI",
-     "country": "United States",
-     "source": "yc",
-     "description": "AI Personal Shopper",
-     "firstSeen": "2026-12-18"
-    },
-    {
      "id": "yc-calmea",
      "name": "calmea",
      "country": "Switzerland",
      "source": "yc",
      "description": "Making every bed on earth monitor your health.",
      "firstSeen": "2026-12-17"
-    },
-    {
-     "id": "yc-forfeit",
-     "name": "Forfeit",
-     "country": "United States",
-     "source": "yc",
-     "description": "App that takes your money if you don't complete your habits",
-     "firstSeen": "2026-12-17"
-    },
-    {
-     "id": "techstars-vortex-iq",
-     "name": "Vortex IQ",
-     "country": "United Kingdom",
-     "source": "techstars",
-     "description": "SaaS platforms for rapid deployment and test solutions on Adobe Commerce, Magento 2 and BigCommerce",
-     "firstSeen": "2026-12-17"
-    },
-    {
-     "id": "techstars-knowrx-health",
-     "name": "KnowRx Health",
-     "country": "United States",
-     "source": "techstars",
-     "description": "Our platform empowers individuals to navigate life's most personal health transitions--starting with menopause--through a personalized, AI-guided menopause care",
-     "firstSeen": "2026-12-17"
-    },
-    {
-     "id": "speedrun-graph-robotics",
-     "name": "Graph Robotics",
-     "country": "United States",
-     "source": "speedrun",
-     "description": "The agentic robotics deployment company.",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "antler-quantus-labs",
-     "name": "Quantus Labs",
-     "country": "",
-     "source": "antler",
-     "description": "We build the infra to make products agent-ready and run commerce in the new agentic era.",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "antler-a-gos",
-     "name": "A-GOS",
-     "country": "",
-     "source": "antler",
-     "description": "Autonomous procurement agent for maritime industry",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-jevonian",
-     "name": "Jevonian",
-     "country": "United States",
-     "source": "yc",
-     "description": "AI deployment for regulated industries",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-macbox",
-     "name": "Macbox",
-     "country": "United States",
-     "source": "yc",
-     "description": "A Mac cloud for coding agents",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-tensorfuse",
-     "name": "Tensorfuse",
-     "country": "United States",
-     "source": "yc",
-     "description": "Agent swarms for hill-climbing science and R&D problems",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-docket",
-     "name": "Docket",
-     "country": "United States",
-     "source": "yc",
-     "description": "",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "yc-flowmingo",
-     "name": "Flowmingo",
-     "country": "Singapore",
-     "source": "yc",
-     "description": "Free yet powerful AI interviewer & ATS that comes with free candidates",
-     "firstSeen": "2026-12-16"
-    },
-    {
-     "id": "sparklabs-moongclelabs-sellerking",
-     "name": "Moongclelabs (SellerKing)",
-     "country": "South Korea",
-     "source": "sparklabs",
-     "description": "Moongclelabs' SellerKing integrates dispersed data from multiple shopping platforms into the SellerKing platform, allowing online sellers to view all of their s",
-     "firstSeen": "2026-12-15"
     },
     {
      "id": "yc-sculpta",
@@ -840,100 +444,180 @@
      "firstSeen": "2026-12-12"
     },
     {
-     "id": "yc-intelligence",
-     "name": "Intelligence",
+     "id": "yc-sisyphus-labs",
+     "name": "Sisyphus Labs",
+     "country": "South Korea",
+     "source": "yc",
+     "description": "Dori, the super-agent that works like you",
+     "firstSeen": "2026-12-09"
+    },
+    {
+     "id": "yc-jog",
+     "name": "Jog",
      "country": "United States",
      "source": "yc",
-     "description": "Bringing humanity to intelligence. Creators of DesignArena.",
-     "firstSeen": "2026-12-12"
+     "description": "Jog is a faster, cheaper, and more reliable way to run CI",
+     "firstSeen": "2026-12-08"
     },
     {
-     "id": "antler-whisperr",
-     "name": "Whisperr",
-     "country": "",
-     "source": "antler",
-     "description": "Autonomous Customer Engagement Platform",
-     "firstSeen": "2026-12-11"
+     "id": "yc-sensor-dev",
+     "name": "Sensor.dev",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI code & security review for teams that ship fast",
+     "firstSeen": "2026-12-08"
     },
     {
-     "id": "antler-unchain-biotechnologies",
-     "name": "Unchain Biotechnologies",
-     "country": "",
-     "source": "antler",
-     "description": "Biotech Go-To-Market under 1y",
-     "firstSeen": "2026-12-11"
+     "id": "techstars-multiscale-space-systems",
+     "name": "Multiscale Space Systems",
+     "country": "United States",
+     "source": "techstars",
+     "description": "Multiscale Space Systems builds deployable morphing aerodynamic shields that let spacecraft maneuver, deorbit, and return using the atmosphere itself. We're mak",
+     "firstSeen": "2026-12-05"
     },
     {
-     "id": "antler-slick",
-     "name": "Slick",
-     "country": "",
-     "source": "antler",
-     "description": "Slick provides expert AI teams that start working for a business on day one.",
-     "firstSeen": "2026-12-11"
+     "id": "yc-mogura",
+     "name": "Mogura",
+     "country": "United States",
+     "source": "yc",
+     "description": "Get your product discovered and chosen by AI agents",
+     "firstSeen": "2026-12-04"
     },
     {
-     "id": "antler-hinoki-technologies",
-     "name": "Hinoki Technologies",
-     "country": "",
-     "source": "antler",
-     "description": "Building Arc, the reaction intelligence architecture that couples sensor input directly to actuation, giving robotic systems a \"biological\" reflex.  Our first v",
-     "firstSeen": "2026-12-11"
+     "id": "yc-reason",
+     "name": "Reason",
+     "country": "United States",
+     "source": "yc",
+     "description": "Reason is world's most effective agent on cost per task",
+     "firstSeen": "2026-12-04"
     },
     {
-     "id": "antler-antitech",
-     "name": "Antitech",
-     "country": "",
-     "source": "antler",
-     "description": "Self-Improving AI Agents that Attack & Defend AI Agents",
-     "firstSeen": "2026-12-11"
+     "id": "yc-infinilearn",
+     "name": "Infinilearn",
+     "country": "United States",
+     "source": "yc",
+     "description": "Infinilearn is a math RPG for 2nd–9th graders.",
+     "firstSeen": "2026-12-03"
     },
     {
-     "id": "alchemist-goodtalent-corporation",
-     "name": "Goodtalent Corporation",
+     "id": "yc-melso",
+     "name": "Melso",
+     "country": "Spain",
+     "source": "yc",
+     "description": "Self-driving accounting, tax and payroll",
+     "firstSeen": "2026-12-03"
+    },
+    {
+     "id": "yc-agentweb",
+     "name": "AgentWeb",
      "country": "United Kingdom",
-     "source": "alchemist",
-     "description": "Fintech-enabled hiring platform marketplace to hire and compliantly pay remote  talents",
-     "firstSeen": "2026-12-10"
+     "source": "yc",
+     "description": "Reliable web infrastructure for agents",
+     "firstSeen": "2026-12-03"
     },
     {
-     "id": "antler-sanii",
-     "name": "Sanii",
+     "id": "yc-protoflow-ai",
+     "name": "ProtoFlow AI",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI Native PCB Design. From prompt to verifiable output.",
+     "firstSeen": "2026-12-03"
+    },
+    {
+     "id": "yc-nutation-research",
+     "name": "Nutation Research",
+     "country": "United States",
+     "source": "yc",
+     "description": "Embodied super-intelligence that learns and behaves like humans",
+     "firstSeen": "2026-12-03"
+    },
+    {
+     "id": "speedrun-contrast",
+     "name": "Contrast",
+     "country": "United States",
+     "source": "speedrun",
+     "description": "The fastest, realtime, open data warehouse built for agents.",
+     "firstSeen": "2026-11-30"
+    },
+    {
+     "id": "antler-raptorx",
+     "name": "RaptorX",
      "country": "",
      "source": "antler",
-     "description": "elderly care technologies",
-     "firstSeen": "2026-12-10"
+     "description": "AI Intelligence for Research & Trade.",
+     "firstSeen": "2026-11-30"
     },
     {
-     "id": "yc-sotto",
-     "name": "sotto",
-     "country": "China",
-     "source": "yc",
-     "description": "A ring you whisper to. It types wherever your cursor is.",
-     "firstSeen": "2026-12-10"
+     "id": "antler-hence",
+     "name": "Hence",
+     "country": "",
+     "source": "antler",
+     "description": "Hence.markets turns your beliefs about the world into executable trades.",
+     "firstSeen": "2026-11-30"
     },
     {
-     "id": "yc-valkai",
-     "name": "Valkai",
+     "id": "yc-fluid",
+     "name": "Fluid",
      "country": "United States",
      "source": "yc",
-     "description": "Agent systems for life sciences",
-     "firstSeen": "2026-12-10"
+     "description": "Portable, stateful compute for AI workloads",
+     "firstSeen": "2026-11-30"
     },
     {
-     "id": "yc-saffron-saffron-sh",
-     "name": "Saffron",
+     "id": "antler-carna-robotics",
+     "name": "Carna Robotics",
+     "country": "Australia",
+     "source": "antler",
+     "description": "Robots that learn the work that hurts",
+     "firstSeen": "2026-11-26"
+    },
+    {
+     "id": "yc-ergodex-ai",
+     "name": "Ergodex AI",
      "country": "United States",
      "source": "yc",
-     "description": "The code host for your team & agents",
-     "firstSeen": "2026-12-10"
+     "description": "Full-stack AI-native Agentic chip design",
+     "firstSeen": "2026-11-26"
     },
     {
-     "id": "yc-substrate-substrateco-xyz",
-     "name": "Substrate",
-     "country": "Canada",
+     "id": "ef-gini-health",
+     "name": "Gini Health",
+     "country": "",
+     "source": "ef",
+     "description": "The health intelligence platform for the female body.",
+     "firstSeen": "2026-11-25"
+    },
+    {
+     "id": "techstars-pulsar-space-systems",
+     "name": "Pulsar Space Systems",
+     "country": "United States",
+     "source": "techstars",
+     "description": "Tracking launch, reentry, hypersonic, and VLEO objects via ground and airborne GNSS stations - turning the ionosphere into a sensor.",
+     "firstSeen": "2026-11-25"
+    },
+    {
+     "id": "yc-spita-labs",
+     "name": "SPITA Labs",
+     "country": "",
      "source": "yc",
-     "description": "Open-source agentic Slack: a workspace for you and your agents",
-     "firstSeen": "2026-12-10"
+     "description": "Networking for power and data in robots and servers",
+     "firstSeen": "2026-11-24"
+    },
+    {
+     "id": "techstars-healthmosaic",
+     "name": "HealthMosaic",
+     "country": "United States",
+     "source": "techstars",
+     "description": "HealthMosaic connects fragmented medical devices to create a unified real-time stream of patient data for critical access hospitals and healthcare systems, enab",
+     "firstSeen": "2026-11-24"
+    },
+    {
+     "id": "antler-selqo",
+     "name": "Selqo",
+     "country": "",
+     "source": "antler",
+     "description": "AI sales agent for SMBs",
+     "firstSeen": "2026-11-23"
     }
    ]
   },
@@ -1368,6 +1052,6 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45705096"
    }
   ],
-  "post": "The last 30 days in startups, 23 Nov – 22 Dec 2026\n\n310 funding rounds in Europe, €5.9B disclosed. The biggest:\n• Monzo (United Kingdom): €465M\n• Aries Global (United Kingdom): €458M\n• Powerdot (Portugal): €358M, Debt\n• Aikido Security (Belgium): €342M, Series C\n• Mistral AI (France): €229M, Debt\n\nMost active investors: Bpifrance (6), Balderton Capital (5), General Catalyst (5), Plural (5), Venture Kick (5)\n\n175 startups new in accelerator portfolios: 71 from the United States, 26 from Japan, 6 from Canada\n\nApply soon:\n• BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2): by 31 Dec\n• BOOST Call for Proposals: by 11 Jan\n• Women TechEU Open Call: by 14 Jan\n\nAll of it, free and open: https://yigitmeteozcan.github.io/startups/week.html\nFunding data: Tech.eu Funding Explorer (CC BY 4.0)"
+  "post": "The last 30 days in startups, 23 Nov – 22 Dec 2026\n\n310 funding rounds in Europe, €5.9B disclosed. The biggest:\n• Monzo (United Kingdom): €465M\n• Aries Global (United Kingdom): €458M\n• Powerdot (Portugal): €358M, Debt\n• Aikido Security (Belgium): €342M, Series C\n• Mistral AI (France): €229M, Debt\n\nMost active investors: Bpifrance (6), Balderton Capital (5), General Catalyst (5), Plural (5), Venture Kick (5)\n\n29 startups new in accelerator portfolios: 18 from the United States, 1 from Australia, 1 from South Korea\n\nApply soon:\n• BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2): by 31 Dec\n• BOOST Call for Proposals: by 11 Jan\n• Women TechEU Open Call: by 14 Jan\n\nAll of it, free and open: https://yigitmeteozcan.github.io/startups/week.html\nFunding data: Tech.eu Funding Explorer (CC BY 4.0)"
  }
 }

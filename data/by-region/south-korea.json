@@ -42,14 +42,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/fountaininc",
+      "twitter": "https://x.com/Fountain_Inc",
+      "facebook": "https://www.facebook.com/fountain.inc",
+      "crunchbase": "",
+      "github": "https://github.com/onboardiq"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Fountain raises $100M to expand its applicant tracking system",
+      "url": "https://techcrunch.com/2022/06/15/fountain-raises-100m-to-expand-its-applicant-tracking-system/",
+      "date": "2022-06-15"
+    }
   },
   {
     "id": "yc-miso",
@@ -97,11 +104,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/miso-2"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Korean House Cleaning App Miso Wants To Become The Amazon Of Home Services",
+      "url": "https://www.forbes.com/sites/johnkang/2022/08/09/korean-house-cleaning-app-miso-wants-to-become-the-amazon-of-home-services/?sh=7ea03b5322ce",
+      "date": "2022-08-10"
+    }
   },
   {
     "id": "yc-soomgo",
@@ -162,7 +176,8 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/brave-mobile",
+      "github": "https://github.com/Soomgo-public"
     },
     "extra": {},
     "country": "South Korea",
@@ -228,14 +243,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/superb-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "YC-Backed AI Startup Raises Series C From Korea’s Doosan And Hyundai",
+      "url": "https://www.forbes.com/sites/johnkang/2024/10/24/yc-backed-ai-startup-raises-series-c-from-koreas-doosan-and-hyundai/",
+      "date": "2024-10-24"
+    }
   },
   {
     "id": "yc-mars-auto",
@@ -278,14 +299,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/marsauto",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mars-auto",
+      "github": "https://github.com/marsauto"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Self-driving truck startup Mars Auto eyes 'middle-mile' market in U.S. | Yonhap News Agency",
+      "url": "https://en.yna.co.kr/view/AEN20231215005700320",
+      "date": "2023-12-14"
+    }
   },
   {
     "id": "yc-querypie-ai",
@@ -322,7 +350,7 @@
     ],
     "founders": [
       {
-        "name": "Benjamin Yang, Director of product development",
+        "name": "Benjamin Yang",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/benjamin-yang-4b0609159/",
         "bio": "Benjamin is an open-minded IDE expert who has been developing IDE databases for 15 years. He is now a full-time cloud-based PaaS developer, with a 21-year experience in software development and a bachelor's degree in computer science from Hanshin University. Ben's IDE expertise and data connectivity foundation enable the company to provide top-notch SQL editing, querying, and collaboration tools to QueryPie's development team, enabling seamless data governance and data analytics integration.",
@@ -330,16 +358,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/querypie",
+      "twitter": "https://x.com/querypie",
+      "facebook": "https://www.facebook.com/querypie",
+      "crunchbase": "https://www.crunchbase.com/organization/querypie"
     },
     "extra": {},
     "country": "South Korea",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2017,
+    "latestNews": {
+      "title": "The Top 50 Software CEOs of 2024 | The Software Report",
+      "url": "https://www.thesoftwarereport.com/the-top-50-software-ceos-of-2024/",
+      "date": "2025-01-06"
+    }
   },
   {
     "id": "yc-quotabook",
@@ -379,18 +413,41 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/andy-choi",
         "bio": "Andy is the CEO and co-founder of QuotaBook. Previously, he was a software engineer in Silicon Valley and a VC in Korea.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5c69b459d323fc1e499dda814276c017922c76a5.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5c69b459d323fc1e499dda814276c017922c76a5.jpg",
+        "active": false
+      },
+      {
+        "name": "Dan Hong",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/dan-hong-8b99138a/",
+        "bio": "- Born in South Korea - Elementary School in San Diego (California) - Business Major in Yonsei University - Kcube Ventures Investment Intern - Kakao, BD & Data Analytics - Kakao Ventures, Analyst - Quotabook, Co-Founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fc689123340cdc96f953c760d2e20e6fc2e9fe1d.jpg",
+        "active": false
+      },
+      {
+        "name": "Pilseon Jun",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pilseon-jun/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbbe47e708ce3de02df4b40239ef4d4ad4ad1051.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/quotabook",
+      "twitter": "https://x.com/quotabook",
+      "facebook": "https://www.facebook.com/quotabook1",
+      "crunchbase": "",
+      "github": "https://github.com/quotabook"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "YC grad QuotaBook raises $11M to scale its equity management platform – TechCrunch",
+      "url": "https://techcrunch.com/2022/08/16/yc-grad-quotabook-closes-11m-to-scale-its-equity-management-platform/",
+      "date": "2022-08-16"
+    }
   },
   {
     "id": "yc-humance",
@@ -459,7 +516,8 @@
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-stipop",
@@ -511,14 +569,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/18340651",
+      "twitter": "https://x.com/stipopofficial",
+      "facebook": "https://www.facebook.com/stipopofficial",
+      "crunchbase": "https://www.crunchbase.com/organization/stipop-inc",
+      "github": "https://github.com/stipop-development"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-ayc-fund",
@@ -564,18 +624,20 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/mjkim-tech/",
         "bio": "Founder/CEO at AYC Fund",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d54ee4060eede6474622197cd0c48975347e9f2b.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d54ee4060eede6474622197cd0c48975347e9f2b.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/104091743",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-relate",
@@ -620,18 +682,38 @@
         "linkedin": "https://www.linkedin.com/in/kimmarthur/",
         "twitter": "https://twitter.com/kimmmarthur",
         "bio": "Co-founder @Relate Previously Sales and Product Lead @Opensurvey",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e301ad5b111240cb31781f336fb2aae8f632eb9.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e301ad5b111240cb31781f336fb2aae8f632eb9.jpg",
+        "active": false
+      },
+      {
+        "name": "Sangyong Jung",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sangyongjung",
+        "bio": "SJ (CEO) was the co-founder and co-CEO of Sentbe (2015-2018), a fintech company offering cross-border money transfer services. At Sentbe, SJ built the first product and led the product team during the early stages. Today, Sentbe is valued at over $100M. With a background as a full-stack developer and experience in UX, SJ specializes in building small, high-performing product teams.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dff7338efa1bbb47c2e5d1405d1b8a4c1224b048.jpg",
+        "active": false
+      },
+      {
+        "name": "Chris Chae",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/chaec",
+        "twitter": "https://twitter.com/chrischae__",
+        "bio": "Head of Marketing @ MarqVision. Previously co-founder @Relate, Strategy @IBM and @Walmart US",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eb0739fcb18e26b76dc19529ca42dfbd83293e62.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/relatecrm",
+      "twitter": "https://x.com/relatecrm",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pixelic"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-cuckoo-labs",
@@ -673,14 +755,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cuckoo-labs",
+      "twitter": "https://x.com/cuckoohq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cuckoo-27e2"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-char",
@@ -745,14 +828,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/charnotepad",
+      "twitter": "https://x.com/charnotepad",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/fastrepl"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-sisyphus-labs",
@@ -795,7 +881,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sisyphuslabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -803,6 +889,8 @@
     "extra": {},
     "firstSeen": "2026-12-09",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-12-09",
+    "partner": "Ankit Gupta"
   }
 ]

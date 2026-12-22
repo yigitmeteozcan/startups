@@ -27,6 +27,7 @@
 <script src="ui.js" defer></script>
 <script src="match.js" defer></script>
 <script src="find.js" defer></script>
+<script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
 <script src="live.js" defer></script>
@@ -37,6 +38,7 @@
 <div class="menubar" id="menubar">
   <a class="mb-brand" href="./"><span class="glyph" aria-hidden="true"></span><b>Startup Portfolios</b></a>
   <nav class="mb-nav" aria-label="Sections">
+    <a href="today.html">Today</a>
     <a href="./">Startups</a>
     <a href="thesis.html">Thesis match</a>
     <a href="investors.html">Investors</a>
@@ -82,7 +84,7 @@
   </div>
   <p>
     Funding data: <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Totals count equity, debt and grants, and leave out undisclosed amounts.
-    A startup is new on the day it first shows up on its accelerator’s portfolio page. ·
+    A startup counts as new when it recently joined its accelerator and has just shown up on the portfolio page. Older ones that were listed late, or whose year isn’t published, are left out. ·
     <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/weekly.json">JSON</a>
   </p>
 </footer>

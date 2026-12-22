@@ -5,10 +5,10 @@ _Auto-generated from the dataset on 2026-12-22._
 | Metric | Count |
 |---|---|
 | Total companies | **23,400** |
-| 🦄 Unicorns ($1B+) | **130** |
-| 💰 Exits | **2952** |
+| 🦄 Unicorns ($1B+) | **197** |
+| 💰 Exits | **2979** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,126** |
+| 👤 Founder profiles | **22,156** |
 | Current session | **0** |
 
 ## By source
@@ -65,15 +65,15 @@ _Auto-generated from the dataset on 2026-12-22._
 ```
 
 ## Top countries
-1. **United States** — 12221
+1. **United States** — 12223
 2. **Japan** — 2851
 3. **United Kingdom** — 1236
 4. **Canada** — 826
 5. **India** — 520
-6. **Singapore** — 484
+6. **Singapore** — 487
 7. **Germany** — 390
 8. **France** — 371
-9. **South Korea** — 364
+9. **South Korea** — 365
 10. **Turkey** — 272
 11. **Israel** — 247
 12. **Australia** — 237

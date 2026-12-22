@@ -75,7 +75,9 @@
       "country": "Australia"
     },
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-vxb-aerospace",
@@ -1071,7 +1073,7 @@
     "id": "techstars-noetic-digital",
     "source": "techstars",
     "name": "Noetic Digital",
-    "description": "For organisations that need fast, affordable and accurate research, Noetic enables a collaborative relationship with their market; turning insight into action and enabling more informed, less biassed decision-making. \n(Imagine an AI agent that bridges your company and market, acting as your customers' voice.)",
+    "description": "For organisations that need fast, affordable and accurate research, Noetic enables a collaborative relationship with their market; turning insight into action and enabling more informed, less biassed decision-making.\n(Imagine an AI agent that bridges your company and market, acting as your customers' voice.)",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/ckbd6mjaft11guincx2z",
     "website": "https://noeticdigital.info",
     "location": "Terang, Victoria, Australia",
@@ -2628,7 +2630,7 @@
       "yc-summer-2015"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -2664,14 +2666,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/go1",
+      "twitter": "https://x.com/go1com",
+      "facebook": "https://www.facebook.com/go1com",
+      "crunchbase": "https://www.crunchbase.com/organization/go1",
+      "github": "https://github.com/go1com"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Go1 nabs $100M at a $2B+ valuation to upgrade its curated enterprise learning platform – TechCrunch",
+      "url": "https://techcrunch.com/2022/06/06/go1-nabs-100m-at-a-2b-valuation-to-upgrade-its-curated-enterprise-learning-platform/",
+      "date": "2022-06-06"
+    }
   },
   {
     "id": "yc-mindset-health",
@@ -2726,14 +2735,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mindsethealth",
+      "twitter": "https://x.com/mindsethealth",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Melbourne brothers build $77m business Mindset Health from hypnotherapy apps",
+      "url": "https://www.afr.com/technology/melbourne-brothers-build-a-77m-business-from-hypnotherapy-apps-20230306-p5cpsk",
+      "date": "2023-03-20"
+    }
   },
   {
     "id": "yc-greaseboss",
@@ -2783,14 +2799,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/greaseboss",
+      "twitter": "https://x.com/greaseboss1",
+      "facebook": "https://www.facebook.com/greasebossaustralia",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-endla",
@@ -2841,14 +2858,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/endla",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/madebyendla"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-heo-robotics",
@@ -2898,20 +2917,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/high-earth-orbit-robotics",
+      "twitter": "https://x.com/heorobotics",
+      "facebook": "https://www.facebook.com/heorobotics",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Satellogic Secures 3-Year Agreement with HEO for Non-Earth Imaging",
+      "url": "https://www.satellitetoday.com/imagery-and-sensing/2026/10/30/satellogic-secures-3-year-agreement-with-heo-for-non-earth-imaging/",
+      "date": "2026-10-30"
+    }
   },
   {
     "id": "yc-boardcave",
     "source": "yc",
     "name": "Boardcave",
-    "description": "Building the world’s largest online surf gear store.  ",
+    "description": "Building the world’s largest online surf gear store.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfcbbf94089b79ec08e560dce0712cfd26833614.png",
     "website": "http://www.boardcave.com",
     "sourceUrl": "https://www.ycombinator.com/companies/boardcave",
@@ -2956,14 +2982,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/boardcave",
+      "twitter": "https://x.com/boardcave",
+      "facebook": "https://www.facebook.com/BoardcaveAustralia",
+      "crunchbase": "https://www.crunchbase.com/organization/boardcave-com"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "id": "yc-wagetap",
@@ -3011,14 +3038,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wagetap",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-perl-street",
@@ -3059,14 +3088,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/perl-street",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/perl-street-inc"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-top-road",
@@ -3121,14 +3151,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/top-road-gpt-tools",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-seaflight-technologies",
@@ -3173,14 +3204,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seaflight-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-alloy",
@@ -3232,14 +3265,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alloyprototyping",
+      "twitter": "https://x.com/alloyapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alloyapp"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Pete Koomen",
+    "latestNews": {
+      "title": "SaaStr AI App of The Week: Alloy — AI Prototyping Tool",
+      "url": "https://www.saastr.com/saastr-ai-app-of-the-week-alloy-the-ai-prototyping-tool-that-actually-looks-like-your-product-not-some-generic-app-builder/",
+      "date": "2025-10-18"
+    }
   },
   {
     "id": "yc-stralis-aircraft",
@@ -3291,14 +3331,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/stralis-aircraft",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-edexia",
@@ -3348,14 +3390,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/edexia-ai",
+      "twitter": "https://x.com/EdexiaAi",
+      "facebook": "https://www.facebook.com/people/Edexia/61573196551815",
+      "crunchbase": "https://www.crunchbase.com/organization/edexia"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Elite Qld schools trial AI to mark student work | The Courier Mail",
+      "url": "https://www.couriermail.com.au/queensland-education/schools-hub/elite-qld-schools-trial-ai-to-mark-student-work-ease-load-on-teachers/news-story/5e886cc83b78ca0a3aa7d2d5cb9dd7e0",
+      "date": "2025-02-14"
+    }
   },
   {
     "id": "yc-brumby",
@@ -3402,7 +3452,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/105884860",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3411,7 +3461,14 @@
     "country": "Australia",
     "alsoIn": [
       "antler"
-    ]
+    ],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny",
+    "latestNews": {
+      "title": "GrazeMate Raises $1.2 Million As 19-Year-Old CEO Automates Cattle Mustering",
+      "url": "https://www.forbes.com.au/news/innovation/grazemate-raises-1-2-million-19-year-old-ceo-cattle-mustering/",
+      "date": "2026-01-13"
+    }
   },
   {
     "id": "yc-modern",
@@ -3461,14 +3518,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/modernhq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-care-gp",
@@ -3510,14 +3569,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/caregp",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/profile.php",
+      "crunchbase": "",
+      "github": "https://github.com/Care-AI-Inc"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-opsis",
@@ -3576,7 +3638,9 @@
     "extra": {},
     "firstSeen": "2026-11-22",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-11-22",
+    "partner": "Jared Friedman"
   },
   {
     "id": "antler-accord",
@@ -3792,7 +3856,7 @@
     "id": "antler-aona-ai",
     "source": "antler",
     "name": "Aona AI",
-    "description": "Securing advanced AI access,  boosting business productivity,  prioritizing privacy & trust.",
+    "description": "Securing advanced AI access, boosting business productivity, prioritizing privacy & trust.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F54254d6bf8a76f574903.png&w=750&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.aona.ai/",
     "location": "Australia",
@@ -4198,7 +4262,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/105884860",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4385,7 +4449,8 @@
     },
     "firstSeen": "2026-11-26",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-11-26"
   },
   {
     "id": "antler-casu",
@@ -5058,7 +5123,7 @@
     "id": "antler-frontcover",
     "source": "antler",
     "name": "Frontcover",
-    "description": "A  platform designed for community managers to grow vibrant communities",
+    "description": "A platform designed for community managers to grow vibrant communities",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3aa9c5ff10a60b72f846.png&w=1280&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://frontcover.io/",
     "location": "Australia",
@@ -5166,7 +5231,7 @@
     "name": "Greenthread",
     "description": "The GreenThread inference engine allows you to multiplex many LLM's and SLM's on the same GPU, swapping them subsecond.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fb59190822bb6e5c580f0.png&w=828&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
-    "website": "https://#",
+    "website": "",
     "location": "Australia",
     "region": "",
     "subregion": "",
@@ -5712,7 +5777,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/oncorevive",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5854,10 +5919,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/ourlegup",
+      "twitter": "https://twitter.com/@ourlegup",
+      "facebook": "https://facebook.com/OurLegUp",
+      "crunchbase": "https://crunchbase.com/organization/our-leg-up"
     },
     "extra": {
       "country": "Australia"
@@ -6398,7 +6463,7 @@
     "id": "antler-rewise",
     "source": "antler",
     "name": "ReWise",
-    "description": "B2B SaaS Platform solving the problem of returns/post purchase - easy to implement and delivering  measurable cost savings, revenue and sustainability outcomes.",
+    "description": "B2B SaaS Platform solving the problem of returns/post purchase - easy to implement and delivering measurable cost savings, revenue and sustainability outcomes.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fbd6ebac13a79cc3092a9.png&w=1280&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.rewise.app/",
     "location": "Australia",
@@ -6680,7 +6745,7 @@
     "name": "Sophiie AI",
     "description": "Sophiie AI answers calls, messages, and emails, books jobs, schedules appointments, and manages customer interactions—all instantly and effortlessly",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Faea0c66f390966ae53b0.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
-    "website": "https://#",
+    "website": "",
     "location": "Australia",
     "region": "",
     "subregion": "",
@@ -7063,7 +7128,7 @@
     "id": "antler-the-one-two",
     "source": "antler",
     "name": "The One Two",
-    "description": "68% of women are uncomfortable in their bras. We are solving this problem with a hyper-personalised shopping experience, superior online fit technology and  better bras.",
+    "description": "68% of women are uncomfortable in their bras. We are solving this problem with a hyper-personalised shopping experience, superior online fit technology and better bras.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fd2980b1a356731aa12d8.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "http://theonetwo.com.au/",
     "location": "Australia",
@@ -7238,7 +7303,7 @@
     "id": "antler-upcover",
     "source": "antler",
     "name": "Upcover",
-    "description": "upcover is bringing business insurance for independent contractors, startups and SME's into the 21st century, by offering plug and play business insurance solutions to any startup, business, platform or marketplace.",
+    "description": "upcover is bringing business insurance for independent contractors, startups and SME's into the 21st century, by offering plug and play business insurance solutions to any startup, business, platform or marketplace.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F024c0aac97b75f2f0915.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.upcover.com.au/",
     "location": "Australia",
@@ -8026,7 +8091,7 @@
         "linkedin": ""
       },
       {
-        "name": "ricky zheng",
+        "name": "Ricky Zheng",
         "role": "",
         "linkedin": ""
       }

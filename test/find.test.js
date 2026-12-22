@@ -40,10 +40,11 @@ test('an id says which file its startup is in, and only for known accelerators',
 });
 
 test('signals are facts from the data, newest reasons first', () => {
-  const c = { ...companies[1], rounds: [{ date: '2026-11-02', stage: 'Seed', amountEur: 4.2e6, investors: ['Alpha'], url: 'https://x.test/1' }], firstSeen: '2026-12-10' };
+  const c = { ...companies[1], rounds: [{ date: '2026-11-02', stage: 'Seed', amountEur: 4.2e6, investors: ['Alpha'], url: 'https://x.test/1' }], newSince: '2026-12-10' };
   assert.deepEqual(N.signals(c, { now }).map((s) => s.kind), ['round', 'hiring', 'new']);
   assert.equal(N.signals(c, { now })[0].text, 'Raised €4.2M (Seed), Nov 2026');
-  assert.deepEqual(N.signals({ ...c, rounds: [{ date: '2024-01-02', amountEur: 1e6 }], firstSeen: '2026-01-10', isHiring: false }, { now }), [], 'old news is not a signal');
+  assert.deepEqual(N.signals({ ...c, rounds: [{ date: '2024-01-02', amountEur: 1e6 }], newSince: '2026-01-10', isHiring: false }, { now }), [], 'old news is not a signal');
+  assert.ok(!N.signals({ ...c, newSince: undefined, firstSeen: '2026-12-10' }, { now }).some((s) => s.kind === 'new'), 'listed late is not new');
   assert.deepEqual(N.signals({ ...c, rounds: [{ date: '2026-11-02', url: 'javascript:alert(1)' }] }, { now })[0].url, '');
 });
 
@@ -111,4 +112,20 @@ test('what a website check and the press add to the signals', () => {
   assert.deepEqual(s({ websiteStatus: 'ok', websiteCheckedAt: '2026-12-20', openRoles: 1, latestNews: { title: 'Stripe grows', url: 'https://news.example/1', date: '2026-11-24' } }), ['Hiring for 1 role', 'In the news, Nov 2026: “Stripe grows”']);
   assert.deepEqual(s({ latestNews: { title: 'Old', url: 'https://news.example/1', date: '2025-11-24' } }), []);
   assert.deepEqual(N.facts({ ...companies[0], websiteStatus: 'ok', websiteCheckedAt: '2026-12-05' }, { now }).pop(), ['Website check', 'Opens, 5 Dec 2026']);
+});
+
+test('former names are listed once, without the current one', () => {
+  const f = (name, formerNames) => N.formerNames({ name, formerNames });
+  assert.deepEqual(f('microsandbox', ['Super Rad Company (previously Zerocore AI)', 'Super Rad Company']), ['Super Rad Company', 'Zerocore AI']);
+  assert.deepEqual(f('Presto', ['E la Carte', 'Presto (E la Carte)']), ['E la Carte']);
+  assert.deepEqual(f('Makrwatch', ['themidgame', 'Makrwatch (formerly themidgame)']), ['themidgame']);
+  assert.deepEqual(f('OmniVirt', ['Social Nation', 'OmniVirt (Acquired)']), ['Social Nation']);
+  assert.deepEqual(f('Imbue', ['Imbue (formerly Generally Intelligent', 'YC17)']), ['Generally Intelligent']);
+  assert.deepEqual(f('Acme', undefined), []);
+});
+
+test('a batch that has not started yet is a batch, not a year somebody joined', () => {
+  const c = { ...companies[0], year: 2027, isUnicorn: false, stage: '' };
+  assert.deepEqual(N.facts(c, { now }).find(([k]) => k === 'Batch'), ['Batch', '2027']);
+  assert.ok(N.facts({ ...c, year: 2026 }, { now }).some(([k, v]) => k === 'Joined' && v === '2026'));
 });

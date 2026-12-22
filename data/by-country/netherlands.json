@@ -74,6 +74,8 @@
     },
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
         "date": "2024-01-25",
@@ -1434,7 +1436,7 @@
     "id": "techstars-aradon",
     "source": "techstars",
     "name": "Aradon",
-    "description": "Aradon makes biotech robot labs easy to install and operate for scientists. Removing the manual work bottleneck from biotech will enable new medical solutions and enhance healthcare globally. ",
+    "description": "Aradon makes biotech robot labs easy to install and operate for scientists. Removing the manual work bottleneck from biotech will enable new medical solutions and enhance healthcare globally.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_a2b74de909571b8d4ee7e1e1a.png",
     "website": "",
     "location": "Leiden, Netherlands",
@@ -1554,14 +1556,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/impraise",
+      "twitter": "https://x.com/impraise",
+      "facebook": "https://www.facebook.com/impraiseapp",
+      "crunchbase": "https://www.crunchbase.com/organization/impraise"
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-bird",
@@ -1585,7 +1588,7 @@
       "yc-summer-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -1617,14 +1620,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/birdhq",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/messagebird",
+      "github": "https://github.com/messagebird"
     },
     "extra": {},
     "country": "Netherlands",
     "alsoIn": [],
+    "founded": 2011,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "MessageBird rebrands as Bird, and slashes prices by 90% on SMS to take on Twilio | TechCrunch",
+      "url": "https://techcrunch.com/2024/02/01/messagebird-rebrands-as-bird-and-slashes-prices-by-90-on-sms-to-take-on-twilio/",
+      "date": "2024-02-01"
+    },
     "rounds": [
       {
         "date": "2026-09-23",
@@ -1682,14 +1693,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/psylaris",
+      "twitter": "https://x.com/psylaris",
+      "facebook": "https://www.facebook.com/Psylaris",
+      "crunchbase": "https://www.crunchbase.com/organization/psylaris"
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-tella",
@@ -1739,13 +1751,20 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/TellaHQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Netherlands",
     "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Exclusive: Tella lands $2.1M to lead the next wave of screen recording software, challenging Loom’s dominance — TFN",
+      "url": "https://techfundingnews.com/exclusive-tella-lands-2-1m-to-lead-the-next-wave-of-screen-recording-software-challenging-looms-dominance/",
+      "date": "2025-04-22"
+    },
     "rounds": [
       {
         "date": "2025-04-22",
@@ -1803,14 +1822,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/echoeshq",
+      "twitter": "https://x.com/echoes_hq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/EchoesHQ"
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-momo-medical",
@@ -1851,14 +1872,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/momo-medical",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/momo-medical"
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-orderli",
@@ -1907,14 +1930,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/orderli",
+      "twitter": "https://x.com/OrderliNL",
+      "facebook": "https://www.facebook.com/Orderli.nl",
+      "crunchbase": "https://www.crunchbase.com/organization/orderli"
     },
     "extra": {},
     "country": "Netherlands",
     "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Dutch QR-based ordering solution Orderli secures €875K to develop its app | Silicon Canals",
+      "url": "https://siliconcanals.com/crowdfunding/orderli-secures-875k/",
+      "date": "2023-02-08"
+    },
     "rounds": [
       {
         "date": "2023-02-08",
@@ -1983,7 +2012,13 @@
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Say hello to Quest, the career Q&A audio app backed by Y Combinator",
+      "url": "https://sifted.eu/articles/quest-audio-app/",
+      "date": "2021-08-29"
+    }
   },
   {
     "id": "yc-cutr",
@@ -2038,20 +2073,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cutr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-quan",
     "source": "yc",
     "name": "Quan",
-    "description": "End-to-end platform to improve wellbeing and team performance. ",
+    "description": "End-to-end platform to improve wellbeing and team performance.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b3573ed35730b92a5b04a47f7fa6fb74e053a4a4.png",
     "website": "https://www.quanwellbeing.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/quan",
@@ -2095,14 +2132,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/quan-wellbeing",
+      "twitter": "https://x.com/quanwellbeing",
+      "facebook": "https://www.facebook.com/quanwellbeing",
+      "crunchbase": "https://www.crunchbase.com/organization/quan"
     },
     "extra": {},
     "country": "Netherlands",
     "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Demo day: how to deliver a winning pitch to investors | Sifted",
+      "url": "https://sifted.eu/articles/demo-day-deliver-a-winning-pitch-to-investors/",
+      "date": "2022-08-07"
+    },
     "rounds": [
       {
         "date": "2025-01-17",
@@ -2189,14 +2232,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/usefini",
+      "twitter": "https://x.com/finichatAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fini-ea8a",
+      "github": "https://github.com/ask-fini"
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-oneleet",
@@ -2246,14 +2291,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/oneleet",
+      "twitter": "https://x.com/oneleet",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Netherlands",
     "alsoIn": [],
+    "founded": 2022,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 9,
+    "latestNews": {
+      "title": "Oneleet raises $33M to shake up the world of security compliance | TechCrunch",
+      "url": "https://techcrunch.com/2025/10/02/oneleet-raises-33m-to-shake-up-the-world-of-security-compliance/",
+      "date": "2025-10-02"
+    },
     "rounds": [
       {
         "date": "2025-10-02",
@@ -2309,20 +2362,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/105566815",
+      "twitter": "https://x.com/macadamialabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Aaron Epstein",
+    "openRoles": 2
   },
   {
     "id": "yc-rejot",
     "source": "yc",
     "name": "ReJot",
-    "description": "We turn complex API integrations into drop‑in full‑stack libraries ",
+    "description": "We turn complex API integrations into drop‑in full‑stack libraries",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f75ba97279846098d21850986cc1298a5b21d9a0.png",
     "website": "https://rejot.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/rejot",
@@ -2368,14 +2424,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rejot",
+      "twitter": "https://x.com/ReJotSync",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/rejot-dev"
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Harj Taggar"
   },
   {
     "id": "yc-minimal-ai",
@@ -2422,14 +2481,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gominimal",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-caretta",
@@ -2484,14 +2545,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/carettaai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-servo7",
@@ -2543,20 +2606,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/servo7",
+      "twitter": "https://x.com/Servo7Robotics",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Ankit Gupta",
+    "openRoles": 1
   },
   {
     "id": "yc-caveman",
     "source": "yc",
     "name": "Caveman",
-    "description": "Infrastructure for efficient AI ",
+    "description": "Infrastructure for efficient AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/255bbf73f87bb02fde740dd7da4814d8d2b5f4e1.png",
     "website": "https://caveman.so",
     "sourceUrl": "https://www.ycombinator.com/companies/caveman",
@@ -2582,16 +2648,27 @@
     "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
-    "founders": [],
+    "founders": [
+      {
+        "name": "Julius Brussee",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/julius-brussee",
+        "twitter": "https://x.com/julius_brussee",
+        "bio": "Solo founder of Caveman. At 19, I built a skill that makes Claude talk like a caveman, and grew it into the most popular token-saving tool for AI coding agents: 113K GitHub stars and 6.5K forks in 6 months. #1 on Hacker News and GitHub Trending, cited by Adobe Research, A/B tested by JetBrains, and adapted by Elastic. Now I'm turning it into infrastructure that cuts what AI agents cost without making them dumber. 20 now, programming since 9.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e0242d9325b973818b5721ffcef0bd9a8365149a.jpg"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/caveman-so",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Max Kolysh"
   },
   {
     "id": "antler-balthazar",
@@ -2859,7 +2936,7 @@
     "id": "antler-fero",
     "source": "antler",
     "name": "FERO",
-    "description": "Personalisation of  the checkout experience",
+    "description": "Personalisation of the checkout experience",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3b39ee91dfb7b0e33476.png&w=828&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.feropaymentscience.com/",
     "location": "Netherlands",
@@ -2999,7 +3076,7 @@
     "id": "antler-hero-labs",
     "source": "antler",
     "name": "Hero Labs",
-    "description": "The first and largest platform that allows citizens and organizations to directly fund a stable monthly income to over 100 climate leader in 30 countries.",
+    "description": "The first and largest platform that allows citizens and organizations to directly fund a stable monthly income to over 100 climate leader in 30 countries.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa182234335b90b4bf99d.png&w=1080&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://herocircle.app/",
     "location": "Netherlands",
@@ -3034,7 +3111,7 @@
     "id": "antler-hypherdata",
     "source": "antler",
     "name": "Hypherdata",
-    "description": "R&D data matchmaking --  connecting data producers to data consumers in Life Sciences through data labels.",
+    "description": "R&D data matchmaking -- connecting data producers to data consumers in Life Sciences through data labels.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F287e03a76bbca3a2faee.png&w=1280&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.hypherdata.com/",
     "location": "Netherlands",
@@ -5029,7 +5106,7 @@
     "id": "plugandplay-userguest-com",
     "source": "plugandplay",
     "name": "Userguest.com",
-    "description": "Userguest provides hotels with technology, marketing tools and data-driven smart recommendations to maximize their website’s revenue",
+    "description": "Userguest provides hotels with technology, marketing tools and data-driven smart recommendations to maximize their website’s revenue",
     "logo": "https://cdn.playbook.vc/media/thumbnails/z4djgku1n4z7zfbwrwtt_WSOmLhT?Expires=1722942638&Signature=UxWlpmMXEhAuSxJjAo9D~nBUbwVaBywST~aE1i76XQLvWVeyfnI9mOkg8BNrAdmkdHyao0zlG-wFxTYs-lxwcuF6AIaPre4pfdUFrdS9FbCVTWYL-eV6HHrk52B38HecotdojGKmRaCEIeDDOviRX0IJWoX9ta~sOk-Oqoqt1iOZn7rxTl2ri41YNvvss-EDu4ELiR~VQA6tSsvpb0rCU-xt59sAbSNoWQCeWQclK7F1Gi0PegDpjpehjIwk2elbXqaarHuaGOwC6KiVrZHW1dchy~hSde5T0NFTAMxA2M1K2QqKnTOwAG0y0moUJkE9YR3OuE8bf9~cAfp5PO5ezQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://userguest.com/",
     "location": "Netherlands",

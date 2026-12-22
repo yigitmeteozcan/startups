@@ -32,7 +32,7 @@ const HELP = `Push startups into Airtable, Notion or monday.com.
 Filters (combine freely; commas mean "or"):
   --search=  --source=yc,sosv  --country=Turkey,Germany  --region=  --industry=Fintech
   --status=active,acquired,public,inactive  --year-from=  --year-to=  --since=YYYY-MM-DD
-  --funded-since=YYYY-MM-DD
+  --new-since=YYYY-MM-DD  --funded-since=YYYY-MM-DD
   --thesis="Seed-stage fintech in Turkey, no crypto"   (needs match.js next to this file)
   --hiring  --unicorn  --exit  --bcorp  --has-founders  --ids=yc-airbnb,yc-stripe
 
@@ -118,7 +118,7 @@ function parseArgs(argv) {
   }
   const known = new Set([
     "to", "base", "table", "page", "database", "board", "board-name", "search", "source", "country", "region", "industry",
-    "status", "year-from", "year-to", "since", "funded-since", "thesis", "hiring", "unicorn", "exit", "bcorp", "has-founders", "ids", "dry-run",
+    "status", "year-from", "year-to", "since", "new-since", "funded-since", "thesis", "hiring", "unicorn", "exit", "bcorp", "has-founders", "ids", "dry-run",
     "update", "limit", "data", "help",
   ]);
   // A mistyped filter must not silently push everything.
@@ -131,7 +131,7 @@ function parseArgs(argv) {
   for (const k of ["year-from", "year-to", "limit"]) {
     if (out[k] !== undefined && !/^\d+$/.test(out[k])) throw new Error(`--${k} must be a number.`);
   }
-  for (const k of ["since", "funded-since"]) if (out[k] && !/^\d{4}-\d{2}-\d{2}$/.test(out[k])) throw new Error(`--${k} must look like 2026-12-01.`);
+  for (const k of ["since", "new-since", "funded-since"]) if (out[k] && !/^\d{4}-\d{2}-\d{2}$/.test(out[k])) throw new Error(`--${k} must look like 2026-12-01.`);
   return out;
 }
 
@@ -169,6 +169,7 @@ function filterStartups(companies, a) {
     if (a.bcorp && !c.isBCorp) return false;
     if (a["has-founders"] && !(c.founders || []).length) return false;
     if (a.since && !(c.firstSeen && c.firstSeen >= a.since)) return false;
+    if (a["new-since"] && !(c.newSince && c.newSince >= a["new-since"])) return false;
     if (a["funded-since"] && !((c.rounds || [])[0] && c.rounds[0].date >= a["funded-since"])) return false;
     return fits(c);
   });

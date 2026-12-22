@@ -39,7 +39,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/newslabs"
     },
     "extra": {},
     "country": "Ireland",
@@ -84,9 +84,10 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ToDesktop",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/ToDesktop"
     },
     "extra": {},
     "country": "Ireland",
@@ -137,14 +138,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/76811498",
+      "twitter": "https://x.com/artilleryio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/artilleryio"
     },
     "extra": {},
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-protex-ai",
@@ -193,7 +197,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/protex-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -203,6 +207,14 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Aaron Epstein",
+    "openRoles": 8,
+    "latestNews": {
+      "title": "Amazon And Tesla Use This Company’s AI To Prevent Warehouse Accidents",
+      "url": "https://www.forbes.com/sites/richardnieva/2025/02/03/protex-ai-series-b/",
+      "date": "2025-02-04"
+    },
     "rounds": [
       {
         "date": "2022-08-30",
@@ -261,14 +273,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nolocohq",
+      "twitter": "https://x.com/nolocohq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/noloco"
     },
     "extra": {},
     "country": "Ireland",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Noloco: Helping SMEs build internal apps without coding",
+      "url": "https://www.siliconrepublic.com/start-ups/noloco-no-low-code-apps-startup-darragh-mc-kay",
+      "date": "2023-06-18"
+    },
     "rounds": [
       {
         "date": "2022-07-18",
@@ -337,14 +356,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/luminate-medical",
+      "twitter": "https://x.com/luminatemed",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Ireland",
     "alsoIn": [],
+    "founded": 2019,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Luminate raises $2.5m in additional funding for cancer care products – The Irish Times",
+      "url": "https://www.irishtimes.com/business/2024/12/04/luminate-raises-25m-in-additional-funding-for-cancer-care-products/",
+      "date": "2024-12-10"
+    },
     "rounds": [
       {
         "date": "2026-01-07",
@@ -419,14 +445,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/releviummedical",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Galway’s Relevium Medical gets €4.6m funding for knee osteoarthritis treatment | Business Post",
+      "url": "https://www.businesspost.ie/news/galways-relevium-medical-gets-e4-6m-funding-for-knee-osteoarthritis-treatment/",
+      "date": "2024-12-11"
+    }
   },
   {
     "id": "yc-inconvo",
@@ -469,24 +501,35 @@
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/eoghan-mulcahy",
         "bio": "Co-founder of Inconvo",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7ff19867067d1703d0f567694ee725542cc8d350.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7ff19867067d1703d0f567694ee725542cc8d350.jpg",
+        "active": false
       },
       {
         "name": "Liam Mulcahy",
         "role": "Founder",
         "linkedin": "https://linkedin.com/in/liam-mulcahy-418001174",
         "bio": "Co-founder",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8dc7299a418449aab17f1a5f3571248e5e83d537.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8dc7299a418449aab17f1a5f3571248e5e83d537.jpg",
+        "active": false
+      },
+      {
+        "name": "Eoin Walsh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/walsh-eoin/",
+        "bio": "Segmenting X-Ray tomography data in Lund, Sweden.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c73530f7c7daefeb6d9951c963396e9b01a97c0a.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/inconvoai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023
   }
 ]

@@ -39,7 +39,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hipmob"
     },
     "extra": {},
     "country": "United States",
@@ -49,7 +49,7 @@
     "id": "yc-talkbin",
     "source": "yc",
     "name": "TalkBin",
-    "description": "Consumer to business messaging. ",
+    "description": "Consumer to business messaging.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://talkbin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/talkbin",
@@ -102,7 +102,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/talkbin"
     },
     "extra": {},
     "country": "United States",
@@ -156,14 +156,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/olark",
+      "twitter": "https://x.com/olark",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/olark",
+      "github": "https://github.com/olark"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2009
   },
   {
     "id": "yc-netomi",
@@ -207,20 +209,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/netomi",
+      "twitter": "https://x.com/netomi_official",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/msg-ai",
+      "github": "https://github.com/msgai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "openRoles": 2,
+    "latestNews": {
+      "title": "AI Customer-Service Startup Netomi Raises $30 Million - WSJ",
+      "url": "https://www.wsj.com/articles/ai-customer-service-startup-netomi-raises-30-million-11637154120",
+      "date": "2021-11-17"
+    }
   },
   {
     "id": "yc-hioperator",
     "source": "yc",
     "name": "HiOperator",
-    "description": "Customer support as a service. ",
+    "description": "Customer support as a service.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/756f774099a3a9ee86ea0767f5e35d68cbc09393.png",
     "website": "http://www.hioperator.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hioperator",
@@ -259,11 +269,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hioperator"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "openRoles": 3
   },
   {
     "id": "yc-bicycle-ai",
@@ -306,7 +317,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bicycle-ai"
     },
     "extra": {},
     "country": "India",
@@ -354,11 +365,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/designlive"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-percept-ai",
@@ -417,14 +429,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/6652394",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/buddy-ai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Atlassian acquires Percept.AI",
+      "url": "https://techcrunch.com/2022/01/27/atlassian-acquires-percept-ai/",
+      "date": "2022-01-27"
+    }
   },
   {
     "id": "yc-observe-ai",
@@ -468,14 +485,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/observeai",
+      "twitter": "https://x.com/observeAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/observe-ai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Observe.ai raises $125M, adding Zoom as an investor, to supercharge the contact center market – TechCrunch",
+      "url": "https://techcrunch.com/2022/04/12/observe-ai-raises-125m-adding-zoom-as-an-investor-to-supercharge-the-contact-center-market/",
+      "date": "2022-04-12"
+    }
   },
   {
     "id": "yc-outrival-inc",
@@ -532,14 +555,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/outrivalai",
+      "twitter": "https://x.com/outrivalai",
+      "facebook": "https://www.facebook.com/outrivalAI",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Exclusive: AI company OutRival launches insurance vertical for carriers, MGAs and TPAs | The Insurer",
+      "url": "https://www.theinsurer.com/ti/news/exclusive-ai-company-outrival-launches-insurance-vertical-for-carriers-mgas-and-2026-04-02/",
+      "date": "2026-04-02"
+    }
   },
   {
     "id": "yc-cloud-humans",
@@ -597,14 +626,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cloud-humans",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cloud-humans"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Uber Mafia: 3 fundadores de startups que vieram da empresa de mobilidade urbana",
+      "url": "https://revistapegn.globo.com/startups/noticia/2024/05/uber-mafia-3-fundadores-de-startups-que-vieram-da-empresa-de-mobilidade-urbana.ghtml",
+      "date": "2024-05-28"
+    }
   },
   {
     "id": "yc-chatwoot",
@@ -656,14 +691,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/chatwoot",
+      "twitter": "https://x.com/chatwootapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/chatwoot"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Open source tools to boost your productivity | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/11/a-not-quite-definitive-guide-to-open-source-alternative-software/",
+      "date": "2024-08-11"
+    }
   },
   {
     "id": "yc-atlas-atlas-so",
@@ -717,14 +760,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/atlas-support-inc",
+      "twitter": "https://x.com/atlasso",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-nara",
@@ -789,14 +834,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/naraai",
+      "twitter": "https://x.com/join_nara",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Nara-Assistant"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-fini",
@@ -849,14 +896,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/usefini",
+      "twitter": "https://x.com/finichatAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fini-ea8a",
+      "github": "https://github.com/ask-fini"
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-frigade",
@@ -910,14 +959,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/frigade",
+      "twitter": "https://x.com/FrigadeHQ",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/FrigadeHQ"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "latestNews": {
+      "title": "Frigade secures $2.7M in funding for React-based onboarding solution - SiliconANGLE",
+      "url": "https://siliconangle.com/2023/07/20/frigade-secures-2-7m-funding-react-based-onboarding-solution/",
+      "date": "2023-07-20"
+    }
   },
   {
     "id": "yc-ariglad",
@@ -968,14 +1024,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ariglad",
+      "twitter": "https://x.com/arigladapp",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Ariglad raises $1.3 million to help HR teams communicate better, fulfill ticket systems | BetaKit",
+      "url": "https://betakit.com/ariglad-raises-1-3-million-to-help-hr-teams-communicate-better-fulfill-ticket-systems/",
+      "date": "2023-04-12"
+    }
   },
   {
     "id": "yc-letterbook",
@@ -1021,14 +1083,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/letterbook-ai",
+      "twitter": "https://x.com/LetterbookAI",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "These Yale and Berkeley dropouts just raised $2 million to build an AI assistant that could rival OpenAI | VentureBeat",
+      "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai/",
+      "date": "2025-01-30"
+    }
   },
   {
     "id": "yc-open",
@@ -1076,14 +1145,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/opencopilot",
+      "twitter": "https://x.com/opencopilot",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/openchatai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Open.cx Closes $1.52M Funding Round to Disrupt Customer Support with Advanced AI Solutions",
+      "url": "https://theaiinsider.tech/2025/01/13/open-cx-closes-1-52m-funding-round-to-disrupt-customer-support-with-advanced-ai-solutions/",
+      "date": "2025-01-13"
+    }
   },
   {
     "id": "yc-conduit-conduit-ai",
@@ -1135,14 +1213,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/useconduitai",
+      "twitter": "https://x.com/conduitai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Pete Koomen",
+    "openRoles": 10
   },
   {
     "id": "yc-parahelp",
@@ -1198,20 +1279,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/parahelp-ai",
+      "twitter": "https://x.com/parahelp_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Parahelp: The End-to-End AI Support Agent",
+      "url": "https://www.youtube.com/watch?v=GciivYKTK_Q",
+      "date": "2025-12-02"
+    }
   },
   {
     "id": "yc-stormy",
     "source": "yc",
     "name": "Stormy",
-    "description": " Stormy runs the office so your crew can run the work.",
+    "description": "Stormy runs the office so your crew can run the work.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c443169b74492fcaea01517438d00bb486fea6b7.png",
     "website": "https://stormy.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/stormy",
@@ -1255,14 +1343,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/105507409",
+      "twitter": "https://x.com/stormy_hq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-rulebase",
@@ -1313,14 +1403,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rulebasehq",
+      "twitter": "https://x.com/RulebaseHQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "David Lieb",
+    "latestNews": {
+      "title": "Y Combinator-backed Rulebase wants to be the AI coworker for fintech | TechCrunch",
+      "url": "https://techcrunch.com/2025/09/16/y-combinator-backed-rulebase-wants-to-be-the-ai-coworker-for-fintech",
+      "date": "2025-09-16"
+    }
   },
   {
     "id": "yc-calltree",
@@ -1373,14 +1469,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/calltree-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Brad Flora",
+    "openRoles": 1
   },
   {
     "id": "yc-osmaura",
@@ -1439,14 +1538,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/with-osmaura",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-rezora-io",
@@ -1497,13 +1598,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/rezoraio",
+      "twitter": "https://x.com/rezoraio",
+      "facebook": "https://www.facebook.com/p/Rezora-IO-61577694114075",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Kulveer Taggar",
+    "latestNews": {
+      "title": "Rezora IO Wants To Give Real Estate Agents Their Time Back | Inman Real Estate News",
+      "url": "https://www.inman.com/2026/04/22/rezora-io-wants-to-give-real-estate-agents-their-time-back/",
+      "date": "2026-04-21"
+    }
   }
 ]

@@ -25,7 +25,7 @@
       "yc-winter-2017"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -52,14 +52,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/solugen",
+      "twitter": "https://x.com/solugen",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/solugen"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "LPO Announces Conditional Commitment to Solugen’s Bioforge Marshall for Sustainable Biomanufacturing | Department of Energy",
+      "url": "https://www.energy.gov/lpo/articles/lpo-announces-conditional-commitment-solugens-bioforge-marshall-sustainable",
+      "date": "2024-06-13"
+    }
   },
   {
     "id": "yc-numericcal-inc",
@@ -103,7 +110,7 @@
         "active": false
       },
       {
-        "name": "ranko sredojevic",
+        "name": "Ranko Sredojevic",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/ranko-r-sredojevic-4b8ba61a/",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f31bb3a46ca5a0f5cf03d87e59251b5f27471390.jpg",
@@ -112,9 +119,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/numericcal",
+      "facebook": "https://www.facebook.com/numericcal",
+      "crunchbase": "https://www.crunchbase.com/organization/numericcal"
     },
     "extra": {},
     "country": "United States",
@@ -180,11 +187,13 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/nomadrides"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-digibuild-resilience",
@@ -247,14 +256,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/digibuild-software",
+      "twitter": "https://x.com/DigiBuildInc",
+      "facebook": "https://www.facebook.com/DigiBuildSoftware",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "DigiBuild raises $1.3M seed extension, inks partnerships with major builders.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7063919781657116673/",
+      "date": "2023-05-15"
+    }
   },
   {
     "id": "yc-rmfg",
@@ -304,14 +320,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rmfg",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Diana Hu",
+    "openRoles": 2
   },
   {
     "id": "yc-aisupervision",
@@ -355,14 +374,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/aisupervision",
+      "twitter": "https://x.com/aisupervision",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-tekton-dynamics",
@@ -410,14 +431,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/maihem",
+      "twitter": "https://x.com/maihem_ai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/maihem",
+      "github": "https://github.com/maihemlabs"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "openRoles": 1
   },
   {
     "id": "yc-poka-labs",
@@ -467,14 +492,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pokalabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "openRoles": 3
   },
   {
     "id": "yc-garage",
@@ -523,14 +550,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/withgarage",
+      "twitter": "https://x.com/withgarage",
+      "facebook": "https://www.facebook.com/profile.php",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "openRoles": 20,
+    "latestNews": {
+      "title": "Garage Raises $41M Series B to Scale AI-Powered Marketplace for America’s Essential Equipment | Fortune",
+      "url": "https://fortune.com/2026/11/10/garage-used-fire-trucks-martin-hunt-funding/",
+      "date": "2026-11-09"
+    }
   },
   {
     "id": "yc-pivot-robotics",
@@ -585,14 +620,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pivot-robots",
+      "twitter": "https://x.com/pivotrobots",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "YC-backed AI startup Pivot Robots raises funding from NuVentures",
+      "url": "https://www.business-standard.com/companies/start-ups/yc-backed-ai-startup-pivot-robots-raises-funding-from-nuventures-124070100581_1.html",
+      "date": "2024-07-01"
+    }
   },
   {
     "id": "yc-ultra",
@@ -658,20 +701,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ultraroboticsco",
+      "twitter": "https://x.com/Ultraroboticsco",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman",
+    "openRoles": 17,
+    "latestNews": {
+      "title": "Ultra raises $62 million for fast-growing ‘robots as a service’ business, announces tie-up with AI research firm Physical Intelligence | Fortune",
+      "url": "https://fortune.com/2026/10/09/ultra-raises-62-million-fast-growing-robots-service-tie-up-ai-research-firm-physical-intelligence/",
+      "date": "2026-10-09"
+    }
   },
   {
     "id": "yc-ares-industries",
     "source": "yc",
     "name": "Ares Industries",
-    "description": "Building low-cost cruise missiles ",
+    "description": "Building low-cost cruise missiles",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c1bb6e6d5b88de1027f26cd87fddd83304d2d58e.png",
     "website": "https://aresindustries.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ares-industries",
@@ -707,14 +758,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/aresindustries",
+      "twitter": "https://x.com/ares_industries",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-plume",
@@ -765,7 +818,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/plumefinder",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -773,6 +826,13 @@
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2024,
+    "partner": "David Lieb",
+    "latestNews": {
+      "title": "[L’acteur de la semaine] « Plume » facilite l’accès des développeurs au foncier – pv magazine France",
+      "url": "https://www.pv-magazine.fr/2025/08/25/lacteur-de-la-semaine-plume-facilite-lacces-des-developpeurs-au-foncier/",
+      "date": "2025-08-24"
+    },
     "rounds": [
       {
         "date": "2026-04-09",
@@ -833,14 +893,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/westgate-supply",
+      "twitter": "https://x.com/westgatesupply",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 8,
+    "latestNews": {
+      "title": "Supply Chain Operating System Startup for Manufacturers Joins CMTA | California Manufacturers & Technology Association",
+      "url": "https://cmta.net/news/soff-joins-cmta/",
+      "date": "2024-09-24"
+    }
   },
   {
     "id": "yc-oway",
@@ -886,14 +954,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/oway",
+      "twitter": "https://x.com/owayinc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/oway-a533",
+      "github": "https://github.com/Oway-Inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "openRoles": 7,
+    "latestNews": {
+      "title": "5 Founders Building the Future of Logistics, AI, and Industrial Technology - The San Francisco Tribune",
+      "url": "https://thesanfranciscotribune.com/5-founders-building-the-future-of-logistics-ai-and-industrial-technology/",
+      "date": "2026-10-15"
+    }
   },
   {
     "id": "yc-outerport",
@@ -942,14 +1019,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/outerport",
+      "twitter": "https://x.com/outerport",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Brad Flora",
+    "openRoles": 5
   },
   {
     "id": "yc-dartboard",
@@ -998,14 +1078,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dartboard-ai",
+      "twitter": "https://x.com/dartboard_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-salespatriot",
@@ -1063,7 +1145,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/salespatriot",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1071,6 +1153,14 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman",
+    "openRoles": 8,
+    "latestNews": {
+      "title": "Defense procurement startup SalesPatriot reports $20 million raise in SEC filing",
+      "url": "https://runtimewire.com/article/defense-procurement-startup-salespatriot-reports-20-million-raise-in-sec-filing",
+      "date": "2026-11-18"
+    },
     "rounds": [
       {
         "date": "2025-10-28",
@@ -1145,14 +1235,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/forge-automation",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Aaron Epstein",
+    "openRoles": 1
   },
   {
     "id": "yc-kanava-ai",
@@ -1212,7 +1305,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025
   },
   {
     "id": "yc-chrt",
@@ -1268,14 +1362,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/chrt-inc",
+      "twitter": "https://x.com/chrt_inc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/chrt-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-cascade-space",
@@ -1331,14 +1428,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cascade-space",
+      "twitter": "https://x.com/cascade_space",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tom Blomfield",
+    "openRoles": 1
   },
   {
     "id": "yc-foundation-industries",
@@ -1385,14 +1485,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/foundationindustries",
+      "twitter": "https://x.com/FoundationManf",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Aaron Epstein",
+    "openRoles": 4
   },
   {
     "id": "yc-normal",
@@ -1444,14 +1547,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/normal-factory",
+      "twitter": "https://x.com/normalfactoryco",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-f4-industries",
@@ -1505,14 +1610,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/f4-industries",
+      "twitter": "https://x.com/F4_Industries",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-rebulk",
@@ -1566,14 +1673,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rebulk",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jared Friedman",
+    "openRoles": 1
   },
   {
     "id": "yc-movedot",
@@ -1624,14 +1734,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/move-dot-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-tensr",
@@ -1695,14 +1807,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tensrinc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-forge-robotics",
@@ -1745,14 +1859,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/forge-robotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-axial",
@@ -1807,13 +1923,15 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-control-seat",
     "source": "yc",
     "name": "Control Seat",
-    "description": "AI that runs factories. ",
+    "description": "AI that runs factories.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9fbf6b23216653c383d7f0caea2def1b673a3a5.png",
     "website": "https://www.controlseat.com",
     "sourceUrl": "https://www.ycombinator.com/companies/control-seat",
@@ -1860,14 +1978,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/control-seat",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-openvector",
@@ -1923,13 +2043,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "twitter": "https://x.com/openvectorlabs",
+      "facebook": "https://www.facebook.com/profile.php",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-twolabs",
@@ -1979,14 +2101,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/twolabsai",
+      "twitter": "https://x.com/twolabsai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-tenet-industries",
@@ -2048,14 +2172,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tenet-industries-ab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Pete Koomen",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Munich EMS newcomer targets the start-ups others overlook",
+      "url": "https://evertiq.com/news/2026-12-02-munich-ems-newcomer-targets-the-start-ups-europes-big-players-turn-away",
+      "date": "2026-12-01"
+    }
   },
   {
     "id": "yc-hub-labs",
@@ -2113,14 +2245,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hub-xyz",
+      "twitter": "https://x.com/hublabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Harj Taggar",
+    "openRoles": 3
   },
   {
     "id": "yc-sidekick",
@@ -2164,14 +2299,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/textsidekick",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-torus",
@@ -2223,14 +2360,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/torus-intelligence",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 2
   },
   {
     "id": "yc-hera-manufacturingintelligence-org",
@@ -2282,14 +2422,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/heraengineer",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Diana Hu",
+    "openRoles": 1
   },
   {
     "id": "yc-neuron-industries",
@@ -2341,14 +2484,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/neuron-industries-1",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Diana Hu"
   },
   {
     "id": "yc-ethos-space-resources",
@@ -2402,14 +2547,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ethos-space",
+      "twitter": "https://x.com/ethosspace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-salem-robotics-inc",
@@ -2461,14 +2608,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/salem-robotics",
+      "twitter": "https://x.com/salemroboticshq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-faraday",
@@ -2530,7 +2679,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "David Lieb"
   },
   {
     "id": "yc-applied-kinetics",
@@ -2583,14 +2734,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/applied-kinetics-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Harj Taggar"
   },
   {
     "id": "yc-horizontal",
@@ -2641,14 +2794,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/horizontal-tech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Grey Baker",
+    "openRoles": 2
   },
   {
     "id": "yc-deploy-robotics",
@@ -2704,14 +2860,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/deployrobotics",
+      "twitter": "https://x.com/deployrobo",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Christopher Golda"
   },
   {
     "id": "yc-twentyfour26",
@@ -2772,7 +2930,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Charlie Warren"
   },
   {
     "id": "yc-verno",
@@ -2822,14 +2982,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/verno-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Christopher Golda"
   },
   {
     "id": "yc-odin-robotics",
@@ -2881,14 +3043,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/odin-robotics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Andrew Miklas"
   },
   {
     "id": "yc-kanopy",
@@ -2924,14 +3088,16 @@
     ],
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/143631157",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Christopher Golda"
   },
   {
     "id": "yc-foreshadow-industries",
@@ -2974,15 +3140,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/foreshadow-industries",
+      "twitter": "https://x.com/Foreshadow_Ind",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "firstSeen": "2026-11-20",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-11-20",
+    "founded": 2026,
+    "partner": "Christopher Golda"
   },
   {
     "id": "yc-hundred",
@@ -3041,14 +3210,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hundredsystems",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Grey Baker"
   },
   {
     "id": "yc-mantle-machines",
@@ -3111,7 +3282,11 @@
     "extra": {},
     "firstSeen": "2026-11-20",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-11-20",
+    "founded": 2026,
+    "partner": "Pete Koomen",
+    "openRoles": 1
   },
   {
     "id": "yc-mantle",

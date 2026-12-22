@@ -69,7 +69,7 @@ window.Profile = (() => {
   // onPass(c), onPipe(c), now.
   function render(c, { heading = "h2", fit = null, onOpen, onPass, onPipe } = {}) {
     const signals = N.signals(c);
-    const former = (c.formerNames || []).filter((n) => n.length > 1 && !n.toLowerCase().startsWith(c.name.toLowerCase()) && !c.name.toLowerCase().includes(n.toLowerCase()));
+    const former = N.formerNames(c);
     const found = { similar: [], investors: [] };
 
     // ── The strip: what's new, and what to do with it ──

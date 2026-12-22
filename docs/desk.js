@@ -24,7 +24,11 @@
     }
     return el;
   }
+  // Like the calendar on a Mac: today's date on the icon.
+  const date = new Date();
+  const calendar = h("span", { class: "cal", "aria-hidden": "true" }, h("i", {}, date.toLocaleDateString("en-GB", { weekday: "short" })), h("b", {}, String(date.getDate())));
   const APPS = {
+    "today.html": ["Today", "today", calendar],
     "./": ["Startups", "startups", icon("M3.5 13.5 6.6 5h10.8l3.1 8.5V19h-17z", "M3.5 13.5h5l1.4 2.4h4.2l1.4-2.4h5")],
     "thesis.html": ["Thesis", "thesis", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z", "M12 12h.01")],
     "investors.html": ["Investors", "investors", icon("M3.5 9.5 12 4l8.5 5.5z", "M6 10v7M10 10v7M14 10v7M18 10v7", "M3.5 20h17")],
@@ -44,6 +48,24 @@
   dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", href: "https://paperfinch.io/demo/?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", title: "Paperfinch, the makers of this site: AI analysts for investment teams" },
     h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Paperfinch")));
   document.body.append(dock);
+
+  // How much is new about what somebody follows; nothing is loaded for others.
+  const todayApp = dock.querySelector('a[href="today.html"]');
+  let badge = null;
+  function count() {
+    const Fo = window.Follow;
+    if (!todayApp || !Fo) return;
+    const show = (n) => {
+      if (badge) badge.remove();
+      badge = n ? h("span", { class: "app-badge" }, n > 99 ? "99+" : String(n), h("span", { class: "sr-only" }, " new")) : null;
+      if (badge) todayApp.append(badge);
+    };
+    if (!Fo.following()) { show(0); return; }
+    load("feed.json").then((feed) => show(Fo.current(feed).you.unread)).catch(() => {});
+  }
+  addEventListener("follow", count);
+  addEventListener("marks", (e) => { if (e.detail !== "opened") count(); });
+  count();
   document.documentElement.classList.add("has-dock");
   const here = links.find((a) => a.hasAttribute("aria-current"));
   if (here) bar.querySelector(".mb-brand").append(h("span", { class: "mb-here", "aria-hidden": "true" }, here.textContent));
@@ -65,6 +87,7 @@
   // ── Command box ─────────────────────────────────────────────────────────────
   const GITHUB = "https://github.com/yigitmeteozcan/startups";
   const PLACES = [
+    ["Today: what is new for you", "today.html", "today new feed following follow news unread inbox alerts"],
     ["Your saved startups", "./?list=saved", "saved shortlist list starred favourites mine"],
     ["New startups this month", "./?isNew=1", "new latest recent added month"],
     ["Startups that are hiring", "./?isHiring=1", "hiring jobs roles work careers"],

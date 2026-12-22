@@ -41,20 +41,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/voiceops",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "openRoles": 3
   },
   {
     "id": "yc-trade",
     "source": "yc",
     "name": "Trade",
-    "description": "We're building Africa's Commodity Exchange. ",
+    "description": "We're building Africa's Commodity Exchange.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.tradeghana.co",
     "sourceUrl": "https://www.ycombinator.com/companies/trade",
@@ -92,7 +93,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/trade"
     },
     "extra": {},
     "country": "United States",
@@ -140,7 +141,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/boxouse"
     },
     "extra": {},
     "country": "United States",
@@ -200,13 +201,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/cleargenetics",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/clear-genetics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-tizeti",
@@ -251,14 +253,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tizeti",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tizeti"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Nigerian Solar-Based Internet Provider Tizeti Seeks IPO, $50 Million - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2022-09-01/nigerian-solar-based-internet-provider-seeks-ipo-50-million",
+      "date": "2022-09-01"
+    }
   },
   {
     "id": "yc-speak",
@@ -313,14 +320,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/usespeak",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/speak-3"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "openRoles": 10,
+    "latestNews": {
+      "title": "How AI Language Learning App Speak Is Taking On Duolingo",
+      "url": "https://www.forbes.com/sites/rashishrivastava/2025/11/12/this-startup-is-racing-duolingo-to-replace-human-language-tutors-with-ai/",
+      "date": "2025-11-12"
+    }
   },
   {
     "id": "yc-bountiful",
@@ -366,14 +379,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/bountifulag",
+      "twitter": "https://x.com/BountifulAg",
+      "facebook": "https://www.facebook.com/BountifulAg",
+      "crunchbase": "https://www.crunchbase.com/organization/vinsight",
+      "github": "https://github.com/VinsightCo"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "openRoles": 1
   },
   {
     "id": "yc-cowlar",
@@ -424,7 +440,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cowlar"
     },
     "extra": {},
     "country": "United States",
@@ -480,17 +496,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/scribe-2"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-pearl",
     "source": "yc",
     "name": "Pearl",
-    "description": "The future of office coffee.  Keurig convenience meets cafe quality. ",
+    "description": "The future of office coffee. Keurig convenience meets cafe quality.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ae3cab6a6aaa25d210b6ca44071f83d61c29369e.png",
     "website": "https://getpearlcoffee.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/pearl",
@@ -536,14 +553,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mere-coffee-inc.",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pearl-coffee"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-sinovia-technologies",
@@ -588,19 +606,20 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sinovia"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2010
   },
   {
     "id": "yc-riley",
     "source": "yc",
     "name": "Riley",
-    "description": "MailChimp for SMS ",
+    "description": "MailChimp for SMS",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/riley",
@@ -637,7 +656,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/riley-2"
     },
     "extra": {},
     "country": "United States",
@@ -696,11 +715,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/loop-support"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-rippling",
@@ -749,14 +769,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rippling",
+      "twitter": "https://x.com/rippling",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rippling",
+      "github": "https://github.com/Rippling"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Garry Tan",
+    "openRoles": 15,
+    "latestNews": {
+      "title": "Rippling raises $450M at a $16.8B valuation, reveals YC is a customer | TechCrunch",
+      "url": "https://techcrunch.com/2025/05/09/rippling-raises-450m-at-a-16-8b-valuation-reveals-yc-is-a-customer/",
+      "date": "2025-05-09"
+    }
   },
   {
     "id": "yc-lvl5",
@@ -798,9 +827,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/lvl5inc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lvl5"
     },
     "extra": {},
     "country": "United States",
@@ -849,7 +878,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pit-ai-technologies"
     },
     "extra": {},
     "country": "United States",
@@ -859,7 +888,7 @@
     "id": "yc-arthena",
     "source": "yc",
     "name": "Arthena",
-    "description": "Quantitative Investment in Art Assets ",
+    "description": "Quantitative Investment in Art Assets",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9d4656eb8a75c7b4647f36ee77604160755543cd.png",
     "website": "https://www.arthena.com",
     "sourceUrl": "https://www.ycombinator.com/companies/arthena",
@@ -901,13 +930,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/arthenaart",
+      "facebook": "https://www.facebook.com/arthenaart",
+      "crunchbase": "https://www.crunchbase.com/organization/arthena",
+      "github": "https://github.com/arthena"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "id": "yc-sleep-reset",
@@ -955,14 +986,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/sleep-reset",
+      "twitter": "https://x.com/SleepReset",
+      "facebook": "https://www.facebook.com/sleepreset",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "latestNews": {
+      "title": "Meet The Tech CEO Going Deep On Sleep",
+      "url": "https://www.forbes.com/sites/geekgirlrising/2023/03/29/the-power-of-the-pivot-why-this-successful-tech-ceo-is-shifting-focus/?sh=4c0da46e19b2",
+      "date": "2023-03-29"
+    }
   },
   {
     "id": "yc-shipamax",
@@ -1003,14 +1040,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/shipamax",
+      "twitter": "https://x.com/shipamax",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/shipamax",
+      "github": "https://github.com/shipamax"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "WiseTech Global buys data entry automation business Shipamax",
+      "url": "https://www.stattimes.com/logistics/wisetech-global-buys-data-entry-automation-business-shipamax-1346913",
+      "date": "2022-11-02"
+    }
   },
   {
     "id": "yc-volansi",
@@ -1055,14 +1099,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/volansi",
+      "twitter": "https://x.com/volans_i",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/volans-i",
+      "github": "https://github.com/volansi"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Volansi makes autonomous drone delivery between two ships - DroneDJ",
+      "url": "https://dronedj.com/2021/08/02/volansi-ship-to-ship-autonomous-drone-delivery/",
+      "date": "2021-08-02"
+    }
   },
   {
     "id": "yc-bloomapi",
@@ -1112,14 +1162,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bloomapi",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/bloomapi",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-soomgo",
@@ -1180,7 +1231,8 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/brave-mobile",
+      "github": "https://github.com/Soomgo-public"
     },
     "extra": {},
     "country": "South Korea",
@@ -1235,7 +1287,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lithit"
     },
     "extra": {},
     "country": "",
@@ -1245,7 +1297,7 @@
     "id": "yc-mdalgorithms-inc",
     "source": "yc",
     "name": "MDalgorithms Inc.",
-    "description": "Democratizing Dermatology with AI ",
+    "description": "Democratizing Dermatology with AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c28738affa1266432b0e2667e15541c1ddb131b4.png",
     "website": "https://www.mdalgorithms.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mdalgorithms-inc",
@@ -1296,14 +1348,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mdalgorithms",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mdalgorithms"
     },
     "extra": {},
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "openRoles": 3,
+    "latestNews": {
+      "title": "AI-Powered Insights From 1 Million Users Reveal New Trends in Hair Loss | Dermatology Times - Dermatology News and Clinical Insights",
+      "url": "https://www.dermatologytimes.com/view/ai-powered-insights-from-1-million-users-reveal-new-trends-in-hair-loss",
+      "date": "2025-10-02"
+    }
   },
   {
     "id": "yc-extern",
@@ -1351,14 +1410,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/paragon-one",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "The Benefits of Externship Programs for the Student and for Corporations",
+      "url": "https://www.innovativehumancapital.com/podcast/episode/2c57482f/s38e23-the-benefits-of-externship-programs-for-the-student-and-for-organizations-with-matt-wilkerson",
+      "date": "2022-10-04"
+    }
   },
   {
     "id": "yc-rezi",
@@ -1417,14 +1482,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/rentrezi",
+      "twitter": "https://x.com/rentrezi",
+      "facebook": "https://www.facebook.com/RENTREZI",
+      "crunchbase": "https://www.crunchbase.com/organization/rezi-2"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Three Months After Raising $100M In Funding, REZI Lands Another $100M Deal",
+      "url": "https://www.forbes.com/sites/amydobson/2023/02/22/three-months-after-raising-100m-in-funding-rezi-lands-another-100m-deal/?sh=6d06d88e7a04",
+      "date": "2023-02-22"
+    }
   },
   {
     "id": "yc-ledger-investing",
@@ -1464,14 +1534,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ledger-investing",
+      "twitter": "https://x.com/LedgerInvesting",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ledger-investing",
+      "github": "https://github.com/LedgerInvesting"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Ledger Investing raises $75 million in Series B led by WestCap | by Julien Brissonneau | Ledger Investing | Medium",
+      "url": "https://medium.com/ledger-investing/ledger-investing-raises-75-million-in-series-b-led-by-westcap-168443c659e3",
+      "date": "2022-06-22"
+    }
   },
   {
     "id": "yc-pulse",
@@ -1525,7 +1602,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pulse-9b06"
     },
     "extra": {},
     "country": "India",
@@ -1578,7 +1655,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/scaphold-inc"
     },
     "extra": {},
     "country": "United States",
@@ -1588,7 +1665,7 @@
     "id": "yc-cartcam",
     "source": "yc",
     "name": "Cartcam",
-    "description": "Cartcam is an app for opinionated, deal-seeking shoppers.  It gives…",
+    "description": "Cartcam is an app for opinionated, deal-seeking shoppers. It gives…",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.cartcam.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cartcam",
@@ -1630,7 +1707,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cartcam"
     },
     "extra": {},
     "country": "",
@@ -1686,14 +1763,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nuvola-technology",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/millibatt"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-zinc-platform",
@@ -1737,7 +1815,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zinc-platform"
     },
     "extra": {},
     "country": "United States",
@@ -1793,20 +1871,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/beek-io",
+      "twitter": "https://x.com/beek_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/beek-2",
+      "github": "https://github.com/beek"
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Meet Beek, a startup bringing audiobooks to LatAm with big-name backing • TechCrunch",
+      "url": "https://techcrunch.com/2023/02/02/meet-beek-a-startup-bringing-audiobooks-to-latam-with-big-name-backing/",
+      "date": "2023-02-02"
+    }
   },
   {
     "id": "yc-upcall",
     "source": "yc",
     "name": "Upcall",
-    "description": "Upcall provides outbound call professionals as a service. ",
+    "description": "Upcall provides outbound call professionals as a service.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/87cc57bf14e2a6d36c8cfbc9da3acde6ae661c22.png",
     "website": "https://www.upcall.com",
     "sourceUrl": "https://www.ycombinator.com/companies/upcall",
@@ -1839,13 +1924,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/upcall_com",
+      "facebook": "https://www.facebook.com/upcall.world",
+      "crunchbase": "https://www.crunchbase.com/organization/upcall"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-tress",
@@ -1903,7 +1989,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tress"
     },
     "extra": {},
     "country": "Ghana",
@@ -1960,7 +2046,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-sudden-coffee",
@@ -2003,8 +2090,8 @@
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/suddencoffee",
+      "crunchbase": "https://www.crunchbase.com/organization/sudden-coffee"
     },
     "extra": {},
     "country": "United States",
@@ -2064,8 +2151,8 @@
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/ridevango",
+      "crunchbase": "https://www.crunchbase.com/organization/claire"
     },
     "extra": {},
     "country": "United States",
@@ -2125,7 +2212,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fiix-3"
     },
     "extra": {},
     "country": "Canada",
@@ -2181,7 +2268,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pantheon-3"
     },
     "extra": {},
     "country": "United States",
@@ -2211,7 +2298,7 @@
       "yc-winter-2017"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -2233,14 +2320,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/clipboard",
+      "twitter": "https://x.com/clipboardhealth",
+      "facebook": "https://www.facebook.com/ClipboardHealth",
+      "crunchbase": "https://www.crunchbase.com/organization/clipboard-health",
+      "github": "https://github.com/ClipboardHealth"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Garry Tan",
+    "openRoles": 32,
+    "latestNews": {
+      "title": "Clipboard Health, which matches health workers with facilities, raises $80M – TechCrunch",
+      "url": "https://techcrunch.com/2022/04/18/clipboard-health-which-matches-health-workers-with-facilities-raises-80m/",
+      "date": "2022-04-18"
+    }
   },
   {
     "id": "yc-origin-eatorigin-com",
@@ -2287,7 +2383,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/origin-8"
     },
     "extra": {},
     "country": "United States",
@@ -2342,10 +2438,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sandboxbanking",
+      "twitter": "https://x.com/sandboxbanking",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sandbox-banking",
+      "github": "https://github.com/alphapack"
     },
     "extra": {},
     "country": "United States",
@@ -2395,14 +2492,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/entry1",
+      "twitter": "https://x.com/getentry_com",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-rankscience",
@@ -2446,15 +2544,22 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/rankscience",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rank-science-2",
+      "github": "https://github.com/rankscience"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2017,
+    "latestNews": {
+      "title": "The 5 Best Ways To Outrank Your Competitors In 2023 With AI",
+      "url": "https://www.searchenginejournal.com/outrank-competitors-ai-content-contentedge-spcs/475894/",
+      "date": "2023-01-11"
+    }
   },
   {
     "id": "yc-volt-health",
@@ -2497,7 +2602,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/volt-health"
     },
     "extra": {},
     "country": "United States",
@@ -2549,14 +2654,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/armory.io",
+      "twitter": "https://x.com/cloudarmory",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/armory",
+      "github": "https://github.com/armory"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Harness acquires Armory | TechCrunch",
+      "url": "https://techcrunch.com/2024/01/11/harness-acquires-the-assets-of-continuous-deployment-service-armory/",
+      "date": "2024-01-11"
+    }
   },
   {
     "id": "yc-ambient-ai",
@@ -2607,14 +2719,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ambient-ai",
+      "twitter": "https://x.com/ambientai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ambient-ai",
+      "github": "https://github.com/AmbientAI"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Jared Friedman",
+    "openRoles": 5,
+    "latestNews": {
+      "title": "This Startup Is Using AI to Turn Video Security On Its Head | Inc.com",
+      "url": "https://www.inc.com/christine-lagorio-chafkin/security-artificial-intelligence-ambient.html",
+      "date": "2022-09-19"
+    }
   },
   {
     "id": "yc-token-transit",
@@ -2672,14 +2793,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/tokentransit",
+      "twitter": "https://x.com/tokentransit",
+      "facebook": "https://www.facebook.com/tokentransit",
+      "crunchbase": "https://www.crunchbase.com/organization/token-transit"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-penny",
@@ -2733,7 +2855,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/penny-2"
     },
     "extra": {},
     "country": "United States",
@@ -2777,14 +2899,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/snappr.co",
+      "twitter": "https://x.com/snappr_co",
+      "facebook": "https://www.facebook.com/snappr.co",
+      "crunchbase": "https://www.crunchbase.com/organization/snappr-2",
+      "github": "https://github.com/snappr"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-innamed",
@@ -2826,14 +2951,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/innamed",
+      "twitter": "https://x.com/InnaMed_Inc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/innamed"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-fibo",
@@ -2880,7 +3006,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/fibo"
     },
     "extra": {},
     "country": "United States",
@@ -2941,7 +3067,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mysycamore"
     },
     "extra": {},
     "country": "",
@@ -2988,13 +3114,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/playrallytennis",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zestful"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-mednet",
@@ -3048,14 +3175,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/themednet",
+      "twitter": "https://x.com/themednet",
+      "facebook": "https://www.facebook.com/themednet",
+      "crunchbase": "https://www.crunchbase.com/organization/the-mednet"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "partner": "Jared Friedman",
+    "openRoles": 3
   },
   {
     "id": "yc-firsthand",
@@ -3101,7 +3231,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/firsthand"
     },
     "extra": {},
     "country": "",
@@ -3161,14 +3291,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/veryfi-inc",
+      "twitter": "https://x.com/veryfi",
+      "facebook": "https://www.facebook.com/getveryfi",
+      "crunchbase": "https://www.crunchbase.com/organization/veryfi",
+      "github": "https://github.com/veryfi"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Aaron Epstein",
+    "openRoles": 14
   },
   {
     "id": "yc-wright-electric",
@@ -3215,14 +3349,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/wrightelectric",
+      "twitter": "https://x.com/weflywright",
+      "facebook": "https://www.facebook.com/weflywright",
+      "crunchbase": "https://www.crunchbase.com/organization/wright-electric"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Wright Electric Targets 1000 Wh/kg Batteries For Electric Aircraft - CleanTechnica",
+      "url": "https://cleantechnica.com/2023/10/05/wright-electric-targets-1000-wh-kg-batteries-for-electric-aircraft/",
+      "date": "2023-10-05"
+    }
   },
   {
     "id": "yc-tolemi",
@@ -3274,14 +3415,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tolemi",
+      "twitter": "https://x.com/tolemihq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "id": "yc-aella",
@@ -3326,10 +3468,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/aella-app",
+      "twitter": "https://x.com/Aella",
+      "facebook": "https://www.facebook.com/aellaapp",
+      "crunchbase": "",
+      "github": "https://github.com/aellacredit"
     },
     "extra": {},
     "country": "Nigeria",
@@ -3392,13 +3535,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/Arylla_Inc",
+      "facebook": "https://www.facebook.com/aryllainc",
+      "crunchbase": "https://www.crunchbase.com/organization/arylla"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-hivy",
@@ -3447,11 +3591,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hivy"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-collectly",
@@ -3498,14 +3643,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/collectly",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/collectly-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "openRoles": 9,
+    "latestNews": {
+      "title": "Collectly wants to make paying healthcare bills easier so medical providers don’t lose $200B | TechCrunch",
+      "url": "https://techcrunch.com/2023/07/20/collectly-healthcare-bills-fintech/",
+      "date": "2023-07-20"
+    }
   },
   {
     "id": "yc-request-network",
@@ -3554,14 +3706,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/11247783",
+      "twitter": "https://x.com/RequestNetwork",
+      "facebook": "https://www.facebook.com/TheRequestNetwork",
+      "crunchbase": "",
+      "github": "https://github.com/RequestNetwork"
     },
     "extra": {},
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-neema",
@@ -3605,7 +3759,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/neema"
     },
     "extra": {},
     "country": "Israel",
@@ -3659,14 +3813,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/alemhealthltd",
+      "twitter": "https://x.com/alemhealth",
+      "facebook": "https://www.facebook.com/alemhealth",
+      "crunchbase": "https://www.crunchbase.com/organization/alemhealth"
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "openRoles": 1
   },
   {
     "id": "yc-fastjvm",
@@ -3721,11 +3876,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/fastjvm"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "How Inboxbooster Plans To Keep Your Emails Out Of The Spam Folder",
+      "url": "https://www.forbes.com/sites/davidprosser/2023/04/18/how-inboxbooster-plans-to-keep-your-emails-out-of-the-spam-folder/",
+      "date": "2023-04-18"
+    }
   },
   {
     "id": "yc-supr-daily",
@@ -3771,11 +3933,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/supr-daily"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-bulk-mro-industrial-supply",
@@ -3820,14 +3983,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bulkmro",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bulk-mro"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-solugen",
@@ -3855,7 +4019,7 @@
       "yc-winter-2017"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -3882,14 +4046,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/solugen",
+      "twitter": "https://x.com/solugen",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/solugen"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "LPO Announces Conditional Commitment to Solugen’s Bioforge Marshall for Sustainable Biomanufacturing | Department of Energy",
+      "url": "https://www.energy.gov/lpo/articles/lpo-announces-conditional-commitment-solugens-bioforge-marshall-sustainable",
+      "date": "2024-06-13"
+    }
   },
   {
     "id": "yc-waystocap",
@@ -3943,16 +4114,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/waystocap",
+      "twitter": "https://x.com/WaystoCap",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/waystocap"
     },
     "extra": {},
     "country": "Morocco",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2016,
+    "latestNews": {
+      "title": "MaxAB gets an extra $15M, acquires YC-backed Moroccan startup WaystoCap – TechCrunch",
+      "url": "https://techcrunch.com/2021/08/25/maxab-gets-an-extra-15m-acquires-yc-backed-moroccan-startup-waystocap/",
+      "date": "2021-08-25"
+    }
   },
   {
     "id": "yc-bitrise",
@@ -4008,13 +4185,21 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/bitrise",
+      "facebook": "https://www.facebook.com/bitrise.io",
+      "crunchbase": "https://www.crunchbase.com/organization/bitrise",
+      "github": "https://github.com/bitrise-io"
     },
     "extra": {},
     "country": "Hungary",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Bitrise grabs $60M to keep companies updated with constantly changing mobile requirements – TechCrunch",
+      "url": "https://techcrunch.com/2021/11/23/bitrise-mobile-requirements/",
+      "date": "2021-11-23"
+    }
   },
   {
     "id": "yc-tetra",
@@ -4065,7 +4250,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tetra"
     },
     "extra": {},
     "country": "United States",
@@ -4116,14 +4301,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/planehr",
+      "twitter": "https://x.com/useplane",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pilot-5"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-floydhub",
@@ -4176,19 +4362,20 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/floydhub_",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/floydhub"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-hogaru",
     "source": "yc",
     "name": "Hogaru",
-    "description": "Hogaru is a tech-enabled home services platform in Latin America. ",
+    "description": "Hogaru is a tech-enabled home services platform in Latin America.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dd64a925b09acb3e819011006a99d3dd12086554.png",
     "website": "https://www.hogaru.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/hogaru",
@@ -4223,14 +4410,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/hogarucol",
+      "twitter": "https://x.com/hogarucol",
+      "facebook": "https://www.facebook.com/hogarucol",
+      "crunchbase": "https://www.crunchbase.com/organization/hogaru"
     },
     "extra": {},
     "country": "Colombia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-reliance-health",
@@ -4283,14 +4471,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reliance-health-global",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/reliancehealth",
+      "github": "https://github.com/reliancehealthinc"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Nigerian healthtech startup Reliance Health raises $40M led by General Atlantic – TechCrunch",
+      "url": "https://techcrunch.com/2022/02/07/nigerian-healthtech-startup-reliance-health-raises-40m-led-by-general-atlantic/",
+      "date": "2022-02-07"
+    }
   },
   {
     "id": "yc-apozy",
@@ -4335,7 +4530,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-buypower",
@@ -4371,7 +4567,7 @@
     ],
     "founders": [
       {
-        "name": "OJIMA BENJAMIN UFARUNA",
+        "name": "Ojima Benjamin Ufaruna",
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/ojima-benjamin-ufaruna-16a47714",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a45ca7e1b5ca8c56f772a10ebf51d1d2c3fa586a.jpg"
@@ -4384,20 +4580,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/buypower-inc",
+      "twitter": "https://x.com/buypowerng",
+      "facebook": "https://www.facebook.com/buyelectricity",
+      "crunchbase": "https://www.crunchbase.com/organization/buypower"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-smart-alto",
     "source": "yc",
     "name": "Smart Alto",
-    "description": "Easiest way to set appointments with real estate leads  ",
+    "description": "Easiest way to set appointments with real estate leads",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.smartalto.com",
     "sourceUrl": "https://www.ycombinator.com/companies/smart-alto",
@@ -4449,7 +4646,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/smart-alto"
     },
     "extra": {},
     "country": "United States",
@@ -4507,14 +4704,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/aon3d",
+      "twitter": "https://x.com/aon3d",
+      "facebook": "https://www.facebook.com/aon3dinc",
+      "crunchbase": "https://www.crunchbase.com/organization/aon3d",
+      "github": "https://github.com/aon3d"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "AON3D closes $11.5M Series A, partners with Astrobotic to send 3D-printed parts to the moon – TechCrunch",
+      "url": "https://techcrunch.com/2021/09/02/3d-printing-startup-aon3d-closes-11-5m-series-a/",
+      "date": "2021-09-02"
+    }
   },
   {
     "id": "yc-breaker",
@@ -4558,14 +4762,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/breaker-inc.",
+      "twitter": "https://x.com/Breaker",
+      "facebook": "https://www.facebook.com/breakeraudio",
+      "crunchbase": "https://www.crunchbase.com/organization/breaker-3"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-bulletin",
@@ -4611,14 +4816,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/10448984",
+      "twitter": "https://x.com/bulletin_co",
+      "facebook": "https://www.facebook.com/bulletin.co",
+      "crunchbase": "https://www.crunchbase.com/organization/bulletin"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Emerald Acquires Wholesale Marketplace Bulletin",
+      "url": "https://www.retailtouchpoints.com/topics/digital-commerce/wholesale-marketplace-bulletin-acquired-by-ny-now-parent-company-emerald-holding",
+      "date": "2022-07-13"
+    }
   },
   {
     "id": "yc-nomba",
@@ -4666,14 +4877,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nombahq",
+      "twitter": "https://x.com/nombahq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/kudi"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "How Nomba grew from an AI chatbot to a company | TechCabal",
+      "url": "https://techcabal.com/2023/05/04/nomba-from-an-ai-chatbot-to-a-150-million-valued-company/",
+      "date": "2023-05-04"
+    }
   },
   {
     "id": "yc-bios-health",
@@ -4730,7 +4948,12 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "UK’s BIOS Health raises funds to develop AI-driven precision medicine for the nervous system | Silicon Canals",
+      "url": "https://siliconcanals.com/crowdfunding/bios-health-raises-finding/",
+      "date": "2023-06-23"
+    }
   },
   {
     "id": "yc-zipx",
@@ -4786,8 +5009,8 @@
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/trusuHK",
+      "crunchbase": "https://www.crunchbase.com/organization/trusu"
     },
     "extra": {},
     "country": "United States",
@@ -4844,14 +5067,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/nanonets",
+      "twitter": "https://x.com/nanonets_",
+      "facebook": "https://www.facebook.com/nanonets",
+      "crunchbase": "https://www.crunchbase.com/organization/nanonets",
+      "github": "https://github.com/NanoNets"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 7,
+    "latestNews": {
+      "title": "Nanonets gets Accel’s backing to improve AI-based workflow automation | TechCrunch",
+      "url": "https://techcrunch.com/2024/03/12/nanonets-funding-accel-india/",
+      "date": "2024-03-12"
+    }
   },
   {
     "id": "yc-delee",
@@ -4908,20 +5140,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/35691474",
+      "twitter": "https://x.com/deleecorp",
+      "facebook": "https://www.facebook.com/DeleeCorp",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "52 Women-Led Startups Driving The Future Of HealthTech And FemTech",
+      "url": "https://www.forbes.com/sites/allysonkapin/2021/06/24/52-women-led-startups-driving-the-future-of-healthtech-and-femtech/?sh=53aee317107c",
+      "date": "2021-10-06"
+    }
   },
   {
     "id": "yc-marketfox",
     "source": "yc",
     "name": "Marketfox",
-    "description": "Marketing automation platform optimized for mobile and web. ",
+    "description": "Marketing automation platform optimized for mobile and web.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/15a1a0cebbefed9a91fab2af1e646810de319ece.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/marketfox",
@@ -4957,11 +5195,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/marketfox"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-bicycle-ai",
@@ -5004,7 +5243,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bicycle-ai"
     },
     "extra": {},
     "country": "India",
@@ -5050,7 +5289,8 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/karam-lakshman-bb935817/",
         "bio": "Tech at wifidabba.com",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7171de7d5d08f896e40c703183298c8f368de238.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7171de7d5d08f896e40c703183298c8f368de238.jpg",
+        "twitter": "https://x.com/karamlakshman"
       },
       {
         "name": "Shubhendu Sharma",
@@ -5062,14 +5302,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wifidabba",
+      "twitter": "https://x.com/DabbaNetwork",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/wifi-dabba"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "openRoles": 3
   },
   {
     "id": "yc-terark",
@@ -5118,7 +5360,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/terark"
     },
     "extra": {},
     "country": "China",
@@ -5193,11 +5435,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/voodoo-manufacturing"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-playment",
@@ -5256,9 +5499,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/PlaymentHQ",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/playment"
     },
     "extra": {},
     "country": "India",
@@ -5314,10 +5557,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/onefinin",
+      "twitter": "https://x.com/onefindotin",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/onefin"
     },
     "extra": {},
     "country": "India",
@@ -5366,14 +5609,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/upkeep-maintenance-management",
+      "twitter": "https://x.com/onupkeep",
+      "facebook": "https://www.facebook.com/onupkeep",
+      "crunchbase": "https://www.crunchbase.com/organization/upkeep-maintenance-management",
+      "github": "https://github.com/upkeepapp"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-sourcebeacon",
@@ -5420,7 +5665,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/melotic"
     },
     "extra": {},
     "country": "",
@@ -5479,14 +5724,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/fairewholesale",
+      "twitter": "https://x.com/faire_wholesale",
+      "facebook": "https://www.facebook.com/FaireWholesale",
+      "crunchbase": "https://www.crunchbase.com/organization/indigo-fair",
+      "github": "https://github.com/Faire"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Wholesale marketplace Faire survived the ‘fog of crazy valuations.’ Now, it’s eyeing an IPO",
+      "url": "https://fortune.com/2026/11/02/wholesale-marketplace-faire-survived-fog-of-crazy-valuations-now-eyeing-ipo/",
+      "date": "2026-11-02"
+    }
   },
   {
     "id": "yc-niles",
@@ -5531,7 +5785,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/niles-ai"
     },
     "extra": {},
     "country": "United States",
@@ -5588,13 +5842,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/kidpass",
+      "facebook": "https://www.facebook.com/kidpass",
+      "crunchbase": "https://www.crunchbase.com/organization/kidpass"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-anasen",
@@ -5643,14 +5898,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/anasen",
+      "twitter": "https://x.com/AnasenData",
+      "facebook": "https://www.facebook.com/AnasenData",
+      "crunchbase": "https://www.crunchbase.com/organization/vize-software"
     },
     "extra": {},
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-indee-labs",
@@ -5690,20 +5946,27 @@
         "linkedin": "https://www.linkedin.com/in/rpawell",
         "twitter": "https://twitter.com/rpawell",
         "bio": "My career aim is to use technology to improve health outcomes. See more on my LinkedIn profile.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1ec7eb2c05b850d36f6c41f641ae037e721c12d5.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1ec7eb2c05b850d36f6c41f641ae037e721c12d5.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/indee-/",
+      "twitter": "https://twitter.com/indeelabs",
+      "facebook": "https://facebook.com/indeelabs",
+      "crunchbase": "https://www.crunchbase.com/organization/indee-2"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Indee Labs Announces Strategic Investment from BroadOak BioTools Venture Fund",
+      "url": "https://www.prnewswire.com/news-releases/indee-labs-announces-strategic-investment-from-broadoak-biotools-venture-fund-301794866.html",
+      "date": "2023-04-12"
+    }
   },
   {
     "id": "yc-the-centre-for-effective-altruism",
@@ -5745,7 +6008,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/effective-altruism"
     },
     "extra": {},
     "country": "United Kingdom",
@@ -5802,7 +6065,8 @@
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-lively-inc",
@@ -5854,14 +6118,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/livelyhsa",
+      "twitter": "https://x.com/Livelyhsa",
+      "facebook": "https://www.facebook.com/livelyhsa",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Lively is building the modern health savings account that puts consumers first – TechCrunch",
+      "url": "https://techcrunch.com/2021/10/13/lively-is-building-the-modern-health-savings-account-that-puts-consumers-first/",
+      "date": "2021-10-13"
+    }
   },
   {
     "id": "yc-dost-education",
@@ -5912,14 +6183,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/dost-education",
+      "twitter": "https://x.com/DostEducation",
+      "facebook": "https://www.facebook.com/dosteducation",
+      "crunchbase": "https://www.crunchbase.com/organization/dost-education",
+      "github": "https://github.com/DostEducation"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-brex",
@@ -5970,14 +6243,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/brexhq",
+      "twitter": "https://x.com/brexHQ",
+      "facebook": "https://www.facebook.com/BrexHQ",
+      "crunchbase": "https://www.crunchbase.com/organization/brex",
+      "github": "https://github.com/brexhq"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Capital One Strikes $5.15 Billion Deal for Fintech Brex",
+      "url": "https://www.wsj.com/finance/banking/capital-one-to-buy-fintech-brex-e2dacc67?gaa_at=eafs&gaa_n=AWEtsqfBvjODZhaowoYTNJzxJ5W90mvusvRHo90ICbpmtKpeOQUFffy7ySzAywz8QBA%3D&gaa_ts=69729ee2&gaa_sig=BsWPmpXOUvmTklD0a13cPc6BwkaFbGDgyOtQlVGVzazBlRs0hGTCpqOm2OtlbtIrI96mOnH0qvGO5M3BnKAgmA%3D%3D",
+      "date": "2026-01-22"
+    }
   },
   {
     "id": "yc-mirror-ai",
@@ -6022,11 +6302,13 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mirror-ai",
+      "github": "https://github.com/mirrorai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-peer5",
@@ -6074,14 +6356,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/peer5",
+      "twitter": "https://x.com/peer5",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/peer5"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012,
+    "latestNews": {
+      "title": "Microsoft Acquires Peer5 to Enhance Live Video Streaming in Microsoft Teams",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/microsoft-acquires-peer5-to-enhance-live-video-streaming-in/ba-p/2628950",
+      "date": "2021-08-10"
+    }
   },
   {
     "id": "yc-helix-nanotechnologies",
@@ -6125,9 +6413,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/helixnano",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/helixnano"
     },
     "extra": {},
     "country": "United States",
@@ -6182,10 +6470,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/scopeai",
+      "twitter": "https://x.com/scopeai",
+      "facebook": "https://www.facebook.com/scopeai",
+      "crunchbase": "https://www.crunchbase.com/organization/quiki"
     },
     "extra": {},
     "country": "United States",
@@ -6231,14 +6519,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tryretool",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/tryretool"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Brad Flora",
+    "openRoles": 9,
+    "latestNews": {
+      "title": "Retool expands its low-code platform for creating internal apps to support external apps, too | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/26/retool-expands-its-low-code-platform-for-creating-internal-apps-to-support-external-apps-too/",
+      "date": "2024-06-26"
+    }
   },
   {
     "id": "yc-humi",
@@ -6284,14 +6580,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/humi-hr",
+      "twitter": "https://x.com/gethumi",
+      "facebook": "https://www.facebook.com/gethumi",
+      "crunchbase": "https://www.crunchbase.com/organization/humi-hr"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-aclu",
@@ -6335,7 +6632,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/american-civil-liberties-union"
     },
     "extra": {},
     "country": "United States",
@@ -6401,7 +6698,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sigma-genetics-inc"
     },
     "extra": {},
     "country": "United States",

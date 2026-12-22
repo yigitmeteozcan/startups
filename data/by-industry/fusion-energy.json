@@ -23,7 +23,7 @@
       "yc-summer-2014"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -49,14 +49,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/helion-energy",
+      "twitter": "https://x.com/helion_energy",
+      "facebook": "https://www.facebook.com/helionenergy",
+      "crunchbase": "https://www.crunchbase.com/organization/helion-energy"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013,
+    "partner": "Garry Tan",
+    "latestNews": {
+      "title": "Fusion startup Helion is developing new semiconductors that could double output of its power plants",
+      "url": "https://techcrunch.com/2026/10/22/fusion-startup-helion-is-developing-new-semiconductors-that-could-double-output-of-its-power-plants/",
+      "date": "2026-10-22"
+    }
   },
   {
     "id": "yc-maritime-fusion",
@@ -105,14 +112,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/maritime-fusion",
+      "twitter": "https://x.com/maritimefusion",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Aaron Epstein",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "This startup wants to build a fusion reactor — on a boat | TechCrunch",
+      "url": "https://techcrunch.com/2025/11/24/this-startup-wants-to-build-a-fusion-reactor-on-a-boat/",
+      "date": "2025-11-24"
+    }
   },
   {
     "id": "yc-zephyr-fusion",
@@ -163,13 +178,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/zephyr-fusion",
+      "twitter": "https://x.com/Zephyr_Fusion",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Garry Tan"
   }
 ]

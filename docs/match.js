@@ -162,6 +162,9 @@
   // The best evidence for a company's stage: a dated round, then the label its
   // portfolio gives it, then how recently it joined. `sure` is false for the
   // last two kinds of guess; `ids: null` means the data doesn't say.
+  // "joined in 2026"; accelerators list next year's batch ahead: "2027 batch".
+  const yearText = (c, year) => (Number(c.year) > year ? `${c.year} batch` : `${yearLabel(c.source).toLowerCase()} in ${c.year}`);
+
   function stageOf(c, year) {
     for (const r of c.rounds || []) {
       const ids = STAGE_OF[fold(r.stage)];
@@ -173,11 +176,11 @@
     // An undated label is only trusted while the company is fairly new.
     if (STAGE_OF[label] && !(old && STAGE_OF[label].some((id) => EARLY.has(id)))) {
       const fresh = joined >= year - 3;
-      return { ids: STAGE_OF[label], sure: fresh && STAGE_OF[label].length === 1, text: fresh ? c.stage : `${c.stage} when listed${joined ? ` (joined in ${joined})` : ", no date"}` };
+      return { ids: STAGE_OF[label], sure: fresh && STAGE_OF[label].length === 1, text: fresh ? c.stage : `${c.stage} when listed${joined ? ` (${yearText(c, year)})` : ", no date"}` };
     }
     if (c.isUnicorn) return { ids: ["growth"], sure: false, text: "Unicorn, so likely later stage" };
     if (label === "growth") return { ids: ["series-b", "growth"], sure: false, text: "Growth stage, per Y Combinator" };
-    if (joined >= year - 1) return { ids: ["pre-seed", "seed"], sure: false, text: `Likely pre-seed or seed: joined in ${joined}` };
+    if (joined >= year - 1) return { ids: ["pre-seed", "seed"], sure: false, text: `Likely pre-seed or seed: ${yearText(c, year)}` };
     if (label === "early" && !old) return { ids: ["pre-seed", "seed", "series-a"], sure: false, text: "Early stage, per Y Combinator" };
     return { ids: null, old, text: "Stage not known" };
   }
@@ -216,7 +219,7 @@
     return (c) => {
       if (!criteria && !t.notThemes.length && !t.notPlaces.length && !t.notWords.length) return null;
       if (!investable(c)) return null;
-      if (t.fresh && !(c.firstSeen >= newest)) return null;
+      if (t.fresh && !(c.newSince >= newest)) return null;
       const reasons = [];
       const add = (state, text) => reasons.push({ state, text });
       let text = null;
@@ -228,7 +231,7 @@
         if (![c.source, ...(c.alsoIn || [])].some((s) => t.accelerators.includes(s))) return null;
         add("yes", "");
       }
-      if (t.fresh) add("yes", `Added ${c.firstSeen}`);
+      if (t.fresh) add("yes", `Just joined, listed ${c.newSince}`);
       if (unwanted.size && unwanted.has(c.country)) return null;
       if (t.places.length) {
         if (!c.country) add("unknown", "Country not known");
@@ -563,5 +566,5 @@
     return out.sort((a, b) => b.score - a.score || b.fund.rounds - a.fund.rounds);
   }
 
-  return { THEMES, STAGES, REGIONS, COUNTRIES, STAGE_OF, ACCELERATOR_NAMES, yearLabel, investable, fold, themesOf, themesOfTag, countriesOf, stageOf, stageLabel, matcher, match, rank, clean, isEmpty, toParam, fromParam, describe, parseThesis, readThesis, fromFund, rankFunds };
+  return { THEMES, STAGES, REGIONS, COUNTRIES, STAGE_OF, ACCELERATOR_NAMES, yearLabel, yearText, investable, fold, themesOf, themesOfTag, countriesOf, stageOf, stageLabel, matcher, match, rank, clean, isEmpty, toParam, fromParam, describe, parseThesis, readThesis, fromFund, rankFunds };
 });

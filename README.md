@@ -17,6 +17,7 @@
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/"><b>🔎 Open the live explorer</b></a> ·
+  <a href="https://yigitmeteozcan.github.io/startups/today.html"><b>📬 What’s new for you</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/thesis.html"><b>🎯 Match your thesis</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/investors.html"><b>🏦 Investors</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/funding.html"><b>💶 Funding rounds</b></a><br>
@@ -94,18 +95,18 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 
 | Accelerator | Companies | Exits | Exit rate | Unicorns | Countries | Top country | Years | Founder profiles |
 |---|--:|--:|--:|--:|--:|---|---|--:|
-| [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | 896 | 13.9% | 44 | 85 | United States | 2005–2027 | 12,152 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | 544 | 9.6% | 46 | 76 | Japan | — | 0 |
+| [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | 897 | 13.9% | 95 | 85 | United States | 2005–2027 | 12,222 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | 558 | 9.8% | 49 | 76 | Japan | — | 0 |
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | 657 | 12.6% | 27 | 83 | United States | 2007–2026 | 0 |
-| [500 Global](https://500.co/portfolio) | 2,244 | 687 | 30.6% | 12 | 77 | United States | 2009–2026 | 5,242 |
-| [Antler](https://www.antler.co/portfolio) | 1,119 | 0 | 0.0% | 1 | 25 | United States | 2018–2026 | 0 |
-| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 44 | 5.5% | 0 | 50 | United States | 1990–2026 | 1,632 |
+| [500 Global](https://500.co/portfolio) | 2,244 | 694 | 30.9% | 18 | 77 | United States | 2009–2026 | 5,239 |
+| [Antler](https://www.antler.co/portfolio) | 1,119 | 3 | 0.3% | 2 | 25 | United States | 2018–2026 | 0 |
+| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 44 | 5.5% | 5 | 50 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 2 | 0.4% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
-| [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 0 | 34 | United States | 2012–2026 | 1,089 |
+| [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 0 | 34 | United States | 2012–2026 | 1,052 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | 0 | 0.0% | 0 | 12 | United States | 2018–2026 | 656 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | 0 | 0.0% | 0 | 1 | Turkey | — | 0 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 187 |
-| [Founder Institute](https://fi.co/graduates) | 101 | 17 | 16.8% | 0 | 33 | United States | — | 119 |
+| [Founder Institute](https://fi.co/graduates) | 101 | 19 | 18.8% | 1 | 33 | United States | — | 119 |
 
 _Rates reflect what each accelerator publishes: some list every startup they have worked with, others only the ones they invested in, and exits / unicorns are only as complete as each source marks them. Treat this as a starting point, not a ranking._
 
@@ -117,7 +118,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 - **504** accelerator programs / cohorts
 - **623** industry verticals
 - **120** countries · **104** world regions, across **31** cohort years
-- 🦄 **130** unicorns · 💰 **2,952** exits · 🌱 **29** B Corps · 👤 **22,126** founder profiles
+- 🦄 **197** unicorns · 💰 **2,979** exits · 🌱 **29** B Corps · 👤 **22,156** founder profiles
 - 📦 **191** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
@@ -201,6 +202,7 @@ print(meta["collections"]["by-industry"][:3])
 - **Browse** them on the [funding page](https://yigitmeteozcan.github.io/startups/funding.html): search by investor, filter by country, sector, stage and size, download the CSV.
 - **Get them in Slack or a feed reader:** subscribe to [`funding.xml`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) (in Slack with the RSS app: `/feed subscribe https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml`).
 - **Per investor:** the [investor pages](https://yigitmeteozcan.github.io/startups/investors.html) ([`funds.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json)) count sectors, countries, stages, usual round size and co-investors for everyone with three or more rounds.
+- **Only what concerns you:** follow a thesis, investors or saved startups on [What’s new](https://yigitmeteozcan.github.io/startups/today.html) and see what came in since your last visit. No account; the list stays in your browser.
 - **As a weekly summary:** [This week](https://yigitmeteozcan.github.io/startups/week.html) has the biggest rounds, new startups and deadlines, with a text ready to post.
 - **Per company:** `rounds` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no `rounds`, which does not mean they never raised.
@@ -277,10 +279,13 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Certified B Corps | [`b-corps.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/b-corps.json) |
 | Current accelerator session | [`current.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/current.json) |
 | YC companies hiring right now (links to their open roles) | [`hiring.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.csv) |
-| New — companies added to a portfolio in the last 30 days, newest first | [`new.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.csv) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml) |
+| New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [`new.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.csv) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml) |
 | Funding rounds since 2024 (Europe), with the accelerators behind them | [`funding.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) |
 | Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [`events.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv) |
 | Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [`funds.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json) |
+| Open jobs at YC companies: title, place, salary, link | [`jobs.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/jobs.json) |
+| Press coverage of YC companies, newest first | [`news.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/news.json) |
+| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [`feed.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/feed.json) |
 | Digest of the last 7 and 30 days, with a text ready to post | [`weekly.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/weekly.json) |
 | What changed in the last 7 days, as shown in the live bar | [`live.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/live.json) |
 | Founder directory — every founder profile with company, role and links | [`founders.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/founders.json) |
@@ -1108,15 +1113,15 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 
 | Country | Companies | API |
 |---|---|---|
-| United States | 12221 | [`by-country/united-states.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-states.json) |
+| United States | 12223 | [`by-country/united-states.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-states.json) |
 | Japan | 2851 | [`by-country/japan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json) |
 | United Kingdom | 1236 | [`by-country/united-kingdom.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json) |
 | Canada | 826 | [`by-country/canada.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json) |
 | India | 520 | [`by-country/india.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/india.json) |
-| Singapore | 484 | [`by-country/singapore.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/singapore.json) |
+| Singapore | 487 | [`by-country/singapore.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/singapore.json) |
 | Germany | 390 | [`by-country/germany.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/germany.json) |
 | France | 371 | [`by-country/france.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/france.json) |
-| South Korea | 364 | [`by-country/south-korea.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/south-korea.json) |
+| South Korea | 365 | [`by-country/south-korea.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/south-korea.json) |
 | Turkey | 272 | [`by-country/turkey.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/turkey.json) |
 | Israel | 247 | [`by-country/israel.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/israel.json) |
 | Australia | 237 | [`by-country/australia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/australia.json) |
@@ -1781,8 +1786,17 @@ Each company is an object with the following fields:
 | `isHiring` | boolean | Hiring right now; open roles are at `sourceUrl` + `/jobs` (YC) |
 | `stage` | string | Stage as the source labels it: `Early` / `Growth` (YC); `Pre-Seed`, `Seed`, `Series A` … (500, SOSV, Alchemist) |
 | `topCompany` | boolean | On YC's top companies list (only present when `true`) |
-| `firstSeen` | string | Date the company first appeared in its source portfolio (tracked from November 2026 on) |
-| `social` | object | `linkedin`, `twitter`, `facebook`, `crunchbase` URLs |
+| `firstSeen` | string | Date the company first appeared in its source portfolio (tracked from November 2026 on). Accelerators also list old companies late, so this alone does not mean new |
+| `newSince` | string | Same date, only present when the company also joined recently (its batch began within half a year, or its year is the current one). Use this for “new startups” |
+| `founded` | number | Year the company was founded (YC) |
+| `openRoles` | number | Open jobs on its YC page, checked in the last three weeks; the jobs themselves are in `jobs.json` |
+| `latestNews` | object | Newest press article: `title`, `url`, `date` (YC) |
+| `partner` | string | Its YC group partner |
+| `acquirer` | string | Who bought it, where the source says |
+| `websiteStatus` | string | What the last visit to its website found: `ok`, `moved` (leads to another company, see `websiteMovedTo`), `parked` (for sale or unused), `down` (failed twice, days apart) or `unknown`; `websiteCheckedAt` has the date |
+| `contactEmail` | string | General address (`info@`, `hello@` …) the company links on its own homepage. Never a person’s address |
+| `teamNotes` | string[] | Lines a source listed as founders that aren’t people |
+| `social` | object | `linkedin`, `twitter`, `facebook`, `crunchbase`, `github` URLs |
 | `alsoIn` | string[] | Other portfolios the same company (same website) is in |
 | `listed` | boolean | Only present (as `false`) when the company no longer appears in its source portfolio — it is kept, never deleted |
 | `formerNames` | string[] | Previous names: renames seen in its source portfolio, plus former names YC lists (only present if renamed) |
@@ -1862,7 +1876,7 @@ Serves the full multi-source dataset from `data/all.json` (or from `DATA_URL`, e
 
 | Endpoint | Description |
 |---|---|
-| `GET /portfolio` | Companies, paginated (`page`, `limit` ≤ 500) and filterable: `search`, `source`, `industry`, `tag`, `country`, `region`, `location`, `program`, `year`, `yearFrom`, `yearTo`, `unicorn`, `exit`, `bcorp`, `current`, `hasFounders`, `status` (e.g. `acquired,public`), `hiring`, `since` (`YYYY-MM-DD`, first seen on/after), `fundedSince` (latest known round on/after), `thesis` (plain English, e.g. `Seed-stage fintech in Turkey, no crypto`: best fit first, each company with its `thesisFit`), `sort` (`name-asc`, `name-desc`, `year-asc`, `year-desc`) |
+| `GET /portfolio` | Companies, paginated (`page`, `limit` ≤ 500) and filterable: `search`, `source`, `industry`, `tag`, `country`, `region`, `location`, `program`, `year`, `yearFrom`, `yearTo`, `unicorn`, `exit`, `bcorp`, `current`, `hasFounders`, `status` (e.g. `acquired,public`), `hiring`, `since` (`YYYY-MM-DD`, first listed on/after), `newSince` (first listed on/after and just joined; what “new” means on the site), `fundedSince` (latest known round on/after), `thesis` (plain English, e.g. `Seed-stage fintech in Turkey, no crypto`: best fit first, each company with its `thesisFit`), `sort` (`name-asc`, `name-desc`, `year-asc`, `year-desc`) |
 | `GET /portfolio.csv` / `GET /portfolio.xlsx` | Same filters, as a download |
 | `GET /portfolio/:idOrName` | One company by id (`yc-airbnb`) or name |
 | `GET /facets` | Every filter value with counts |

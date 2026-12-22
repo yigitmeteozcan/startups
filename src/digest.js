@@ -28,7 +28,7 @@ function digest({ companies = [], rounds = [], events = [], days = 7, now = new 
   const start = day(now.getTime() - (days - 1) * 86400000);
   const inside = (d) => d >= start && d <= to;
 
-  const fresh = companies.filter((c) => c.firstSeen && inside(c.firstSeen) && c.listed !== false).sort((a, b) => (a.firstSeen < b.firstSeen ? 1 : -1));
+  const fresh = companies.filter((c) => c.newSince && inside(c.newSince) && c.listed !== false).sort((a, b) => (a.newSince < b.newSince ? 1 : -1));
   const recent = rounds.filter((r) => inside(r.date));
   const bySize = [...recent].filter((r) => r.amountEur).sort((a, b) => b.amountEur - a.amountEur);
   const row = (r) => ({ company: r.company, country: r.country, stage: r.stage, amountEur: r.amountEur, date: r.date, investors: r.investors.slice(0, 5), accelerators: r.accelerators || [], url: r.url });

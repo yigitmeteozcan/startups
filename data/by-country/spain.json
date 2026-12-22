@@ -34,7 +34,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-triditive",
@@ -74,7 +76,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-hellotickets",
@@ -151,7 +155,7 @@
     "id": "techstars-s-lab",
     "source": "techstars",
     "name": "S.Lab",
-    "description": "Sustainable packaging - natural replacement of foamed plastic out of mycelium  and agricultural waste",
+    "description": "Sustainable packaging - natural replacement of foamed plastic out of mycelium and agricultural waste",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_817786da931f4111a8d72b587.png",
     "website": "https://s-lab.bio",
     "location": "Malaga, Spain",
@@ -328,7 +332,7 @@
     "id": "techstars-tether-ev",
     "source": "techstars",
     "name": "Tether EV",
-    "description": "Software that turns Electric Vehicles into giant virtual batteries. ",
+    "description": "Software that turns Electric Vehicles into giant virtual batteries.",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/xo3necd1ycsptdes6auz",
     "website": "https://tetherev.io",
     "location": "Barcelona, Spain",
@@ -951,7 +955,7 @@
     "id": "techstars-metta-space",
     "source": "techstars",
     "name": "Metta Space",
-    "description": "The Next Generation of Compliance for Better Workplaces  - Helping companies prevent, report & resolve workplace misconduct.",
+    "description": "The Next Generation of Compliance for Better Workplaces - Helping companies prevent, report & resolve workplace misconduct.",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/ibte6wxmzy9a7zkrv9fn",
     "website": "",
     "location": "Madrid, Spain",
@@ -1097,7 +1101,7 @@
     "id": "yc-democracy-earth",
     "source": "yc",
     "name": "Democracy Earth",
-    "description": "Censorship resistant democracies. ",
+    "description": "Censorship resistant democracies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/31289c55d5f1228f43a9bcccfd0f7933fb63a58c.png",
     "website": "http://democracy.earth/",
     "sourceUrl": "https://www.ycombinator.com/companies/democracy-earth",
@@ -1150,13 +1154,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/DemocracyEarth",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/democracyos",
+      "github": "https://github.com/DemocracyEarth"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-microhealth",
@@ -1205,14 +1211,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/microhealth",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/microhealth"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-microverse",
@@ -1253,13 +1260,19 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/microverseinc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/microverse",
+      "github": "https://github.com/microverseinc"
     },
     "extra": {},
     "country": "Spain",
     "alsoIn": [],
+    "latestNews": {
+      "title": "Gmail creator backed edtech startup Microverse bags €3.9M, doubles its valuation | Silicon Canals",
+      "url": "https://siliconcanals.com/news/startups/edtech-microverse-bags-3-9m/",
+      "date": "2022-08-17"
+    },
     "rounds": [
       {
         "date": "2022-08-17",
@@ -1334,14 +1347,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/akiflow",
+      "twitter": "https://x.com/getAkiflow",
+      "facebook": "https://www.facebook.com/AkiflowApp",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-together-video-chat",
@@ -1389,13 +1404,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/togethercalls",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-hubuc",
@@ -1449,14 +1465,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hubuc",
+      "twitter": "https://x.com/hubuchq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hubuc",
+      "github": "https://github.com/hubuc"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "HUBUC Launches P1, a global card issuing and processing engine, becoming a Mastercard Network Enablement Partner | Morningstar",
+      "url": "https://www.morningstar.com/news/business-wire/20230213005654/hubuc-launches-p1-a-global-card-issuing-and-processing-engine-becoming-a-mastercard-network-enablement-partner",
+      "date": "2023-02-15"
+    }
   },
   {
     "id": "yc-magicbell",
@@ -1498,14 +1521,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/magicbell",
+      "twitter": "https://x.com/magicbell_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/magicbell"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-cococart",
@@ -1545,14 +1571,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/cococart-co",
+      "twitter": "https://x.com/cococart_co",
+      "facebook": "https://www.facebook.com/cococart.co",
+      "crunchbase": "https://www.crunchbase.com/organization/cococart"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Singapore ecommerce enabler bags $4.2m from Sequoia, YC, others",
+      "url": "https://www.techinasia.com/cococart-seed-funding",
+      "date": "2022-03-01"
+    }
   },
   {
     "id": "yc-solarmente",
@@ -1605,7 +1637,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solarmente",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1615,6 +1647,13 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "SolarMente reached EBITDA profitability with a 300% revenue increase YoY.",
+      "url": "https://www.thenewbarcelonapost.com/solarmente-alcanza-la-rentabilidad-y-cerrara-este-ano-con-7-millones-de-facturacion/",
+      "date": "2024-12-03"
+    },
     "rounds": [
       {
         "date": "2024-03-12",
@@ -1682,14 +1721,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/arengu",
+      "twitter": "https://x.com/arengu",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/arengu",
+      "github": "https://github.com/arengu"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-payflow-payflow-es",
@@ -1741,16 +1782,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/payflow-es",
+      "twitter": "https://x.com/payflow_es",
+      "facebook": "https://www.facebook.com/payflow.es",
+      "crunchbase": "https://www.crunchbase.com/organization/payflow"
     },
     "extra": {},
     "country": "Spain",
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Barcelona-based Payflow raises €6 million to expand flexible salary in Iberian and Latam markets - EU-Startups",
+      "url": "https://www.eu-startups.com/2024/07/barcelona-based-payflow-raises-e6-million-to-expand-flexible-salary-in-iberian-and-latam-markets/",
+      "date": "2024-07-24"
+    },
     "rounds": [
       {
         "date": "2025-10-15",
@@ -1885,14 +1934,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/beau-to",
+      "twitter": "https://x.com/BeauWorkflows",
+      "facebook": "https://www.facebook.com/beau.workflows",
+      "crunchbase": "https://www.crunchbase.com/organization/beau-f3f7"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Beau: Product Hunt Launch",
+      "url": "https://www.producthunt.com/products/beau#beau-2-0",
+      "date": "2022-10-31"
+    }
   },
   {
     "id": "yc-haddock",
@@ -1946,14 +2001,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/haddock",
+      "twitter": "https://x.com/haddock_app",
+      "facebook": "https://www.facebook.com/haddock.app2",
+      "crunchbase": "https://www.crunchbase.com/organization/haddock"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-fuell",
@@ -1994,14 +2050,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/fuell-corporate-cards",
+      "twitter": "https://x.com/GetFuell",
+      "facebook": "https://www.facebook.com/getFuell",
+      "crunchbase": "https://www.crunchbase.com/organization/fuell-corporate-cards"
     },
     "extra": {},
     "country": "Spain",
     "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Barcelona-based unicorn Factorial acquires expense management startup Fuell to further empower employees | EU-Startups",
+      "url": "https://www.eu-startups.com/2023/10/barcelona-based-unicorn-factorial-acquires-expense-management-startup-fuell-to-further-empower-employees/",
+      "date": "2023-10-03"
+    },
     "rounds": [
       {
         "date": "2022-07-11",
@@ -2094,14 +2156,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/trackingplan",
+      "twitter": "https://x.com/trackingplanco",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-snab",
@@ -2155,6 +2218,13 @@
     "extra": {},
     "country": "Spain",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Tom Blomfield",
+    "latestNews": {
+      "title": "Spanish startup Snab snaps up €1.1 million for its B2B banking platform | EU-Startups",
+      "url": "https://www.eu-startups.com/2023/02/spanish-startup-snab-snaps-up-e1-1-million-for-its-b2b-banking-platform/",
+      "date": "2023-02-06"
+    },
     "rounds": [
       {
         "date": "2023-02-06",
@@ -2223,14 +2293,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/invofox",
+      "twitter": "https://x.com/invofoxhq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-rever",
@@ -2279,7 +2351,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/itsrever",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2287,6 +2359,13 @@
     "extra": {},
     "country": "Spain",
     "alsoIn": [],
+    "founded": 2022,
+    "openRoles": 15,
+    "latestNews": {
+      "title": "Y Combinator-backed Rever aims to modernize refunds and returns | TechCrunch",
+      "url": "https://techcrunch.com/2023/06/19/y-combinator-backed-rever-aims-to-modernize-refunds-and-returns/",
+      "date": "2023-06-19"
+    },
     "rounds": [
       {
         "date": "2023-06-19",
@@ -2364,14 +2443,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/83045241",
+      "twitter": "https://x.com/aldara_com",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Spain",
     "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
     "rounds": [
       {
         "date": "2024-01-31",
@@ -2390,7 +2471,7 @@
     "id": "yc-invopop",
     "source": "yc",
     "name": "Invopop",
-    "description": "We help global software companies comply with local tax reporting ",
+    "description": "We help global software companies comply with local tax reporting",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5903341d8e42bfa4053fabf5f02effd07eda7793.png",
     "website": "https://www.invopop.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/invopop",
@@ -2434,14 +2515,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/invopop",
+      "twitter": "https://x.com/goInvopop",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/invopop",
+      "github": "https://github.com/invopop"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 3
   },
   {
     "id": "yc-pinch",
@@ -2486,14 +2570,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/105586682",
+      "twitter": "https://x.com/startpinch",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/pinch-eng"
     },
     "extra": {},
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025
   },
   {
     "id": "yc-didit",
@@ -2546,14 +2632,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/diditprotocol",
+      "twitter": "https://x.com/didit",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/didit-protocol"
     },
     "extra": {},
     "country": "Spain",
     "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tyler Bosmeny",
+    "latestNews": {
+      "title": "Didit Raises $7.5M Seed, Infrastructure for Identity and Fraud",
+      "url": "https://didit.me/blog/didit-7-5m-seed-infrastructure-identity-fraud/",
+      "date": "2026-05-26"
+    },
     "rounds": [
       {
         "date": "2026-05-28",
@@ -2616,15 +2710,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/melso-ai",
+      "twitter": "https://x.com/melso_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "firstSeen": "2026-12-03",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-12-03",
+    "founded": 2026,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "antler-tint-biotech",
@@ -3237,7 +3334,7 @@
     "id": "plugandplay-hotelverse",
     "source": "plugandplay",
     "name": "Hotelverse",
-    "description": "A unique booking system, one which changes the whole paradigm of hotel reservation.    Hotelverse redefines the purchasing experience, allowing the customer an aerial view of the hotel, giving them the opportunity to explore its facilities, choose the room that perfectly suits them, and book it.",
+    "description": "A unique booking system, one which changes the whole paradigm of hotel reservation. Hotelverse redefines the purchasing experience, allowing the customer an aerial view of the hotel, giving them the opportunity to explore its facilities, choose the room that perfectly suits them, and book it.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://hotelverse.tech",
     "location": "Spain",
@@ -3841,10 +3938,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/payflow-es",
+      "twitter": "https://x.com/payflow_es",
+      "facebook": "https://www.facebook.com/payflow.es",
+      "crunchbase": "https://www.crunchbase.com/organization/payflow"
     },
     "extra": {
       "city": "Barcelona",
@@ -4142,7 +4239,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solarmente",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""

@@ -24,7 +24,7 @@
       "yc-winter-2014"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -41,20 +41,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/snapdocs",
+      "twitter": "https://x.com/snapdocs",
+      "facebook": "https://www.facebook.com/snapdocs",
+      "crunchbase": "https://www.crunchbase.com/organization/snapdocs",
+      "github": "https://github.com/snapdocs"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-index",
     "source": "yc",
     "name": "Index",
-    "description": "Mapping the world's professional relationships. ",
+    "description": "Mapping the world's professional relationships.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/index-2",
@@ -106,7 +108,7 @@
     "id": "yc-zyper",
     "source": "yc",
     "name": "Zyper",
-    "description": "Recreating social networks for brands. ",
+    "description": "Recreating social networks for brands.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4248c76a3206fa82425c191a7b09f3b905910b5a.png",
     "website": "https://zyper.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/zyper",
@@ -143,9 +145,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/zyper_official",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/zyper"
     },
     "extra": {},
     "country": "United States",
@@ -202,13 +204,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/digpangolin",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/fosrl"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Andrew Miklas",
+    "openRoles": 1
   }
 ]

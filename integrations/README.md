@@ -104,6 +104,7 @@ The columns it needs are added next to the ones you have; your own columns (incl
 | `--source=` | `yc`, `techstars`, `antler`, `500`, `ef`, `alchemist`, `plugandplay`, `sosv`, `speedrun`, `itucekirdek`, `sparklabs`, `founderinstitute` |
 | `--status=` | `active`, `acquired`, `public`, `inactive` (where the source says) |
 | `--year-from=`, `--year-to=`, `--since=2026-12-01` | Year range; first seen in a portfolio on or after a date |
+| `--new-since=2026-12-01` | Recently joined an accelerator and first listed on or after a date; older companies that were listed late are left out |
 | `--funded-since=2026-01-01` | Latest known funding round on or after a date (European companies, from Tech.eu) |
 | `--thesis="Seed-stage fintech in Turkey, no crypto"` | Startups that fit a fund thesis, in plain words or copied from a [Thesis match](https://yigitmeteozcan.github.io/startups/thesis.html) link. Needs [`match.js`](../docs/match.js) next to `push.js` |
 | `--hiring`, `--unicorn`, `--exit`, `--bcorp`, `--has-founders` | Only companies with that signal |

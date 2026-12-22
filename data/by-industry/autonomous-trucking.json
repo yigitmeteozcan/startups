@@ -21,7 +21,7 @@
       "yc-winter-2016"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "public",
@@ -55,14 +55,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/embarktrucks",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Applied Intuition to buy autonomous trucking SPAC Embark for $71M | TechCrunch",
+      "url": "https://techcrunch.com/2023/05/25/applied-intuition-to-buy-autonomous-trucking-spac-embark-for-71m/",
+      "date": "2023-05-25"
+    }
   },
   {
     "id": "yc-starsky-robotics",
@@ -105,8 +111,8 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "twitter": "https://x.com/starskyrobotics",
+      "facebook": "https://www.facebook.com/StarskyRobotics",
       "crunchbase": ""
     },
     "extra": {},
@@ -153,9 +159,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/lvl5inc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lvl5"
     },
     "extra": {},
     "country": "United States",
@@ -207,14 +213,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/observantai",
+      "twitter": "https://x.com/observantai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/observant-ai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-viaopt",
@@ -266,7 +273,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/viaopt"
     },
     "extra": {},
     "country": "United States",
@@ -312,14 +319,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/switchboard",
+      "twitter": "https://x.com/onswitchboard",
+      "facebook": "https://www.facebook.com/Switchboard",
+      "crunchbase": "https://www.crunchbase.com/organization/switchboard-5db1"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-mars-auto",
@@ -362,14 +370,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/marsauto",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mars-auto",
+      "github": "https://github.com/marsauto"
     },
     "extra": {},
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Self-driving truck startup Mars Auto eyes 'middle-mile' market in U.S. | Yonhap News Agency",
+      "url": "https://en.yna.co.kr/view/AEN20231215005700320",
+      "date": "2023-12-14"
+    }
   },
   {
     "id": "yc-teleo",
@@ -420,14 +435,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/teleo-ai",
+      "twitter": "https://x.com/teleoai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/teleo"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Teleo transform Construction and Mining | Silicon Valley Business Journal",
+      "url": "https://bizj.us/1qgf58",
+      "date": "2023-01-09"
+    }
   },
   {
     "id": "yc-hypermile",
@@ -490,7 +511,8 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-flux-auto",
@@ -541,14 +563,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fluxauto",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "B’luru startup eyes US market with self-drive truck kits - Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bluru-startup-eyes-us-market-with-self-drive-truck-kits/articleshow/60077696.cms",
+      "date": "2022-12-02"
+    }
   },
   {
     "id": "yc-hermes-robotics",
@@ -601,6 +629,12 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "X",
+      "url": "https://twitter.com/guilhemherail/status/1735067118339489833?s=46&t=O0b0EyKJCW7-IEDWarggfw",
+      "date": "2023-12-13"
+    }
   }
 ]

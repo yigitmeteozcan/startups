@@ -37,20 +37,27 @@
         "linkedin": "https://www.linkedin.com/in/rpawell",
         "twitter": "https://twitter.com/rpawell",
         "bio": "My career aim is to use technology to improve health outcomes. See more on my LinkedIn profile.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1ec7eb2c05b850d36f6c41f641ae037e721c12d5.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1ec7eb2c05b850d36f6c41f641ae037e721c12d5.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/indee-/",
+      "twitter": "https://twitter.com/indeelabs",
+      "facebook": "https://facebook.com/indeelabs",
+      "crunchbase": "https://www.crunchbase.com/organization/indee-2"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Indee Labs Announces Strategic Investment from BroadOak BioTools Venture Fund",
+      "url": "https://www.prnewswire.com/news-releases/indee-labs-announces-strategic-investment-from-broadoak-biotools-venture-fund-301794866.html",
+      "date": "2023-04-12"
+    }
   },
   {
     "id": "yc-leah-labs",
@@ -99,13 +106,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/leahlabsinc",
+      "facebook": "https://www.facebook.com/leahlabsinc",
+      "crunchbase": "https://www.crunchbase.com/organization/leah-labs"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-whitelab-genomics",
@@ -157,14 +165,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/whitelabgenomics",
+      "twitter": "https://x.com/whitelabg",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2019,
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "How WhiteLab Genomics is using AI to aid gene and cell therapy development • TechCrunch",
+      "url": "https://techcrunch.com/2022/09/12/how-whitelab-genomics-is-using-ai-to-aid-gene-and-cell-therapy-development/",
+      "date": "2022-09-12"
+    },
     "rounds": [
       {
         "date": "2026-10-06",
@@ -238,14 +253,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eugit",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-modulari-t",
@@ -300,13 +317,14 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/modulari-t-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   }
 ]

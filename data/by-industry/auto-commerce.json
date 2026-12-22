@@ -42,7 +42,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/drive-motors"
     },
     "extra": {},
     "country": "United States",
@@ -80,21 +80,23 @@
     "stage": "Growth",
     "founders": [
       {
-        "name": "ADHEMAR MILANI NETO",
+        "name": "Adhemar Milani Neto",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/adhemarmilanineto/",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dac93d4767d7604937fed9e3a8b0961c1b620871.jpg"
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kovi",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/meukovi",
+      "crunchbase": "https://www.crunchbase.com/organization/kovi",
+      "github": "https://github.com/kovihq"
     },
     "extra": {},
     "country": "Brazil",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-carupi",
@@ -136,10 +138,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gocarupi",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/gocarupi",
+      "crunchbase": "https://www.crunchbase.com/organization/carupi",
+      "github": "https://github.com/carupi"
     },
     "extra": {},
     "country": "Brazil",
@@ -149,7 +152,7 @@
     "id": "yc-mecho-autotech",
     "source": "yc",
     "name": "Mecho Autotech",
-    "description": "On-demand  auto maintenance & repairs",
+    "description": "On-demand auto maintenance & repairs",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3354e34489d56a59c364c92cbf7d65cfee364055.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/mecho-autotech",
@@ -189,14 +192,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mechoautotech",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/mechoautotec",
+      "crunchbase": "https://www.crunchbase.com/organization/mecho-autotech"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Mecho Autotech raises $2.4M, ventures into wholesale spare parts distribution | TechCrunch",
+      "url": "https://techcrunch.com/2023/09/14/mecho-autotech-raises-2-4m-ventures-into-wholesale-spare-parts-distribution/",
+      "date": "2023-09-14"
+    }
   },
   {
     "id": "yc-ekho",
@@ -251,14 +260,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ekho-dealer",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Ekho Raises $17.3M from Activant, JPMorgan Payments, Winnebago Industries, YC",
+      "url": "https://www.ekho.com/case-studies/ekho-raises-17-3m-from-activant-jpmorgan-payments-winnebago-and-yc",
+      "date": "2025-07-09"
+    }
   },
   {
     "id": "yc-halmos-labs",
@@ -310,13 +327,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/144861296",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Kulveer Taggar"
   }
 ]

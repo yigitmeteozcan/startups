@@ -44,7 +44,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lynks"
     },
     "extra": {},
     "country": "Egypt",
@@ -98,7 +98,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/saymosaic-inc"
     },
     "extra": {},
     "country": "United States",
@@ -148,14 +148,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/outtalent",
+      "twitter": "https://x.com/teamouttalent",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/outtalent-team"
     },
     "extra": {},
     "country": "Kyrgyzstan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-popl",
@@ -197,14 +199,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/poplco",
+      "twitter": "https://x.com/poplco",
+      "facebook": "https://www.facebook.com/popl",
+      "crunchbase": "https://www.crunchbase.com/organization/popl"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "openRoles": 7
   },
   {
     "id": "yc-waza",
@@ -255,8 +259,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wazahq",
+      "twitter": "https://x.com/waza_hq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -264,7 +268,14 @@
     "country": "Nigeria",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2022,
+    "partner": "Tom Blomfield",
+    "latestNews": {
+      "title": "Waza comes out of stealth with $8M to power global trade for African businesses | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/19/waza-comes-out-of-stealth-with-8m-to-power-global-trade-for-african-businesses/",
+      "date": "2024-08-19"
+    }
   },
   {
     "id": "yc-cleva",
@@ -315,14 +326,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/cleva-banking",
+      "twitter": "https://x.com/clevabanking",
+      "facebook": "https://www.facebook.com/profile.php",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
+    "latestNews": {
+      "title": "Empowering change through fintech collaboration | Mastercard Newsroom",
+      "url": "https://www.mastercard.com/news/perspectives/featured-topics/fintech/empowering-change-through-fintech-collaboration/",
+      "date": "2024-05-30"
+    }
   },
   {
     "id": "yc-paasa",
@@ -361,7 +379,8 @@
         "role": "Founder/CEO",
         "linkedin": "https://linkedin.com/in/nitishsahni",
         "bio": "Invest in global markets from India.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5698052f2c8b615eea9d1b979f9eac883fdc5342.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5698052f2c8b615eea9d1b979f9eac883fdc5342.jpg",
+        "twitter": "https://x.com/nitsahn"
       },
       {
         "name": "Sparsh Sharma",
@@ -372,14 +391,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/paasa",
+      "twitter": "https://x.com/paasainvest",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-karsa",
@@ -432,14 +452,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/karsa",
+      "twitter": "https://x.com/go_karsa",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-kita",
@@ -490,13 +512,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kitafi",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Ankit Gupta"
   }
 ]

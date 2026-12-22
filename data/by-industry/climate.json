@@ -40,7 +40,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/co2stats"
     },
     "extra": {},
     "country": "United States",
@@ -72,7 +72,7 @@
       "yc-winter-2014"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "acquired",
@@ -97,14 +97,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/getcruise",
+      "twitter": "https://x.com/Cruise",
+      "facebook": "https://www.facebook.com/cruiseautomation",
+      "crunchbase": "https://www.crunchbase.com/organization/cruise"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013,
+    "latestNews": {
+      "title": "Cruise's CEO says self-driving cars will soon take over roads | Fortune",
+      "url": "https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/",
+      "date": "2023-03-16"
+    }
   },
   {
     "id": "yc-gbatteries",
@@ -149,16 +155,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gbatteriesenergy",
+      "twitter": "https://x.com/GBatteries",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gbatteries"
     },
     "extra": {},
     "country": "Canada",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2014
   },
   {
     "id": "yc-helion-energy",
@@ -184,7 +191,7 @@
       "yc-summer-2014"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -210,14 +217,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/helion-energy",
+      "twitter": "https://x.com/helion_energy",
+      "facebook": "https://www.facebook.com/helionenergy",
+      "crunchbase": "https://www.crunchbase.com/organization/helion-energy"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013,
+    "partner": "Garry Tan",
+    "latestNews": {
+      "title": "Fusion startup Helion is developing new semiconductors that could double output of its power plants",
+      "url": "https://techcrunch.com/2026/10/22/fusion-startup-helion-is-developing-new-semiconductors-that-could-double-output-of-its-power-plants/",
+      "date": "2026-10-22"
+    }
   },
   {
     "id": "yc-oklo",
@@ -242,7 +256,7 @@
       "yc-summer-2014"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "public",
@@ -271,14 +285,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/oklo",
+      "twitter": "https://x.com/oklo",
+      "facebook": "https://www.facebook.com/okloinc",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013,
+    "latestNews": {
+      "title": "Oklo, Centrus sign HALEU fuel supply contracts for Ohio nuclear campus",
+      "url": "https://seekingalpha.com/news/4671641-oklo-centrus-sign-haleu-fuel-supply-contracts-for-ohio-nuclear-campus",
+      "date": "2026-11-12"
+    }
   },
   {
     "id": "yc-bright",
@@ -321,14 +341,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/9506733",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bright-3"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "latestNews": {
+      "title": "Bright raises $32M to expand rooftop solar in Mexico",
+      "url": "https://www.axios.com/pro/climate-deals/2023/07/27/bright-31-million-jonah-greenberger-sdg-ifu-solar-mexico",
+      "date": "2023-07-27"
+    }
   },
   {
     "id": "yc-zeitview",
@@ -374,14 +400,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/zeitview",
+      "twitter": "https://x.com/zeitview",
+      "facebook": "https://www.facebook.com/Zeitview",
+      "crunchbase": "https://www.crunchbase.com/organization/dronebase",
+      "github": "https://github.com/DroneBase"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "latestNews": {
+      "title": "Zeitview nets $60M for inspection analysis, led by Climate Investment",
+      "url": "https://www.axios.com/pro/climate-deals/2025/03/05/zeitview-climate-investment-inspections-dronebase",
+      "date": "2025-03-04"
+    }
   },
   {
     "id": "yc-industrial-microbes",
@@ -436,14 +469,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/industrial-microbes",
+      "twitter": "https://x.com/iMicrobesInc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/industrial-microbes"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-valor-water-analytics",
@@ -487,13 +521,14 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/valor-water-analytics"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2013
   },
   {
     "id": "yc-sunfarmer",
@@ -546,10 +581,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sunfarmer",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/SunFarmerTeam",
+      "crunchbase": "https://www.crunchbase.com/organization/sunfarmer"
     },
     "extra": {},
     "country": "Nepal",
@@ -597,14 +632,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reach-power",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/supplydev"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Silicon Valley startup beaming electricity wirelessly raises $30 million | Reuters",
+      "url": "https://www.reuters.com/technology/silicon-valley-startup-beaming-electricity-wirelessly-raises-30-million-2022-12-02/",
+      "date": "2022-12-05"
+    }
   },
   {
     "id": "yc-ohm-getohm-com",
@@ -655,7 +696,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ohm"
     },
     "extra": {},
     "country": "United States",
@@ -708,14 +749,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/oolu",
+      "twitter": "https://x.com/Oolu_solar",
+      "facebook": "https://www.facebook.com/oolusolarglobal",
+      "crunchbase": "https://www.crunchbase.com/organization/oolu"
     },
     "extra": {},
     "country": "Senegal",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-nebia",
@@ -772,14 +814,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nebia",
+      "twitter": "https://x.com/nebia",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/nebia"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013,
+    "latestNews": {
+      "title": "Mark Cuban's bidet brand buys shower startup that wooed Tim Cook • TechCrunch",
+      "url": "https://techcrunch.com/2023/01/26/mark-cuban-brondell-acquires-shower-nebia-tim-cook/",
+      "date": "2023-01-26"
+    }
   },
   {
     "id": "yc-inevitable-tech",
@@ -831,14 +879,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/iron-ox",
+      "twitter": "https://x.com/ironoxfarms",
+      "facebook": "https://www.facebook.com/ironoxfarms",
+      "crunchbase": "https://www.crunchbase.com/organization/iron-ox",
+      "github": "https://github.com/iron-ox"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Leading Ag-Tech Startup Iron Ox Closes $53 Million Investment Round Led by Breakthrough Energy Ventures - IronOx",
+      "url": "https://ironox.com/leading-ag-tech-startup-iron-ox-closes-53-million-investment-round-led-by-breakthrough-energy-ventures/",
+      "date": "2021-09-22"
+    }
   },
   {
     "id": "yc-georgette-packaging",
@@ -880,14 +935,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/georgette-packaging-inc-",
+      "twitter": "https://x.com/georgettepack",
+      "facebook": "https://www.facebook.com/GeorgettePackaging",
+      "crunchbase": "https://www.crunchbase.com/organization/georgette-packaging"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013,
+    "latestNews": {
+      "title": "In the age of social media, Georgette Packaging knows people will judge food by its box - The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/rob-magazine/article-in-the-age-of-social-media-georgette-packaging-knows-people-will-judge/",
+      "date": "2021-09-24"
+    }
   },
   {
     "id": "yc-lygos",
@@ -939,14 +1000,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lygos",
+      "twitter": "https://x.com/LygosBiotech",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lygos"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2011,
+    "latestNews": {
+      "title": "Lygos and Ginkgo Bioworks Announce Partnership to Optimize Production of Biobased Specialty Chemicals - Lygos",
+      "url": "https://lygos.com/lygos-and-ginkgo-bioworks-announce-partnership-to-optimize-production-of-biobased-specialty-chemicals/",
+      "date": "2022-11-11"
+    }
   },
   {
     "id": "yc-prime-lightworks",
@@ -989,7 +1056,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/prime-lightworks"
     },
     "extra": {},
     "country": "United States",
@@ -1042,14 +1109,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/raptor-maps-inc.",
+      "twitter": "https://x.com/RaptorMaps",
+      "facebook": "https://www.facebook.com/raptormaps",
+      "crunchbase": "https://www.crunchbase.com/organization/raptor-maps",
+      "github": "https://github.com/RaptorMaps"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Raptor Maps Closes $22M Series B",
+      "url": "https://www.axios.com/pro/climate-deals/2022/04/13/raptor-maps-closes-22m-series-b",
+      "date": "2022-04-13"
+    }
   },
   {
     "id": "yc-validere",
@@ -1091,14 +1165,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/10389765",
+      "twitter": "https://x.com/Validere",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/validere-technologies",
+      "github": "https://github.com/ValidereInc"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Validere Raises $43MM to Scale Its All-in-One Commodity Management Platform | Business Wire",
+      "url": "https://www.businesswire.com/news/home/20220315005349/en/Validere-Raises-43MM-to-Scale-Its-All-in-One-Commodity-Management-Platform/",
+      "date": "2022-03-15"
+    }
   },
   {
     "id": "yc-nuvola",
@@ -1150,14 +1231,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nuvola-technology",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/millibatt"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-wright-electric",
@@ -1204,14 +1286,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/wrightelectric",
+      "twitter": "https://x.com/weflywright",
+      "facebook": "https://www.facebook.com/weflywright",
+      "crunchbase": "https://www.crunchbase.com/organization/wright-electric"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Wright Electric Targets 1000 Wh/kg Batteries For Electric Aircraft - CleanTechnica",
+      "url": "https://cleantechnica.com/2023/10/05/wright-electric-targets-1000-wh-kg-batteries-for-electric-aircraft/",
+      "date": "2023-10-05"
+    }
   },
   {
     "id": "yc-solugen",
@@ -1239,7 +1328,7 @@
       "yc-winter-2017"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -1266,14 +1355,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/solugen",
+      "twitter": "https://x.com/solugen",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/solugen"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "LPO Announces Conditional Commitment to Solugen’s Bioforge Marshall for Sustainable Biomanufacturing | Department of Energy",
+      "url": "https://www.energy.gov/lpo/articles/lpo-announces-conditional-commitment-solugens-bioforge-marshall-sustainable",
+      "date": "2024-06-13"
+    }
   },
   {
     "id": "yc-buypower",
@@ -1309,7 +1405,7 @@
     ],
     "founders": [
       {
-        "name": "OJIMA BENJAMIN UFARUNA",
+        "name": "Ojima Benjamin Ufaruna",
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/ojima-benjamin-ufaruna-16a47714",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a45ca7e1b5ca8c56f772a10ebf51d1d2c3fa586a.jpg"
@@ -1322,20 +1418,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/buypower-inc",
+      "twitter": "https://x.com/buypowerng",
+      "facebook": "https://www.facebook.com/buyelectricity",
+      "crunchbase": "https://www.crunchbase.com/organization/buypower"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-sunfolding",
     "source": "yc",
     "name": "Sunfolding",
-    "description": "Sunfolding builds next generation infrastructure for solar farms.  By…",
+    "description": "Sunfolding builds next generation infrastructure for solar farms. By…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d2a2011cd8d88972eec582c9fa98805864f2373f.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/sunfolding",
@@ -1371,10 +1468,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sunfoldinginc",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sunfolding"
     },
     "extra": {},
     "country": "United States",
@@ -1424,14 +1521,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nobellfoods",
+      "twitter": "https://x.com/Nobellfoods",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Non-dairy queen: Magi Richani's vegan cheese tastes like the real thing",
+      "url": "https://www.redbull.com/gb-en/theredbulletin/nobell-foods-vegan-cheese",
+      "date": "2023-01-13"
+    }
   },
   {
     "id": "yc-releaf-earth",
@@ -1486,14 +1589,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/releaf-africa",
+      "twitter": "https://x.com/ReleafAfrica",
+      "facebook": "https://www.facebook.com/releaf.africa",
+      "crunchbase": "https://www.crunchbase.com/organization/releaf"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "How this Nigerian-American founder raised over $10 million for his agritech startup",
+      "url": "https://techpoint.africa/2023/01/26/releaf-ikenna-nzewi-venture-capital/",
+      "date": "2023-01-26"
+    }
   },
   {
     "id": "yc-advano",
@@ -1545,14 +1654,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/advano",
+      "twitter": "https://x.com/advanotech",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/advano"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-pyka",
@@ -1615,14 +1725,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/18059383",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pyka"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "World's largest pilotless cargo drone Pyka zips $40M Series B to spread wings in defense — TFN",
+      "url": "https://techfundingnews.com/pyka-raises-40m-to-expand-autonomous-electric-aircraft/",
+      "date": "2024-09-23"
+    }
   },
   {
     "id": "yc-airthium",
@@ -1673,14 +1789,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/airthium",
+      "twitter": "https://x.com/airthium",
+      "facebook": "https://www.facebook.com/airthium",
+      "crunchbase": "https://www.crunchbase.com/organization/airthium"
     },
     "extra": {},
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Y-Combinator Backed Airthium's Breakthrough Engine Aims to Replace Fossil Fuels and Decarbonize Industrial Heat and Power Generation",
+      "url": "https://finance.yahoo.com/news/y-combinator-backed-airthiums-breakthrough-201942587.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAEVTITX-wtgL9T6MoT-NG6RL2m4IQgZOqDAlNw6CSHyWw9-KUGkA1mo0iiQx2fUSwyNxwS6q4PWtH7cnD2PzEX5TwPKJg_CxyhbSm2SsDYubzk0tXqCWWIfqn_2Jo_NU-aYwrrWu0MzHSiiQB35m_Osk8LEa1Gw3ylTFtVGFh-AW",
+      "date": "2023-05-09"
+    }
   },
   {
     "id": "yc-waterfx",
@@ -1727,9 +1849,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/AaronMandell",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/waterfx"
     },
     "extra": {},
     "country": "United States",
@@ -1788,10 +1910,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ovipost",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ovipost"
     },
     "extra": {},
     "country": "United States",
@@ -1843,13 +1965,21 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/aerones_com",
+      "facebook": "https://www.facebook.com/aeronescom",
+      "crunchbase": "https://www.crunchbase.com/organization/aerones",
+      "github": "https://github.com/Aerones-com"
     },
     "extra": {},
     "country": "Latvia",
     "alsoIn": [],
+    "founded": 2015,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Y-Combinator-backed Aerones ropes in $30M to transform wind energy maintenance industry via robots — TFN",
+      "url": "https://techfundingnews.com/y-combinator-backed-aerones-ropes-in-30m-to-transform-wind-energy-maintenance-industry-via-robots/",
+      "date": "2023-01-16"
+    },
     "rounds": [
       {
         "date": "2025-06-03",
@@ -1984,16 +2114,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/c16bio",
+      "twitter": "https://x.com/C16Bio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/c16-biosciences"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Startup brewing waste to replace palm oil gets Gates Foundation cash | TechCrunch",
+      "url": "https://techcrunch.com/2024/01/25/startup-brewing-waste-to-replace-palm-oil-gets-gates-foundation-cash/",
+      "date": "2024-01-25"
+    }
   },
   {
     "id": "yc-spero-foods",
@@ -2036,14 +2172,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spero-foods",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/spero-foods-los-angeles-california"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-rebellyous-foods",
@@ -2089,14 +2226,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/rebellyousfoods",
+      "twitter": "https://x.com/RebellyousFoods",
+      "facebook": "https://www.facebook.com/RebellyousFoods",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-the-good-food-institute",
@@ -2150,13 +2289,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/goodfoodinst",
+      "facebook": "https://www.facebook.com/thegoodfoodinstitute",
+      "crunchbase": "https://www.crunchbase.com/organization/good-food-institute"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-intelline",
@@ -2207,14 +2347,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/34746898",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/intelline",
+      "crunchbase": "https://www.crunchbase.com/organization/intelline"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "openRoles": 1
   },
   {
     "id": "yc-pachama",
@@ -2263,14 +2405,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pachama",
+      "twitter": "https://x.com/pachamainc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pachama",
+      "github": "https://github.com/pachama"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Pachama Increases Series B to $64 Million | Pachama",
+      "url": "https://pachama.com/blog/pachama-increases-series-b-to-64-million/",
+      "date": "2023-12-05"
+    }
   },
   {
     "id": "yc-green-energy-exchange",
@@ -2314,7 +2464,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/green-energy-exchange"
     },
     "extra": {},
     "country": "United States",
@@ -2377,14 +2527,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/project-wren",
+      "twitter": "https://x.com/project_wren",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-valo",
@@ -2436,14 +2588,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ridevalo",
+      "twitter": "https://x.com/ridevalo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/boundary-layer-technologies"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Boundary Layer Technologies reveals prototype of new watercraft",
+      "url": "https://powersportsbusiness.com/latest-news/2023/05/31/boundary-layer-technologies-reveals-prototype-of-new-hydrofoil-watercraft/",
+      "date": "2023-05-31"
+    }
   },
   {
     "id": "yc-heart-aerospace",
@@ -2489,14 +2647,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/heart-aerospace",
+      "twitter": "https://x.com/heartaerospace",
+      "facebook": "https://www.facebook.com/heartaerospace",
+      "crunchbase": "https://www.crunchbase.com/organization/heart-aerospace"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "The Largest Battery-Electric Plane Ever Made Has Flown For The First Time",
+      "url": "https://www.engadget.com/2236248/the-largest-battery-electric-plane-ever-made-has-flown-for-the-first-time/",
+      "date": "2026-08-13"
+    },
     "rounds": [
       {
         "date": "2024-02-01",
@@ -2589,9 +2754,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/traverseAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/traverse-technologies"
     },
     "extra": {},
     "country": "Singapore",
@@ -2644,7 +2809,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/saratoga-energy-research-partners"
     },
     "extra": {},
     "country": "United States",
@@ -2692,14 +2857,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/27119825",
+      "twitter": "https://x.com/ampup_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ampup"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-shiok-meats",
@@ -2753,14 +2920,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/shiokmeats",
+      "twitter": "https://x.com/shiokmeats",
+      "facebook": "https://www.facebook.com/shiokmeats",
+      "crunchbase": "https://www.crunchbase.com/organization/shiok-meats"
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-prometheus",
@@ -2803,14 +2971,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/prometheusfuels",
+      "twitter": "https://x.com/prometheusfuels",
+      "facebook": "https://www.facebook.com/prometheusfuels",
+      "crunchbase": "https://www.crunchbase.com/organization/prometheus-2373"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Prometheus Just Changed Energy and Fuels Forever",
+      "url": "https://prometheusfuels.com/news/prometheus-just-changed-energy-and-fuels-forever",
+      "date": "2025-08-29"
+    }
   },
   {
     "id": "yc-eclipse-foods",
@@ -2861,14 +3036,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/eclipse-foods",
+      "twitter": "https://x.com/eclipse_foods",
+      "facebook": "https://www.facebook.com/eclipsefoodsco",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Eclipse Foods isn’t out to substitute dairy — it’s on a mission to replace it – TechCrunch",
+      "url": "https://techcrunch.com/2022/06/28/eclipse-foods-isnt-out-to-substitute-dairy-its-on-a-mission-to-replace-it/",
+      "date": "2022-06-28"
+    }
   },
   {
     "id": "yc-genecis-bio",
@@ -2915,14 +3097,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/genecis-envirotech-inc.",
+      "twitter": "https://x.com/gbioindustries",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/genecis-envirotech"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Genecis Bioindustries raises $10M to commercialize bioplastics products - Canadian Biomass Magazine",
+      "url": "https://www.canadianbiomassmagazine.ca/genecis-raises-10m-to-commercialize-bioplastics-products/",
+      "date": "2022-08-09"
+    }
   },
   {
     "id": "yc-kitekraft",
@@ -2961,7 +3149,8 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/maximilian-isensee-621711175/",
         "bio": "Renewable energy engineer. Co-founder of climate NGO \"Protect Our Winters Germany\". Former start-up consultant at Karlsruhe Institute of Technology. Working on solving climate change.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b466718f13c023c9a3c0a1a132025b002554355.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b466718f13c023c9a3c0a1a132025b002554355.jpg",
+        "active": false
       },
       {
         "name": "Christoph Drexler",
@@ -2969,25 +3158,41 @@
         "linkedin": "https://www.linkedin.com/in/christoph-drexler-78173a87/",
         "twitter": "https://twitter.com/zembobembo",
         "bio": "Graduated in mechanical engineering at Technical University of Munich. Delved into aerodynamics in master thesis optimizing Kitekraft's airfoils. Heavy interest in sustainability and technological advances tackling climate change, to which the solutions lie in the \"We\", not in the \"I\".",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83a06e83d3e655aaa73923b07dd029fa26dabd62.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83a06e83d3e655aaa73923b07dd029fa26dabd62.jpg",
+        "active": false
       },
       {
         "name": "André Frirdich",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/andr%C3%A9-frirdich-42257715b/",
         "bio": "Aerodynamics engineer, graduated from Technical University of Munich. Focused on aircraft, helicopter, and wind turbine technology. Wrote master thesis about flying wind turbine aerodynamics optimization. Personal motivation powered by the vision of changing the world's energy generation.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83d6fdbba09c9df90224676d54424126b464fb9f.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83d6fdbba09c9df90224676d54424126b464fb9f.jpg",
+        "active": false
+      },
+      {
+        "name": "Florian Stappenbeck (Bauer)",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/floba/",
+        "bio": "Electrical and control engineer. Electrical Engineering PhD on \"Multidisciplinary Optimization of Drag Power Kites\" from Technical University of Munich. Published more than a dozen of research papers about flying wind turbine technology. Inventor of 5 patents pending. Passionate about renewable energies and anything that flies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f97c61896e1d3043a8fbaa3da84001a2e9981e42.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/kitekraft",
+      "twitter": "https://x.com/kiteKRAFT_tech",
+      "facebook": "https://www.facebook.com/kitekraft.tech",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
     "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Kitekraft Blog: Kitekraft Connects Flying Wind Turbine Demonstrator to Public Grid",
+      "url": "https://www.kitekraft.de/blog/kitekraft-connects-flying-wind-turbine-demonstrator-to-public-grid",
+      "date": "2023-11-06"
+    },
     "rounds": [
       {
         "date": "2022-12-12",
@@ -3042,14 +3247,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/18228179",
+      "twitter": "https://x.com/earthaiexplore",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/earth-ai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Now do you believe me? Earth AI strikes gold … and copper and tungsten",
+      "url": "https://www.forbes.com.au/covers/entrepreneurs/earth-ai-roman-teslyuk-copper-gold-strike/",
+      "date": "2026-11-18"
+    }
   },
   {
     "id": "yc-gaiascope",
@@ -3095,14 +3306,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gaiascope",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-stratumai",
@@ -3164,7 +3376,8 @@
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-sinai",
@@ -3213,14 +3426,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sinai-technologies-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-talyn-air",
@@ -3274,14 +3489,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/talyn-air",
+      "twitter": "https://x.com/TalynAir",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/talyn-air"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-atmo",
@@ -3337,16 +3553,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/atmo-ai",
+      "twitter": "https://x.com/atmo_ai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/atmo-ai"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Winds of change: How AI could revolutionize weather forecasting - ABC7 New York",
+      "url": "https://abc7ny.com/artificial-intelligence-ai-weather-forecasting-atmos/14434266/",
+      "date": "2024-02-18"
+    }
   },
   {
     "id": "yc-powerx",
@@ -3397,7 +3619,9 @@
     "country": "United States",
     "alsoIn": [
       "antler"
-    ]
+    ],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-living-carbon",
@@ -3439,14 +3663,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/living-carbon",
+      "twitter": "https://x.com/living_carbon",
+      "facebook": "https://www.facebook.com/Living-Carbon-100323281604633",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Living Carbon Announces Agreement with Microsoft for 1.4 Million Tonnes of Carbon Removal from Reforestation of Former Mine Lands in Appalachia",
+      "url": "https://finance.yahoo.com/news/living-carbon-announces-agreement-microsoft-120000460.html",
+      "date": "2025-04-21"
+    }
   },
   {
     "id": "yc-zitara-technologies-inc",
@@ -3495,14 +3726,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/78458532",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Zitara Raises $12M Series A to Make Batteries Safer and More Profitable | Business Wire",
+      "url": "https://www.businesswire.com/news/home/20220823005180/en/Zitara-Raises-12M-Series-A-to-Make-Batteries-Safer-and-More-Profitable",
+      "date": "2022-09-19"
+    }
   },
   {
     "id": "yc-hypermile",
@@ -3565,13 +3803,14 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-current-foods",
     "source": "yc",
     "name": "Current Foods",
-    "description": "Impossible foods of seafood. ",
+    "description": "Impossible foods of seafood.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fdcb6798307fecf9cc245f83ea55699ac4a98c39.png",
     "website": "http://currentfoods.com",
     "sourceUrl": "https://www.ycombinator.com/companies/current-foods",
@@ -3609,14 +3848,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/30097055",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Current Foods Raises $18 Million To Accelerate The Expansion Of The ‘Beyond Meat Of Seafood’ Across B2B And Retail",
+      "url": "https://www.forbes.com/sites/douglasyu/2022/06/23/current-foods-raises-18-million-to-accelerate-the-expansion-of-the-beyond-meat-of-seafood-across-b2b-and-retail/?sh=1c73da61227f",
+      "date": "2023-06-23"
+    }
   },
   {
     "id": "yc-statiq",
@@ -3671,20 +3916,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/statiqcharge",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "EV Infra Startup Statiq Raises INR 200 Cr Funding",
+      "url": "https://inc42.com/buzz/statiq-bags-inr-200-cr-in-largest-ev-infra-series-a-round-to-raise-inr-50-cr-in-debt-next-week/",
+      "date": "2022-06-23"
+    }
   },
   {
     "id": "yc-minimum",
     "source": "yc",
     "name": "Minimum",
-    "description": "Helping corporates achieve Net Zero through tech solutions. ",
+    "description": "Helping corporates achieve Net Zero through tech solutions.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b78dcbf965687690921cec75149b2af9b5bd15be.png",
     "website": "https://minimum.com",
     "sourceUrl": "https://www.ycombinator.com/companies/minimum",
@@ -3731,14 +3983,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/minimumeco",
+      "twitter": "https://x.com/minimumhq",
+      "facebook": "https://www.facebook.com/minimum.eco",
+      "crunchbase": "https://www.crunchbase.com/organization/minimum-1181"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "With £1.9M funding, Y Combinator-backed London SaaS startup Minimum wants to offset carbon emissions by 2021 - UKTN (UK Tech News)",
+      "url": "https://www.uktech.news/news/london-saas-startup-minimum-funding-20210616",
+      "date": "2021-06-16"
+    }
   },
   {
     "id": "yc-carbonchain",
@@ -3777,7 +4035,7 @@
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f56db087f128d1cab6f962155762acf2ae380c46.jpg"
       },
       {
-        "name": "ROHEET SHAH",
+        "name": "Roheet Shah",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/roheetshah/",
         "bio": "Roheet began his career launching a housing fund in Damascus, Syria until the civil war forced his evacuation. Later, after years working on oil & gas projects as a consultant for the Boston Consulting Group and managing Amazon UK's smart home business, Roheet realized that he wanted to return to a career with impact at its focus, and thought that there was no better challenge than to tackle the climate crisis.",
@@ -3785,7 +4043,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/carbonchain-io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -3793,6 +4051,13 @@
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "How much does your company pollute? CarbonChain gets $10M Series A to help answer that. | TechCrunch",
+      "url": "https://techcrunch.com/2023/04/25/carbonchain-series-a-climate-disclosure/",
+      "date": "2023-04-25"
+    },
     "rounds": [
       {
         "date": "2023-04-28",
@@ -3810,7 +4075,7 @@
     "id": "yc-future-fields",
     "source": "yc",
     "name": "Future Fields",
-    "description": "We make unmakeable proteins with radical advanced biomanufacturing. ",
+    "description": "We make unmakeable proteins with radical advanced biomanufacturing.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/27598374d1722327901a24bfb15f9fd42bed8beb.png",
     "website": "https://www.futurefields.io/about",
     "sourceUrl": "https://www.ycombinator.com/companies/future-fields",
@@ -3854,14 +4119,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/future-fields-cellular-agriculture",
+      "twitter": "https://x.com/futurefieldsHQ",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/future-fields"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-albedo",
@@ -3913,14 +4180,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/albedo-space",
+      "twitter": "https://x.com/albedo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/albedo"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Albedo to loft Clarity to very low orbit in early 2025 - SpaceNews",
+      "url": "https://spacenews.com/albedo-to-loft-clarity-to-very-low-orbit-in-early-2025/",
+      "date": "2024-06-12"
+    }
   },
   {
     "id": "yc-noya",
@@ -3974,14 +4249,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/noya-carbon",
+      "twitter": "https://x.com/noya_carbon",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "MIT startup has big plans to pull carbon from the air | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/2023/mit-startup-noya-plans-pull-carbon-air-1101",
+      "date": "2023-11-01"
+    }
   },
   {
     "id": "yc-gridware",
@@ -4040,14 +4322,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gridwareinc",
+      "twitter": "https://x.com/GridwareInc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/gridware"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "openRoles": 5,
+    "latestNews": {
+      "title": "Gridware Raises $55 Million Growth Round to Accelerate U.S. Deployments and Support Global Expansion",
+      "url": "https://www.gridware.io/news/gridware-raises-55-million-growth-round-to-accelerate-u-s-deployments-and-support-global-expansion",
+      "date": "2025-11-17"
+    }
   },
   {
     "id": "yc-orbillion-bio",
@@ -4086,17 +4376,31 @@
         "linkedin": "https://www.linkedin.com/in/patriciabubner/",
         "bio": "Patricia Bubner, PhD, is the CEO and founder of Orbillion Bio, a food tech startup pioneering scalable bioprocesses for cultivated meat. With a PhD in Biotechnology, she has led Orbillion from inception to acquisition and has raised over $15M. Her career spans biopharma (Boehringer Ingelheim), battery tech (Sila Nanotechnologies), and global entrepreneurship, fostering strategic partnerships across industries.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/419e2c0427e91e91f0d22d9a41dc31cdc173b1c8.jpg"
+      },
+      {
+        "name": "Patricia Bubner, Phd",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/patriciabubner/",
+        "bio": "Patricia Bubner, PhD, is the CEO and founder of Orbillion Bio, a food tech startup pioneering scalable bioprocesses for cultivated meat. With a PhD in Biotechnology, she has led Orbillion from inception to acquisition and has raised over $15M. Her career spans biopharma (Boehringer Ingelheim), battery tech (Sila Nanotechnologies), and global entrepreneurship, fostering strategic partnerships across industries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/419e2c0427e91e91f0d22d9a41dc31cdc173b1c8.jpg"
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/orbillion",
+      "twitter": "https://x.com/Orbillion1",
+      "facebook": "https://www.facebook.com/Orbillion-109686784161881",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Orbillion raises new capital to de-risk cultivated meat scaleup",
+      "url": "https://agfundernews.com/brief-orbillion-raises-new-capital-for-predictive-modeling-platform-to-de-risk-cultivated-meat-scaleup",
+      "date": "2024-03-14"
+    }
   },
   {
     "id": "yc-remora",
@@ -4138,14 +4442,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/remoracarbon",
+      "twitter": "https://x.com/remoracarbon",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/remora-f760"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Carbon-Capture Startup Remora Sets Sights on Freight Rail",
+      "url": "https://www.wsj.com/articles/carbon-capture-startup-remora-sets-sights-on-freight-rail-3d550192?st=y4CRPu&reflink=desktopwebshare_permalink",
+      "date": "2025-04-28"
+    }
   },
   {
     "id": "yc-enode",
@@ -4199,14 +4510,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/enode-io",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/enode"
     },
     "extra": {},
     "country": "Norway",
     "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "2021 Y-Combinator alum Enode plugs into $15 million, eyes U.S. market expansion - Tech.eu",
+      "url": "https://tech.eu/2022/11/10/2021-y-combinator-alum-enode-plugs-into-15-million-eyes-us-market/",
+      "date": "2022-11-09"
+    },
     "rounds": [
       {
         "date": "2022-11-10",
@@ -4283,14 +4603,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bevo-tech",
+      "twitter": "https://x.com/bevo_tech",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Slovenia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "How Juicy Marbles is raising the steaks in plant-based meat | Food Dive",
+      "url": "https://www.fooddive.com/news/how-juicy-marbles-is-raising-the-steaks-in-plant-based-meat/646594/",
+      "date": "2023-04-17"
+    }
   },
   {
     "id": "yc-moxion-power-co",
@@ -4343,14 +4670,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/moxion-power-co",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/moxion-power-co",
+      "github": "https://github.com/moxion-power"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Moxion nails $100M Series B to replace noxious diesel generators with silent batteries • TechCrunch",
+      "url": "https://techcrunch.com/2022/09/28/moxion-nails-100m-series-b-to-replace-noxious-diesel-generators-with-silent-batteries/",
+      "date": "2022-09-28"
+    }
   },
   {
     "id": "yc-homebreeze",
@@ -4407,14 +4741,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/homebreeze",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Apex Service Partners acquires HomeBreeze",
+      "url": "https://www.crunchbase.com/acquisition/apex-service-partners-acquires-homebreeze--82bc69cf",
+      "date": "2024-11-26"
+    }
   },
   {
     "id": "yc-inbalance",
@@ -4464,7 +4805,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "InBalance Research forecasts demand for energy suppliers to ensure they optimize distribution • TechCrunch",
+      "url": "https://techcrunch.com/2021/03/15/inbalance-research-forecasts-demand-for-energy-suppliers-to-ensure-they-optimize-distribution/",
+      "date": "2021-03-15"
+    }
   },
   {
     "id": "yc-swadesi-way",
@@ -4518,14 +4865,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/swadesiway",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/swadesiway",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-regent",
@@ -4576,14 +4924,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/regentcraft",
+      "twitter": "https://x.com/regentcraft",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "REGENT Craft Raises $240M Series B",
+      "url": "https://www.tectonicdefense.com/regent-craft-raises-240m-series-b/",
+      "date": "2026-08-27"
+    }
   },
   {
     "id": "yc-h3x-technologies",
@@ -4626,14 +4981,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/h3x-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Lockheed Martin Backs Megawatt-class Electric Propulsion Developer H3X | FutureFlight",
+      "url": "https://www.futureflight.aero/news-article/2023-03-01/lockheed-martin-backs-megawatt-class-electric-propulsion-developer-h3x",
+      "date": "2023-03-01"
+    }
   },
   {
     "id": "yc-odys-aviation",
@@ -4686,14 +5048,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/odys-aviation",
+      "twitter": "https://x.com/OdysAviation",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Diana Hu",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "Odys Aviation, formerly Craft Aerospace, raises $12M for its unique VTOL passenger aircraft – TechCrunch",
+      "url": "https://techcrunch.com/2022/02/10/odys-aviation-formerly-craft-aerospace-raises-12m-for-its-unique-vtol-passenger-aircraft/",
+      "date": "2022-02-10"
+    }
   },
   {
     "id": "yc-carbonfact",
@@ -4754,14 +5124,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/75770625",
+      "twitter": "https://x.com/carbonfact",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/carbonfact",
+      "github": "https://github.com/carbonfact"
     },
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Carbonfact is a carbon management platform designed specifically for the fashion industry | TechCrunch",
+      "url": "https://techcrunch.com/2024/04/29/carbonfact-is-a-carbon-management-platform-designed-specifically-for-the-fashion-industry/",
+      "date": "2024-04-29"
+    },
     "rounds": [
       {
         "date": "2024-04-30",
@@ -4841,14 +5219,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/jupe-inc",
+      "twitter": "https://x.com/JupeInc",
+      "facebook": "https://www.facebook.com/jupethereitis",
+      "crunchbase": "https://www.crunchbase.com/organization/jupe"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Jupe wants to solve for X, where X is the 1.5B people without adequate shelter – TechCrunch",
+      "url": "https://techcrunch.com/2021/12/07/jupe-series-a/",
+      "date": "2021-12-07"
+    }
   },
   {
     "id": "yc-solarmente",
@@ -4901,7 +5285,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solarmente",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4911,6 +5295,13 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "SolarMente reached EBITDA profitability with a 300% revenue increase YoY.",
+      "url": "https://www.thenewbarcelonapost.com/solarmente-alcanza-la-rentabilidad-y-cerrara-este-ano-con-7-millones-de-facturacion/",
+      "date": "2024-12-03"
+    },
     "rounds": [
       {
         "date": "2024-03-12",
@@ -4973,14 +5364,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/coulomb-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 9
   },
   {
     "id": "yc-micro-meat",
@@ -5043,7 +5436,13 @@
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "New Partnership Will Grow Micro Meat's Cultivated Meat In Outer Space",
+      "url": "https://www.greenqueen.com.hk/micro-meats-cultivated-meat-outer-space/",
+      "date": "2022-10-10"
+    }
   },
   {
     "id": "yc-perfekto",
@@ -5102,20 +5501,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/perfektomx",
+      "twitter": "https://x.com/perfekto",
+      "facebook": "https://www.facebook.com/perfektomx",
+      "crunchbase": "https://www.crunchbase.com/organization/perfekto"
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Perfekto bags $1.1M to find homes for imperfect produce in Mexico • TechCrunch",
+      "url": "https://techcrunch.com/2022/11/10/perfekto-imperfect-produce-mexico/",
+      "date": "2022-11-10"
+    }
   },
   {
     "id": "yc-enerjazz",
     "source": "yc",
     "name": "Enerjazz",
-    "description": "Making electric vehicle batteries affordable ",
+    "description": "Making electric vehicle batteries affordable",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/01c24744d6258fd6efd2c9b5f35465ca85adc1e0.png",
     "website": "https://www.enerjazz.tech/",
     "sourceUrl": "https://www.ycombinator.com/companies/enerjazz",
@@ -5152,14 +5557,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/18545573",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 31
   },
   {
     "id": "yc-planet-a-foods",
@@ -5213,7 +5620,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/qoaco",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5221,6 +5628,13 @@
     "extra": {},
     "country": "Germany",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Planet A Foods nabs $30M to make tons more cocoa-free chocolate | TechCrunch",
+      "url": "https://techcrunch.com/2024/12/05/planet-a-foods-nabs-30m-to-make-tons-more-cocoa-free-chocolate/",
+      "date": "2024-12-05"
+    },
     "rounds": [
       {
         "date": "2024-12-06",
@@ -5315,14 +5729,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/74744310",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 3
   },
   {
     "id": "yc-heimdal",
@@ -5373,14 +5790,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/72122978",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/heimdal"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Altman-Backed Startup Opens Largest US Facility to Pull Carbon From Air - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2024-08-13/altman-backed-startup-opens-largest-us-facility-to-pull-carbon-from-air?srnd=undefined",
+      "date": "2024-08-13"
+    }
   },
   {
     "id": "yc-heycharge",
@@ -5431,14 +5855,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/heycharge",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/heycharge.io",
+      "crunchbase": "https://www.crunchbase.com/organization/heycharge"
     },
     "extra": {},
     "country": "Germany",
     "alsoIn": [],
+    "founded": 2020,
+    "openRoles": 5,
+    "latestNews": {
+      "title": "HeyCharge’s underground charging solution raises $4.7M Seed led by BMW i Ventures – TechCrunch",
+      "url": "https://techcrunch.com/2022/01/13/heycharges-underground-charging-solution-raises-4-7m-seed-led-by-bmw-i-ventures/",
+      "date": "2022-01-13"
+    },
     "rounds": [
       {
         "date": "2026-02-18",
@@ -5512,14 +5943,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/onsiteproco",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-waterplan",
@@ -5572,14 +6004,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/waterplan-ai",
+      "twitter": "https://x.com/WeAreWaterplan",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/waterplan"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "Making Waves: Waterplan Secures $11M In Funding",
+      "url": "https://www.forbes.com/sites/craigsmith/2023/05/24/making-waves-waterplan-secures-11m-in-funding/?sh=60e79d143a54",
+      "date": "2023-05-24"
+    }
   },
   {
     "id": "yc-ferveret",
@@ -5629,14 +6068,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ferveret",
+      "twitter": "https://x.com/ferveret",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ferveret"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "MIT Uses Ferveret's Adaptive Phase Cooling to Accelerate AI Research on Nuclear Materials",
+      "url": "https://www.businesswire.com/news/home/20261022228005/en/MIT-Uses-Ferverets-Adaptive-Phase-Cooling-to-Accelerate-AI-Research-on-Nuclear-Materials",
+      "date": "2026-10-22"
+    }
   },
   {
     "id": "yc-kapacity-io",
@@ -5694,14 +6140,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kapacity-io",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Kapacity.io is using AI to drive energy and emissions savings for real estate",
+      "url": "https://techcrunch.com/2021/08/23/kapacity-io-is-using-ai-to-drive-energy-and-emissions-savings-for-real-estate/",
+      "date": "2021-08-23"
+    }
   },
   {
     "id": "yc-abatable",
@@ -5753,14 +6205,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/abatable",
+      "twitter": "https://x.com/abatableuk",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Why we started Abatable",
+      "url": "https://www.abatable.com/blog/why-we-started-abatable",
+      "date": "2022-12-21"
+    },
     "rounds": [
       {
         "date": "2023-04-14",
@@ -5830,7 +6289,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Phykos's carbon-capturing robotic seaweed farms",
+      "url": "https://www.fastcompany.com/90680321/these-carbon-capturing-robotic-seaweed-farms-are-like-planting-forests-in-the-ocean",
+      "date": "2021-09-27"
+    }
   },
   {
     "id": "yc-canopi",
@@ -5877,14 +6343,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/canopi-financial",
+      "twitter": "https://x.com/CanopiHQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-charge-robotics",
@@ -5943,7 +6410,15 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 15,
+    "latestNews": {
+      "title": "Making solar projects cheaper and faster with portable factories | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/2025/charge-robotics-makes-solar-projects-cheaper-faster-portable-factories-0312",
+      "date": "2025-03-12"
+    }
   },
   {
     "id": "yc-wyvern",
@@ -6011,14 +6486,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/wyvern-space",
+      "twitter": "https://x.com/WyvernSpace",
+      "facebook": "https://www.facebook.com/WyvernSpace",
+      "crunchbase": "https://www.crunchbase.com/organization/wyvern-d3f9"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Hyperspectral imagery startup Wyvern looks to raise US presence with $6M raise",
+      "url": "https://techcrunch.com/2024/10/17/hyperspectral-imagery-startup-wyvern-looks-to-raise-us-presence-with-6m-raise/",
+      "date": "2024-10-18"
+    }
   },
   {
     "id": "yc-pelm",
@@ -6063,14 +6545,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pelm",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-perl-street",
@@ -6111,14 +6595,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/perl-street",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/perl-street-inc"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-brown-foods",
@@ -6176,14 +6661,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/brownfoods",
+      "twitter": "https://x.com/BrownFoods1",
+      "facebook": "https://www.facebook.com/Brown-Foods-104185258844761",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "First Lab-Grown Whole Cow’s Milk To Debut In The U.S.",
+      "url": "https://www.forbes.com/sites/daphneewingchow/2025/02/24/first-lab-grown-whole-cows-milk-to-debut-in-the-us/",
+      "date": "2025-02-24"
+    }
   },
   {
     "id": "yc-seabound",
@@ -6230,7 +6721,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seabound",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -6238,6 +6729,13 @@
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Shipping is one of the world’s dirtiest industries – could this invention finally clean up cargo fleets? | Shipping emissions | The Guardian",
+      "url": "https://www.theguardian.com/environment/2025/jun/26/global-shipping-emissions-invention-clean-up-cargo-fleets-net-zero",
+      "date": "2025-06-25"
+    },
     "rounds": [
       {
         "date": "2025-08-21",
@@ -6288,14 +6786,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/phasebiolabs",
+      "twitter": "https://x.com/PhaseBiolabs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/phase-biolabs"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Breakthrough Energy Expands its Global Fellowship Program | Breakthrough Energy",
+      "url": "https://breakthroughenergy.org/news/breakthrough-energy-expands-its-global-fellowship-program/",
+      "date": "2022-12-13"
+    }
   },
   {
     "id": "yc-posh",
@@ -6339,14 +6844,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/poshenergy",
+      "twitter": "https://x.com/Posh_Energy",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Diana Hu",
+    "openRoles": 5,
+    "latestNews": {
+      "title": "Posh raises $3.8M seed round to automate EV battery recycling",
+      "url": "https://www.prnewswire.com/news-releases/posh-raises-3-8m-seed-round-to-automate-ev-battery-recycling-301573426.html",
+      "date": "2022-06-23"
+    }
   },
   {
     "id": "yc-alga-biosciences",
@@ -6402,14 +6915,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alga-biosciences",
+      "twitter": "https://x.com/algabiosciences",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alga-biosciences"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Alga Biosciences wants to help climate change, one bovine burp at a time | TechCrunch",
+      "url": "https://techcrunch.com/2023/04/06/alga-biosciences-series-seed/",
+      "date": "2023-04-06"
+    }
   },
   {
     "id": "yc-aklimate",
@@ -6468,14 +6988,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/aklimate",
+      "twitter": "https://x.com/aklimate_",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-smarthelio",
@@ -6527,14 +7049,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/29293626",
+      "twitter": "https://x.com/smarthelioIOT",
+      "facebook": "https://www.facebook.com/SmartHelioIOTSmartHelio",
+      "crunchbase": "https://www.crunchbase.com/organization/smarthelio"
     },
     "extra": {},
     "country": "Switzerland",
     "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "How SmartHelio aims to fix solar panels before they break • TechCrunch",
+      "url": "https://techcrunch.com/2022/12/14/smarthelio-predictive-maintenance/",
+      "date": "2022-12-14"
+    },
     "rounds": [
       {
         "date": "2026-06-18",
@@ -6582,7 +7111,7 @@
     "id": "yc-carbon-crusher",
     "source": "yc",
     "name": "Carbon Crusher",
-    "description": "We make carbon negative roads ",
+    "description": "We make carbon negative roads",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7ddd36922b1efc5e66f5480f6f6c3596538827eb.png",
     "website": "https://www.carboncrusher.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/carbon-crusher",
@@ -6632,14 +7161,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/carboncrusher",
+      "twitter": "https://x.com/carbon_crusher",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Carbon Rover | Carbon Crusher",
+      "url": "https://www.carboncrusher.com/news/carbon-rover",
+      "date": "2025-11-20"
+    }
   },
   {
     "id": "yc-unravel-carbon",
@@ -6686,14 +7222,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/unravelcarbon",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "‘There’s a lack of urgency among companies in achieving net zero targets’: Unravel Carbon’s Grace Sai | e27",
+      "url": "https://e27.co/urgency-to-achieve-net-zero-targets-is-lacking-unravel-carbon-20221004/",
+      "date": "2022-10-04"
+    }
   },
   {
     "id": "yc-glow-energy",
@@ -6745,14 +7289,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/glowenergy",
+      "twitter": "https://x.com/getglowenergy",
+      "facebook": "https://www.facebook.com/getglowenergy",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-olympus-auto",
@@ -6808,21 +7354,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/olympian-motors",
+      "twitter": "https://x.com/OlympusAuto_",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/olympian-motors"
     },
     "extra": {},
     "firstSeen": "2026-12-08",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 8
   },
   {
     "id": "yc-impossible-metals",
     "source": "yc",
     "name": "Impossible Metals",
-    "description": "Underwater robotic vehicles that collect  battery metals responsibly",
+    "description": "Underwater robotic vehicles that collect battery metals responsibly",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ea0fdeea1c74c026930139320ca3eca24d80b7f3.png",
     "website": "https://impossiblemetals.com",
     "sourceUrl": "https://www.ycombinator.com/companies/impossible-metals",
@@ -6879,14 +7427,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/74093268",
+      "twitter": "https://x.com/ImpossMetals",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/impossible-mining"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "This massive robot is designed to harvest EV metals from the ocean | FastCompany",
+      "url": "https://www.fastcompany.com/90822101/massive-robot-ev-metals-ocean-sustainably",
+      "date": "2022-12-13"
+    }
   },
   {
     "id": "yc-offbeast",
@@ -6934,14 +7489,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/83347305",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "latestNews": {
+      "title": "Mooji is 3D printing plant-based meat – TechCrunch",
+      "url": "https://techcrunch.com/2022/05/03/mooji-is-3d-printing-plant-based-meat/",
+      "date": "2022-05-03"
+    }
   },
   {
     "id": "yc-airmyne",
@@ -6991,8 +7552,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/77735406",
+      "twitter": "https://x.com/AirMyneCO2",
       "facebook": "",
       "crunchbase": ""
     },
@@ -7000,7 +7561,14 @@
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "AirMyne taps geothermal energy to scale direct air carbon capture | TechCrunch",
+      "url": "https://techcrunch.com/2024/03/20/airmyne-seed-round/",
+      "date": "2024-03-20"
+    }
   },
   {
     "id": "yc-pina-earth",
@@ -7052,14 +7620,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pina-de",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Pina Earth gets seed backing to grow sustainable forestry carbon credits",
+      "url": "https://techcrunch.com/2022/07/05/pina-earth-seed/",
+      "date": "2022-07-05"
+    }
   },
   {
     "id": "yc-korrai",
@@ -7112,14 +7687,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/korrai",
+      "twitter": "https://x.com/KorrAITech",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/korrai"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "latestNews": {
+      "title": "Asset Owners' Perspective: Understanding Site Condition Risks in Data center Construction",
+      "url": "https://www.korrai.com/blog/asset-owners-perspective-understanding-site-condition-risks-in-hyperscale-construction",
+      "date": "2026-06-10"
+    }
   },
   {
     "id": "yc-revoy",
@@ -7174,7 +7755,9 @@
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2020,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-phoenix-hydrogen",
@@ -7229,14 +7812,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/72630957",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-remi",
@@ -7292,14 +7877,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/remilabs",
+      "twitter": "https://x.com/remilabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Brad Flora",
+    "openRoles": 4
   },
   {
     "id": "yc-paces",
@@ -7354,14 +7942,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/pacesai",
+      "twitter": "https://x.com/paces_ai",
+      "facebook": "https://www.facebook.com/pacesaico",
+      "crunchbase": "https://www.crunchbase.com/organization/paces-ai"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "Roadmap: The AI data center stack | Bessemer Venture Partners",
+      "url": "https://www.bvp.com/atlas/roadmap-the-ai-data-center-stack",
+      "date": "2026-05-17"
+    }
   },
   {
     "id": "yc-birch-biosciences",
@@ -7405,14 +8001,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/birch-biosciences-llc",
+      "twitter": "https://x.com/BirchBiosci",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/birch-biosciences"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-voltic",
@@ -7457,14 +8054,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/voltic-shipping",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Harj Taggar",
+    "openRoles": 1
   },
   {
     "id": "yc-alt-tex",
@@ -7516,14 +8116,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alt-tex",
+      "twitter": "https://x.com/thealttex",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Toronto startup aims to turn food waste into clothing",
+      "url": "https://globalnews.ca/video/7477536/toronto-startup-aims-to-turn-food-waste-into-clothing/",
+      "date": "2022-08-04"
+    }
   },
   {
     "id": "yc-seaflight-technologies",
@@ -7568,14 +8174,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seaflight-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-evoly",
@@ -7622,14 +8230,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/evolyenergy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-hedgehog-hedgehogfoods-com",
@@ -7691,7 +8301,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-wand-solar",
@@ -7736,25 +8348,29 @@
         "linkedin": "https://www.linkedin.com/in/idan-shahar/",
         "twitter": "https://twitter.com/sh_idan",
         "bio": "I always operate at the forefront of technology, curious about Kubernetes, App Innovations, Cloud Native, and OSS technologies. I enjoy partnering with developers and C-level executives to realize the value of Cloud Native through, public speaking, communities, and hackathons. I've been a backend developer most of my life, and in the last few years, I helped companies build and modernize Cloud Native applications.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72d905a5a098b2ed28329a16eb8eb3e325efa0b8.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72d905a5a098b2ed28329a16eb8eb3e325efa0b8.jpg",
+        "active": false
       },
       {
         "name": "Itai Peri",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/itayperry/",
         "bio": "I'm super passionate about entrepreneurship, and have been in this area for the past 6 years. I come from a background of Software Engineering and Machine Learning, and love to solve complex problems using these two disciplines. In the past I've been CTO of a B2C startup, and as a Data Scientist in another startup led a project for identifying diseases in trees using advanced Computer Vision algorithms. Nowadays I'm working to help companies better manage their delivery pipelines.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a61f264e74c8443fc4c1b0a0706e7c577c4c7b6.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a61f264e74c8443fc4c1b0a0706e7c577c4c7b6.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wandsolar",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-overflux",
@@ -7806,14 +8422,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/overflux",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-coperniq",
@@ -7864,14 +8482,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/69833957",
+      "twitter": "https://x.com/coperniqinc",
+      "facebook": "https://www.facebook.com/Coperniq",
+      "crunchbase": "https://www.crunchbase.com/organization/coperniq"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Coperniq raises $4M seed round to bring SaaS to solar installers | TechCrunch",
+      "url": "https://techcrunch.com/2023/11/06/coperniq-seed-round",
+      "date": "2023-11-06"
+    }
   },
   {
     "id": "yc-bluedot",
@@ -7921,14 +8546,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bluedottechnologies",
+      "twitter": "https://x.com/thebluedot_co",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "How credit cards are getting in on the electric vehicle spending trend - MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-credit-cards-are-getting-in-on-the-electric-vehicle-spending-trend-11644614659?mod=credit-cards",
+      "date": "2023-02-17"
+    },
     "rounds": [
       {
         "date": "2024-01-22",
@@ -8014,14 +8646,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ruufsolar",
+      "twitter": "https://x.com/Ruufsolar",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ruuf-c403"
     },
     "extra": {},
     "country": "Chile",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Ruuf entra a Y Combinator | DFMAS",
+      "url": "https://dfmas.df.cl/df-mas/punto-de-partida/la-startup-de-paneles-solares-ruuf-logra-entrar-a-y-combinator",
+      "date": "2022-11-18"
+    }
   },
   {
     "id": "yc-choppy",
@@ -8077,14 +8716,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/momentumfoods",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "The popping of the cheap-money bubble took plant-based meat with it: 'Worse-tasting products that aren't healthier than the real thing' | Fortune",
+      "url": "https://fortune.com/2024/02/17/why-plant-based-meat-decline-peak-everything-bubble/",
+      "date": "2024-02-17"
+    }
   },
   {
     "id": "yc-outsail-technologies",
@@ -8146,14 +8792,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/outsail-shipping",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-stralis-aircraft",
@@ -8205,14 +8853,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/stralis-aircraft",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-atmeto",
@@ -8260,14 +8910,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/atmeto",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-hylight",
@@ -8324,7 +8976,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hylightaero",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8332,6 +8984,14 @@
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2022,
+    "partner": "Nicolas Dessaigne",
+    "openRoles": 11,
+    "latestNews": {
+      "title": "French startup HyLight raises €13 million to build autonomous airships",
+      "url": "https://www.aerotime.aero/articles/french-startup-hylight-raises-e13-million-to-build-autonomous-airships",
+      "date": "2026-10-12"
+    },
     "rounds": [
       {
         "date": "2026-10-12",
@@ -8411,14 +9071,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ohmic-biosciences",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-guac",
@@ -8468,14 +9129,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/guac-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tom Blomfield",
+    "latestNews": {
+      "title": "How the Produce Aisle Inspired a Grocery Tech Startup",
+      "url": "https://progressivegrocer.com/exclusive-how-produce-aisle-inspired-grocery-tech-startup",
+      "date": "2024-01-02"
+    }
   },
   {
     "id": "yc-line-build",
@@ -8527,14 +9195,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/line-build",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Our favorite startups from YC’s Summer 2023 Demo Day, Day 1 | TechCrunch",
+      "url": "https://techcrunch.com/2023/09/06/ycombinator-demo-day-one-summer-2023/",
+      "date": "2023-09-06"
+    }
   },
   {
     "id": "yc-orbio-earth",
@@ -8584,20 +9259,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/orbioearth",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/orbio"
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Orbio Earth finds methane leaks that could cost oil companies billions this year | TechCrunch",
+      "url": "https://techcrunch.com/2024/03/13/orbio-earth-seed-round/",
+      "date": "2024-03-13"
+    }
   },
   {
     "id": "yc-precip",
     "source": "yc",
     "name": "Precip",
-    "description": "High precision AI weather ",
+    "description": "High precision AI weather",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ce5bdc762563a51d03ff83ec08044222b14c450e.png",
     "website": "https://precip.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/precip",
@@ -8642,13 +9324,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/getprecip",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/precip"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Garry Tan"
   },
   {
     "id": "yc-ligo-biosciences",
@@ -8711,14 +9395,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ligo-biosciences",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Ligo-Biosciences"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Show HN: An open-source implementation of AlphaFold3 | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=41448439",
+      "date": "2024-09-20"
+    }
   },
   {
     "id": "yc-spark",
@@ -8770,14 +9462,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sparkhqai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 2
   },
   {
     "id": "yc-sorcerer",
@@ -8837,14 +9532,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sorcerercorp",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sorcerer",
+      "github": "https://github.com/sorcerer-corp"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Y Combinator startup Sorcerer raises $3.9M to launch more weather balloon",
+      "url": "https://www.axios.com/pro/climate-deals/2025/06/12/sorcerer-seed-weather-balloons",
+      "date": "2025-06-12"
+    }
   },
   {
     "id": "yc-silurian",
@@ -8889,16 +9592,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/silurianai",
+      "twitter": "https://x.com/SilurianAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/silurian-ai"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2024,
+    "openRoles": 1,
+    "latestNews": {
+      "title": "AI Startups Urge Congress to Preserve Access to Weather Data",
+      "url": "https://www.riskmarketnews.com/ai-startups-urge-congress-to-preserve-access-to-weather-data/",
+      "date": "2025-07-21"
+    }
   },
   {
     "id": "yc-networkocean",
@@ -8952,14 +9663,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/networkocean",
+      "twitter": "https://x.com/Network_Ocean_",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "openRoles": 1
   },
   {
     "id": "yc-plume",
@@ -9010,7 +9723,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/plumefinder",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9018,6 +9731,13 @@
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2024,
+    "partner": "David Lieb",
+    "latestNews": {
+      "title": "[L’acteur de la semaine] « Plume » facilite l’accès des développeurs au foncier – pv magazine France",
+      "url": "https://www.pv-magazine.fr/2025/08/25/lacteur-de-la-semaine-plume-facilite-lacces-des-developpeurs-au-foncier/",
+      "date": "2025-08-24"
+    },
     "rounds": [
       {
         "date": "2026-04-09",
@@ -9085,14 +9805,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/103812625",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/mobility-solutions-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "latestNews": {
+      "title": "From a MARTA Pilot to a London Tech Investment: AI Transit Planning Software’s Journey Started in Atlanta – Global Atlanta",
+      "url": "https://www.globalatlanta.com/from-a-marta-pilot-to-a-london-tech-investment-ai-transit-planning-softwares-journey-started-in-atlanta/",
+      "date": "2026-11-13"
+    }
   },
   {
     "id": "yc-1849-bio",
@@ -9143,14 +9870,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/1849-bio",
+      "twitter": "https://x.com/1849bio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-starcloud",
@@ -9215,16 +9943,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/starcloudinc",
+      "twitter": "https://x.com/Starcloud_",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/starcloud"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Starcloud raises $170M for space-based data centers, hits $1.1B valuation",
+      "url": "https://www.geekwire.com/2026/orbital-ai-seattle-area-startup-starcloud-hits-1-1b-valuation-to-build-space-based-data-centers/",
+      "date": "2026-03-30"
+    }
   },
   {
     "id": "yc-rimba",
@@ -9268,14 +10004,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rimba-compliance-automation",
+      "twitter": "https://x.com/Rimba_AI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rimba"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-duranium",
@@ -9328,14 +10066,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/duraniumlabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-octapulse",
@@ -9383,14 +10123,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/106495616",
+      "twitter": "https://x.com/tryoctapulse",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jon Xu",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "The Top Bio and Health Startups in YC W26 - The Silicon Valley Post",
+      "url": "https://svpost.com/articles/top-bio-health-startups-yc-w26/",
+      "date": "2026-03-17"
+    }
   },
   {
     "id": "yc-meteoric",
@@ -9442,14 +10190,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/meteoric-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-ryhla",
@@ -9494,6 +10244,13 @@
         "twitter": "https://x.com/sara_elbaghdadi",
         "bio": "CEO of Ryhla (F26) Stanford. Ecole Polytechnique. Building grid intelligence.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/453f92cd3fd74a54541cea0ad956ac5d0eb9d791.jpg"
+      },
+      {
+        "name": "Yassine Guennoun",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/yassine-guennoun/",
+        "bio": "CTO @ Ryhla. Stanford MS, École Polytechnique (X22) Building grid intelligence",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3adff5a0ea80a08c974a908ccfe07993b79c2284.jpg"
       }
     ],
     "social": {
@@ -9504,7 +10261,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-aernata",
@@ -9559,20 +10317,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/aernata",
+      "twitter": "https://x.com/aernata",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/aernata"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-rise-reforming",
     "source": "yc",
     "name": "Rise Reforming",
-    "description": "We turn waste gases into supply-secure chemicals ",
+    "description": "We turn waste gases into supply-secure chemicals",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b908857ac82ef0d2a3b793f89fa198298587f8a.png",
     "website": "https://rise-reforming.com/home",
     "sourceUrl": "https://www.ycombinator.com/companies/rise-reforming",
@@ -9625,7 +10386,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/risereforming",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9634,7 +10395,9 @@
     "country": "United States",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2024,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-molagri",
@@ -9685,14 +10448,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/molagri",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Molagri raises $5.8m to build ‘updatable’ biopesticides",
+      "url": "https://agfundernews.com/molagri-raises-5-8m-to-build-updatable-biopesticides",
+      "date": "2026-10-14"
+    }
   },
   {
     "id": "yc-olympian-motors",
@@ -9725,7 +10496,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 10,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "founders": [
       {

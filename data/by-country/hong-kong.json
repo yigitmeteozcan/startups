@@ -319,16 +319,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/9gag",
+      "twitter": "https://x.com/9GAG",
+      "facebook": "https://www.facebook.com/9GAG",
+      "crunchbase": "https://www.crunchbase.com/organization/9gag",
+      "github": "https://github.com/9gag"
     },
     "extra": {},
     "country": "Hong Kong",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2007
   },
   {
     "id": "yc-teamnote",
@@ -378,14 +380,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/teamnote",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/teamnoteapp",
+      "crunchbase": "https://www.crunchbase.com/organization/teamnote"
     },
     "extra": {},
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-branch8",
@@ -431,7 +434,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/branch8"
     },
     "extra": {},
     "country": "Hong Kong",
@@ -490,11 +493,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/mailtime"
     },
     "extra": {},
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-aurabeat",
@@ -542,14 +546,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aurabeat-technology-limited",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-dimorder",
@@ -602,14 +607,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/dimorder",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/dimorder",
+      "crunchbase": "https://www.crunchbase.com/organization/infinity-technology-corporation-limited"
     },
     "extra": {},
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-general-learning",
@@ -667,14 +674,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/revision-dojo",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "RevisionDojo (formerly StudyDojo) raises $3.4M to supercharge AI-first learning | RevisionDojo",
+      "url": "https://www.revisiondojo.com/fundraise",
+      "date": "2025-03-14"
+    }
   },
   {
     "id": "500-9gag",
@@ -708,10 +722,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/9gag",
+      "twitter": "https://x.com/9GAG",
+      "facebook": "https://www.facebook.com/9GAG",
+      "crunchbase": "https://www.crunchbase.com/organization/9gag",
+      "github": "https://github.com/9gag"
     },
     "extra": {
       "country": "Hong Kong"
@@ -739,7 +754,7 @@
     "programSlugs": [
       "500"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1029,10 +1044,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/freed-group/",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/TravelFlan",
+      "crunchbase": "https://www.crunchbase.com/organization/travelflan"
     },
     "extra": {
       "country": "Hong Kong"
@@ -1431,7 +1446,7 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "andy ann",
+        "name": "Andy Ann",
         "role": "",
         "linkedin": ""
       },
@@ -2405,7 +2420,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/spaceshiphk/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""

@@ -25,7 +25,7 @@
       "yc-winter-2014"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "acquired",
@@ -50,14 +50,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/getcruise",
+      "twitter": "https://x.com/Cruise",
+      "facebook": "https://www.facebook.com/cruiseautomation",
+      "crunchbase": "https://www.crunchbase.com/organization/cruise"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013,
+    "latestNews": {
+      "title": "Cruise's CEO says self-driving cars will soon take over roads | Fortune",
+      "url": "https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/",
+      "date": "2023-03-16"
+    }
   },
   {
     "id": "yc-robby-technologies",
@@ -107,9 +113,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/robby_tech",
+      "facebook": "https://www.facebook.com/robbytechnologies",
+      "crunchbase": "https://www.crunchbase.com/organization/robby-technologies"
     },
     "extra": {},
     "country": "United States",
@@ -173,14 +179,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/yoshimobility",
+      "twitter": "https://x.com/yoshimobility",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/yoshi"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Yoshi Mobility Brings Mobile EV Charging To Fleets",
+      "url": "https://www.forbes.com/sites/edgarsten/2024/05/20/yoshi-mobility-brings-mobile-ev-charging-to-fleets/?sh=5abcab03732f",
+      "date": "2024-05-20"
+    }
   },
   {
     "id": "yc-volansi",
@@ -225,14 +237,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/volansi",
+      "twitter": "https://x.com/volans_i",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/volans-i",
+      "github": "https://github.com/volansi"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Volansi makes autonomous drone delivery between two ships - DroneDJ",
+      "url": "https://dronedj.com/2021/08/02/volansi-ship-to-ship-autonomous-drone-delivery/",
+      "date": "2021-08-02"
+    }
   },
   {
     "id": "yc-avion",
@@ -282,7 +300,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-nextera-robotics-didge-ai",
@@ -346,7 +365,10 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "partner": "Gustaf Alstromer",
+    "openRoles": 6
   },
   {
     "id": "yc-faction",
@@ -396,20 +418,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/faction-technology",
+      "twitter": "https://x.com/factionmoto",
+      "facebook": "https://www.facebook.com/factiontechnology",
+      "crunchbase": "https://www.crunchbase.com/organization/faction-65b7"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Faction Launches Self-Driving Light EV Services in Houston, Texas, Revolutionizing Curbside Delivery Operations",
+      "url": "https://www.prnewswire.com/news-releases/faction-launches-self-driving-light-ev-services-in-houston-texas-revolutionizing-curbside-delivery-operations-302190546.html",
+      "date": "2024-07-08"
+    }
   },
   {
     "id": "yc-pide-directo",
     "source": "yc",
     "name": "Pide Directo",
-    "description": "One-stop-shop for restaurants to operate and grow their business. ",
+    "description": "One-stop-shop for restaurants to operate and grow their business.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/df56230ce2bac3a311899bbbf9f4279722e68ff6.png",
     "website": "http://pidedirecto.mx",
     "sourceUrl": "https://www.ycombinator.com/companies/pide-directo",
@@ -467,14 +496,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pidedirecto",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/pidedirecto.mx",
+      "crunchbase": "https://www.crunchbase.com/organization/pidedirecto"
     },
     "extra": {},
     "country": "Mexico",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Harj Taggar",
+    "latestNews": {
+      "title": "PideDirecto bags $5.25M; aims to be ‘Shopify with 30-minute deliveries’ – TechCrunch",
+      "url": "https://techcrunch.com/2021/10/07/pidedirecto-bags-5-25m-aims-to-be-shopify-with-30-minute-deliveries/",
+      "date": "2021-10-07"
+    }
   },
   {
     "id": "yc-rownd",
@@ -522,7 +558,7 @@
       {
         "name": "Matt Hamann",
         "role": "Founder",
-        "linkedin": "",
+        "linkedin": "https://github.com/in/mhamann",
         "twitter": "https://x.com/mhamann",
         "bio": "Matt is a co-founder and the CTO of LlamaFarm. He has over a decade of experience building enterprise-scale cloud applications at IBM. Matt earned a bachelor's degree in Information Systems Management from Bob Jones University and a master's degree in the same field from Carnegie Mellon University. He loves solving challenging, painful problems for customers large and small. In his spare time, he contributes to open-source and is the primary maintainer for https://www.npmjs.com/package/nconf.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aa0c9fc0e1bd4ed867fbb1eb4e6321d350f61cf5.jpg",
@@ -538,14 +574,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rownd",
+      "twitter": "https://x.com/RowndAI",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rownd",
+      "github": "https://github.com/llama-farm"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Rownd Launches Economical, Autonomous Drones to Keep America Safe",
+      "url": "https://www.businesswire.com/news/home/20261014768720/en/Rownd-Launches-Economical-Autonomous-Drones-to-Keep-America-Safe",
+      "date": "2026-10-14"
+    }
   },
   {
     "id": "yc-streamline-systems",
@@ -595,13 +639,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/143895601",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Grey Baker",
+    "openRoles": 1
   }
 ]

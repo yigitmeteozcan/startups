@@ -3,7 +3,7 @@
     "id": "yc-cryptoseal",
     "source": "yc",
     "name": "Cryptoseal",
-    "description": "Server key management, VPN as a Service, Privacy VPN.  Sold to…",
+    "description": "Server key management, VPN as a Service, Privacy VPN. Sold to…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f01716372f6f7ee7618920ade7a25141ed7d5274.png",
     "website": "http://cryptoseal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cryptoseal",
@@ -60,11 +60,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cryptoseal"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2011
   },
   {
     "id": "yc-teleport",
@@ -125,14 +126,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/go-teleport",
+      "twitter": "https://x.com/goteleport",
+      "facebook": "https://www.facebook.com/gravitationalinc",
+      "crunchbase": "https://www.crunchbase.com/organization/gravitational",
+      "github": "https://github.com/gravitational"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "partner": "Andrew Miklas",
+    "latestNews": {
+      "title": "Teleport nabs $110M to provide identity-based infrastructure access – TechCrunch",
+      "url": "https://techcrunch.com/2022/05/03/2309618/",
+      "date": "2022-05-03"
+    }
   },
   {
     "id": "yc-upfort",
@@ -186,14 +195,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/upfort",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/paladin-cyber"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-firezone",
@@ -236,14 +246,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/firezonehq",
+      "twitter": "https://x.com/firezonehq",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/firezone",
+      "github": "https://github.com/firezone"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-netmaker",
@@ -290,14 +302,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/netmaker-inc",
+      "twitter": "https://x.com/netmaker_io",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/netmaker-yc-w22",
+      "github": "https://github.com/gravitl"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "The cloud networking market is broken – Netmaker is trying to fix it | TechRadar",
+      "url": "https://www.techradar.com/news/the-cloud-networking-market-is-broken-netmaker-is-trying-to-fix-it",
+      "date": "2022-12-02"
+    }
   },
   {
     "id": "yc-wato",
@@ -349,13 +368,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/watoinc",
+      "twitter": "https://x.com/watolabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Nicolas Dessaigne"
   }
 ]

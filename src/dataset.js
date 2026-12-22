@@ -10,6 +10,8 @@ const { writeLive } = require('./live');
 const { writeFunds } = require('./funds');
 const { writeDigest } = require('./digest');
 const { writeSearchIndex } = require('./search-index');
+const { writeFeed } = require('./feed');
+const { markNew } = require('./newness');
 const { applyYcPages, jobsAndNews, loadPages } = require('./sources/yc-pages');
 const { applyWebsites, loadWebsites } = require('./websites');
 const { writeTrends } = require('./trends');
@@ -24,7 +26,7 @@ const CDN_FILE_LIMIT = 20 * 1024 * 1024;
 // files over 100 MB — that is the one size that needs a person to act.
 const GITHUB_FILE_LIMIT = 100 * 1024 * 1024;
 const SIZE_WARN_AT = 90 * 1024 * 1024;
-// new.json lists companies first seen within this many days.
+// new.json lists companies that joined and were first listed within this many days.
 const NEW_DAYS = 30;
 
 function ensureDir(dir) {
@@ -123,6 +125,7 @@ const CSV_COLUMNS = [
   ['website_status', (c) => c.websiteStatus || ''],
   ['website_checked_at', (c) => c.websiteCheckedAt || ''],
   ['website_moved_to', (c) => c.websiteMovedTo || ''],
+  ['new_since', (c) => c.newSince || ''],
 ];
 
 function toCsv(companies) {
@@ -220,9 +223,9 @@ function toAtomFeed(recent, { generatedAt, selfUrl }) {
     return [
       '  <entry>',
       `    <title>${xmlEscape(`${c.name} (${label})`)}</title>`,
-      `    <id>tag:yigitmeteozcan.github.io,${c.firstSeen}:startup:${xmlEscape(c.id)}</id>`,
+      `    <id>tag:yigitmeteozcan.github.io,${c.newSince}:startup:${xmlEscape(c.id)}</id>`,
       `    <link href="${xmlEscape(link)}"/>`,
-      `    <updated>${c.firstSeen}T00:00:00Z</updated>`,
+      `    <updated>${c.newSince}T00:00:00Z</updated>`,
       `    <summary>${xmlEscape(summary)}</summary>`,
       ...(c.tags || []).slice(0, 5).map((t) => `    <category term="${xmlEscape(t)}"/>`),
       '  </entry>',
@@ -363,7 +366,7 @@ function complete(companies, rootDir = '.') {
   applyWebsites(out, loadWebsites(rootDir));
   shareFacts(out);
   if (fs.existsSync(path.join(rootDir, 'data', '_state', 'funding.json'))) applyFunding(out, loadFunding(rootDir).state);
-  return out;
+  return markNew(out);
 }
 
 // Write the full sliced dataset to disk.
@@ -399,8 +402,8 @@ function writeDataset(
   const hiring = companies.filter((c) => c.isHiring && c.listed !== false);
   const cutoff = new Date(Date.now() - NEW_DAYS * 86400000).toISOString().slice(0, 10);
   const recent = companies
-    .filter((c) => c.firstSeen && c.firstSeen >= cutoff)
-    .sort((a, b) => (a.firstSeen < b.firstSeen ? 1 : a.firstSeen > b.firstSeen ? -1 : 0));
+    .filter((c) => c.newSince && c.newSince >= cutoff && c.listed !== false)
+    .sort((a, b) => (a.newSince < b.newSince ? 1 : a.newSince > b.newSince ? -1 : 0));
   writeJson(path.join(base, 'hiring.json'), hiring);
   writeJson(path.join(base, 'new.json'), recent);
   // The same two lists in the pipeline layout, for =IMPORTDATA() in Google
@@ -478,6 +481,7 @@ function writeDataset(
   // What each investor has backed, counted from those rounds.
   const funds = writeFunds(base, funding);
   writeDigest(base, { companies, rounds: funding, events });
+  writeFeed(base, { companies, rounds: funding, events, news });
   writeSearchIndex(base, companies);
   writeTrends(base, { companies, rounds: funding });
 
@@ -615,6 +619,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
+      feed: { days: 30, api: url('feed.json') },
       weekly: { api: url('weekly.json') },
       trends: { api: url('trends.json') },
       search: { count: counts.all, api: url('search.json') },

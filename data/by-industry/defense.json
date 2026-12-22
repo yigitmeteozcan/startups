@@ -49,11 +49,13 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/per-vices",
+      "github": "https://github.com/pervices"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2005
   },
   {
     "id": "yc-alchemy",
@@ -99,14 +101,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/alchemynano",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/exoshield",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "id": "yc-apolloshield",
@@ -147,14 +150,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/apolloshield-anti-drone-solutions",
+      "twitter": "https://x.com/apolloshield",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/apollo-shield"
     },
     "extra": {},
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-ravn",
@@ -190,14 +194,15 @@
         "name": "Jake Bullock",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/jake-bullock-58284865/",
-        "avatar": "https:///avatars/thumb/missing.png"
+        "avatar": "https:///avatars/thumb/missing.png",
+        "active": false
       }
     ],
     "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ravn"
     },
     "extra": {},
     "country": "United States",
@@ -254,7 +259,13 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "X",
+      "url": "https://twitter.com/guilhemherail/status/1735067118339489833?s=46&t=O0b0EyKJCW7-IEDWarggfw",
+      "date": "2023-12-13"
+    }
   },
   {
     "id": "yc-onebrief",
@@ -295,20 +306,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/onebrief",
+      "twitter": "https://x.com/onebriefapp",
+      "facebook": "https://www.facebook.com/onebrief",
+      "crunchbase": "https://www.crunchbase.com/organization/onebrief",
+      "github": "https://github.com/Onebrief"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Brad Flora",
+    "latestNews": {
+      "title": "Defense tech startup Onebrief hits $1.1b valuation",
+      "url": "https://www.axios.com/pro/enterprise-software-deals/2025/06/16/defense-tech-startup-onebrief-doubles-valuation",
+      "date": "2025-06-16"
+    }
   },
   {
     "id": "yc-malloc-inc",
     "source": "yc",
     "name": "Malloc Inc",
-    "description": "AI-driven mobile cybersecurity ",
+    "description": "AI-driven mobile cybersecurity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f9e51a7bd166fd06ac233b1bc31a81d599db773.png",
     "website": "https://mallocprivacy.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/malloc-inc",
@@ -358,14 +377,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/68859929",
+      "twitter": "https://x.com/MallocPrivacy",
+      "facebook": "https://www.facebook.com/mallocprivacy",
+      "crunchbase": "https://www.crunchbase.com/organization/malloc-05ff"
     },
     "extra": {},
     "country": "Cyprus",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Towards a privacy-conscious internet - Hunting Greek Unicorns #38",
+      "url": "https://startuppirate.substack.com/p/hunting-greek-unicorns-38",
+      "date": "2021-10-01"
+    }
   },
   {
     "id": "yc-heo-robotics",
@@ -415,14 +440,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/high-earth-orbit-robotics",
+      "twitter": "https://x.com/heorobotics",
+      "facebook": "https://www.facebook.com/heorobotics",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Satellogic Secures 3-Year Agreement with HEO for Non-Earth Imaging",
+      "url": "https://www.satellitetoday.com/imagery-and-sensing/2026/10/30/satellogic-secures-3-year-agreement-with-heo-for-non-earth-imaging/",
+      "date": "2026-10-30"
+    }
   },
   {
     "id": "yc-capuchin",
@@ -475,7 +507,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-quindar",
@@ -555,14 +589,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/quindarspace",
+      "twitter": "https://x.com/QuindarSpace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Harj Taggar",
+    "openRoles": 19,
+    "latestNews": {
+      "title": "Quindar raises $18 million to scale satellite operations software",
+      "url": "https://spacenews.com/quindar-raises-18-million-to-scale-satellite-operations-software/",
+      "date": "2025-11-19"
+    }
   },
   {
     "id": "yc-basalt-basalt-space",
@@ -611,14 +653,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/basaltspace",
+      "twitter": "https://x.com/basaltspace",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Tyler Bosmeny",
+    "latestNews": {
+      "title": "Basalt Space and Bay Area Rivals Aim to End Starlink's Constellation Monopoly",
+      "url": "https://spacedaily.com/sd-n-basalt-space-and-bay-area-rivals-aim-to-end-starlinks-constellation-monopoly/",
+      "date": "2026-05-05"
+    }
   },
   {
     "id": "yc-deepnight",
@@ -660,14 +709,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deepnight-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Pete Koomen",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "YC grad Deepnight nabs $5.5M for AI night vision software that disrupts a multi-billion dollar industry | TechCrunch",
+      "url": "https://techcrunch.com/2025/02/27/yc-grad-deepnight-nabs-5-5m-for-ai-night-vision-software-that-disrupts-a-multi-billion-dollar-industry/",
+      "date": "2025-02-27"
+    }
   },
   {
     "id": "yc-theseus",
@@ -718,14 +775,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/theseustech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Aaron Epstein",
+    "openRoles": 11,
+    "latestNews": {
+      "title": "Defense tech Theseus landed Y Combinator, the US Special Forces, and $4.3M from a tweet | TechCrunch",
+      "url": "https://techcrunch.com/2025/04/17/defense-tech-theseus-landed-y-combinator-the-us-special-forces-and-4-3m-from-a-tweet/",
+      "date": "2025-04-17"
+    }
   },
   {
     "id": "yc-vendra",
@@ -778,14 +843,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vendra-hq",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vendra"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "David Lieb",
+    "openRoles": 4
   },
   {
     "id": "yc-riskcube",
@@ -828,20 +896,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/riskcube",
+      "twitter": "https://x.com/riskcube_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-consus",
     "source": "yc",
     "name": "Consus",
-    "description": "The fastest and cheapest way to use AI with ITAR or CUI data. ",
+    "description": "The fastest and cheapest way to use AI with ITAR or CUI data.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bbe9d08b52107f4ba06be791e9808aa96113cd5f.png",
     "website": "https://www.consus.io",
     "sourceUrl": "https://www.ycombinator.com/companies/consus",
@@ -879,14 +949,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/consusindustries",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-conntour",
@@ -935,14 +1006,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/conntour",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-prox",
@@ -998,14 +1071,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/prox-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Harj Taggar"
   },
   {
     "id": "yc-null-labs",
@@ -1059,14 +1134,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/n0lab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Brad Flora"
   },
   {
     "id": "yc-albacore-inc",
@@ -1118,14 +1195,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/107689623",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Exclusive: YC-Backed Albacore Swims Into $6.5M Seed Round",
+      "url": "https://www.tectonicdefense.com/exclusive-yc-backed-albacore-swims-into-6-5m-seed-round/",
+      "date": "2025-10-16"
+    }
   },
   {
     "id": "yc-perseus-defense",
@@ -1172,14 +1256,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/perseusdefense",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 5
   },
   {
     "id": "yc-duranium",
@@ -1232,14 +1319,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/duraniumlabs",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-wardstone",
@@ -1291,14 +1380,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wardstone",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Garry Tan",
+    "openRoles": 17
   },
   {
     "id": "yc-lakonia",
@@ -1344,14 +1436,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lakoniatechnologies",
+      "twitter": "https://x.com/lakoniatech",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Lakonia-Technologies"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "David Lieb"
   },
   {
     "id": "yc-icarus",
@@ -1394,14 +1489,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/icarusindustries",
+      "twitter": "https://x.com/henicarus",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Garry Tan",
+    "openRoles": 30,
+    "latestNews": {
+      "title": "Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane”",
+      "url": "https://www.tectonicdefense.com/icarus-raises-25m-to-build-the-modern-day-u-2-spy-plane/?oly_enc_id=6577H2172245G6A",
+      "date": "2026-11-30"
+    }
   },
   {
     "id": "yc-seeing-systems",
@@ -1455,14 +1558,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/seeing-systems",
+      "twitter": "https://x.com/S2_INC",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Ankit Gupta",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Seeing Systems unveils Reaver drone carrier",
+      "url": "https://ukdefencejournal.org.uk/seeing-systems-unveils-reaver-drone-carrier/",
+      "date": "2026-10-09"
+    }
   },
   {
     "id": "yc-9-mothers",
@@ -1524,14 +1635,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/9-mothers",
+      "twitter": "https://x.com/9mothers",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/9-mothers",
+      "github": "https://github.com/9mothers"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Garry Tan",
+    "openRoles": 8,
+    "latestNews": {
+      "title": "At Fort Bragg, a jam session for a \"new era of warfare\"",
+      "url": "https://www.axios.com/2026/08/26/sandhills-army-forterra-9mothers-drones-autonomy",
+      "date": "2026-08-25"
+    }
   },
   {
     "id": "yc-daivin",
@@ -1572,14 +1692,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/daivin",
+      "twitter": "https://x.com/DAIVIN_TECH",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/daivin"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-applied-electrodynamics-inc",
@@ -1648,14 +1770,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/applied-electrodynamics",
+      "twitter": "https://x.com/ae_dynamics",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jon Xu",
+    "openRoles": 1
   },
   {
     "id": "yc-surtr-defense-systems",
@@ -1707,14 +1832,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/surtr-defense-systems",
+      "twitter": "https://x.com/surtrdefense",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Andrew Miklas",
+    "latestNews": {
+      "title": "Exclusive: Surtr Raises $5M Seed for C-UAS Integration",
+      "url": "https://www.tectonicdefense.com/exclusive-surtr-raises-5m-seed-for-c-uas-integration/",
+      "date": "2026-07-07"
+    }
   },
   {
     "id": "yc-baymachines",
@@ -1752,14 +1884,16 @@
     ],
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/baymachines",
+      "twitter": "https://x.com/baymachines",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-aice",
@@ -1809,14 +1943,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/aice-power",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-ornadyne",
@@ -1868,14 +2004,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ornadyne",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-arlo-industries",
@@ -1918,14 +2056,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/109767109",
+      "twitter": "https://x.com/deoarlo",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Andrew Miklas"
   },
   {
     "id": "yc-edgerun",
@@ -1972,20 +2112,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/edgerun",
+      "twitter": "https://x.com/edgerun_inc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/edgerun-industries"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 6
   },
   {
     "id": "yc-mass-magnetics",
     "source": "yc",
     "name": "Mass Magnetics",
-    "description": "USA-made magnetics for robotics and defense. ",
+    "description": "USA-made magnetics for robotics and defense.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/26161cef0e683292e39a5da2d6258b38702473a0.png",
     "website": "https://massmagnetics.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/mass-magnetics",
@@ -2042,7 +2185,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Vivian Midha Shen"
   },
   {
     "id": "yc-synapse-semiconductor",
@@ -2093,14 +2238,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/synapse-semiconductor",
+      "twitter": "https://x.com/SynapseSemi",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Tyler Bosmeny",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "Duke ECE Hardware Startup Selected for Y Combinator | Duke Pratt School of Engineering",
+      "url": "https://pratt.duke.edu/news/synapse-semiconductor-y-combinator/",
+      "date": "2026-06-08"
+    }
   },
   {
     "id": "yc-impact-drones",
@@ -2152,14 +2304,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/impactdrones",
+      "twitter": "https://x.com/impactdrones",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Impact launches Air Defense as a Service: autonomous interceptor drones in a sealed box, deployed at the sites drones are already hitting - EDR Magazine",
+      "url": "https://www.edrmagazine.eu/impact-launches-air-defense-as-a-service-autonomous-interceptor-drones-in-a-sealed-box-deployed-at-the-sites-drones-are-already-hitting",
+      "date": "2026-08-17"
+    }
   },
   {
     "id": "yc-guild",
@@ -2209,14 +2369,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/guildai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Diana Hu",
+    "openRoles": 1
   },
   {
     "id": "yc-greypoint-industries",
@@ -2280,14 +2443,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/greypoint-industries",
+      "twitter": "https://x.com/Greypoint_",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-isengard-industries-inc",
@@ -2338,14 +2503,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/isengard-industries",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer"
   },
   {
     "id": "yc-hop-aero",
@@ -2393,14 +2560,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/hop-aero",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 6
   },
   {
     "id": "yc-earendil-robotics",
@@ -2453,14 +2623,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/earendil-robotics",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/earendil-robotics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Vivian Midha Shen"
   },
   {
     "id": "yc-vernius-systems-inc",
@@ -2527,7 +2699,10 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Brad Flora",
+    "openRoles": 1
   },
   {
     "id": "yc-salem-robotics-inc",
@@ -2579,14 +2754,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/salem-robotics",
+      "twitter": "https://x.com/salemroboticshq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-chempilot-ai",
@@ -2651,7 +2828,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-inflection-space-systems",
@@ -2702,14 +2881,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/inflection-space",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Grey Baker",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Exclusive: Inflection Space Systems Books First Orbital Mission",
+      "url": "https://payloadspace.com/exclusive-inflection-space-systems-books-first-orbital-mission/",
+      "date": "2026-11-18"
+    }
   },
   {
     "id": "yc-central-blue",
@@ -2759,14 +2946,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/centralblue",
+      "twitter": "https://x.com/centralblue_inc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Max Kolysh"
   },
   {
     "id": "yc-armorer-labs",
@@ -2823,14 +3012,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/armorer-labs",
+      "twitter": "https://x.com/Armorer_Labs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Kulveer Taggar"
   },
   {
     "id": "yc-kairox-systems",
@@ -2888,20 +3079,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kairox-systems",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Andrew Miklas",
+    "openRoles": 2
   },
   {
     "id": "yc-caladh",
     "source": "yc",
     "name": "Caladh",
-    "description": "Anti-drone defense for the maritime domain ",
+    "description": "Anti-drone defense for the maritime domain",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/40892c64e13b8e9e78a67c5002788bc45d17ba1b.png",
     "website": "https://caladh.com",
     "sourceUrl": "https://www.ycombinator.com/companies/caladh",
@@ -2939,14 +3133,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/caladh",
+      "twitter": "https://x.com/caladhtech",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Andrew Miklas"
   },
   {
     "id": "yc-streamline-systems",
@@ -2996,14 +3192,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/143895601",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Grey Baker",
+    "openRoles": 1
   },
   {
     "id": "yc-0-security",
@@ -3059,14 +3258,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/0security",
+      "twitter": "https://x.com/0securitylabs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-polemos-industries",
@@ -3109,7 +3310,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Harj Taggar"
   },
   {
     "id": "yc-foreshadow-industries",
@@ -3152,15 +3355,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/foreshadow-industries",
+      "twitter": "https://x.com/Foreshadow_Ind",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "firstSeen": "2026-11-20",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-11-20",
+    "founded": 2026,
+    "partner": "Christopher Golda"
   },
   {
     "id": "yc-stasis",
@@ -3216,14 +3422,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stasis-yc-f26",
+      "twitter": "https://x.com/STASISYCF26",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Kulveer Taggar"
   },
   {
     "id": "yc-super-powers-mobility-spm",
@@ -3268,14 +3476,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/superpowersmobility",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/profile.php",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Charlie Warren",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Pittsburgh startup pitches EV kit to elite troops",
+      "url": "https://defence-blog.com/pittsburgh-startup-pitches-ev-kit-to-elite-troops/",
+      "date": "2026-07-18"
+    }
   },
   {
     "id": "yc-keres",
@@ -3313,7 +3529,8 @@
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/parker-j-70644531/",
         "bio": "Founder & CEO at Keres (YC F26). Previously served 11 years as a USAF pilot, including F-16 and U-28A Evaluator Pilot roles. Led cadet training operations at HQ AFROTC. Currently IMA to NORAD J3 in the Air Force Reserve. Educated at the U.S. Air Force Academy and École de l'air et de l'espace.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ff56386ab960118b1c61c7bb15473e6b6ecbe419.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ff56386ab960118b1c61c7bb15473e6b6ecbe419.jpg",
+        "twitter": "https://x.com/keresralph"
       },
       {
         "name": "Christopher Palazzolo",
@@ -3331,6 +3548,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Pete Koomen"
   }
 ]

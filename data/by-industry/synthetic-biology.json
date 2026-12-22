@@ -23,7 +23,7 @@
       "yc-summer-2014"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "public",
@@ -64,20 +64,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ginkgo-bioworks",
+      "twitter": "https://x.com/Ginkgo",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ginkgo-bioworks"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2009,
+    "latestNews": {
+      "title": "Exclusive: Google Cloud And Ginkgo Bioworks Partner To Launch New Protein LLM and API",
+      "url": "https://www.forbes.com/sites/saibala/2024/09/17/exclusive-google-cloud--ginkgo-bioworks-partner-to-launch-new-protein-llm-and-api/",
+      "date": "2024-09-17"
+    }
   },
   {
     "id": "yc-opentrons",
     "source": "yc",
     "name": "Opentrons",
-    "description": "We make robots for biologists. ",
+    "description": "We make robots for biologists.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/218a1e71ef58cf5c6cbd797a5c9a25f5b4525037.png",
     "website": "http://opentrons.com",
     "sourceUrl": "https://www.ycombinator.com/companies/opentrons",
@@ -97,7 +103,7 @@
       "yc-winter-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -129,16 +135,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/opentrons-labworks-inc",
+      "twitter": "https://twitter.com/opentrons_",
+      "facebook": "https://facebook.com/opentronslabworks",
+      "crunchbase": "https://www.crunchbase.com/organization/opentrons",
+      "github": "https://github.com/Opentrons"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "founded": 2014,
+    "latestNews": {
+      "title": "Exclusive: Opentrons Labworks raises $40M Series E",
+      "url": "https://www.axios.com/pro/biotech-deals/2026/10/29/opentrons-labworks-raises-40m",
+      "date": "2026-10-29"
+    }
   },
   {
     "id": "yc-lygos",
@@ -190,14 +203,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lygos",
+      "twitter": "https://x.com/LygosBiotech",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lygos"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2011,
+    "latestNews": {
+      "title": "Lygos and Ginkgo Bioworks Announce Partnership to Optimize Production of Biobased Specialty Chemicals - Lygos",
+      "url": "https://lygos.com/lygos-and-ginkgo-bioworks-announce-partnership-to-optimize-production-of-biobased-specialty-chemicals/",
+      "date": "2022-11-11"
+    }
   },
   {
     "id": "yc-synvivia",
@@ -291,14 +310,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/zbiotics",
+      "twitter": "https://x.com/zbioticscompany",
+      "facebook": "https://www.facebook.com/ZBiotics",
+      "crunchbase": "https://www.crunchbase.com/organization/zbiotics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "Bay Area brides handing out ZBiotics’ hangover-prevention shots",
+      "url": "https://sfstandard.com/2024/09/06/bay-area-brides-embrace-biotech/",
+      "date": "2024-09-06"
+    }
   },
   {
     "id": "yc-genecis-bio",
@@ -345,14 +370,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/genecis-envirotech-inc.",
+      "twitter": "https://x.com/gbioindustries",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/genecis-envirotech"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Genecis Bioindustries raises $10M to commercialize bioplastics products - Canadian Biomass Magazine",
+      "url": "https://www.canadianbiomassmagazine.ca/genecis-raises-10m-to-commercialize-bioplastics-products/",
+      "date": "2022-08-09"
+    }
   },
   {
     "id": "yc-abalone-bio",
@@ -406,14 +437,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/18295627",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/abalone-bio-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-living-carbon",
@@ -455,14 +487,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/living-carbon",
+      "twitter": "https://x.com/living_carbon",
+      "facebook": "https://www.facebook.com/Living-Carbon-100323281604633",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Living Carbon Announces Agreement with Microsoft for 1.4 Million Tonnes of Carbon Removal from Reforestation of Former Mine Lands in Appalachia",
+      "url": "https://finance.yahoo.com/news/living-carbon-announces-agreement-microsoft-120000460.html",
+      "date": "2025-04-21"
+    }
   },
   {
     "id": "yc-ansa-biotechnologies",
@@ -509,14 +548,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ansabio",
+      "twitter": "https://x.com/ansabio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/ansa-biotechnologies"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Ansa Biotechnologies Closes $71.5M Series C Round to Scale DNA Synthesis",
+      "url": "https://www.genomeweb.com/business-news/financial/financing/gnw-ansa-biotechnologies-series-c-20261118/",
+      "date": "2026-11-18"
+    }
   },
   {
     "id": "yc-insoma-bio",
@@ -570,13 +616,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-epinoma",
     "source": "yc",
     "name": "Epinoma",
-    "description": "We engineer proteins that control the operating system of biology. ",
+    "description": "We engineer proteins that control the operating system of biology.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/294fcfc406e637a4349c10bf905e02f36d177455.png",
     "website": "https://www.epinoma.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/epinoma",
@@ -618,14 +665,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/epinoma",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "openRoles": 2
   },
   {
     "id": "yc-adaptyv",
@@ -678,14 +727,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/adaptyvbio",
+      "twitter": "https://x.com/adaptyvbio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/adaptyvbio"
     },
     "extra": {},
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Democratising The Science Of Protein Design With Adaptyv Bio",
+      "url": "https://www.forbes.com/sites/davidprosser/2023/04/13/democratising-the-science-of-protein-design-with-adaptyv-bio/",
+      "date": "2023-04-13"
+    }
   },
   {
     "id": "yc-humane-genomics",
@@ -736,14 +792,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/humanegenomics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Humane Genomics is 3D-printing oncolytic viruses to treat rare cancers | FierceBiotech",
+      "url": "https://www.fiercebiotech.com/biotech/humane-genomics-3d-printing-oncolytic-viruses-to-treat-rare-cancers",
+      "date": "2021-08-27"
+    }
   },
   {
     "id": "yc-sensible-biotechnologies",
@@ -798,14 +860,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/sensible-biotechnologies",
+      "twitter": "https://x.com/sensible_bio",
+      "facebook": "https://www.facebook.com/SensibleBiotechnologies",
+      "crunchbase": "https://www.crunchbase.com/organization/sensible-biotechnologies"
     },
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Sensible Biotechnologies Partners with Ginkgo to Develop Novel mRNA Manufacturing Platform",
+      "url": "https://www.genengnews.com/topics/bioprocessing/sensible-biotechnologies-partners-with-ginkgo-to-develop-novel-mrna-manufacturing-platform/",
+      "date": "2023-04-04"
+    },
     "rounds": [
       {
         "date": "2026-10-06",
@@ -880,14 +949,16 @@
     "stage": "Early",
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/engagebio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-invert",
@@ -943,14 +1014,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/invertinc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "openRoles": 1
   },
   {
     "id": "yc-eugit-therapeutics",
@@ -999,14 +1073,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eugit",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-cisterna-biologics",
@@ -1052,14 +1128,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/cisterna-biologics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-birch-biosciences",
@@ -1103,14 +1180,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/birch-biosciences-llc",
+      "twitter": "https://x.com/BirchBiosci",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/birch-biosciences"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-terraferma",
@@ -1173,7 +1251,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-modulari-t",
@@ -1228,14 +1307,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/modulari-t-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-pando-bioscience",
@@ -1280,14 +1360,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pando-bioscience",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-ohmic-biosciences",
@@ -1338,14 +1419,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ohmic-biosciences",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-synsorybio",
@@ -1395,14 +1477,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/synsorybio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023
   },
   {
     "id": "yc-acx",
@@ -1456,14 +1539,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/acxtherapeutics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-ligo-biosciences",
@@ -1526,14 +1610,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ligo-biosciences",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Ligo-Biosciences"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Show HN: An open-source implementation of AlphaFold3 | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=41448439",
+      "date": "2024-09-20"
+    }
   },
   {
     "id": "yc-granza-bio",
@@ -1587,14 +1679,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/101140973",
+      "twitter": "https://x.com/GranzaBio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Granza Bio grabs $7M seed from Felicis and YC to advance delivery of cancer treatments | TechCrunch",
+      "url": "https://techcrunch.com/2024/07/03/granza-bio-grabs-7m-seed-from-felicis-and-yc-to-advance-delivery-of-cancer-treatments/",
+      "date": "2024-07-03"
+    }
   },
   {
     "id": "yc-parcelbio",
@@ -1637,7 +1736,7 @@
         "name": "David Weinberg",
         "role": "Founder/CEO",
         "linkedin": "https://linkedin.com/in/david-e-weinberg",
-        "bio": "David is the co-founder and CEO of ParcelBio. He was previously VP of RNA Platform at Orbital Therapeutics / Circ Bio, where he led the development of a circular RNA therapeutics platform. Before that, he was Sr. Director of Molecular Research at Freenome, where he built the multiomics diagnostics platform that enabled a blood test for the early detection of cancer​. David obtained his PhD from MIT, was a UCSF Faculty Fellow, and has been honored with Forbes ‘30 Under 30’ and an NIH DP5 Award.",
+        "bio": "David is the co-founder and CEO of ParcelBio. He was previously VP of RNA Platform at Orbital Therapeutics / Circ Bio, where he led the development of a circular RNA therapeutics platform. Before that, he was Sr. Director of Molecular Research at Freenome, where he built the multiomics diagnostics platform that enabled a blood test for the early detection of cancer. David obtained his PhD from MIT, was a UCSF Faculty Fellow, and has been honored with Forbes ‘30 Under 30’ and an NIH DP5 Award.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a22ff6d56783a39898b76e5628fcfd0a63b70433.jpg"
       },
       {
@@ -1649,14 +1748,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/parcelbio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023
   },
   {
     "id": "yc-aminoanalytica",
@@ -1708,14 +1808,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/aminoanalytica",
+      "twitter": "https://x.com/aminoanalytica",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-kopra-bio",
@@ -1763,14 +1864,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kopra-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-1849-bio",
@@ -1821,14 +1924,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/1849-bio",
+      "twitter": "https://x.com/1849bio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-twentytwo",
@@ -1877,14 +1981,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mohi-inc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny"
   },
   {
     "id": "yc-molagri",
@@ -1935,14 +2041,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/molagri",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Molagri raises $5.8m to build ‘updatable’ biopesticides",
+      "url": "https://agfundernews.com/molagri-raises-5-8m-to-build-updatable-biopesticides",
+      "date": "2026-10-14"
+    }
   },
   {
     "id": "yc-tarebio",
@@ -1986,13 +2100,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tarebio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Ankit Gupta"
   }
 ]

@@ -43,7 +43,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/teevox"
     },
     "extra": {},
     "country": "United States",
@@ -113,10 +113,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/atomwise",
+      "twitter": "https://x.com/atomwiseinc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/atomwise"
     },
     "extra": {},
     "country": "United States",
@@ -171,14 +171,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/qvin",
+      "twitter": "https://x.com/weareqvin",
+      "facebook": "https://www.facebook.com/WeAreQvin",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Qvin’s Q-Pad Makes History with First FDA Approval for Menstrual Blood Health Testing",
+      "url": "https://femtechinsider.com/qvin-qpad-fda-approval/",
+      "date": "2024-01-09"
+    }
   },
   {
     "id": "yc-macromoltek",
@@ -228,20 +235,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/macromoltek-inc",
+      "twitter": "https://x.com/macromoltek",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/macromoltek-inc"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2010
   },
   {
     "id": "yc-persephone-biosciences",
     "source": "yc",
     "name": "Persephone Biosciences",
-    "description": "We are using the gut microbiome to end cancer. ",
+    "description": "We are using the gut microbiome to end cancer.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/23a03009ea76f97d455fc7ac751ee2643dbe4591.png",
     "website": "http://persephonebiosciences.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/persephone-biosciences",
@@ -285,20 +293,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/18624497",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Persephone puts poop to work to explore and heal your gut microbiome – TechCrunch",
+      "url": "https://techcrunch.com/2022/07/19/persephone-puts-poop-to-work-to-explore-and-heal-your-gut-microbiome/",
+      "date": "2022-07-19"
+    }
   },
   {
     "id": "yc-reverie-labs",
     "source": "yc",
     "name": "Reverie Labs",
-    "description": " Engineering next-generation, brain-penetrant cancer therapies.",
+    "description": "Engineering next-generation, brain-penetrant cancer therapies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c167c3874ed6d5b52b8c339d61851123a4540f2c.png",
     "website": "http://www.reverielabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reverie-labs",
@@ -351,14 +365,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/reverie-labs",
+      "twitter": "https://x.com/reverielabs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/reverie-labs",
+      "github": "https://github.com/reverielabs"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017,
+    "latestNews": {
+      "title": "Acquiring Reverie Labs Platform to Enhance AI-Driven Drug Discovery Capabilities for Customer Programs - Ginkgo Bioworks",
+      "url": "https://www.ginkgobioworks.com/2024/02/28/acquiring-reverie-labs-platform-to-enhance-ai-driven-drug-discovery-capabilities-for-customer-programs/",
+      "date": "2024-02-28"
+    }
   },
   {
     "id": "yc-synkrino-biotherapeutics",
@@ -471,11 +492,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/viosera-therapeutics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-1910",
@@ -521,19 +543,25 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/1910_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "This Biotech Founder Wants to Use AI to Help Get Drugs to Market Faster | Inc.com",
+      "url": "https://www.inc.com/farrell-evans/biotech-founder-use-ai-get-drugs-market-faster.html",
+      "date": "2024-03-12"
+    }
   },
   {
     "id": "yc-shiru",
     "source": "yc",
     "name": "Shiru",
-    "description": "Shiru leverages ML to create proteins to feed the world sustainably. ",
+    "description": "Shiru leverages ML to create proteins to feed the world sustainably.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/96f8b3ffa1e973f19d7d140a20c5160d4529a01e.png",
     "website": "https://www.shiru.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/shiru",
@@ -573,14 +601,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/shiru-inc",
+      "twitter": "https://x.com/shiruinc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Biotech startup Shiru sprouting plant-based ingredients with new capital infusion – TechCrunch",
+      "url": "https://techcrunch.com/2021/10/27/biotech-startup-shiru-sprouting-plant-based-ingredients-with-new-capital-infusion/",
+      "date": "2021-10-27"
+    }
   },
   {
     "id": "yc-altay-therapeutics",
@@ -631,14 +666,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/69914567",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-postera",
@@ -693,14 +729,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/postera-ai",
+      "twitter": "https://x.com/PostEra_AI",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Pfizer extends AI drug discovery pact with PostEra, adding ADCs to deal",
+      "url": "https://endpts.com/pfizer-extends-ai-drug-discovery-pact-with-postera-adding-adcs-to-deal/",
+      "date": "2025-01-07"
+    }
   },
   {
     "id": "yc-menten-ai",
@@ -753,10 +796,11 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/menten-ai",
+      "twitter": "https://x.com/menten_ai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/menten-biotechnology-labs-inc",
+      "github": "https://github.com/MentenAI"
     },
     "extra": {},
     "country": "United States",
@@ -793,14 +837,20 @@
     "stage": "Early",
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/known-medicine",
+      "twitter": "https://x.com/known_med",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Known Medicine is using machine learning to cure cancer",
+      "url": "https://www.utahbusiness.com/known-medicine-is-using-machine-learning-to-cure-cancer/",
+      "date": "2023-03-28"
+    }
   },
   {
     "id": "yc-nabla-bio",
@@ -859,7 +909,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Takeda turns to AI drug designer after whittling down R&D focus",
+      "url": "https://www.fiercebiotech.com/biotech/takeda-turns-ai-drug-designer-after-whittling-down-rd-focus",
+      "date": "2025-10-14"
+    }
   },
   {
     "id": "yc-pipebio",
@@ -914,14 +971,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/pipebio",
+      "twitter": "https://x.com/pipe_bio",
+      "facebook": "https://www.facebook.com/pipebio",
+      "crunchbase": "",
+      "github": "https://github.com/pipebio"
     },
     "extra": {},
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-parallel-bio",
@@ -973,14 +1032,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/parallelbio",
+      "twitter": "https://x.com/ParallelBio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/parallel-bio"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Accelerating Organoid Adoption Set to Transform Cancer Drugs",
+      "url": "https://www.genengnews.com/topics/drug-discovery/accelerating-organoid-adoption-set-to-transform-cancer-drugs/",
+      "date": "2026-04-02"
+    }
   },
   {
     "id": "yc-harmonic-discovery",
@@ -1030,14 +1097,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/harmonicdiscovery",
+      "twitter": "https://x.com/HarmonicDiscov",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Innovation Endeavors doles out first investment in the Joel Dudley era, with seed funding for a small molecule startup – Endpoints News",
+      "url": "https://endpts.com/innovation-ventures-doles-out-first-investment-in-the-joel-dudley-era-8m-seed-funding-for-a-small-molecule-startup/",
+      "date": "2022-09-08"
+    }
   },
   {
     "id": "yc-adaptyv",
@@ -1090,14 +1164,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/adaptyvbio",
+      "twitter": "https://x.com/adaptyvbio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/adaptyvbio"
     },
     "extra": {},
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Democratising The Science Of Protein Design With Adaptyv Bio",
+      "url": "https://www.forbes.com/sites/davidprosser/2023/04/13/democratising-the-science-of-protein-design-with-adaptyv-bio/",
+      "date": "2023-04-13"
+    }
   },
   {
     "id": "yc-matrubials",
@@ -1158,14 +1239,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/89732317",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Matrubials Inc. awarded a competitive NIH SBIR grant",
+      "url": "https://matrubials.com/grants/f/matrubials-inc-awarded-a-competitive-nih-sbir-grant",
+      "date": "2022-05-12"
+    }
   },
   {
     "id": "yc-output-labs",
@@ -1205,14 +1292,16 @@
     ],
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/outputlabs-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "openRoles": 5
   },
   {
     "id": "yc-cellchorus",
@@ -1261,14 +1350,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cellchorus",
+      "twitter": "https://x.com/CellChorus",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cellchorus"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "NCI Award CellChorus and Stanford Medicine SBIR award — CellChorus",
+      "url": "https://cellchorus.com/news/nci-award-cellchorus-and-stanford-medicine-sbir-award",
+      "date": "2026-05-11"
+    }
   },
   {
     "id": "yc-sfa-therapeutics",
@@ -1331,14 +1426,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sfa-therapeutics",
+      "twitter": "https://x.com/sfatherapeutics",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "latestNews": {
+      "title": "SFA Therapeutics Announces Updated Psoriasis Data",
+      "url": "https://www.globenewswire.com/news-release/2023/11/09/2777360/0/en/SFA-Therapeutics-Announces-Updated-Psoriasis-Data-for-SFA-002-Bridge-Financing-and-Foundational-Patent.html",
+      "date": "2023-11-09"
+    }
   },
   {
     "id": "yc-keylika",
@@ -1390,14 +1491,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/keylika",
+      "twitter": "https://x.com/keylika_inc",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Keylika Develops World's First Buccal Patch for Iron Deficiency Anemia (IDA) | Entrepreneur",
+      "url": "https://www.entrepreneur.com/en-au/news-and-trends/keylika-develops-worlds-first-buccal-patch-for-iron/490791",
+      "date": "2025-04-29"
+    }
   },
   {
     "id": "yc-rosebud-biosciences",
@@ -1452,14 +1560,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rosebud-biosciences",
+      "twitter": "https://x.com/rosebudbiosci",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-lavo-life-sciences",
@@ -1519,14 +1628,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lavo-life-sciences",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-diffuse-bio",
@@ -1578,7 +1688,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Scientists use new A.I. tech to fight diseases - YouTube",
+      "url": "https://www.youtube.com/watch?v=bJ_Zw99TZ_w&t=168s",
+      "date": "2023-02-14"
+    }
   },
   {
     "id": "yc-nanograb",
@@ -1639,14 +1756,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/94221598",
+      "twitter": "https://x.com/nanograb",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023
   },
   {
     "id": "yc-tamarind-bio",
@@ -1696,14 +1814,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/tamarind-bio",
+      "twitter": "https://x.com/tamarindbio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "openRoles": 6,
+    "latestNews": {
+      "title": "The Startup Building An Operating System For Biotech AI",
+      "url": "https://www.forbes.com/sites/the-prototype/2026/02/26/the-startup-building-an-operating-system-for-biotech-ai/",
+      "date": "2026-02-26"
+    }
   },
   {
     "id": "yc-parabolic-bio",
@@ -1760,15 +1886,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/parabolicbio",
+      "twitter": "https://x.com/parabolicbio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "firstSeen": "2026-12-09",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Tom Blomfield",
+    "openRoles": 2
   },
   {
     "id": "yc-evolvere-biosciences",
@@ -1833,7 +1962,8 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-junction-bioscience",
@@ -1884,7 +2014,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-angstrom-ai",
@@ -1939,14 +2070,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/angstrom-ai",
+      "twitter": "https://x.com/Angstrom_ai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Angstrom-AI"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-exin-therapeutics",
@@ -2000,14 +2134,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/exin-therapeutics",
+      "twitter": "https://x.com/ExinTx",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
+      "url": "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
+      "date": "2026-10-31"
+    }
   },
   {
     "id": "yc-bindwell",
@@ -2059,15 +2201,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bindwell",
+      "twitter": "https://x.com/bindwell_ai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Bindwell"
     },
     "extra": {},
     "firstSeen": "2026-12-18",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Bindwell",
+      "url": "https://www.forbes.com/profile/bindwell/",
+      "date": "2025-12-12"
+    }
   },
   {
     "id": "yc-b12-labs",
@@ -2122,14 +2272,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/108178057",
+      "twitter": "https://x.com/b12Labs",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Diana Hu",
+    "openRoles": 2
   },
   {
     "id": "yc-convexia",
@@ -2179,14 +2332,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/convexia-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-paceline-bio",
@@ -2232,14 +2387,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/paceline-bio",
+      "twitter": "https://x.com/playhealthco",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-origin-origin-bio",
@@ -2291,14 +2448,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/origin-bio-inc",
+      "twitter": "https://x.com/origin_bio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Ankit Gupta",
+    "openRoles": 2
   },
   {
     "id": "yc-wondertx",
@@ -2345,14 +2505,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wondertx",
+      "twitter": "https://x.com/WonderTxAi",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Pete Koomen"
   },
   {
     "id": "yc-atlas-discovery",
@@ -2406,14 +2567,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/atlas-discovery",
+      "twitter": "https://x.com/atlasdiscovery0",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-halmos-labs",
@@ -2465,14 +2628,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/144861296",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Kulveer Taggar"
   },
   {
     "id": "yc-sculpta",
@@ -2519,15 +2684,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sculptabio",
+      "twitter": "https://x.com/sculptabio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "firstSeen": "2026-12-15",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-12-15",
+    "founded": 2024,
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-gloglo",
@@ -2561,7 +2729,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Markprompt",

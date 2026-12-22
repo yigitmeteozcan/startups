@@ -41,14 +41,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/breaker-inc.",
+      "twitter": "https://x.com/Breaker",
+      "facebook": "https://www.facebook.com/breakeraudio",
+      "crunchbase": "https://www.crunchbase.com/organization/breaker-3"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-evolve-makers-of-podcast-app-rest",
@@ -100,13 +101,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/thepodcastapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/the-podcast-app"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-khabri",
@@ -152,7 +154,9 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/aankit-roy-20515b35/",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4228ea2b92489f892766ca62cc3f5d5fed0d595f.jpg",
-        "active": false
+        "active": false,
+        "twitter": "https://x.com/AankitRoy",
+        "bio": "Aankit Roy is the Co-founder & CTO of Sarathi AI, where he is building autonomous AI agents for wealth-management firms. He is a Y Combinator founder (S19). He co-founded Khabri, backed by YC, GSF, Pioneer Fund & Founders Fund, and scaled it to over 6 million users. As VP of AI Engineering at GeoIQ, Lenskart's tech arm, he scaled and ran AI systems across Lenskart's entire eyewear range, including a voice and vision AI stylist serving 10,000 sessions a day."
       },
       {
         "name": "Sandeep",
@@ -166,11 +170,16 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/khabri"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "Vernacular Audio Platform Khabri Bags Funds From Liquid 2 Ventures",
+      "url": "https://inc42.com/buzz/vernacular-audio-platform-khabri-raises-2-1-mn-led-by-liquid-2-ventures/",
+      "date": "2021-08-04"
+    }
   },
   {
     "id": "yc-artifact-heyartifact-com",
@@ -240,14 +249,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/heyartifact",
+      "twitter": "https://x.com/heyartifact",
+      "facebook": "https://www.facebook.com/heyartifactdotcom",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Artifact wants to record your family history in podcast-like audio recordings • TechCrunch",
+      "url": "https://techcrunch.com/2022/12/15/artifact-wants-to-record-your-family-history-in-podcast-like-audio-recordings/",
+      "date": "2022-12-15"
+    }
   },
   {
     "id": "yc-quest",
@@ -305,7 +320,13 @@
     },
     "extra": {},
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Say hello to Quest, the career Q&A audio app backed by Y Combinator",
+      "url": "https://sifted.eu/articles/quest-audio-app/",
+      "date": "2021-08-29"
+    }
   },
   {
     "id": "yc-wondercraft",
@@ -359,14 +380,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wondercraft-ai",
+      "twitter": "https://x.com/wondercraft_ai",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/wondercraft-ai"
     },
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
+    "founded": 2023,
+    "partner": "Harj Taggar",
+    "latestNews": {
+      "title": "Wondercraft raises $3 million Seed funding for the 'Canva of audio' - Tech.eu",
+      "url": "https://tech.eu/2024/01/29/wondercraft-raises/",
+      "date": "2024-01-29"
+    },
     "rounds": [
       {
         "date": "2024-01-29",
@@ -434,13 +463,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/joinoverlap",
+      "twitter": "https://x.com/JoinOverlap",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Garry Tan",
+    "openRoles": 5
   }
 ]

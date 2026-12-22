@@ -20,7 +20,7 @@
       "yc-summer-2015"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -56,14 +56,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/go1",
+      "twitter": "https://x.com/go1com",
+      "facebook": "https://www.facebook.com/go1com",
+      "crunchbase": "https://www.crunchbase.com/organization/go1",
+      "github": "https://github.com/go1com"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "latestNews": {
+      "title": "Go1 nabs $100M at a $2B+ valuation to upgrade its curated enterprise learning platform – TechCrunch",
+      "url": "https://techcrunch.com/2022/06/06/go1-nabs-100m-at-a-2b-valuation-to-upgrade-its-curated-enterprise-learning-platform/",
+      "date": "2022-06-06"
+    }
   },
   {
     "id": "yc-mindset-health",
@@ -118,14 +125,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mindsethealth",
+      "twitter": "https://x.com/mindsethealth",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "Melbourne brothers build $77m business Mindset Health from hypnotherapy apps",
+      "url": "https://www.afr.com/technology/melbourne-brothers-build-a-77m-business-from-hypnotherapy-apps-20230306-p5cpsk",
+      "date": "2023-03-20"
+    }
   },
   {
     "id": "yc-greaseboss",
@@ -175,14 +189,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/greaseboss",
+      "twitter": "https://x.com/greaseboss1",
+      "facebook": "https://www.facebook.com/greasebossaustralia",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-endla",
@@ -233,14 +248,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/endla",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/madebyendla"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-heo-robotics",
@@ -290,20 +307,27 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/high-earth-orbit-robotics",
+      "twitter": "https://x.com/heorobotics",
+      "facebook": "https://www.facebook.com/heorobotics",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016,
+    "partner": "Diana Hu",
+    "latestNews": {
+      "title": "Satellogic Secures 3-Year Agreement with HEO for Non-Earth Imaging",
+      "url": "https://www.satellitetoday.com/imagery-and-sensing/2026/10/30/satellogic-secures-3-year-agreement-with-heo-for-non-earth-imaging/",
+      "date": "2026-10-30"
+    }
   },
   {
     "id": "yc-boardcave",
     "source": "yc",
     "name": "Boardcave",
-    "description": "Building the world’s largest online surf gear store.  ",
+    "description": "Building the world’s largest online surf gear store.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfcbbf94089b79ec08e560dce0712cfd26833614.png",
     "website": "http://www.boardcave.com",
     "sourceUrl": "https://www.ycombinator.com/companies/boardcave",
@@ -348,14 +372,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/boardcave",
+      "twitter": "https://x.com/boardcave",
+      "facebook": "https://www.facebook.com/BoardcaveAustralia",
+      "crunchbase": "https://www.crunchbase.com/organization/boardcave-com"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "id": "yc-wagetap",
@@ -403,14 +428,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wagetap",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-perl-street",
@@ -451,14 +478,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/perl-street",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/perl-street-inc"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-top-road",
@@ -513,14 +541,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/top-road-gpt-tools",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024
   },
   {
     "id": "yc-seaflight-technologies",
@@ -565,14 +594,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/seaflight-technologies",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-alloy",
@@ -624,14 +655,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alloyprototyping",
+      "twitter": "https://x.com/alloyapp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/alloyapp"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Pete Koomen",
+    "latestNews": {
+      "title": "SaaStr AI App of The Week: Alloy — AI Prototyping Tool",
+      "url": "https://www.saastr.com/saastr-ai-app-of-the-week-alloy-the-ai-prototyping-tool-that-actually-looks-like-your-product-not-some-generic-app-builder/",
+      "date": "2025-10-18"
+    }
   },
   {
     "id": "yc-stralis-aircraft",
@@ -683,14 +721,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/stralis-aircraft",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-edexia",
@@ -740,14 +780,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/edexia-ai",
+      "twitter": "https://x.com/EdexiaAi",
+      "facebook": "https://www.facebook.com/people/Edexia/61573196551815",
+      "crunchbase": "https://www.crunchbase.com/organization/edexia"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman",
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Elite Qld schools trial AI to mark student work | The Courier Mail",
+      "url": "https://www.couriermail.com.au/queensland-education/schools-hub/elite-qld-schools-trial-ai-to-mark-student-work-ease-load-on-teachers/news-story/5e886cc83b78ca0a3aa7d2d5cb9dd7e0",
+      "date": "2025-02-14"
+    }
   },
   {
     "id": "yc-brumby",
@@ -794,7 +842,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/105884860",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -803,7 +851,14 @@
     "country": "Australia",
     "alsoIn": [
       "antler"
-    ]
+    ],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny",
+    "latestNews": {
+      "title": "GrazeMate Raises $1.2 Million As 19-Year-Old CEO Automates Cattle Mustering",
+      "url": "https://www.forbes.com.au/news/innovation/grazemate-raises-1-2-million-19-year-old-ceo-cattle-mustering/",
+      "date": "2026-01-13"
+    }
   },
   {
     "id": "yc-modern",
@@ -853,14 +908,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/modernhq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-care-gp",
@@ -902,14 +959,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/caregp",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/profile.php",
+      "crunchbase": "",
+      "github": "https://github.com/Care-AI-Inc"
     },
     "extra": {},
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jon Xu"
   },
   {
     "id": "yc-opsis",
@@ -968,6 +1028,8 @@
     "extra": {},
     "firstSeen": "2026-11-22",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "newSince": "2026-11-22",
+    "partner": "Jared Friedman"
   }
 ]

@@ -184,25 +184,33 @@
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/babarkhan11/",
         "twitter": "https://twitter.com/babarkhan",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ce8285e678572403ea4af50c5412d7c48b74260f.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ce8285e678572403ea4af50c5412d7c48b74260f.jpg",
+        "active": false
       },
       {
         "name": "Ismail Khan",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/ismail-akhtar-khan",
         "twitter": "https://twitter.com/ismail_akhtar",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0be70daa74c177d8a135b044eb2a87dbbf644a40.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0be70daa74c177d8a135b044eb2a87dbbf644a40.jpg",
+        "active": false
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tajir-app",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tajir"
     },
     "extra": {},
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Tajir Raises $17 Million In Round Led By Kleiner Perkins",
+      "url": "https://www.forbes.com/sites/igorbosilkovski/2021/06/02/pakistani-marketplace-for-small-stores-tajir-raises-17-million-in-a-series-a-round-led-by-kleiner-perkins/?sh=4d20c4162151",
+      "date": "2021-10-01"
+    }
   },
   {
     "id": "yc-byte",
@@ -250,14 +258,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/byte-app",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-rupin",
@@ -307,13 +316,19 @@
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/rupin.official",
       "crunchbase": ""
     },
     "extra": {},
     "firstSeen": "2026-12-10",
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Udhaar Book Raises Funds to Digitize Pakistan’s Retail Shops",
+      "url": "https://www.bloomberg.com/news/articles/2021-11-07/pakistan-s-fintech-looking-to-digitize-small-stores-raises-funds",
+      "date": "2021-11-08"
+    }
   },
   {
     "id": "yc-tag",
@@ -364,14 +379,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/tagmepk",
+      "twitter": "https://x.com/tagmepk",
+      "facebook": "https://www.facebook.com/TAG-103416585155928",
+      "crunchbase": "https://www.crunchbase.com/organization/tag-196b"
     },
     "extra": {},
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Fintech startup Tag valued at $100 million in Pakistan’s largest seed round – TechCrunch",
+      "url": "https://techcrunch.com/2021/09/22/fintech-startup-tag-valued-at-100-million-in-pakistans-largest-seed-round/",
+      "date": "2021-09-22"
+    }
   },
   {
     "id": "yc-abhi",
@@ -422,14 +443,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/abhikaropk",
+      "twitter": "https://x.com/abhikaropk",
+      "facebook": "https://www.facebook.com/abhikaropk",
+      "crunchbase": "https://www.crunchbase.com/organization/abhi"
     },
     "extra": {},
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "Fintech with Middle East operations lists Pakistani bank in $7.4 million IPO",
+      "url": "https://www.arabnews.pk/pakistan/fintech-with-middle-east-operations-lists-pakistani-bank-in-74-million-ipo-3007918",
+      "date": "2026-11-24"
+    }
   },
   {
     "id": "yc-markaz-technologies",
@@ -492,14 +519,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/markaz-tech",
+      "twitter": "https://x.com/markaz_app",
+      "facebook": "https://www.facebook.com/app.markaz",
+      "crunchbase": "https://www.crunchbase.com/organization/markaz-technologies"
     },
     "extra": {},
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "Pakistan's Markaz Technologies raises $2.4M SEED | MAGNiTT",
+      "url": "https://magnitt.com/news/markaz-technologies-2-4m-seed-53411",
+      "date": "2022-11-11"
+    }
   },
   {
     "id": "yc-elphinstone-inc",
@@ -548,20 +582,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/elphinstonecap",
+      "twitter": "https://x.com/ElphinstoneCap",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/elphinstone"
     },
     "extra": {},
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-rider",
     "source": "yc",
     "name": "Rider",
-    "description": "Modern parcel delivery for online sellers in Pakistan. ",
+    "description": "Modern parcel delivery for online sellers in Pakistan.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/694d10c6d3aa9fbb123fa5718b0d58f13aba547c.png",
     "website": "http://withrider.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rider",
@@ -596,14 +631,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/withrider",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/WithRider",
+      "crunchbase": "https://www.crunchbase.com/organization/rider-9f06"
     },
     "extra": {},
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "How Rider Plans To Supercharge Pakistan’s E-commerce Sector",
+      "url": "https://www.forbes.com/sites/davidprosser/2022/06/20/how-rider-plans-to-supercharge-pakistans-e-commerce-sector/",
+      "date": "2022-06-20"
+    }
   },
   {
     "id": "yc-mahaana-wealth",
@@ -653,7 +694,13 @@
     },
     "extra": {},
     "country": "Pakistan",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021,
+    "latestNews": {
+      "title": "YCombinator-backed Mahaana Wealth announces $2.1mn pre-seed raise to digitise wealth management in Pakistan - Profit by Pakistan Today",
+      "url": "https://profit.pakistantoday.com.pk/2022/08/23/ycombinator-backed-mahaana-wealth-announces-2-1mn-pre-seed-raise-to-launch-digital-wealth-management-company-in-pakistan/",
+      "date": "2022-08-22"
+    }
   },
   {
     "id": "yc-krave-mart",
@@ -722,16 +769,23 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/kravemart",
+      "twitter": "https://x.com/KraveMart",
+      "facebook": "https://www.facebook.com/kravemart.pk",
+      "crunchbase": "https://www.crunchbase.com/organization/krave-mart"
     },
     "extra": {},
     "country": "Pakistan",
     "alsoIn": [
       "plugandplay"
-    ]
+    ],
+    "founded": 2021,
+    "partner": "Aaron Epstein",
+    "latestNews": {
+      "title": "Pakistan Startup Raises Funds in Quest for Profitability",
+      "url": "https://www.bloomberg.com/news/articles/2023-11-10/pakistan-grocery-startup-raises-funds-as-it-nears-profitability",
+      "date": "2023-11-10"
+    }
   },
   {
     "id": "yc-metal-metal-so",
@@ -778,16 +832,18 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/raisewithmetal/about",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/metal-515f"
     },
     "extra": {},
     "country": "Pakistan",
     "alsoIn": [
       "speedrun"
-    ]
+    ],
+    "founded": 2024,
+    "partner": "Aaron Epstein"
   },
   {
     "id": "yc-udhaar-app",
@@ -1138,10 +1194,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/kravemart",
+      "twitter": "https://x.com/KraveMart",
+      "facebook": "https://www.facebook.com/kravemart.pk",
+      "crunchbase": "https://www.crunchbase.com/organization/krave-mart"
     },
     "extra": {
       "city": "Silicon Valley",

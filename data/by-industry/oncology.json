@@ -38,7 +38,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "techstars-brainspec",
@@ -375,7 +377,7 @@
     "id": "techstars-reflector-bio",
     "source": "techstars",
     "name": "Reflector Bio",
-    "description": "Reflector Bio is transforming drug discovery by bringing functional biology to the forefront. Our AI platform predicts how compounds behave in human cells, improving translational relevance and predictive power across diverse assays. By combining large-scale phenotypic data with advanced machine learning, we uncover mechanisms of action, identify novel biology, and guide experimental design with precision. ",
+    "description": "Reflector Bio is transforming drug discovery by bringing functional biology to the forefront. Our AI platform predicts how compounds behave in human cells, improving translational relevance and predictive power across diverse assays. By combining large-scale phenotypic data with advanced machine learning, we uncover mechanisms of action, identify novel biology, and guide experimental design with precision.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_cabc01088bd7023c274a4bfaa.jpeg",
     "website": "https://reflector.bio",
     "location": "New York City, New York, United States",
@@ -976,7 +978,7 @@
     "id": "techstars-aradon",
     "source": "techstars",
     "name": "Aradon",
-    "description": "Aradon makes biotech robot labs easy to install and operate for scientists. Removing the manual work bottleneck from biotech will enable new medical solutions and enhance healthcare globally. ",
+    "description": "Aradon makes biotech robot labs easy to install and operate for scientists. Removing the manual work bottleneck from biotech will enable new medical solutions and enhance healthcare globally.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_a2b74de909571b8d4ee7e1e1a.png",
     "website": "",
     "location": "Leiden, Netherlands",
@@ -1062,13 +1064,21 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/notablelabs",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/notable-labs-2",
+      "github": "https://github.com/NotableLabs"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014,
+    "openRoles": 3,
+    "latestNews": {
+      "title": "Personalized cancer treatment startup Notable Labs nabs $40M Series B - MedCity News",
+      "url": "https://medcitynews.com/2019/07/personalized-cancer-treatment-startup-notable-labs-nabs-40-million-series-b/",
+      "date": "2019-07-16"
+    }
   },
   {
     "id": "yc-numerion-labs",
@@ -1134,10 +1144,10 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/atomwise",
+      "twitter": "https://x.com/atomwiseinc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/atomwise"
     },
     "extra": {},
     "country": "United States",
@@ -1147,7 +1157,7 @@
     "id": "yc-oncobox",
     "source": "yc",
     "name": "Oncobox",
-    "description": "Finding the right cancer drug for each patient. ",
+    "description": "Finding the right cancer drug for each patient.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://oncobox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/oncobox",
@@ -1191,7 +1201,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/oncobox"
     },
     "extra": {},
     "country": "United States",
@@ -1251,13 +1261,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/CCGenomics",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cambridge-cancer-genomics"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-fidocure",
@@ -1294,17 +1305,17 @@
     ],
     "founders": [
       {
-        "name": "christina lopes",
+        "name": "Christina Lopes",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/christina-lopes-8679455/",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/13ff42f8f331e256b550dbe1804de713ef08620e.jpg"
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/the-one-health-company",
+      "twitter": "https://x.com/fidocure",
+      "facebook": "https://www.facebook.com/FidoCure",
+      "crunchbase": "https://www.crunchbase.com/organization/the-one-health-company"
     },
     "extra": {},
     "country": "United States",
@@ -1389,14 +1400,20 @@
     "stage": "Early",
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/known-medicine",
+      "twitter": "https://x.com/known_med",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "latestNews": {
+      "title": "Known Medicine is using machine learning to cure cancer",
+      "url": "https://www.utahbusiness.com/known-medicine-is-using-machine-learning-to-cure-cancer/",
+      "date": "2023-03-28"
+    }
   },
   {
     "id": "yc-zealth",
@@ -1445,14 +1462,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/zealth-ai",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Zealth-AI"
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-alixia",
@@ -1505,14 +1524,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/alixia-therapeutics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-eugit-therapeutics",
@@ -1561,14 +1581,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eugit",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-serinus-biosciences",
@@ -1622,20 +1644,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/serinus-biosciences",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-guardian-bio",
     "source": "yc",
     "name": "Guardian Bio",
-    "description": "Dendritic cell-based platform for cancer therapy ",
+    "description": "Dendritic cell-based platform for cancer therapy",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/686bc0e4b74ba3953559c1bb8515351010e84b61.png",
     "website": "http://www.guardian-bio.com",
     "sourceUrl": "https://www.ycombinator.com/companies/guardian-bio",
@@ -1681,14 +1704,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/guardian-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-adventris-pharmaceuticals",
@@ -1758,7 +1782,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Tom Blomfield"
   },
   {
     "id": "yc-modulari-t",
@@ -1813,14 +1839,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/modulari-t-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-synsorybio",
@@ -1870,14 +1897,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/synsorybio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023
   },
   {
     "id": "yc-velorum-therapeutics",
@@ -1929,14 +1957,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/velorumtx",
+      "twitter": "https://x.com/velorumtx",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-eris-biotech",
@@ -1986,14 +2016,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eris-biotech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023
   },
   {
     "id": "yc-granza-bio",
@@ -2047,14 +2078,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/101140973",
+      "twitter": "https://x.com/GranzaBio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Granza Bio grabs $7M seed from Felicis and YC to advance delivery of cancer treatments | TechCrunch",
+      "url": "https://techcrunch.com/2024/07/03/granza-bio-grabs-7m-seed-from-felicis-and-yc-to-advance-delivery-of-cancer-treatments/",
+      "date": "2024-07-03"
+    }
   },
   {
     "id": "yc-kopra-bio",
@@ -2102,14 +2140,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/kopra-bio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Ankit Gupta"
   },
   {
     "id": "yc-omanta",
@@ -2163,14 +2203,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/omanta",
+      "twitter": "https://x.com/Omantahealth",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Diana Hu"
   },
   {
     "id": "yc-gamgee",
@@ -2218,13 +2260,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/109672135",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny"
   }
 ]

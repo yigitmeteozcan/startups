@@ -66,7 +66,8 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/shoptiques",
+      "github": "https://github.com/shoptiques"
     },
     "extra": {},
     "country": "United States",
@@ -130,7 +131,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/99dresses"
     },
     "extra": {},
     "country": "United States",
@@ -178,7 +179,7 @@
         "active": false
       },
       {
-        "name": "Max Sky (CEO, Vault12)",
+        "name": "Max Sky",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/maxskibinsky/",
         "bio": "https://skibinsky.com/about/",
@@ -190,7 +191,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/inporia"
     },
     "extra": {},
     "country": "United States",
@@ -218,7 +219,7 @@
       "yc-winter-2011"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -247,20 +248,28 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/goat-group",
+      "twitter": "https://x.com/goatapp",
+      "facebook": "https://www.facebook.com/goatapp",
+      "crunchbase": "https://www.crunchbase.com/organization/goatapp",
+      "github": "https://github.com/goatapp"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Goat Group Valuation Soars to $3.7 Billion | Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/news/2021/jun/28/goat-group-valuation-soars-4-billion/",
+      "date": "2021-06-27"
+    }
   },
   {
     "id": "yc-shoutfit",
     "source": "yc",
     "name": "Shoutfit",
-    "description": "We tried to build a social network around clothing.  Also briefly built a search engine for clothing.",
+    "description": "We tried to build a social network around clothing. Also briefly built a search engine for clothing.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://shoutfit.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shoutfit",
@@ -300,7 +309,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2006
   },
   {
     "id": "yc-vastrm",
@@ -346,11 +356,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vastrm"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "id": "yc-styleup",
@@ -388,17 +399,26 @@
         "linkedin": "https://linkedin.com/in/jaredfriedman",
         "bio": "Jared dropped out Harvard and started Scribd which was in YC's S06 batch. He joined YC in 2015.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72ea194512fa6b6cbd5979e7e4e1e209513aa311.jpg"
+      },
+      {
+        "name": "Erica Clark",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/clarkerican/",
+        "bio": "CTO & Co-Founder of Riveter | Ex-Airbnb, Ex-Middesk. Worked as a Software Engineer at Airbnb. Then joined Middesk as an early engineer. Lead a team of 5 engineers to build out features core to the Middesk Verification product. Currently CTO at Riveter, helping companies define their company strategy.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9c21a7530fca1319b896c42994bcc8694d860f0d.jpg"
       }
     ],
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/TheStyleUp",
+      "crunchbase": "https://www.crunchbase.com/organization/styleup"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012,
+    "partner": "Jared Friedman"
   },
   {
     "id": "yc-lollipuff",
@@ -443,7 +463,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lollipuff"
     },
     "extra": {},
     "country": "United States",
@@ -500,9 +520,10 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/teespring",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/teespring",
+      "github": "https://github.com/teespring"
     },
     "extra": {},
     "country": "United States",
@@ -557,20 +578,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/glio",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/glio"
     },
     "extra": {},
     "country": "Brazil",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2011
   },
   {
     "id": "yc-le-tote",
     "source": "yc",
     "name": "Le Tote",
-    "description": "Subscription service for women's apparel & accessories. ",
+    "description": "Subscription service for women's apparel & accessories.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8e0cd23208b42fd0305ba33c7df60810b6c9d74e.png",
     "website": "http://letote.com",
     "sourceUrl": "https://www.ycombinator.com/companies/le-tote",
@@ -615,7 +637,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/le-tote"
     },
     "extra": {},
     "country": "United States",
@@ -665,20 +687,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/memebox-corp-",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/memebox"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012,
+    "latestNews": {
+      "title": "K-Beauty Startup Memebox Selects Samsung Securities for IPO, Aiming for Global Expansion - KoreaTechDesk | Korean Startup and Technology News",
+      "url": "https://www.koreatechdesk.com/k-beauty-startup-memebox-selects-samsung-securities-for-ipo-aiming-for-global-expansion/",
+      "date": "2024-05-27"
+    }
   },
   {
     "id": "yc-style-lend",
     "source": "yc",
     "name": "Style Lend",
-    "description": "Marketplace for Luxury Fashion Rentals. ",
+    "description": "Marketplace for Luxury Fashion Rentals.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/style-lend",
@@ -723,11 +751,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/style-lend"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "id": "yc-mtailor",
@@ -770,14 +799,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/mtailor",
+      "twitter": "https://x.com/mtailor",
+      "facebook": "https://www.facebook.com/theMTailor",
+      "crunchbase": "https://www.crunchbase.com/organization/mtailor"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2012
   },
   {
     "id": "yc-hauteday",
@@ -828,7 +858,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hauteday"
     },
     "extra": {},
     "country": "United States",
@@ -872,13 +902,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/JustFlip",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/flip-2"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-markhor",
@@ -983,15 +1014,17 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/scentbird",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/scentbird",
+      "github": "https://github.com/scentbird"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2013
   },
   {
     "id": "yc-vive",
@@ -1092,14 +1125,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/10877282",
+      "twitter": "https://x.com/fxofbeauty",
+      "facebook": "https://www.facebook.com/functionofbeauty",
+      "crunchbase": "https://www.crunchbase.com/organization/function-of-beauty"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015,
+    "openRoles": 1
   },
   {
     "id": "yc-lynks",
@@ -1146,7 +1181,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lynks"
     },
     "extra": {},
     "country": "Egypt",
@@ -1196,7 +1231,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/restocks"
     },
     "extra": {},
     "country": "United States",
@@ -1258,17 +1293,18 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hingeto"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-hush",
     "source": "yc",
     "name": "Hush",
-    "description": "Hush is the top social commerce app in the United States. ",
+    "description": "Hush is the top social commerce app in the United States.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.shophush.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hush",
@@ -1316,7 +1352,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hush-3"
     },
     "extra": {},
     "country": "United States",
@@ -1326,7 +1362,7 @@
     "id": "yc-looklive",
     "source": "yc",
     "name": "Looklive",
-    "description": "Looklive is a community and marketplace for fashion.  Users browse…",
+    "description": "Looklive is a community and marketplace for fashion. Users browse…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5671a84b8181044e6ed4e95d3c2c6e4b521099a6.png",
     "website": "https://www.looklive.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/looklive",
@@ -1385,11 +1421,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/looklive"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-curtsy",
@@ -1438,13 +1475,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "twitter": "https://x.com/curtsy",
+      "facebook": "https://www.facebook.com/curtsyapp",
+      "crunchbase": "https://www.crunchbase.com/organization/curtsy"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-and-comfort",
@@ -1491,7 +1529,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/and-comfort-san-francisco-california"
     },
     "extra": {},
     "country": "United States",
@@ -1540,7 +1578,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/vida-co"
     },
     "extra": {},
     "country": "United States",
@@ -1550,7 +1588,7 @@
     "id": "yc-lus-brands",
     "source": "yc",
     "name": "LUS Brands",
-    "description": "Hair care products for curly hair. ",
+    "description": "Hair care products for curly hair.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1676db4b2537031f9eb721f77f43209b9b72401d.png",
     "website": "http://lusbrands.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lus-brands",
@@ -1590,7 +1628,7 @@
     "social": {
       "linkedin": "",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/lusbrands",
       "crunchbase": ""
     },
     "extra": {},
@@ -1647,13 +1685,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/_secured",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/bump-d27e"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-honeylove",
@@ -1694,14 +1733,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/honeylove-sculptwear",
+      "twitter": "https://x.com/gethoneylove",
+      "facebook": "https://www.facebook.com/gethoneylove",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "How A $300 Thousand Kickstarter Turned Into A $13 Million Series A Funding Round For Honeylove",
+      "url": "https://www.forbes.com/sites/cherylrobinson/2022/04/13/how-a-300-thousand-kickstarter-turned-into-a-13-million-series-a-funding-round-for-honeylove/?sh=65a79b6138e0",
+      "date": "2022-04-13"
+    }
   },
   {
     "id": "yc-frey",
@@ -1756,8 +1801,8 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "twitter": "https://x.com/livefrey",
+      "facebook": "https://www.facebook.com/livefrey",
       "crunchbase": ""
     },
     "extra": {},
@@ -1873,7 +1918,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/pershop"
     },
     "extra": {},
     "country": "United States",
@@ -1927,14 +1972,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shortstorybox",
       "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://www.facebook.com/shortstorybox",
+      "crunchbase": "https://www.crunchbase.com/organization/short-story"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "openRoles": 5,
+    "latestNews": {
+      "title": "Startup Year One: Short Story, the clothing subscription service built just for petites | Fortune",
+      "url": "https://fortune.com/2022/07/24/startup-year-one-short-story-clothing-subscription-box/",
+      "date": "2022-07-25"
+    }
   },
   {
     "id": "yc-hype-and-vice",
@@ -1985,11 +2037,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/hype-and-vice"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2016
   },
   {
     "id": "yc-adla",
@@ -2097,14 +2150,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/getbinks",
+      "twitter": "https://x.com/CraftedByBinks",
+      "facebook": "https://www.facebook.com/CraftedByBinks",
       "crunchbase": ""
     },
     "extra": {},
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "openRoles": 1
   },
   {
     "id": "yc-the-mercer-club",
@@ -2162,14 +2217,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/the-mercer-club",
+      "twitter": "https://x.com/TheMercerClub",
+      "facebook": "https://www.facebook.com/TheMercerClub",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-riya-collective",
@@ -2213,11 +2269,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/riya-collective"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-socksoho",
@@ -2269,14 +2326,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/socksoho",
+      "twitter": "https://x.com/socksoho",
+      "facebook": "https://www.facebook.com/socksoho",
+      "crunchbase": "https://www.crunchbase.com/organization/socksoho"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-lygg",
@@ -2320,14 +2378,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lygg",
+      "twitter": "https://x.com/LyggCorp",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/lygg"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020
   },
   {
     "id": "yc-queenly",
@@ -2381,14 +2440,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/queenly",
+      "twitter": "https://x.com/queenlyapp",
+      "facebook": "https://www.facebook.com/queenlyapp",
+      "crunchbase": "https://www.crunchbase.com/organization/queenly"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Large Player Expands Into Latina Market With Help From A Startup’s Exit",
+      "url": "https://www.forbes.com/sites/geristengel/2022/12/28/large-player-expands-into-latina-market-with-help-from-a-startups-exit/?sh=5d98a38f30ee",
+      "date": "2023-01-31"
+    }
   },
   {
     "id": "yc-dressd",
@@ -2449,7 +2514,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022
   },
   {
     "id": "yc-soco",
@@ -2496,14 +2562,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/socosearch",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-wantd",
@@ -2552,14 +2619,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/wantd",
+      "twitter": "https://x.com/getwantd",
+      "facebook": "https://www.facebook.com/getwantd",
+      "crunchbase": "https://www.crunchbase.com/organization/casheapp"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2021
   },
   {
     "id": "yc-capsule",
@@ -2623,13 +2691,20 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Capsule, a New 'Shazam' for Fashion App, Could Change the Way You Shop - Business Insider",
+      "url": "https://www.businessinsider.com/capsule-shazam-for-fashion-app-change-the-way-you-shop-2024-8",
+      "date": "2024-08-12"
+    }
   },
   {
     "id": "yc-fetchr",
     "source": "yc",
     "name": "Fetchr",
-    "description": "The Personal Shopper  in Your Pocket",
+    "description": "The Personal Shopper in Your Pocket",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1a3711a46cd77a69710a4297505d609c4c20e5a2.png",
     "website": "https://www.fetchr.so",
     "sourceUrl": "https://www.ycombinator.com/companies/fetchr",
@@ -2682,14 +2757,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fetchrhq",
+      "twitter": "https://x.com/fetchrhq",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2023,
+    "partner": "Gustaf Alstromer",
+    "latestNews": {
+      "title": "YC’s latest Demo Day shows fascinating wagers on healthcare, chip design, AI and more | TechCrunch",
+      "url": "https://techcrunch.com/2024/04/04/ycs-latest-demo-day-shows-fascinating-wagers-on-healthcare-chip-design-ai-and-more/",
+      "date": "2024-04-04"
+    }
   },
   {
     "id": "yc-retrofit",
@@ -2732,13 +2814,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/106068920",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2024,
+    "latestNews": {
+      "title": "10 startups to watch from Y Combinator's W25 Demo Day | TechCrunch",
+      "url": "https://techcrunch.com/2025/03/13/10-startups-to-watch-from-y-combinators-w25-demo-day/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cubGlua2VkaW4uY29tLw&guce_referrer_sig=AQAAAKRhhRU81SJR9MjDA1oORT3JrHH7_6qXHGYMw1lx603cZR1iel-k0hgHzTXY95qgLDIMvrldLFNZeh7oMXrSeob4aRnKvxGfMS9Zy7VyGftx3ezbi-YCcxMNR2zUZbUz5iZy5AexfG5PYmFRliwCxbThSxdBJu_v1yrayRWnwSu5",
+      "date": "2025-03-13"
+    }
   }
 ]

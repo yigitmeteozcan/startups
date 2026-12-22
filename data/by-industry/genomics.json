@@ -42,13 +42,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/onecodex",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/one-codex"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2014
   },
   {
     "id": "yc-luminist-labs",
@@ -97,11 +98,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/luminist"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-billiontoone",
@@ -125,7 +127,7 @@
       "yc-summer-2017"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "public",
@@ -147,16 +149,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/billiontoone",
+      "twitter": "https://x.com/billiontooneinc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/billiontoone"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2016,
+    "partner": "Jared Friedman",
+    "openRoles": 2,
+    "latestNews": {
+      "title": "Molecular Diagnosis Firm BillionToOne Raises $273 Million in IPO - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2025-11-06/molecular-diagnosis-firm-billiontoone-raises-273-million-in-ipo?taid=690c18284571d00001b66ed2",
+      "date": "2025-11-05"
+    }
   },
   {
     "id": "yc-shield-bio",
@@ -205,7 +215,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/tl-biolabs"
     },
     "extra": {},
     "country": "United States",
@@ -253,9 +263,9 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/helixnano",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/helixnano"
     },
     "extra": {},
     "country": "United States",
@@ -321,7 +331,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sigma-genetics-inc"
     },
     "extra": {},
     "country": "United States",
@@ -381,13 +391,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/CCGenomics",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/cambridge-cancer-genomics"
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2015
   },
   {
     "id": "yc-coral-genomics",
@@ -446,7 +457,8 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-circumvent",
@@ -494,7 +506,7 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/circumvent-pharmaceuticals"
     },
     "extra": {},
     "country": "United States",
@@ -504,7 +516,7 @@
     "id": "yc-probably-genetic",
     "source": "yc",
     "name": "Probably Genetic",
-    "description": "Patient Intelligence Platform for Genetic Disease ",
+    "description": "Patient Intelligence Platform for Genetic Disease",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9558e9a7114240a3f1e2a6378bd906ffe21826f3.png",
     "website": "https://www.probablygenetic.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/probably-genetic",
@@ -545,14 +557,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/probablygenetic",
       "twitter": "",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/ProbablyGenetic",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Probably Genetic raises $12M to scale rare disease dataset, support drug discovery",
+      "url": "https://www.fiercehealthcare.com/health-tech/probably-genetic-raises-12m-scale-rare-disease-dataset-support-drug-discovery",
+      "date": "2026-10-14"
+    }
   },
   {
     "id": "yc-volta-labs-inc",
@@ -601,20 +619,26 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/volta-labs-inc",
+      "twitter": "https://x.com/voltalabsinc",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/volta-labs-a9c8"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018,
+    "latestNews": {
+      "title": "Volta Labs Launches Electrowetting-Based Automated NGS Sample Prep Platform | GenomeWeb",
+      "url": "https://www.genomeweb.com/sequencing/volta-labs-launches-electrowetting-based-automated-ngs-sample-prep-platform",
+      "date": "2024-02-07"
+    }
   },
   {
     "id": "yc-xgenomes",
     "source": "yc",
     "name": "XGenomes",
-    "description": "XGenomes is building the sequencing technology of the future. ",
+    "description": "XGenomes is building the sequencing technology of the future.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4cca3d33a3a643c65629ce3164548e924340e550.png",
     "website": "http://www.xgenomes.com",
     "sourceUrl": "https://www.ycombinator.com/companies/xgenomes",
@@ -651,14 +675,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/xgenomes",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/xgenomes"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2017
   },
   {
     "id": "yc-54gene",
@@ -719,14 +744,19 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/54gene",
+      "twitter": "https://x.com/weare54gene",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/54gene"
     },
     "extra": {},
     "country": "Nigeria",
-    "alsoIn": []
+    "alsoIn": [],
+    "latestNews": {
+      "title": "54gene completes genetics study of 100,000 Nigerians to boost precision medicine - Businessday NG",
+      "url": "https://businessday.ng/technology/article/54gene-completes-genetics-study-of-100000-nigerians-to-boost-precision-medicine/",
+      "date": "2022-05-10"
+    }
   },
   {
     "id": "yc-spiral-genetics",
@@ -774,11 +804,12 @@
       "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/spiral-genetics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2009
   },
   {
     "id": "yc-arpeggio-bio",
@@ -824,13 +855,14 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ArpeggioBio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2018
   },
   {
     "id": "yc-kern-systems",
@@ -933,14 +965,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sequencebioinformatics",
+      "twitter": "https://x.com/sequencebio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/sequence-bio",
+      "github": "https://github.com/SequenceBio"
     },
     "extra": {},
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2013
   },
   {
     "id": "yc-felix-biotechnology",
@@ -997,14 +1031,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/felixbt",
+      "twitter": "https://x.com/felixbiotech",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/felix-biotechnology"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019
   },
   {
     "id": "yc-dropprint-genomics",
@@ -1105,14 +1140,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ochre-bio",
+      "twitter": "https://x.com/OchreBio",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Boehringer signs $1.3B MASH collab with RNA biotech Ochre",
+      "url": "https://www.fiercebiotech.com/biotech/boehringer-signs-13b-deal-rna-biotech-ochre-bio-team-tackle-mash",
+      "date": "2024-04-22"
+    }
   },
   {
     "id": "yc-kernal-biologics",
@@ -1170,14 +1211,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/kernal-biologics-inc.",
+      "twitter": "https://x.com/kernalbio",
+      "facebook": "https://www.facebook.com/KernalBiologics-1770335909881227",
+      "crunchbase": "https://www.crunchbase.com/organization/kernal-biologics"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Biotech startup Kernal Biologics received a $48 million",
+      "url": "https://www.forbes.com/sites/innovationrx/2025/10/08/how-the-shutdown-impacts-healthcare/",
+      "date": "2025-10-07"
+    }
   },
   {
     "id": "yc-talus-bio",
@@ -1229,14 +1276,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/talus-bio",
+      "twitter": "https://x.com/talusbio",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/TalusBio"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2020,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins",
+      "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
+      "date": "2026-12-02"
+    }
   },
   {
     "id": "yc-mable",
@@ -1291,14 +1346,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
+      "linkedin": "https://www.linkedin.com/company/mable-health",
+      "twitter": "https://x.com/mablehealth",
+      "facebook": "https://www.facebook.com/mablehealth",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2019,
+    "latestNews": {
+      "title": "Introducing Mable. Revolutionizing Migraine Care, through the Power of DNA.",
+      "url": "https://www.trymable.com/blog/introducing-mable-revolutionizing-migraine-care-through-the-power-of-dna",
+      "date": "2022-07-27"
+    }
   },
   {
     "id": "yc-genomelink",
@@ -1348,16 +1409,24 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/genomelink",
+      "twitter": "https://x.com/genomelink",
+      "facebook": "https://www.facebook.com/Genomelink",
+      "crunchbase": "https://www.crunchbase.com/organization/awakens-inc",
+      "github": "https://github.com/genomelink"
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [
       "500"
-    ]
+    ],
+    "founded": 2017,
+    "partner": "Jared Friedman",
+    "latestNews": {
+      "title": "YourRoots Map Launches: A New Way to Explore Your Family Tree on a Global Scale",
+      "url": "https://yourroots.com/blog/yourroots-map-launches-a-new-way-to-explore-your-family-tree-on-a-global-scale",
+      "date": "2025-07-01"
+    }
   },
   {
     "id": "yc-nest-genomics",
@@ -1415,14 +1484,22 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nesthealth",
+      "twitter": "https://x.com/nestgenomics",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2022,
+    "partner": "Jared Friedman",
+    "openRoles": 1,
+    "latestNews": {
+      "title": "Genome Medical and Nest Genomics Partner to Scale Access to Genetic Services and Improve Patient Care",
+      "url": "https://www.einnews.com/pr_news/777250665/genome-medical-and-nest-genomics-partner-to-scale-access-to-genetic-services-and-improve-patient-care",
+      "date": "2025-01-15"
+    }
   },
   {
     "id": "yc-whitelab-genomics",
@@ -1474,14 +1551,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/whitelabgenomics",
+      "twitter": "https://x.com/whitelabg",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
     "alsoIn": [],
+    "founded": 2019,
+    "partner": "Nicolas Dessaigne",
+    "latestNews": {
+      "title": "How WhiteLab Genomics is using AI to aid gene and cell therapy development • TechCrunch",
+      "url": "https://techcrunch.com/2022/09/12/how-whitelab-genomics-is-using-ai-to-aid-gene-and-cell-therapy-development/",
+      "date": "2022-09-12"
+    },
     "rounds": [
       {
         "date": "2026-10-06",
@@ -1561,14 +1645,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anto-biosciences",
+      "twitter": "https://x.com/anto_f25",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2025,
+    "partner": "Nicolas Dessaigne"
   },
   {
     "id": "yc-gamgee",
@@ -1616,13 +1702,15 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/109672135",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny"
   }
 ]
