@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-22 22:35 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -39,12 +39,12 @@ Nothing new.
 - **Constellation Space** (United States): started hiring on 2026-12-12, 4 open jobs. Physics-grounded autonomy for satellite link forecasts and fleet ops. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-constellation-space)
 - **Asteroid** (United States): +52 GitHub stars in 22 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Percepta Labs** (United States): 8 points on Hacker News for [Solving the New York Subway Challenge: How Percepta Broke a World Record](https://news.ycombinator.com/item?id=50921304) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-percepta-labs)
+- **Magnitude** (United States): +10 GitHub stars today for [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
+- **AnythingLLM** (United States): +3 GitHub stars today for [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm): Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-anythingllm)
 - **RMFG** (United States): started hiring on 2026-12-12, 2 open jobs. Advanced Contract MFG for fast moving hardware companies [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rmfg)
 - **Kairox Systems** (United States): started hiring on 2026-12-10, 2 open jobs. Autonomous drones that fly and swim [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kairox-systems)
-- **Bravi** (United States): started hiring on 2026-12-09, 2 open jobs. AI operating system for home improvement manufacturers [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-bravi)
-- **Topos** (United States): started hiring on 2026-12-22, 1 open jobs. Unleashing Swarms [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-topos)
-- And 6 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 8 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-22 22:35 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -31,6 +31,7 @@ Nothing new.
 - **T3 Chat** (United States): +73 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
+- **AnythingLLM** (United States): +3 GitHub stars today for [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm): Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-anythingllm)
 - **Jinko** (France): started hiring on 2026-12-16, 2 open jobs. Travel Search & Booking Infrastructure for AI agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jinko)
 - **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
 - **Before Health** (United States): started hiring on 2026-12-12, 1 open jobs. Building the last wearable. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-before-health)

@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-22 22:35 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -32,7 +32,7 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **OpenCode** (Canada): +3,330 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **OpenCode** (Canada): +3,462 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
@@ -41,7 +41,7 @@ Nothing new.
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
 - **T3 Chat** (United States): +73 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Trigger.dev** (United Kingdom): 113 points on Hacker News for [Making Firecracker Deterministic](https://news.ycombinator.com/item?id=50924597) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-trigger-dev)
-- And 36 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 44 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
