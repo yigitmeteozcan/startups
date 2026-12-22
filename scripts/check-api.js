@@ -49,6 +49,7 @@ async function main() {
     ...(meta.endpoints.events ? [['events.json', meta.endpoints.events.api]] : []),
     ...(meta.endpoints.funds ? [['funds.json', meta.endpoints.funds.api]] : []),
     ...(meta.endpoints.weekly ? [['weekly.json', meta.endpoints.weekly.api]] : []),
+    ...(meta.endpoints.search ? [['search.json', meta.endpoints.search.api]] : []),
     ...(meta.endpoints.live ? [['live.json', meta.endpoints.live.api]] : []),
     ...(meta.endpoints.founders ? [['founders.json', meta.endpoints.founders.api, meta.endpoints.founders.count]] : []),
     ...['by-source', 'by-country', 'by-industry', 'by-year']

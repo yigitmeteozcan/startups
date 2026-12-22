@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://yigitmeteozcan.github.io/startups/"><img src="docs/screenshot.png" alt="Startup Portfolios Explorer — search, filter and export every accelerator-backed startup" width="860"></a>
+  <a href="https://yigitmeteozcan.github.io/startups/"><img src="docs/screenshot.png" alt="The Startup Portfolios inbox: lists on the left, startups in the middle, the open startup with its signals, facts and founders on the right" width="860"></a>
 </p>
 
 > ⭐ **Find this useful? [Star the repo](https://github.com/yigitmeteozcan/startups)** — it's how other founders, investors and researchers discover it.
@@ -44,6 +44,15 @@ Accelerator portfolios are scattered across a dozen different websites, each wit
 - **Train and evaluate models** — a labelled dataset of real companies with descriptions, industries and outcomes (companies in several portfolios are linked via `alsoIn`).
 
 **Sources:** [Y Combinator](https://www.ycombinator.com/companies) (6,467) · [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) (5,668) · [Techstars](https://www.techstars.com/portfolio) (5,208) · [500 Global](https://500.co/portfolio) (2,244) · [Antler](https://www.antler.co/portfolio) (1,119) · [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) (793) · [Entrepreneur First](https://www.joinef.com/portfolio/) (546) · [Alchemist](https://www.alchemistaccelerator.com/portfolio) (515) · [a16z speedrun](https://speedrun.a16z.com/companies) (323) · [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) (229) · [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) (187) · [Founder Institute](https://fi.co/graduates) (101)
+
+### 📥 Go through startups like an inbox
+
+[The explorer](https://yigitmeteozcan.github.io/startups/) opens as an inbox: lists on the left, startups in the middle, the full profile on the right.
+
+- **Fast.** Arrow keys or <kbd>J</kbd> <kbd>K</kbd> to move, <kbd>S</kbd> to save, <kbd>E</kbd> to pass. <kbd>Ctrl</kbd> <kbd>K</kbd> (or <kbd>⌘</kbd> <kbd>K</kbd>) finds any startup, investor or thesis from any page.
+- **A page for every startup.** Signals, facts, founders, known rounds, similar startups and the investors with deals like it, on a link you can send: [Stripe](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-stripe).
+- **Analyst note.** One click writes it all up as text for an email, Notion or your CRM, with the questions the data can't answer. Fixed rules, no AI.
+- **Shortlists.** Saved startups stay on your device. Share them as a link, or [push them into your pipeline](#-push-startups-into-your-pipeline).
 
 ### 🎯 Match a fund thesis
 
@@ -245,6 +254,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | What changed in the last 7 days, as shown in the live bar | [`live.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/live.json) |
 | Founder directory — every founder profile with company, role and links | [`founders.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/founders.json) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [`leaderboard.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/leaderboard.json) |
+| Small search index: id, name, accelerator, country, year, themes and one line for every startup | [`search.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/search.json) |
 | Aggregate stats | [`stats.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/stats.json) |
 | Map points — companies grouped by city / country with coordinates | [`geo.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/geo.json) |
 | **Catalog of every endpoint** | [`meta.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/meta.json) |

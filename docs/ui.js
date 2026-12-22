@@ -95,9 +95,117 @@ window.UI = (() => {
   };
   const csv = (rows) => rows.map((r) => r.map(csvCell).join(",")).join("\r\n");
 
-  // On a phone the tabs scroll sideways: start with the current one in view.
-  const tab = document.querySelector(".tabs [aria-current]");
-  if (tab) tab.parentElement.scrollLeft = Math.max(0, tab.offsetLeft - 24);
+  // A data file, turned into something useful once and then kept for the page.
+  const kept = new Map();
+  const made = new Map();
+  function load(file, map = (x) => x) {
+    if (!kept.has(file)) {
+      const p = made.has(file) ? Promise.resolve().then(made.get(file)) : getJson(file).then(map);
+      p.catch(() => kept.delete(file)); // try again next time
+      kept.set(file, p);
+    }
+    return kept.get(file);
+  }
+  // For pages that already have the data: made on first use, not downloaded.
+  const provide = (file, make) => made.set(file, make);
+
+  // ── Saved, passed and recently opened startups ──────────────────────────────
+  // Kept in this browser only (localStorage): nothing is sent anywhere.
+  const marks = (() => {
+    const KEY = "startups:marks";
+    const KINDS = ["saved", "passed", "opened"];
+    let sets = null;
+    const read = () => {
+      let raw = {};
+      try { raw = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) { /* private window or broken value */ }
+      sets = Object.fromEntries(KINDS.map((k) => [k, new Set(Array.isArray(raw[k]) ? raw[k].filter((x) => typeof x === "string") : [])]));
+    };
+    const all = (kind) => { if (!sets) read(); return sets[kind]; };
+    const say = (kind) => dispatchEvent(new CustomEvent("marks", { detail: kind }));
+    const write = (kind) => {
+      try { localStorage.setItem(KEY, JSON.stringify(Object.fromEntries(KINDS.map((k) => [k, [...sets[k]]])))); } catch (_) { /* full or private: keeps for this page */ }
+      say(kind);
+    };
+    addEventListener("storage", (e) => { if (e.key === KEY || e.key === null) { read(); say("saved"); } });
+    return {
+      has: (kind, id) => all(kind).has(id),
+      list: (kind) => [...all(kind)],
+      count: (kind) => all(kind).size,
+      // Saving something you passed on takes it back, and the other way round.
+      set(kind, id, on) {
+        if (!id) return;
+        const s = all(kind);
+        s.delete(id);
+        if (on) {
+          s.add(id);
+          if (kind === "saved") all("passed").delete(id);
+          if (kind === "passed") all("saved").delete(id);
+        }
+        while (sets.opened.size > 500) sets.opened.delete(sets.opened.values().next().value);
+        write(kind);
+      },
+    };
+  })();
+
+  // A small notice in the corner, with an optional "Undo".
+  let notice = null;
+  function toast(title, text, action) {
+    if (!notice) document.body.append(notice = h("div", { class: "notices", role: "status", "aria-live": "polite" }));
+    const card = h("div", { class: "notice" }, h("span", { class: "notice-icon", "aria-hidden": "true" }, h("span", { class: "glyph" })), h("div", { class: "notice-text" }, h("b", {}, title), text && h("span", {}, text)));
+    const close = () => card.remove();
+    if (action) {
+      const b = h("button", { type: "button", class: "notice-act" }, action.label);
+      b.addEventListener("click", () => { close(); action.run(); });
+      card.append(b);
+    }
+    notice.replaceChildren(card);
+    let t = setTimeout(close, 6000);
+    card.addEventListener("mouseenter", () => clearTimeout(t));
+    card.addEventListener("mouseleave", () => { t = setTimeout(close, 2500); });
+  }
+
+  // Goes to a page of this site; when we are already on it, without a reload
+  // (every page listed here redraws itself from the address on "popstate").
+  const REDRAWS = /\/(|thesis\.html|investors\.html|funding\.html|startup\.html)$/;
+  function visit(url) {
+    const to = new URL(url, location.href);
+    const path = (u) => u.pathname.replace(/index\.html$/, "");
+    if (to.origin !== location.origin || path(to) !== path(location) || !REDRAWS.test(path(to))) { location.assign(to); return; }
+    history.pushState(null, "", to);
+    dispatchEvent(new PopStateEvent("popstate"));
+    scrollTo({ top: 0 });
+  }
+
+  // Puts text on the clipboard and says so on the button for a moment.
+  async function copy(button, text, done = "Copied") {
+    const label = button.dataset.label ||= button.textContent;
+    let ok = true;
+    try { await navigator.clipboard.writeText(text); } catch (_) { ok = false; }
+    button.textContent = ok ? done : "Couldn’t copy";
+    clearTimeout(button.timer);
+    button.timer = setTimeout(() => { button.textContent = label; }, 2200);
+    return ok;
+  }
+
+  // "Save" / "Saved" for one startup; follows changes made elsewhere on the page.
+  function saveButton(c, cls = "btn btn-sm") {
+    const b = h("button", { type: "button", class: `${cls} save-btn`, dataset: { save: c.id } });
+    drawSave(b, c.name);
+    b.addEventListener("click", () => {
+      const on = !marks.has("saved", c.id);
+      marks.set("saved", c.id, on);
+      if (on) toast("Saved", `${c.name} is in your list, on this device only.`, { label: "See list", run: () => visit("./?list=saved") });
+    });
+    return b;
+  }
+  function drawSave(b, name) {
+    const on = marks.has("saved", b.dataset.save);
+    if (name) b.dataset.name = name;
+    b.setAttribute("aria-pressed", String(on));
+    b.setAttribute("aria-label", `${on ? "Saved" : "Save"}: ${b.dataset.name}`);
+    b.replaceChildren(h("span", { class: "star", "aria-hidden": "true" }, on ? "★" : "☆"), on ? "Saved" : "Save");
+  }
+  addEventListener("marks", () => document.querySelectorAll("[data-save]").forEach((b) => drawSave(b)));
 
   // Lower case without accents, so "istanbul" finds "İstanbul".
   const fold = (s) => String(s || "").replace(/ı/g, "i").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -106,6 +214,19 @@ window.UI = (() => {
   const FIT_MARK = { yes: ["✓", "Matches"], likely: ["≈", "Probably"], unknown: ["?", "Not known"] };
   const fitReasons = (reasons) => reasons.length > 0 && h("div", { class: "why" }, reasons.map((r) =>
     h("span", { class: `why-${r.state}`, title: `${FIT_MARK[r.state][1]}: ${r.text}` }, h("i", { "aria-hidden": "true" }, FIT_MARK[r.state][0]), r.text)));
+
+  // Logo, or two letters when there is none. Signed CDN links (Plug and Play)
+  // stop working after `Expires`: skip those requests.
+  function logo(c) {
+    const letters = () => h("div", { class: "logo ph", "aria-hidden": "true" }, (c.name || "?").slice(0, 2).toUpperCase());
+    const url = safeUrl(c.logo);
+    if (!url || /\/missing\.png$/.test(url)) return letters();
+    const until = Number(new URL(url).searchParams.get("Expires"));
+    if (until > 0 && until * 1000 < Date.now()) return letters();
+    const img = h("img", { class: "logo", src: url, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
+    img.addEventListener("error", () => img.replaceWith(letters()), { once: true });
+    return img;
+  }
 
   // "Page 2 of 9" with previous / next buttons.
   function pager(el, page, pages, go) {
@@ -118,5 +239,5 @@ window.UI = (() => {
     el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString()}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
-  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, logo, DAY };
 })();

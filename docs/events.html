@@ -25,29 +25,32 @@
 <link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="style.css" />
 <script src="ui.js" defer></script>
+<script src="match.js" defer></script>
+<script src="find.js" defer></script>
+<script src="desk.js" defer></script>
 <script src="live.js" defer></script>
 <script src="events.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#results">Skip to results</a>
+<div class="menubar" id="menubar">
+  <a class="mb-brand" href="./"><span class="glyph" aria-hidden="true"></span><b>Startup Portfolios</b></a>
+  <nav class="mb-nav" aria-label="Sections">
+    <a href="./">Startups</a>
+    <a href="thesis.html">Thesis match</a>
+    <a href="investors.html">Investors</a>
+    <a href="funding.html">Funding rounds</a>
+    <a href="events.html" aria-current="page">Hackathons &amp; calls</a>
+    <a href="week.html">This week</a>
+  </nav>
+  <div class="mb-side">
+    <a class="mb-link" href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
+    <a class="mb-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star<span> on GitHub</span></a>
+  </div>
+</div>
 <aside class="live" id="live" aria-label="Latest changes"></aside>
 <div class="sheet">
 <span class="fold" aria-hidden="true"></span>
-<nav class="topbar wrap" aria-label="Site">
-  <a class="brand" href="./"><span class="glyph" aria-hidden="true"></span>Startup Portfolios</a>
-  <div class="topnav">
-    <a href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
-    <a class="btn btn-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star on GitHub</a>
-  </div>
-</nav>
-<nav class="tabs wrap" aria-label="Sections">
-  <a href="./">Startups</a>
-  <a href="thesis.html">Thesis match</a>
-  <a href="investors.html">Investors</a>
-  <a href="funding.html">Funding rounds</a>
-  <a href="events.html" aria-current="page">Hackathons &amp; calls</a>
-  <a href="week.html">This week</a>
-</nav>
 <header class="wrap hero hero-sm">
   <h1>What to apply to <span class="u">next.</span></h1>
   <p class="lede">

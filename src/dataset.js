@@ -9,6 +9,7 @@ const { applyFunding, loadFunding, readJson } = require('./funding');
 const { writeLive } = require('./live');
 const { writeFunds } = require('./funds');
 const { writeDigest } = require('./digest');
+const { writeSearchIndex } = require('./search-index');
 const { xmlEscape } = require('./xml');
 
 // jsDelivr refuses to serve files larger than 20 MB, so all.json is written
@@ -452,6 +453,7 @@ function writeDataset(
   // What each investor has backed, counted from those rounds.
   const funds = writeFunds(base, funding);
   writeDigest(base, { companies, rounds: funding, events });
+  writeSearchIndex(base, companies);
 
   // Meta — the catalog of every endpoint (like yc-oss/api meta.json).
   const counts = {
@@ -584,6 +586,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
       weekly: { api: url('weekly.json') },
+      search: { count: counts.all, api: url('search.json') },
       live: { api: url('live.json') },
       leaderboard: { api: url('leaderboard.json') },
       stats: { api: url('stats.json') },

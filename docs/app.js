@@ -34,13 +34,19 @@
   const SELECTS = ["source", "country", "region", "industry", "status", "yearFrom", "yearTo", "sort"];
 
   let companies = [];
-  let view = "list";      // "list" | "globe"
+  let view = "list";      // "inbox" | "list" | "globe"
   let thesis = "";        // fund thesis in its link form, see match.js
   let fits = null;        // company -> { fit, reasons } while a thesis is on
+  let mine = "";          // "saved" | "passed": your own lists, see UI.marks
+  let ids = null;         // Set of ids: a list someone shared as a link
+  let openId = "";        // the startup open in the inbox
+  let inbox = null;
+  let boxCounts = {};
   let place = "";         // geo.json point key, e.g. "us/san-francisco"
   let geo = null;         // data/geo.json
   let idToPoint = null;   // company id -> geo point
   let haystacks = [];
+  let passedHidden = 0;
   let filtered = [];
   let page = 0;
   const selected = new Set();
@@ -123,8 +129,10 @@
           .filter(Boolean).join("\n").toLowerCase()
       );
       companies.forEach((c, i) => { c.__uid = uid(c, i); });
+      UI.provide("search.json", () => StartupFind.open(StartupFind.build(companies)));
       renderStats(stats);
       buildFilters();
+      boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit]].map(([k, f]) => [k, companies.filter(f).length]));
       readUrl();
       if (place || view === "globe") await ensureGeo().catch(() => {});
       apply({ keepPage: true });
@@ -201,11 +209,13 @@
 
   function activeFilterCount() {
     const s = state();
-    return SELECTS.filter((id) => id !== "sort" && s[id]).length + FLAGS.filter((f) => s[f]).length + (place ? 1 : 0);
+    return SELECTS.filter((id) => id !== "sort" && s[id]).length + FLAGS.filter((f) => s[f]).length + (place ? 1 : 0) + (mine ? 1 : 0);
   }
 
   function apply({ keepPage = false } = {}) {
+    if (!companies.length) return;
     const s = state();
+    let hidden = 0;
     const terms = s.q.toLowerCase().split(/\s+/).filter(Boolean);
     const from = parseInt(s.yearFrom, 10);
     const to = parseInt(s.yearTo, 10);
@@ -213,6 +223,8 @@
     const fit = thesis ? ThesisMatch.matcher(brief) : null;
     fits = fit ? new Map() : null;
     filtered = companies.filter((c, i) => {
+      if (ids && !ids.has(c.id)) return false;
+      if (mine && !UI.marks.has(mine, c.id)) return false;
       if (terms.length && !terms.every((t) => haystacks[i].includes(t))) return false;
       if (s.source && c.source !== s.source) return false;
       if (s.country && c.country !== s.country) return false;
@@ -241,8 +253,17 @@
         if (!r) return false;
         fits.set(c, r);
       }
+      // Passed on: out of every list but its own (and lists shared by link).
+      if (!mine && !ids && UI.marks.has("passed", c.id)) { hidden++; return false; }
       return true;
     });
+    passedHidden = hidden;
+    $("ids-pill").hidden = !ids;
+    if (ids) $("ids-text").textContent = `Shared list: ${plural(filtered.length, "startup", "startups")}`;
+    $("ids-save").hidden = !ids || filtered.every((c) => UI.marks.has("saved", c.id));
+    $("mine-saved").hidden = !UI.marks.count("saved") && mine !== "saved";
+    $("mine-saved").setAttribute("aria-pressed", String(mine === "saved"));
+    $("mine-saved").textContent = `Saved (${UI.marks.count("saved").toLocaleString()})`;
     if (fit && !s.sort) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
     sortFiltered(s.sort);
     $("thesis-pill").hidden = !thesis;
@@ -260,6 +281,14 @@
     pill.textContent = pt ? pt.place : "";
     render();
     if (view === "globe") updateGlobe();
+  }
+
+  // Someone who prefers the list gets the list next time; phones start with it.
+  const VIEWS = ["inbox", "list", "globe"];
+  function homeView() {
+    let kept = "";
+    try { kept = localStorage.getItem("startups:view"); } catch (_) { /* private window */ }
+    return kept === "inbox" || kept === "list" ? kept : matchMedia("(min-width: 1000px)").matches ? "inbox" : "list";
   }
 
   function sortFiltered(mode) {
@@ -290,7 +319,11 @@
     }
     for (const f of FLAGS) setFlag(f, p.get(f) === "1");
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
-    view = p.get("view") === "globe" ? "globe" : "list";
+    view = VIEWS.includes(p.get("view")) ? p.get("view") : page > 0 ? "list" : homeView();
+    mine = ["saved", "passed"].includes(p.get("list")) ? p.get("list") : "";
+    openId = (p.get("open") || "").slice(0, 160);
+    const listed = (p.get("ids") || "").split(",").map((x) => x.trim()).filter(Boolean).slice(0, 200);
+    ids = listed.length ? new Set(listed) : null;
     place = (p.get("place") || "").slice(0, 120);
     thesis = ThesisMatch.toParam(ThesisMatch.fromParam(p.get("thesis")));
   }
@@ -303,8 +336,11 @@
     for (const f of FLAGS) if (s[f]) p.set(f, "1");
     if (place) p.set("place", place);
     if (thesis) p.set("thesis", thesis);
-    if (view === "globe") p.set("view", "globe");
-    if (page > 0) p.set("page", String(page + 1));
+    if (mine) p.set("list", mine);
+    if (ids) p.set("ids", [...ids].join(","));
+    if (view !== homeView()) p.set("view", view);
+    if (view === "inbox" && openId) p.set("open", openId);
+    if (view === "list" && page > 0) p.set("page", String(page + 1));
     const qs = p.toString();
     const url = `${location.pathname}${qs ? `?${qs}` : ""}`;
     if (url === `${location.pathname}${location.search}`) return;
@@ -317,6 +353,20 @@
     apply({ keepPage: true });
     showView(view);
   });
+
+  // ── Your lists and shared lists ─────────────────────────────────────────────
+  const SHARE_MAX = 200;
+  $("mine-saved").addEventListener("click", () => { mine = mine === "saved" ? "" : "saved"; ids = null; apply(); writeUrl(true); });
+  $("ids-clear").addEventListener("click", () => { ids = null; apply(); writeUrl(true); });
+  $("ids-save").addEventListener("click", () => {
+    for (const c of filtered) if (!UI.marks.has("saved", c.id)) UI.marks.set("saved", c.id, true);
+    UI.toast("Saved", `${plural(filtered.length, "startup is", "startups are")} in your list, on this device only.`);
+  });
+  $("btn-share").addEventListener("click", () => {
+    const p = new URLSearchParams({ ids: filtered.map((c) => c.id).join(",") });
+    UI.copy($("btn-share"), `${location.origin}${location.pathname}?${p}`, "Link copied");
+  });
+  addEventListener("marks", (e) => { if (e.detail === "opened") return; apply({ keepPage: true }); writeUrl(false); });
 
   $("thesis-clear").addEventListener("click", () => { thesis = ""; apply(); writeUrl(true); });
 
@@ -332,28 +382,63 @@
     return filtered.slice(start, start + PER_PAGE);
   }
 
+  const emptyText = () => (mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else.");
   function render() {
     const slice = pageSlice();
     const list = $("results");
-    if (slice.length) {
+    if (view === "inbox") showInbox();
+    if (view !== "list") {
+      list.replaceChildren();
+    } else if (slice.length) {
       list.replaceChildren(...slice.map(card));
     } else {
-      list.replaceChildren(h("div", { class: "loading" }, "No matches.", h("small", {}, "Try removing a filter or searching for something else.")));
+      list.replaceChildren(h("div", { class: "loading" }, "No matches.", h("small", {}, emptyText())));
     }
     renderPager();
     syncPageCheckbox();
     updateToolbar();
   }
 
-  // Signed CDN URLs (e.g. Plug and Play logos) stop working after `Expires`;
-  // skip the request and show the placeholder straight away.
-  function expired(url) {
-    const exp = Number(new URL(url).searchParams.get("Expires"));
-    return exp > 0 && exp * 1000 < Date.now();
+  // ── Inbox ───────────────────────────────────────────────────────────────────
+  let pushed = false; // on a phone, "Back" closes the open startup
+  const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isFunded", "Recently raised"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
+  function setBox(id) {
+    for (const f of FLAGS) setFlag(f, f === id);
+    mine = id === "saved" || id === "passed" ? id : "";
+    ids = null;
+    apply();
+    writeUrl(true);
   }
-
-  function logoPlaceholder(c) {
-    return h("div", { class: "logo ph", "aria-hidden": "true" }, (c.name || "?").slice(0, 2).toUpperCase());
+  function showInbox() {
+    const byId = (id) => companies.find((c) => c.id === id) || null;
+    inbox ||= window.Inbox($("inbox"), {
+      boxes: () => {
+        const on = FLAGS.filter((f) => flags[f]);
+        return [
+          ...BOXES.filter(([id]) => !id || boxCounts[id]).map(([id, label]) => ({ id, label, count: id ? boxCounts[id] : companies.length, on: !mine && !ids && (id ? on.length === 1 && on[0] === id : !on.length) })),
+          { id: "saved", label: "Saved", count: UI.marks.count("saved"), on: mine === "saved", group: "Yours" },
+          { id: "passed", label: "Passed", count: UI.marks.count("passed"), on: mine === "passed", group: "Yours" },
+        ];
+      },
+      onBox: setBox,
+      fitOf: (c) => fits && fits.get(c),
+      isNew,
+      byId,
+      emptyText,
+      onPipe: (c) => { selected.clear(); selected.add(c.__uid); updateToolbar(); $("btn-pipe").click(); $("pipe").addEventListener("close", () => { selected.clear(); updateToolbar(); }, { once: true }); },
+      onOpen: (c, byHand) => {
+        if (byHand || openId) openId = c ? c.id : "";
+        if (!byHand) return;
+        const reading = inbox && inbox.narrow() && !!c;
+        writeUrl(reading && !pushed);
+        pushed = reading;
+      },
+      onBack: () => { if (pushed) history.back(); else inbox.close(); },
+    });
+    const box = mine === "saved" ? "Saved" : mine === "passed" ? "Passed" : ids ? "Shared list" : thesis ? "Fits your thesis" : "Startups";
+    if (!openId && pushed) { pushed = false; inbox.close(); }
+    $("inbox").hidden = false;
+    inbox.show(filtered, `${box} · ${filtered.length.toLocaleString()}`, openId && (!inbox.current || inbox.current.id !== openId) ? openId : "");
   }
 
   // YC lists open roles at <company page>/jobs.
@@ -383,12 +468,6 @@
     cb.checked = isSel;
     cb.dataset.key = key;
 
-    const logoUrl = safeUrl(c.logo);
-    let logo = logoPlaceholder(c);
-    if (logoUrl && !/\/missing\.png$/.test(logoUrl) && !expired(logoUrl)) {
-      logo = h("img", { class: "logo", src: logoUrl, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
-      logo.addEventListener("error", () => logo.replaceWith(logoPlaceholder(c)), { once: true });
-    }
 
     const title = extLink(c.website, c.name || "(unnamed)") || h("span", {}, c.name || "(unnamed)");
     const badges = [
@@ -453,8 +532,9 @@
 
     return h("article", { class: `card${isSel ? " selected" : ""}`, dataset: { key } },
       cb,
-      logo,
+      UI.logo(c),
       h("div", { class: "body" },
+        c.id && h("div", { class: "card-acts" }, UI.saveButton(c, "link-btn"), h("a", { class: "link-btn", href: Profile.url(c.id), "aria-label": `${c.name}: full profile` }, "Profile →")),
         h("div", { class: "name" }, title, (c.formerNames || []).length > 0 && h("span", { class: "formerly" }, `formerly ${c.formerNames.join(", ")}`), badges),
         c.description && h("div", { class: "desc" }, c.description),
         fits && fits.get(c) && UI.fitReasons(fits.get(c).reasons),
@@ -497,7 +577,10 @@
     const label = $("sel-label");
     if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString()), ` ${n === 1 ? "company" : "companies"} selected`);
     else label.textContent = "Select all on page";
-    $("count").textContent = `${plural(filtered.length, "company", "companies")} shown`;
+    $("count").textContent = `${plural(filtered.length, "company", "companies")} shown${passedHidden ? `, ${passedHidden.toLocaleString()} you passed on hidden` : ""}`;
+    $("btn-share").hidden = mine !== "saved" || !filtered.length;
+    $("btn-share").disabled = filtered.length > SHARE_MAX;
+    $("btn-share").title = filtered.length > SHARE_MAX ? `A link holds up to ${SHARE_MAX} startups` : "Anyone with the link sees these startups";
     const hasData = n > 0 || filtered.length > 0;
     $("btn-pipe").disabled = !hasData;
     $("btn-csv").disabled = !hasData;
@@ -663,7 +746,7 @@
   // (a place picked on the globe, or a very long hand-made selection).
   function pushOptions(data) {
     const quote = (v) => `'${String(v).replace(/'/g, "'\\''")}'`;
-    if (selected.size) return selected.size <= 60 && data.every((c) => c.id) ? [`--ids=${quote(data.map((c) => c.id).join(","))}`] : null;
+    if (selected.size || mine || ids) return data.length <= 60 && data.every((c) => c.id) ? [`--ids=${quote(data.map((c) => c.id).join(","))}`] : null;
     if (place) return null;
     const s = state();
     const out = [];
@@ -814,7 +897,7 @@
   // ── Pagination ─────────────────────────────────────────────────────────────────
   function renderPager() {
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
-    $("pager").hidden = view === "globe" || filtered.length <= PER_PAGE;
+    $("pager").hidden = view !== "list" || filtered.length <= PER_PAGE;
     $("page-total").textContent = pages.toLocaleString();
     $("page-input").max = String(pages);
     $("page-input").value = String(page + 1);
@@ -1180,13 +1263,16 @@
   }
 
   function showView(v) {
-    view = v === "globe" ? "globe" : "list";
-    $("view-list").setAttribute("aria-pressed", view === "list" ? "true" : "false");
-    $("view-globe").setAttribute("aria-pressed", view === "globe" ? "true" : "false");
+    const was = view;
+    view = VIEWS.includes(v) ? v : "list";
+    for (const x of VIEWS) $(`view-${x}`).setAttribute("aria-pressed", String(view === x));
     $("globe-view").hidden = view !== "globe";
-    $("results").hidden = view === "globe";
-    $("cb-all").closest(".toolbar-left").style.visibility = view === "globe" ? "hidden" : "";
-    $("pager").hidden = view === "globe" || filtered.length <= PER_PAGE;
+    $("results").hidden = view !== "list";
+    $("inbox").hidden = view !== "inbox";
+    $("list-tools").hidden = view !== "list";
+    $("inbox-keys").hidden = view !== "inbox";
+    if (view !== "inbox" && inbox) inbox.leave();
+    if (view !== was) render(); else renderPager();
     if (view === "globe") {
       ensureGlobe().then(() => {
         resizeGlobe();
@@ -1195,7 +1281,11 @@
     }
   }
 
-  $("view-list").addEventListener("click", () => { showView("list"); writeUrl(true); });
+  for (const x of ["inbox", "list"]) $(`view-${x}`).addEventListener("click", () => {
+    try { localStorage.setItem("startups:view", x); } catch (_) { /* private window */ }
+    showView(x);
+    writeUrl(true);
+  });
   $("view-globe").addEventListener("click", () => {
     showView("globe");
     writeUrl(true);
@@ -1261,6 +1351,8 @@
     writeUrl(true);
   }));
   $("reset").addEventListener("click", () => {
+    mine = "";
+    ids = null;
     place = "";
     thesis = "";
     $("q").value = "";

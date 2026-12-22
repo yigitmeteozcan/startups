@@ -1,0 +1,160 @@
+"use strict";
+// The explorer's inbox: lists on the left, startups in the middle, the open
+// one on the right. Built for going through many quickly: arrow keys or J / K
+// to move, S to save, E to pass, O to open the website. The keys only work
+// while the inbox has focus, so they never get in the way of typing.
+
+window.Inbox = (() => {
+  const { h, marks, fmt, euros, safeUrl } = window.UI;
+  const M = window.ThesisMatch;
+  const STEP = 50; // rows drawn at a time, more as you scroll
+  const FIT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit" };
+
+  // hooks: boxes() -> [{ id, label, count, on, group }], onBox(id), fitOf(c),
+  // isNew(c), onOpen(c | null, byHand), onPipe(c), onBack(), byId(id), emptyText()
+  return function inbox(root, hooks) {
+    const boxes = h("nav", { class: "boxes", "aria-label": "Lists" });
+    const list = h("div", { class: "mails", role: "group", "aria-label": "Startups" });
+    const pane = h("div", { class: "pane" });
+    const title = h("span", { class: "win-title", role: "status", "aria-live": "polite" });
+    const full = h("button", { type: "button", class: "win-btn", "aria-pressed": "false" }, "Full window");
+    const back = h("button", { type: "button", class: "win-btn win-back" }, "← Back");
+    root.append(h("div", { class: "win-bar" }, back, title, full), h("div", { class: "win-body" }, boxes, list, pane));
+    const more = h("div", { class: "mails-more", "aria-hidden": "true" });
+
+    let items = [];
+    let drawn = 0;
+    let current = null;
+    let name = "";
+    const narrow = () => matchMedia("(max-width: 900px)").matches;
+
+    function drawBoxes() {
+      let group = "";
+      boxes.replaceChildren(...hooks.boxes().flatMap((b) => {
+        const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.on) }, h("span", {}, b.label), b.count != null && h("small", {}, b.count.toLocaleString()));
+        btn.addEventListener("click", () => hooks.onBox(b.id));
+        const head = b.group && b.group !== group ? [h("span", { class: "boxes-label" }, b.group)] : [];
+        group = b.group || group;
+        return [...head, btn];
+      }));
+    }
+
+    function row(c) {
+      const fit = hooks.fitOf(c);
+      const last = (c.rounds || [])[0];
+      const saved = marks.has("saved", c.id);
+      const tags = [
+        fit && FIT[fit.fit], c.isHiring && "Hiring",
+        last && [euros(last.amountEur) || last.stage || "Raised", fmt(last.date, { day: undefined })].join(", "),
+      ].filter(Boolean);
+      const b = h("button", { type: "button", class: `mail${saved ? " is-saved" : ""}`, "aria-current": c === current ? "true" : null, dataset: { id: c.id } },
+        hooks.isNew(c) && !marks.has("opened", c.id) && h("span", { class: "mail-dot", title: "New this month" }),
+        h("span", { class: "mail-top" }, h("b", {}, c.name), h("span", {}, saved && "★ ", c.year ? String(c.year) : "")),
+        h("span", { class: "mail-sub" }, [M.ACCELERATOR_NAMES[c.source] || c.source, c.country].filter(Boolean).join(" · ")),
+        c.description && h("span", { class: "mail-text" }, c.description),
+        tags.length > 0 && h("span", { class: "mail-tags" }, tags.join(" · ")));
+      b.addEventListener("click", () => open(c, true));
+      return b;
+    }
+
+    function draw(until) {
+      const next = items.slice(drawn, until);
+      more.remove();
+      list.append(...next.map(row));
+      drawn += next.length;
+      if (drawn < items.length) list.append(more);
+    }
+    const button = (c) => [...list.children].find((b) => b.dataset.id === (c && c.id));
+
+    function open(c, byHand) {
+      const before = button(current);
+      if (before) before.removeAttribute("aria-current");
+      current = c;
+      if (!c) {
+        pane.replaceChildren(h("div", { class: "pane-none" }, h("p", {}, hooks.emptyText())));
+        root.classList.remove("is-reading");
+        hooks.onOpen(null, byHand);
+        return;
+      }
+      if (byHand) marks.set("opened", c.id, true);
+      const b = button(c);
+      if (b) { b.setAttribute("aria-current", "true"); const dot = b.querySelector(".mail-dot"); if (byHand && dot) dot.remove(); }
+      pane.replaceChildren(window.Profile.render(c, { fit: hooks.fitOf(c), onPipe: hooks.onPipe, onPass: () => { if (narrow()) close(); }, onOpen: (id) => { const x = hooks.byId(id); if (x) { open(x, true); pane.scrollTop = 0; } return !!x; } }));
+      pane.scrollTop = 0;
+      if (byHand) root.classList.add("is-reading"); // on a phone the pane covers the list
+      hooks.onOpen(c, byHand);
+    }
+    // Phone only: put the list back in front of the open startup.
+    function close() {
+      root.classList.remove("is-reading");
+      const b = button(current);
+      if (b) b.focus({ preventScroll: true });
+      hooks.onOpen(null, true);
+    }
+
+    // The list changed (a filter, a save, a pass). Keeps the open startup when
+    // it is still there; after a pass, the next one opens.
+    function show(newItems, label, wanted) {
+      const at = items.indexOf(current);
+      const held = list.contains(document.activeElement) || pane.contains(document.activeElement);
+      const top = list.scrollTop;
+      const kept = items.length > 0 && Math.abs(newItems.length - items.length) <= 1;
+      items = newItems;
+      name = label;
+      title.textContent = name;
+      drawBoxes();
+      const keep = drawn;
+      drawn = 0;
+      list.replaceChildren();
+      let next = wanted ? items.find((c) => c.id === wanted) || hooks.byId(wanted) : items.includes(current) ? current : at >= 0 ? items[Math.min(at, items.length - 1)] : items[0];
+      if (!next) next = items[0] || null;
+      draw(Math.max(STEP, Math.min(keep, 400), items.indexOf(next) < 400 ? items.indexOf(next) + 10 : 0));
+      list.scrollTop = kept || items.includes(current) ? top : 0;
+      if (next !== current || !pane.firstChild) {
+        open(next, false);
+        const b = button(next);
+        if (held && b) b.focus({ preventScroll: true });
+        if (b && (b.offsetTop < list.scrollTop || b.offsetTop + b.offsetHeight > list.scrollTop + list.clientHeight)) list.scrollTop = Math.max(0, b.offsetTop - 60);
+      } else if (held) {
+        const b = button(next);
+        if (b && !pane.contains(document.activeElement)) b.focus({ preventScroll: true });
+      }
+      if (wanted && next && next.id === wanted && narrow()) root.classList.add("is-reading");
+    }
+
+    function move(step) {
+      const at = items.indexOf(current);
+      const to = items[Math.min(items.length - 1, Math.max(0, at + step))];
+      if (!to || to === current) return;
+      if (items.indexOf(to) >= drawn) draw(items.indexOf(to) + STEP);
+      open(to, true);
+      const b = button(to);
+      if (b) { b.focus({ preventScroll: true }); b.scrollIntoView({ block: "nearest" }); }
+    }
+
+    list.addEventListener("scroll", () => { if (drawn < items.length && list.scrollTop + list.clientHeight > list.scrollHeight - 900) draw(drawn + STEP); }, { passive: true });
+    root.addEventListener("keydown", (e) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+      const inList = list.contains(e.target);
+      const k = e.key.toLowerCase();
+      if ((inList && k === "arrowdown") || k === "j") move(1);
+      else if ((inList && k === "arrowup") || k === "k") move(-1);
+      else if (k === "s" && current) pane.querySelector(".save-btn").click();
+      else if (k === "e" && current) pane.querySelector(".strip-acts .btn:nth-child(2)").click();
+      else if (k === "o" && current && safeUrl(current.website)) window.open(safeUrl(current.website), "_blank", "noopener");
+      else if (k === "escape" && root.classList.contains("is-full")) setFull(false);
+      else return;
+      e.preventDefault();
+    });
+    function setFull(on) {
+      root.classList.toggle("is-full", on);
+      document.documentElement.classList.toggle("no-scroll", on);
+      full.setAttribute("aria-pressed", String(on));
+      full.textContent = on ? "Smaller" : "Full window";
+    }
+    full.addEventListener("click", () => setFull(!root.classList.contains("is-full")));
+    back.addEventListener("click", () => hooks.onBack());
+
+    return { show, close, get current() { return current; }, leave: () => { setFull(false); root.classList.remove("is-reading"); }, narrow };
+  };
+})();

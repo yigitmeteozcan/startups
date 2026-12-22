@@ -1,0 +1,35 @@
+"use strict";
+// startup.html?id=yc-stripe: one startup on its own page, to share or bookmark.
+// Reads only the file of its accelerator, not the whole dataset.
+
+(() => {
+  const { $, h, load, marks, visit } = window.UI;
+  const F = window.StartupFind;
+
+  function say(title, text) {
+    $("startup").replaceChildren(h("div", { class: "loading" }, title, h("small", {}, text), h("p", {}, h("a", { class: "btn", href: "./" }, "See all startups"))));
+    document.title = `${title} | Startup Portfolios`;
+  }
+
+  async function draw() {
+    const id = (new URLSearchParams(location.search).get("id") || "").slice(0, 160);
+    const source = F.sourceOf(id);
+    if (!source) { say("No startup with that link", "It may have been typed wrong. Search for its name instead."); return; }
+    let c;
+    try {
+      const all = await load(`by-source/${source}.json`);
+      c = all.find((x) => x.id === id);
+    } catch (err) {
+      say("Couldn’t load the startup", `${err.message}. Check your connection and refresh the page.`);
+      return;
+    }
+    if (id !== (new URLSearchParams(location.search).get("id") || "").slice(0, 160)) return; // moved on meanwhile
+    if (!c) { say("No startup with that link", "It may have been typed wrong. Search for its name instead."); return; }
+    marks.set("opened", c.id, true);
+    document.title = `${c.name}${c.description ? `: ${F.cut(c.description, 70)}` : ""} | Startup Portfolios`;
+    $("startup").replaceChildren(window.Profile.render(c, { heading: "h1", onOpen: (to) => { visit(window.Profile.url(to)); return true; } }));
+  }
+
+  addEventListener("popstate", draw);
+  draw();
+})();

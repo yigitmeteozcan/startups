@@ -44,7 +44,7 @@
         d.rounds.investors.length ? h("ul", { class: "wk-list" }, d.rounds.investors.map(([name, n]) => h("li", { class: "wk-row" }, link("investors.html", { q: name }, name, { class: "wk-name" }), h("small", {}, `${n} rounds`)))) : empty("Nobody has done two rounds yet.")),
       section("New accelerator startups", h("a", { href: "./?isNew=1" }, "All new ones →"),
         d.startups.count > 0 && h("div", { class: "wk-chips" }, d.startups.countries.map(([c, n]) => link("./", { country: c, isNew: 1 }, `${c} ${n}`, { class: "chip" }))),
-        d.startups.list.length ? h("ul", { class: "wk-list" }, d.startups.list.slice(0, 12).map((c) => h("li", {}, h("div", {}, link("./", { q: c.name, source: c.source }, c.name, { class: "wk-name" }),
+        d.startups.list.length ? h("ul", { class: "wk-list" }, d.startups.list.slice(0, 12).map((c) => h("li", {}, h("div", {}, link("startup.html", { id: c.id }, c.name, { class: "wk-name" }),
           h("small", {}, [accel(c.source), c.country, c.description].filter(Boolean).join(" · ")))))) : empty("None so far."))),
     );
     const url = `${location.pathname}${period === "month" ? "?period=month" : ""}`;

@@ -3,7 +3,7 @@
 // typed thesis into filters people can check and change, and lists what fits.
 
 (() => {
-  const { $, h, extLink, getJson, fmt, iso, today, download, csv, fold, pager, fitReasons } = window.UI;
+  const { $, h, extLink, getJson, fmt, iso, today, download, csv, fold, pager, fitReasons, saveButton } = window.UI;
   const M = window.ThesisMatch;
   const PER_PAGE = 30;
   const FIT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit" };
@@ -150,7 +150,8 @@
         h("span", {}, [src, c.program && !src.includes(c.program) ? c.program : c.year].filter(Boolean).join(" · ")),
         people.length > 0 && h("span", { class: "match-people" }, people),
         c.social && extLink(c.social.linkedin, "Company LinkedIn"),
-        c.id && h("a", { href: `./?${new URLSearchParams({ q: c.name, source: c.source })}` }, "Full profile")));
+        c.id && h("a", { href: `startup.html?${new URLSearchParams({ id: c.id })}` }, "Full profile"),
+        c.id && saveButton(c, "link-btn")));
   }
 
   // ── Starting points ─────────────────────────────────────────────────────────

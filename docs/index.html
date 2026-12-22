@@ -35,32 +35,36 @@
 <link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="style.css" />
 <script src="ui.js" defer></script>
+<script src="match.js" defer></script>
+<script src="find.js" defer></script>
+<script src="desk.js" defer></script>
 <script src="live.js" defer></script>
 <script src="pipeline.js" defer></script>
-<script src="match.js" defer></script>
+<script src="note.js" defer></script>
+<script src="profile.js" defer></script>
+<script src="inbox.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#results">Skip to results</a>
+<div class="menubar" id="menubar">
+  <a class="mb-brand" href="./"><span class="glyph" aria-hidden="true"></span><b>Startup Portfolios</b></a>
+  <nav class="mb-nav" aria-label="Sections">
+    <a href="./" aria-current="page">Startups</a>
+    <a href="thesis.html">Thesis match</a>
+    <a href="investors.html">Investors</a>
+    <a href="funding.html">Funding rounds</a>
+    <a href="events.html">Hackathons &amp; calls</a>
+    <a href="week.html">This week</a>
+  </nav>
+  <div class="mb-side">
+    <a class="mb-link" href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
+    <a class="mb-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star<span> on GitHub</span></a>
+  </div>
+</div>
 <aside class="live" id="live" aria-label="Latest changes"></aside>
 <div class="sheet">
 <span class="fold" aria-hidden="true"></span>
-<nav class="topbar wrap" aria-label="Site">
-  <a class="brand" href="./"><span class="glyph" aria-hidden="true"></span>Startup Portfolios</a>
-  <div class="topnav">
-    <a href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
-    <a href="https://github.com/yigitmeteozcan/startups#-schema">Schema</a>
-    <a class="btn btn-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star on GitHub</a>
-  </div>
-</nav>
-<nav class="tabs wrap" aria-label="Sections">
-  <a href="./" aria-current="page">Startups</a>
-  <a href="thesis.html">Thesis match</a>
-  <a href="investors.html">Investors</a>
-  <a href="funding.html">Funding rounds</a>
-  <a href="events.html">Hackathons &amp; calls</a>
-  <a href="week.html">This week</a>
-</nav>
 <header class="wrap hero">
   <h1>Every startup from the world’s top <span class="u">accelerators.</span></h1>
   <p class="lede">
@@ -118,6 +122,7 @@
       </select>
     </div>
     <div class="toggles" role="group" aria-label="Only show">
+      <button type="button" class="toggle" id="mine-saved" aria-pressed="false" hidden>Saved</button>
       <button type="button" class="toggle" data-flag="isUnicorn" aria-pressed="false">Unicorns</button>
       <button type="button" class="toggle" data-flag="isExit" aria-pressed="false">Exits</button>
       <button type="button" class="toggle" data-flag="isBCorp" aria-pressed="false">B Corps</button>
@@ -133,6 +138,7 @@
 <main class="wrap">
   <div class="view-row">
     <div class="view-switch" role="group" aria-label="View">
+      <button type="button" class="seg" id="view-inbox" aria-pressed="false">Inbox</button>
       <button type="button" class="seg" id="view-list" aria-pressed="true">List</button>
       <button type="button" class="seg" id="view-globe" aria-pressed="false">Globe</button>
     </div>
@@ -141,15 +147,22 @@
       <a id="thesis-text" href="thesis.html" title="Change this thesis"></a>
       <button type="button" id="thesis-clear" aria-label="Clear thesis">✕</button>
     </div>
+    <div class="thesis-pill" id="ids-pill" hidden>
+      <span id="ids-text"></span>
+      <button type="button" id="ids-clear" aria-label="Leave this shared list">✕</button>
+    </div>
+    <button type="button" class="btn btn-sm" id="ids-save" hidden>Save all</button>
   </div>
 
   <div class="toolbar">
-    <div class="toolbar-left">
+    <div class="toolbar-left" id="list-tools">
       <input type="checkbox" class="cb" id="cb-all" />
       <label class="sel-label" id="sel-label" for="cb-all">Select all on page</label>
     </div>
+    <div class="toolbar-left keys" id="inbox-keys" hidden><kbd>J</kbd><kbd>K</kbd> next, previous <kbd>S</kbd> save <kbd>E</kbd> pass <kbd>O</kbd> website</div>
     <span class="count" id="count" role="status" aria-live="polite"></span>
     <div class="toolbar-actions">
+      <button type="button" class="btn" id="btn-share" hidden>Copy link to this list</button>
       <button type="button" class="btn btn-ink" id="btn-pipe" disabled aria-haspopup="dialog"><span class="hide-sm">Add to</span><span class="cap">pipeline</span></button>
       <button type="button" class="btn btn-csv" id="btn-csv" disabled><span class="hide-sm">Download</span>CSV</button>
       <button type="button" class="btn btn-xl" id="btn-xl" disabled><span class="hide-sm">Download</span>Excel</button>
@@ -181,6 +194,8 @@
       <button type="button" class="btn btn-ink" id="gp-show" hidden>Show all in the list →</button>
     </aside>
   </section>
+
+  <section class="window" id="inbox" hidden aria-label="Startup inbox"></section>
 
   <div class="list" id="results" tabindex="-1">
     <div class="loading" id="loading">Loading companies…</div>

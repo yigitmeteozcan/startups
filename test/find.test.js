@@ -1,0 +1,81 @@
+const test = require('node:test');
+const assert = require('node:assert');
+const F = require('../docs/find');
+const N = require('../docs/note');
+
+const now = new Date('2026-12-22T09:00:00Z');
+const companies = [
+  { id: 'yc-stripe', name: 'Stripe', source: 'yc', country: 'United States', year: 2009, tags: ['Fintech', 'Payments'], description: 'Economic infrastructure for the internet.', isUnicorn: true, topCompany: true, website: 'https://stripe.com' },
+  { id: 'antler-payco', name: 'PayCo', source: 'antler', country: 'Germany', year: 2024, tags: ['Fintech'], description: 'Payments for small shops.', founders: [{ name: 'Ada Example', role: 'CEO', linkedin: 'https://www.linkedin.com/in/ada-example' }], isHiring: true },
+  { id: 'techstars-air-lab', name: 'Air Lab', source: 'techstars', country: 'Türkiye', year: 2022, tags: ['Climate'], description: 'Air quality sensors.' },
+  { id: '500global-moss', name: 'Moss Garden', source: '500global', country: 'Germany', year: 2023, tags: ['Fintech'], description: 'Payments for shops and restaurants.' },
+];
+
+test('search index: small, complete, and finds by name first', () => {
+  const raw = F.build(companies);
+  assert.equal(raw.startups.length, companies.length);
+  const ix = F.open(JSON.parse(JSON.stringify(raw)));
+  assert.equal(ix.size, companies.length);
+  assert.equal(ix.find('stripe', 5)[0].row.id, 'yc-stripe');
+  assert.equal(ix.find('PAYCO', 5)[0].row.name, 'PayCo');
+  assert.equal(ix.find('air', 5)[0].row.id, 'techstars-air-lab', 'a name beats a description');
+  assert.deepEqual(ix.find('zzzz', 5), []);
+  assert.deepEqual(ix.find('', 5), []);
+  const [first] = ix.find('payco', 1);
+  assert.deepEqual([first.row.source, first.row.country, first.row.year], ['antler', 'Germany', 2024]);
+});
+
+test('similar startups share themes and words, and never include the startup itself', () => {
+  const ix = F.open(F.build(companies));
+  const like = ix.similar(companies[1], 5).map((x) => x.row.id);
+  assert.ok(!like.includes('antler-payco'));
+  assert.equal(like[0], '500global-moss');
+  assert.ok(!like.includes('techstars-air-lab'));
+});
+
+test('an id says which file its startup is in, and only for known accelerators', () => {
+  assert.equal(F.sourceOf('yc-stripe'), 'yc');
+  assert.equal(F.sourceOf('antler-payco'), 'antler');
+  for (const bad of ['', 'nope-x', '../yc-x', 'constructor-x', '__proto__-x', undefined]) assert.ok(!F.sourceOf(bad), String(bad));
+});
+
+test('signals are facts from the data, newest reasons first', () => {
+  const c = { ...companies[1], rounds: [{ date: '2026-11-02', stage: 'Seed', amountEur: 4.2e6, investors: ['Alpha'], url: 'https://x.test/1' }], firstSeen: '2026-12-10' };
+  assert.deepEqual(N.signals(c, { now }).map((s) => s.kind), ['round', 'hiring', 'new']);
+  assert.equal(N.signals(c, { now })[0].text, 'Raised €4.2M (Seed), Nov 2026');
+  assert.deepEqual(N.signals({ ...c, rounds: [{ date: '2024-01-02', amountEur: 1e6 }], firstSeen: '2026-01-10', isHiring: false }, { now }), [], 'old news is not a signal');
+  assert.deepEqual(N.signals({ ...c, rounds: [{ date: '2026-11-02', url: 'javascript:alert(1)' }] }, { now })[0].url, '');
+});
+
+test('the analyst note states what is known and asks for the rest', () => {
+  const text = N.note(companies[1], { now });
+  assert.match(text, /^# PayCo\n\nPayments for small shops\.\n/);
+  assert.match(text, /Accelerator: Antler/);
+  assert.match(text, /- Ada Example, CEO: https:\/\/www\.linkedin\.com\/in\/ada-example/);
+  assert.match(text, /How much has it raised so far/);
+  assert.doesNotMatch(text, /Who are the founders/);
+  assert.match(text, /startup\.html\?id=antler-payco \(2026-12-22\)$/);
+  assert.doesNotMatch(text, /undefined|null|NaN/);
+  assert.doesNotMatch(N.note({ id: 'yc-x', name: 'X', source: 'yc' }, { now }), /undefined|null|NaN/, 'an almost empty record reads fine too');
+  assert.deepEqual(N.questions({ ...companies[0], isExit: true, status: 'acquired' }, { now }), [], 'no questions for a company that is gone');
+});
+
+test('investors are suggested only where the data covers the country', () => {
+  const fund = (i, country) => ({ name: `Fund ${i}`, rounds: 5 + i, countries: [[country, 5]], themes: [['fintech', 5]], stages: [['seed', 5]], sectors: [] });
+  const funds = Array.from({ length: 12 }, (_, i) => fund(i, 'Germany'));
+  const who = N.backers(companies[1], funds, { now });
+  assert.ok(who && who.list.length > 0 && who.list.length <= 5);
+  assert.equal(N.backers({ ...companies[1], country: 'Brazil' }, funds, { now }), null);
+  assert.equal(N.backers({ ...companies[1], status: 'acquired', isExit: true }, funds, { now }), null);
+});
+
+test('data/search.json matches the dataset', () => {
+  const raw = require('../data/search.json');
+  const all = require('../data/all.json');
+  assert.equal(raw.startups.length, all.length);
+  const ix = F.open(raw);
+  const byId = new Map(all.map((c) => [c.id, c]));
+  for (const r of raw.startups) assert.ok(byId.has(r[0]), r[0]);
+  for (const c of all) assert.equal(F.sourceOf(c.id), c.source, c.id);
+  assert.equal(ix.find('stripe', 1)[0].row.id, 'yc-stripe');
+});

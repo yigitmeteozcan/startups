@@ -1,0 +1,170 @@
+"use strict";
+// One startup, in full: what's new about it, the facts, founders, rounds,
+// startups like it and investors with deals like it. Drawn both in the
+// explorer's reading pane and on startup.html.
+
+window.Profile = (() => {
+  const { h, extLink, safeUrl, euros, fmt, load, marks, toast, copy, saveButton, logo, fitReasons } = window.UI;
+  const M = window.ThesisMatch;
+  const F = window.StartupFind;
+  const N = window.StartupNote;
+  const SITE = "https://yigitmeteozcan.github.io/startups/";
+
+  const index = () => load("search.json", F.open);
+  const funds = () => load("funds.json");
+  const url = (id) => `startup.html?${new URLSearchParams({ id })}`;
+
+  function section(title, more, ...body) {
+    return h("section", { class: "p-sec" }, h("div", { class: "p-sec-head" }, h("h3", {}, title), more), ...body);
+  }
+
+  function badges(c) {
+    const jobs = /^https:\/\/www\.ycombinator\.com\/companies\/[^/?#]+$/.test(c.sourceUrl || "") ? `${c.sourceUrl}/jobs` : "";
+    return [
+      c.isUnicorn && h("span", { class: "badge b-uni" }, "Unicorn"),
+      c.isExit && h("span", { class: "badge b-exit" }, c.status === "public" ? "Public" : c.status === "acquired" ? "Acquired" : "Exit"),
+      c.status === "inactive" && h("span", { class: "badge b-delisted" }, "Inactive"),
+      c.isHiring && (jobs ? extLink(jobs, "Hiring →", { class: "badge b-hiring", title: `Open roles at ${c.name}` }) : h("span", { class: "badge b-hiring" }, "Hiring")),
+      c.isBCorp && h("span", { class: "badge b-bcorp" }, "B Corp"),
+    ].filter(Boolean);
+  }
+
+  function founder(f) {
+    const src = safeUrl(f.avatar);
+    let face = h("span", { class: "face", "aria-hidden": "true" }, f.name.split(/\s+/).map((w) => w[0]).slice(0, 2).join("").toUpperCase());
+    if (src) {
+      const letters = face;
+      face = h("img", { class: "face", src, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
+      face.addEventListener("error", () => face.replaceWith(letters), { once: true });
+    }
+    const links = [["linkedin", "LinkedIn"], ["twitter", "X"], ["github", "GitHub"], ["website", "Website"]].map(([k, label]) => extLink(f[k], label, { "aria-label": `${f.name}: ${label}` })).filter(Boolean);
+    return h("li", { class: "person" }, face, h("div", {},
+      h("div", {}, h("b", {}, f.name), (f.role || f.active === false) && h("span", { class: "person-role" }, [f.role, f.active === false && "former"].filter(Boolean).join(", "))),
+      links.length > 0 && h("div", { class: "person-links" }, links),
+      f.bio && h("p", {}, f.bio)));
+  }
+
+  const round = (r) => h("li", {},
+    h("b", { class: "wk-num" }, r.amountEur ? euros(r.amountEur) : "–"),
+    h("div", {}, h("div", {}, extLink(r.url, [r.stage || "Round", fmt(r.date, { day: undefined })].join(", "), { title: "Tech.eu Funding Explorer" }) || r.stage),
+      (r.investors || []).length > 0 && h("small", {}, r.investors.flatMap((x, i) => [i ? ", " : "", h("a", { href: `investors.html?${new URLSearchParams({ q: x })}` }, x)]))));
+
+  // The note is Markdown, for pasting elsewhere; here it reads as a page.
+  function sheetOf(text) {
+    const out = [];
+    for (const block of text.split(/\n(?=#)|\n\n/)) {
+      const lines = block.split("\n").filter(Boolean);
+      if (!lines.length) continue;
+      if (/^#+ /.test(lines[0])) out.push(h("h4", {}, lines.shift().replace(/^#+ /, "")));
+      const items = lines.filter((l) => l.startsWith("- "));
+      const rest = lines.filter((l) => !l.startsWith("- "));
+      if (items.length) out.push(h("ul", {}, items.map((l) => h("li", {}, plainLinks(l.slice(2))))));
+      if (rest.length) out.push(h("p", {}, plainLinks(rest.join("\n"))));
+    }
+    return h("div", { class: "note-text", tabindex: "0" }, out);
+  }
+  const plainLinks = (t) => t.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
+
+  // options: heading ("h1" on its own page), fit (thesis result), onOpen(id),
+  // onPass(c), onPipe(c), now.
+  function render(c, { heading = "h2", fit = null, onOpen, onPass, onPipe } = {}) {
+    const signals = N.signals(c);
+    const former = (c.formerNames || []).filter((n) => n.length > 1 && !n.toLowerCase().startsWith(c.name.toLowerCase()));
+    const found = { similar: [], investors: [] };
+
+    // ── The strip: what's new, and what to do with it ──
+    const pass = h("button", { type: "button", class: "btn btn-sm" });
+    const drawPass = () => { const on = marks.has("passed", c.id); pass.textContent = on ? "Passed" : "Pass"; pass.setAttribute("aria-pressed", String(on)); };
+    drawPass();
+    pass.addEventListener("click", () => {
+      const on = !marks.has("passed", c.id);
+      marks.set("passed", c.id, on);
+      drawPass();
+      if (!on) return;
+      toast("Passed", `${c.name} won’t show in your lists, on this device only.`, { label: "Undo", run: () => { marks.set("passed", c.id, false); drawPass(); } });
+      if (onPass) onPass(c);
+    });
+    const noteBtn = h("button", { type: "button", class: "btn btn-sm btn-ink", "aria-expanded": "false" }, "Analyst note");
+    const sheet = h("section", { class: "note", hidden: true, "aria-label": `Analyst note on ${c.name}` });
+    const drawNote = () => {
+      const text = N.note(c, found);
+      const copyBtn = h("button", { type: "button", class: "btn btn-sm" }, "Copy note");
+      copyBtn.addEventListener("click", () => copy(copyBtn, text));
+      sheet.replaceChildren(h("div", { class: "note-head" }, h("b", {}, "Analyst note"), h("span", {}, "Written from this data by fixed rules, no AI"), copyBtn), sheetOf(text));
+    };
+    noteBtn.addEventListener("click", () => {
+      const open = sheet.hidden;
+      if (open) drawNote();
+      sheet.hidden = !open;
+      noteBtn.setAttribute("aria-expanded", String(open));
+    });
+    const strip = h("div", { class: "strip" },
+      h("span", { class: "glyph", "aria-hidden": "true" }),
+      h("p", {}, signals.length
+        ? [h("b", {}, signals.length === 1 ? "Signal: " : "Signals: "), ...signals.slice(0, 4).flatMap((s, i) => [i ? " · " : "", s.url ? extLink(s.url, s.text) : s.text])]
+        : [h("b", {}, "No recent signal. "), "Nothing new about it in the data."]),
+      h("div", { class: "strip-acts" }, saveButton(c), pass, noteBtn));
+
+    // ── Name, line, links ──
+    const soc = c.social || {};
+    const share = h("button", { type: "button", class: "link-btn" }, "Copy link");
+    share.addEventListener("click", () => copy(share, `${SITE}${url(c.id)}`));
+    const pipe = onPipe && h("button", { type: "button", class: "link-btn" }, "Add to pipeline");
+    if (pipe) pipe.addEventListener("click", () => onPipe(c));
+    const links = [
+      extLink(c.website, "Website"), extLink(soc.linkedin, "LinkedIn"), extLink(soc.twitter, "X"), extLink(soc.crunchbase, "Crunchbase"),
+      extLink(c.sourceUrl, `${N.accelerator(c.source)} page`), share, pipe || h("a", { href: `./?${new URLSearchParams({ ids: c.id, pipe: 1 })}` }, "Add to pipeline"),
+    ].filter(Boolean);
+    const head = h("header", { class: "p-head" }, logo(c), h("div", {},
+      h(heading, {}, c.name, former.length > 0 && h("small", {}, `formerly ${former.join(", ")}`)),
+      h("div", { class: "p-badges" }, badges(c)),
+      c.description && h("p", { class: "p-desc" }, c.description),
+      h("div", { class: "p-links" }, links)));
+
+    const facts = h("dl", { class: "facts" }, N.facts(c).map(([k, v]) => h("div", {}, h("dt", {}, k), h("dd", {}, v))));
+
+    const people = (c.founders || []).filter((f) => f && f.name);
+    const ask = N.questions(c);
+    const similar = h("div", {});
+    const investors = h("div", {});
+    const more = heading !== "h1" && h("a", { class: "p-full", href: url(c.id) }, "Open its page →");
+
+    const el = h("article", { class: "profile" }, strip, sheet,
+      h("div", { class: "p-body" }, head,
+        fit && section("Fits your thesis", null, fitReasons(fit.reasons)),
+        facts,
+        people.length > 0 && section("Founders", null, h("ul", { class: "people" }, people.map(founder))),
+        (c.rounds || []).length > 0 && section("Known rounds", extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0"), h("ul", { class: "wk-list" }, c.rounds.map(round))),
+        similar, investors,
+        ask.length > 0 && section("Ask the founders", null, h("p", { class: "p-note" }, "The data doesn’t say:"), h("ul", { class: "asks" }, ask.map((q) => h("li", {}, q)))),
+        more));
+
+    // The rest needs two more files; wait a moment so flicking through is free.
+    setTimeout(async () => {
+      if (!el.isConnected) return;
+      const [ix, all] = await Promise.all([index().catch(() => null), funds().catch(() => [])]);
+      if (!el.isConnected) return;
+      if (ix) {
+        found.similar = ix.similar(c, 6);
+        if (found.similar.length) {
+          similar.replaceChildren(section("Similar startups", null, h("ul", { class: "alike" }, found.similar.map(({ row }) => {
+            const a = h("a", { href: url(row.id) }, h("b", {}, row.name), h("span", {}, [N.accelerator(row.source), row.country, row.year].filter(Boolean).join(" · ")), row.description && h("small", {}, row.description));
+            if (onOpen) a.addEventListener("click", (e) => { if (!e.metaKey && !e.ctrlKey && !e.shiftKey && onOpen(row.id)) e.preventDefault(); });
+            return h("li", {}, a);
+          }))));
+        }
+      }
+      const who = N.backers(c, all);
+      if (who && who.list.length) {
+        found.investors = who.list;
+        investors.replaceChildren(section("Investors with deals like this", h("a", { href: `investors.html?${new URLSearchParams({ thesis: M.toParam(who.thesis) })}` }, "All of them →"),
+          h("ul", { class: "backers" }, who.list.map(({ fund }) => h("li", {}, h("a", { href: `investors.html?${new URLSearchParams({ q: fund.name })}` }, fund.name), h("small", {}, `${fund.rounds} rounds since 2024`)))),
+          h("p", { class: "p-note" }, `${M.describe(who.thesis)}. Counted from European rounds (Tech.eu, CC BY 4.0).`)));
+      }
+      if (!sheet.hidden) drawNote();
+    }, 180);
+    return el;
+  }
+
+  return { render, url };
+})();

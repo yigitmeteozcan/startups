@@ -5,7 +5,7 @@
 // reduced motion, and stays away for a day once closed.
 
 (() => {
-  const { $, h, getJson, ago, fmt, daysFromToday } = window.UI;
+  const { $, h, getJson, load, ago, fmt, daysFromToday } = window.UI;
   const bar = $("live");
   if (!bar) return;
   const EVERY = 5500;
@@ -22,6 +22,7 @@
   let i = 0;
   let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let hover = false;
+  let first = true;
   const kind = h("span", { class: "live-kind" });
   const line = h("a", { class: "live-line", href: "./" });
   const when = h("span", { class: "live-when" });
@@ -31,7 +32,7 @@
   const close = h("button", { type: "button", class: "live-btn", "aria-label": "Hide this bar for a day" }, "✕");
 
   // Only links within this site, as written by src/live.js.
-  const inSite = (u) => (/^(\.\/|funding\.html|events\.html)(\?[^#]*)?$/.test(u) ? u : "./");
+  const inSite = (u) => (/^(\.\/|funding\.html|events\.html|startup\.html|week\.html)(\?[^#]*)?$/.test(u) ? u : "./");
 
   function show(n) {
     i = (n + items.length) % items.length;
@@ -55,7 +56,8 @@
   }
 
   async function refresh() {
-    const live = await getJson("live.json");
+    const live = first ? await load("live.json") : await getJson("live.json"); // shared with the menu bar
+    first = false;
     // Deadlines that passed since the file was written are not "coming up".
     const list = (live.items || []).filter((x) => x && x.text && x.date && (x.type !== "event" || daysFromToday(x.date) >= 0));
     const before = items.length ? items[i].text : "";

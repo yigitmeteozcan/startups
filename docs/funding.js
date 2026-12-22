@@ -87,7 +87,7 @@
       h("time", { datetime: r.date }, fmt(r.date)),
       h("div", { class: "round-main" },
         h("div", { class: "name" }, extLink(r.companyUrl || r.url, r.company),
-          ours && h("a", { class: "badge b-new", href: `./?q=${encodeURIComponent(r.company)}`, title: "Founders, links and more in the explorer" }, `${(r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", ")} →`)),
+          ours && h("a", { class: "badge b-new", href: `startup.html?${new URLSearchParams({ id: r.portfolio[0] })}`, title: "Founders, links and startups like it" }, `${(r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", ")} →`)),
         h("div", { class: "meta" }, where && h("span", {}, where), r.sectors.map((s) => h("span", { class: "chip" }, s))),
         r.investors.length > 0 && h("div", { class: "round-inv" }, people)),
       h("div", { class: "round-side" },
