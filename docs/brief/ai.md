@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-22 23:32 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -39,19 +39,19 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## On the move this week (attention, not quality)
 
-- **OpenCode** (Canada): +3,462 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **OpenCode** (Canada): +3,645 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **Unsloth AI** (United States): #9 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **ego** (United States): #87 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
-- **Firecrawl** (United States): +699 GitHub stars in 25 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
+- **Firecrawl** (United States): +700 GitHub stars in 25 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
 - **Andon Labs** (United States): 224 points on Hacker News for [Vending-Bench 3](https://news.ycombinator.com/item?id=50960488) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-andon-labs)
 - **Magnitude** (United States): #292 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Draftbit** (United States): npm downloads up 489% in a week, to 16,761: [@draftbit/ui](https://www.npmjs.com/package/@draftbit/ui) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-draftbit)
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
-- **T3 Chat** (United States): +73 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
-- And 99 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **T3 Chat** (United States): +74 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- And 104 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

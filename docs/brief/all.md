@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-22 23:32 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -66,19 +66,19 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## On the move this week (attention, not quality)
 
-- **OpenCode** (Canada): +3,462 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **OpenCode** (Canada): +3,645 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **Unsloth AI** (United States): #9 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Windmill** (France): npm downloads up 46% in a week, to 1,367,962: [windmill-client](https://www.npmjs.com/package/windmill-client) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-windmill)
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
-- **PostHog** (United States): +740 GitHub stars in 13 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
+- **PostHog** (United States): +741 GitHub stars in 13 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
 - **GitLab** (United States): 329 points on Hacker News for [Gitlab.com now supports post-quantum SSH keys](https://news.ycombinator.com/item?id=50961089) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gitlab)
 - **ego** (United States): #87 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
 - **Routable** (United States): npm downloads up 76% in a week, to 145,446: [jest-scss-transform](https://www.npmjs.com/package/jest-scss-transform) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-routable)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
-- **Firecrawl** (United States): +699 GitHub stars in 25 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
+- **Firecrawl** (United States): +700 GitHub stars in 25 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
 - **Andon Labs** (United States): 224 points on Hacker News for [Vending-Bench 3](https://news.ycombinator.com/item?id=50960488) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-andon-labs)
-- And 160 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 167 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

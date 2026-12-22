@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-22 23:32 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -37,7 +37,7 @@ Nothing new.
 ## On the move this week (attention, not quality)
 
 - **Routable** (United States): npm downloads up 76% in a week, to 145,446: [jest-scss-transform](https://www.npmjs.com/package/jest-scss-transform) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-routable)
-- **Freya** (Turkey): #331 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
+- **Freya** (Turkey): #332 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
 - **STARK BANK** (United States): npm downloads up 8% in a week, to 1,276,884: [starkbank-ecdsa](https://www.npmjs.com/package/starkbank-ecdsa) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-stark-bank)
 - **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
 - **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)

@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-22 23:32 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 23:44 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -35,13 +35,13 @@ Nothing new.
 
 - **ego** (United States): #87 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
 - **Draftbit** (United States): npm downloads up 489% in a week, to 16,761: [@draftbit/ui](https://www.npmjs.com/package/@draftbit/ui) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-draftbit)
-- **T3 Chat** (United States): +73 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- **T3 Chat** (United States): +74 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
-- **Martian** (United States): #878 on Hugging Face’s trending datasets: [withmartian/routerbench](https://huggingface.co/datasets/withmartian/routerbench) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-martian)
-- **AnythingLLM** (United States): +3 GitHub stars today for [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm): Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-anythingllm)
+- **Martian** (United States): #876 on Hugging Face’s trending datasets: [withmartian/routerbench](https://huggingface.co/datasets/withmartian/routerbench) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-martian)
 - **Rainbow** (United States): npm downloads up 13% in a week, to 234,020: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
 - **Jinko** (France): started hiring on 2026-12-16, 2 open jobs. Travel Search & Booking Infrastructure for AI agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jinko)
+- **AnythingLLM** (United States): +3 GitHub stars today for [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm): Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-anythingllm)
 - **Photoroom** (France): npm downloads up 57% in a week, to 13,629: [@photoroom/ui](https://www.npmjs.com/package/@photoroom/ui) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-photoroom)
 - **Povio** (Slovenia): npm downloads up 60% in a week, to 12,419: [@povio/openapi-codegen-cli](https://www.npmjs.com/package/@povio/openapi-codegen-cli) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-povio)
 - **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
