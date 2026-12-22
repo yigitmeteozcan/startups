@@ -35946,7 +35946,21 @@
       "date": "2024-03-17"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-07-28",
+        "stage": "Seed",
+        "amountEur": 2568662,
+        "investors": [
+          "Albion",
+          "Index Ventures",
+          "LocalGlobe",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/FB90BCED-613D-402D-808C-3626FD7A94CD"
+      }
+    ]
   },
   {
     "id": "yc-foreword",
@@ -74842,6 +74856,47 @@
     "alsoIn": []
   },
   {
+    "id": "platanus-cardda",
+    "source": "platanus",
+    "name": "Cardda",
+    "description": "Building banking infrastructure for global companies starting with corporate cards.",
+    "logo": "",
+    "website": "https://cardda.com",
+    "sourceUrl": "https://platan.us/startups/cardda",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cardda",
+      "twitter": "https://x.com/_Cardda",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/cardda"
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-cardda"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
     "id": "platanus-fintoc",
     "source": "platanus",
     "name": "Fintoc",
@@ -74886,13 +74941,13 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "platanus-milla",
+    "id": "platanus-reversso",
     "source": "platanus",
-    "name": "Milla",
-    "description": "Gestiona los viajes de tu equipo de forma simple.",
+    "name": "Reversso",
+    "description": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
     "logo": "",
-    "website": "https://www.milla.travel",
-    "sourceUrl": "https://platan.us/startups/milla",
+    "website": "https://reversso.com",
+    "sourceUrl": "https://platan.us/startups/reversso",
     "location": "",
     "region": "",
     "subregion": "",
@@ -74920,54 +74975,13 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-cardda",
+    "id": "platanus-milla",
     "source": "platanus",
-    "name": "Cardda",
-    "description": "Building banking infrastructure for global companies starting with corporate cards.",
+    "name": "Milla",
+    "description": "Gestiona los viajes de tu equipo de forma simple.",
     "logo": "",
-    "website": "https://cardda.com",
-    "sourceUrl": "https://platan.us/startups/cardda",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/cardda",
-      "twitter": "https://x.com/_Cardda",
-      "facebook": "",
-      "crunchbase": "https://www.crunchbase.com/organization/cardda"
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-cardda"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "platanus-reversso",
-    "source": "platanus",
-    "name": "Reversso",
-    "description": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
-    "logo": "",
-    "website": "https://reversso.com",
-    "sourceUrl": "https://platan.us/startups/reversso",
+    "website": "https://www.milla.travel",
+    "sourceUrl": "https://platan.us/startups/milla",
     "location": "",
     "region": "",
     "subregion": "",

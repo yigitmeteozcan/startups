@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-22 22:16 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:35 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe

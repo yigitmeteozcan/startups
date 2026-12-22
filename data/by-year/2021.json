@@ -51553,7 +51553,27 @@
       "date": "2024-03-26"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-11-17",
+        "stage": "",
+        "amountEur": 3876345,
+        "investors": [
+          "7percent Ventures",
+          "Carmen Alfonso Rico",
+          "Localglobe",
+          "Matteo Franceschetti",
+          "Moonfire Ventures",
+          "Pioneer Fund",
+          "Shine VC",
+          "TrueSight Ventures",
+          "Venture Together",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/67C56611-4F05-40FC-820D-9A00D793AD9F"
+      }
+    ]
   },
   {
     "id": "yc-digibuild-resilience",
@@ -67463,7 +67483,21 @@
     "country": "Norway",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2023-03-20",
+        "stage": "Seed",
+        "amountEur": 2700000,
+        "investors": [
+          "Cusp Capital",
+          "Founders of ProGlove",
+          "Smart Infrastructure Ventures",
+          "Tiny VC"
+        ],
+        "url": "https://funding.tech.eu/deals/59947C6E-7996-4EB7-835F-09C59E661F84"
+      }
+    ]
   },
   {
     "id": "antler-metabob",
@@ -73344,7 +73378,20 @@
       "startupwiseguys-zeew"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-08-29",
+        "stage": "Seed",
+        "amountEur": 630883,
+        "investors": [
+          "Angel Investors",
+          "Plug and Play Ventures",
+          "Poland Prize"
+        ],
+        "url": "https://funding.tech.eu/deals/C98FF55D-3A98-4FE5-889A-3814EB8818C4"
+      }
+    ]
   },
   {
     "id": "500-cybavo",
@@ -82005,7 +82052,18 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-08-04",
+        "stage": "Seed",
+        "amountEur": 456788,
+        "investors": [
+          "a16z Speedrun"
+        ],
+        "url": "https://funding.tech.eu/deals/F2B4EC99-2CD1-4DEA-A5B4-7B214506D421"
+      }
+    ]
   },
   {
     "id": "speedrun-neon-wild",
@@ -97558,6 +97616,237 @@
     "alsoIn": []
   },
   {
+    "id": "platanus-toku",
+    "source": "platanus",
+    "name": "Toku",
+    "description": "Toku provides payments for subscription companies in Latin America. When an entrepreneur connects Stripe, he has a monthly 20% rejection rate so we retry with multiple payment processors cutting involuntary churn by 96%. We are doubling revenue every 3 months with a NDR above 150%.",
+    "logo": "",
+    "website": "https://trytoku.com",
+    "sourceUrl": "https://platan.us/startups/toku",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Platanus 2021-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tokuva",
+      "twitter": "https://x.com/TryToku",
+      "facebook": "https://www.facebook.com/trytoku",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-toku"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "platanus-esponsor",
+    "source": "platanus",
+    "name": "eSponsor",
+    "description": "Permite a creadores de contenido y talentos comenzar su ecommerce.",
+    "logo": "",
+    "website": "https://esponsor.com",
+    "sourceUrl": "https://platan.us/startups/esponsor",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": [
+      "parallel18"
+    ],
+    "sameAs": [
+      "parallel18-esponsor"
+    ]
+  },
+  {
+    "id": "platanus-unifyr",
+    "source": "platanus",
+    "name": "Unifyr",
+    "description": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
+    "logo": "",
+    "website": "https://unifyr.ai",
+    "sourceUrl": "https://platan.us/startups/payhaus",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "country": "Argentina",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-plutto",
+    "source": "platanus",
+    "name": "Plutto",
+    "description": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
+    "logo": "",
+    "website": "https://getplutto.com",
+    "sourceUrl": "https://platan.us/startups/plutto",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/plutto",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-plutto"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "platanus-examedi",
+    "source": "platanus",
+    "name": "Examedi",
+    "description": "SuperApp for all healthcare solutions at home, starting with Lab Testing.",
+    "logo": "",
+    "website": "https://examedi.cl",
+    "sourceUrl": "https://platan.us/startups/examedi",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Platanus 2021-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/examedi",
+      "twitter": "https://x.com/examedicl",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/Examedi"
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-examedi"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "platanus-cacttus",
+    "source": "platanus",
+    "name": "Cacttus",
+    "description": "Software based insurance for LATAM's pet, car and home owners, powered by user data and statistics. Our company enables consumers to purchase insurance online and resolve claims in minutes, without intermediaries",
+    "logo": "",
+    "website": "https://cacttus.cl",
+    "sourceUrl": "https://platan.us/startups/cacttus",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Platanus 2021-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
     "id": "platanus-tushop",
     "source": "platanus",
     "name": "TuShop",
@@ -97565,6 +97854,74 @@
     "logo": "",
     "website": "https://tushop.cl",
     "sourceUrl": "https://platan.us/startups/tushop",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Platanus 2021-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-salduu",
+    "source": "platanus",
+    "name": "Salduu",
+    "description": "profe.social es una red social para profesores que buscan enriquecer su experiencia educativa a través de la colaboración con otros profesores. Comparte recursos y experiencias educativas para inspirar y ayudar a otros profesores de la comunidad, pero también para poder recibir feedback sobre tu propio trabajo. Conecta con profesores de todo el mundo para conocer mejores prácticas y llevarlas a tu sala de clases.",
+    "logo": "",
+    "website": "https://salduu.com/",
+    "sourceUrl": "https://platan.us/startups/salduu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-con-yappa",
+    "source": "platanus",
+    "name": "Con Yappa",
+    "description": "Cuenta de ahorro con la que puedes ganar premios sorteados al azar. Mientras más ahorras, más probabilidades de ganar.",
+    "logo": "",
+    "website": "https://conyappa.cl",
+    "sourceUrl": "https://platan.us/startups/con-yappa",
     "location": "",
     "region": "",
     "subregion": "",
@@ -97623,305 +97980,6 @@
       "country": "Mexico"
     },
     "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-unifyr",
-    "source": "platanus",
-    "name": "Unifyr",
-    "description": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
-    "logo": "",
-    "website": "https://unifyr.ai",
-    "sourceUrl": "https://platan.us/startups/payhaus",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "country": "Argentina",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-esponsor",
-    "source": "platanus",
-    "name": "eSponsor",
-    "description": "Permite a creadores de contenido y talentos comenzar su ecommerce.",
-    "logo": "",
-    "website": "https://esponsor.com",
-    "sourceUrl": "https://platan.us/startups/esponsor",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": [
-      "parallel18"
-    ],
-    "sameAs": [
-      "parallel18-esponsor"
-    ]
-  },
-  {
-    "id": "platanus-cacttus",
-    "source": "platanus",
-    "name": "Cacttus",
-    "description": "Software based insurance for LATAM's pet, car and home owners, powered by user data and statistics. Our company enables consumers to purchase insurance online and resolve claims in minutes, without intermediaries",
-    "logo": "",
-    "website": "https://cacttus.cl",
-    "sourceUrl": "https://platan.us/startups/cacttus",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-plutto",
-    "source": "platanus",
-    "name": "Plutto",
-    "description": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
-    "logo": "",
-    "website": "https://getplutto.com",
-    "sourceUrl": "https://platan.us/startups/plutto",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/plutto",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-plutto"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "platanus-salduu",
-    "source": "platanus",
-    "name": "Salduu",
-    "description": "profe.social es una red social para profesores que buscan enriquecer su experiencia educativa a través de la colaboración con otros profesores. Comparte recursos y experiencias educativas para inspirar y ayudar a otros profesores de la comunidad, pero también para poder recibir feedback sobre tu propio trabajo. Conecta con profesores de todo el mundo para conocer mejores prácticas y llevarlas a tu sala de clases.",
-    "logo": "",
-    "website": "https://salduu.com/",
-    "sourceUrl": "https://platan.us/startups/salduu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-toku",
-    "source": "platanus",
-    "name": "Toku",
-    "description": "Toku provides payments for subscription companies in Latin America. When an entrepreneur connects Stripe, he has a monthly 20% rejection rate so we retry with multiple payment processors cutting involuntary churn by 96%. We are doubling revenue every 3 months with a NDR above 150%.",
-    "logo": "",
-    "website": "https://trytoku.com",
-    "sourceUrl": "https://platan.us/startups/toku",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/tokuva",
-      "twitter": "https://x.com/TryToku",
-      "facebook": "https://www.facebook.com/trytoku",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-toku"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "platanus-examedi",
-    "source": "platanus",
-    "name": "Examedi",
-    "description": "SuperApp for all healthcare solutions at home, starting with Lab Testing.",
-    "logo": "",
-    "website": "https://examedi.cl",
-    "sourceUrl": "https://platan.us/startups/examedi",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/examedi",
-      "twitter": "https://x.com/examedicl",
-      "facebook": "",
-      "crunchbase": "",
-      "github": "https://github.com/Examedi"
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-examedi"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "platanus-con-yappa",
-    "source": "platanus",
-    "name": "Con Yappa",
-    "description": "Cuenta de ahorro con la que puedes ganar premios sorteados al azar. Mientras más ahorras, más probabilidades de ganar.",
-    "logo": "",
-    "website": "https://conyappa.cl",
-    "sourceUrl": "https://platan.us/startups/con-yappa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2021,
-    "program": "Platanus 2021-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
     "alsoIn": []
   },
   {

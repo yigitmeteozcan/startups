@@ -7,7 +7,7 @@ _Auto-generated from the dataset on 2026-12-22._
 | Startups | **29,772** |
 | Portfolio entries (a startup in two accelerators has two) | **31,163** |
 | 🦄 Unicorns ($1B+) | **229** |
-| 💰 Exits | **3147** |
+| 💰 Exits | **3148** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **23,604** |
 | Current session | **0** |
