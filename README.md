@@ -154,6 +154,25 @@ meta = requests.get(f"{base}/meta.json").json()
 print(meta["collections"]["by-industry"][:3])
 ```
 
+## 🔌 Push startups into your pipeline
+
+Send any filtered list to **Google Sheets, Airtable, Notion or monday.com**, with a *Pipeline stage* column ready to work from.
+
+- **No setup:** filter the [explorer](https://yigitmeteozcan.github.io/startups/), click **Add to pipeline** and pick your tool.
+- **A Google Sheet that fills itself every day:** paste in the [Sheets script](integrations/google-sheets.gs), or just this formula for the newest companies:
+
+  ```
+  =IMPORTDATA("https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/new.csv")
+  ```
+
+- **Straight into Airtable, Notion or monday.com**, once or on a schedule, without duplicates:
+
+  ```bash
+  AIRTABLE_TOKEN=YOUR_TOKEN node push.js --to=airtable --base=YOUR_BASE_ID --country=Turkey --industry=Fintech
+  ```
+
+[Setup guide for every tool →](integrations/README.md)
+
 ## 💻 APIs
 
 The base URL for every endpoint is:
@@ -173,8 +192,8 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Exited companies | [`exits.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/exits.json) |
 | Certified B Corps | [`b-corps.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/b-corps.json) |
 | Current accelerator session | [`current.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/current.json) |
-| YC companies hiring right now (links to their open roles) | [`hiring.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.json) |
-| New — companies added to a portfolio in the last 30 days, newest first | [`new.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.json) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml) |
+| YC companies hiring right now (links to their open roles) | [`hiring.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.csv) |
+| New — companies added to a portfolio in the last 30 days, newest first | [`new.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.csv) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml) |
 | Founder directory — every founder profile with company, role and links | [`founders.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/founders.json) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [`leaderboard.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/leaderboard.json) |
 | Aggregate stats | [`stats.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/stats.json) |

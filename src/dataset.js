@@ -4,6 +4,7 @@ const { buildWorkbook } = require('./excel');
 const { renderReadme } = require('./readme');
 const { finalizeCompanies, slugify } = require('./finalize');
 const { buildGeo } = require('./geo');
+const { toCsv: toPipelineCsv } = require('../docs/pipeline');
 
 // jsDelivr refuses to serve files larger than 20 MB, so all.json is written
 // compactly (no indentation — identical JSON content) and every file is checked
@@ -378,6 +379,11 @@ function writeDataset(
     .sort((a, b) => (a.firstSeen < b.firstSeen ? 1 : a.firstSeen > b.firstSeen ? -1 : 0));
   writeJson(path.join(base, 'hiring.json'), hiring);
   writeJson(path.join(base, 'new.json'), recent);
+  // The same two lists in the pipeline layout, for =IMPORTDATA() in Google
+  // Sheets and other tools that read a CSV link.
+  const label = (s) => SOURCE_LABELS[s] || s;
+  fs.writeFileSync(path.join(base, 'hiring.csv'), toPipelineCsv(hiring, label));
+  fs.writeFileSync(path.join(base, 'new.csv'), toPipelineCsv(recent, label));
   const founders = buildFounders(companies);
   writeJson(path.join(base, 'founders.json'), founders, { compact: true });
 
@@ -557,8 +563,8 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       exits: { count: counts.exits, api: url('exits.json') },
       bCorps: { count: counts.bCorps, api: url('b-corps.json') },
       current: { count: counts.current, api: url('current.json') },
-      hiring: { count: counts.hiring || 0, api: url('hiring.json') },
-      new: { count: counts.recent || 0, days: NEW_DAYS, api: url('new.json'), atom: url('new.xml') },
+      hiring: { count: counts.hiring || 0, api: url('hiring.json'), csv: url('hiring.csv') },
+      new: { count: counts.recent || 0, days: NEW_DAYS, api: url('new.json'), csv: url('new.csv'), atom: url('new.xml') },
       founders: { count: counts.founders || 0, api: url('founders.json') },
       leaderboard: { api: url('leaderboard.json') },
       stats: { api: url('stats.json') },

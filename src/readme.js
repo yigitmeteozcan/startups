@@ -204,6 +204,25 @@ meta = requests.get(f"{base}/meta.json").json()
 print(meta["collections"]["by-industry"][:3])
 \`\`\`
 
+## 🔌 Push startups into your pipeline
+
+Send any filtered list to **Google Sheets, Airtable, Notion or monday.com**, with a *Pipeline stage* column ready to work from.
+
+- **No setup:** filter the [explorer](${SITE}), click **Add to pipeline** and pick your tool.
+- **A Google Sheet that fills itself every day:** paste in the [Sheets script](integrations/google-sheets.gs), or just this formula for the newest companies:
+
+  \`\`\`
+  =IMPORTDATA("https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/new.csv")
+  \`\`\`
+
+- **Straight into Airtable, Notion or monday.com**, once or on a schedule, without duplicates:
+
+  \`\`\`bash
+  AIRTABLE_TOKEN=YOUR_TOKEN node push.js --to=airtable --base=YOUR_BASE_ID --country=Turkey --industry=Fintech
+  \`\`\`
+
+[Setup guide for every tool →](integrations/README.md)
+
 ## 💻 APIs
 
 The base URL for every endpoint is:
@@ -223,8 +242,8 @@ ${B}/
 | Exited companies | [\`exits.json\`](${B}/exits.json) |
 | Certified B Corps | [\`b-corps.json\`](${B}/b-corps.json) |
 | Current accelerator session | [\`current.json\`](${B}/current.json) |
-| YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) |
-| New — companies added to a portfolio in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [RSS / Atom feed](${B}/new.xml) |
+| YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) · [CSV](${B}/hiring.csv) |
+| New — companies added to a portfolio in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`}) |
 | Aggregate stats | [\`stats.json\`](${B}/stats.json) |

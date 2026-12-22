@@ -1,0 +1,30 @@
+# Adds new matching startups to your pipeline every day.
+# Copy this file to .github/workflows/daily-sync.yml in your own repository,
+# next to push.js in its root. See integrations/README.md.
+name: Sync startup pipeline
+
+on:
+  schedule:
+    - cron: "17 7 * * *" # every day, 07:17 UTC
+  workflow_dispatch: # or run it by hand from the Actions tab
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      # Keep the line for your tool, set the ID and your filters, delete the others.
+      - run: node push.js --to=airtable --base=YOUR_BASE_ID --country=Turkey
+        # node push.js --to=notion --database=YOUR_DATABASE_ID --source=yc --hiring
+        # node push.js --to=monday --board=YOUR_BOARD_ID --industry=Fintech
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          MONDAY_TOKEN: ${{ secrets.MONDAY_TOKEN }}

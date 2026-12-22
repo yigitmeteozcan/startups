@@ -454,10 +454,12 @@
     else label.textContent = "Select all on page";
     $("count").textContent = `${plural(filtered.length, "company", "companies")} shown`;
     const hasData = n > 0 || filtered.length > 0;
+    $("btn-pipe").disabled = !hasData;
     $("btn-csv").disabled = !hasData;
     $("btn-xl").disabled = !hasData;
     $("btn-clear").disabled = n === 0;
     const scope = n > 0 ? `${n.toLocaleString()} selected` : `all ${filtered.length.toLocaleString()} shown`;
+    $("btn-pipe").title = `Send ${scope} to Google Sheets, Airtable, Notion or monday.com`;
     $("btn-csv").title = `Download ${scope} as CSV`;
     $("btn-xl").title = `Download ${scope} as Excel`;
   }
@@ -586,6 +588,180 @@
     a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
+
+  // ── Add to pipeline ───────────────────────────────────────────────────────────
+  // Hands the selected (or shown) startups to Google Sheets, Airtable, Notion
+  // or monday.com as a pipeline-ready table. Nothing is sent anywhere from this
+  // page and no token is ever asked for: it copies or downloads, then shows the
+  // import steps. integrations/push.js does the direct, repeatable sync.
+  const GUIDE = "https://github.com/yigitmeteozcan/startups/tree/main/integrations";
+  const PUSH_JS = "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/integrations/push.js";
+  const SHEETS_PASTE_MAX = 5000;
+
+  const pipeFile = (ext) => `startup-pipeline-${fileLabel()}.${ext}`;
+  function downloadPipelineCsv(data) {
+    // No BOM here: these tools read UTF-8 anyway, and "Merge with CSV" in Notion
+    // needs the first column to be named exactly "Company".
+    download(new Blob([StartupPipeline.toCsv(data, sourceLabel)], { type: "text/csv;charset=utf-8" }), pipeFile("csv"));
+  }
+  async function downloadPipelineXlsx(data) {
+    const XLSX = await loadSheetJs();
+    const wb = XLSX.utils.book_new();
+    const ws = XLSX.utils.json_to_sheet(StartupPipeline.toObjects(data, sourceLabel), { header: StartupPipeline.HEADERS });
+    ws["!cols"] = StartupPipeline.HEADERS.map((x) => ({ wch: x === "Description" ? 60 : /Industries|Founder|Website|LinkedIn/.test(x) ? 32 : 18 }));
+    XLSX.utils.book_append_sheet(wb, ws, "Startups");
+    XLSX.writeFile(wb, pipeFile("xlsx"));
+  }
+
+  // The push.js options for what is on screen, or null when they can't say it
+  // (a place picked on the globe, or a very long hand-made selection).
+  function pushOptions(data) {
+    const quote = (v) => `'${String(v).replace(/'/g, "'\\''")}'`;
+    if (selected.size) return selected.size <= 60 && data.every((c) => c.id) ? [`--ids=${quote(data.map((c) => c.id).join(","))}`] : null;
+    if (place) return null;
+    const s = state();
+    const out = [];
+    // Free text can come from a shared link: keep it to plain words.
+    const q = s.q.replace(/[^\p{L}\p{N}\p{M} ._-]+/gu, " ").trim();
+    if (q) out.push(`--search=${quote(q)}`);
+    for (const [id, name] of [["source", "source"], ["country", "country"], ["region", "region"], ["industry", "industry"], ["status", "status"], ["yearFrom", "year-from"], ["yearTo", "year-to"]]) {
+      if (s[id]) out.push(`--${name}=${quote(s[id])}`);
+    }
+    for (const [f, name] of [["isHiring", "hiring"], ["isUnicorn", "unicorn"], ["isExit", "exit"], ["isBCorp", "bcorp"], ["hasFounders", "has-founders"]]) {
+      if (s[f]) out.push(`--${name}`);
+    }
+    if (s.isNew) out.push(`--since=${newCutoff}`);
+    // push.js refuses more than 500 by default; leave room to grow.
+    if (data.length > 400) out.push(`--limit=${Math.ceil((data.length * 1.25) / 100) * 100}`);
+    return out;
+  }
+
+  const PIPE_TOOLS = {
+    sheets: {
+      name: "Google Sheets",
+      async run(data) {
+        if (data.length <= SHEETS_PASTE_MAX) {
+          try {
+            await navigator.clipboard.writeText(StartupPipeline.toTsv(data, sourceLabel));
+            return { copied: true };
+          } catch (_) { /* clipboard blocked: fall through to the file */ }
+        }
+        downloadPipelineCsv(data);
+        return { copied: false };
+      },
+      steps: ({ copied }) => copied
+        ? [["Open a ", ext("https://sheets.new", "new Google Sheet"), " or your own."], ["Click an empty cell and paste (Ctrl+V, or ⌘V on a Mac)."]]
+        : [["Open a ", ext("https://sheets.new", "new Google Sheet"), "."], ["Choose File → Import → Upload and pick the file you just downloaded."]],
+    },
+    airtable: {
+      name: "Airtable",
+      command: ["AIRTABLE_TOKEN=YOUR_TOKEN", "--to=airtable --base=YOUR_BASE_ID"],
+      find: "YOUR_BASE_ID starts with “app” and is in your base’s link.",
+      run: (data) => downloadPipelineCsv(data),
+      steps: () => [
+        ["Open your base in ", ext("https://airtable.com", "Airtable"), " on a computer."],
+        ["Click “+ Add or import” → “CSV file” and pick the file you just downloaded."],
+        ["Stuck? ", ext("https://support.airtable.com/docs/importing-third-party-data-into-airtable", "Airtable’s import guide")],
+      ],
+      warn: (n) => n > 1000 && "Airtable’s free plan holds 1,000 records per base. Narrow your filters if you are on it.",
+    },
+    notion: {
+      name: "Notion",
+      command: ["NOTION_TOKEN=YOUR_TOKEN", "--to=notion --page='YOUR_PAGE_LINK'"],
+      find: "YOUR_PAGE_LINK is any page you connected your integration to; a database is created there. Already have a database? Use --database='ITS_LINK' instead.",
+      run: (data) => downloadPipelineCsv(data),
+      steps: () => [
+        ["In Notion on a computer, open a page’s ••• menu → Import → CSV and pick the file you just downloaded. It becomes a database."],
+        ["Adding to a database you already have? Use its ••• menu → Merge with CSV."],
+        ["For a pipeline board, make “Pipeline stage” a Select and add a Board view grouped by it."],
+        ["Stuck? ", ext("https://www.notion.com/help/import-data-into-notion", "Notion’s import guide")],
+      ],
+    },
+    monday: {
+      name: "monday.com",
+      command: ["MONDAY_TOKEN=YOUR_TOKEN", "--to=monday --board=YOUR_BOARD_ID"],
+      find: "YOUR_BOARD_ID is the number at the end of your board’s link. Leave --board out to get a new private board.",
+      async run(data) {
+        try {
+          await downloadPipelineXlsx(data);
+        } catch (_) {
+          downloadPipelineCsv(data); // monday.com imports CSV too
+        }
+      },
+      steps: () => [
+        ["In ", ext("https://monday.com", "monday.com"), ", import from Excel, either as a new board or into one you have."],
+        ["Pick the file you just downloaded and use “Company” as the item name."],
+        ["Map “Pipeline stage” to a Status column, and any others you want."],
+        ["Stuck? ", ext("https://support.monday.com/hc/en-us/articles/360000219209-Import-files-from-Excel", "monday.com’s import guide")],
+      ],
+      warn: (n) => n > 8000 && "monday.com imports about 8,000 rows at a time. Narrow your filters or import in parts.",
+    },
+  };
+  function ext(href, label) {
+    return h("a", { href, target: "_blank", rel: "noopener noreferrer" }, label);
+  }
+
+  function resetPipe() {
+    const n = exportData().length;
+    $("pipe-sub").textContent = selected.size
+      ? `${plural(n, "selected startup", "selected startups")}, one row each, with a “Pipeline stage” column to work from.`
+      : `${plural(n, "startup", "startups")} matching your filters, one row each, with a “Pipeline stage” column to work from. Tick cards first to send only those.`;
+    $("pipe-steps").replaceChildren();
+    document.querySelectorAll(".pipe-tool").forEach((b) => b.setAttribute("aria-pressed", "false"));
+  }
+
+  function commandBlock(tool, data) {
+    if (!tool.command) {
+      return h("p", { class: "pipe-more" }, "Want the sheet to fill itself every day? ", ext(`${GUIDE}#google-sheets`, "Use the free Google Sheets script"));
+    }
+    const options = pushOptions(data);
+    if (!options) {
+      return h("p", { class: "pipe-more" }, `To push straight into ${tool.name} without files, `, ext(GUIDE, "see the sync script"), ".");
+    }
+    const code = `curl -O ${PUSH_JS}\n${tool.command[0]} node push.js ${[tool.command[1], ...options].join(" ")}`;
+    const copy = h("button", { type: "button", class: "btn" }, "Copy");
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(code);
+        copy.textContent = "Copied";
+      } catch (_) {
+        copy.textContent = "Select and copy";
+      }
+    });
+    return h("details", { class: "pipe-more" },
+      h("summary", {}, `Or push straight into ${tool.name} and keep it updated`),
+      h("p", {}, "Runs on your computer with your own token (Node.js 18+, macOS / Linux / Git Bash terminal). Run it again any time: it only adds startups that are not there yet. ", ext(GUIDE, "Setup guide")),
+      h("pre", { tabindex: "0" }, code),
+      h("p", {}, tool.find),
+      copy);
+  }
+
+  $("btn-pipe").addEventListener("click", () => {
+    resetPipe();
+    $("pipe").showModal();
+  });
+  $("pipe-close").addEventListener("click", () => $("pipe").close());
+  // A click on the backdrop lands on the dialog element itself.
+  $("pipe").addEventListener("click", (e) => { if (e.target === $("pipe")) $("pipe").close(); });
+  document.querySelectorAll(".pipe-tool").forEach((btn) => btn.addEventListener("click", async () => {
+    const tool = PIPE_TOOLS[btn.dataset.tool];
+    const data = exportData();
+    if (!data.length) return;
+    document.querySelectorAll(".pipe-tool").forEach((b) => { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); b.disabled = true; });
+    try {
+      const result = (await tool.run(data)) || {};
+      const warning = tool.warn && tool.warn(data.length);
+      $("pipe-steps").replaceChildren(
+        h("p", { class: "pipe-done" }, `${plural(data.length, "startup", "startups")} ${result.copied ? "copied" : "downloaded"}. Now, in ${tool.name}:`),
+        h("ol", {}, tool.steps(result).map((parts) => h("li", {}, parts))),
+        ...(warning ? [h("p", { class: "pipe-warn" }, warning)] : []),
+        commandBlock(tool, data));
+    } catch (err) {
+      $("pipe-steps").replaceChildren(h("p", { class: "pipe-warn" }, `That didn't work: ${err.message}. You can still use the CSV button.`));
+    } finally {
+      document.querySelectorAll(".pipe-tool").forEach((b) => { b.disabled = false; });
+    }
+  }));
 
   // ── Pagination ─────────────────────────────────────────────────────────────────
   function renderPager() {

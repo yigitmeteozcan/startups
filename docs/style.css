@@ -350,3 +350,44 @@ a.gp-co:hover { border-color: var(--ink); }
   .gt { width: 34px; height: 34px; }
   .gl-chip { font-size: 11px; padding: 3px 6px; }
 }
+
+/* ── Add to pipeline ── */
+.pipe {
+  width: min(620px, calc(100vw - 24px)); max-height: calc(100vh - 32px); margin: auto; padding: 26px 28px 24px;
+  overflow: auto; background: var(--paper); color: var(--ink); border: 1px solid var(--line2); border-radius: 0;
+  box-shadow: 0 30px 80px rgba(8, 12, 70, .45);
+}
+.pipe::backdrop { background: rgba(17, 28, 134, .55); }
+.pipe h2 { font-size: 26px; font-weight: 500; letter-spacing: -0.035em; line-height: 1.15; margin: 0 40px 6px 0; }
+.pipe-x { position: absolute; top: 16px; right: 16px; width: 34px; height: 34px; background: none; border: 1px solid transparent; font: inherit; color: var(--label); cursor: pointer; }
+.pipe-x:hover { border-color: var(--line2); color: var(--ink); }
+.pipe-sub { color: var(--text2); margin: 0 0 16px; }
+.pipe-tools { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.pipe-tool {
+  display: grid; gap: 2px; padding: 13px 12px; text-align: left; font: inherit; cursor: pointer;
+  background: var(--card); color: var(--ink); border: 1px solid var(--line2); transition: border-color .2s var(--ease), background .2s var(--ease);
+}
+.pipe-tool b { font-weight: 500; font-size: 14.5px; }
+.pipe-tool span { font-size: 12px; color: var(--label); }
+.pipe-tool:hover:not(:disabled) { border-color: var(--ink); }
+.pipe-tool:disabled { cursor: progress; }
+.pipe-tool[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.pipe-tool[aria-pressed="true"] span { color: rgba(247, 246, 242, .75); }
+.pipe-steps:not(:empty) { margin-top: 20px; border-top: 1px solid var(--line2); padding-top: 16px; }
+.pipe-done { font-weight: 500; margin: 0 0 8px; }
+.pipe-steps ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.pipe-steps a { color: var(--accent-ink); }
+.pipe-warn { background: var(--warn-bg); color: var(--warn-t); padding: 8px 11px; margin: 12px 0 0; font-size: 13.5px; }
+.pipe-more { margin: 14px 0 0; color: var(--text2); font-size: 13.5px; }
+.pipe-more summary { cursor: pointer; color: var(--accent-ink); }
+.pipe-more p { margin: 8px 0; }
+.pipe-more pre {
+  font: 12px/1.55 var(--mono); background: var(--wash); padding: 10px 12px; margin: 0 0 8px;
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .pipe { padding: 22px 18px 20px; }
+  .pipe-tools { grid-template-columns: 1fr 1fr; }
+  .cap { text-transform: capitalize; }
+  .toolbar-actions .btn { padding-left: 8px; padding-right: 8px; }
+}
