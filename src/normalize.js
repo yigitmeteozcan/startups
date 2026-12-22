@@ -34,6 +34,8 @@ function addHttps(url) {
 // This is what stops a scraper that latched onto the wrong JSON (e.g. the
 // HubSpot form config that replaced 5,508 Plug and Play companies with 7 rows
 // named "disableCookieSubmission", "renderRawHtml", ...) from entering the data.
+// One that is in the data already (it has an id and a date) was let in before and
+// stays, also when a clean-up has taken away its only link: nothing is deleted.
 function isPlausibleCompany(c) {
   if (!c || typeof c !== 'object') return false;
   const name = typeof c.name === 'string' ? c.name.trim() : '';
@@ -45,7 +47,9 @@ function isPlausibleCompany(c) {
       c.location ||
       (Array.isArray(c.tags) && c.tags.length) ||
       (Array.isArray(c.founders) && c.founders.length) ||
-      c.year
+      c.year ||
+      Object.values(c.social || {}).some(Boolean) ||
+      (c.id && c.firstSeen)
   );
 }
 

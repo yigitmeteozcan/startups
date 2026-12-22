@@ -99,7 +99,7 @@ function line(c, extra = '') {
   ].filter(Boolean).join('\n');
 }
 function roundLine(r) {
-  return `- ${r.date}: **${r.company}** (${[r.country, (r.sectors || []).join('/')].filter(Boolean).join(', ')}) raised ${eur(r.amountEur)}${r.stage ? `, ${r.stage}` : ''}${(r.investors || []).length ? `, from ${r.investors.slice(0, 8).join(', ')}` : ''}${(r.accelerators || []).length ? `. In the portfolio of ${r.accelerators.map(N.accelerator).join(', ')} (id: ${r.portfolio.join(', ')})` : ''}. ${r.url || ''}`.trim();
+  return `- ${r.date}: **${r.company}** (${[r.country, (r.sectors || []).join('/')].filter(Boolean).join(', ')}) raised ${eur(r.amountEur)}${r.stage ? `, ${r.stage}` : ''}${(r.investors || []).length ? `, from ${r.investors.slice(0, 8).join(', ')}` : ''}${(r.accelerators || []).length ? `. In the portfolio of ${r.accelerators.map(N.accelerator).join(', ')}${(r.portfolio || []).length ? ` (id: ${r.portfolio.join(', ')})` : ''}` : ''}. ${r.url || ''}`.trim();
 }
 const shown = (from, n, total) => (total > from + n ? `Showing ${num(from + 1)}–${num(from + n)} of ${num(total)}; pass offset: ${from + n} for more.` : from ? `Showing ${num(from + 1)}–${num(from + n)} of ${num(total)}.` : `${num(total)} found.`);
 

@@ -216,3 +216,9 @@ test('overlapping API pages (Plug and Play, 2026-11-25) create no duplicates or 
   assert.deepEqual(stamped, ['plugandplay co really-new'], 'only the genuinely new company is "new"');
   assert.equal(m.added, 1);
 });
+
+test('a startup that lost its only link is kept from the committed data', async () => {
+  const bare = { id: 'x-bare', source: 'x', name: 'Bare Co', website: '', description: '', tags: [], firstSeen: '2026-12-22' };
+  const { companies } = await run({ x: async () => { throw new Error('down'); } }, [...many('x', 3), bare]);
+  assert.ok(companies.some((c) => c.id === 'x-bare'));
+});
