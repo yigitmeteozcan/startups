@@ -48,7 +48,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2010
+    "founded": 2010,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-brushes",
@@ -101,7 +103,9 @@
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-easel",
@@ -415,7 +419,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-font-awesome",
@@ -478,7 +484,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-superside",
@@ -537,7 +545,9 @@
       "title": "Superside pitch deck shows how AI service builds custom models for brands - Ad Age",
       "url": "https://adage.com/technology/ai/aa-superside-pitch-deck-brands-ai-models/",
       "date": "2025-05-13"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-thunkable",
@@ -601,7 +611,9 @@
       "title": "Thunkable raises $30M after its no-code mobile app development platform hits 3M users and 6M apps – TechCrunch",
       "url": "https://techcrunch.com/2022/04/05/thunkable-raises-30m-after-its-no-code-mobile-app-development-platform-hits-3m-users-and-6m-apps/",
       "date": "2022-04-05"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-draftbit",
@@ -886,13 +898,15 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/PagedrawIO",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/pagedraw"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-mojo",
@@ -939,14 +953,16 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/archery-inc",
-      "twitter": "",
+      "twitter": "https://x.com/mojo_video_app",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "France",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-user-hero",
@@ -1068,7 +1084,10 @@
       "title": "IBM invests in generative AI app design startup Anima - SiliconANGLE",
       "url": "https://siliconangle.com/2026/02/05/ibm-invests-generative-ai-app-design-startup-anima/",
       "date": "2026-02-05"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "sales@animaapp.com"
   },
   {
     "id": "yc-visly",
@@ -1127,7 +1146,10 @@
     "extra": {},
     "country": "",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "figma.com"
   },
   {
     "id": "yc-supernova",
@@ -1189,6 +1211,8 @@
       "url": "https://techcrunch.com/2022/11/16/supernova-wants-to-make-it-easy-to-transfer-design-changes-to-code-bases/",
       "date": "2022-11-16"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
         "date": "2025-09-30",
@@ -1283,7 +1307,28 @@
       "title": "zeroheight raises $10M round led by Tribe Capital to scale DesignOps for UX teams – TechCrunch",
       "url": "https://techcrunch.com/2021/08/06/zeroheight-raises-10m-round-led-by-tribe-capital-to-scale-designops-for-ux-teams/",
       "date": "2021-08-06"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-08-09",
+        "stage": "Series A",
+        "amountEur": 8502678,
+        "investors": [
+          "Adobe Ventures",
+          "Bradley Horowitz",
+          "Expa",
+          "FundersClub",
+          "Irene Au",
+          "Nick Caldwell",
+          "Tom Preston-Werner",
+          "Tribe Capital",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/6D0C095B-E135-488F-993C-B5BAD41ACCCF"
+      }
+    ]
   },
   {
     "id": "yc-unflow",
@@ -1418,7 +1463,9 @@
       "title": "Ditto raises $1.5 million to help teams collaborate on copy | TechCrunch",
       "url": "https://techcrunch.com/2021/06/01/ditto-raises-1-5-million-to-help-teams-collaborate-on-copy/",
       "date": "2021-06-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-typedream",
@@ -1512,7 +1559,9 @@
       "title": "Typedream Joins beehiiv",
       "url": "https://typedream.com/blogs/typedream-joins-beehiiv-june-2024",
       "date": "2024-06-25"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-photoroom",
@@ -1585,6 +1634,8 @@
       "url": "https://www.forbes.com/sites/rashishrivastava/2024/02/27/photoroom-an-app-that-generates-ai-images-in-one-second-is-now-worth-500-million",
       "date": "2024-02-27"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
         "date": "2024-02-27",
@@ -1667,7 +1718,9 @@
     "country": "France",
     "alsoIn": [],
     "founded": 2020,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-parade",
@@ -1859,7 +1912,30 @@
       "title": "Stability AI Acquires Init ML, Makers of Clipdrop Application — Stability AI",
       "url": "https://stability.ai/news/stability-ai-acquires-init-ml-makers-of-clipdrop-application",
       "date": "2023-11-30"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-08-27",
+        "stage": "Seed",
+        "amountEur": 1200000,
+        "investors": [
+          "Air Street Capital",
+          "Namrata Ganatra",
+          "Carl Riviera",
+          "Edward Miller",
+          "Ian R. P. Hogarth",
+          "Kaj Drobin",
+          "Kima Ventures",
+          "Maria Raga",
+          "Matt Robinson",
+          "Siavash Ghorbani",
+          "Soma Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4574E258-F8CB-4A40-BB76-A0EE5C2CFE1F"
+      }
+    ]
   },
   {
     "id": "yc-great-question",
@@ -1923,7 +1999,10 @@
       "title": "Great Question gets $2.5M seed round to make customer research easier – TechCrunch",
       "url": "https://techcrunch.com/2021/07/13/great-question-gets-2-5m-seed-round-to-make-customer-research-easier/",
       "date": "2021-07-13"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "greatquestion.com"
   },
   {
     "id": "yc-lighttwist",
@@ -1975,7 +2054,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Garry Tan"
+    "partner": "Garry Tan",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-milk-video",
@@ -2103,7 +2184,9 @@
       "title": "3D app and game design platform Spline raises $10M and extends support to Android - SiliconANGLE",
       "url": "https://siliconangle.com/2024/08/13/3d-app-game-design-platform-spline-raises-10m-extends-support-android/",
       "date": "2024-08-14"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-friz",
@@ -2223,7 +2306,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-mach9",
@@ -2293,7 +2378,9 @@
       "title": "Mach9 raises $34M after pivoting to AI CAD software",
       "url": "https://techcrunch.com/2026/10/21/mach9-raises-34m-after-pivoting-to-ai-cad-software/",
       "date": "2026-10-21"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-ozone",
@@ -2412,7 +2499,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-rally-rallyuxr-com",
@@ -2479,7 +2568,9 @@
       "title": "Rally raises $11M to supercharge the future of user research",
       "url": "https://www.rallyuxr.com/post/rally-raises-11m-to-supercharge-the-future-of-user-research",
       "date": "2025-06-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-designbase",
@@ -2543,7 +2634,9 @@
     "country": "",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-versive",
@@ -2605,7 +2698,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-alloy",
@@ -2671,7 +2766,9 @@
       "title": "SaaStr AI App of The Week: Alloy — AI Prototyping Tool",
       "url": "https://www.saastr.com/saastr-ai-app-of-the-week-alloy-the-ai-prototyping-tool-that-actually-looks-like-your-product-not-some-generic-app-builder/",
       "date": "2025-10-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-aqueduct",
@@ -2725,7 +2822,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-midrender",
@@ -2783,7 +2882,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-tempo-tempo-new",
@@ -2851,7 +2952,9 @@
       "title": "Tempo's $5M Seed To Empower The Design Engineering Movement",
       "url": "https://www.tempo.new/blog/5m-seed-design-engineering-movement",
       "date": "2025-10-22"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-dynamite",
@@ -2906,7 +3009,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-renderlet",
@@ -2953,7 +3058,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/renderlet",
-      "twitter": "",
+      "twitter": "https://x.com/_renderlet",
       "facebook": "",
       "crunchbase": "",
       "github": "https://github.com/renderlet"
@@ -2962,7 +3067,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-variant",
@@ -3023,7 +3130,9 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Garry Tan",
-    "openRoles": 4
+    "openRoles": 4,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-heroui",
@@ -3085,7 +3194,9 @@
     "country": "Argentina",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-onlook",
@@ -3140,7 +3251,10 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Aaron Epstein",
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@onlook.com"
   },
   {
     "id": "yc-supercontrast",
@@ -3265,7 +3379,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Diana Hu"
+    "partner": "Diana Hu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-alkali",
@@ -3328,7 +3444,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-topological",
@@ -3393,7 +3511,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "founders@topological.com"
   },
   {
     "id": "yc-radius",
@@ -3461,7 +3582,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-rivet-rivet-design",
@@ -3512,7 +3635,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-21st",
@@ -3577,7 +3702,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Ankit Gupta"
+    "partner": "Ankit Gupta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-martini",
@@ -3639,7 +3766,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-deep-interactions",
@@ -3692,7 +3821,10 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "sales@deepinteractions.ai"
   },
   {
     "id": "yc-hera-manufacturingintelligence-org",
@@ -3754,7 +3886,11 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Diana Hu",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "heraengineering.com",
+    "contactEmail": "founders@manufacturingintelligence.org"
   },
   {
     "id": "yc-proto",
@@ -3811,7 +3947,9 @@
       "title": "Announcing early access for Proto",
       "url": "https://x.com/maayanalbert/status/2118872746415509578?a=COYOk2q3i7mpnLgld8A&s=20",
       "date": "2026-11-06"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-protoflow-ai",
@@ -3873,6 +4011,8 @@
     "alsoIn": [],
     "newSince": "2026-12-03",
     "founded": 2026,
-    "partner": "Harshita Arora"
+    "partner": "Harshita Arora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

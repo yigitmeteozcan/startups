@@ -6,7 +6,8 @@
 //
 //   s   ok       the page opens
 //       moved    it leads to somebody else's domain (often: acquired) -> `to`
-//       parked   the domain is for sale or shows a parking page
+//       parked   the domain is for sale, unused or now somebody else's (betting
+//                sites pick up many old ones)
 //       down     no such domain, or an error on two checks days apart
 //       unknown  blocked us, too slow, ... : says nothing, so nothing is shown
 //
@@ -140,6 +141,11 @@ function robotsAllow(text, pathname = '/') {
 // ── What a page says ──────────────────────────────────────────────────────────
 const PARKING_HOSTS = /(^|\.)(sedo|sedoparking|hugedomains|dan|afternic|bodis|parkingcrew|above|undeveloped|atom|squadhelp|brandbucket|domainmarket|buydomains|namebright|domains\.godaddy|perfectdomain|parklogic|efty|dynadot|spaceship)\.(com|net|io)$/i;
 const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale/i;
+// An old domain that a betting site or a domain seller has picked up since.
+const TAKEN_PAGE = /slot gacor|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất/i;
+const TAKEN_HOST = /togel|nhacai|xoilac|^situs|bahis|casino|xbet|\d{2,}bet|bet\d{2,}|(jun|ee|new|kl)\d{2,}|\d{2,}phut|soikeo|sunwin|\d{3}batman|fortunerabbit|(^|\.)(dropcatch|namebrokers|expireddomains|dan|sedo|afternic|hugedomains)\.com$|^forsale\./i;
+// A page on a service everybody uses says nothing about who owns the startup.
+const ANYBODY = /^(google|accounts\.google|github|linkedin|messenger|facebook|instagram|wellfound|ycombinator|apps\.apple|play\.google|startengine|storymaps\.arcgis|app\.youform|mysharetribe)\.com$|(^|\.)(cloudflareaccess\.com|godaddysites\.com|azure-api\.net|vercel\.app|netlify\.app|webflow\.io|framer\.website|pages\.dev|website\.builders)$/i;
 const CLOSED = /account (has been )?suspended|this site has been suspended|website (is )?no longer available|this shop is unavailable|site not found|there isn.t a github pages site here|project not found|no such app|domain not claimed|page isn.t (connected|available)|store is unavailable/i;
 const CHALLENGE = /just a moment|attention required|checking your browser|verify you are (a )?human|access denied|captcha/i;
 
@@ -203,7 +209,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
     const small = html.length < 40000 ? html : title;
     if ([404, 410, 500, 502, 504, 521, 522, 523, 525, 530].includes(res.status)) return { s: 'down', why: String(res.status) };
     if (!res.ok || CHALLENGE.test(title)) return { s: 'unknown', why: String(res.status) };
-    if (PARKED.test(small)) return { s: 'parked' };
+    if (PARKED.test(small) || TAKEN_PAGE.test(`${title} ${metaDescription(html)}`)) return { s: 'parked' };
     if (CLOSED.test(title) || (html.length < 12000 && CLOSED.test(html))) return { s: 'down', why: 'closed' };
     const out = { s: 'ok' };
     if (baseDomain(host) !== baseDomain(from)) {
@@ -323,11 +329,16 @@ function applyWebsites(companies, state) {
     for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
     const r = own.has(c) && state[own.get(c)];
     if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
-    const status = r.s === 'moved' && sameStartup(r.to, c) ? 'ok' : r.s;
+    let status = r.s;
+    if (status === 'moved') {
+      if (sameStartup(r.to, c)) status = 'ok';
+      else if (TAKEN_HOST.test(r.to)) status = 'parked';
+      else if (ANYBODY.test(r.to)) continue;
+    }
     c.websiteStatus = status;
     c.websiteCheckedAt = r.at;
     count.status++;
-    if (r.to) c.websiteMovedTo = r.to;
+    if (r.to && status !== 'parked') c.websiteMovedTo = r.to;
     if (status !== 'ok') continue;
     c.social = c.social || {};
     if (r.li && !c.social.linkedin && belongs(r.li, c)) { c.social.linkedin = r.li; count.linkedin++; }

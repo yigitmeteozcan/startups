@@ -251,7 +251,10 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2010
+    "founded": 2010,
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "you42.com"
   },
   {
     "id": "yc-adgrok",
@@ -373,7 +376,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-leanmarket",
@@ -422,7 +427,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-omnivirt",
@@ -528,7 +535,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-credictive",
@@ -791,13 +800,15 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/motionlead",
-      "twitter": "",
+      "twitter": "https://x.com/motionlead",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/motionlead"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-permutive",
@@ -857,7 +868,32 @@
       "title": "Permutive Raised $75 Million From SoftBank",
       "url": "https://www.businessinsider.com/permutive-softbank-75-million-series-c-fundraise-2021-11",
       "date": "2021-11-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-03",
+        "stage": "Series C",
+        "amountEur": 64778027,
+        "investors": [
+          "ACE & Company",
+          "EQT Ventures",
+          "Octopus Ventures",
+          "SoftBank Vision Fund 2"
+        ],
+        "url": "https://funding.tech.eu/deals/21AA1B8A-1499-4830-924C-2EE9717F69D5"
+      },
+      {
+        "date": "2020-07-08",
+        "stage": "Series B",
+        "amountEur": 16386182,
+        "investors": [
+          "Octopus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DDC2CA0A-E135-4721-EBED-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-makrwatch",
@@ -1145,7 +1181,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2025
+    "founded": 2025,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-demeanor-co",
@@ -1267,7 +1305,10 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@grabb-it.io"
   },
   {
     "id": "yc-jupiter",
@@ -1315,7 +1356,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/eatwithjupiter",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1323,7 +1364,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-paneau",
@@ -1433,7 +1476,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/taivbox",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/taiv"
@@ -1448,7 +1491,10 @@
       "title": "Ad Tech Companies Are Trying To Make CTV Out-Of-Home Happen | AdExchanger",
       "url": "https://www.adexchanger.com/digital-out-of-home/ad-tech-companies-are-trying-to-make-ctv-out-of-home-happen/",
       "date": "2023-12-14"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@taiv.tv"
   },
   {
     "id": "yc-buoyant-aero",
@@ -1494,7 +1540,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/buoyant-aero",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1508,7 +1554,9 @@
       "title": "YC grad Buoyant wants to solve middle-mile delivery with cargo airships – TechCrunch",
       "url": "https://techcrunch.com/2021/08/27/yc-grad-buoyant-wants-to-solve-middle-mile-delivery-with-cargo-airships/",
       "date": "2021-08-27"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-plai",
@@ -1562,7 +1610,9 @@
       "title": "How Small Businesses Can Use AI To Create And Measure Ads",
       "url": "https://www.searchenginejournal.com/how-small-businesses-can-use-ai-create-and-measure-ads-interview-logan-welbaum/513107/",
       "date": "2024-04-30"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-drama-drama",
@@ -1624,7 +1674,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2021
+    "founded": 2021,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-reforged-labs",
@@ -1683,7 +1735,9 @@
       "title": "Reforged Labs begins open beta for generative AI-created mobile game ads following $3.9m investment | PocketGamer.biz",
       "url": "https://www.pocketgamer.biz/reforged-labs-begins-open-beta-for-generative-ai-created-mobile-game-ads-following-39m-investment/",
       "date": "2024-11-19"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-sprites",
@@ -1745,7 +1799,9 @@
       "title": "Campfire raises $3.95M for generative AI game tool Sprites | VentureBeat",
       "url": "https://venturebeat.com/ai/campfire-raises-3-95m-for-generative-ai-game-tool-sprites/",
       "date": "2024-09-12"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-trackingplan",
@@ -1821,7 +1877,9 @@
     "extra": {},
     "country": "Spain",
     "alsoIn": [],
-    "founded": 2021
+    "founded": 2021,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-vimmerse",
@@ -1873,7 +1931,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Diana Hu"
+    "partner": "Diana Hu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-kular",
@@ -2001,7 +2061,9 @@
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
-    "founded": 2021
+    "founded": 2021,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-lumier",
@@ -2051,7 +2113,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lumier-ai",
-      "twitter": "",
+      "twitter": "https://x.com/LumierAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2065,7 +2127,9 @@
       "title": "Lumier launches with $4.6M seed for layered AI video editing",
       "url": "https://dealroom.co/news/181701-lumier-launches-with-4-6m-seed-for-layered-ai-video-editing/",
       "date": "2026-12-14"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-rubbrband",
@@ -2135,7 +2199,9 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Jared Friedman",
-    "openRoles": 5
+    "openRoles": 5,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-gooseworks",
@@ -2204,7 +2270,9 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Brad Flora",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-1stcollab",
@@ -2271,7 +2339,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-kite",
@@ -2335,7 +2405,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-surface-labs",
@@ -2399,7 +2471,9 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Garry Tan",
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-polished",
@@ -2534,7 +2608,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Diana Hu"
+    "partner": "Diana Hu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-beluga",
@@ -2597,7 +2673,10 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2024
+    "founded": 2024,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@trybeluga.ai"
   },
   {
     "id": "yc-knowlify",
@@ -2673,7 +2752,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@knowlify.com"
   },
   {
     "id": "yc-lapis",
@@ -2733,7 +2815,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@trylapis.com"
   },
   {
     "id": "yc-uplane",
@@ -2806,6 +2891,8 @@
       "url": "https://www.businessinsider.com/pitch-deck-uplane-raised-funding-to-replace-marketing-agencies-ai-2026-4",
       "date": "2026-04-15"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
         "date": "2026-04-16",
@@ -2880,8 +2967,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gentlehealthclinic",
+      "twitter": "https://x.com/GentleHealthCo",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2889,7 +2976,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-bluma",
@@ -2949,7 +3038,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-laurence",
@@ -3012,7 +3103,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Harshita Arora",
-    "openRoles": 6
+    "openRoles": 6,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-veriad",
@@ -3076,7 +3169,9 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Jon Xu"
+    "partner": "Jon Xu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-instaagent",
@@ -3134,7 +3229,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Andrew Miklas"
+    "partner": "Andrew Miklas",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-revnu",
@@ -3196,6 +3293,8 @@
     "founded": 2026,
     "partner": "Tom Blomfield",
     "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
         "date": "2026-10-01",
@@ -3267,7 +3366,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-render",
@@ -3319,7 +3420,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Ankit Gupta",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "itucekirdek-airsqreen",

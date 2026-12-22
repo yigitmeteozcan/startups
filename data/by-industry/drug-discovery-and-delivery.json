@@ -339,7 +339,9 @@
       "title": "Indee Labs Announces Strategic Investment from BroadOak BioTools Venture Fund",
       "url": "https://www.prnewswire.com/news-releases/indee-labs-announces-strategic-investment-from-broadoak-biotools-venture-fund-301794866.html",
       "date": "2023-04-12"
-    }
+    },
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-helix-nanotechnologies",
@@ -389,7 +391,10 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@helixnano.com"
   },
   {
     "id": "yc-sixfold-bioscience",
@@ -450,7 +455,24 @@
       "title": "Sixfold Bioscience completes $10.5M USD (£7.8M GBP) seed financing — Sixfold.",
       "url": "https://www.sixfold.bio/post/sixfold-completes-seed-financing",
       "date": "2021-12-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-12-06",
+        "stage": "Seed",
+        "amountEur": 9162673,
+        "investors": [
+          "Angel Investors",
+          "Cantos Ventures",
+          "Lombard Street Ventures",
+          "Pi Campus",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/25B6BFDE-8DE7-4752-AE09-F16D0028E1D5"
+      }
+    ]
   },
   {
     "id": "yc-avro-life-science",
@@ -562,7 +584,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2010
+    "founded": 2010,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-coral-genomics",
@@ -793,7 +817,9 @@
     "extra": {},
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-abalone-bio",
@@ -855,7 +881,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-felix-biotechnology",
@@ -979,7 +1007,10 @@
       "title": "General Proximity raises $8M to target undruggable proteins",
       "url": "https://www.axios.com/pro/health-tech-deals/2024/12/18/general-proximity-8m-proximity-medicine-drug-discovery",
       "date": "2024-12-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@generalproximity.bio"
   },
   {
     "id": "yc-dropprint-genomics",
@@ -1082,13 +1113,15 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-postera",
     "source": "yc",
     "name": "PostEra",
-    "description": "PostEra is building an AI-first biotech. We use Proton, our AI…",
+    "description": "PostEra is building an AI-first biotech. We use Proton, our AI platform for medicinal chemistry, to discover and develop new medicines for patients.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f01f8ef89abde929fff3e9924c177906b679828.png",
     "website": "https://postera.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/postera",
@@ -1151,7 +1184,10 @@
       "title": "Pfizer extends AI drug discovery pact with PostEra, adding ADCs to deal",
       "url": "https://endpts.com/pfizer-extends-ai-drug-discovery-pact-with-postera-adding-adcs-to-deal/",
       "date": "2025-01-07"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@postera.ai"
   },
   {
     "id": "yc-menten-ai",
@@ -1212,7 +1248,10 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@menten.ai"
   },
   {
     "id": "yc-algen-biotechnologies",
@@ -1280,7 +1319,10 @@
       "title": "Algen Biotechnologies Named to TIME’s List of The Best Inventions of 2026 - BioSpace",
       "url": "https://www.biospace.com/press-releases/algen-biotechnologies-named-to-times-list-of-the-best-inventions-of-2026",
       "date": "2026-10-16"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@algenbio.com"
   },
   {
     "id": "yc-nabla-bio",
@@ -1332,8 +1374,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/nabla-bio",
+      "twitter": "https://x.com/nablabio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1346,7 +1388,9 @@
       "title": "Takeda turns to AI drug designer after whittling down R&D focus",
       "url": "https://www.fiercebiotech.com/biotech/takeda-turns-ai-drug-designer-after-whittling-down-rd-focus",
       "date": "2025-10-14"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-pardes-biosciences",
@@ -1473,7 +1517,9 @@
       "title": "AbbVie inks $1.2B deal to buy Gilgamesh's psychedelic program",
       "url": "https://www.fiercebiotech.com/biotech/abbvie-tunes-gilgameshs-story-inking-12b-deal-psychedelic-program",
       "date": "2025-08-25"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-talus-bio",
@@ -1540,7 +1586,10 @@
       "title": "Seattle startup Talus Bio lands $14M for AI that targets floppy, hard-to-drug proteins",
       "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
       "date": "2026-12-02"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@talus.bio"
   },
   {
     "id": "yc-mindstate-design-labs",
@@ -1610,7 +1659,10 @@
       "title": "FDA gives an early nod to psychedelic research - The Washington Post",
       "url": "https://www.washingtonpost.com/politics/2024/09/05/fda-gives-an-early-nod-psychedelic-research/",
       "date": "2024-09-05"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@mindstate.design"
   },
   {
     "id": "yc-parallel-bio",
@@ -1752,7 +1804,9 @@
       "title": "Pirouette Medical’s auto-injector wins 2024 Product of the Year - NH Business Review",
       "url": "https://www.nhbr.com/pirouette-medicals-auto-injector-wins-2024-product-of-the-year/",
       "date": "2024-12-20"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-harmonic-discovery",
@@ -1816,7 +1870,9 @@
       "title": "Innovation Endeavors doles out first investment in the Joel Dudley era, with seed funding for a small molecule startup – Endpoints News",
       "url": "https://endpts.com/innovation-ventures-doles-out-first-investment-in-the-joel-dudley-era-8m-seed-funding-for-a-small-molecule-startup/",
       "date": "2022-09-08"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-adaptyv",
@@ -1883,7 +1939,9 @@
       "title": "Democratising The Science Of Protein Design With Adaptyv Bio",
       "url": "https://www.forbes.com/sites/davidprosser/2023/04/13/democratising-the-science-of-protein-design-with-adaptyv-bio/",
       "date": "2023-04-13"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-matrubials",
@@ -1957,7 +2015,9 @@
       "title": "Matrubials Inc. awarded a competitive NIH SBIR grant",
       "url": "https://matrubials.com/grants/f/matrubials-inc-awarded-a-competitive-nih-sbir-grant",
       "date": "2022-05-12"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-output-labs",
@@ -2006,7 +2066,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "openRoles": 5
+    "openRoles": 5,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-cellchorus",
@@ -2068,7 +2130,9 @@
       "title": "NCI Award CellChorus and Stanford Medicine SBIR award — CellChorus",
       "url": "https://cellchorus.com/news/nci-award-cellchorus-and-stanford-medicine-sbir-award",
       "date": "2026-05-11"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-rosebud-biosciences",
@@ -2131,7 +2195,10 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "rosebudbiosci.com"
   },
   {
     "id": "yc-whitelab-genomics",
@@ -2198,6 +2265,8 @@
       "url": "https://techcrunch.com/2022/09/12/how-whitelab-genomics-is-using-ai-to-aid-gene-and-cell-therapy-development/",
       "date": "2022-09-12"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
         "date": "2026-10-06",
@@ -2278,7 +2347,10 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2022
+    "founded": 2022,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "team@quinnbio.com"
   },
   {
     "id": "yc-lavo-life-sciences",
@@ -2466,7 +2538,9 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Brad Flora",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-diffuse-bio",
@@ -2511,8 +2585,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/diffuse-bio",
+      "twitter": "https://x.com/diffuse_bio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2525,7 +2599,9 @@
       "title": "Scientists use new A.I. tech to fight diseases - YouTube",
       "url": "https://www.youtube.com/watch?v=bJ_Zw99TZ_w&t=168s",
       "date": "2023-02-14"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-persist-ai",
@@ -2594,7 +2670,10 @@
       "title": "Beyond the $12M: Revolutionizing Drug Formulation Development at Persist AI",
       "url": "https://www.persist-ai.com/post/beyond-the-12m-revolutionizing-drug-formulation-development-at-persist-ai",
       "date": "2025-05-19"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "persist.ai"
   },
   {
     "id": "yc-adventris-pharmaceuticals",
@@ -2666,7 +2745,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-invitris",
@@ -2729,7 +2810,10 @@
       "title": "Innovation and Start-up Center Biotechnology (IZB) welcomes Invitris - Innovations- und Gründerzentrum Biotechnologie IZB",
       "url": "https://www.izb-online.de/en/media-library/press-release/press-release-izb-martinsried/innovation-and-start-up-center-biotechnology-izb-welcomes-invitris/",
       "date": "2023-02-28"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@invitris.com"
   },
   {
     "id": "yc-nanograb",
@@ -2798,7 +2882,9 @@
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-olio-labs",
@@ -2857,7 +2943,10 @@
     "country": "",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Garry Tan"
+    "partner": "Garry Tan",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "oliolabs.com"
   },
   {
     "id": "yc-junction-bioscience",
@@ -2901,7 +2990,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/junction-bioscience",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2909,7 +2998,10 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2024
+    "founded": 2024,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@junction.bio"
   },
   {
     "id": "yc-angstrom-ai",
@@ -2974,7 +3066,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Ankit Gupta"
+    "partner": "Ankit Gupta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@angstrom-ai.com"
   },
   {
     "id": "yc-biocartesian",
@@ -3036,7 +3131,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-exin-therapeutics",
@@ -3105,7 +3202,9 @@
       "title": "An AI Agent Injected Drugs Into a Live Mouse’s Brain",
       "url": "https://www.wired.com/story/an-ai-agent-did-brain-surgery-on-live-mouse/",
       "date": "2026-10-31"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-b12-labs",
@@ -3170,7 +3269,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-convexia",
@@ -3229,7 +3330,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Ankit Gupta"
+    "partner": "Ankit Gupta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-exonic",
@@ -3280,7 +3383,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Pete Koomen",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-origin-origin-bio",
@@ -3342,7 +3447,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Ankit Gupta",
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-strand-ai",
@@ -3400,7 +3507,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Jon Xu"
+    "partner": "Jon Xu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-celltype",
@@ -3460,7 +3569,9 @@
       "title": "Sundar Pichai announces Google's AI milestone in cancer cure",
       "url": "https://etedge-insights.com/technology/artificial-intelligence/sundar-pichai-announces-google-deepmind-yale-breakthrough-in-cancer-therapy-using-ai/",
       "date": "2025-10-16"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-ditto-biosciences",
@@ -3526,7 +3637,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Ankit Gupta"
+    "partner": "Ankit Gupta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@dittobio.com"
   },
   {
     "id": "yc-abinitio-bio",
@@ -3583,7 +3697,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-atlas-discovery",
@@ -3646,7 +3762,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Ankit Gupta"
+    "partner": "Ankit Gupta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-tarebio",
@@ -3699,7 +3817,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Ankit Gupta"
+    "partner": "Ankit Gupta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@tarebio.com"
   },
   {
     "id": "yc-gamgee",
@@ -3756,7 +3877,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Tyler Bosmeny"
+    "partner": "Tyler Bosmeny",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-ordo-labs",
@@ -3829,7 +3952,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@ordolabs.ai"
   },
   {
     "id": "yc-sculpta",
@@ -3887,6 +4013,8 @@
     "alsoIn": [],
     "newSince": "2026-12-15",
     "founded": 2024,
-    "partner": "Ankit Gupta"
+    "partner": "Ankit Gupta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

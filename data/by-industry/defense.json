@@ -55,7 +55,9 @@
     "extra": {},
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2005
+    "founded": 2005,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-alchemy",
@@ -109,7 +111,9 @@
     "extra": {},
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-apolloshield",
@@ -158,7 +162,10 @@
     "extra": {},
     "country": "Israel",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@apolloshield.com"
   },
   {
     "id": "yc-ravn",
@@ -199,14 +206,16 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ravnhq",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/ravn"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-hermes-robotics",
@@ -265,7 +274,10 @@
       "title": "X",
       "url": "https://twitter.com/guilhemherail/status/1735067118339489833?s=46&t=O0b0EyKJCW7-IEDWarggfw",
       "date": "2023-12-13"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@hermes-robotics.com"
   },
   {
     "id": "yc-onebrief",
@@ -321,7 +333,9 @@
       "title": "Defense tech startup Onebrief hits $1.1b valuation",
       "url": "https://www.axios.com/pro/enterprise-software-deals/2025/06/16/defense-tech-startup-onebrief-doubles-valuation",
       "date": "2025-06-16"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-malloc-inc",
@@ -390,7 +404,21 @@
       "title": "Towards a privacy-conscious internet - Hunting Greek Unicorns #38",
       "url": "https://startuppirate.substack.com/p/hunting-greek-unicorns-38",
       "date": "2021-10-01"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-09-15",
+        "stage": "",
+        "amountEur": 1691475,
+        "investors": [
+          "Urban Innovation Fund",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/9B295D55-066F-429F-9595-4DCCBDA01AB0"
+      }
+    ]
   },
   {
     "id": "yc-heo-robotics",
@@ -454,7 +482,10 @@
       "title": "Satellogic Secures 3-Year Agreement with HEO for Non-Earth Imaging",
       "url": "https://www.satellitetoday.com/imagery-and-sensing/2026/10/30/satellogic-secures-3-year-agreement-with-heo-for-non-earth-imaging/",
       "date": "2026-10-30"
-    }
+    },
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "heospace.com"
   },
   {
     "id": "yc-capuchin",
@@ -500,7 +531,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/capuchinai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -509,7 +540,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-quindar",
@@ -604,7 +637,10 @@
       "title": "Quindar raises $18 million to scale satellite operations software",
       "url": "https://spacenews.com/quindar-raises-18-million-to-scale-satellite-operations-software/",
       "date": "2025-11-19"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@quindar.space"
   },
   {
     "id": "yc-basalt-basalt-space",
@@ -667,7 +703,9 @@
       "title": "Basalt Space and Bay Area Rivals Aim to End Starlink's Constellation Monopoly",
       "url": "https://spacedaily.com/sd-n-basalt-space-and-bay-area-rivals-aim-to-end-starlinks-constellation-monopoly/",
       "date": "2026-05-05"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-deepnight",
@@ -724,7 +762,9 @@
       "title": "YC grad Deepnight nabs $5.5M for AI night vision software that disrupts a multi-billion dollar industry | TechCrunch",
       "url": "https://techcrunch.com/2025/02/27/yc-grad-deepnight-nabs-5-5m-for-ai-night-vision-software-that-disrupts-a-multi-billion-dollar-industry/",
       "date": "2025-02-27"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-theseus",
@@ -790,7 +830,9 @@
       "title": "Defense tech Theseus landed Y Combinator, the US Special Forces, and $4.3M from a tweet | TechCrunch",
       "url": "https://techcrunch.com/2025/04/17/defense-tech-theseus-landed-y-combinator-the-us-special-forces-and-4-3m-from-a-tweet/",
       "date": "2025-04-17"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-vendra",
@@ -844,7 +886,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/vendra-hq",
-      "twitter": "",
+      "twitter": "https://x.com/vendraUSA",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/vendra"
     },
@@ -853,7 +895,10 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "David Lieb",
-    "openRoles": 4
+    "openRoles": 4,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@vendra.io"
   },
   {
     "id": "yc-riskcube",
@@ -905,7 +950,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@riskcube.com"
   },
   {
     "id": "yc-consus",
@@ -950,14 +998,16 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/consusindustries",
-      "twitter": "",
+      "twitter": "https://x.com/OfficialConsus",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2024
+    "founded": 2024,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-conntour",
@@ -1015,7 +1065,9 @@
     "country": "Israel",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-prox",
@@ -1080,7 +1132,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "founders@useprox.com"
   },
   {
     "id": "yc-null-labs",
@@ -1143,7 +1198,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-albacore-inc",
@@ -1209,7 +1266,9 @@
       "title": "Exclusive: YC-Backed Albacore Swims Into $6.5M Seed Round",
       "url": "https://www.tectonicdefense.com/exclusive-yc-backed-albacore-swims-into-6-5m-seed-round/",
       "date": "2025-10-16"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-perseus-defense",
@@ -1266,7 +1325,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
-    "openRoles": 5
+    "openRoles": 5,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-duranium",
@@ -1328,7 +1389,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tyler Bosmeny"
+    "partner": "Tyler Bosmeny",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-wardstone",
@@ -1390,7 +1453,10 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Garry Tan",
-    "openRoles": 17
+    "openRoles": 17,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "wardstone.space"
   },
   {
     "id": "yc-lakonia",
@@ -1446,7 +1512,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "David Lieb"
+    "partner": "David Lieb",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-icarus",
@@ -1504,7 +1572,9 @@
       "title": "Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane”",
       "url": "https://www.tectonicdefense.com/icarus-raises-25m-to-build-the-modern-day-u-2-spy-plane/?oly_enc_id=6577H2172245G6A",
       "date": "2026-11-30"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-seeing-systems",
@@ -1573,7 +1643,9 @@
       "title": "Seeing Systems unveils Reaver drone carrier",
       "url": "https://ukdefencejournal.org.uk/seeing-systems-unveils-reaver-drone-carrier/",
       "date": "2026-10-09"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-9-mothers",
@@ -1651,7 +1723,9 @@
       "title": "At Fort Bragg, a jam session for a \"new era of warfare\"",
       "url": "https://www.axios.com/2026/08/26/sandhills-army-forterra-9mothers-drones-autonomy",
       "date": "2026-08-25"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-daivin",
@@ -1701,7 +1775,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tyler Bosmeny"
+    "partner": "Tyler Bosmeny",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-applied-electrodynamics-inc",
@@ -1780,7 +1856,10 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "appliedelectrodynamics.com"
   },
   {
     "id": "yc-surtr-defense-systems",
@@ -1893,7 +1972,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "sales@baymachines.com"
   },
   {
     "id": "yc-aice",
@@ -1952,7 +2034,10 @@
     "country": "France",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@aicepower.com"
   },
   {
     "id": "yc-ornadyne",
@@ -2013,7 +2098,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-arlo-industries",
@@ -2065,7 +2152,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Andrew Miklas"
+    "partner": "Andrew Miklas",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-edgerun",
@@ -2122,7 +2211,10 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tyler Bosmeny",
-    "openRoles": 6
+    "openRoles": 6,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@edgerun.com"
   },
   {
     "id": "yc-mass-magnetics",
@@ -2187,7 +2279,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Vivian Midha Shen"
+    "partner": "Vivian Midha Shen",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-synapse-semiconductor",
@@ -2252,7 +2346,9 @@
       "title": "Duke ECE Hardware Startup Selected for Y Combinator | Duke Pratt School of Engineering",
       "url": "https://pratt.duke.edu/news/synapse-semiconductor-y-combinator/",
       "date": "2026-06-08"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-impact-drones",
@@ -2319,7 +2415,9 @@
       "title": "Impact launches Air Defense as a Service: autonomous interceptor drones in a sealed box, deployed at the sites drones are already hitting - EDR Magazine",
       "url": "https://www.edrmagazine.eu/impact-launches-air-defense-as-a-service-autonomous-interceptor-drones-in-a-sealed-box-deployed-at-the-sites-drones-are-already-hitting",
       "date": "2026-08-17"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-guild",
@@ -2379,7 +2477,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-greypoint-industries",
@@ -2452,7 +2552,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Tyler Bosmeny"
+    "partner": "Tyler Bosmeny",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-isengard-industries-inc",
@@ -2512,7 +2614,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@isengardindustries.com"
   },
   {
     "id": "yc-hop-aero",
@@ -2570,7 +2675,9 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tyler Bosmeny",
-    "openRoles": 6
+    "openRoles": 6,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-earendil-robotics",
@@ -2632,7 +2739,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Vivian Midha Shen"
+    "partner": "Vivian Midha Shen",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-vernius-systems-inc",
@@ -2702,7 +2811,10 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@vernius.systems"
   },
   {
     "id": "yc-salem-robotics-inc",
@@ -2763,7 +2875,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Jon Xu"
+    "partner": "Jon Xu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-chempilot-ai",
@@ -2830,7 +2944,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-inflection-space-systems",
@@ -2882,7 +2998,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/inflection-space",
-      "twitter": "",
+      "twitter": "https://x.com/inflectionspace",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2896,7 +3012,9 @@
       "title": "Exclusive: Inflection Space Systems Books First Orbital Mission",
       "url": "https://payloadspace.com/exclusive-inflection-space-systems-books-first-orbital-mission/",
       "date": "2026-11-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-central-blue",
@@ -3021,7 +3139,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Kulveer Taggar"
+    "partner": "Kulveer Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-kairox-systems",
@@ -3089,7 +3209,10 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Andrew Miklas",
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@kairoxsys.com"
   },
   {
     "id": "yc-caladh",
@@ -3142,7 +3265,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Andrew Miklas"
+    "partner": "Andrew Miklas",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-streamline-systems",
@@ -3202,7 +3327,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Grey Baker",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-0-security",
@@ -3267,7 +3394,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Pete Koomen"
+    "partner": "Pete Koomen",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-polemos-industries",
@@ -3312,7 +3441,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@polemosindustries.com"
   },
   {
     "id": "yc-foreshadow-industries",
@@ -3366,7 +3498,9 @@
     "alsoIn": [],
     "newSince": "2026-11-20",
     "founded": 2026,
-    "partner": "Christopher Golda"
+    "partner": "Christopher Golda",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-stasis",
@@ -3431,7 +3565,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Kulveer Taggar"
+    "partner": "Kulveer Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@wearstasis.com"
   },
   {
     "id": "yc-super-powers-mobility-spm",
@@ -3491,7 +3628,10 @@
       "title": "Pittsburgh startup pitches EV kit to elite troops",
       "url": "https://defence-blog.com/pittsburgh-startup-pitches-ev-kit-to-elite-troops/",
       "date": "2026-07-18"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@spm.us"
   },
   {
     "id": "yc-keres",
@@ -3550,6 +3690,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Pete Koomen"
+    "partner": "Pete Koomen",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

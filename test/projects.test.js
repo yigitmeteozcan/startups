@@ -50,6 +50,7 @@ test('old hackathons and profile pages are not leads', () => {
   assert.equal(parseRepo(repo({ fork: true }), { today: '2026-12-22' }), null);
   const p = parseRepo(repo(), { today: '2026-12-22' });
   assert.equal(p.name, 'Mizan');
+  assert.equal(parseRepo(repo({ full_name: 'x/e2vc-fal-hackathon', description: 'ZeroShot (Dev track, 1st place🥇)' }), { today: '2026-12-22' }).event, 'e2vc fal hackathon');
   assert.equal(p.result, 'finalist');
   assert.ok(p.themes.includes('ai'));
   assert.ok(!JSON.stringify(p).includes('@'));

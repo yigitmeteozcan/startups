@@ -217,7 +217,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🌱 Early projects: hackathon winners and finalists
 
-[612 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening.
+[682 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
@@ -1127,7 +1127,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 
 | Country | Companies | API |
 |---|---|---|
-| United States | 12223 | [`by-country/united-states.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-states.json) |
+| United States | 12223 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
 | Japan | 2851 | [`by-country/japan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json) |
 | United Kingdom | 1236 | [`by-country/united-kingdom.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json) |
 | Canada | 826 | [`by-country/canada.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json) |
@@ -1807,7 +1807,7 @@ Each company is an object with the following fields:
 | `latestNews` | object | Newest press article: `title`, `url`, `date` (YC) |
 | `partner` | string | Its YC group partner |
 | `acquirer` | string | Who bought it, where the source says |
-| `websiteStatus` | string | What the last visit to its website found: `ok`, `moved` (leads to another company, see `websiteMovedTo`), `parked` (for sale or unused), `down` (failed twice, days apart) or `unknown`; `websiteCheckedAt` has the date |
+| `websiteStatus` | string | What the last visit to its website found: `ok`, `moved` (leads to another company, see `websiteMovedTo`), `parked` (for sale, unused or taken over by somebody else), `down` (failed twice, days apart) or `unknown`; `websiteCheckedAt` has the date |
 | `contactEmail` | string | General address (`info@`, `hello@` …) the company links on its own homepage. Never a person’s address |
 | `teamNotes` | string[] | Lines a source listed as founders that aren’t people |
 | `social` | object | `linkedin`, `twitter`, `facebook`, `crunchbase`, `github` URLs |

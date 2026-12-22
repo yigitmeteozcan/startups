@@ -455,7 +455,7 @@ Each company is an object with the following fields:
 | \`latestNews\` | object | Newest press article: \`title\`, \`url\`, \`date\` (YC) |
 | \`partner\` | string | Its YC group partner |
 | \`acquirer\` | string | Who bought it, where the source says |
-| \`websiteStatus\` | string | What the last visit to its website found: \`ok\`, \`moved\` (leads to another company, see \`websiteMovedTo\`), \`parked\` (for sale or unused), \`down\` (failed twice, days apart) or \`unknown\`; \`websiteCheckedAt\` has the date |
+| \`websiteStatus\` | string | What the last visit to its website found: \`ok\`, \`moved\` (leads to another company, see \`websiteMovedTo\`), \`parked\` (for sale, unused or taken over by somebody else), \`down\` (failed twice, days apart) or \`unknown\`; \`websiteCheckedAt\` has the date |
 | \`contactEmail\` | string | General address (\`info@\`, \`hello@\` …) the company links on its own homepage. Never a person’s address |
 | \`teamNotes\` | string[] | Lines a source listed as founders that aren’t people |
 | \`social\` | object | \`linkedin\`, \`twitter\`, \`facebook\`, \`crunchbase\`, \`github\` URLs |

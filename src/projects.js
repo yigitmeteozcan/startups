@@ -110,6 +110,12 @@ function eventOf(description) {
   return best;
 }
 
+// "e2vc-fal-hackathon" for a project called ZeroShot.
+function eventOfRepo(repo, name) {
+  const s = repo.replace(/[-_]+/g, ' ').trim();
+  return HACK.test(s) && !/^hack\w*( \d+)?$/i.test(s) && s.split(' ').length >= 2 && s.length <= 50 && !M.fold(s).includes(M.fold(name)) && !/\b(winners?|project|submission|repo|demo|app)\b/i.test(s) ? s : '';
+}
+
 // A website of its own says more than a demo on a free host.
 const FREE_HOST = /(^|\.)(vercel\.app|netlify\.app|github\.io|pages\.dev|workers\.dev|web\.app|firebaseapp\.com|onrender\.com|render\.com|railway\.app|streamlit\.app|hf\.space|lovable\.app|replit\.app|repl\.co|herokuapp\.com|fly\.dev|surge\.sh|gitlab\.io|glitch\.me|bolt\.host|base44\.app|manus\.space|run\.app|azurewebsites\.net|azurestaticapps\.net|amplifyapp\.com|cloudfront\.net|ngrok\S*|serverpod\.space|qwenwork\.page|expo\.app|deno\.dev|chatgpt\.site|v0\.app|framer\.(app|website)|webflow\.io|wixsite\.com|wordpress\.com|blogspot\.com|carrd\.co|sites\.google\.com|is-a\.dev|js\.org)$/;
 const NOT_A_SITE = /(^|\.)(github\.com|mlh\.com|mlh\.io|canva\.link|lnkd\.in|huggingface\.co|colab\.research\.google\.com|drive\.google\.com|docs\.google\.com|play\.google\.com|apps\.apple\.com|testflight\.apple\.com|instructables\.com|hackster\.io|taikai\.network|akindo\.io|devfolio\.co|hackerearth\.com|encodeclub\.com|youtube\.com|youtu\.be|devpost\.com|linkedin\.com|x\.com|twitter\.com|instagram\.com|facebook\.com|medium\.com|goo\.gl|bit\.ly|t\.me|discord\.gg|discord\.com|loom\.com|vimeo\.com|figma\.com|canva\.com|kaggle\.com|notion\.so|notion\.site|dropbox\.com|npmjs\.com|pypi\.org|arxiv\.org|lablab\.ai|dorahacks\.io|ethglobal\.com|unstop\.com|luma\.com|lu\.ma)$/;
@@ -141,7 +147,7 @@ function parseRepo(r, { today, extra = '' } = {}) {
     summary: clip(said, 280),
     ...(extra ? { about: clip(clean(extra), 240) } : {}),
     result,
-    event: eventOf(said),
+    event: eventOf(said) || eventOfRepo(repo, nameOf(repo, said)),
     url: `https://github.com/${r.full_name}`,
     site,
     ownDomain,

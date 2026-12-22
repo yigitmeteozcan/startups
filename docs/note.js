@@ -36,7 +36,7 @@
 
   // What the last visit to its website found ("" while it hasn't been checked).
   function siteCheck(c) {
-    const text = { ok: c.websiteMovedTo ? `Opens at ${c.websiteMovedTo}` : "Opens", moved: `Leads to ${c.websiteMovedTo}`, parked: "Domain for sale or unused", down: "Doesn’t open" }[c.websiteStatus];
+    const text = { ok: c.websiteMovedTo ? `Opens at ${c.websiteMovedTo}` : "Opens", moved: `Leads to ${c.websiteMovedTo}`, parked: "Domain for sale or no longer theirs", down: "Doesn’t open" }[c.websiteStatus];
     return text ? `${text}, ${Number(String(c.websiteCheckedAt).slice(8))} ${month(c.websiteCheckedAt)}` : "";
   }
 
@@ -44,7 +44,7 @@
   function signals(c, { now = new Date() } = {}) {
     const out = [];
     const since = (days) => new Date(now - days * DAY).toISOString().slice(0, 10);
-    if (c.websiteStatus === "parked") out.push({ kind: "gone", text: "Its website is for sale or unused" });
+    if (c.websiteStatus === "parked") out.push({ kind: "gone", text: "Its website is for sale or no longer theirs" });
     if (c.websiteStatus === "down") out.push({ kind: "gone", text: "Its website doesn’t open" });
     if (c.websiteStatus === "moved") out.push({ kind: "gone", text: `Its website now leads to ${c.websiteMovedTo}` });
     const last = (c.rounds || [])[0];

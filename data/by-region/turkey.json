@@ -51,7 +51,9 @@
     },
     "extra": {},
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-kunduz",
@@ -114,7 +116,21 @@
     "extra": {},
     "country": "Turkey",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-08-30",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Eczacıbaşı Momentum",
+          "Esas Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/9161BDC4-C318-4CCC-BA23-8A5DDD06C7A8"
+      }
+    ]
   },
   {
     "id": "yc-kamion",
@@ -157,7 +173,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kamion",
-      "twitter": "",
+      "twitter": "https://x.com/kamiontech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -171,6 +187,8 @@
       "url": "https://magnitt.com/news/kamion-2m-seed-53802",
       "date": "2022-12-13"
     },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
         "date": "2022-12-13",
@@ -243,7 +261,10 @@
     "country": "Turkey",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@polymet.ai"
   },
   {
     "id": "yc-freya",
@@ -295,7 +316,9 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
-    "openRoles": 3
+    "openRoles": 3,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-herdr",
@@ -348,6 +371,8 @@
     "country": "Turkey",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Pete Koomen"
+    "partner": "Pete Koomen",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

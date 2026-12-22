@@ -483,7 +483,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-flightcar",
@@ -652,7 +654,9 @@
     "extra": {},
     "country": "United Kingdom",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-flytenow",
@@ -717,7 +721,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-roomstorm",
@@ -820,7 +826,9 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2015,
-    "openRoles": 3
+    "openRoles": 3,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-roomblocker",
@@ -999,7 +1007,9 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2011
+    "founded": 2011,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-drivezy",
@@ -1132,7 +1142,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-solve",
@@ -1250,7 +1262,51 @@
       "title": "Endurance events marketplace Let’s Do This raises $60M Series B led by Craft and Headline – TechCrunch",
       "url": "https://techcrunch.com/2022/06/06/endurance-events-marketplace-lets-do-this-raises-60m-series-b-led-by-craft-and-headline/",
       "date": "2022-06-06"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2022-06-07",
+        "stage": "Series B",
+        "amountEur": 56274620,
+        "investors": [
+          "Craft Ventures",
+          "EQT",
+          "Headline",
+          "Ian Hogarth",
+          "Morpheus Ventures",
+          "NFX",
+          "Paul Buchheit",
+          "Paula Radcliffe",
+          "Serena Williams",
+          "Usain Bolt",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/2FD5B843-BBED-4DA5-92F0-A3951911B181"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": 13775370,
+        "investors": [
+          "EQT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/93666180-026F-481F-DFE5-08D91092C887"
+      },
+      {
+        "date": "2017-09-26",
+        "stage": "Seed",
+        "amountEur": 1137165,
+        "investors": [
+          "Brian Schuring",
+          "Jonathan Goodwin",
+          "Mike Miller",
+          "Paddy Dear",
+          "Peter Yunghanns",
+          "Richard Oldfield"
+        ],
+        "url": "https://funding.tech.eu/deals/688EBDE7-C5FE-4471-C5BB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-hexel",
@@ -1357,7 +1413,9 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Grey Baker",
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-simmer",
@@ -1474,7 +1532,9 @@
       "title": "Gordian Software Raises $25 Million for Airline Cross-Selling Tools",
       "url": "https://skift.com/blog/gordian-software-raises-25-million-for-airline-cross-selling-tools/",
       "date": "2022-07-19"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-mage",
@@ -1580,14 +1640,17 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mofe",
-      "twitter": "",
+      "twitter": "https://x.com/visitmofe",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@mofe.co"
   },
   {
     "id": "yc-momence",
@@ -1650,7 +1713,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-ancana",
@@ -1712,7 +1777,10 @@
     "country": "Mexico",
     "alsoIn": [],
     "founded": 2019,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@ancanaliving.com"
   },
   {
     "id": "yc-shuttle-central",
@@ -1847,7 +1915,9 @@
     "country": "",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Garry Tan"
+    "partner": "Garry Tan",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-roame",
@@ -1910,7 +1980,9 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Aaron Epstein",
-    "openRoles": 4
+    "openRoles": 4,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-rove",
@@ -1970,7 +2042,9 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Tom Blomfield",
-    "openRoles": 2
+    "openRoles": 2,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-veeza-ai",
@@ -2027,7 +2101,10 @@
       "title": "Veeza AI Wants to Make Global Mobility Easier for the Global South",
       "url": "https://scenenow.com/Business/Veeza-AI-Wants-to-Make-Global-Mobility-Easier-for-the-Global-South",
       "date": "2026-10-17"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@veeza.ai"
   },
   {
     "id": "yc-stardrift",
@@ -2074,8 +2151,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/stardrift",
+      "twitter": "https://x.com/stardrift_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2083,6 +2160,8 @@
     "country": "United States",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-10"
+    "delistedAt": "2026-12-10",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

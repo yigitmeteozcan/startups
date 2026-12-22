@@ -71,7 +71,10 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "slack.com"
   },
   {
     "id": "yc-merrymint",
@@ -117,7 +120,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-groupahead",
@@ -244,7 +249,9 @@
       "title": "Mio raises $8.7M Series A to make enterprise messaging interoperable – TechCrunch",
       "url": "https://techcrunch.com/2021/12/09/mio-raises-8-7m-series-a-to-make-enterprise-messaging-interoperable/",
       "date": "2021-12-09"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-ubiq",
@@ -295,14 +302,17 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ubiq-inc-",
+      "twitter": "https://x.com/goubiq",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/ubiq-2"
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "team@goubiq.com"
   },
   {
     "id": "yc-herald",
@@ -365,7 +375,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-cocoon",
@@ -476,7 +488,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-kitemaker",
@@ -537,7 +551,22 @@
     "extra": {},
     "country": "Norway",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-05-17",
+        "stage": "Seed",
+        "amountEur": 1647039,
+        "investors": [
+          "EQT Ventures",
+          "SNO Ventures",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/56BE7234-2547-41BE-884F-D7D95BFDBE86"
+      }
+    ]
   },
   {
     "id": "yc-affinity",
@@ -596,7 +625,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-solari-ai",
@@ -715,7 +746,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-kestral",
@@ -766,7 +799,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Andrew Miklas"
+    "partner": "Andrew Miklas",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-mesmer",
@@ -826,7 +861,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mesmer-co",
-      "twitter": "",
+      "twitter": "https://x.com/MesmerLabs",
       "facebook": "",
       "crunchbase": ""
     },
@@ -835,6 +870,8 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

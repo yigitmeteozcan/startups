@@ -107,7 +107,7 @@ test('email: a short message about one startup, a list, and a first hello', () =
 
 test('what a website check and the press add to the signals', () => {
   const s = (o) => N.signals({ ...companies[0], topCompany: false, isUnicorn: false, ...o }, { now }).map((x) => x.text);
-  assert.deepEqual(s({ websiteStatus: 'parked', websiteCheckedAt: '2026-12-20' }), ['Its website is for sale or unused']);
+  assert.deepEqual(s({ websiteStatus: 'parked', websiteCheckedAt: '2026-12-20' }), ['Its website is for sale or no longer theirs']);
   assert.deepEqual(s({ websiteStatus: 'moved', websiteMovedTo: 'bigco.com', websiteCheckedAt: '2026-12-20', status: 'acquired', acquirer: 'BigCo' }), ['Its website now leads to bigco.com', 'Acquired by BigCo']);
   assert.deepEqual(s({ websiteStatus: 'ok', websiteCheckedAt: '2026-12-20', openRoles: 1, latestNews: { title: 'Stripe grows', url: 'https://news.example/1', date: '2026-11-24' } }), ['Hiring for 1 role', 'In the news, Nov 2026: “Stripe grows”']);
   assert.deepEqual(s({ latestNews: { title: 'Old', url: 'https://news.example/1', date: '2025-11-24' } }), []);

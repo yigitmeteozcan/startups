@@ -49,6 +49,7 @@ test('moved, renamed, parked, closed, blocked and missing websites', async () =>
   assert.deepEqual(await look({ 'https://acme.io/': { status: 302, to: 'https://acme.com/' }, 'https://acme.com/': html('hi') }), { s: 'ok', to: 'acme.com' });
   assert.deepEqual(await look({ 'https://acme.io/': { status: 302, to: '/en' }, 'https://acme.io/en': html('hi') }), { s: 'ok' });
   assert.equal((await look({ 'https://acme.io/': html('This domain is for sale!') })).s, 'parked');
+  assert.equal((await look({ 'https://acme.io/': html('', '<meta name="description" content="Situs slot gacor hari ini">') })).s, 'parked');
   assert.equal((await look({ 'https://acme.io/': { status: 302, to: 'https://www.hugedomains.com/x' }, 'https://www.hugedomains.com/x': html('x') })).s, 'parked');
   // A long page that only mentions the words is a real company.
   assert.equal((await look({ 'https://acme.io/': html(`Find out if a domain is for sale. ${'word '.repeat(12000)}`) })).s, 'ok');
@@ -121,6 +122,12 @@ test('on the companies: blanks are filled, nothing is replaced', () => {
   // The state is gone (another website): so are the fields.
   applyWebsites([c], {});
   assert.equal('websiteStatus' in c || 'contactEmail' in c, false);
+  // Betting sites and domain sellers are not a new address; a page on a shared service says nothing.
+  for (const [to, want] of [['nhacaiuytin2027.com', 'parked'], ['m.ngsbahis562.com', 'parked'], ['dropcatch.com', 'parked'], ['github.com', undefined], ['accounts.google.com', undefined], ['microsoft.com', 'moved'], ['stillfront.com', 'moved']]) {
+    const c = company({});
+    applyWebsites([c], { 'acme.io': { at: '2026-12-22', s: 'moved', to } });
+    assert.deepEqual([c.websiteStatus, c.websiteMovedTo], [want, want === 'moved' ? to : undefined], to);
+  }
   const moved = company({});
   applyWebsites([moved], { 'acme.io': { at: '2026-12-22', s: 'moved', to: 'bigco.com', li: 'https://www.linkedin.com/company/acme' } });
   assert.deepEqual([moved.websiteStatus, moved.websiteMovedTo, moved.social.linkedin, moved.website], ['moved', 'bigco.com', undefined, 'https://acme.io']);

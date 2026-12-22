@@ -52,7 +52,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/revl-x",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/revl"
@@ -60,7 +60,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-trac",
@@ -164,7 +166,9 @@
     "extra": {},
     "country": "Mexico",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-lithit",
@@ -219,7 +223,9 @@
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-rally-tennis",
@@ -326,7 +332,9 @@
     },
     "extra": {},
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-let-s-do-this",
@@ -390,7 +398,51 @@
       "title": "Endurance events marketplace Let’s Do This raises $60M Series B led by Craft and Headline – TechCrunch",
       "url": "https://techcrunch.com/2022/06/06/endurance-events-marketplace-lets-do-this-raises-60m-series-b-led-by-craft-and-headline/",
       "date": "2022-06-06"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2022-06-07",
+        "stage": "Series B",
+        "amountEur": 56274620,
+        "investors": [
+          "Craft Ventures",
+          "EQT",
+          "Headline",
+          "Ian Hogarth",
+          "Morpheus Ventures",
+          "NFX",
+          "Paul Buchheit",
+          "Paula Radcliffe",
+          "Serena Williams",
+          "Usain Bolt",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/2FD5B843-BBED-4DA5-92F0-A3951911B181"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": 13775370,
+        "investors": [
+          "EQT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/93666180-026F-481F-DFE5-08D91092C887"
+      },
+      {
+        "date": "2017-09-26",
+        "stage": "Seed",
+        "amountEur": 1137165,
+        "investors": [
+          "Brian Schuring",
+          "Jonathan Goodwin",
+          "Mike Miller",
+          "Paddy Dear",
+          "Peter Yunghanns",
+          "Richard Oldfield"
+        ],
+        "url": "https://funding.tech.eu/deals/688EBDE7-C5FE-4471-C5BB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-balto",
@@ -457,7 +509,9 @@
       "title": "fuboTV Acquires Balto Sports as First Step Into Online Sports Wagering Market | Business Wire",
       "url": "https://www.businesswire.com/news/home/20201201006185/en/fuboTV-Acquires-Balto-Sports-as-First-Step-Into-Online-Sports-Wagering-Market",
       "date": "2020-12-02"
-    }
+    },
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-blok",
@@ -714,7 +768,9 @@
       "title": "Gamified home rowing machine Aviron raises $4.5M – TechCrunch",
       "url": "https://techcrunch.com/2021/08/11/gamified-home-rowing-machine-aviron-raises-4-5m/",
       "date": "2021-08-11"
-    }
+    },
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-novig",
@@ -1051,7 +1107,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Garry Tan"
+    "partner": "Garry Tan",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "yc-stasis",
@@ -1116,7 +1174,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Kulveer Taggar"
+    "partner": "Kulveer Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@wearstasis.com"
   },
   {
     "id": "yc-bron",
@@ -1421,7 +1482,9 @@
     "country": "United States",
     "alsoIn": [
       "antler"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "speedrun-ykb",
