@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { buildWorkbook } = require('./excel');
 const { renderReadme } = require('./readme');
-const { finalizeCompanies, slugify } = require('./finalize');
+const { finalizeCompanies, shareFacts, slugify } = require('./finalize');
 const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
 const { applyFunding, loadFunding, readJson } = require('./funding');
@@ -10,6 +10,8 @@ const { writeLive } = require('./live');
 const { writeFunds } = require('./funds');
 const { writeDigest } = require('./digest');
 const { writeSearchIndex } = require('./search-index');
+const { applyYcPages, jobsAndNews, loadPages } = require('./sources/yc-pages');
+const { applyWebsites, loadWebsites } = require('./websites');
 const { writeTrends } = require('./trends');
 const { xmlEscape } = require('./xml');
 
@@ -113,6 +115,14 @@ const CSV_COLUMNS = [
   ['last_round_date', (c) => lastRound(c).date || ''],
   ['last_round_stage', (c) => lastRound(c).stage || ''],
   ['last_round_eur', (c) => lastRound(c).amountEur ?? ''],
+  ['founded', (c) => c.founded ?? ''],
+  ['open_roles', (c) => c.openRoles ?? ''],
+  ['yc_partner', (c) => c.partner || ''],
+  ['acquirer', (c) => c.acquirer || ''],
+  ['company_github', (c) => c.social?.github || ''],
+  ['website_status', (c) => c.websiteStatus || ''],
+  ['website_checked_at', (c) => c.websiteCheckedAt || ''],
+  ['website_moved_to', (c) => c.websiteMovedTo || ''],
 ];
 
 function toCsv(companies) {
@@ -344,6 +354,18 @@ function buildSourceStatus(bySource, sourceStatus, prevMeta, generatedAt) {
   return out;
 }
 
+// Repair and enrich every record; never drops one. What we learned from company
+// pages, websites and the funding feed is kept in data/_state and put on here.
+function complete(companies, rootDir = '.') {
+  const out = finalizeCompanies(companies);
+  const pages = loadPages(rootDir);
+  applyYcPages(out, pages);
+  applyWebsites(out, loadWebsites(rootDir));
+  shareFacts(out);
+  if (fs.existsSync(path.join(rootDir, 'data', '_state', 'funding.json'))) applyFunding(out, loadFunding(rootDir).state);
+  return out;
+}
+
 // Write the full sliced dataset to disk.
 //   sourceStatus: per-source { status, reason } from gatherAll (optional)
 //   prune:        delete slice files no longer referenced by an index
@@ -357,10 +379,7 @@ function writeDataset(
   ensureDir(base);
   const prevMeta = readJsonIfExists(path.join(base, 'meta.json'));
 
-  // Repair + enrich every record (see src/finalize.js). Never drops a record.
-  companies = finalizeCompanies(companies);
-  // Funding rounds (kept in data/_state/funding.json) of the companies we have.
-  if (fs.existsSync(path.join(base, '_state', 'funding.json'))) applyFunding(companies, loadFunding(rootDir).state);
+  companies = complete(companies, rootDir);
 
   // Full dataset (JSON + CSV; XLSX is written separately).
   writeJson(path.join(base, 'all.json'), companies, { compact: true });
@@ -391,6 +410,11 @@ function writeDataset(
   fs.writeFileSync(path.join(base, 'new.csv'), toPipelineCsv(recent, label));
   const founders = buildFounders(companies);
   writeJson(path.join(base, 'founders.json'), founders, { compact: true });
+  // Open jobs and press coverage from the YC company pages, one per line.
+  const { jobs, news } = jobsAndNews(companies, loadPages(rootDir));
+  const lines = (rows) => (rows.length ? `[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]\n` : '[]\n');
+  if (jobs.length) fs.writeFileSync(path.join(base, 'jobs.json'), lines(jobs));
+  if (news.length) fs.writeFileSync(path.join(base, 'news.json'), lines(news));
 
   // Grouped slices. Keys that slugify to the same file name are merged into one
   // slice (previously they silently overwrote each other on disk).
@@ -467,6 +491,8 @@ function writeDataset(
     hiring: hiring.length,
     recent: recent.length,
     founders: founders.length,
+    jobs: jobs.length,
+    news: news.length,
     funding: funding.length,
     funds: funds.length,
     events: events.length,
@@ -584,6 +610,8 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       hiring: { count: counts.hiring || 0, api: url('hiring.json'), csv: url('hiring.csv') },
       new: { count: counts.recent || 0, days: NEW_DAYS, api: url('new.json'), csv: url('new.csv'), atom: url('new.xml') },
       founders: { count: counts.founders || 0, api: url('founders.json') },
+      ...(counts.jobs ? { jobs: { count: counts.jobs, api: url('jobs.json') } } : {}),
+      ...(counts.news ? { news: { count: counts.news, api: url('news.json') } } : {}),
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
@@ -610,7 +638,8 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
 // safe to pass either raw or already-finalized companies here.
 async function writeXlsx(companies, file) {
   ensureDir(path.dirname(file));
-  await buildWorkbook(finalizeCompanies(companies)).xlsx.writeFile(file);
+  // `file` is <root>/data/all.xlsx: the same details as the other files.
+  await buildWorkbook(complete(companies, path.resolve(path.dirname(file), '..'))).xlsx.writeFile(file);
 }
 
 module.exports = {

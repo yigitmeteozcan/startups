@@ -9,6 +9,7 @@
     "test": "node --test",
     "fetch:data": "node scripts/fetch-direct.js",
     "fetch:live": "node scripts/fetch-live.js",
+    "check:websites": "node scripts/check-websites.js",
     "build:data": "node scripts/build-dataset.js",
     "build:all": "node scripts/fetch-direct.js",
     "rebuild": "node scripts/rebuild.js",

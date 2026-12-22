@@ -1,7 +1,7 @@
 "use strict";
 // The explorer's inbox: lists on the left, startups in the middle, the open
 // one on the right. Built for going through many quickly: arrow keys or J / K
-// to move, S to save, E to pass, O to open the website. The keys only work
+// to move, S to save, E to pass, M to email, O to open the website. The keys only work
 // while the inbox has focus, so they never get in the way of typing.
 
 window.Inbox = (() => {
@@ -141,6 +141,7 @@ window.Inbox = (() => {
       else if ((inList && k === "arrowup") || k === "k") move(-1);
       else if (k === "s" && current) pane.querySelector(".save-btn").click();
       else if (k === "e" && current) pane.querySelector(".strip-acts .btn:nth-child(2)").click();
+      else if (k === "m" && current) pane.querySelector(".strip-acts .mail-btn").click();
       else if (k === "o" && current && safeUrl(current.website)) window.open(safeUrl(current.website), "_blank", "noopener");
       else if (k === "escape" && root.classList.contains("is-full")) setFull(false);
       else return;

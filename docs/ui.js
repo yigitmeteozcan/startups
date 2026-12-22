@@ -187,6 +187,22 @@ window.UI = (() => {
     return ok;
   }
 
+  // Opens a message in the reader's own mail program. Browsers don't tell when
+  // there is none, so the text can also be copied.
+  function email(message) {
+    const link = h("a", { href: window.StartupNote.mailto(message) });
+    document.body.append(link);
+    link.click();
+    link.remove();
+    const text = `${message.to ? `To: ${message.to}\n` : ""}Subject: ${message.subject}\n\n${message.body}`;
+    toast("Opening your mail app", "Did nothing open? Copy the text and paste it into a new email.", { label: "Copy text", run: () => { navigator.clipboard.writeText(text).then(() => toast("Copied", "Paste it into a new email."), () => toast("Couldn’t copy", "Your browser didn’t allow it.")); } });
+  }
+  function emailButton(label, make, cls = "btn btn-sm", attrs = {}) {
+    const b = h("button", { type: "button", class: `${cls} mail-btn`, ...attrs }, label);
+    b.addEventListener("click", () => email(make()));
+    return b;
+  }
+
   // "Save" / "Saved" for one startup; follows changes made elsewhere on the page.
   function saveButton(c, cls = "btn btn-sm") {
     const b = h("button", { type: "button", class: `${cls} save-btn`, dataset: { save: c.id } });
@@ -239,5 +255,5 @@ window.UI = (() => {
     el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString()}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
-  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, logo, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, DAY };
 })();

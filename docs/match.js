@@ -191,7 +191,8 @@
 
   // Exited, closed and acquired companies are never raising.
   const GONE = /^(exit|exited|dissolved)$/;
-  const investable = (c) => !c.isExit && !["acquired", "public", "inactive"].includes(c.status) && !GONE.test(fold(c.stage));
+  // A startup whose domain is for sale is not raising either.
+  const investable = (c) => !c.isExit && c.websiteStatus !== "parked" && !["acquired", "public", "inactive"].includes(c.status) && !GONE.test(fold(c.stage));
 
   // ── Matching ───────────────────────────────────────────────────────────────
   const WEIGHT = { yes: 1, likely: 0.6, unknown: 0.2 };

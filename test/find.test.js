@@ -79,3 +79,36 @@ test('data/search.json matches the dataset', () => {
   for (const c of all) assert.equal(F.sourceOf(c.id), c.source, c.id);
   assert.equal(ix.find('stripe', 1)[0].row.id, 'yc-stripe');
 });
+
+test('email: a short message about one startup, a list, and a first hello', () => {
+  const c = { ...companies[1], website: 'https://payco.de', sourceUrl: 'https://antler.co/x', contactEmail: 'hello@payco.de', description: 'Payments for small shops. '.repeat(40) };
+  const m = N.mail(c, { now });
+  assert.equal(m.subject, 'Have a look at PayCo');
+  assert.match(m.body, /^PayCo\nPayments for small shops\./);
+  assert.match(m.body, /Website: https:\/\/payco\.de\n/);
+  assert.match(m.body, /- Ada Example, CEO: https:\/\/www\.linkedin\.com\/in\/ada-example/);
+  assert.match(m.body, /Full profile: https:\/\/yigitmeteozcan\.github\.io\/startups\/startup\.html\?id=antler-payco$/);
+  assert.ok(N.mailto(m).length < 2000, 'mail programs cut longer links');
+  assert.doesNotMatch(N.mail({ id: 'yc-x', name: 'X', source: 'yc' }, { now }).body, /undefined|null|NaN/);
+
+  const link = N.mailto(N.hello(c));
+  assert.ok(link.startsWith('mailto:hello@payco.de?subject=Hello%20PayCo&body=Hi%20PayCo%20team%2C%0D%0A'), link);
+  assert.equal(N.hello(companies[1]), null, 'no address, no button');
+  // A name can't add its own recipients or fields to the link.
+  assert.ok(!N.mailto(N.mail({ ...c, name: 'A&bcc=x@y.z?cc=1' }, { now })).slice(8).includes('&bcc='));
+
+  const many = Array.from({ length: 40 }, (_, i) => ({ id: `x-${i}`, name: `Startup ${i}`, description: 'Does a thing that takes some words to explain to people', website: `https://startup${i}.example` }));
+  const l = N.mailList(many, { url: 'https://example.org/?ids=1' });
+  assert.equal(l.subject, '40 startups to look at');
+  assert.match(l.body, /\nand \d+ more\n\nThe whole list: https:\/\/example\.org/);
+  assert.ok(N.mailto(l).length < 2000);
+});
+
+test('what a website check and the press add to the signals', () => {
+  const s = (o) => N.signals({ ...companies[0], topCompany: false, isUnicorn: false, ...o }, { now }).map((x) => x.text);
+  assert.deepEqual(s({ websiteStatus: 'parked', websiteCheckedAt: '2026-12-20' }), ['Its website is for sale or unused']);
+  assert.deepEqual(s({ websiteStatus: 'moved', websiteMovedTo: 'bigco.com', websiteCheckedAt: '2026-12-20', status: 'acquired', acquirer: 'BigCo' }), ['Its website now leads to bigco.com', 'Acquired by BigCo']);
+  assert.deepEqual(s({ websiteStatus: 'ok', websiteCheckedAt: '2026-12-20', openRoles: 1, latestNews: { title: 'Stripe grows', url: 'https://news.example/1', date: '2026-11-24' } }), ['Hiring for 1 role', 'In the news, Nov 2026: “Stripe grows”']);
+  assert.deepEqual(s({ latestNews: { title: 'Old', url: 'https://news.example/1', date: '2025-11-24' } }), []);
+  assert.deepEqual(N.facts({ ...companies[0], websiteStatus: 'ok', websiteCheckedAt: '2026-12-05' }, { now }).pop(), ['Website check', 'Opens, 5 Dec 2026']);
+});

@@ -1,0 +1,344 @@
+// Is each startup's website still there? A daily job (scripts/check-websites.js)
+// opens the home pages of a part of the startups, so that everyone gets checked
+// about every two weeks, and keeps the answers in data/_state/websites.json:
+//
+//   "acme.io": { "at": "2026-12-22", "s": "ok", ... }
+//
+//   s   ok       the page opens
+//       moved    it leads to somebody else's domain (often: acquired) -> `to`
+//       parked   the domain is for sale or shows a parking page
+//       down     no such domain, or an error on two checks days apart
+//       unknown  blocked us, too slow, ... : says nothing, so nothing is shown
+//
+// The same page is read for what the company says about itself: its LinkedIn and
+// X profiles, a general contact address it links to (info@, hello@, never a
+// person's), and its own description when ours is missing or cut off.
+//
+// One request for robots.txt and one for the page, per site. Sites that don't
+// want visits from programs are left alone.
+
+const fs = require('fs');
+const path = require('path');
+const dns = require('dns');
+const net = require('net');
+const { cleanText } = require('./clean');
+const { domainOf } = require('./data/unicorns');
+const { SHARED_HOSTS } = require('./shared-hosts');
+const { profile } = require('./sources/yc-pages');
+
+const FILE = path.join('data', '_state', 'websites.json');
+const UA = 'open-dataset-sync/1.0';
+const HEADERS = { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5', 'Accept-Language': 'en;q=0.9,*;q=0.5' };
+const MAX_BYTES = 600 * 1024;
+const REFRESH_DAYS = 14;
+const RETRY_DAYS = 2; // a failing site is looked at again after this
+const day = (d) => new Date(d).toISOString().slice(0, 10);
+
+// ── Addresses ─────────────────────────────────────────────────────────────────
+// acme.co.uk, app.acme.io -> acme.co.uk, acme.io
+function baseDomain(host) {
+  const parts = String(host || '').toLowerCase().replace(/\.$/, '').split('.');
+  const two = /^(co|com|org|net|gov|edu|ac|or|ne|go|gen|k12)$/.test(parts[parts.length - 2] || '') && (parts[parts.length - 1] || '').length === 2;
+  return parts.slice(two ? -3 : -2).join('.');
+}
+const brand = (host) => baseDomain(host).split('.')[0].replace(/[^\p{L}\p{N}]/gu, '');
+
+// The list of websites is typed in by strangers: only public web addresses.
+function privateIp(ip) {
+  if (net.isIPv4(ip)) {
+    const [a, b] = ip.split('.').map(Number);
+    return a === 0 || a === 10 || a === 127 || a >= 224 || (a === 100 && b >= 64 && b < 128) || (a === 169 && b === 254) || (a === 172 && b >= 16 && b < 32) || (a === 192 && (b === 168 || b === 0)) || (a === 198 && (b === 18 || b === 19));
+  }
+  const v = ip.toLowerCase();
+  if (v.startsWith('::ffff:')) return privateIp(v.slice(7));
+  return v === '::' || v === '::1' || /^(fc|fd|fe[89ab]|ff)/.test(v);
+}
+function publicUrl(value) {
+  let u;
+  try { u = new URL(value); } catch (_) { return null; }
+  const host = u.hostname.toLowerCase();
+  if (!/^https?:$/.test(u.protocol) || u.username || u.password || (u.port && !['80', '443'].includes(u.port))) return null;
+  if (net.isIP(host.replace(/^\[|\]$/g, '')) || !host.includes('.') || /\.(local|localhost|internal|lan|home|corp|test|invalid|onion)$/.test(host)) return null;
+  return u;
+}
+
+class SiteError extends Error {
+  constructor(kind, message) { super(message); this.kind = kind; }
+}
+async function defaultLookup(host) {
+  return (await dns.promises.lookup(host, { all: true })).map((a) => a.address);
+}
+const DOWN_CODES = new Set(['ENOTFOUND', 'ECONNREFUSED', 'EHOSTUNREACH', 'ENETUNREACH']);
+
+// Follows redirects by hand so every hop is checked, not only the first.
+async function visit(start, { fetchFn = fetch, lookup = defaultLookup, timeoutMs = 15000, maxHops = 6 } = {}) {
+  let url = publicUrl(start);
+  if (!url) throw new SiteError('unknown', 'not a public address');
+  const signal = AbortSignal.timeout(timeoutMs);
+  for (let hop = 0; hop <= maxHops; hop++) {
+    let ips;
+    try { ips = await lookup(url.hostname); } catch (err) { throw new SiteError(err.code === 'ENOTFOUND' || err.code === 'ENODATA' ? 'down' : 'unknown', err.code || 'dns'); }
+    if (!ips.length || ips.some(privateIp)) throw new SiteError(ips.length ? 'unknown' : 'down', 'no public address');
+    let res;
+    try {
+      res = await fetchFn(url.href, { headers: HEADERS, redirect: 'manual', signal });
+    } catch (err) {
+      const code = (err.cause && err.cause.code) || err.code || err.name;
+      throw new SiteError(DOWN_CODES.has(code) ? 'down' : 'unknown', code);
+    }
+    const to = res.status >= 300 && res.status < 400 && res.headers.get('location');
+    if (!to) return { res, url: url.href };
+    if (res.body) res.body.cancel().catch(() => {});
+    let next = null;
+    try { next = publicUrl(new URL(to, url.href).href); } catch (_) { /* handled below */ }
+    if (!next) throw new SiteError('unknown', 'redirect to nowhere');
+    url = next;
+  }
+  throw new SiteError('unknown', 'too many redirects');
+}
+
+async function readText(res, max = MAX_BYTES) {
+  if (!res.body) return '';
+  const chunks = [];
+  let size = 0;
+  try {
+    for await (const chunk of res.body) {
+      chunks.push(chunk);
+      size += chunk.length;
+      if (size >= max) break;
+    }
+  } catch (_) { /* cut off: use what came */ }
+  const buf = Buffer.concat(chunks.map((c) => Buffer.from(c)));
+  const charset = (/charset=["']?([\w-]+)/i.exec(`${res.headers.get('content-type') || ''} ${buf.subarray(0, 2048).toString('latin1')}`) || [])[1] || 'utf-8';
+  try { return new TextDecoder(charset).decode(buf); } catch (_) { return buf.toString('utf8'); }
+}
+
+// May a program open the home page? Reads the rules for "*" (and for us).
+function robotsAllow(text, pathname = '/') {
+  const groups = [];
+  let group = null;
+  for (const raw of String(text || '').split(/\r?\n/)) {
+    const m = /^\s*(user-agent|allow|disallow)\s*:\s*([^#]*)/i.exec(raw);
+    if (!m) continue;
+    const key = m[1].toLowerCase();
+    const value = m[2].trim();
+    if (key === 'user-agent') {
+      if (!group || group.rules.length) groups.push(group = { agents: [], rules: [] });
+      group.agents.push(value.toLowerCase());
+    } else if (group) group.rules.push([key === 'allow', value]);
+  }
+  const mine = groups.filter((g) => g.agents.some((a) => a !== '*' && UA.startsWith(a)));
+  const rules = (mine.length ? mine : groups.filter((g) => g.agents.includes('*'))).flatMap((g) => g.rules).filter(([, v]) => v);
+  let best = [true, ''];
+  for (const [allow, rule] of rules) {
+    const re = new RegExp(`^${rule.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\$$/, '\u0000').replace(/\$/g, '\\$').replace('\u0000', '$')}`);
+    if (re.test(pathname) && (rule.length > best[1].length || (rule.length === best[1].length && allow))) best = [allow, rule];
+  }
+  return best[0];
+}
+
+// ── What a page says ──────────────────────────────────────────────────────────
+const PARKING_HOSTS = /(^|\.)(sedo|sedoparking|hugedomains|dan|afternic|bodis|parkingcrew|above|undeveloped|atom|squadhelp|brandbucket|domainmarket|buydomains|namebright|domains\.godaddy|perfectdomain|parklogic|efty|dynadot|spaceship)\.(com|net|io)$/i;
+const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale/i;
+const CLOSED = /account (has been )?suspended|this site has been suspended|website (is )?no longer available|this shop is unavailable|site not found|there isn.t a github pages site here|project not found|no such app|domain not claimed|page isn.t (connected|available)|store is unavailable/i;
+const CHALLENGE = /just a moment|attention required|checking your browser|verify you are (a )?human|access denied|captcha/i;
+
+const attr = (tag, name) => { const m = new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`, 'i').exec(tag); return m ? m[1] ?? m[2] ?? m[3] : ''; };
+
+function metaDescription(html) {
+  let og = '';
+  for (const [tag] of html.matchAll(/<meta\b[^>]*>/gi)) {
+    const name = (attr(tag, 'name') || attr(tag, 'property')).toLowerCase();
+    if (name === 'description') return cleanText(attr(tag, 'content')).replace(/\s+/g, ' ');
+    if (name === 'og:description') og = cleanText(attr(tag, 'content')).replace(/\s+/g, ' ');
+  }
+  return og;
+}
+
+const MAILBOX = ['info', 'hello', 'contact', 'hi', 'team', 'contactus', 'office', 'hey', 'enquiries', 'inquiries', 'enquiry', 'general', 'mail', 'founders', 'sales', 'business', 'partnerships'];
+// A general address of the company, on its own domain. Never a person's.
+function mailbox(html, hosts) {
+  const own = new Set(hosts.map(baseDomain));
+  const found = new Set();
+  for (const m of html.matchAll(/href\s*=\s*["']mailto:([^"'?]+)/gi)) {
+    let a = m[1];
+    try { a = decodeURIComponent(a); } catch (_) { /* as typed */ }
+    const [, box, host] = /^\s*([a-z0-9._+-]+)@([a-z0-9.-]+\.[a-z]{2,})\s*$/i.exec(a) || [];
+    if (box && own.has(baseDomain(host)) && MAILBOX.includes(box.toLowerCase())) found.add(`${box}@${host}`.toLowerCase());
+  }
+  return [...found].sort((a, b) => MAILBOX.indexOf(a.split('@')[0]) - MAILBOX.indexOf(b.split('@')[0]))[0] || '';
+}
+
+// The one profile a page links to; two different ones tell us nothing.
+function onlyProfile(html, kind) {
+  const found = new Map();
+  for (const m of html.matchAll(/href\s*=\s*["']([^"']+)["']/gi)) {
+    if (!/linkedin\.com|twitter\.com|\bx\.com/i.test(m[1])) continue;
+    if (kind === 'twitter' && !/^(https?:)?\/\/(www\.|mobile\.)?(twitter|x)\.com\//i.test(m[1])) continue;
+    const p = profile(kind, m[1].replace(/&amp;/g, '&'));
+    if (p) found.set(p.toLowerCase(), p);
+  }
+  return found.size === 1 ? [...found.values()][0] : '';
+}
+
+// Looks at one website. `want.description`: also keep the page's description.
+async function checkSite(start, { want = {}, ...opts } = {}) {
+  const from = new URL(start).hostname;
+  try {
+    // Its rules for programs first. No answer means no rules.
+    try {
+      const { res } = await visit(new URL('/robots.txt', start).href, { ...opts, timeoutMs: 8000 });
+      if (res.ok && /text\/plain/i.test(res.headers.get('content-type') || 'text/plain')) {
+        if (!robotsAllow(await readText(res, 60000), new URL(start).pathname)) return { s: 'unknown', why: 'robots' };
+      } else if (res.body) res.body.cancel().catch(() => {});
+    } catch (err) {
+      if (err.kind === 'down') throw err;
+    }
+    const { res, url } = await visit(start, opts);
+    const host = new URL(url).hostname;
+    if (PARKING_HOSTS.test(host) && !PARKING_HOSTS.test(from)) { if (res.body) res.body.cancel().catch(() => {}); return { s: 'parked' }; }
+    const type = res.headers.get('content-type') || '';
+    const html = /html|^$/i.test(type) ? await readText(res) : '';
+    const title = cleanText((/<title[^>]*>([\s\S]{0,300}?)<\/title>/i.exec(html) || [])[1]);
+    const small = html.length < 40000 ? html : title;
+    if ([404, 410, 500, 502, 504, 521, 522, 523, 525, 530].includes(res.status)) return { s: 'down', why: String(res.status) };
+    if (!res.ok || CHALLENGE.test(title)) return { s: 'unknown', why: String(res.status) };
+    if (PARKED.test(small)) return { s: 'parked' };
+    if (CLOSED.test(title) || (html.length < 12000 && CLOSED.test(html))) return { s: 'down', why: 'closed' };
+    const out = { s: 'ok' };
+    if (baseDomain(host) !== baseDomain(from)) {
+      out.to = host.replace(/^www\./, '');
+      if (brand(host) !== brand(from)) out.s = 'moved';
+    }
+    if (out.s === 'ok') {
+      const li = onlyProfile(html, 'linkedin');
+      const x = onlyProfile(html, 'twitter');
+      const mail = mailbox(html, [from, host]);
+      if (li) out.li = li;
+      if (x) out.x = x;
+      if (mail) out.mail = mail;
+      const text = want.description ? metaDescription(html) : '';
+      if (text.length >= 20) out.d = text.slice(0, 400);
+    }
+    return out;
+  } catch (err) {
+    return { s: err.kind || 'unknown', why: String(err.message || '').slice(0, 40) };
+  }
+}
+
+// ── Which sites, and when ─────────────────────────────────────────────────────
+const cutOff = (s) => /(\.\.\.|…)$/.test(String(s || '').trim());
+const wantsText = (c) => !c.description || cutOff(c.description) || c.description.trim().toLowerCase() === c.name.trim().toLowerCase();
+
+// Every site once: { domain, url, want }. Hosts many startups share are left out.
+function sitesOf(companies) {
+  const by = new Map();
+  for (const c of companies) {
+    const d = domainOf(c.website);
+    if (!d || SHARED_HOSTS.has(d) || !publicUrl(c.website)) continue;
+    if (!by.has(d)) by.set(d, []);
+    by.get(d).push(c);
+  }
+  const out = [];
+  for (const [domain, list] of by) {
+    if (new Set(list.map((c) => c.name.toLowerCase())).size > 3) continue;
+    const url = list.map((c) => c.website).sort((a, b) => a.length - b.length)[0];
+    out.push({ domain, url, want: { description: list.some(wantsText) }, list });
+  }
+  return out;
+}
+
+function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDays = REFRESH_DAYS } = {}) {
+  const age = (d) => (now - Date.parse(state[d].at)) / 86400000;
+  const sites = sitesOf(companies);
+  const never = sites.filter((s) => !state[s.domain]);
+  const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
+  const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
+  return [...failing, ...never, ...old].slice(0, batch);
+}
+
+// One failed visit can be bad luck. A site is down after failing twice, at
+// least RETRY_DAYS apart; until then the earlier answer stands.
+function remember(prev, result, now = Date.now()) {
+  const at = day(now);
+  if (result.s === 'down') {
+    const since = prev && prev.bad ? prev.bad : at;
+    const sure = now - Date.parse(since) >= RETRY_DAYS * 86400000;
+    return sure ? { at, s: 'down', bad: since, why: result.why } : { ...(prev || { s: 'unknown' }), at, bad: since, why: result.why };
+  }
+  if (result.s === 'unknown' && prev && prev.s !== 'unknown') return { ...prev, at, why: result.why }; // blocked today: keep what we knew
+  const next = { at, ...result };
+  // Links seen before stay when the page shows none today.
+  if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd']) if (!next[k] && prev[k]) next[k] = prev[k];
+  return next;
+}
+
+async function checkWebsites(companies, state, { batch, concurrency = 40, budgetMs = 40 * 60 * 1000, now = Date.now(), check = checkSite, log = console.log } = {}) {
+  const todo = pickSites(companies, state, { batch, now });
+  const until = Date.now() + budgetMs;
+  const stats = { checked: 0 };
+  let next = 0;
+  async function worker() {
+    while (next < todo.length && Date.now() < until) {
+      const site = todo[next++];
+      const result = await check(site.url, { want: site.want });
+      state[site.domain] = remember(state[site.domain], result, now);
+      stats.checked++;
+      stats[result.s] = (stats[result.s] || 0) + 1;
+      if (stats.checked % 1000 === 0) log(`   ${stats.checked} of ${todo.length} sites checked`);
+    }
+  }
+  await Promise.all(Array.from({ length: Math.max(1, concurrency) }, worker));
+  stats.known = Object.keys(state).length;
+  stats.left = todo.length - stats.checked;
+  return stats;
+}
+
+// ── On the dataset ────────────────────────────────────────────────────────────
+const letters = (s) => String(s || '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+// Does "linkedin.com/company/acme-robotics" belong to Acme, acme.io? A page can
+// also link to the agency that built it, so the names must have something in common.
+function belongs(url, c) {
+  const slug = letters(decodeURIComponentSafe(url.split('/').pop()));
+  if (slug.length < 2) return false;
+  return [letters(c.name), letters(brand(domainOf(c.website)))].some((n) => n.length > 1 && (n === slug || (Math.min(n.length, slug.length) >= 4 && (n.includes(slug) || slug.includes(n) || n.slice(0, 5) === slug.slice(0, 5))) || (n.length >= 3 && slug.startsWith(n))));
+}
+function decodeURIComponentSafe(s) { try { return decodeURIComponent(s); } catch (_) { return s; } }
+
+// Changes `companies` in place. Only blanks are filled; what a portfolio says
+// about a startup is never replaced by what we found.
+function applyWebsites(companies, state) {
+  const own = new Map(sitesOf(companies).flatMap((s) => s.list.map((c) => [c, s.domain])));
+  const count = { status: 0, linkedin: 0, twitter: 0, description: 0, contact: 0 };
+  for (const c of companies) {
+    for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
+    const r = own.has(c) && state[own.get(c)];
+    if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
+    c.websiteStatus = r.s;
+    c.websiteCheckedAt = r.at;
+    count.status++;
+    if (r.to) c.websiteMovedTo = r.to;
+    if (r.s !== 'ok') continue;
+    c.social = c.social || {};
+    if (r.li && !c.social.linkedin && belongs(r.li, c)) { c.social.linkedin = r.li; count.linkedin++; }
+    if (r.x && !c.social.twitter && belongs(r.x, c)) { c.social.twitter = r.x; count.twitter++; }
+    if (r.mail) { c.contactEmail = r.mail; count.contact++; }
+    if (r.d && wantsText(c) && !PARKED.test(r.d)) {
+      const start = letters(String(c.description).replace(/(\.\.\.|…)$/, '')).slice(0, 25);
+      // A cut-off text is only completed by the same text in full.
+      if (!start || start === letters(c.name) || (cutOff(c.description) && letters(r.d).startsWith(start) && r.d.length > c.description.length)) { c.description = r.d; count.description++; }
+    }
+  }
+  return count;
+}
+
+function loadWebsites(rootDir = '.') {
+  try { return JSON.parse(fs.readFileSync(path.join(rootDir, FILE), 'utf8')); } catch (_) { return {}; }
+}
+function saveWebsites(rootDir, state) {
+  const file = path.join(rootDir, FILE);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, `{\n${Object.keys(state).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(state[k])}`).join(',\n')}\n}\n`);
+}
+
+module.exports = { checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, loadWebsites, saveWebsites };

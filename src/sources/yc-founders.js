@@ -16,15 +16,16 @@ const fs = require('fs');
 const path = require('path');
 const { fetchWithTimeout } = require('../http');
 const { addHttps, collapseSpaces, stripUrlSignature } = require('../normalize');
+const { companyDetails, loadPages, savePages, slugOf } = require('./yc-pages');
 
 const BATCH = Number(process.env.YC_FOUNDER_BATCH || 800);
 const CONCURRENCY = Number(process.env.YC_FOUNDER_CONCURRENCY || 3);
 const BUDGET_MS = Number(process.env.YC_FOUNDER_BUDGET_MS || 6 * 60 * 1000);
-const REFRESH_DAYS = Number(process.env.YC_FOUNDER_REFRESH_DAYS || 60);
+const REFRESH_DAYS = Number(process.env.YC_FOUNDER_REFRESH_DAYS || 21);
+const HIRING_DAYS = 4; // open jobs change faster than founders
 
 const HEADERS = {
-  'User-Agent':
-    'Mozilla/5.0 (compatible; startup-portfolios-api/1.0; +https://github.com/yigitmeteozcan/startups)',
+  'User-Agent': 'open-dataset-sync/1.0',
   Accept: 'text/html,application/xhtml+xml',
   'Accept-Language': 'en-US,en;q=0.9',
 };
@@ -170,11 +171,6 @@ function mergeFounders(existing, scraped) {
   return out;
 }
 
-const slugOf = (c) => {
-  const m = String(c.sourceUrl || '').match(/ycombinator\.com\/companies\/([^/?#]+)/i);
-  return m ? m[1].toLowerCase() : '';
-};
-
 function readState(file) {
   try {
     return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -184,14 +180,19 @@ function readState(file) {
 }
 
 // Pick the next companies to visit: never checked (newest first), then the
-// ones checked longest ago, if older than REFRESH_DAYS.
-function pickBatch(companies, state, { batch = BATCH, refreshDays = REFRESH_DAYS, now = Date.now() } = {}) {
+// ones that are hiring (their jobs change), then the ones checked longest ago,
+// if older than REFRESH_DAYS.
+function pickBatch(companies, state, { batch = BATCH, refreshDays = REFRESH_DAYS, now = Date.now(), pages = null } = {}) {
   const yc = companies.filter((c) => c.source === 'yc' && c.listed !== false && slugOf(c));
+  if (pages) state = Object.fromEntries(Object.entries(state).filter(([slug]) => pages[slug])); // page details came later
   const never = yc.filter((c) => !state[slugOf(c)]).sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0));
   const stale = yc
-    .filter((c) => state[slugOf(c)] && now - Date.parse(state[slugOf(c)].checkedAt) > refreshDays * 86400000)
-    .sort((a, b) => Date.parse(state[slugOf(a)].checkedAt) - Date.parse(state[slugOf(b)].checkedAt));
-  return [...never, ...stale].slice(0, batch);
+    .filter((c) => state[slugOf(c)] && now - Date.parse(state[slugOf(c)].checkedAt) > (c.isHiring ? Math.min(HIRING_DAYS, refreshDays) : refreshDays) * 86400000)
+    .sort((a, b) => !!b.isHiring - !!a.isHiring || Date.parse(state[slugOf(a)].checkedAt) - Date.parse(state[slugOf(b)].checkedAt));
+  // Hiring companies come first, but never take the whole batch.
+  const hiring = stale.filter((c) => c.isHiring).slice(0, Math.ceil(batch * 0.65));
+  const rest = stale.filter((c) => !hiring.includes(c));
+  return [...never, ...hiring, ...rest].slice(0, batch);
 }
 
 async function enrichYcFounders(
@@ -209,7 +210,8 @@ async function enrichYcFounders(
 ) {
   const stateFile = path.join(rootDir, 'data', '_state', 'yc-founders.json');
   const state = readState(stateFile);
-  const todo = pickBatch(companies, state, { batch, now: now.getTime() });
+  const pages = loadPages(rootDir);
+  const todo = pickBatch(companies, state, { batch, now: now.getTime(), pages });
   const stats = { checked: 0, withFounders: 0, founders: 0, failed: 0, statuses: {}, empty: [] };
   if (!todo.length) {
     onLog('  → YC founder profiles: nothing to refresh today.');
@@ -231,6 +233,8 @@ async function enrichYcFounders(
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const html = await res.text();
         const founders = extractFounders(html);
+        const details = companyDetails(html, { now });
+        if (details) pages[slug] = { checkedAt: today, ...details };
         if (founders.length && !stats.fields) stats.fields = founderFieldNames(html);
         stats.checked++;
         consecutiveFailures = 0;
@@ -254,6 +258,7 @@ async function enrichYcFounders(
   fs.mkdirSync(path.dirname(stateFile), { recursive: true });
   const sorted = Object.fromEntries(Object.entries(state).sort(([a], [b]) => (a < b ? -1 : 1)));
   fs.writeFileSync(stateFile, JSON.stringify(sorted, null, 1));
+  savePages(rootDir, pages);
 
   const done = Object.keys(state).length;
   const total = companies.filter((c) => c.source === 'yc' && slugOf(c)).length;

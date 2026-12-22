@@ -7,6 +7,8 @@
 //   + id       stable unique key, e.g. "yc-airbnb"
 //   + country  normalized country ("USA" / "UNITED STATES" -> "United States")
 //   + alsoIn   other portfolios the same company (same website) appears in
+//   + acquirer    who bought it, when the name says so ("Swifty (acq. by Revolut)")
+//   + teamNotes   lines of a team text that are not a person ("3 patents")
 // Optional detail fields (status, teamSize, teamSizeRange, totalRaised, stage,
 // topCompany, nonprofit, formerNames) are
 // dropped when empty / false so they only appear where a source provides them.
@@ -14,6 +16,8 @@
 const { addHttps, cleanTags, collapseSpaces, splitFounderNames, stripUrlSignature } = require('./normalize');
 const { deriveCountry } = require('./data/countries');
 const { isKnownUnicorn, domainOf } = require('./data/unicorns');
+const { cleanText, cleanWebsite, readFounder, readName } = require('./clean');
+const { SHARED_HOSTS } = require('./shared-hosts');
 
 // Slug used for slice file names (by-industry/fintech.json, ...). Must stay
 // byte-for-byte the same as before so existing endpoint URLs keep working.
@@ -76,28 +80,33 @@ function repairFounderLinks(f) {
   return f[field] ? f : { ...f, linkedin: '', [field]: url };
 }
 
-function repairFounders(founders, source) {
+// `notes`, when given, collects lines that turned out not to be a person.
+function repairFounders(founders, source, notes = []) {
   const out = [];
   const byName = new Map();
   for (const f of Array.isArray(founders) ? founders : []) {
     if (!f) continue;
     const base = typeof f === 'string' ? { name: f } : f;
     const names = source === 'alchemist' ? splitFounderNames(base.name) : [collapseSpaces(base.name)];
-    for (const name of names) {
+    for (const listed of names) {
+      const { name, role, note } = readFounder(listed, collapseSpaces(base.role));
+      if (note && !notes.includes(note)) notes.push(note);
       if (!name) continue;
       const entry = repairFounderLinks({
         ...base,
         name,
-        role: collapseSpaces(base.role),
+        role,
         linkedin: names.length === 1 ? addHttps(base.linkedin) : '',
       });
       if (entry.avatar) entry.avatar = stripUrlSignature(entry.avatar);
+      if (entry.bio) entry.bio = cleanText(entry.bio);
       const prev = byName.get(name.toLowerCase());
       if (prev && !(prev.linkedin && entry.linkedin && prev.linkedin !== entry.linkedin)) {
         if (!prev.linkedin) prev.linkedin = entry.linkedin;
         if (entry.role && !prev.role.split(', ').includes(entry.role)) {
           prev.role = prev.role ? `${prev.role}, ${entry.role}` : entry.role;
         }
+        for (const [k, v] of Object.entries(entry)) if (v && (prev[k] == null || prev[k] === '')) prev[k] = v;
         continue;
       }
       byName.set(name.toLowerCase(), entry);
@@ -115,14 +124,22 @@ function fixAntlerWebsite(url) {
   return /^[a-z0-9-]+(\.[a-z0-9-]+)+(\/.*)?$/i.test(rest) && /\.[a-z]{2,}(\/|$)/i.test(rest) ? rest : '';
 }
 
-const INVISIBLE = /[\u200b\u2060\ufeff]/g; // zero-width leftovers of copy and paste
-
 function repairCompany(c) {
   const out = { ...c };
   // "Relive -", "Samaria Inc Ltd,": leftovers of a longer line. The slug, and so
   // the id, stays the same. "Warmly," is really called that.
-  out.name = collapseSpaces(String(c.name || '').replace(INVISIBLE, '')).replace(/\s+[-–]$/, '').replace(/\b(Inc|Ltd|LLC|Co|Corp)(\.?),$/i, '$1$2');
-  out.description = String(c.description || '').replace(INVISIBLE, '');
+  out.name = collapseSpaces(cleanText(c.name)).replace(/\s+[-–]$/, '').replace(/\b(Inc|Ltd|LLC|Co|Corp)(\.?),$/i, '$1$2');
+  out.description = cleanText(c.description);
+  // The portfolio's name stays as it is ("Quo (fka OpenPhone)"), and the id with
+  // it; what it says is also put in the field where people look for it.
+  const read = readName(out.name);
+  const former = [...new Set([...(c.formerNames || []), ...read.former])].filter((n) => n && n !== out.name);
+  if (former.length) out.formerNames = former;
+  if (read.acquired) {
+    out.isExit = true;
+    if (!out.status) out.status = 'acquired';
+    if (read.acquirer) out.acquirer = read.acquirer;
+  }
   // SOSV has a founding "year" of 2018.11.
   if (Number(c.year) > 0) out.year = Math.floor(Number(c.year));
 
@@ -146,7 +163,7 @@ function repairCompany(c) {
     out.website = fixAntlerWebsite(c.website);
   }
 
-  out.website = addHttps(out.source === 'antler' ? out.website : c.website);
+  out.website = cleanWebsite(addHttps(out.source === 'antler' ? out.website : c.website));
   out.logo = fixLogo(c.logo, c.source);
   const social = c.social || {};
   out.social = {
@@ -156,7 +173,11 @@ function repairCompany(c) {
     facebook: addHttps(social.facebook),
     crunchbase: addHttps(social.crunchbase),
   };
-  out.founders = repairFounders(c.founders, c.source);
+  const notes = [...(c.teamNotes || [])];
+  out.founders = repairFounders(c.founders, c.source, notes);
+  if (notes.length) out.teamNotes = notes;
+  // Left the portfolio or closed: an old "hiring" flag says nothing any more.
+  if (out.isHiring && (out.listed === false || out.status === 'inactive')) out.isHiring = false;
   out.extra = slimExtra(c.extra);
   out.tags = cleanTags(c.tags);
   // Optional detail fields are only kept when they say something.
@@ -224,16 +245,6 @@ function assignIds(companies) {
   });
 }
 
-// Hosts that many unrelated companies use as their "website" — never treat a
-// shared host as evidence that two records are the same company.
-const SHARED_HOSTS = new Set([
-  'linkedin.com', 'facebook.com', 'twitter.com', 'x.com', 'instagram.com', 'angel.co',
-  'wellfound.com', 'crunchbase.com', 'medium.com', 'github.com', 'google.com', 'sites.google.com',
-  'docs.google.com', 'play.google.com', 'apps.apple.com', 'youtube.com', 'linktr.ee', 'notion.so',
-  'notion.site', 'bit.ly', 'ycombinator.com', 'techstars.com', 'antler.co', '500.co', 'joinef.com',
-  'substack.com', 'webflow.io', 'wixsite.com', 'carrd.co', 'producthunt.com',
-]);
-
 // alsoIn: the other portfolios a company (matched by website domain) is in,
 // e.g. SendGrid is in both Techstars and 500 Global.
 function assignAlsoIn(companies) {
@@ -278,6 +289,37 @@ function splitGluedTags(companies) {
   });
 }
 
+// Records of one company in several portfolios (same website): what one of them
+// says about the company itself also holds for the others. Only blanks are
+// filled, and Y Combinator's own status is never overruled.
+function shareFacts(companies) {
+  const byDomain = new Map();
+  for (const c of companies) {
+    if (!(c.alsoIn || []).length) continue;
+    const d = domainOf(c.website);
+    if (!byDomain.has(d)) byDomain.set(d, []);
+    byDomain.get(d).push(c);
+  }
+  for (const list of byDomain.values()) {
+    // Two startups of one portfolio on the same website: not one company.
+    if (list.some((c) => list.some((o) => o !== c && o.source === c.source && o.name !== c.name))) continue;
+    const exit = list.find((c) => c.isExit && c.status) || list.find((c) => c.isExit);
+    const place = list.find((c) => c.country);
+    for (const c of list) {
+      if (exit && !c.isExit && !c.status) {
+        c.isExit = true;
+        if (exit.status) c.status = exit.status;
+        if (exit.acquirer) c.acquirer = exit.acquirer;
+      }
+      if (place && !c.country) c.country = place.country;
+      for (const other of list) {
+        for (const [k, v] of Object.entries(other.social || {})) if (v && !(c.social || {})[k]) c.social = { ...c.social, [k]: v };
+      }
+    }
+  }
+  return companies;
+}
+
 function finalizeCompanies(companies) {
   let out = splitGluedTags(companies.map(repairCompany));
   out = canonicalizeTags(out);
@@ -287,8 +329,7 @@ function finalizeCompanies(companies) {
     isUnicorn: !!c.isUnicorn || isKnownUnicorn(c.website),
   }));
   out = assignIds(out);
-  out = assignAlsoIn(out);
-  return out;
+  return shareFacts(assignAlsoIn(out));
 }
 
 module.exports = {
@@ -299,6 +340,7 @@ module.exports = {
   splitGluedTags,
   assignIds,
   assignAlsoIn,
+  shareFacts,
   slugify,
   idSlug,
   slimExtra,

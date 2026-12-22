@@ -4,7 +4,7 @@
 // explorer's reading pane and on startup.html.
 
 window.Profile = (() => {
-  const { h, extLink, safeUrl, euros, fmt, load, marks, toast, copy, saveButton, logo, fitReasons } = window.UI;
+  const { h, extLink, safeUrl, euros, fmt, load, marks, toast, copy, saveButton, emailButton, logo, fitReasons } = window.UI;
   const M = window.ThesisMatch;
   const F = window.StartupFind;
   const N = window.StartupNote;
@@ -24,7 +24,7 @@ window.Profile = (() => {
       c.isUnicorn && h("span", { class: "badge b-uni" }, "Unicorn"),
       c.isExit && h("span", { class: "badge b-exit" }, c.status === "public" ? "Public" : c.status === "acquired" ? "Acquired" : "Exit"),
       c.status === "inactive" && h("span", { class: "badge b-delisted" }, "Inactive"),
-      c.isHiring && (jobs ? extLink(jobs, "Hiring →", { class: "badge b-hiring", title: `Open roles at ${c.name}` }) : h("span", { class: "badge b-hiring" }, "Hiring")),
+      c.isHiring && (jobs ? extLink(jobs, c.openRoles ? `${c.openRoles} open ${c.openRoles === 1 ? "role" : "roles"} →` : "Hiring →", { class: "badge b-hiring", title: `Open roles at ${c.name}` }) : h("span", { class: "badge b-hiring" }, "Hiring")),
       c.isBCorp && h("span", { class: "badge b-bcorp" }, "B Corp"),
     ].filter(Boolean);
   }
@@ -69,7 +69,7 @@ window.Profile = (() => {
   // onPass(c), onPipe(c), now.
   function render(c, { heading = "h2", fit = null, onOpen, onPass, onPipe } = {}) {
     const signals = N.signals(c);
-    const former = (c.formerNames || []).filter((n) => n.length > 1 && !n.toLowerCase().startsWith(c.name.toLowerCase()));
+    const former = (c.formerNames || []).filter((n) => n.length > 1 && !n.toLowerCase().startsWith(c.name.toLowerCase()) && !c.name.toLowerCase().includes(n.toLowerCase()));
     const found = { similar: [], investors: [] };
 
     // ── The strip: what's new, and what to do with it ──
@@ -103,7 +103,7 @@ window.Profile = (() => {
       h("p", {}, signals.length
         ? [h("b", {}, signals.length === 1 ? "Signal: " : "Signals: "), ...signals.slice(0, 4).flatMap((s, i) => [i ? " · " : "", s.url ? extLink(s.url, s.text) : s.text])]
         : [h("b", {}, "No recent signal. "), "Nothing new about it in the data."]),
-      h("div", { class: "strip-acts" }, saveButton(c), pass, noteBtn));
+      h("div", { class: "strip-acts" }, saveButton(c), pass, emailButton("Email", () => N.mail(c), "btn btn-sm", { title: "Send this startup to someone, from your own mail app", "data-tip": "mail" }), noteBtn));
 
     // ── Name, line, links ──
     const soc = c.social || {};
@@ -112,7 +112,8 @@ window.Profile = (() => {
     const pipe = onPipe && h("button", { type: "button", class: "link-btn", "data-tip": "pipeline" }, "Add to pipeline");
     if (pipe) pipe.addEventListener("click", () => onPipe(c));
     const links = [
-      extLink(c.website, "Website"), extLink(soc.linkedin, "LinkedIn"), extLink(soc.twitter, "X"), extLink(soc.crunchbase, "Crunchbase"),
+      extLink(c.website, "Website"), extLink(soc.linkedin, "LinkedIn"), extLink(soc.twitter, "X"), extLink(soc.crunchbase, "Crunchbase"), extLink(soc.github, "GitHub"),
+      N.hello(c) && emailButton(`Write to ${c.contactEmail}`, () => N.hello(c), "link-btn", { title: "The general address on its own website" }),
       extLink(c.sourceUrl, `${N.accelerator(c.source)} page`), share, pipe || h("a", { href: `./?${new URLSearchParams({ ids: c.id, pipe: 1 })}` }, "Add to pipeline"),
     ].filter(Boolean);
     const head = h("header", { class: "p-head" }, logo(c), h("div", {},

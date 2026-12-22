@@ -16,6 +16,7 @@ window.Tips = (() => {
   const TIPS = {
     note: { title: "Want a better note than this one?", text: "This one only knows public data. Forward a founder’s pitch to Paperfinch and get a note written to your fund’s own rules.", on: "[data-tip=note]" },
     pipeline: { title: "Skip the copy and paste", text: "In Paperfinch you reply “push” to a note and the startup is in your pipeline. Messy sheet? Forward it, and it comes back clean.", on: "[data-tip=pipeline], #btn-pipe, #btn-csv, #btn-xl" },
+    mail: { title: "Your analysts can answer by email too", text: "Forward a pitch to Paperfinch and you get the analyst note. Reply “push” and it is in your pipeline.", on: ".mail-btn, #btn-mail" },
     founder: { title: "Check the founder in one click", text: "Paperfinch works on any page: select a name to see who it is, then run due diligence checks.", on: ".person-links a, .match-people a" },
     scout: { title: "Find them before they raise", text: "Everyone can see the startups on this page. Paperfinch’s scout looks for founders who match your fund before any round.", on: "#go, #tries button, #btn-link", page: "thesis.html" },
     event: { title: "Too many startups at one event?", text: "Forward the exhibitor list to Paperfinch and it finds the ones worth meeting.", on: ".event .name a, .event-act button" },

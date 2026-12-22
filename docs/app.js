@@ -366,6 +366,11 @@
     const p = new URLSearchParams({ ids: filtered.map((c) => c.id).join(",") });
     UI.copy($("btn-share"), `${location.origin}${location.pathname}?${p}`, "Link copied");
   });
+  $("btn-mail").addEventListener("click", () => {
+    const list = exportData();
+    const p = new URLSearchParams({ ids: list.map((c) => c.id).join(",") });
+    UI.email(window.StartupNote.mailList(list, { url: list.length <= SHARE_MAX ? `${location.origin}${location.pathname}?${p}` : "" }));
+  });
   addEventListener("marks", (e) => { if (e.detail === "opened") return; apply({ keepPage: true }); writeUrl(false); });
 
   $("thesis-clear").addEventListener("click", () => { thesis = ""; apply(); writeUrl(true); });
@@ -504,6 +509,7 @@
     });
     const founderLine = founders.length ? h("div", { class: "founders" }, founders) : null;
 
+    const former = (c.formerNames || []).filter((n) => !c.name.toLowerCase().includes(n.toLowerCase()));
     const soc = c.social || {};
     const socialLinks = [
       extLink(soc.linkedin, "LinkedIn", `${c.name} on LinkedIn`),
@@ -534,8 +540,8 @@
       cb,
       UI.logo(c),
       h("div", { class: "body" },
-        c.id && h("div", { class: "card-acts" }, UI.saveButton(c, "link-btn"), h("a", { class: "link-btn", href: Profile.url(c.id), "aria-label": `${c.name}: full profile` }, "Profile →")),
-        h("div", { class: "name" }, title, (c.formerNames || []).length > 0 && h("span", { class: "formerly" }, `formerly ${c.formerNames.join(", ")}`), badges),
+        c.id && h("div", { class: "card-acts" }, UI.saveButton(c, "link-btn"), UI.emailButton("Email", () => window.StartupNote.mail(c), "link-btn", { "aria-label": `Email ${c.name} to someone` }), h("a", { class: "link-btn", href: Profile.url(c.id), "aria-label": `${c.name}: full profile` }, "Profile →")),
+        h("div", { class: "name" }, title, former.length > 0 && h("span", { class: "formerly" }, `formerly ${former.join(", ")}`), badges),
         c.description && h("div", { class: "desc" }, c.description),
         fits && fits.get(c) && UI.fitReasons(fits.get(c).reasons),
         founderLine,
@@ -580,6 +586,7 @@
     $("count").textContent = `${plural(filtered.length, "company", "companies")} shown${passedHidden ? `, ${passedHidden.toLocaleString()} you passed on hidden` : ""}`;
     $("btn-share").hidden = mine !== "saved" || !filtered.length;
     $("btn-share").disabled = filtered.length > SHARE_MAX;
+    $("btn-mail").hidden = !(n > 0 || (mine === "saved" && filtered.length));
     $("btn-share").title = filtered.length > SHARE_MAX ? `A link holds up to ${SHARE_MAX} startups` : "Anyone with the link sees these startups";
     const hasData = n > 0 || filtered.length > 0;
     $("btn-pipe").disabled = !hasData;

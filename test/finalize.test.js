@@ -27,7 +27,7 @@ test('founders: duplicates merged without losing roles or LinkedIn', () => {
   ], '500');
   assert.deepEqual(out.map((f) => [f.name, f.role, f.linkedin]), [
     ['Ahmed Sidam', 'CEO', 'https://linkedin.com/in/ahmed'],
-    ['arif makhdzir', 'CTO', ''],
+    ['Arif Makhdzir', 'CTO', ''],
   ]);
   // Same name, different LinkedIn profiles: two different people, both kept.
   const twins = repairFounders([

@@ -11,7 +11,7 @@ const DOMAINS = new Set(
     'gusto.com', 'deel.com', 'rippling.com', 'mercury.com', 'razorpay.com', 'cred.club',
     'revolut.com', 'n26.com', 'monzo.com', 'klarna.com', 'wise.com', 'checkout.com',
     'gocardless.com', 'airwallex.com', 'nubank.com.br', 'nubank.com', 'ramp.com',
-    'pinwheel.com', 'moderntreasury.com', 'mantl.com', 'pipe.com', 'bolt.com',
+    'moderntreasury.com', 'pipe.com', 'bolt.com',
     'creditkarma.com', 'sofi.com', 'affirm.com', 'marqeta.com', 'flutterwave.com',
     // Dev tools / infra / data
     'gitlab.com', 'github.com', 'hashicorp.com', 'databricks.com', 'snowflake.com',
@@ -34,16 +34,16 @@ const DOMAINS = new Set(
     'getir.com', 'gorillas.io', 'grab.com', 'gojek.com', 'bukalapak.com', 'flipkart.com',
     'meesho.com', 'swiggy.com', 'zomato.com', 'ola.com', 'olacabs.com', 'rappi.com',
     'kavak.com', 'gympass.com', 'wildlifestudios.com', 'therealreal.com', 'reddit.com',
-    'discord.com', 'whatnot.com', 'thirdlove.com', 'allbirds.com', 'glossier.com',
+    'discord.com', 'whatnot.com', 'allbirds.com', 'glossier.com',
     'faire.com', 'shippo.com', 'flexport.com', 'convoy.com', 'shipbob.com',
     // Health / bio
     'rocompany.com', 'ro.co', 'cedar.com', 'devoted.com', 'cityblock.com',
     'commure.com', 'benchling.com', 'tempus.com', 'hingehealth.com', 'cerebral.com',
     // Security
     '1password.com', 'snyk.io', 'wiz.io', 'abnormalsecurity.com', 'material.security',
-    'vanta.com', 'drata.com', 'socure.com', 'persona.com', 'checkr.com',
+    'vanta.com', 'drata.com', 'socure.com', 'checkr.com',
     // Other notable
-    'gitpod.io', 'rappi.com', 'truebill.com', 'lev.co', 'mux.com',
+    'rappi.com', 'truebill.com', 'mux.com',
   ].map((d) => d.toLowerCase())
 );
 

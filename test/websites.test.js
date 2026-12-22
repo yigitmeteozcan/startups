@@ -1,0 +1,134 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, belongs } = require('../src/websites');
+
+const DAY = 86400000;
+const NOW = Date.parse('2026-12-22T00:00:00Z');
+const html = (body, head = '') => `<!doctype html><html><head><title>Acme</title>${head}</head><body>${body}${' '.repeat(50)}</body></html>`;
+
+// A small web: { "https://acme.io/": Response-like | Error }.
+function web(pages, { ip = '93.184.216.34' } = {}) {
+  const seen = [];
+  return {
+    seen,
+    lookup: async (host) => {
+      if (!Object.keys(pages).some((u) => new URL(u).hostname === host)) throw Object.assign(new Error('no'), { code: 'ENOTFOUND' });
+      return [ip];
+    },
+    fetchFn: async (url) => {
+      seen.push(url);
+      const p = pages[url];
+      if (p instanceof Error) throw p;
+      if (p === undefined) return new Response('', { status: 404, headers: { 'content-type': 'text/html' } });
+      if (typeof p === 'string') return new Response(p, { status: 200, headers: { 'content-type': url.endsWith('robots.txt') ? 'text/plain' : 'text/html; charset=utf-8' } });
+      return new Response(p.body || '', { status: p.status, headers: { 'content-type': 'text/html', ...(p.to ? { location: p.to } : {}) } });
+    },
+  };
+}
+const look = (pages, url = 'https://acme.io/', want = {}) => checkSite(url, { ...web(pages), want });
+const company = (o) => ({ id: 'x-acme', source: 'ef', name: 'Acme', description: '', website: 'https://acme.io', social: {}, ...o });
+
+test('an open website: profiles, general mailbox and description are read', async () => {
+  const r = await look({
+    'https://acme.io/': html(
+      '<a href="https://www.linkedin.com/company/acme-robotics/?ref=x">in</a><a href="https://uk.linkedin.com/company/acme-robotics">in</a>' +
+      '<a href="https://twitter.com/intent/tweet?text=1">share</a><a href="https://x.com/acmehq">X</a>' +
+      '<a href="mailto:jane@acme.io">Jane</a><a href="mailto:Hello@acme.io?subject=Hi">Mail</a><a href="mailto:info@agency.com">Agency</a>',
+      '<meta name="description" content="Robots &amp; arms for small factories.">'),
+  }, undefined, { description: true });
+  assert.deepEqual(r, { s: 'ok', li: 'https://www.linkedin.com/company/acme-robotics', x: 'https://x.com/acmehq', mail: 'hello@acme.io', d: 'Robots & arms for small factories.' });
+});
+
+test('two different LinkedIn pages, or only personal mail, tell us nothing', async () => {
+  const r = await look({ 'https://acme.io/': html('<a href="https://linkedin.com/company/acme">a</a><a href="https://linkedin.com/company/agency">b</a><a href="mailto:jane.doe@acme.io">J</a>') });
+  assert.deepEqual(r, { s: 'ok' });
+});
+
+test('moved, renamed, parked, closed, blocked and missing websites', async () => {
+  assert.deepEqual(await look({ 'https://acme.io/': { status: 301, to: 'https://www.bigco.com/acme' }, 'https://www.bigco.com/acme': html('hi') }), { s: 'moved', to: 'bigco.com' });
+  assert.deepEqual(await look({ 'https://acme.io/': { status: 302, to: 'https://acme.com/' }, 'https://acme.com/': html('hi') }), { s: 'ok', to: 'acme.com' });
+  assert.deepEqual(await look({ 'https://acme.io/': { status: 302, to: '/en' }, 'https://acme.io/en': html('hi') }), { s: 'ok' });
+  assert.equal((await look({ 'https://acme.io/': html('This domain is for sale!') })).s, 'parked');
+  assert.equal((await look({ 'https://acme.io/': { status: 302, to: 'https://www.hugedomains.com/x' }, 'https://www.hugedomains.com/x': html('x') })).s, 'parked');
+  // A long page that only mentions the words is a real company.
+  assert.equal((await look({ 'https://acme.io/': html(`Find out if a domain is for sale. ${'word '.repeat(12000)}`) })).s, 'ok');
+  assert.equal((await look({ 'https://acme.io/': { status: 403, body: 'no' } })).s, 'unknown');
+  assert.equal((await look({ 'https://acme.io/': html('x').replace('Acme', 'Just a moment...') })).s, 'unknown');
+  assert.equal((await look({ 'https://acme.io/': { status: 404, body: 'gone' } })).s, 'down');
+  assert.equal((await look({ 'https://other.io/': html('x') })).s, 'down', 'no such domain');
+  assert.equal((await look({ 'https://acme.io/': Object.assign(new Error('x'), { name: 'TimeoutError' }) })).s, 'unknown', 'slow is not down');
+});
+
+test('robots.txt is respected', async () => {
+  const w = web({ 'https://acme.io/robots.txt': 'User-agent: *\nDisallow: /', 'https://acme.io/': html('x') });
+  assert.deepEqual(await checkSite('https://acme.io/', w), { s: 'unknown', why: 'robots' });
+  assert.deepEqual(w.seen, ['https://acme.io/robots.txt']);
+  assert.equal(robotsAllow('User-agent: *\nDisallow: /admin\nDisallow:'), true);
+  assert.equal(robotsAllow('User-agent: GPTBot\nDisallow: /\n\nUser-agent: *\nAllow: /'), true);
+  assert.equal(robotsAllow('User-agent: a\nUser-agent: *\nDisallow: /\nAllow: /$'), true);
+  assert.equal(robotsAllow('User-agent: open-dataset-sync\nDisallow: /'), false);
+});
+
+test('only public addresses are opened, on every hop', async () => {
+  for (const u of ['http://localhost/', 'http://127.0.0.1/', 'http://169.254.169.254/latest', 'http://[::1]/', 'ftp://acme.io/', 'https://acme.io:8080/', 'https://me:pw@acme.io/', 'http://db.internal/']) assert.equal(publicUrl(u), null, u);
+  for (const ip of ['10.0.0.1', '172.20.1.1', '192.168.1.1', '169.254.169.254', '::1', 'fd00::1', '::ffff:10.0.0.1']) assert.equal(privateIp(ip), true, ip);
+  assert.equal(privateIp('93.184.216.34'), false);
+  const w = web({ 'https://acme.io/': { status: 302, to: 'http://169.254.169.254/' } });
+  assert.equal((await checkSite('https://acme.io/', w)).s, 'unknown');
+  assert.ok(!w.seen.some((u) => u.includes('169.254')));
+  const inside = web({ 'https://acme.io/': html('x') }, { ip: '10.1.2.3' });
+  assert.equal((await checkSite('https://acme.io/', inside)).s, 'unknown');
+  assert.equal(inside.seen.length, 0);
+});
+
+test('a site is down only after failing twice, days apart', () => {
+  const ok = { at: '2026-12-01', s: 'ok', li: 'https://www.linkedin.com/company/acme' };
+  const first = remember(ok, { s: 'down', why: 'ENOTFOUND' }, NOW);
+  assert.equal(first.s, 'ok');
+  assert.equal(first.bad, '2026-12-22');
+  assert.equal(remember(first, { s: 'down', why: 'ENOTFOUND' }, NOW + DAY / 2).s, 'ok');
+  assert.equal(remember(first, { s: 'down', why: 'ENOTFOUND' }, NOW + 2 * DAY).s, 'down');
+  assert.equal(remember(undefined, { s: 'down' }, NOW).s, 'unknown');
+  const back = remember(first, { s: 'ok' }, NOW + 2 * DAY);
+  assert.equal(back.bad, undefined);
+  assert.equal(back.li, ok.li, 'a link seen before stays');
+  assert.equal(remember(ok, { s: 'unknown', why: '403' }, NOW).s, 'ok', 'blocked today: the earlier answer stands');
+});
+
+test('failing sites first, then never checked, then the oldest', async () => {
+  const list = ['a', 'b', 'c', 'd', 'e'].map((x) => company({ id: x, name: x, website: `https://${x}.io` }));
+  list.push(company({ id: 'li', website: 'https://www.linkedin.com/company/x' }), company({ id: 'none', website: '' }));
+  const state = { 'a.io': { at: '2026-12-01', s: 'ok' }, 'b.io': { at: '2026-11-20', s: 'ok' }, 'c.io': { at: '2026-12-19', s: 'ok', bad: '2026-12-19' }, 'd.io': { at: '2026-12-20', s: 'ok' } };
+  assert.deepEqual(pickSites(list, state, { now: NOW }).map((s) => s.domain), ['c.io', 'e.io', 'b.io', 'a.io']);
+  const stats = await checkWebsites(list, state, { now: NOW, batch: 2, check: async () => ({ s: 'ok' }), log: () => {} });
+  assert.equal(stats.checked, 2);
+  assert.deepEqual([state['c.io'], state['e.io']], [{ at: '2026-12-22', s: 'ok' }, { at: '2026-12-22', s: 'ok' }]);
+});
+
+test('on the companies: blanks are filled, nothing is replaced', () => {
+  const state = { 'acme.io': { at: '2026-12-22', s: 'ok', li: 'https://www.linkedin.com/company/acme-robotics', x: 'https://x.com/webagency', mail: 'info@acme.io', d: 'Robots for small factories, made in Izmir.' } };
+  const run = (o) => { const c = company(o); applyWebsites([c], state); return c; };
+  const c = run({});
+  assert.equal(c.websiteStatus, 'ok');
+  assert.equal(c.websiteCheckedAt, '2026-12-22');
+  assert.equal(c.social.linkedin, 'https://www.linkedin.com/company/acme-robotics');
+  assert.equal(c.social.twitter, undefined, 'the agency that built the site is not the startup');
+  assert.equal(c.contactEmail, 'info@acme.io');
+  assert.equal(c.description, 'Robots for small factories, made in Izmir.');
+  assert.equal(run({ description: 'Robots for small fac...' }).description, 'Robots for small factories, made in Izmir.');
+  assert.equal(run({ description: 'Something else entirely…' }).description, 'Something else entirely…');
+  assert.equal(run({ description: 'We make robots.', social: { linkedin: 'https://linkedin.com/company/own' } }).social.linkedin, 'https://linkedin.com/company/own');
+  // The state is gone (another website): so are the fields.
+  applyWebsites([c], {});
+  assert.equal('websiteStatus' in c || 'contactEmail' in c, false);
+  const moved = company({});
+  applyWebsites([moved], { 'acme.io': { at: '2026-12-22', s: 'moved', to: 'bigco.com', li: 'https://www.linkedin.com/company/acme' } });
+  assert.deepEqual([moved.websiteStatus, moved.websiteMovedTo, moved.social.linkedin, moved.website], ['moved', 'bigco.com', undefined, 'https://acme.io']);
+});
+
+test('names: base domains and whose profile it is', () => {
+  assert.equal(baseDomain('www.shop.acme.co.uk'), 'acme.co.uk');
+  assert.equal(baseDomain('app.acme.io'), 'acme.io');
+  const c = { name: 'Acme Robotics', website: 'https://acmebots.com' };
+  for (const [slug, yes] of [['acme', true], ['acmerobotics', true], ['acme-bots', true], ['webflow', false], ['studio-nine', false]]) assert.equal(belongs(`https://www.linkedin.com/company/${slug}`, c), yes, slug);
+});

@@ -830,7 +830,7 @@ textarea::placeholder { color: var(--quiet); }
   .p-body { padding: 18px 16px 26px; }
   .strip { padding: 11px 16px; }
   .strip-acts { width: 100%; }
-  .strip-acts .btn { flex: 1; }
+  .strip-acts .btn { flex: 1 1 auto; padding-inline: 8px; white-space: nowrap; }
   .p-head .logo { width: 46px; height: 46px; }
   .card-acts { float: none; margin: 0 0 5px; justify-content: flex-end; position: absolute; right: 12px; bottom: 8px; }
 }

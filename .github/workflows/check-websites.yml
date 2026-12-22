@@ -1,0 +1,68 @@
+name: Check websites
+
+# Opens the home pages of a part of the startups every night, so that each one
+# is checked about every two weeks: still there, moved, or for sale? The daily
+# build a few hours later puts the answers on the startups.
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: How many websites to check
+        default: '1700'
+        type: string
+
+permissions:
+  contents: write
+
+# Same group as the data builds: they all push to the same branch.
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  websites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      # This job opens thousands of strangers' websites: it installs nothing and
+      # only the commit step gets the token.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+
+      - name: Check websites
+        env:
+          SITES_BATCH: ${{ inputs.batch || '1700' }}
+          SITES_BUDGET_MIN: '60'
+        run: node scripts/check-websites.js
+
+      - name: Commit
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${REPO}.git"
+          git add data/_state/websites.json
+          if git diff --staged --quiet; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git commit -m "chore: check startup websites ($(date -u +%Y-%m-%d))"
+          for attempt in 1 2 3 4 5; do
+            if git push origin "HEAD:${BRANCH}"; then
+              exit 0
+            fi
+            git pull --rebase origin "${BRANCH}" || exit 1
+            sleep $((attempt * 3))
+          done
+          echo "::error::Could not push after 5 attempts."
+          exit 1

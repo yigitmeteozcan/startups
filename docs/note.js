@@ -34,18 +34,30 @@
     return `${stage ? `Raised a round (${stage})` : "Raised a round"}, ${month(r.date)}`;
   }
 
+  // What the last visit to its website found ("" while it hasn't been checked).
+  function siteCheck(c) {
+    const text = { ok: c.websiteMovedTo ? `Opens at ${c.websiteMovedTo}` : "Opens", moved: `Leads to ${c.websiteMovedTo}`, parked: "Domain for sale or unused", down: "Doesn’t open" }[c.websiteStatus];
+    return text ? `${text}, ${Number(String(c.websiteCheckedAt).slice(8))} ${month(c.websiteCheckedAt)}` : "";
+  }
+
   // Reasons to look now, strongest first. Every line is a fact from the data.
   function signals(c, { now = new Date() } = {}) {
     const out = [];
     const since = (days) => new Date(now - days * DAY).toISOString().slice(0, 10);
+    if (c.websiteStatus === "parked") out.push({ kind: "gone", text: "Its website is for sale or unused" });
+    if (c.websiteStatus === "down") out.push({ kind: "gone", text: "Its website doesn’t open" });
+    if (c.websiteStatus === "moved") out.push({ kind: "gone", text: `Its website now leads to ${c.websiteMovedTo}` });
     const last = (c.rounds || [])[0];
     if (last && last.date >= since(365)) out.push({ kind: "round", text: roundText(last), url: http(last.url) });
-    if (c.isHiring) out.push({ kind: "hiring", text: "Hiring now" });
+    const roles = Number(c.openRoles) || 0;
+    if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
+    const press = c.latestNews;
+    if (press && press.date >= since(120)) out.push({ kind: "news", text: `In the news, ${month(press.date)}: “${press.title}”`, url: http(press.url) });
     if (c.firstSeen && c.firstSeen >= since(30)) out.push({ kind: "new", text: `New here since ${Number(c.firstSeen.slice(8))} ${month(c.firstSeen)}` });
     if (c.topCompany) out.push({ kind: "top", text: "On Y Combinator’s list of top companies" });
     if (c.isUnicorn) out.push({ kind: "unicorn", text: "Unicorn" });
     if ((c.alsoIn || []).length) out.push({ kind: "also", text: `Backed by ${c.alsoIn.length + 1} accelerators` });
-    if (c.status === "acquired") out.push({ kind: "gone", text: "Acquired" });
+    if (c.status === "acquired") out.push({ kind: "gone", text: c.acquirer ? `Acquired by ${c.acquirer}` : "Acquired" });
     else if (c.status === "public") out.push({ kind: "gone", text: "Listed on a stock exchange" });
     else if (c.status === "inactive") out.push({ kind: "gone", text: "No longer active" });
     else if (c.isExit) out.push({ kind: "gone", text: "Exited" });
@@ -61,11 +73,14 @@
     return [
       ["Accelerator", [[accelerator(c.source), program && !program.includes(accelerator(c.source)) ? `(${program})` : ""].filter(Boolean).join(" "), ...(c.alsoIn || []).map(accelerator)].join(", ")],
       [M.yearLabel(c.source), c.year ? String(c.year) : ""],
+      ["Founded", c.founded && c.founded !== Number(c.year) ? String(c.founded) : ""],
       ["Based in", place(c)],
       ["Stage", M.investable(c) && stage.ids ? stage.text : ""],
       ["Team", c.teamSize ? `${Number(c.teamSize).toLocaleString("en-US")} ${Number(c.teamSize) === 1 ? "person" : "people"}` : c.teamSizeRange ? `${c.teamSizeRange} people` : ""],
       ["Raised", usd > 0 ? `$${short(usd)}, as reported by ${accelerator(c.source)}` : ""],
       ["Industries", (c.tags || []).slice(0, 6).join(", ")],
+      ["YC partner", c.partner || ""],
+      ["Website check", siteCheck(c)],
     ].filter(([, v]) => v);
   }
 
@@ -105,6 +120,53 @@
     return lines.join("\n");
   }
 
+  // ── Email ─────────────────────────────────────────────────────────────────
+  // Opened in the reader's own mail program, so the message comes from them.
+  // Some programs cut a link after about 2,000 characters: the texts stay short.
+  const cut = (s, n) => { const t = String(s || "").replace(/\s+/g, " ").trim(); return t.length > n ? `${t.slice(0, n).replace(/\s+\S*$/, "")}…` : t; };
+  const page = (c) => `${SITE}startup.html?id=${encodeURIComponent(c.id || "")}`;
+  function mailto({ to = "", subject, body }) {
+    return `mailto:${encodeURIComponent(to).replace("%40", "@")}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.replace(/\n/g, "\r\n"))}`;
+  }
+
+  // One startup, for a colleague.
+  function mail(c, { now = new Date() } = {}) {
+    const people = (c.founders || []).filter((f) => f && f.name && f.active !== false).slice(0, 4);
+    const news = signals(c, { now }).slice(0, 3).map((s) => s.text);
+    const lines = [c.name, cut(c.description, 260), ""];
+    for (const [k, v] of facts(c, { now })) if (!["Website check", "YC partner"].includes(k)) lines.push(`${k}: ${cut(v, 90)}`);
+    if (http(c.website)) lines.push(`Website: ${c.website}`);
+    if (news.length) lines.push(`Signals: ${cut(news.join("; "), 220)}`);
+    if (people.length) lines.push("", "Founders:", ...people.map((f) => `- ${[f.name, cut(f.role, 40)].filter(Boolean).join(", ")}${http(f.linkedin) ? `: ${f.linkedin}` : ""}`));
+    lines.push("", `Full profile: ${page(c)}`);
+    return { subject: `Have a look at ${c.name}`, body: lines.join("\n") };
+  }
+
+  // A first message to the startup, at the general address on its own website.
+  function hello(c) {
+    if (!c.contactEmail) return null;
+    return {
+      to: c.contactEmail,
+      subject: `Hello ${c.name}`,
+      body: `Hi ${c.name} team,\n\nI came across ${c.name} and would like to know more about what you are building.\n\nAre you raising at the moment, and could you share a short deck?\n\nBest regards,\n`,
+    };
+  }
+
+  // A list, for a colleague: as many as fit, and a link to all of them.
+  function mailList(list, { url = "" } = {}) {
+    const lines = [];
+    let size = 0;
+    for (const c of list) {
+      const line = `- ${c.name}${c.description ? `: ${cut(c.description, 70)}` : ""}${http(c.website) ? ` ${c.website}` : ""}`;
+      if (size + line.length > 1000 || lines.length === 15) break;
+      size += line.length;
+      lines.push(line);
+    }
+    if (lines.length < list.length) lines.push(`and ${(list.length - lines.length).toLocaleString("en-US")} more`);
+    if (url && url.length < 700) lines.push("", `The whole list: ${url}`);
+    return { subject: list.length === 1 ? `Have a look at ${list[0].name}` : `${list.length.toLocaleString("en-US")} startups to look at`, body: lines.join("\n") };
+  }
+
   // The thesis of an investor who would look at this startup, or null when the
   // investor data (European rounds) can't say anything about its country.
   function backers(c, funds, { now = new Date(), limit = 5 } = {}) {
@@ -119,5 +181,5 @@
     return { thesis, list: M.rankFunds(funds, thesis).slice(0, limit) };
   }
 
-  return { signals, facts, questions, note, backers, roundText, place, accelerator, and, month, short };
+  return { signals, facts, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });

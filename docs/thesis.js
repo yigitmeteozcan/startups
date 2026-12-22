@@ -3,7 +3,7 @@
 // typed thesis into filters people can check and change, and lists what fits.
 
 (() => {
-  const { $, h, extLink, getJson, fmt, iso, today, download, csv, fold, pager, fitReasons, saveButton } = window.UI;
+  const { $, h, extLink, getJson, fmt, iso, today, download, csv, fold, pager, fitReasons, saveButton, emailButton } = window.UI;
   const M = window.ThesisMatch;
   const PER_PAGE = 30;
   const FIT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit" };
@@ -151,6 +151,7 @@
         people.length > 0 && h("span", { class: "match-people" }, people),
         c.social && extLink(c.social.linkedin, "Company LinkedIn"),
         c.id && h("a", { href: `startup.html?${new URLSearchParams({ id: c.id })}` }, "Full profile"),
+        c.id && emailButton("Email", () => window.StartupNote.mail(c), "link-btn", { "aria-label": `Email ${c.name} to someone` }),
         c.id && saveButton(c, "link-btn")));
   }
 

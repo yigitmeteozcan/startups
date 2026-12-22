@@ -178,7 +178,7 @@ const BACKFILL_FIELDS = [
   'description', 'website', 'logo', 'location', 'region', 'subregion', 'year', 'program', 'sourceUrl',
   'status', 'teamSize', 'teamSizeRange', 'totalRaised', 'stage', 'firstSeen',
 ];
-const SOCIAL_FIELDS = ['linkedin', 'twitter', 'facebook', 'crunchbase'];
+const SOCIAL_FIELDS = ['linkedin', 'twitter', 'facebook', 'crunchbase', 'github'];
 const EXTRA_FIELDS = ['city', 'state_province', 'country', 'investor'];
 const empty = (v) => v == null || v === '' || (Array.isArray(v) && v.length === 0);
 
