@@ -34046,12 +34046,12 @@
     "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": [],
-    "newSince": "2026-12-08",
     "founded": 2026,
     "partner": "Ankit Gupta",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@sensor.dev"
+    "contactEmail": "founders@sensor.dev",
+    "newSince": "2026-12-08"
   },
   {
     "id": "yc-paradev-formerly-superset",
@@ -34659,11 +34659,11 @@
     "firstSeen": "2026-12-20",
     "country": "",
     "alsoIn": [],
-    "newSince": "2026-12-20",
     "founded": 2026,
     "partner": "Grey Baker",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "newSince": "2026-12-20"
   },
   {
     "id": "yc-deep-interactions",
@@ -34908,13 +34908,13 @@
     "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": [],
-    "newSince": "2026-12-04",
     "founded": 2026,
     "partner": "Aaron Epstein",
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@reason.bot"
+    "contactEmail": "contact@reason.bot",
+    "newSince": "2026-12-04"
   },
   {
     "id": "yc-current",
@@ -36378,11 +36378,11 @@
     "firstSeen": "2026-12-09",
     "country": "South Korea",
     "alsoIn": [],
-    "newSince": "2026-12-09",
     "partner": "Ankit Gupta",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@sisyphuslabs.ai"
+    "contactEmail": "hello@sisyphuslabs.ai",
+    "newSince": "2026-12-09"
   },
   {
     "id": "yc-hardware-intelligence",
@@ -38724,12 +38724,12 @@
     "firstSeen": "2026-11-24",
     "country": "",
     "alsoIn": [],
-    "newSince": "2026-11-24",
     "founded": 2026,
     "partner": "Vivian Midha Shen",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@spitalabs.com"
+    "contactEmail": "founders@spitalabs.com",
+    "newSince": "2026-11-24"
   },
   {
     "id": "yc-opslane",
@@ -40361,6 +40361,7 @@
       "500"
     ],
     "isExit": true,
+    "status": "acquired",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -40390,8 +40391,7 @@
       "era",
       "startx",
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "500-dapta",
@@ -47416,7 +47416,37 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-16",
+        "stage": "Seed",
+        "amountEur": 6000000,
+        "investors": [
+          "Amadeus APEX Technology Fund",
+          "Elaia",
+          "LEA Ventures",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/79BF88F2-7406-4E1F-BF09-6423747CA50D"
+      },
+      {
+        "date": "2025-05-08",
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [
+          "Angel Invest Ventures",
+          "Christian Stiebner",
+          "Elias Schneider",
+          "Hans-Jürgen Schmidtke",
+          "Jessica Holzbach",
+          "LEA Partners",
+          "Mario Götze",
+          "Sara Schneider"
+        ],
+        "url": "https://funding.tech.eu/deals/82458884-859E-42C3-9AC0-CF6593B51FA9"
+      }
+    ]
   },
   {
     "id": "seedcamp-revox",
@@ -47675,7 +47705,26 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-08-24",
+        "stage": "Pre-Seed",
+        "amountEur": 2314815,
+        "investors": [
+          "2100 Ventures",
+          "Cocoa VC",
+          "Common Magic",
+          "Connect Ventures",
+          "Roosh Ventures",
+          "Seedcamp",
+          "U.Ventures",
+          "Underline Ventures",
+          "Vesna Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/18D0A8DC-9D46-4B93-86FB-BD2104916C2F"
+      }
+    ]
   },
   {
     "id": "seedcamp-membrane",
@@ -47950,7 +47999,37 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-03-21",
+        "stage": "Seed",
+        "amountEur": 15600000,
+        "investors": [
+          "Costanoa Ventures",
+          "Eric Jang",
+          "Guillermo Rauch",
+          "Nicolas Dessaigne",
+          "Oliver Cameron",
+          "Point Nine",
+          "Seedcamp",
+          "Sunflower Capital",
+          "Wes McKinney"
+        ],
+        "url": "https://funding.tech.eu/deals/1F1981AA-2035-4735-A628-A64436EAC8FB"
+      },
+      {
+        "date": "2022-06-21",
+        "stage": "",
+        "amountEur": 3033175,
+        "investors": [
+          "Angel Investors",
+          "Costanoa Ventures",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/49EB3FD6-B46D-402D-8D38-55D6B9F88F04"
+      }
+    ]
   },
   {
     "id": "seedcamp-popsink",
@@ -47986,7 +48065,22 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-10-01",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Business Angels",
+          "IRIS",
+          "Irregular Expressions",
+          "Seedcamp",
+          "XAnge"
+        ],
+        "url": "https://funding.tech.eu/deals/7CA06E08-795C-4E7E-B20F-3FF6E9A9D4D3"
+      }
+    ]
   },
   {
     "id": "seedcamp-rollee",

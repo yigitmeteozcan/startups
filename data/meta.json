@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-22T19:51:58.273Z",
+  "generatedAt": "2026-12-22T20:04:40.359Z",
   "sources": [
     {
       "name": "500",
       "label": "500 Global",
       "site": "https://500.co/portfolio",
       "count": 2244,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "83 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "yc",
       "label": "Y Combinator",
       "site": "https://www.ycombinator.com/companies",
       "count": 6467,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "44 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "plugandplay",
       "label": "Plug and Play",
       "site": "https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups",
       "count": 5668,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:21:53.306Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": ""
     },
     {
       "name": "techstars",
       "label": "Techstars",
       "site": "https://www.techstars.com/portfolio",
       "count": 5208,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "18 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "cdl",
@@ -43,7 +43,7 @@
       "site": "https://creativedestructionlab.com/companies/",
       "count": 1923,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": ""
     },
     {
@@ -51,45 +51,45 @@
       "label": "Antler",
       "site": "https://www.antler.co/portfolio",
       "count": 1119,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "34 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "startx",
       "label": "StartX",
       "site": "https://startx.com/companies",
-      "count": 875,
+      "count": 876,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
-      "note": ""
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "1 new"
     },
     {
       "name": "sosv",
       "label": "SOSV (HAX, IndieBio)",
       "site": "https://sosv.com/portfolio/",
       "count": 793,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "2 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "ef",
       "label": "Entrepreneur First",
       "site": "https://www.joinef.com/portfolio/",
       "count": 546,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "2 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "parallel18",
       "label": "parallel18",
       "site": "https://parallel18.com/startup-directory/",
-      "count": 526,
+      "count": 527,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
-      "note": "4 junk records rejected"
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "4 junk records rejected; 1 new"
     },
     {
       "name": "alchemist",
@@ -98,7 +98,7 @@
       "count": 515,
       "status": "cached",
       "lastLiveFetch": "2026-12-16T17:26:29.419Z",
-      "note": "not fetched in this run"
+      "note": "returned no usable companies"
     },
     {
       "name": "era",
@@ -106,7 +106,7 @@
       "site": "https://www.eranyc.com/companies/",
       "count": 384,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": ""
     },
     {
@@ -114,18 +114,18 @@
       "label": "Seedcamp",
       "site": "https://seedcamp.com/our-companies/",
       "count": 326,
-      "status": "live",
+      "status": "cached",
       "lastLiveFetch": "2026-12-22T19:36:04.185Z",
-      "note": ""
+      "note": "fetch failed"
     },
     {
       "name": "speedrun",
       "label": "a16z speedrun",
       "site": "https://speedrun.a16z.com/companies",
       "count": 323,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "2 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "startmate",
@@ -133,7 +133,7 @@
       "site": "https://www.startmate.com/portfolio",
       "count": 317,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": "1 junk records rejected"
     },
     {
@@ -142,7 +142,7 @@
       "site": "https://startupwiseguys.com/portfolio/",
       "count": 305,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": ""
     },
     {
@@ -151,7 +151,7 @@
       "site": "https://www.j-startup.go.jp/en/startups/",
       "count": 267,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": ""
     },
     {
@@ -161,25 +161,25 @@
       "count": 229,
       "status": "cached",
       "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "note": "İTÜ Çekirdek directory returned no startups"
     },
     {
       "name": "iterative",
       "label": "Iterative",
       "site": "https://www.iterative.vc/companies",
       "count": 199,
-      "status": "live",
+      "status": "cached",
       "lastLiveFetch": "2026-12-22T19:36:04.185Z",
-      "note": ""
+      "note": "HTTP 403 from https://www.iterative.vc/companies"
     },
     {
       "name": "sparklabs",
       "label": "SparkLabs",
       "site": "https://www.sparklabs.co.kr/en/portfolio",
       "count": 187,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": "1 no longer listed upstream (kept, flagged listed:false)"
     },
     {
       "name": "surge",
@@ -187,7 +187,7 @@
       "site": "https://surge.peakxv.com/",
       "count": 149,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": ""
     },
     {
@@ -196,7 +196,7 @@
       "site": "https://astanahub.com/en/",
       "count": 122,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": ""
     },
     {
@@ -204,9 +204,9 @@
       "label": "Founder Institute",
       "site": "https://fi.co/graduates",
       "count": 101,
-      "status": "cached",
-      "lastLiveFetch": "2026-12-22T14:34:23.265Z",
-      "note": "not fetched in this run"
+      "status": "live",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
+      "note": ""
     },
     {
       "name": "platanus",
@@ -214,7 +214,7 @@
       "site": "https://platan.us/portafolio",
       "count": 93,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": ""
     },
     {
@@ -223,16 +223,16 @@
       "site": "https://thebaobabnetwork.com/portfolio",
       "count": 62,
       "status": "live",
-      "lastLiveFetch": "2026-12-22T19:36:04.185Z",
+      "lastLiveFetch": "2026-12-22T20:04:40.359Z",
       "note": ""
     }
   ],
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
-  "total": 28948,
+  "total": 28950,
   "endpoints": {
     "all": {
-      "count": 28948,
+      "count": 28950,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.csv",
       "xlsx": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.xlsx"
@@ -315,7 +315,7 @@
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/trends.json"
     },
     "search": {
-      "count": 28948,
+      "count": 28950,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/search.json"
     },
     "live": {
@@ -372,7 +372,7 @@
       {
         "name": "startx",
         "slug": "startx",
-        "count": 875,
+        "count": 876,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/startx.json"
       },
       {
@@ -390,7 +390,7 @@
       {
         "name": "parallel18",
         "slug": "parallel18",
-        "count": 526,
+        "count": 527,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/parallel18.json"
       },
       {
@@ -694,7 +694,7 @@
       {
         "name": "StartX",
         "slug": "startx",
-        "count": 875,
+        "count": 876,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/startx.json"
       },
       {
@@ -712,7 +712,7 @@
       {
         "name": "parallel18",
         "slug": "parallel18",
-        "count": 455,
+        "count": 456,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/parallel18.json"
       },
       {

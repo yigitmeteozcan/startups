@@ -67493,8 +67493,8 @@
     "region": "",
     "subregion": "",
     "tags": [
-      "HealthTech & Biotech",
-      "Continental Europe (Amsterdam/Berlin)"
+      "Continental Europe (Amsterdam/Berlin)",
+      "HealthTech & Biotech"
     ],
     "year": 2024,
     "program": "Antler",
@@ -68737,8 +68737,8 @@
     "region": "",
     "subregion": "",
     "tags": [
-      "Enterprise Software & SaaS",
-      "Continental Europe (Amsterdam/Berlin)"
+      "Continental Europe (Amsterdam/Berlin)",
+      "Enterprise Software & SaaS"
     ],
     "year": 2024,
     "program": "Antler",
@@ -69514,12 +69514,12 @@
     "extra": {
       "country": "Singapore"
     },
+    "formerNames": [
+      "JigsawStack"
+    ],
     "country": "Singapore",
     "alsoIn": [
       "yc"
-    ],
-    "formerNames": [
-      "JigsawStack"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -78350,11 +78350,11 @@
     "extra": {
       "country": "UNITED STATES"
     },
-    "country": "United States",
-    "alsoIn": [],
     "teamNotes": [
       "Trashset Technology"
-    ]
+    ],
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "500-metric",
@@ -80170,12 +80170,61 @@
     "alsoIn": []
   },
   {
+    "id": "500-touramigo",
+    "source": "500",
+    "name": "TourAmigo",
+    "description": "Tour Amigo is a smart booking system for tour operators, cruise operators, DMCs to manage end-to-end operations and distribution.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/971363cc-96bb-4aee-89d7-1b4ff060424a.png",
+    "website": "https://touramigo.com",
+    "location": "Australia",
+    "region": "Australia & NZ",
+    "subregion": "",
+    "tags": [
+      "Content"
+    ],
+    "year": 2024,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": false,
+    "stage": "Seed",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Murray Decker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Toby Hughes",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tour-amigo",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Australia"
+    },
+    "country": "Australia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
     "id": "500-videopoint",
     "source": "500",
     "name": "VideoPoint",
-    "description": "Accelerate Revenue Across Every Touchpoint with AI",
-    "logo": "https://founder-hub-public.s3.amazonaws.com/0909b29a-1a03-4cff-bc32-30c97241a73c.png",
-    "website": "https://www.touchpoints.cx/",
+    "description": "Fashion AI Virtual Try-On",
+    "logo": "https://founder-hub-public.s3.amazonaws.com/b0da1b81-e4b8-4aa7-84d2-2dc896fd6634.png",
+    "website": "https://trypoint.ai",
     "location": "UNITED STATES",
     "region": "North America",
     "subregion": "",
@@ -80225,7 +80274,7 @@
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/videopointai",
+      "linkedin": "https://www.linkedin.com/company/trypointai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -80234,58 +80283,7 @@
       "country": "UNITED STATES"
     },
     "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "500-touramigo",
-    "source": "500",
-    "name": "TourAmigo",
-    "description": "Tour Amigo is a smart booking system for tour operators, cruise operators, DMCs to manage end-to-end operations and distribution.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/971363cc-96bb-4aee-89d7-1b4ff060424a.png",
-    "website": "https://touramigo.com",
-    "location": "Australia",
-    "region": "Australia & NZ",
-    "subregion": "",
-    "tags": [
-      "Content"
-    ],
-    "year": 2024,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": false,
-    "stage": "Seed",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Murray Decker",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Toby Hughes",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/tour-amigo",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Australia"
-    },
-    "country": "Australia",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "alsoIn": []
   },
   {
     "id": "500-unitlab-ai",
@@ -92546,7 +92544,34 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-15",
+        "stage": "Seed",
+        "amountEur": 6400000,
+        "investors": [
+          "Ananda Impact Ventures",
+          "Dr. Gordon Sanghera CBE FRS",
+          "Heal Capital",
+          "LANA Ventures",
+          "PUSH VC"
+        ],
+        "url": "https://funding.tech.eu/deals/601AAF86-018F-478D-B6D8-80C8F757B592"
+      },
+      {
+        "date": "2024-10-02",
+        "stage": "",
+        "amountEur": 2500000,
+        "investors": [
+          "AWS",
+          "FFG",
+          "LANA Ventures",
+          "PUSH VC"
+        ],
+        "url": "https://funding.tech.eu/deals/63FDDBF5-B07F-4B09-AA55-FC81B32006A0"
+      }
+    ]
   },
   {
     "id": "cdl-all-day-ta",
@@ -92726,7 +92751,34 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-10-31",
+        "stage": "Seed",
+        "amountEur": 8655011,
+        "investors": [
+          "Alven",
+          "Bpifrance’s Digital Venture fund",
+          "Contrarian Ventures",
+          "Emblem"
+        ],
+        "url": "https://funding.tech.eu/deals/FFE9F408-EB6B-4954-9392-4CD3060ADE18"
+      },
+      {
+        "date": "2024-07-03",
+        "stage": "Pre-Seed",
+        "amountEur": 3700000,
+        "investors": [
+          "Contrarian Ventures",
+          "Emblem",
+          "Julien Chaumond",
+          "Nikolaj Deichmann",
+          "Thomas Clozel"
+        ],
+        "url": "https://funding.tech.eu/deals/881A88E1-09AD-4776-ABE3-5670ABA266A6"
+      }
+    ]
   },
   {
     "id": "cdl-alumapower-corporation",
@@ -95211,7 +95263,32 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-02-19",
+        "stage": "Seed",
+        "amountEur": 2650000,
+        "investors": [
+          "Exor Ventures",
+          "Galaxia",
+          "PiemonteNext",
+          "VC Partners SGR",
+          "Vento",
+          "Vertis SGR"
+        ],
+        "url": "https://funding.tech.eu/deals/364176A3-9986-4E82-95AF-58AF2322F1BE"
+      },
+      {
+        "date": "2023-08-28",
+        "stage": "",
+        "amountEur": 335000,
+        "investors": [
+          "Galaxia"
+        ],
+        "url": "https://funding.tech.eu/deals/C6336A03-C004-4748-8B7C-79639B7DE9EA"
+      }
+    ]
   },
   {
     "id": "cdl-forge-photonics",
@@ -95540,7 +95617,61 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-25",
+        "stage": "Growth/Late",
+        "amountEur": 4572474,
+        "investors": [
+          "Bulava Capital",
+          "Gardar Venture Capital",
+          "Green Flag Ventures",
+          "Next Front Ventures",
+          "Superangel",
+          "Varangians"
+        ],
+        "url": "https://funding.tech.eu/deals/AE837312-14B9-448D-B7AA-B53ABEA74456"
+      },
+      {
+        "date": "2025-12-19",
+        "stage": "",
+        "amountEur": 2134563,
+        "investors": [
+          "Arnaud Dassier",
+          "Big Defence",
+          "Bulava Capital",
+          "Dave Morgan",
+          "Freedom Fund",
+          "Green Flag Ventures",
+          "James Francis",
+          "Nezlamni fund",
+          "UA 1",
+          "United Angels Network",
+          "Varangians",
+          "VYTACH"
+        ],
+        "url": "https://funding.tech.eu/deals/B5420844-C934-49AC-91F6-0BCE9712B39A"
+      },
+      {
+        "date": "2025-01-22",
+        "stage": "",
+        "amountEur": 359092,
+        "investors": [
+          "United Angels VC"
+        ],
+        "url": "https://funding.tech.eu/deals/5E085D87-6BDB-4B16-84BB-16410CFA19C9"
+      },
+      {
+        "date": "2024-03-11",
+        "stage": "",
+        "amountEur": 480505,
+        "investors": [
+          "new angel team"
+        ],
+        "url": "https://funding.tech.eu/deals/27CAA9CD-27FB-49C5-9886-412CDDE8C892"
+      }
+    ]
   },
   {
     "id": "cdl-hormony",
@@ -96190,7 +96321,22 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-05-28",
+        "stage": "",
+        "amountEur": 5500000,
+        "investors": [
+          "Angel Investors",
+          "Entrepreneur First",
+          "HCVC",
+          "Saras Capital",
+          "Verve Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DB284649-E7E4-48F1-B418-4E1943FC0023"
+      }
+    ]
   },
   {
     "id": "cdl-lantern-laboratory-inc",
@@ -96594,7 +96740,34 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-09",
+        "stage": "Seed",
+        "amountEur": 6000000,
+        "investors": [
+          "Cherry Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/45246B21-B410-4E8D-B4C9-9B902E30DE84"
+      },
+      {
+        "date": "2025-11-27",
+        "stage": "Seed",
+        "amountEur": 5300000,
+        "investors": [
+          "Auxxo Female Catalyst Fund",
+          "BAB Beteiligungs- und Managementgesellschaft Bremen",
+          "High-Tech Gründerfonds (HTGF)",
+          "Lightfield Equity",
+          "nwk | nwu Beteiligungsgesellschaften der Sparkasse Bremen",
+          "Oslo Venture Company",
+          "Sentris Capital",
+          "SpaceFounders"
+        ],
+        "url": "https://funding.tech.eu/deals/E2E8F7A3-5018-4F18-AEDB-31EEB190B7F1"
+      }
+    ]
   },
   {
     "id": "cdl-materia-bioworks-inc",
@@ -96704,7 +96877,37 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-23",
+        "stage": "Seed",
+        "amountEur": 6000000,
+        "investors": [
+          "Dennis Bemmann",
+          "Dutch Founders Fund",
+          "Johannes Ditterich",
+          "Keen Venture Partners",
+          "Martina Pfeifer",
+          "Michael Brehm",
+          "Smedvig Ventures",
+          "Wecken & Cie"
+        ],
+        "url": "https://funding.tech.eu/deals/44E09181-0266-4747-B5E7-C77A1C6E030C"
+      },
+      {
+        "date": "2024-06-18",
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [
+          "Dutch Founders Fund (DFF)",
+          "Keen Venture Partners",
+          "Samen Slimmer",
+          "Slimmer AI"
+        ],
+        "url": "https://funding.tech.eu/deals/48F80B6D-AE40-4BF0-83AB-8F8D79A13B46"
+      }
+    ]
   },
   {
     "id": "cdl-mindmirror-inc",
@@ -97646,7 +97849,21 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-08-07",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Akka",
+          "Demium Capital",
+          "Id4 ventures",
+          "Starburst Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B6A7D2CA-EF87-4484-8FCD-1A149815C480"
+      }
+    ]
   },
   {
     "id": "cdl-orbits-oncology",
@@ -97760,7 +97977,22 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-04-24",
+        "stage": "Seed",
+        "amountEur": 4678363,
+        "investors": [
+          "Ahren Innovation Capital",
+          "Antonio Pellicer",
+          "Blue Wire Capital",
+          "Creator Fund",
+          "Local Globe"
+        ],
+        "url": "https://funding.tech.eu/deals/9091245D-4D44-4F8E-BDFC-1A8AD53915C2"
+      }
+    ]
   },
   {
     "id": "cdl-oxylus-energy",
@@ -100370,7 +100602,18 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-06-29",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Iron Wolf Capital (IWC)"
+        ],
+        "url": "https://funding.tech.eu/deals/A9A006FB-B32F-43C9-A057-0538350906E5"
+      }
+    ]
   },
   {
     "id": "cdl-virasoft",
@@ -100697,7 +100940,35 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-07-28",
+        "stage": "Seed",
+        "amountEur": 22433360,
+        "investors": [
+          "Existing investors",
+          "Extantia Capital",
+          "Firgun Ventures",
+          "FORWARD.one",
+          "Quantonation"
+        ],
+        "url": "https://funding.tech.eu/deals/8B0B4720-5889-4E82-A19B-CDE939CC1646"
+      },
+      {
+        "date": "2025-01-23",
+        "stage": "Seed",
+        "amountEur": 4036909,
+        "investors": [
+          "First Momentum Ventures",
+          "Founderful",
+          "Onsight Ventures",
+          "QAI Ventures",
+          "SquareOne"
+        ],
+        "url": "https://funding.tech.eu/deals/02B40EBC-40D1-402B-9F40-A2789093E15D"
+      }
+    ]
   },
   {
     "id": "era-10clear",
@@ -101644,7 +101915,34 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-30",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "100IN",
+          "Fair Capital Impact Fund",
+          "Rise PropTech Fund",
+          "Seeder Fund",
+          "Uneti Ventures",
+          "Volve Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/EAEB8B8D-7EF3-4B15-A9E8-AD5646F7B10F"
+      },
+      {
+        "date": "2024-12-18",
+        "stage": "",
+        "amountEur": 952744,
+        "investors": [
+          "Angel Investors",
+          "Seeder Fund",
+          "Volve Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E9A17708-3FF6-4209-9F17-E18C3550E8EE"
+      }
+    ]
   },
   {
     "id": "era-octozi",
@@ -102279,7 +102577,21 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-07-14",
+        "stage": "",
+        "amountEur": 7200000,
+        "investors": [
+          "Angel Investors",
+          "Crane",
+          "Newion",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/7066C800-FB34-4D92-AB05-6FBE02343675"
+      }
+    ]
   },
   {
     "id": "seedcamp-plakar",
@@ -102315,7 +102627,27 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-05-15",
+        "stage": "Pre-Seed",
+        "amountEur": 2682164,
+        "investors": [
+          "Alexandre Yazdi",
+          "Angel Investors",
+          "Galion.exe",
+          "HelloWorld",
+          "IrregularExpression",
+          "Kima Ventures",
+          "Olivier Pomel",
+          "OPRTRS",
+          "Seedcamp",
+          "Solomon Hykes"
+        ],
+        "url": "https://funding.tech.eu/deals/4DBABAFB-D167-4CD0-B5A5-7668C09B9030"
+      }
+    ]
   },
   {
     "id": "seedcamp-assora",
@@ -102647,7 +102979,21 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-30",
+        "stage": "Series A",
+        "amountEur": 12775743,
+        "investors": [
+          "Angel Investors",
+          "Crane Venture Partners",
+          "Dr. Thomas Wolf",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/64029F0C-1E5B-447A-B6C2-F0EC06E1E25E"
+      }
+    ]
   },
   {
     "id": "seedcamp-miru-labs",
@@ -106125,244 +106471,6 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-wayak",
-    "source": "platanus",
-    "name": "Wayak",
-    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
-    "logo": "",
-    "website": "https://wayak.io",
-    "sourceUrl": "https://platan.us/startups/wayak",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-artu",
-    "source": "platanus",
-    "name": "Artu",
-    "description": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
-    "logo": "",
-    "website": "https://artu.ai",
-    "sourceUrl": "https://platan.us/startups/artu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-comos",
-    "source": "platanus",
-    "name": "comOS",
-    "description": "comOS es el sistema operativo de comunicaciones que conecta a tu equipo humano con empleados IA 24/7 en una plataforma omnicanal. Nuestros empleados IA automatizan el proceso comercial: realizan llamadas y conversaciones por WhatsApp por ti, califican prospectos, completan datos en el CRM, responden dudas en segundos y disparan acciones automáticas. Con comOS, multiplicas la capacidad de tu equipo sin sumar equipo.",
-    "logo": "",
-    "website": "https://www.comos.ai/",
-    "sourceUrl": "https://platan.us/startups/comos",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-movana",
-    "source": "platanus",
-    "name": "Movana",
-    "description": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
-    "logo": "",
-    "website": "https://www.movana.io/",
-    "sourceUrl": "https://platan.us/startups/movana",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-jaro",
-    "source": "platanus",
-    "name": "JARO",
-    "description": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
-    "logo": "",
-    "website": "https://www.jaro.mx",
-    "sourceUrl": "https://platan.us/startups/jaro",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-horizon",
-    "source": "platanus",
-    "name": "Horizon",
-    "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
-    "logo": "",
-    "website": "https://www.usehorizon.ai/",
-    "sourceUrl": "https://platan.us/startups/horizon",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Uruguay"
-    },
-    "country": "Uruguay",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-kapso",
-    "source": "platanus",
-    "name": "Kapso",
-    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
-    "logo": "",
-    "website": "https://www.kapso.ai/",
-    "sourceUrl": "https://platan.us/startups/kapso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
     "id": "platanus-lici",
     "source": "platanus",
     "name": "Lici",
@@ -106397,189 +106505,19 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-superposition-labs",
+    "id": "platanus-jaro",
     "source": "platanus",
-    "name": "Superposition Labs",
-    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
+    "name": "JARO",
+    "description": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
     "logo": "",
-    "website": "https://superposition.company",
-    "sourceUrl": "https://platan.us/startups/signature-api",
+    "website": "https://www.jaro.mx",
+    "sourceUrl": "https://platan.us/startups/jaro",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [],
     "year": 2024,
     "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-felz",
-    "source": "platanus",
-    "name": "Felz",
-    "description": "Felz está construyendo la red más grande de mini-markets híper locales en América Latina adquiriendo tiendas de abarrotes existentes y mejorándolas con tecnología.",
-    "logo": "",
-    "website": "https://www.tiendasfelz.com/",
-    "sourceUrl": "https://platan.us/startups/felz",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-meefi",
-    "source": "platanus",
-    "name": "Meefi",
-    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
-    "logo": "",
-    "website": "https://meefi.io",
-    "sourceUrl": "https://platan.us/startups/meefi",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-strade",
-    "source": "platanus",
-    "name": "Strade",
-    "description": "STRADE is the first Sneakers marketplace in Latin America. In Mexico alone, the market is already worth over $1.8 billion USD, with over 9 million Sneakers sold in 2023. We make buying Sneakers online easy and safe, by offering thousands of purchasing options in one place, verifying the authenticity of each product, and providing an extra sales channel for all vendors.",
-    "logo": "",
-    "website": "https://stradeworld.com",
-    "sourceUrl": "https://platan.us/startups/strade",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-runni",
-    "source": "platanus",
-    "name": "Runni",
-    "description": "En Runni estamos electrificando el delivery de última milla. Alquilamos e-bikes con estaciones de intercambio de batería a repartidores de plataformas como Rappi, UberEats o Didifood. Con nuestro servicio los repartidores logran aumentar sus ingresos hasta en un 80%.",
-    "logo": "",
-    "website": "https://www.runni.co/",
-    "sourceUrl": "https://platan.us/startups/runni",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "country": "Colombia",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-onda",
-    "source": "platanus",
-    "name": "Onda",
-    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
-    "logo": "",
-    "website": "https://www.onda.lol",
-    "sourceUrl": "https://platan.us/startups/onda",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-1",
     "programSlugs": [
       "platanus"
     ],
@@ -106635,6 +106573,40 @@
     "alsoIn": []
   },
   {
+    "id": "platanus-felz",
+    "source": "platanus",
+    "name": "Felz",
+    "description": "Felz está construyendo la red más grande de mini-markets híper locales en América Latina adquiriendo tiendas de abarrotes existentes y mejorándolas con tecnología.",
+    "logo": "",
+    "website": "https://www.tiendasfelz.com/",
+    "sourceUrl": "https://platan.us/startups/felz",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
     "id": "platanus-cuidapet",
     "source": "platanus",
     "name": "CuidaPet",
@@ -106669,6 +106641,380 @@
     "alsoIn": []
   },
   {
+    "id": "platanus-wasabil",
+    "source": "platanus",
+    "name": "Wasabil",
+    "description": "Wasabil es un SaaS B2B que automatiza la emisión de facturas y documentos tributarios, ayudando a la optimizacion de impuestos y recursos de la empresa. Se integra fácilmente con tus facturadores electrónicos y servicios digitales, asegurando el cumplimiento normativo y respaldando cada invoice generado.",
+    "logo": "",
+    "website": "https://wasabil.com",
+    "sourceUrl": "https://platan.us/startups/wasabil",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-wayak",
+    "source": "platanus",
+    "name": "Wayak",
+    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
+    "logo": "",
+    "website": "https://wayak.io",
+    "sourceUrl": "https://platan.us/startups/wayak",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-grupalia",
+    "source": "platanus",
+    "name": "Grupalia",
+    "description": "Grupalia provides digital group loans for micro-entrepreneurs in Latin America. Currently, over 6M people in Mexico use group loans, a formal version of the \"tanda\", making it a US$5B underserved market and +$25B for LatAm. Despite its low risk, obtaining one is still an offline, time-consuming and expensive process. Grupalia redesigned the group lending experience to be online, more affordable and 4x faster than traditional offerings.",
+    "logo": "",
+    "website": "https://creditogrupalia.com/",
+    "sourceUrl": "https://platan.us/startups/grupalia",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-kapso",
+    "source": "platanus",
+    "name": "Kapso",
+    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
+    "logo": "",
+    "website": "https://www.kapso.ai/",
+    "sourceUrl": "https://platan.us/startups/kapso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-meefi",
+    "source": "platanus",
+    "name": "Meefi",
+    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
+    "logo": "",
+    "website": "https://meefi.io",
+    "sourceUrl": "https://platan.us/startups/meefi",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-horizon",
+    "source": "platanus",
+    "name": "Horizon",
+    "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
+    "logo": "",
+    "website": "https://www.usehorizon.ai/",
+    "sourceUrl": "https://platan.us/startups/horizon",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Uruguay"
+    },
+    "country": "Uruguay",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-runni",
+    "source": "platanus",
+    "name": "Runni",
+    "description": "En Runni estamos electrificando el delivery de última milla. Alquilamos e-bikes con estaciones de intercambio de batería a repartidores de plataformas como Rappi, UberEats o Didifood. Con nuestro servicio los repartidores logran aumentar sus ingresos hasta en un 80%.",
+    "logo": "",
+    "website": "https://www.runni.co/",
+    "sourceUrl": "https://platan.us/startups/runni",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "country": "Colombia",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-movana",
+    "source": "platanus",
+    "name": "Movana",
+    "description": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
+    "logo": "",
+    "website": "https://www.movana.io/",
+    "sourceUrl": "https://platan.us/startups/movana",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-superposition-labs",
+    "source": "platanus",
+    "name": "Superposition Labs",
+    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
+    "logo": "",
+    "website": "https://superposition.company",
+    "sourceUrl": "https://platan.us/startups/signature-api",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-comos",
+    "source": "platanus",
+    "name": "comOS",
+    "description": "comOS es el sistema operativo de comunicaciones que conecta a tu equipo humano con empleados IA 24/7 en una plataforma omnicanal. Nuestros empleados IA automatizan el proceso comercial: realizan llamadas y conversaciones por WhatsApp por ti, califican prospectos, completan datos en el CRM, responden dudas en segundos y disparan acciones automáticas. Con comOS, multiplicas la capacidad de tu equipo sin sumar equipo.",
+    "logo": "",
+    "website": "https://www.comos.ai/",
+    "sourceUrl": "https://platan.us/startups/comos",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-artu",
+    "source": "platanus",
+    "name": "Artu",
+    "description": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "logo": "",
+    "website": "https://artu.ai",
+    "sourceUrl": "https://platan.us/startups/artu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
     "id": "platanus-fireflux",
     "source": "platanus",
     "name": "Fireflux",
@@ -106676,6 +107022,74 @@
     "logo": "",
     "website": "https://fireflux.app",
     "sourceUrl": "https://platan.us/startups/utomata",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-onda",
+    "source": "platanus",
+    "name": "Onda",
+    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
+    "logo": "",
+    "website": "https://www.onda.lol",
+    "sourceUrl": "https://platan.us/startups/onda",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-strade",
+    "source": "platanus",
+    "name": "Strade",
+    "description": "STRADE is the first Sneakers marketplace in Latin America. In Mexico alone, the market is already worth over $1.8 billion USD, with over 9 million Sneakers sold in 2023. We make buying Sneakers online easy and safe, by offering thousands of purchasing options in one place, verifying the authenticity of each product, and providing an extra sales channel for all vendors.",
+    "logo": "",
+    "website": "https://stradeworld.com",
+    "sourceUrl": "https://platan.us/startups/strade",
     "location": "",
     "region": "",
     "subregion": "",
@@ -106744,74 +107158,6 @@
     "logo": "",
     "website": "https://www.gopa.mx/",
     "sourceUrl": "https://platan.us/startups/gopa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-wasabil",
-    "source": "platanus",
-    "name": "Wasabil",
-    "description": "Wasabil es un SaaS B2B que automatiza la emisión de facturas y documentos tributarios, ayudando a la optimizacion de impuestos y recursos de la empresa. Se integra fácilmente con tus facturadores electrónicos y servicios digitales, asegurando el cumplimiento normativo y respaldando cada invoice generado.",
-    "logo": "",
-    "website": "https://wasabil.com",
-    "sourceUrl": "https://platan.us/startups/wasabil",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-grupalia",
-    "source": "platanus",
-    "name": "Grupalia",
-    "description": "Grupalia provides digital group loans for micro-entrepreneurs in Latin America. Currently, over 6M people in Mexico use group loans, a formal version of the \"tanda\", making it a US$5B underserved market and +$25B for LatAm. Despite its low risk, obtaining one is still an offline, time-consuming and expensive process. Grupalia redesigned the group lending experience to be online, more affordable and 4x faster than traditional offerings.",
-    "logo": "",
-    "website": "https://creditogrupalia.com/",
-    "sourceUrl": "https://platan.us/startups/grupalia",
     "location": "",
     "region": "",
     "subregion": "",

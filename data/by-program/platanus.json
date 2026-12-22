@@ -1,12 +1,12 @@
 [
   {
-    "id": "platanus-cero",
+    "id": "platanus-mirlo",
     "source": "platanus",
-    "name": "Cero",
-    "description": "En Cero nos aseguramos de que los pacientes lleguen a su hora médica, preparados y a tiempo, abriendo un canal de comunicación efectivo entre los centros de salud y los pacientes.",
+    "name": "Mirlo",
+    "description": "",
     "logo": "",
-    "website": "https://www.cero.ai/",
-    "sourceUrl": "https://www.cero.ai/",
+    "website": "https://mirlo.mx/",
+    "sourceUrl": "https://mirlo.mx/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -22,7 +22,41 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/ceroai",
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-soyio",
+    "source": "platanus",
+    "name": "Soyio",
+    "description": "Soyio es una plataforma modular para cumplir con la ley de datos personales",
+    "logo": "",
+    "website": "https://soyio.id/",
+    "sourceUrl": "https://soyio.id/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Platanus",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -31,11 +65,7 @@
       "country": "Chile"
     },
     "country": "Chile",
-    "alsoIn": [
-      "yc"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "alsoIn": []
   },
   {
     "id": "platanus-boom",
@@ -77,13 +107,13 @@
     "contactEmail": "hello@useboom.ai"
   },
   {
-    "id": "platanus-shinkansen",
+    "id": "platanus-taxflow",
     "source": "platanus",
-    "name": "Shinkansen",
-    "description": "Automatizamos el movimiento de la plata, para empresas.",
+    "name": "Taxflow",
+    "description": "AI tax preparation agents for tax firms in the US.",
     "logo": "",
-    "website": "https://shinkansen.finance",
-    "sourceUrl": "https://shinkansen.finance/",
+    "website": "https://jointaxflow.ai",
+    "sourceUrl": "https://jointaxflow.ai/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -105,43 +135,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "United States"
     },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-mirlo",
-    "source": "platanus",
-    "name": "Mirlo",
-    "description": "",
-    "logo": "",
-    "website": "https://mirlo.mx/",
-    "sourceUrl": "https://mirlo.mx/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -179,13 +175,51 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-soyio",
+    "id": "platanus-cero",
     "source": "platanus",
-    "name": "Soyio",
-    "description": "Soyio es una plataforma modular para cumplir con la ley de datos personales",
+    "name": "Cero",
+    "description": "En Cero nos aseguramos de que los pacientes lleguen a su hora médica, preparados y a tiempo, abriendo un canal de comunicación efectivo entre los centros de salud y los pacientes.",
     "logo": "",
-    "website": "https://soyio.id/",
-    "sourceUrl": "https://soyio.id/",
+    "website": "https://www.cero.ai/",
+    "sourceUrl": "https://www.cero.ai/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Platanus",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ceroai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": [
+      "yc"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "platanus-shinkansen",
+    "source": "platanus",
+    "name": "Shinkansen",
+    "description": "Automatizamos el movimiento de la plata, para empresas.",
+    "logo": "",
+    "website": "https://shinkansen.finance",
+    "sourceUrl": "https://shinkansen.finance/",
     "location": "",
     "region": "",
     "subregion": "",
@@ -210,40 +244,6 @@
       "country": "Chile"
     },
     "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-taxflow",
-    "source": "platanus",
-    "name": "Taxflow",
-    "description": "AI tax preparation agents for tax firms in the US.",
-    "logo": "",
-    "website": "https://jointaxflow.ai",
-    "sourceUrl": "https://jointaxflow.ai/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
     "alsoIn": []
   }
 ]

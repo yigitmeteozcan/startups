@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 28,948 startups funded by the world's top accelerators.</b><br>
+  <b>The free, open API for 28,950 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
@@ -48,7 +48,7 @@ Accelerator portfolios are scattered across a dozen different websites, each wit
 - **Ship apps and dashboards** — a free, stable JSON API with no key, no rate limits and no scraping on your side.
 - **Train and evaluate models** — a labelled dataset of real companies with descriptions, industries and outcomes (companies in several portfolios are linked via `alsoIn`).
 
-**Sources:** [Y Combinator](https://www.ycombinator.com/companies) (6,467) · [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) (5,668) · [Techstars](https://www.techstars.com/portfolio) (5,208) · [500 Global](https://500.co/portfolio) (2,244) · [Creative Destruction Lab](https://creativedestructionlab.com/companies/) (1,923) · [Antler](https://www.antler.co/portfolio) (1,119) · [StartX](https://startx.com/companies) (875) · [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) (793) · [Entrepreneur First](https://www.joinef.com/portfolio/) (546) · [parallel18](https://parallel18.com/startup-directory/) (526) · [Alchemist](https://www.alchemistaccelerator.com/portfolio) (515) · [ERA](https://www.eranyc.com/companies/) (384) · [Seedcamp](https://seedcamp.com/our-companies/) (326) · [a16z speedrun](https://speedrun.a16z.com/companies) (323) · [Startmate](https://www.startmate.com/portfolio) (317) · [Startup Wise Guys](https://startupwiseguys.com/portfolio/) (305) · [J-Startup](https://www.j-startup.go.jp/en/startups/) (267) · [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) (229) · [Iterative](https://www.iterative.vc/companies) (199) · [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) (187) · [Surge (Peak XV)](https://surge.peakxv.com/) (149) · [Astana Hub](https://astanahub.com/en/) (122) · [Founder Institute](https://fi.co/graduates) (101) · [Platanus](https://platan.us/portafolio) (93) · [Baobab Network](https://thebaobabnetwork.com/portfolio) (62)
+**Sources:** [Y Combinator](https://www.ycombinator.com/companies) (6,467) · [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) (5,668) · [Techstars](https://www.techstars.com/portfolio) (5,208) · [500 Global](https://500.co/portfolio) (2,244) · [Creative Destruction Lab](https://creativedestructionlab.com/companies/) (1,923) · [Antler](https://www.antler.co/portfolio) (1,119) · [StartX](https://startx.com/companies) (876) · [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) (793) · [Entrepreneur First](https://www.joinef.com/portfolio/) (546) · [parallel18](https://parallel18.com/startup-directory/) (527) · [Alchemist](https://www.alchemistaccelerator.com/portfolio) (515) · [ERA](https://www.eranyc.com/companies/) (384) · [Seedcamp](https://seedcamp.com/our-companies/) (326) · [a16z speedrun](https://speedrun.a16z.com/companies) (323) · [Startmate](https://www.startmate.com/portfolio) (317) · [Startup Wise Guys](https://startupwiseguys.com/portfolio/) (305) · [J-Startup](https://www.j-startup.go.jp/en/startups/) (267) · [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) (229) · [Iterative](https://www.iterative.vc/companies) (199) · [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) (187) · [Surge (Peak XV)](https://surge.peakxv.com/) (149) · [Astana Hub](https://astanahub.com/en/) (122) · [Founder Institute](https://fi.co/graduates) (101) · [Platanus](https://platan.us/portafolio) (93) · [Baobab Network](https://thebaobabnetwork.com/portfolio) (62)
 
 ### 📥 Go through startups like an inbox
 
@@ -104,10 +104,10 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [500 Global](https://500.co/portfolio) | 2,244 | 694 | 30.9% | 18 | 77 | United States | 2009–2026 | 5,221 |
 | [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 21 | 1.1% | 2 | 30 | United States | 2012–2025 | 0 |
 | [Antler](https://www.antler.co/portfolio) | 1,119 | 3 | 0.3% | 2 | 25 | United States | 2018–2026 | 0 |
-| [StartX](https://startx.com/companies) | 875 | 26 | 3.0% | 3 | 9 | United States | — | 0 |
+| [StartX](https://startx.com/companies) | 876 | 26 | 3.0% | 3 | 9 | United States | — | 0 |
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 44 | 5.5% | 5 | 50 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 2 | 0.4% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
-| [parallel18](https://parallel18.com/startup-directory/) | 526 | 5 | 1.0% | 0 | 14 | United States | — | 0 |
+| [parallel18](https://parallel18.com/startup-directory/) | 527 | 5 | 0.9% | 0 | 14 | United States | — | 0 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 0 | 34 | United States | 2012–2026 | 1,020 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | 49 | 12.8% | 0 | 3 | United States | 2011–2026 | 775 |
 | [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 7 | 2.1% | 2 | 7 | United Kingdom | 2007–2026 | 0 |
@@ -130,7 +130,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-22**
 
-- **28,948** companies across **25** portfolio sources
+- **28,950** companies across **25** portfolio sources
 - **679** accelerator programs / cohorts
 - **707** industry verticals
 - **125** countries · **104** world regions, across **31** cohort years
@@ -141,29 +141,29 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 | Source | Companies | Status | Last live fetch |
 |---|---|---|---|
-| [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | ⚠️ cached | 2026-12-22 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2026-12-22 |
-| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ⚠️ cached | 2026-12-22 |
-| [500 Global](https://500.co/portfolio) | 2,244 | ⚠️ cached | 2026-12-22 |
+| [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | ✅ live | 2026-12-22 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ✅ live | 2026-12-22 |
+| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-22 |
+| [500 Global](https://500.co/portfolio) | 2,244 | ✅ live | 2026-12-22 |
 | [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2026-12-22 |
-| [Antler](https://www.antler.co/portfolio) | 1,119 | ⚠️ cached | 2026-12-22 |
-| [StartX](https://startx.com/companies) | 875 | ✅ live | 2026-12-22 |
-| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ⚠️ cached | 2026-12-22 |
-| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ⚠️ cached | 2026-12-22 |
-| [parallel18](https://parallel18.com/startup-directory/) | 526 | ✅ live | 2026-12-22 |
+| [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-22 |
+| [StartX](https://startx.com/companies) | 876 | ✅ live | 2026-12-22 |
+| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ✅ live | 2026-12-22 |
+| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-22 |
+| [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-22 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | ⚠️ cached | 2026-12-16 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | ✅ live | 2026-12-22 |
-| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ✅ live | 2026-12-22 |
-| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ⚠️ cached | 2026-12-22 |
+| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ⚠️ cached | 2026-12-22 |
+| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-22 |
 | [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2026-12-22 |
 | [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-22 |
 | [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2026-12-22 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ⚠️ cached | 2026-12-22 |
-| [Iterative](https://www.iterative.vc/companies) | 199 | ✅ live | 2026-12-22 |
-| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ⚠️ cached | 2026-12-22 |
+| [Iterative](https://www.iterative.vc/companies) | 199 | ⚠️ cached | 2026-12-22 |
+| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-22 |
 | [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-22 |
 | [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-22 |
-| [Founder Institute](https://fi.co/graduates) | 101 | ⚠️ cached | 2026-12-22 |
+| [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-22 |
 | [Platanus](https://platan.us/portafolio) | 93 | ✅ live | 2026-12-22 |
 | [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2026-12-22 |
 
@@ -180,7 +180,7 @@ curl https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/yc.
 # just the unicorns
 curl https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/unicorns.json
 
-# everything (28,948 companies)
+# everything (28,950 companies)
 curl https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json
 ```
 
@@ -365,10 +365,10 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | 500 | 2244 | [`by-source/500.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/500.json) |
 | cdl | 1923 | [`by-source/cdl.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/cdl.json) |
 | antler | 1119 | [`by-source/antler.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/antler.json) |
-| startx | 875 | [`by-source/startx.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/startx.json) |
+| startx | 876 | [`by-source/startx.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/startx.json) |
 | sosv | 793 | [`by-source/sosv.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/sosv.json) |
 | ef | 546 | [`by-source/ef.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/ef.json) |
-| parallel18 | 526 | [`by-source/parallel18.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/parallel18.json) |
+| parallel18 | 527 | [`by-source/parallel18.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/parallel18.json) |
 | alchemist | 515 | [`by-source/alchemist.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/alchemist.json) |
 | era | 384 | [`by-source/era.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/era.json) |
 | seedcamp | 326 | [`by-source/seedcamp.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/seedcamp.json) |
@@ -1404,10 +1404,10 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Plug and Play | 5668 | [`by-program/plug-and-play.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/plug-and-play.json) |
 | 500 Global | 1403 | [`by-program/500-global.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/500-global.json) |
 | Antler | 1119 | [`by-program/antler.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/antler.json) |
-| StartX | 875 | [`by-program/startx.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/startx.json) |
+| StartX | 876 | [`by-program/startx.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/startx.json) |
 | Entrepreneur First | 546 | [`by-program/entrepreneur-first.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/entrepreneur-first.json) |
 | Creative Destruction Lab Toronto | 496 | [`by-program/creative-destruction-lab-toronto.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/creative-destruction-lab-toronto.json) |
-| parallel18 | 455 | [`by-program/parallel18.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/parallel18.json) |
+| parallel18 | 456 | [`by-program/parallel18.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/parallel18.json) |
 | YC Winter 2022 | 401 | [`by-program/yc-winter-2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/yc-winter-2022.json) |
 | YC Summer 2021 | 390 | [`by-program/yc-summer-2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/yc-summer-2021.json) |
 | YC Winter 2021 | 337 | [`by-program/yc-winter-2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/yc-winter-2021.json) |

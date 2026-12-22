@@ -23345,6 +23345,7 @@
       "500"
     ],
     "isExit": true,
+    "status": "acquired",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -23374,8 +23375,7 @@
       "era",
       "startx",
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "500-cosy",
@@ -24899,12 +24899,12 @@
     "extra": {
       "country": "South Korea"
     },
+    "teamNotes": [
+      "H2O IR"
+    ],
     "country": "South Korea",
     "alsoIn": [
       "sparklabs"
-    ],
-    "teamNotes": [
-      "H2O IR"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -29945,11 +29945,11 @@
     "extra": {
       "country": "Malaysia"
     },
-    "country": "Malaysia",
-    "alsoIn": [],
     "teamNotes": [
       "Worq Space Investor Relation Not Needed"
     ],
+    "country": "Malaysia",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -37005,11 +37005,11 @@
     "extra": {
       "country": "Canada"
     },
-    "country": "Canada",
-    "alsoIn": [],
     "formerNames": [
       "FreshSpoke"
-    ]
+    ],
+    "country": "Canada",
+    "alsoIn": []
   },
   {
     "id": "sosv-foodmarble",
@@ -39332,11 +39332,11 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "formerNames": [
       "Sun Genomics"
-    ]
+    ],
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "sosv-halla",
@@ -39508,11 +39508,11 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "formerNames": [
       "sRNAlytics"
-    ]
+    ],
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "sosv-elephant-robotics",
@@ -44911,7 +44911,51 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-12-17",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "212 NexT",
+          "ACT Venture partners",
+          "Atlas Ventures",
+          "Driventure",
+          "Force Over Mass Capital",
+          "IQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/F4A1D93A-1A7C-486B-BCAD-85D8897251F1"
+      },
+      {
+        "date": "2023-10-19",
+        "stage": "Series A",
+        "amountEur": 8050767,
+        "investors": [
+          "IQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E152CEDB-A86D-4A7D-9030-C829F36E0192"
+      },
+      {
+        "date": "2022-06-09",
+        "stage": "",
+        "amountEur": 2978684,
+        "investors": [
+          "ACT Venture partners",
+          "SuperSeed Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/39408F70-9EBD-4266-B43C-FAAB381E09F3"
+      },
+      {
+        "date": "2021-02-09",
+        "stage": "Seed",
+        "amountEur": 829000,
+        "investors": [
+          "SuperSeed Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4CFB3960-27F9-4334-F617-08D91092C887"
+      }
+    ]
   },
   {
     "id": "startupwiseguys-publicfast",

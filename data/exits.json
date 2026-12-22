@@ -80419,10 +80419,10 @@
     "extra": {
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "status": "acquired",
     "acquirer": "OpenSend",
+    "country": "United States",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -80458,11 +80458,11 @@
     "extra": {
       "country": "United States"
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -81846,6 +81846,7 @@
       "500"
     ],
     "isExit": true,
+    "status": "acquired",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -81875,8 +81876,7 @@
       "era",
       "startx",
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "500-creative-market",
@@ -83004,12 +83004,12 @@
     "extra": {
       "country": "South Korea"
     },
+    "teamNotes": [
+      "H2O IR"
+    ],
     "country": "South Korea",
     "alsoIn": [
       "sparklabs"
-    ],
-    "teamNotes": [
-      "H2O IR"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -84578,11 +84578,11 @@
     "extra": {
       "country": "Ireland"
     },
-    "country": "Ireland",
-    "alsoIn": [],
     "teamNotes": [
       "Newswhip Legal Team"
     ],
+    "country": "Ireland",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -87513,6 +87513,7 @@
     ],
     "isExit": true,
     "stage": "Seed",
+    "status": "acquired",
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -87550,8 +87551,7 @@
     "country": "Singapore",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "500-yoderm",
@@ -88732,6 +88732,53 @@
     "alsoIn": []
   },
   {
+    "id": "500-beeline-bikes",
+    "source": "500",
+    "name": "Beeline Bikes",
+    "description": "Provider of an online mobile bike shop intended to reinvent how people interact with bike shops. The company's bike shop includes a technology platform, support infrastructure and supply chain, enabling customers to schedule a visit at the time and location of their choosing.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/43b372cc-3d1d-47bf-a94e-5f410ea04856.png",
+    "website": "https://beelinebikes.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2014,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Andy Jeffrey",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Peter Buhl",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "500-restar",
     "source": "500",
     "name": "RestAR",
@@ -88781,53 +88828,6 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
-  },
-  {
-    "id": "500-beeline-bikes",
-    "source": "500",
-    "name": "Beeline Bikes",
-    "description": "Provider of an online mobile bike shop intended to reinvent how people interact with bike shops. The company's bike shop includes a technology platform, support infrastructure and supply chain, enabling customers to schedule a visit at the time and location of their choosing.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/43b372cc-3d1d-47bf-a94e-5f410ea04856.png",
-    "website": "https://beelinebikes.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Mobility"
-    ],
-    "year": 2014,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Andy Jeffrey",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Peter Buhl",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
     "alsoIn": []
   },
   {
@@ -89374,6 +89374,46 @@
     "alsoIn": []
   },
   {
+    "id": "500-source-beauty",
+    "source": "500",
+    "name": "Source Beauty",
+    "description": "Operator of a beauty e-commerce platform intended to provide the best skincare, makeup, fragrances, and health products in the market. The company's platform seeks out the best skincare and makeup products and acts as a hub of information, enabling users to make well-informed and cost-saving purchases.",
+    "logo": "",
+    "website": "https://www.sourcebeauty.me",
+    "location": "Netherlands",
+    "region": "Europe",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Lydia Schoonderbeek",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
     "id": "500-haawk",
     "source": "500",
     "name": "HAAWK",
@@ -89415,46 +89455,6 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-source-beauty",
-    "source": "500",
-    "name": "Source Beauty",
-    "description": "Operator of a beauty e-commerce platform intended to provide the best skincare, makeup, fragrances, and health products in the market. The company's platform seeks out the best skincare and makeup products and acts as a hub of information, enabling users to make well-informed and cost-saving purchases.",
-    "logo": "",
-    "website": "https://www.sourcebeauty.me",
-    "location": "Netherlands",
-    "region": "Europe",
-    "subregion": "",
-    "tags": [],
-    "year": 2020,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Lydia Schoonderbeek",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Netherlands"
-    },
-    "country": "Netherlands",
     "alsoIn": []
   },
   {
@@ -89517,58 +89517,6 @@
     ]
   },
   {
-    "id": "500-the-other-guys",
-    "source": "500",
-    "name": "The Other Guys",
-    "description": "Operator of a mobile and social games studio intended to develop immersive mobile games. The company's mobile and social games models are based on virtual goods and micro-transactions with strong storytelling features and delivered in episodes, which are free to play and available for download on mobile and computer devices, enabling game players to enjoy social story telling games",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/19375c82-ce43-4c52-8e95-86992bb694a9.png",
-    "website": "https://other-guys.com",
-    "location": "Argentina",
-    "region": "Latin America",
-    "subregion": "",
-    "tags": [
-      "Gaming"
-    ],
-    "year": 2015,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Nicolás Cuneo",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Augusto Petrone",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Pablo Mayer",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "country": "Argentina",
-    "alsoIn": []
-  },
-  {
     "id": "500-onlinetyari",
     "source": "500",
     "name": "OnlineTyari",
@@ -89623,6 +89571,58 @@
       "country": "India"
     },
     "country": "India",
+    "alsoIn": []
+  },
+  {
+    "id": "500-the-other-guys",
+    "source": "500",
+    "name": "The Other Guys",
+    "description": "Operator of a mobile and social games studio intended to develop immersive mobile games. The company's mobile and social games models are based on virtual goods and micro-transactions with strong storytelling features and delivered in episodes, which are free to play and available for download on mobile and computer devices, enabling game players to enjoy social story telling games",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/19375c82-ce43-4c52-8e95-86992bb694a9.png",
+    "website": "https://other-guys.com",
+    "location": "Argentina",
+    "region": "Latin America",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2015,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Nicolás Cuneo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Augusto Petrone",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pablo Mayer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "country": "Argentina",
     "alsoIn": []
   },
   {
@@ -90784,53 +90784,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-iconfinder",
-    "source": "500",
-    "name": "Iconfinder",
-    "description": "Provider of an icon search engine designed to offer customized icon design. The company's icon search engine gives access to a library of icons through subscription, enabling web designers and developers to use graphical computer icons.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/7360c3fe-241d-4741-b0ca-76ec08695018.png",
-    "website": "https://iconfinder.com",
-    "location": "Denmark",
-    "region": "Europe",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2013,
-    "program": "GA 5",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Martin LeBlanc",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Steffen Thilsted",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Denmark"
-    },
-    "country": "Denmark",
-    "alsoIn": []
-  },
-  {
     "id": "500-snapette",
     "source": "500",
     "name": "Snapette",
@@ -90876,6 +90829,53 @@
       "country": "United States"
     },
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-iconfinder",
+    "source": "500",
+    "name": "Iconfinder",
+    "description": "Provider of an icon search engine designed to offer customized icon design. The company's icon search engine gives access to a library of icons through subscription, enabling web designers and developers to use graphical computer icons.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/7360c3fe-241d-4741-b0ca-76ec08695018.png",
+    "website": "https://iconfinder.com",
+    "location": "Denmark",
+    "region": "Europe",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2013,
+    "program": "GA 5",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Martin LeBlanc",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Steffen Thilsted",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
     "alsoIn": []
   },
   {
@@ -91516,49 +91516,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-regulus",
-    "source": "500",
-    "name": "Regulus",
-    "description": "Recruiting automation",
-    "logo": "",
-    "website": "https://regulus-technologies.co.jp",
-    "location": "Japan",
-    "region": "North Asia",
-    "subregion": "",
-    "tags": [
-      "Productivity",
-      "HR Tech"
-    ],
-    "year": 2017,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Max Koenig",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Japan"
-    },
-    "country": "Japan",
-    "alsoIn": []
-  },
-  {
     "id": "500-neutun",
     "source": "500",
     "name": "Neutun",
@@ -91606,20 +91563,21 @@
     "alsoIn": []
   },
   {
-    "id": "500-cyberpsyc",
+    "id": "500-regulus",
     "source": "500",
-    "name": "Cyberpsyc",
-    "description": "Provider of on-demand online therapy for mental health issues designed to keep mental health in check. The company's on-demand online therapy for mental health is a self-help interactive therapy and specializes in providing computerized cognitive behavioral therapy (CCBT) for the treatment of stress, anxiety and depression, enabling students to get help for their mental well-being.",
+    "name": "Regulus",
+    "description": "Recruiting automation",
     "logo": "",
-    "website": "https://mywelltrack.com",
-    "location": "Canada",
-    "region": "Canada",
+    "website": "https://regulus-technologies.co.jp",
+    "location": "Japan",
+    "region": "North Asia",
     "subregion": "",
     "tags": [
-      "Healthcare"
+      "Productivity",
+      "HR Tech"
     ],
     "year": 2017,
-    "program": "GA 20",
+    "program": "500 Global",
     "programSlugs": [
       "500"
     ],
@@ -91630,12 +91588,7 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Darren Piercey",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Natasha O'Brien",
+        "name": "Max Koenig",
         "role": "",
         "linkedin": ""
       }
@@ -91647,9 +91600,9 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Canada"
+      "country": "Japan"
     },
-    "country": "Canada",
+    "country": "Japan",
     "alsoIn": []
   },
   {
@@ -91721,20 +91674,20 @@
     "alsoIn": []
   },
   {
-    "id": "500-homigo",
+    "id": "500-cyberpsyc",
     "source": "500",
-    "name": "Homigo",
-    "description": "Provider of home services platform intended to help users take care of all their home maintenance and repairs. The company's platform offers concierge service for managing home maintenance such as plumbing, landscaping, pools, exterior, broken appliances, handyman, HVAC, masonry, roofing and electrical wiring repair, enabling users to avail a one point of contact for home maintenance & repair needs.",
+    "name": "Cyberpsyc",
+    "description": "Provider of on-demand online therapy for mental health issues designed to keep mental health in check. The company's on-demand online therapy for mental health is a self-help interactive therapy and specializes in providing computerized cognitive behavioral therapy (CCBT) for the treatment of stress, anxiety and depression, enabling students to get help for their mental well-being.",
     "logo": "",
-    "website": "https://setter.com",
+    "website": "https://mywelltrack.com",
     "location": "Canada",
     "region": "Canada",
     "subregion": "",
     "tags": [
-      "Real Estate"
+      "Healthcare"
     ],
-    "year": 2016,
-    "program": "GA 19",
+    "year": 2017,
+    "program": "GA 20",
     "programSlugs": [
       "500"
     ],
@@ -91745,7 +91698,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "David Steckel",
+        "name": "Darren Piercey",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Natasha O'Brien",
         "role": "",
         "linkedin": ""
       }
@@ -91807,6 +91765,48 @@
       "country": "United States"
     },
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-homigo",
+    "source": "500",
+    "name": "Homigo",
+    "description": "Provider of home services platform intended to help users take care of all their home maintenance and repairs. The company's platform offers concierge service for managing home maintenance such as plumbing, landscaping, pools, exterior, broken appliances, handyman, HVAC, masonry, roofing and electrical wiring repair, enabling users to avail a one point of contact for home maintenance & repair needs.",
+    "logo": "",
+    "website": "https://setter.com",
+    "location": "Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Real Estate"
+    ],
+    "year": 2016,
+    "program": "GA 19",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "David Steckel",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
     "alsoIn": []
   },
   {
@@ -91882,6 +91882,54 @@
     "founders": [
       {
         "name": "Mimi Chan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-wildfire",
+    "source": "500",
+    "name": "Wildfire",
+    "description": "Developer of social media marketing software. The company helps corporations, small businesses, marketing agencies, bloggers and non-profits to create their own branded interactive promotions, such as sweepstakes, contests, give-aways and incentive-based surveys, as well as to simultaneously publish them in various social networks and on their website.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/d29f3005-65d2-4a3e-bd1f-8c473eda0d63.png",
+    "website": "https://wildfireapp.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Content",
+      "Data & Analytics"
+    ],
+    "year": 2010,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Alain Chuard",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Victoria Ransom",
         "role": "",
         "linkedin": ""
       }
@@ -91992,54 +92040,6 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
-  },
-  {
-    "id": "500-wildfire",
-    "source": "500",
-    "name": "Wildfire",
-    "description": "Developer of social media marketing software. The company helps corporations, small businesses, marketing agencies, bloggers and non-profits to create their own branded interactive promotions, such as sweepstakes, contests, give-aways and incentive-based surveys, as well as to simultaneously publish them in various social networks and on their website.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/d29f3005-65d2-4a3e-bd1f-8c473eda0d63.png",
-    "website": "https://wildfireapp.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Content",
-      "Data & Analytics"
-    ],
-    "year": 2010,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Alain Chuard",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Victoria Ransom",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
     "alsoIn": []
   },
   {
@@ -104244,6 +104244,53 @@
     "contactEmail": "hi@glamst.com"
   },
   {
+    "id": "500-hyphen",
+    "source": "500",
+    "name": "Hyphen",
+    "description": "Developer of a real-time employee engagement platform designed to help employees to express themselves. The company's platform offers actionable analytics based on pulse surveys and anonymous crowd-sourced employee conversations, enabling companies to boost employee retention, productivity and satisfaction.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/40864cd7-1a1d-49e7-8b14-22ca310e5179.png",
+    "website": "https://gethyphen.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "HR Tech"
+    ],
+    "year": 2017,
+    "program": "GA 20",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Arnaud Grunwald",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ranjit Jose",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "500-peoplise",
     "source": "500",
     "name": "Peoplise",
@@ -104302,53 +104349,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-hyphen",
-    "source": "500",
-    "name": "Hyphen",
-    "description": "Developer of a real-time employee engagement platform designed to help employees to express themselves. The company's platform offers actionable analytics based on pulse surveys and anonymous crowd-sourced employee conversations, enabling companies to boost employee retention, productivity and satisfaction.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/40864cd7-1a1d-49e7-8b14-22ca310e5179.png",
-    "website": "https://gethyphen.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "HR Tech"
-    ],
-    "year": 2017,
-    "program": "GA 20",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Arnaud Grunwald",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Ranjit Jose",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-simplifimed",
     "source": "500",
     "name": "SimplifiMed",
@@ -104392,48 +104392,6 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "endofthetrailgallery.com"
-  },
-  {
-    "id": "500-9slides",
-    "source": "500",
-    "name": "9Slides",
-    "description": "Provider of a cloud based presentation platform. The company delivers mobile technology for employees to watch video presentations, answer quizzes to test their knowledge, and to create their own presentations to share. The company also provides real-time analytics to employers on completion rates and comprehension.",
-    "logo": "",
-    "website": "https://9slides.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Social Media"
-    ],
-    "year": 2012,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Ruchit Garg",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
   },
   {
     "id": "500-testfairy",
@@ -104484,6 +104442,48 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "saucelabs.com"
+  },
+  {
+    "id": "500-9slides",
+    "source": "500",
+    "name": "9Slides",
+    "description": "Provider of a cloud based presentation platform. The company delivers mobile technology for employees to watch video presentations, answer quizzes to test their knowledge, and to create their own presentations to share. The company also provides real-time analytics to employers on completion rates and comprehension.",
+    "logo": "",
+    "website": "https://9slides.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Social Media"
+    ],
+    "year": 2012,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ruchit Garg",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "500-novocall",
@@ -104639,6 +104639,53 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "id": "500-amixr-io",
+    "source": "500",
+    "name": "Amixr.io",
+    "description": "Developer of IT incident management system intended to help engineering teams all around the world to stop hassling with IT operations, adopt new DevOps best practices and focus on making new products.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/6b5c3a2f-90e9-4b83-b342-cb5a4b72ce66.png",
+    "website": "https://amixr.io",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "DevOps"
+    ],
+    "year": 2020,
+    "program": "GA 26",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Matvey Kukuy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ildar Iskhakov",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "500-uberlabs",
     "source": "500",
     "name": "Uberlabs",
@@ -104691,53 +104738,6 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "500-amixr-io",
-    "source": "500",
-    "name": "Amixr.io",
-    "description": "Developer of IT incident management system intended to help engineering teams all around the world to stop hassling with IT operations, adopt new DevOps best practices and focus on making new products.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/6b5c3a2f-90e9-4b83-b342-cb5a4b72ce66.png",
-    "website": "https://amixr.io",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "DevOps"
-    ],
-    "year": 2020,
-    "program": "GA 26",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Matvey Kukuy",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Ildar Iskhakov",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
   },
   {
     "id": "500-pricebaba",
@@ -106188,53 +106188,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "500-figs",
-    "source": "500",
-    "name": "FIGS",
-    "description": "Manufacturer and seller of antimicrobial and wrinkle-free medical uniforms. The company's medical apparel is antimicrobial, wrinkle resistant, stain repellant, lint free and utilizes four-way stretch and is sold online via its customer-centric, vertically integrated ecommerce platform, enabling the customers to order medical apparel in different sizes and as per convenience.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/1ce3c39d-2f00-456a-b9ea-ba48bad962ba.png",
-    "website": "https://wearfigs.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Fashion"
-    ],
-    "year": 2013,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Heather Hasson",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Trina Spear",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-yealthy",
     "source": "500",
     "name": "Yealthy",
@@ -106282,6 +106235,53 @@
     "alsoIn": [
       "yc"
     ]
+  },
+  {
+    "id": "500-figs",
+    "source": "500",
+    "name": "FIGS",
+    "description": "Manufacturer and seller of antimicrobial and wrinkle-free medical uniforms. The company's medical apparel is antimicrobial, wrinkle resistant, stain repellant, lint free and utilizes four-way stretch and is sold online via its customer-centric, vertically integrated ecommerce platform, enabling the customers to order medical apparel in different sizes and as per convenience.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/1ce3c39d-2f00-456a-b9ea-ba48bad962ba.png",
+    "website": "https://wearfigs.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Fashion"
+    ],
+    "year": 2013,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Heather Hasson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Trina Spear",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "500-abbeypost",
@@ -106393,53 +106393,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "500-hamama",
-    "source": "500",
-    "name": "HAMAMA",
-    "description": "Provider of microgreen kits intended to grow food at home. The company's kits offer plants like wheatgrass, cat grass, seed quilts and other related plants, enabling customers to live a healthy life by growing superfoods at home.",
-    "logo": "",
-    "website": "https://www.hamama.cc",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Wellness"
-    ],
-    "year": 2018,
-    "program": "GA 24",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Daniel Goodman",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Camille Richman",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-sendhub",
     "source": "500",
     "name": "SendHub",
@@ -106499,6 +106452,53 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "500-hamama",
+    "source": "500",
+    "name": "HAMAMA",
+    "description": "Provider of microgreen kits intended to grow food at home. The company's kits offer plants like wheatgrass, cat grass, seed quilts and other related plants, enabling customers to live a healthy life by growing superfoods at home.",
+    "logo": "",
+    "website": "https://www.hamama.cc",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Wellness"
+    ],
+    "year": 2018,
+    "program": "GA 24",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Daniel Goodman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Camille Richman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "500-supplyhog",
@@ -106689,49 +106689,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-fazwaz",
-    "source": "500",
-    "name": "FazWaz",
-    "description": "Operator of a property search portal designed to find desirable properties in a hassle-free manner. The company's portal uses the latest technologies and up-to-date market data to capture leads, analyze trends and investment opportunities quickly scale across new markets, enabling customers to find properties of their choice in a hassle-free manner.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/44bc0743-e85a-44c1-9dbf-d9df8566fc7c.png",
-    "website": "https://www.fazwaz.com",
-    "location": "Singapore",
-    "region": "South Asia",
-    "subregion": "",
-    "tags": [
-      "Real Estate",
-      "B2A"
-    ],
-    "year": 2020,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Paul Trayman",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Singapore"
-    },
-    "country": "Singapore",
-    "alsoIn": []
-  },
-  {
     "id": "500-wedidit",
     "source": "500",
     "name": "WeDidIt",
@@ -106781,6 +106738,49 @@
       "country": "United States"
     },
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-fazwaz",
+    "source": "500",
+    "name": "FazWaz",
+    "description": "Operator of a property search portal designed to find desirable properties in a hassle-free manner. The company's portal uses the latest technologies and up-to-date market data to capture leads, analyze trends and investment opportunities quickly scale across new markets, enabling customers to find properties of their choice in a hassle-free manner.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/44bc0743-e85a-44c1-9dbf-d9df8566fc7c.png",
+    "website": "https://www.fazwaz.com",
+    "location": "Singapore",
+    "region": "South Asia",
+    "subregion": "",
+    "tags": [
+      "Real Estate",
+      "B2A"
+    ],
+    "year": 2020,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Paul Trayman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Singapore"
+    },
+    "country": "Singapore",
     "alsoIn": []
   },
   {
@@ -106944,6 +106944,51 @@
     ]
   },
   {
+    "id": "500-sonar",
+    "source": "500",
+    "name": "Sonar",
+    "description": "Developer enterprise-grade customer engagement designed to offer alternative way to reach customers. The company's customer engagement tool sends automated messages based on customer actions, enabling businesses to communicate with customers and vice versa over mobile messaging channels.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/79300064-bd2d-489f-949c-176149b431bd.png",
+    "website": "https://sendsonar.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Content",
+      "Developer Tools"
+    ],
+    "year": 2014,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Matthew Berman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sendsonar",
+      "twitter": "https://x.com/sendsonar",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
     "id": "500-market-vibe",
     "source": "500",
     "name": "Market Vibe",
@@ -106993,20 +107038,19 @@
     ]
   },
   {
-    "id": "500-sonar",
+    "id": "500-crocodoc",
     "source": "500",
-    "name": "Sonar",
-    "description": "Developer enterprise-grade customer engagement designed to offer alternative way to reach customers. The company's customer engagement tool sends automated messages based on customer actions, enabling businesses to communicate with customers and vice versa over mobile messaging channels.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/79300064-bd2d-489f-949c-176149b431bd.png",
-    "website": "https://sendsonar.com",
+    "name": "Crocodoc",
+    "description": "Provider of tool to view and comment on PDF, Word document, and PowerPoint presentation. The company provides a tool to upload and convert them into (Hyper Text Mark-up Language) HTML5 so that you can easily embed them on web site. It also provide mark-up, share and review documents and presentations.",
+    "logo": "",
+    "website": "https://crocodoc.com",
     "location": "United States",
     "region": "North America",
     "subregion": "",
     "tags": [
-      "Content",
       "Developer Tools"
     ],
-    "year": 2014,
+    "year": 2010,
     "program": "500 Global",
     "programSlugs": [
       "500"
@@ -107018,24 +107062,39 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Matthew Berman",
+        "name": "Peter Lai",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Long",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ryan Damico",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Bennett Rogers",
         "role": "",
         "linkedin": ""
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/sendsonar",
-      "twitter": "https://x.com/sendsonar",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://www.linkedin.com/company/crocodoc",
+      "twitter": "https://x.com/crocodoc",
+      "facebook": "https://www.facebook.com/crocodocapp",
+      "crunchbase": "https://www.crunchbase.com/organization/crocodoc"
     },
     "extra": {
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "alsoIn": [
+      "yc"
+    ]
   },
   {
     "id": "500-careport-health",
@@ -107102,65 +107161,6 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "500-crocodoc",
-    "source": "500",
-    "name": "Crocodoc",
-    "description": "Provider of tool to view and comment on PDF, Word document, and PowerPoint presentation. The company provides a tool to upload and convert them into (Hyper Text Mark-up Language) HTML5 so that you can easily embed them on web site. It also provide mark-up, share and review documents and presentations.",
-    "logo": "",
-    "website": "https://crocodoc.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2010,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Peter Lai",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Matt Long",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Ryan Damico",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Bennett Rogers",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/crocodoc",
-      "twitter": "https://x.com/crocodoc",
-      "facebook": "https://www.facebook.com/crocodocapp",
-      "crunchbase": "https://www.crunchbase.com/organization/crocodoc"
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ]
   },
   {
     "id": "500-fanbread",
@@ -108605,6 +108605,42 @@
     "alsoIn": []
   },
   {
+    "id": "500-vurve",
+    "source": "500",
+    "name": "Vurve",
+    "description": "Creator of marketing application for online businesses. The company operates a platform with a gallery of e-commerce-related apps, and also creates applications to build brand awareness, enhance distribution and improve site sales.",
+    "logo": "",
+    "website": "https://lexity.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Content"
+    ],
+    "year": 2011,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
     "id": "500-benrevo",
     "source": "500",
     "name": "BenRevo",
@@ -108639,42 +108675,6 @@
         "linkedin": ""
       }
     ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
-    "id": "500-vurve",
-    "source": "500",
-    "name": "Vurve",
-    "description": "Creator of marketing application for online businesses. The company operates a platform with a gallery of e-commerce-related apps, and also creates applications to build brand awareness, enhance distribution and improve site sales.",
-    "logo": "",
-    "website": "https://lexity.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Content"
-    ],
-    "year": 2011,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -109204,48 +109204,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-payvment",
-    "source": "500",
-    "name": "Payvment",
-    "description": "Payvment is an e-commerce site designed for Facebook offering brands and merchants a complete suite of social discovery and commerce tools.",
-    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/9e72fbf0-b763-4ed2-833f-466d00c54839.png",
-    "website": "https://payvment.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Social Impact"
-    ],
-    "year": 2010,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Christian Taylor",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-beeem",
     "source": "500",
     "name": "Beeem",
@@ -109293,6 +109251,48 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "500-payvment",
+    "source": "500",
+    "name": "Payvment",
+    "description": "Payvment is an e-commerce site designed for Facebook offering brands and merchants a complete suite of social discovery and commerce tools.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/9e72fbf0-b763-4ed2-833f-466d00c54839.png",
+    "website": "https://payvment.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Social Impact"
+    ],
+    "year": 2010,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Christian Taylor",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "500-health-co-stealth",
@@ -109989,42 +109989,6 @@
     "alsoIn": []
   },
   {
-    "id": "500-nuzzel",
-    "source": "500",
-    "name": "Nuzzel",
-    "description": "Provider of personalized news and curated newsletters designed for busy professionals. The company's platform continuously scans a lot of news publications and tracks how stories are being shared on social networks every day, and provides customized feeds to users based on preferences, providing influencers in media, technology, and finance sectors to save time and stay informed.",
-    "logo": "",
-    "website": "https://nuzzel.com",
-    "location": "United States",
-    "region": "North America",
-    "subregion": "",
-    "tags": [
-      "Social Impact"
-    ],
-    "year": 2012,
-    "program": "500 Global",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": true,
-    "stage": "Exited",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": []
-  },
-  {
     "id": "500-winc",
     "source": "500",
     "name": "Winc",
@@ -110067,6 +110031,42 @@
         "linkedin": ""
       }
     ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "500-nuzzel",
+    "source": "500",
+    "name": "Nuzzel",
+    "description": "Provider of personalized news and curated newsletters designed for busy professionals. The company's platform continuously scans a lot of news publications and tracks how stories are being shared on social networks every day, and provides customized feeds to users based on preferences, providing influencers in media, technology, and finance sectors to save time and stay informed.",
+    "logo": "",
+    "website": "https://nuzzel.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Social Impact"
+    ],
+    "year": 2012,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -118648,11 +118648,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -119118,11 +119118,11 @@
       "state_province": "California",
       "country": "United States"
     },
-    "country": "United States",
-    "alsoIn": [],
     "formerNames": [
       "Care Circles"
-    ]
+    ],
+    "country": "United States",
+    "alsoIn": []
   },
   {
     "id": "plugandplay-milo",
@@ -119912,11 +119912,11 @@
       "state_province": "California",
       "country": "France"
     },
+    "status": "acquired",
     "country": "France",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -120107,11 +120107,11 @@
       "state_province": "Austria",
       "country": "United States"
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -121481,10 +121481,10 @@
       "state_province": "",
       "country": "Canada"
     },
-    "country": "Canada",
-    "alsoIn": [],
     "status": "acquired",
     "acquirer": "Innovyze",
+    "country": "Canada",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -121640,11 +121640,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "team@atmo.ai"
@@ -139503,10 +139503,10 @@
       "state_province": "California",
       "country": "Germany"
     },
-    "country": "Germany",
-    "alsoIn": [],
     "status": "acquired",
-    "acquirer": "Revolut"
+    "acquirer": "Revolut",
+    "country": "Germany",
+    "alsoIn": []
   },
   {
     "id": "plugandplay-kokomodo",
@@ -139798,10 +139798,10 @@
     "extra": {
       "country": "Ireland"
     },
-    "country": "Ireland",
-    "alsoIn": [],
     "status": "acquired",
-    "acquirer": "Lexis Nexis"
+    "acquirer": "Lexis Nexis",
+    "country": "Ireland",
+    "alsoIn": []
   },
   {
     "id": "sosv-kolibree",
@@ -143976,6 +143976,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
+    "status": "acquired",
     "founders": [
       {
         "name": "JP La Torre",
@@ -143995,8 +143996,7 @@
     "country": "United States",
     "alsoIn": [
       "era"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "cdl-analytical-flavor-systems-inc",
@@ -144067,12 +144067,12 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "founderinstitute",
       "techstars"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "cdl-casectrl",
@@ -144405,11 +144405,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "Canada",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "cdl-orbillion-bio",
@@ -144444,11 +144444,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "cdl-partnerstack",
@@ -144484,11 +144484,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "Canada",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -144601,11 +144601,11 @@
     "extra": {
       "country": ""
     },
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "public"
+    ]
   },
   {
     "id": "cdl-shiok-meats",
@@ -144640,11 +144640,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "Singapore",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -144681,11 +144681,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "cdl-stepsize",
@@ -144758,11 +144758,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -144837,11 +144837,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -144876,11 +144876,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startx-bluecrew",
@@ -144913,11 +144913,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startx-boosted-boards",
@@ -144950,11 +144950,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startx-crossing-minds",
@@ -145025,11 +145025,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -145066,11 +145066,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startx-game-closure",
@@ -145142,11 +145142,11 @@
     "formerNames": [
       "Oh My Green"
     ],
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -145217,11 +145217,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startx-hypahub-inc",
@@ -145254,11 +145254,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -145334,11 +145334,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startx-life-360",
@@ -145410,11 +145410,11 @@
     "extra": {
       "country": ""
     },
+    "status": "public",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "public"
+    ]
   },
   {
     "id": "startx-motion-math",
@@ -145483,11 +145483,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "brondell.com"
@@ -145523,11 +145523,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -145673,11 +145673,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startx-techmate",
@@ -145710,13 +145710,13 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "500",
       "era",
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startx-tinfoil-security",
@@ -145785,12 +145785,12 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "500",
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "parallel18-cargofive",
@@ -148057,13 +148057,13 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "500",
       "startx",
       "yc"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "era-trendalytics",
@@ -148261,11 +148261,11 @@
     "formerNames": [
       "Everyspace"
     ],
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -149039,11 +149039,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "Australia",
     "alsoIn": [
       "founderinstitute"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "startupwiseguys-vitalfields",

@@ -4,7 +4,7 @@ _Auto-generated from the dataset on 2026-12-22._
 
 | Metric | Count |
 |---|---|
-| Total companies | **28,948** |
+| Total companies | **28,950** |
 | 🦄 Unicorns ($1B+) | **229** |
 | 💰 Exits | **3145** |
 | 🌱 B Corps | **29** |
@@ -21,10 +21,10 @@ _Auto-generated from the dataset on 2026-12-22._
 | 500 | 2,244 |
 | cdl | 1,923 |
 | antler | 1,119 |
-| startx | 875 |
+| startx | 876 |
 | sosv | 793 |
 | ef | 546 |
-| parallel18 | 526 |
+| parallel18 | 527 |
 | alchemist | 515 |
 | era | 384 |
 | seedcamp | 326 |
@@ -115,10 +115,10 @@ _Auto-generated from the dataset on 2026-12-22._
 1. **Plug and Play** — 5668
 2. **500 Global** — 1403
 3. **Antler** — 1119
-4. **StartX** — 875
+4. **StartX** — 876
 5. **Entrepreneur First** — 546
 6. **Creative Destruction Lab Toronto** — 496
-7. **parallel18** — 455
+7. **parallel18** — 456
 8. **YC Winter 2022** — 401
 9. **YC Summer 2021** — 390
 10. **YC Winter 2021** — 337
