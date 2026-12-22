@@ -67,3 +67,9 @@ test('finalize: canonical tags, unique ids, country, alsoIn, idempotent', () => 
   assert.equal(out[0].isUnicorn, true, 'known unicorn domain');
   assert.deepEqual(finalizeCompanies(out), out, 'idempotent');
 });
+
+test('finalize: a unicorn in one portfolio is a unicorn in every portfolio it is in', () => {
+  const co = (source, website, isUnicorn) => ({ source, name: 'Boxy', website, isUnicorn, founders: [], tags: [] });
+  const out = finalizeCompanies([co('yc', 'https://boxy.example', false), co('plugandplay', 'http://www.boxy.example/', true), co('yc', 'https://other.example', false)]);
+  assert.deepEqual(out.map((c) => c.isUnicorn), [true, true, false]);
+});

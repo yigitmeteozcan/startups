@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Strict CSP: only our own scripts and styles; data comes from GitHub / jsDelivr. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="author" content="Paperfinch" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#1827aa" />
+<title>Hackathons and startup funding calls with open deadlines</title>
+<meta name="description" content="Upcoming hackathons, competitions and EU funding calls that startups can apply to, sorted by deadline, with calendar reminders. Free JSON and CSV, open to additions." />
+<link rel="canonical" href="https://yigitmeteozcan.github.io/startups/events.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Startup Portfolios API" />
+<meta property="og:title" content="Hackathons and startup funding calls with open deadlines" />
+<meta property="og:description" content="Upcoming hackathons, competitions and EU funding calls that startups can apply to, sorted by deadline, with calendar reminders. Free JSON and CSV, open to additions." />
+<meta property="og:url" content="https://yigitmeteozcan.github.io/startups/events.html" />
+<meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-events.png" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="640" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="style.css" />
+<script src="ui.js" defer></script>
+<script src="live.js" defer></script>
+<script src="events.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<aside class="live" id="live" aria-label="Latest changes"></aside>
+<div class="sheet">
+<span class="fold" aria-hidden="true"></span>
+<nav class="topbar wrap" aria-label="Site">
+  <a class="brand" href="./"><span class="glyph" aria-hidden="true"></span>Startup Portfolios</a>
+  <div class="topnav">
+    <a href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
+    <a class="btn btn-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star on GitHub</a>
+  </div>
+</nav>
+<nav class="tabs wrap" aria-label="Sections">
+  <a href="./">Startups</a>
+  <a href="funding.html">Funding rounds</a>
+  <a href="events.html" aria-current="page">Hackathons &amp; calls</a>
+</nav>
+<header class="wrap hero hero-sm">
+  <h1>What to apply to <span class="u">next.</span></h1>
+  <p class="lede">
+    <span>Hackathons, competitions and funding calls, by deadline.</span>
+    <span class="quiet">Add one to your calendar, or add your own to the list.</span>
+  </p>
+  <div class="stats" id="stats" aria-label="Upcoming events"></div>
+  <div class="search-row">
+    <label class="sr-only" for="q">Search events</label>
+    <input type="search" id="q" placeholder="Search names, topics, cities…" autocomplete="off" />
+    <label class="sr-only" for="place">Place</label>
+    <select id="place" class="place-select"><option value="">Anywhere</option></select>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="view-row">
+    <div class="view-switch" id="types" role="group" aria-label="Type"></div>
+    <button type="button" class="toggle" id="past" aria-pressed="false">Show past</button>
+  </div>
+  <div class="toolbar">
+    <span class="count toolbar-left" id="count" role="status" aria-live="polite"></span>
+    <div class="toolbar-actions"><a class="btn btn-ink" href="https://github.com/yigitmeteozcan/startups/issues/new?template=add-event.yml" target="_blank" rel="noopener">Add an event</a></div>
+  </div>
+  <div class="list" id="results" tabindex="-1"><div class="loading">Loading events…</div></div>
+  <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
+</main>
+
+<footer class="wrap">
+  <div class="made">
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b></a>
+    <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
+  </div>
+  <p>
+    Hackathons: <a href="https://hackathons.hackclub.com/">Hack Club Hackathons</a> (for high school students).
+    Funding calls: <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/">EU Funding &amp; Tenders Portal</a>, © European Union, open calls that mention startups or SMEs, shortened here.
+    Always check the rules and the deadline on the organiser’s page. ·
+    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.json">JSON</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv">CSV</a>
+  </p>
+</footer>
+</div>
+</body>
+</html>

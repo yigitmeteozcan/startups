@@ -31,6 +31,16 @@
     ].filter(Boolean);
   }
 
+  // Latest known funding round: "Series A · €12M · 2026-03-11".
+  function lastRound(c) {
+    const r = (c.rounds || [])[0];
+    if (!r) return "";
+    const short = (x) => String(x >= 100 ? Math.round(x) : Math.round(x * 10) / 10);
+    const n = Number(r.amountEur) || 0;
+    const size = !n ? "" : n >= 999.5e6 ? `€${short(n / 1e9)}B` : n >= 999.5e3 ? `€${short(n / 1e6)}M` : `€${Math.max(1, Math.round(n / 1e3))}K`;
+    return [text(r.stage) || "Funding round", size, text(r.date)].filter(Boolean).join(" · ");
+  }
+
   // "Company status" (not "Status"): many boards have a Status column of their
   // own that must not be written to.
   // [column, kind, value]. Kinds tell each tool which column type to use.
@@ -50,6 +60,7 @@
     ["Company status", "select", (c) => STATUS[c.status] || ""],
     ["Signals", "multi", signals],
     ["Funding stage", "text", (c) => text(c.stage)],
+    ["Last round", "text", lastRound],
     ["Total raised (USD)", "number", (c) => Number(c.totalRaised) || ""],
     ["Team size", "text", (c) => text(c.teamSize || c.teamSizeRange)],
     ["Founders", "long", (c) => people(c).map((f) => (f.role ? `${text(f.name)} (${text(f.role)})` : text(f.name))).join("; ")],

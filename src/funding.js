@@ -1,0 +1,275 @@
+// Funding rounds: keeps data/funding.json (every European round since START;
+// older rounds are never dropped) in sync with the Tech.eu Funding Explorer, and links rounds
+// to the portfolio companies in this dataset.
+//
+// Linking is strict, because a wrong round on a company page is worse than a
+// missing one: the names must match AND the company's website on Tech.eu must be
+// the one we have (or the same name and country with only another domain
+// ending, e.g. acme.io / acme.com). Each candidate costs one API request, so
+// they are checked in batches; progress is kept in data/_state/funding.json.
+//
+// Env: FUNDING=0 to skip, FUNDING_LOOKUPS (candidates checked per run).
+
+const fs = require('fs');
+const path = require('path');
+const { createClient, toRound, country, LimitReached, CREDIT, LICENSE } = require('./sources/techeu');
+const { domainOf } = require('./data/unicorns');
+const { SHARED_HOSTS } = require('./finalize');
+
+const START = '2024-01-01';
+const LOOKUPS = Number(process.env.FUNDING_LOOKUPS || 150);
+const day = (d) => new Date(d).toISOString().slice(0, 10);
+
+function readJson(file, fallback) {
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch (_) {
+    return fallback;
+  }
+}
+
+// One record per line: small daily diffs in git, still plain JSON.
+const toLines = (rows) => (rows.length ? `[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]\n` : '[]\n');
+
+const LEGAL = /\s*[,.]?\s+(inc|ltd|limited|gmbh|ag|llc|sas|bv|ab|oy|oyj|aps|srl|spa|plc|corp|a\.?s)\.?$/i;
+const nameKey = (s) =>
+  String(s || '')
+    .replace(/ı/g, 'i')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(LEGAL, '')
+    .toLowerCase()
+    .replace(/&/g, 'and')
+    .replace(/[^\p{L}\p{N}]+/gu, '');
+
+// "https://www.acme.io/x" -> "acme"
+const domainLabel = (d) => (d.split('.').length > 1 ? d.split('.').slice(0, -1).join('.').replace(/\.(co|com|org)$/, '') : d);
+
+// Portfolio companies by website domain and by name.
+function indexPortfolio(companies) {
+  const byDomain = new Map();
+  for (const c of companies) {
+    const d = domainOf(c.website);
+    if (!d || SHARED_HOSTS.has(d)) continue;
+    if (!byDomain.has(d)) byDomain.set(d, []);
+    byDomain.get(d).push(c);
+  }
+  // A "website" many companies share says nothing about which one it is.
+  for (const [d, list] of byDomain) if (new Set(list.map((c) => nameKey(c.name))).size > 3) byDomain.delete(d);
+  const byName = new Map();
+  for (const [d, list] of byDomain) {
+    for (const c of list) {
+      for (const n of [c.name, ...(c.formerNames || [])]) {
+        const k = nameKey(n);
+        if (k.length < 2) continue;
+        if (!byName.has(k)) byName.set(k, new Set());
+        byName.get(k).add(d);
+      }
+    }
+  }
+  return { byDomain, byName };
+}
+
+// The portfolio domain a Tech.eu company record belongs to, or "".
+function confirm(detail, index) {
+  const key = nameKey(detail.name);
+  const d = domainOf(detail.website);
+  const named = [...(index.byName.get(key) || [])];
+  if (!d || SHARED_HOSTS.has(d)) return '';
+  if (named.includes(d)) return d;
+  const land = country(detail.country);
+  const twins = named.filter((x) => domainLabel(x) === domainLabel(d) && index.byDomain.get(x).some((c) => c.country && c.country === land));
+  return twins.length === 1 ? twins[0] : '';
+}
+
+// The short form stored on each portfolio company (all.json -> `rounds`).
+const slim = (r) => ({ date: r.date, stage: r.stage, amountEur: r.amountEur, investors: r.investors, url: r.url });
+const newestFirst = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+
+function detailRounds(detail) {
+  return (detail.rounds || [])
+    .filter((r) => r && /^\d{4}-\d{2}-\d{2}/.test(String(r.date || '')))
+    .map((r) => ({
+      id: String(r.id),
+      date: String(r.date).slice(0, 10),
+      stage: r.stage && r.stage !== 'Other' ? r.stage : '',
+      amountEur: r.amountEur > 0 ? Math.round(r.amountEur) : null,
+      investors: (r.investors || []).map((x) => String(x).trim()).filter(Boolean),
+      url: `https://funding.tech.eu/deals/${encodeURIComponent(String(r.id))}`,
+    }))
+    .sort(newestFirst);
+}
+
+const emptyState = () => ({ cursor: '', since: '', lookups: {}, pending: [], linked: {} });
+
+// Sync with Tech.eu. Returns { rounds, state, stats }; writes nothing.
+async function syncFunding(companies, { rounds = [], state = emptyState(), client = createClient(), lookups = LOOKUPS, now = new Date(), log = console.log } = {}) {
+  state = { ...emptyState(), ...state, lookups: { ...state.lookups }, linked: structuredClone(state.linked || {}) };
+  const today = day(now);
+  const known = new Map(rounds.map((r) => [r.id, r]));
+  const stats = { added: 0, removed: 0, checked: 0, linked: 0 };
+  let limited = '';
+
+  const add = (raw) => {
+    const r = toRound(raw);
+    if (!r.id || !r.company || !r.url || !(r.date >= START) || r.date > today) return;
+    if (!known.has(r.id)) stats.added++;
+    known.set(r.id, r);
+  };
+
+  try {
+    if (!state.since) {
+      // First run: everything since START, then follow the changes feed.
+      for await (const page of client.rounds(START)) page.data.forEach(add);
+      state.since = `${day(now.getTime() - 86400000)}T00:00:00Z`;
+      state.cursor = '';
+    } else {
+      for await (const page of client.changes(state.since, state.cursor)) {
+        page.data.forEach(add);
+        for (const gone of page.removed || []) {
+          const id = String(gone.id);
+          if (known.delete(id)) stats.removed++;
+          for (const l of Object.values(state.linked)) l.rounds = l.rounds.filter((r) => r.id !== id);
+        }
+        if (page.nextCursor) state.cursor = page.nextCursor;
+      }
+    }
+  } catch (err) {
+    if (!(err instanceof LimitReached)) throw err;
+    limited = err.message;
+  }
+
+  // Tech.eu companies whose name matches one of ours and that have not been
+  // checked yet: newest rounds first, then what an earlier run left over.
+  const index = indexPortfolio(companies);
+  const list = [...known.values()].sort(newestFirst);
+  const queue = new Set();
+  for (const r of list) if (r.companyId && !(r.companyId in state.lookups) && index.byName.has(nameKey(r.company))) queue.add(r.companyId);
+  for (const id of state.pending || []) if (!(id in state.lookups)) queue.add(id);
+  const todo = [...queue];
+  if (!limited) {
+    for (const id of todo.slice(0, lookups)) {
+      let detail;
+      try {
+        detail = await client.company(id);
+      } catch (err) {
+        if (err instanceof LimitReached) {
+          limited = err.message;
+          break;
+        }
+        if (err.status !== 404) continue; // try again next run
+        detail = {};
+      }
+      stats.checked++;
+      const domain = confirm(detail, index);
+      state.lookups[id] = domain;
+      if (domain) {
+        stats.linked++;
+        const prev = state.linked[domain];
+        const merged = new Map([...(prev ? prev.rounds : []), ...detailRounds(detail)].map((r) => [r.id, r]));
+        state.linked[domain] = {
+          url: detail.canonicalUrl ? new URL(detail.canonicalUrl, 'https://funding.tech.eu').href : `https://funding.tech.eu/companies/${id}`,
+          rounds: [...merged.values()].sort(newestFirst),
+        };
+      }
+    }
+  }
+  state.pending = todo.filter((id) => !(id in state.lookups));
+
+  // New rounds of companies already linked, and portfolio ids on every round.
+  for (const r of list) {
+    const domain = state.lookups[r.companyId];
+    const ours = (domain && index.byDomain.get(domain)) || [];
+    const link = domain && state.linked[domain];
+    if (link && !link.rounds.some((x) => x.id === r.id)) {
+      link.rounds.push({ id: r.id, ...slim(r) });
+      link.rounds.sort(newestFirst);
+    }
+    if (ours.length) {
+      r.portfolio = ours.map((c) => c.id).filter(Boolean);
+      r.accelerators = [...new Set(ours.map((c) => c.source))];
+    } else {
+      delete r.portfolio;
+      delete r.accelerators;
+    }
+  }
+  if (limited) log(`   ℹ️  Funding: stopped early (${limited}); the rest follows on the next run.`);
+  log(`   Funding: ${list.length} rounds (+${stats.added} / -${stats.removed}), ${stats.checked} companies checked, ${stats.linked} linked, ${state.pending.length} to check.`);
+  return { rounds: list, state, stats };
+}
+
+// Put `rounds` (newest first) on the portfolio companies they belong to.
+function applyFunding(companies, state) {
+  const linked = (state && state.linked) || {};
+  const { byDomain } = indexPortfolio(companies);
+  let n = 0;
+  for (const c of companies) delete c.rounds;
+  for (const [domain, l] of Object.entries(linked)) {
+    if (!l.rounds.length) continue;
+    for (const c of byDomain.get(domain) || []) {
+      c.rounds = l.rounds.map(slim);
+      n++;
+    }
+  }
+  return n;
+}
+
+const FILES = (rootDir) => ({
+  rounds: path.join(rootDir, 'data', 'funding.json'),
+  csv: path.join(rootDir, 'data', 'funding.csv'),
+  state: path.join(rootDir, 'data', '_state', 'funding.json'),
+});
+
+const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []), state: readJson(FILES(rootDir).state, emptyState()) });
+
+const CSV_COLUMNS = [
+  ['Date', (r) => r.date],
+  ['Company', (r) => r.company],
+  ['Country', (r) => r.country],
+  ['City', (r) => r.city],
+  ['Sectors', (r) => r.sectors.join(', ')],
+  ['Stage', (r) => r.stage],
+  ['Amount (EUR)', (r) => r.amountEur ?? ''],
+  ['Amount', (r) => r.amount ?? ''],
+  ['Currency', (r) => r.currency],
+  ['Investors', (r) => r.investors.join(', ')],
+  ['Accelerators', (r) => (r.accelerators || []).join(', ')],
+  ['Portfolio ID', (r) => (r.portfolio || []).join(', ')],
+  ['Link', (r) => r.url],
+  ['Source', (r) => r.source],
+];
+const csvCell = (v) => {
+  let s = String(v ?? '').replace(/\s+/g, ' ').trim();
+  if (/^[=+\-@]/.test(s)) s = `'${s}`;
+  return /[",]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+};
+const toFundingCsv = (rounds) => `${[CSV_COLUMNS.map((c) => c[0]), ...rounds.map((r) => CSV_COLUMNS.map((c) => c[1](r)))].map((row) => row.map(csvCell).join(',')).join('\r\n')}\r\n`;
+
+function saveFunding(rootDir, { rounds, state }) {
+  const f = FILES(rootDir);
+  fs.mkdirSync(path.dirname(f.state), { recursive: true });
+  fs.writeFileSync(f.rounds, toLines(rounds));
+  fs.writeFileSync(f.csv, toFundingCsv(rounds));
+  const sorted = (o) => Object.fromEntries(Object.entries(o).sort((a, b) => (a[0] < b[0] ? -1 : 1)));
+  const section = (o) => `{\n${Object.entries(sorted(o)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n')}\n}`;
+  fs.writeFileSync(
+    f.state,
+    `{\n"credit":${JSON.stringify(`${CREDIT} (${LICENSE})`)},\n"since":${JSON.stringify(state.since)},\n"cursor":${JSON.stringify(state.cursor)},\n"pending":${JSON.stringify(state.pending)},\n"lookups":${section(state.lookups)},\n"linked":${section(state.linked)}\n}\n`
+  );
+}
+
+// Load, sync, save. A failure keeps the committed data.
+async function updateFunding(companies, { rootDir, ...opts } = {}) {
+  const prev = loadFunding(rootDir);
+  if (process.env.FUNDING === '0') return prev;
+  try {
+    const next = await syncFunding(companies, { ...prev, ...opts });
+    saveFunding(rootDir, next);
+    return next;
+  } catch (err) {
+    console.log(`::warning::Funding rounds were not updated: ${err.message}`);
+    return prev;
+  }
+}
+
+module.exports = { syncFunding, applyFunding, updateFunding, loadFunding, saveFunding, toFundingCsv, indexPortfolio, confirm, nameKey, toLines, readJson, START };

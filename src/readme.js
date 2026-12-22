@@ -77,6 +77,8 @@ function renderReadme(meta, stats) {
   const ALL_XLSX = (E.all && E.all.xlsx) || `${B}/all.xlsx`;
   const allViaRaw = !ALL.startsWith(B);
   const SITE = 'https://yigitmeteozcan.github.io/startups/';
+  const nFunding = (E.funding && E.funding.count) || 0;
+  const nEvents = (E.events && E.events.count) || 0;
   const badge = (label, query, color) =>
     `<img alt="${label}" src="https://img.shields.io/badge/dynamic/json?url=${encodeURIComponent(`${B}/stats.json`)}&query=${encodeURIComponent(query)}&label=${encodeURIComponent(label)}&color=${color}">`;
 
@@ -99,6 +101,8 @@ function renderReadme(meta, stats) {
 
 <p align="center">
   <a href="${SITE}"><b>🔎 Open the live explorer</b></a> ·
+  <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a> ·
+  <a href="${SITE}events.html"><b>🏁 Hackathons &amp; calls</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
   <a href="#-schema">Schema</a> ·
@@ -204,7 +208,27 @@ meta = requests.get(f"{base}/meta.json").json()
 print(meta["collections"]["by-industry"][:3])
 \`\`\`
 
-## 🔌 Push startups into your pipeline
+${nFunding ? `## 💶 Funding rounds
+
+**${n(nFunding)} European funding rounds since 2024**, refreshed several times a day from the [Tech.eu Funding Explorer](https://funding.tech.eu/) (CC BY 4.0). Rounds of companies in this dataset are linked to them, so you can go from *who just raised* to *who founded it and which accelerator backed it*.
+
+- **Browse** them on the [funding page](${SITE}funding.html): search by investor, filter by country, sector, stage and size, download the CSV.
+- **Get them in Slack or a feed reader:** subscribe to [\`funding.xml\`](${E.funding.atom}) (in Slack with the RSS app: \`/feed subscribe ${E.funding.atom}\`).
+- **Per company:** \`rounds\` in the JSON lists every known round, newest first.
+- **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no \`rounds\`, which does not mean they never raised.
+
+\`\`\`python
+rounds = requests.get("${E.funding.api}").json()
+
+# Accelerator-backed companies that raised €5M or more this year
+big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 and r["date"] >= "2026-01-01"]
+\`\`\`
+
+` : ''}${nEvents ? `## 🏁 Hackathons, competitions and funding calls
+
+Upcoming [hackathons and funding calls](${SITE}events.html) that startups can apply to, sorted by deadline, with calendar reminders. They come from [Hack Club Hackathons](https://hackathons.hackclub.com/) (for high school students), the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) and [the community](community/README.md). [Add yours](${GH}/issues/new?template=add-event.yml).
+
+` : ''}## 🔌 Push startups into your pipeline
 
 Send any filtered list to **Google Sheets, Airtable, Notion or monday.com**, with a *Pipeline stage* column ready to work from.
 
@@ -244,6 +268,7 @@ ${B}/
 | Current accelerator session | [\`current.json\`](${B}/current.json) |
 | YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) · [CSV](${B}/hiring.csv) |
 | New — companies added to a portfolio in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
+${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}| What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`}) |
 | Aggregate stats | [\`stats.json\`](${B}/stats.json) |
@@ -336,6 +361,7 @@ Each company is an object with the following fields:
 | \`teamSize\` | number | Team size (YC, a16z speedrun) |
 | \`teamSizeRange\` | string | Team size band, e.g. \`11-50\` (SOSV, Alchemist) |
 | \`totalRaised\` | number | Total funding raised in USD, as reported by the source (SOSV, Alchemist) |
+| \`rounds\` | object[] | Known funding rounds, newest first: \`date\`, \`stage\`, \`amountEur\`, \`investors\`, \`url\` (European companies, from Tech.eu; only present when known) |
 | \`isHiring\` | boolean | Hiring right now; open roles are at \`sourceUrl\` + \`/jobs\` (YC) |
 | \`stage\` | string | Stage as the source labels it: \`Early\` / \`Growth\` (YC); \`Pre-Seed\`, \`Seed\`, \`Series A\` … (500, SOSV, Alchemist) |
 | \`topCompany\` | boolean | On YC's top companies list (only present when \`true\`) |
@@ -347,7 +373,7 @@ Each company is an object with the following fields:
 | \`delistedAt\` | string | Date the company was first missing from its source portfolio (with \`listed: false\`) |
 | \`extra\` | object | Selected raw source fields (\`city\`, \`state_province\`, \`country\`, \`investor\`) |
 
-> **CSV note:** \`all.csv\` keeps its original 22 columns in the same order and appends \`id\`, \`location\`, \`founder_roles\`, \`founder_linkedins\`, \`investor\`, \`also_in\`, \`listed\`, \`delisted_at\`, \`former_names\`, \`founder_twitters\`, \`founder_githubs\`, \`founder_websites\`, \`source_url\`, \`status\`, \`team_size\`, \`is_hiring\`, \`stage\`, \`top_company\`, \`first_seen\`, \`team_size_range\` and \`total_raised\`. Cells that would start with \`=\`, \`+\`, \`-\` or \`@\` are prefixed with \`'\` so spreadsheet apps don't run them as formulas; the JSON is never altered.
+> **CSV note:** \`all.csv\` keeps its original 22 columns in the same order and appends \`id\`, \`location\`, \`founder_roles\`, \`founder_linkedins\`, \`investor\`, \`also_in\`, \`listed\`, \`delisted_at\`, \`former_names\`, \`founder_twitters\`, \`founder_githubs\`, \`founder_websites\`, \`source_url\`, \`status\`, \`team_size\`, \`is_hiring\`, \`stage\`, \`top_company\`, \`first_seen\`, \`team_size_range\`, \`total_raised\`, \`last_round_date\`, \`last_round_stage\` and \`last_round_eur\`. Cells that would start with \`=\`, \`+\`, \`-\` or \`@\` are prefixed with \`'\` so spreadsheet apps don't run them as formulas; the JSON is never altered.
 
 ### Example
 
@@ -381,7 +407,7 @@ See **[STATS.md](STATS.md)** for charts — companies per year, top countries an
 
 ## 🔄 How it stays fresh
 
-A scheduled job pulls each source — Techstars from its public search index, Y Combinator from its public company directory, 500 Global, Entrepreneur First, Alchemist, Plug and Play and SOSV from their public JSON endpoints, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek from their public portfolio pages, and Antler via a headless browser — merges them into one dataset, rebuilds every JSON/CSV/XLSX file, regenerates the stats and this README, and commits the result.
+A scheduled job pulls each source — Techstars from its public search index, Y Combinator from its public company directory, 500 Global, Entrepreneur First, Alchemist, Plug and Play and SOSV from their public JSON endpoints, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek from their public portfolio pages, and Antler via a headless browser — merges them into one dataset, rebuilds every JSON/CSV/XLSX file, regenerates the stats and this README, and commits the result. Between those daily builds, a small job checks for new funding rounds, hackathons and calls several times a day.
 
 Guard rails keep a bad scrape from damaging the data:
 
@@ -397,6 +423,7 @@ Guard rails keep a bad scrape from damaging the data:
 npm ci
 npm run install:browsers  # Chromium, for the browser-based sources
 npm run fetch:data        # fetch every source live and rebuild data/ + README
+npm run fetch:live        # only the funding rounds, events and live bar (a few requests)
 npm run rebuild           # re-render data/ from the committed all.json (no network)
 npm test                  # run the test suite
 \`\`\`
@@ -419,7 +446,7 @@ Serves the full multi-source dataset from \`data/all.json\` (or from \`DATA_URL\
 
 | Endpoint | Description |
 |---|---|
-| \`GET /portfolio\` | Companies, paginated (\`page\`, \`limit\` ≤ 500) and filterable: \`search\`, \`source\`, \`industry\`, \`tag\`, \`country\`, \`region\`, \`location\`, \`program\`, \`year\`, \`yearFrom\`, \`yearTo\`, \`unicorn\`, \`exit\`, \`bcorp\`, \`current\`, \`hasFounders\`, \`status\` (e.g. \`acquired,public\`), \`hiring\`, \`since\` (\`YYYY-MM-DD\`, first seen on/after), \`sort\` (\`name-asc\`, \`name-desc\`, \`year-asc\`, \`year-desc\`) |
+| \`GET /portfolio\` | Companies, paginated (\`page\`, \`limit\` ≤ 500) and filterable: \`search\`, \`source\`, \`industry\`, \`tag\`, \`country\`, \`region\`, \`location\`, \`program\`, \`year\`, \`yearFrom\`, \`yearTo\`, \`unicorn\`, \`exit\`, \`bcorp\`, \`current\`, \`hasFounders\`, \`status\` (e.g. \`acquired,public\`), \`hiring\`, \`since\` (\`YYYY-MM-DD\`, first seen on/after), \`fundedSince\` (latest known round on/after), \`sort\` (\`name-asc\`, \`name-desc\`, \`year-asc\`, \`year-desc\`) |
 | \`GET /portfolio.csv\` / \`GET /portfolio.xlsx\` | Same filters, as a download |
 | \`GET /portfolio/:idOrName\` | One company by id (\`yc-airbnb\`) or name |
 | \`GET /facets\` | Every filter value with counts |
@@ -430,7 +457,7 @@ Serves the full multi-source dataset from \`data/all.json\` (or from \`DATA_URL\
 
 ## 🤝 Contributing
 
-Spotted a wrong or missing company? [Open a data issue](${GH}/issues/new?template=data-issue.md). Want another accelerator added? [Request it](${GH}/issues/new?template=feature-request.md). Code contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). If you use the data in research, GitHub's **"Cite this repository"** button gives you a ready-made citation.
+Spotted a wrong or missing company? [Open a data issue](${GH}/issues/new?template=data-issue.md). Want another accelerator added? [Suggest it](${GH}/issues/new?template=add-accelerator.yml). Running a hackathon or competition? [Add it](${GH}/issues/new?template=add-event.yml). Code contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). If you use the data in research, GitHub's **"Cite this repository"** button gives you a ready-made citation.
 
 ## ⭐ Star history
 
@@ -438,7 +465,7 @@ Spotted a wrong or missing company? [Open a data issue](${GH}/issues/new?templat
 
 ## 📄 License
 
-The code is [MIT](LICENSE)-licensed. The data is sourced from the public Techstars, Y Combinator, Antler, 500 Global, Entrepreneur First, Alchemist, Plug and Play, SOSV, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek portfolios and remains subject to each provider's terms — the MIT license covers the code, not their data. This project is not affiliated with or endorsed by any of them. City coordinates in \`geo.json\` come from [GeoNames](https://www.geonames.org/) (CC BY 4.0); the globe uses [globe.gl](https://github.com/vasturiano/globe.gl) (MIT) and [Natural Earth](https://www.naturalearthdata.com/) country shapes (public domain); the explorer is set in [Geist](https://github.com/vercel/geist-font) (SIL OFL 1.1). To request a correction to a company or founder record, [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md).
+The code is [MIT](LICENSE)-licensed. The data is sourced from the public Techstars, Y Combinator, Antler, 500 Global, Entrepreneur First, Alchemist, Plug and Play, SOSV, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek portfolios and remains subject to each provider's terms — the MIT license covers the code, not their data. This project is not affiliated with or endorsed by any of them. Funding rounds are from the [Tech.eu Funding Explorer](https://funding.tech.eu/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): if you reuse them, credit Tech.eu and link to it; we normalize country names and add the links to accelerators. Hackathons are from [Hack Club Hackathons](https://hackathons.hackclub.com/), and funding calls from the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) (© European Union, reused with the source acknowledged, summaries shortened). City coordinates in \`geo.json\` come from [GeoNames](https://www.geonames.org/) (CC BY 4.0); the globe uses [globe.gl](https://github.com/vasturiano/globe.gl) (MIT) and [Natural Earth](https://www.naturalearthdata.com/) country shapes (public domain); the explorer is set in [Geist](https://github.com/vercel/geist-font) (SIL OFL 1.1). To request a correction to a company or founder record, [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md).
 `;
 }
 

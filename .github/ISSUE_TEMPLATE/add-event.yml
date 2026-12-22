@@ -1,0 +1,30 @@
+name: Add a hackathon, competition or funding call
+description: Suggest an event for the Hackathons & calls page
+title: "Event: "
+labels: [event]
+body:
+  - type: input
+    id: name
+    attributes: { label: Name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Link, placeholder: "https://" }
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Hackathon, Competition, Funding call, Accelerator]
+    validations: { required: true }
+  - type: input
+    id: dates
+    attributes: { label: Dates or deadline, placeholder: "2027-03-14 to 2027-03-15, or apply by 2027-02-28" }
+    validations: { required: true }
+  - type: input
+    id: place
+    attributes: { label: Where, placeholder: "Istanbul, Turkey / Online" }
+    validations: { required: true }
+  - type: textarea
+    id: more
+    attributes: { label: Anything else, description: "Who can take part, prizes, a one-line summary" }

@@ -678,7 +678,65 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-21",
+        "stage": "Series D+",
+        "amountEur": 127779198,
+        "investors": [
+          "Índico Capital Partners",
+          "WestCap Group"
+        ],
+        "url": "https://funding.tech.eu/deals/44560B1D-EB3F-4CF7-82CA-7F9D0461DA47"
+      },
+      {
+        "date": "2023-07-19",
+        "stage": "Series C",
+        "amountEur": 62377473,
+        "investors": [
+          "Horizon Capital",
+          "Hoxton Ventures",
+          "Reach Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/5665EA3B-D06A-4D13-B24B-9C34BECE5710"
+      },
+      {
+        "date": "2022-07-13",
+        "stage": "Series C",
+        "amountEur": 49667230,
+        "investors": [
+          "Diligent Capital",
+          "Educapital",
+          "Evli Growth Partners",
+          "Hoxton Ventures",
+          "Orbit Capital",
+          "Owl Ventures",
+          "Przemyslaw Gacek",
+          "Swisscom Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/10906121-061E-4109-931A-99FA2A50B7D7"
+      },
+      {
+        "date": "2021-03-09",
+        "stage": "Series B",
+        "amountEur": 29496039,
+        "investors": [
+          "Full In Partners",
+          "Owl Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/99933526-F12C-4CE1-FB83-08D91092C887"
+      },
+      {
+        "date": "2020-03-30",
+        "stage": "Series A",
+        "amountEur": 9109957,
+        "investors": [
+          "Hoxton Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EB1E9D68-3E99-4F4F-FB82-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-ginger-io",
@@ -1548,6 +1606,64 @@
     "extra": {},
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "yc-dropbox",
+    "source": "yc",
+    "name": "Dropbox",
+    "description": "Backup and share files in the cloud.",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f09464ae6ddf165ef871115af711c89d6530057f.png",
+    "website": "http://dropbox.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/dropbox",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Productivity"
+    ],
+    "year": 2007,
+    "program": "YC Summer 2007",
+    "programSlugs": [
+      "yc-summer-2007"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "public",
+    "teamSize": 4000,
+    "isHiring": false,
+    "stage": "Growth",
+    "topCompany": true,
+    "founders": [
+      {
+        "name": "Drew Houston",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/drewhouston/",
+        "twitter": "https://twitter.com/drewhouston",
+        "bio": "Drew co-founded Dropbox in 2007. He’s led our growth from a simple idea to a service used by hundreds of millions of people around the world. Drew’s responsible for the direction and product strategy of our company.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5dcd89d032aa6a56e9c8acfd6c990c8e9f9f4689.jpg"
+      },
+      {
+        "name": "Arash Ferdowsi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/arashferdowsi/",
+        "twitter": "https://twitter.com/arashf",
+        "bio": "Dropbox co-founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d06b1a3acf3585fc97b3bbaa8a4aadd51bd50541.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ]
   },
   {
     "id": "yc-reddit",
@@ -3451,6 +3567,161 @@
     "alsoIn": []
   },
   {
+    "id": "yc-starcloud",
+    "source": "yc",
+    "name": "Starcloud",
+    "description": "Data centers in space",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e9c9b9996bb500ee171134f1e1a0a83f5d48bec3.png",
+    "website": "https://www.starcloud.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/starcloud",
+    "location": "Seattle, WA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Industrials",
+      "Aviation and Space",
+      "Hard Tech",
+      "Satellites",
+      "Climate",
+      "Cloud Computing",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 12,
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "Lumen Orbit, Inc.",
+      "Lumen Orbit",
+      "Star Cloud"
+    ],
+    "founders": [
+      {
+        "name": "Philip Johnston",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/philipjohnst0n",
+        "twitter": "https://x.com/philipjohnston",
+        "bio": "Philip is a second-time founder who previously spent time at McKinsey & Co. working on satellite projects for national space agencies. Philip has an MPA in National Security & Technology from Harvard University, an MBA from Wharton, an MA in Applied Mathematics & Theoretical Physics from Columbia University, and is a CFA Charter holder.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d3394d5d9bde1ea05b6e234ac597803afa51503a.jpg"
+      },
+      {
+        "name": "Ezra Feilden",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/ezrafeilden",
+        "bio": "Ezra has a decade of experience with satellite design, specializing in deployable solar arrays and large deployable structures. Ezra comes from Airbus Defense & Space (SSTL) and Oxford Space Systems, where he worked on many missions, including NASA's Lunar Pathfinder. Ezra has a PhD in Materials Engineering from Imperial College London.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b6a499a75b563eb52dd9821819b834e5119c29eb.jpg"
+      },
+      {
+        "name": "Adi Oltean",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/adioltean/",
+        "bio": "I have a software and hardware background. As part of SpaceX and Microsoft I delivered key features in satellite networks, operating systems, cloud and machine learning infra. My focus areas at Starcloud include software, hardware and engineering design aspects of our satellite constellation.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f6967e1c2ef4027c9198509b6ec69fb6aa3265b.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ]
+  },
+  {
+    "id": "antler-airalo",
+    "source": "antler",
+    "name": "Airalo",
+    "description": "World’s first eSIM store that gives you access to eSIMs for 190+ countries worldwide at affordable prices.",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F02d8b06c322f9bfb3acb.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
+    "website": "https://www.airalo.com/",
+    "location": "Singapore",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ConsumerTech"
+    ],
+    "year": 2019,
+    "program": "Antler",
+    "programSlugs": [
+      "antler"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Singapore"
+    },
+    "country": "Singapore",
+    "alsoIn": [
+      "plugandplay"
+    ]
+  },
+  {
+    "id": "500-applyboard",
+    "source": "500",
+    "name": "ApplyBoard",
+    "description": "Provider of online education services intended to empower students around the world to access education. The company's platform automates and streamlines the educational application process by connecting students and recruitment agencies with post-secondary institutions, enabling students from all around the world to apply to universities in North America without any hassles.",
+    "logo": "https://founder-hub-public.s3.amazonaws.com/defb6048-5c9e-452a-b3c0-eaf7e14afbce.png",
+    "website": "https://www.applyboard.com",
+    "location": "Canada",
+    "region": "Canada",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2017,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": false,
+    "stage": "Series D & Beyond",
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Martin Basiri",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "plugandplay"
+    ]
+  },
+  {
     "id": "500-bukalapak",
     "source": "500",
     "name": "Bukalapak",
@@ -3805,6 +4076,60 @@
     "alsoIn": []
   },
   {
+    "id": "500-popout",
+    "source": "500",
+    "name": "Popout",
+    "description": "Developer of a multi-carrier shipping software designed to assist businesses to succeed through shipping. The company's platform provides an API and dashboard to assist merchants and platforms in getting real-time rates, printing labels, automating international paperwork, tracking packages, and facilitating returns, enabling businesses to find suitable delivery option that matches their requirements.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/68443c82-c0d0-4b6f-9c85-1b7a97887205.png",
+    "website": "https://goshippo.com",
+    "location": "Ireland",
+    "region": "Europe",
+    "subregion": "",
+    "tags": [
+      "Supply Chain"
+    ],
+    "year": 2014,
+    "program": "GA 8",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": false,
+    "stage": "Series D & Beyond",
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Laura Behrens Wu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Diez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Simon Kreuz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Ireland"
+    },
+    "country": "Ireland",
+    "alsoIn": [
+      "plugandplay"
+    ]
+  },
+  {
     "id": "500-stripe",
     "source": "500",
     "name": "Stripe",
@@ -3976,6 +4301,61 @@
     "alsoIn": []
   },
   {
+    "id": "500-sendgrid",
+    "source": "500",
+    "name": "SendGrid",
+    "description": "Provider of mobile and cloud-based email service platform designed to deliver customer communication that drives engagement and business growth. The company's email service platform integrates via API, SMTP or builds and sends email campaigns using online email marketing tools, enabling enterprises to increase email deliverability, to access actionable insight and scale itself to meet any volume of email.",
+    "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/a857ce58-2ca9-49f4-ab2d-4a354d25e9d2.png",
+    "website": "https://sendgrid.com",
+    "location": "United States",
+    "region": "North America",
+    "subregion": "",
+    "tags": [
+      "Content",
+      "Developer Tools"
+    ],
+    "year": 2010,
+    "program": "500 Global",
+    "programSlugs": [
+      "500"
+    ],
+    "isExit": true,
+    "stage": "Exited",
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Isaac Saldana",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jose Lopez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim Jenkins",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ]
+  },
+  {
     "id": "plugandplay-glean",
     "source": "plugandplay",
     "name": "Glean",
@@ -4084,7 +4464,97 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-02-26",
+        "stage": "",
+        "amountEur": 95649230,
+        "investors": [
+          "EQT Ventures",
+          "Existing investors",
+          "new investors"
+        ],
+        "url": "https://funding.tech.eu/deals/6810CE99-E587-4078-83E2-952D0AB2A7F6"
+      },
+      {
+        "date": "2025-10-01",
+        "stage": "",
+        "amountEur": 85295121,
+        "investors": [
+          "Capital Group",
+          "EQT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B4EFDB66-ED06-4D57-ABF3-B4B05DA1BDE3"
+      },
+      {
+        "date": "2022-12-07",
+        "stage": "Series C",
+        "amountEur": 189951562,
+        "investors": [
+          "AMF",
+          "EQT Ventures",
+          "Norrsken VC",
+          "Northzone",
+          "Polar Structure",
+          "Temasek"
+        ],
+        "url": "https://funding.tech.eu/deals/3FA141B2-C077-4B5E-AD08-4729B81B7FDD"
+      },
+      {
+        "date": "2022-12-07",
+        "stage": "Debt",
+        "amountEur": 284927344,
+        "investors": [
+          "Barclays Europe"
+        ],
+        "url": "https://funding.tech.eu/deals/54B11CA7-D489-4E75-91BC-0DE18784EEBA"
+      },
+      {
+        "date": "2021-05-06",
+        "stage": "Series B",
+        "amountEur": 91210614,
+        "investors": [
+          "Build Capital",
+          "EQT Ventures",
+          "Ericsson",
+          "Maersk Growth",
+          "NordicNinja VC",
+          "Norrsken VC",
+          "Northzone",
+          "Plum Alley",
+          "Soros Fund Management",
+          "Temasek"
+        ],
+        "url": "https://funding.tech.eu/deals/88ECD633-3398-4C83-B908-98747B4D95EC"
+      },
+      {
+        "date": "2020-10-01",
+        "stage": "",
+        "amountEur": 8541168,
+        "investors": [
+          "Norrsken VC"
+        ],
+        "url": "https://funding.tech.eu/deals/906CD4C7-0B24-4C75-EF3A-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": 22958949,
+        "investors": [
+          "EQT Ventures",
+          "NordicNinja VC"
+        ],
+        "url": "https://funding.tech.eu/deals/13689709-C62E-432D-EF39-08D91092C887"
+      },
+      {
+        "date": "2018-12-21",
+        "stage": "",
+        "amountEur": 1560519,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/38DE8556-30B9-45FA-EF38-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-kepler-communications",
@@ -4915,7 +5385,36 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-06-26",
+        "stage": "Series B",
+        "amountEur": 48738777,
+        "investors": [
+          "Blockchange Ventures",
+          "Pantera Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/C2F95772-C315-44D8-890A-47D33AF08F3A"
+      },
+      {
+        "date": "2024-03-07",
+        "stage": "Series A",
+        "amountEur": 67003212,
+        "investors": [
+          "Multicoin Capital",
+          "Anatoly Yakovenko",
+          "Blockchange Ventures",
+          "Gavin Wood",
+          "Juan Benet",
+          "Metaplanet",
+          "Protocol Labs",
+          "Stake Capital",
+          "Vsquared Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FF6DAE04-E056-43E7-8DA9-97EFF9F537CD"
+      }
+    ]
   },
   {
     "id": "plugandplay-manscaped",
@@ -4953,6 +5452,45 @@
     },
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "plugandplay-veho",
+    "source": "plugandplay",
+    "name": "Veho",
+    "description": "Veho is an end-to-end parcel delivery carrier for e-commerce companies.",
+    "logo": "https://cdn.playbook.vc/media/thumbnails/oidh2alnkjerbqw8lxdr_lU0Y5PW?Expires=1722942630&Signature=H6BYthMMksM56JjnGRX020pjB9t2YFcwqI-8m6trZAcQTTf4xFxBzIn79SM~6uMm5z0BDrVO~-da~~pDo1ZUKbwBdh6Z3edjqpv7YwVwo-xqOvab8EYMDBmZJr9aIW3wZDS2S-VAXKcrsdj5bT2svVBa~AZ95fNAUUX6426vAlx6sLcQAOvUThLQ7r33p5qSGqomfFLeGThewe81Q3oLNITC~xuQ5tsHYdwasDXHGEqmXRWwcdbNJ-PEbpzVN9tp8kpT1gVbt0FmuIlX2Z6Lb~2cF9yVVd9apaq7K7~UNE0jMtg9ik-rrY-n76x6F5j3J5kvwydhPlN6V-YypuQC8Q__&Key-Pair-Id=K1EZH924FG48TE",
+    "website": "http://shipveho.com",
+    "location": "United States",
+    "region": "Americas",
+    "subregion": "",
+    "tags": [
+      "Supply Chain"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "techstars"
+    ]
   },
   {
     "id": "plugandplay-hippo-myhippo-com",
@@ -5507,7 +6045,129 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-06-24",
+        "stage": "Series D+",
+        "amountEur": 140000000,
+        "investors": [
+          "BC Partners Credit",
+          "Korelya Capital",
+          "Planet First Partners",
+          "Portage Ventures",
+          "Runway Growth Capital",
+          "UVC Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D"
+      },
+      {
+        "date": "2025-02-10",
+        "stage": "Debt",
+        "amountEur": 1000000000,
+        "investors": [
+          "Avellinia Capital",
+          "Citi",
+          "Jefferies"
+        ],
+        "url": "https://funding.tech.eu/deals/E0EEB270-C3AE-48C8-825B-A7BC77B13F1A"
+      },
+      {
+        "date": "2024-04-08",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Toloka.vc"
+        ],
+        "url": "https://funding.tech.eu/deals/31A59CBD-32BF-4F61-96F3-7F949DAD04AF"
+      },
+      {
+        "date": "2024-01-11",
+        "stage": "Series C",
+        "amountEur": 100000000,
+        "investors": [
+          "HV Capital",
+          "Korelya Capital",
+          "Picus Capital",
+          "Planet First Partners",
+          "UVC Partners",
+          "White Star Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/68E374CA-AC0E-4A1B-BE31-A79AC8080FC0"
+      },
+      {
+        "date": "2023-07-05",
+        "stage": "Debt",
+        "amountEur": 25000000,
+        "investors": [
+          "Avellinia Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/F516FFFB-6D3F-4C6B-931D-30BC4F4F6C6B"
+      },
+      {
+        "date": "2022-05-25",
+        "stage": "Series B",
+        "amountEur": 103228228,
+        "investors": [
+          "Climb Ventures",
+          "Greentrail Capital",
+          "Heartcore Capital",
+          "HV Capital",
+          "Keen Venture Partners",
+          "Korelya Capital",
+          "Picus Capital",
+          "UVC Partners",
+          "Waterfall Asset Management",
+          "White Star Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/AF1AD635-4171-4AE3-9DEB-2343A0EE2D2A"
+      },
+      {
+        "date": "2022-03-01",
+        "stage": "Debt",
+        "amountEur": 179179359,
+        "investors": [
+          "Credit Suisse",
+          "Waterfall Asset Management"
+        ],
+        "url": "https://funding.tech.eu/deals/9E4B7CC2-00BA-4C19-827C-9181963DBB77"
+      },
+      {
+        "date": "2022-02-07",
+        "stage": "",
+        "amountEur": 50000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/2B52A9D6-00CB-4A0B-95F9-78F553392B9B"
+      },
+      {
+        "date": "2021-12-13",
+        "stage": "Debt",
+        "amountEur": 461074659,
+        "investors": [
+          "Credit Suisse",
+          "Waterfall Asset Management"
+        ],
+        "url": "https://funding.tech.eu/deals/A7DA4967-C4AC-4579-BBB6-B197161F75D7"
+      },
+      {
+        "date": "2020-12-07",
+        "stage": "Series A",
+        "amountEur": 20000000,
+        "investors": [
+          "White Star Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/C726AB2C-E439-4348-AB07-C1BD76EE1D82"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 8800000,
+        "investors": [
+          "HV Holtzbrinck Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5F1C98A8-BAD2-4B64-E0EA-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-mesh",

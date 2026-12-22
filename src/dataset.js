@@ -5,6 +5,9 @@ const { renderReadme } = require('./readme');
 const { finalizeCompanies, slugify } = require('./finalize');
 const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
+const { applyFunding, loadFunding, readJson } = require('./funding');
+const { writeLive } = require('./live');
+const { xmlEscape } = require('./xml');
 
 // jsDelivr refuses to serve files larger than 20 MB, so all.json is written
 // compactly (no indentation — identical JSON content) and every file is checked
@@ -49,6 +52,8 @@ function csvCell(v) {
   const s = csvSafe(v);
   return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
+
+const lastRound = (c) => (c.rounds || [])[0] || {};
 
 // RFC-4180 CSV. The first 22 columns are unchanged from earlier versions (only
 // `country` is now normalized); new columns are appended at the end so
@@ -101,6 +106,9 @@ const CSV_COLUMNS = [
   ['first_seen', (c) => c.firstSeen || ''],
   ['team_size_range', (c) => c.teamSizeRange || ''],
   ['total_raised', (c) => c.totalRaised ?? ''],
+  ['last_round_date', (c) => lastRound(c).date || ''],
+  ['last_round_stage', (c) => lastRound(c).stage || ''],
+  ['last_round_eur', (c) => lastRound(c).amountEur ?? ''],
 ];
 
 function toCsv(companies) {
@@ -188,15 +196,6 @@ function buildFounders(companies) {
 }
 
 const SITE_URL = 'https://yigitmeteozcan.github.io/startups/';
-const xmlEscape = (s) =>
-  String(s == null ? '' : s)
-    // Characters XML 1.0 does not allow at all.
-    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F￾￿]/g, '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
-
 // Atom feed of newly added companies, so people can follow new startups in
 // any feed reader.
 function toAtomFeed(recent, { generatedAt, selfUrl }) {
@@ -356,6 +355,8 @@ function writeDataset(
 
   // Repair + enrich every record (see src/finalize.js). Never drops a record.
   companies = finalizeCompanies(companies);
+  // Funding rounds (kept in data/_state/funding.json) of the companies we have.
+  if (fs.existsSync(path.join(base, '_state', 'funding.json'))) applyFunding(companies, loadFunding(rootDir).state);
 
   // Full dataset (JSON + CSV; XLSX is written separately).
   writeJson(path.join(base, 'all.json'), companies, { compact: true });
@@ -442,6 +443,11 @@ function writeDataset(
   writeJson(path.join(base, 'leaderboard.json'), { generatedAt: stats.generatedAt, accelerators: stats.leaderboard });
   fs.writeFileSync(path.resolve(rootDir, 'STATS.md'), renderStatsMarkdown(stats));
 
+  // The live bar's lines, from today's companies, rounds and events.
+  const funding = readJson(path.join(base, 'funding.json'), []);
+  const events = readJson(path.join(base, 'events.json'), []);
+  writeLive(base, { companies, rounds: funding, events, labels: SOURCE_LABELS });
+
   // Meta — the catalog of every endpoint (like yc-oss/api meta.json).
   const counts = {
     all: companies.length,
@@ -452,6 +458,8 @@ function writeDataset(
     hiring: hiring.length,
     recent: recent.length,
     founders: founders.length,
+    funding: funding.length,
+    events: events.length,
   };
   const status = buildSourceStatus(stats.bySource, sourceStatus, prevMeta, stats.generatedAt);
   const meta = buildMeta({
@@ -566,6 +574,9 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       hiring: { count: counts.hiring || 0, api: url('hiring.json'), csv: url('hiring.csv') },
       new: { count: counts.recent || 0, days: NEW_DAYS, api: url('new.json'), csv: url('new.csv'), atom: url('new.xml') },
       founders: { count: counts.founders || 0, api: url('founders.json') },
+      ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
+      ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
+      live: { api: url('live.json') },
       leaderboard: { api: url('leaderboard.json') },
       stats: { api: url('stats.json') },
       ...(fs.existsSync(path.join(dataDir || '', 'geo.json')) ? { geo: { api: url('geo.json') } } : {}),

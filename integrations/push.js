@@ -31,6 +31,7 @@ const HELP = `Push startups into Airtable, Notion or monday.com.
 Filters (combine freely; commas mean "or"):
   --search=  --source=yc,sosv  --country=Turkey,Germany  --region=  --industry=Fintech
   --status=active,acquired,public,inactive  --year-from=  --year-to=  --since=YYYY-MM-DD
+  --funded-since=YYYY-MM-DD
   --hiring  --unicorn  --exit  --bcorp  --has-founders  --ids=yc-airbnb,yc-stripe
 
 Options:
@@ -68,6 +69,16 @@ const signals = (c) =>
     c.listed === false && "No longer listed",
   ].filter(Boolean);
 
+// Latest known funding round: "Series A · €12M · 2026-03-11".
+function lastRound(c) {
+  const r = (c.rounds || [])[0];
+  if (!r) return "";
+  const short = (x) => String(x >= 100 ? Math.round(x) : Math.round(x * 10) / 10);
+  const n = Number(r.amountEur) || 0;
+  const size = !n ? "" : n >= 999.5e6 ? `€${short(n / 1e9)}B` : n >= 999.5e3 ? `€${short(n / 1e6)}M` : `€${Math.max(1, Math.round(n / 1e3))}K`;
+  return [text(r.stage) || "Funding round", size, text(r.date)].filter(Boolean).join(" · ");
+}
+
 const COLUMNS = [
   ["Company", "title", (c) => text(c.name)],
   [STAGE_COLUMN, "stage", () => FIRST_STAGE],
@@ -82,6 +93,7 @@ const COLUMNS = [
   ["Company status", "select", (c) => STATUS[c.status] || ""],
   ["Signals", "multi", signals],
   ["Funding stage", "text", (c) => text(c.stage)],
+  ["Last round", "text", lastRound],
   ["Total raised (USD)", "number", (c) => Number(c.totalRaised) || ""],
   ["Team size", "text", (c) => text(c.teamSize || c.teamSizeRange)],
   ["Founders", "long", (c) => people(c).map((f) => (f.role ? `${text(f.name)} (${text(f.role)})` : text(f.name))).join("; ")],
@@ -104,7 +116,7 @@ function parseArgs(argv) {
   }
   const known = new Set([
     "to", "base", "table", "page", "database", "board", "board-name", "search", "source", "country", "region", "industry",
-    "status", "year-from", "year-to", "since", "hiring", "unicorn", "exit", "bcorp", "has-founders", "ids", "dry-run",
+    "status", "year-from", "year-to", "since", "funded-since", "hiring", "unicorn", "exit", "bcorp", "has-founders", "ids", "dry-run",
     "update", "limit", "data", "help",
   ]);
   // A mistyped filter must not silently push everything.
@@ -117,7 +129,7 @@ function parseArgs(argv) {
   for (const k of ["year-from", "year-to", "limit"]) {
     if (out[k] !== undefined && !/^\d+$/.test(out[k])) throw new Error(`--${k} must be a number.`);
   }
-  if (out.since && !/^\d{4}-\d{2}-\d{2}$/.test(out.since)) throw new Error("--since must look like 2026-12-01.");
+  for (const k of ["since", "funded-since"]) if (out[k] && !/^\d{4}-\d{2}-\d{2}$/.test(out[k])) throw new Error(`--${k} must look like 2026-12-01.`);
   return out;
 }
 
@@ -154,6 +166,7 @@ function filterStartups(companies, a) {
     if (a.bcorp && !c.isBCorp) return false;
     if (a["has-founders"] && !(c.founders || []).length) return false;
     if (a.since && !(c.firstSeen && c.firstSeen >= a.since)) return false;
+    if (a["funded-since"] && !((c.rounds || [])[0] && c.rounds[0].date >= a["funded-since"])) return false;
     return true;
   });
 }

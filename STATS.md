@@ -5,7 +5,7 @@ _Auto-generated from the dataset on 2026-12-22._
 | Metric | Count |
 |---|---|
 | Total companies | **23,400** |
-| 🦄 Unicorns ($1B+) | **123** |
+| 🦄 Unicorns ($1B+) | **130** |
 | 💰 Exits | **2952** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **22,126** |

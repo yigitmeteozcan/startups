@@ -19,7 +19,8 @@ const startup = (o) => ({
   country: 'Turkey', region: 'Europe', tags: ['Fintech', 'Engineering, Product and Design'], year: 2024, program: 'YC W24', status: 'active',
   isHiring: true, isUnicorn: false, isExit: false, isBCorp: false, teamSize: 12, totalRaised: 500000, stage: 'Early',
   founders: [{ name: 'Ann Lee', role: 'CEO', linkedin: 'https://www.linkedin.com/in/ann' }, { name: 'Bo', role: '', linkedin: 'javascript:alert(1)' }],
-  social: { linkedin: 'https://www.linkedin.com/company/acme' }, ...o,
+  social: { linkedin: 'https://www.linkedin.com/company/acme' },
+  rounds: [{ date: '2026-03-11', stage: 'Series A', amountEur: 12000000, investors: ['Fund'], url: 'https://funding.tech.eu/deals/1' }], ...o,
 });
 
 // ── One layout everywhere ──
@@ -147,6 +148,7 @@ test('push.js filters agree with the REST API on real data', () => {
     [['--search=climate berlin'], { search: 'climate berlin' }],
     [['--since=2026-11-20'], { since: '2026-11-20' }],
     [['--unicorn'], { unicorn: 'true' }],
+    [['--funded-since=2020-01-01'], { fundedSince: '2020-01-01' }],
     [['--exit', '--region=Europe'], { exit: 'true', region: 'europe' }],
   ];
   for (const [argv, query] of pairs) {

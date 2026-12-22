@@ -1,0 +1,19 @@
+name: Suggest an accelerator
+description: Which portfolio should be added next?
+title: "Accelerator: "
+labels: [accelerator]
+body:
+  - type: input
+    id: name
+    attributes: { label: Accelerator }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Public portfolio page, placeholder: "https://" }
+    validations: { required: true }
+  - type: input
+    id: size
+    attributes: { label: Roughly how many companies, placeholder: "150" }
+  - type: textarea
+    id: why
+    attributes: { label: Why it matters, description: "Region or sector it covers that we are missing" }

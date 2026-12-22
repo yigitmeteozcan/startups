@@ -1,0 +1,156 @@
+// data/live.json: the few lines shown in the live bar at the top of the site
+// ("3 startups from China added to SOSV"). Every line is counted from the
+// dataset; when nothing happened, there is no line.
+
+const fs = require('fs');
+const path = require('path');
+const { lastDay } = require('./events');
+const { xmlEscape } = require('./xml');
+
+const DAYS = 7;
+const MAX_ITEMS = 24;
+const day = (d) => new Date(d).toISOString().slice(0, 10);
+
+// 3000000 -> "€3M", 6224159 -> "€6.2M"
+function euros(n) {
+  const short = (x) => String(x >= 100 ? Math.round(x) : Math.round(x * 10) / 10);
+  if (n >= 999.5e6) return `€${short(n / 1e9)}B`;
+  if (n >= 999.5e3) return `€${short(n / 1e6)}M`;
+  return `€${Math.max(1, Math.round(n / 1e3))}K`;
+}
+
+// "Turkey" reads fine after "from"; these need "the".
+const from = (c) => (/^(United|Netherlands|Philippines|Bahamas|Czech Republic|Dominican Republic)/.test(c) ? `the ${c}` : c);
+
+function buildLive({ companies = [], rounds = [], events = [], labels = {}, now = new Date() }) {
+  const today = day(now);
+  const since = day(now.getTime() - DAYS * 86400000);
+  const label = (s) => labels[s] || s;
+
+  // New companies, grouped by the day they appeared and their country.
+  const groups = new Map();
+  const fresh = companies.filter((c) => c.firstSeen && c.firstSeen > since && c.firstSeen <= today && c.listed !== false);
+  for (const c of fresh) {
+    const key = `${c.firstSeen}|${c.country || ''}`;
+    if (!groups.has(key)) groups.set(key, { date: c.firstSeen, country: c.country || '', list: [] });
+    groups.get(key).list.push(c);
+  }
+  const added = [...groups.values()]
+    .filter((g) => g.country)
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : b.list.length - a.list.length))
+    .map((g) => {
+      const n = g.list.length;
+      const sources = [...new Set(g.list.map((c) => c.source))];
+      const who = n === 1 ? `${g.list[0].name} from ${from(g.country)}` : `${n} startups from ${from(g.country)}`;
+      return {
+        type: 'added',
+        date: g.date,
+        country: g.country,
+        count: n,
+        text: `${who} added${sources.length === 1 ? ` via ${label(sources[0])}` : ''}`,
+        url: `./?country=${encodeURIComponent(g.country)}&isNew=1`,
+      };
+    });
+
+  // Rounds of the last days: companies in this dataset first, then the largest.
+  const recent = rounds.filter((r) => r.date > since && r.date <= today);
+  const funded = recent
+    .filter((r) => r.amountEur || (r.portfolio || []).length)
+    .sort((a, b) => ((b.portfolio || []).length > 0) - ((a.portfolio || []).length > 0) || (b.amountEur || 0) - (a.amountEur || 0))
+    .slice(0, 10)
+    .map((r) => ({
+      type: 'round',
+      date: r.date,
+      country: r.country,
+      count: 1,
+      text: `${r.company}${r.country ? ` from ${from(r.country)}` : ''} raised ${[r.amountEur ? euros(r.amountEur) : 'a new round', r.stage && `(${r.stage})`].filter(Boolean).join(' ')}`,
+      url: `funding.html?q=${encodeURIComponent(r.company)}`,
+    }));
+
+  // Deadlines and events that are close.
+  const soon = day(now.getTime() + 21 * 86400000);
+  const next = events
+    .filter((e) => e.name.length <= 70) // the bar is one line
+    .filter((e) => (e.deadline ? e.deadline >= today && e.deadline <= soon : e.start >= today && e.start <= soon))
+    .sort((a, b) => (lastDay(a) < lastDay(b) ? -1 : 1));
+  const pick = [...next.filter((e) => e.type !== 'hackathon').sort((a, b) => (b.budgetEur || 0) - (a.budgetEur || 0)).slice(0, 4), ...next.filter((e) => e.type === 'hackathon').slice(0, 3)];
+  const upcoming = pick.map((e) => ({
+    type: 'event',
+    date: e.deadline || e.start,
+    country: e.country,
+    count: 1,
+    text: e.deadline ? `${e.name}: apply by ${e.deadline}` : `${e.name}${e.city ? ` in ${e.city}` : ' (online)'} starts ${e.start}`,
+    url: `events.html?q=${encodeURIComponent(e.name)}`,
+  }));
+
+  // Alternate the three kinds so the bar doesn't read like one long list.
+  const queues = [added.slice(0, 10), funded, upcoming];
+  const items = [];
+  while (items.length < MAX_ITEMS && queues.some((q) => q.length)) for (const q of queues) if (q.length) items.push(q.shift());
+
+  return {
+    generatedAt: now.toISOString(),
+    days: DAYS,
+    totals: {
+      companies: companies.length,
+      companiesAdded: fresh.length,
+      rounds: recent.length,
+      raisedEur: recent.reduce((n, r) => n + (r.amountEur || 0), 0),
+      upcomingEvents: events.filter((e) => lastDay(e) >= today).length,
+    },
+    items: items.slice(0, MAX_ITEMS),
+  };
+}
+
+// Atom feed of the rounds of the last FEED_DAYS days, for feed readers and Slack.
+// Dated by the newest round, so an unchanged feed is an unchanged file.
+const FEED_DAYS = 30;
+const FEED_URL = 'https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml';
+const PAGE_URL = 'https://yigitmeteozcan.github.io/startups/funding.html';
+function toFundingFeed(rounds, { labels = {}, now = new Date() } = {}) {
+  const since = day(now.getTime() - FEED_DAYS * 86400000);
+  const recent = rounds.filter((r) => r.url && r.date > since && r.date <= day(now)).slice(0, 200);
+  const entries = recent.map((r) => {
+    const backers = (r.accelerators || []).map((s) => labels[s] || s).join(', ');
+    const summary = [
+      r.investors.length && `Investors: ${r.investors.join(', ')}`,
+      r.sectors.length && `Sectors: ${r.sectors.join(', ')}`,
+      backers && `Accelerator: ${backers}`,
+      'Source: Tech.eu Funding Explorer (CC BY 4.0)',
+    ].filter(Boolean).join('. ');
+    return [
+      '  <entry>',
+      `    <title>${xmlEscape(`${r.company}${r.country ? ` (${r.country})` : ''} raised ${[r.amountEur ? euros(r.amountEur) : 'an undisclosed amount', r.stage && `(${r.stage})`].filter(Boolean).join(' ')}`)}</title>`,
+      `    <id>${xmlEscape(r.url)}</id>`,
+      `    <link href="${xmlEscape(r.url)}"/>`,
+      `    <updated>${r.date}T00:00:00Z</updated>`,
+      `    <summary>${xmlEscape(summary)}</summary>`,
+      ...(backers ? ['    <category term="accelerator-backed"/>'] : []),
+      ...r.sectors.slice(0, 5).map((t) => `    <category term="${xmlEscape(t)}"/>`),
+      '  </entry>',
+    ].join('\n');
+  });
+  return [
+    '<?xml version="1.0" encoding="utf-8"?>',
+    '<feed xmlns="http://www.w3.org/2005/Atom">',
+    '  <title>European startup funding rounds</title>',
+    '  <subtitle>Who just raised, how much and from whom. Data: Tech.eu Funding Explorer, CC BY 4.0</subtitle>',
+    `  <id>${FEED_URL}</id>`,
+    `  <link rel="self" href="${FEED_URL}"/>`,
+    `  <link href="${PAGE_URL}"/>`,
+    `  <updated>${recent.length ? recent[0].date : since}T00:00:00Z</updated>`,
+    '  <author><name>Startup Portfolios API</name></author>',
+    ...entries,
+    '</feed>',
+    '',
+  ].join('\n');
+}
+
+function writeLive(dataDir, input) {
+  const live = buildLive(input);
+  if ((input.rounds || []).length) fs.writeFileSync(path.join(dataDir, 'funding.xml'), toFundingFeed(input.rounds, input));
+  fs.writeFileSync(path.join(dataDir, 'live.json'), `${JSON.stringify(live, null, 1)}\n`);
+  return live;
+}
+
+module.exports = { buildLive, writeLive, toFundingFeed, euros };

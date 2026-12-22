@@ -78,6 +78,7 @@ function parseFilters(q = {}) {
     status: list(q.status),
     isHiring: bool(q.hiring ?? q.isHiring),
     since: str(q.since).match(/^\d{4}-\d{2}-\d{2}$/) ? str(q.since) : '',
+    fundedSince: str(q.fundedSince).match(/^\d{4}-\d{2}-\d{2}$/) ? str(q.fundedSince) : '',
     sort: str(q.sort),
   };
 }
@@ -116,6 +117,8 @@ function filterCompanies(companies, f, haystacks = null) {
     if (f.isHiring != null && !!c.isHiring !== f.isHiring) return false;
     // since=YYYY-MM-DD: companies first seen in their portfolio on/after that day.
     if (f.since && !(c.firstSeen && c.firstSeen >= f.since)) return false;
+    // fundedSince=YYYY-MM-DD: companies whose latest known round is on/after that day.
+    if (f.fundedSince && !((c.rounds || [])[0] && c.rounds[0].date >= f.fundedSince)) return false;
     return true;
   });
 }

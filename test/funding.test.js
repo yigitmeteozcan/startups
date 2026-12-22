@@ -1,0 +1,197 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { syncFunding, applyFunding, saveFunding, loadFunding, toFundingCsv, indexPortfolio, confirm, nameKey } = require('../src/funding');
+const { createClient, toRound, LimitReached } = require('../src/sources/techeu');
+const { parseHackClub, parseEuCall, parseCommunity, mergeEvents, toEventsCsv } = require('../src/events');
+const { buildLive, toFundingFeed, euros } = require('../src/live');
+
+const quiet = { log: () => {}, now: new Date('2026-12-22T12:00:00Z') };
+const apiRound = (o = {}) => ({
+  id: 'R1', pageUrl: 'https://funding.tech.eu/deals/R1', date: '2026-12-20', stage: 'Seed', amountEur: 3000000, amountNative: 3000000, currency: 'EUR',
+  company: { id: 'C1', name: 'Acme', country: 'UK', city: 'London', sectors: ['AI'], pageUrl: 'https://funding.tech.eu/companies/acme-c1' },
+  investors: ['Fund One', 'Fund Two'], source: { domain: 'tech.eu' }, ...o,
+});
+const portfolio = () => [
+  { id: 'yc-acme', source: 'yc', name: 'Acme', website: 'https://acme.io', country: 'United Kingdom' },
+  { id: 'ef-acme', source: 'ef', name: 'Acme Ltd', website: 'http://www.acme.io/', country: 'United Kingdom' },
+  { id: 'yc-other', source: 'yc', name: 'Other', website: 'https://other.com', country: 'France' },
+];
+// A client that serves fixed pages.
+const fake = ({ rounds = [], changes = [], companies = {} }) => {
+  const asked = [];
+  return {
+    asked,
+    async *rounds() { yield { data: rounds }; },
+    async *changes(since, after) { asked.push({ since, after }); yield* changes; },
+    async company(id) {
+      asked.push(id);
+      if (companies[id] instanceof Error) throw companies[id];
+      return companies[id];
+    },
+  };
+};
+const detail = (o = {}) => ({ name: 'Acme', website: 'https://www.acme.io', country: 'UK', canonicalUrl: '/companies/acme-c1', rounds: [{ id: 'R1', date: '2026-12-20', stage: 'Seed', amountEur: 3000000, investors: ['Fund One'] }, { id: 'R0', date: '2023-02-01', stage: 'Other', amountEur: null, investors: [] }], ...o });
+
+test('funding: links rounds only when name and website agree', () => {
+  const ix = indexPortfolio(portfolio());
+  assert.equal(confirm(detail(), ix), 'acme.io');
+  assert.equal(confirm(detail({ website: 'https://acme.com' }), ix), 'acme.io', 'same name and country, other ending');
+  assert.equal(confirm(detail({ website: 'https://acme.com', country: 'Spain' }), ix), '', 'another country is another company');
+  assert.equal(confirm(detail({ website: 'https://acme-robotics.com' }), ix), '', 'a namesake');
+  assert.equal(confirm(detail({ website: 'https://linkedin.com/company/acme' }), ix), '', 'shared hosts prove nothing');
+  assert.equal(confirm(detail({ website: null }), ix), '');
+  assert.equal(nameKey('Şişecam A.Ş.'), nameKey('sisecam'));
+  assert.equal(nameKey('Acme GmbH'), 'acme');
+});
+
+test('funding: first run, then the changes feed; history, removals and new rounds', async () => {
+  const companies = portfolio();
+  let client = fake({ rounds: [apiRound(), apiRound({ id: 'R2', company: { id: 'C2', name: 'Nobody', country: 'Türkiye', sectors: [] }, amountEur: null, amountNative: null, stage: 'Other' }), apiRound({ id: 'old', date: '2019-01-01' }), apiRound({ id: 'future', date: '2030-01-01' })], companies: { C1: detail() } });
+  let r = await syncFunding(companies, { ...quiet, client });
+  assert.deepEqual(r.rounds.map((x) => x.id), ['R1', 'R2']);
+  assert.deepEqual(client.asked, ['C1'], 'only name matches cost a request');
+  assert.deepEqual(r.rounds[0].portfolio, ['yc-acme', 'ef-acme']);
+  assert.deepEqual(r.rounds[0].accelerators, ['yc', 'ef']);
+  assert.equal(r.rounds[1].country, 'Turkey');
+  assert.equal(r.rounds[1].stage, '', '"Other" is not a stage');
+  assert.ok(!('portfolio' in r.rounds[1]));
+
+  assert.equal(applyFunding(companies, r.state), 2);
+  assert.deepEqual(companies[0].rounds.map((x) => x.date), ['2026-12-20', '2023-02-01'], 'the full history, newest first');
+  assert.ok(!companies[2].rounds);
+
+  client = fake({ changes: [{ data: [apiRound({ id: 'R3', date: '2026-12-22', stage: 'Series A' })], removed: [{ id: 'R1' }], nextCursor: 'cur' }] });
+  r = await syncFunding(companies, { ...quiet, ...r, client });
+  assert.deepEqual(r.rounds.map((x) => x.id), ['R3', 'R2']);
+  assert.equal(r.state.cursor, 'cur');
+  assert.deepEqual(client.asked.filter((x) => typeof x === 'string'), [], 'a checked company is not looked up again');
+  applyFunding(companies, r.state);
+  assert.deepEqual(companies[1].rounds.map((x) => x.stage), ['Series A', '']);
+
+  // Saved files read back the same.
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'funding-'));
+  saveFunding(root, r);
+  const back = loadFunding(root);
+  assert.deepEqual(back.rounds, r.rounds);
+  assert.deepEqual(back.state.linked, r.state.linked);
+  assert.equal(back.state.cursor, 'cur');
+});
+
+test('funding: a limit or a failed lookup loses nothing', async () => {
+  const many = ['C1', 'C9'].map((id, i) => apiRound({ id: `R${i}`, company: { id, name: 'Acme', country: 'UK', sectors: [] } }));
+  const client = fake({ rounds: many, companies: { C1: new LimitReached('wait 3000s'), C9: detail() } });
+  const r = await syncFunding(portfolio(), { ...quiet, client });
+  assert.equal(r.rounds.length, 2);
+  assert.deepEqual(r.state.pending.sort(), ['C1', 'C9'], 'both are checked next time');
+  const again = await syncFunding(portfolio(), { ...quiet, ...r, client: fake({ companies: { C1: Object.assign(new Error('x'), { status: 500 }), C9: detail() } }) });
+  assert.deepEqual(again.state.pending, ['C1']);
+  assert.equal(again.state.lookups.C9, 'acme.io');
+});
+
+test('Tech.eu client: follows cursors, waits out short limits, stops at long ones', async () => {
+  const urls = [];
+  const waits = [];
+  const res = (status, body, headers = {}) => ({ ok: status < 400, status, headers: new Headers(headers), json: async () => body });
+  const replies = [res(200, { data: [1], nextCursor: 'a__1' }), res(429, {}, { 'retry-after': '20' }), res(200, { data: [2], nextCursor: null })];
+  const client = createClient({ fetchFn: async (u) => { urls.push(u); return replies.shift(); }, sleep: async (ms) => { waits.push(ms); } });
+  const got = [];
+  for await (const p of client.changes('2026-12-01', '')) got.push(...p.data);
+  assert.deepEqual(got, [1, 2]);
+  assert.ok(urls.every((u) => u.includes('since=2026-12-01')), 'the API needs since on every page');
+  assert.match(urls[1], /after=a__1$/);
+  assert.deepEqual(waits, [20250]);
+  const blocked = createClient({ fetchFn: async () => res(429, {}, { 'retry-after': '3000' }), sleep: async () => {} });
+  await assert.rejects(blocked.company('x'), LimitReached);
+});
+
+test('funding CSV neutralizes formulas and unsafe links', () => {
+  const r = toRound(apiRound({ pageUrl: 'javascript:alert(1)', company: { id: 'C', name: '=1+1', sectors: ['A', 'B'] } }));
+  assert.equal(r.url, '');
+  const line = toFundingCsv([r]).split('\r\n')[1];
+  assert.match(line, /,'=1\+1,/);
+  assert.match(line, /"A, B"/);
+});
+
+test('events: Hack Club rows', () => {
+  const [a, b] = parseHackClub([
+    { id: 'x1', name: ' Hack  Day ', website: 'https://hack.day', start: '2027-01-23T15:00:00.000Z', end: '2027-01-24T01:00:00.000Z', city: 'Istanbul', country: 'Turkey', virtual: false },
+    { id: 'x2', name: 'Online', website: 'https://o.example', start: '2027-02-01T00:00:00Z', city: 'Nowhere', virtual: true },
+    { id: 'x3', name: 'Bad link', website: 'javascript:alert(1)', start: '2027-02-01T00:00:00Z' },
+  ]);
+  assert.deepEqual([a.name, a.start, a.end, a.mode, a.city], ['Hack Day', '2027-01-23', '2027-01-24', 'in-person', 'Istanbul']);
+  assert.deepEqual([b.mode, b.city, b.end], ['online', '', '2027-02-01']);
+  assert.throws(() => parseHackClub({ error: 'x' }));
+});
+
+test('events: EU calls that startups can use, with the next open deadline', () => {
+  const call = (metadata, url = 'https://ec.europa.eu/x/competitive-calls-cs/123') => parseEuCall({ url, metadata }, '2026-12-22');
+  const base = { type: ['8'], identifier: ['HORIZON-X'], callTitle: ['First Open Call'], projectAcronym: ['GRAIL'], description: ['<p>For <b>SMEs</b> &amp; start-ups.</p>'], deadlineDate: ['2026-06-01T00:00:00.000+0000', '2027-02-10T00:00:00.000+0000', '2027-09-10T00:00:00.000+0000'], budget: ['1000000'] };
+  const e = call(base);
+  assert.equal(e.name, 'GRAIL: First Open Call');
+  assert.equal(e.deadline, '2027-02-10');
+  assert.equal(e.budgetEur, 1000000);
+  assert.equal(e.summary, 'For SMEs & start-ups.');
+  assert.equal(call({ ...base, deadlineDate: ['2026-06-01T00:00:00.000+0000'] }), null, 'closed');
+  assert.equal(call({ ...base, description: ['For museums.'] }), null, 'not for startups');
+  assert.equal(call({ ...base, callTitle: ['Internships for SMEs'] }), null);
+  assert.equal(call({ ...base, identifier: ['CREA-CULT-2025'] }), null);
+  assert.equal(call({ ...base, budget: ['2'] }).budgetEur, null, 'nonsense budgets are dropped');
+  const eic = call({ type: ['1'], identifier: ['HORIZON-EIC-2027-ACCELERATOR-01'], title: ['Short proposal'], deadlineDate: ['2027-12-16T00:00:00.000+0000'], budgetOverview: ['{"budgetTopicActionMap":{"1":[{"action":"HORIZON-EIC-2027-ACCELERATOR-01 - X","budgetYearMap":{"2027":"5000000"}}]}}'] });
+  assert.equal(eic.name, 'EIC Accelerator: short proposal');
+  assert.equal(eic.budgetEur, 5000000);
+});
+
+test('events: community entries are checked, not trusted', () => {
+  const good = { type: 'competition', name: 'Demo Cup', url: 'https://demo.cup', mode: 'online', deadline: '2027-03-01' };
+  const { events, problems } = parseCommunity([good, good, { ...good, name: 'No link', url: 'demo.cup' }, { ...good, name: 'Bad date', deadline: '2027-02-31' }, { ...good, name: 'Bad type', type: 'party' }, null]);
+  assert.deepEqual(events.map((e) => e.name), ['Demo Cup']);
+  assert.equal(problems.length, 5);
+  const real = JSON.parse(fs.readFileSync(path.join(__dirname, '../community/events.json'), 'utf8'));
+  assert.deepEqual(parseCommunity(real).problems, [], 'community/events.json is valid');
+});
+
+test('events: merging keeps past events and the day an event was first seen', () => {
+  const prev = [{ id: 'a', name: 'Old', start: '2026-01-01', firstSeen: '2025-12-01' }, { id: 'b', name: 'B', deadline: '2027-01-10', firstSeen: '2026-12-01' }];
+  const out = mergeEvents(prev, [{ id: 'b', name: 'B renamed', deadline: '2027-01-12' }, { id: 'c', name: '=C', deadline: '2027-01-05' }], '2026-12-22');
+  assert.deepEqual(out.map((e) => e.id), ['c', 'b', 'a'], 'next deadline first, past last');
+  assert.equal(out[1].firstSeen, '2026-12-01');
+  assert.equal(out[1].name, 'B renamed');
+  assert.equal(out[0].firstSeen, '2026-12-22');
+  assert.match(toEventsCsv(out), /,'=C,/);
+});
+
+test('live bar: only real, recent changes, worded correctly', () => {
+  const now = new Date('2026-12-22T12:00:00Z');
+  const co = (o) => ({ id: o.name, source: 'sosv', country: 'China', firstSeen: '2026-12-22', ...o });
+  const live = buildLive({
+    now, labels: { sosv: 'SOSV', yc: 'Y Combinator' },
+    companies: [co({ name: 'A' }), co({ name: 'B' }), co({ name: 'C', source: 'yc' }), co({ name: 'Solo', country: 'United States', source: 'yc', firstSeen: '2026-12-21' }), co({ name: 'Old', firstSeen: '2026-11-01' }), co({ name: 'Nowhere', country: '' })],
+    rounds: [{ date: '2026-12-21', company: 'Big', country: 'France', amountEur: 90000000, stage: 'Series B' }, { date: '2026-12-20', company: 'Ours', country: 'Germany', amountEur: 1200000, stage: 'Seed', portfolio: ['x'] }, { date: '2026-12-20', company: 'Quiet', country: 'Spain', amountEur: null }, { date: '2026-10-01', company: 'Past', amountEur: 5e6 }],
+    events: [{ type: 'funding-call', name: 'Grant', deadline: '2027-01-05', budgetEur: 1e6 }, { type: 'hackathon', name: 'Hack', start: '2026-12-26', end: '2026-12-27', city: 'Izmir' }, { type: 'hackathon', name: 'Gone', start: '2026-12-01' }, { type: 'hackathon', name: 'Far', start: '2027-06-01' }],
+  });
+  const texts = live.items.map((i) => i.text);
+  assert.ok(texts.includes('3 startups from China added'), 'two sources: none is named');
+  assert.ok(texts.includes('Solo from the United States added via Y Combinator'));
+  assert.ok(texts.includes('Big from France raised €90M (Series B)'));
+  assert.ok(texts.indexOf('Ours from Germany raised €1.2M (Seed)') < texts.indexOf('Big from France raised €90M (Series B)'), 'companies of this dataset first');
+  assert.ok(texts.includes('Grant: apply by 2027-01-05'));
+  assert.ok(texts.includes('Hack in Izmir starts 2026-12-26'));
+  assert.ok(!texts.some((t) => /Old|Past|Gone|Far|Quiet|Nowhere/.test(t)));
+  assert.deepEqual(live.totals, { companies: 6, companiesAdded: 5, rounds: 3, raisedEur: 91200000, upcomingEvents: 3 });
+  assert.equal(buildLive({ now }).items.length, 0, 'nothing new, nothing shown');
+  assert.deepEqual([500, 999600, 1500000, 125400000, 2e9].map(euros), ['€1K', '€1M', '€1.5M', '€125M', '€2B']);
+});
+
+test('funding feed: recent rounds only, credited, escaped, stable between runs', () => {
+  const r = (o) => ({ ...toRound(apiRound(o)) });
+  const rounds = [{ ...r({ company: { id: 'C', name: 'A & <B>', country: 'UK', sectors: ['AI'] } }), accelerators: ['yc'] }, r({ id: 'R9', date: '2025-01-01' }), r({ id: 'R8', pageUrl: 'javascript:alert(1)' })];
+  const now = new Date('2026-12-22T12:00:00Z');
+  const xml = toFundingFeed(rounds, { labels: { yc: 'Y Combinator' }, now });
+  assert.equal(xml.split('<entry>').length, 2, 'no old rounds, none without a link');
+  assert.match(xml, /<title>A &amp; &lt;B&gt; \(United Kingdom\) raised €3M \(Seed\)<\/title>/);
+  assert.match(xml, /Accelerator: Y Combinator\. Source: Tech\.eu Funding Explorer \(CC BY 4\.0\)/);
+  assert.equal(xml, toFundingFeed(rounds, { labels: { yc: 'Y Combinator' }, now: new Date('2026-12-22T18:00:00Z') }));
+});

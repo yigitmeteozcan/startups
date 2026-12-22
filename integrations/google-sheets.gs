@@ -178,6 +178,7 @@ var COLUMNS = [
       c.isExit && 'Exit', c.isBCorp && 'B Corp', c.listed === false && 'No longer listed'].filter(Boolean).join(', ');
   }],
   ['Funding stage', function (c) { return text_(c.stage); }],
+  ['Last round', lastRound_],
   ['Total raised (USD)', function (c) { return Number(c.totalRaised) || ''; }],
   ['Team size', function (c) { return text_(c.teamSize || c.teamSizeRange); }],
   ['Founders', function (c) {
@@ -194,4 +195,14 @@ function toRow_(c) {
   var row = {};
   COLUMNS.forEach(function (col) { row[col[0]] = col[1](c); });
   return row;
+}
+
+// Latest known funding round: "Series A · €12M · 2026-03-11".
+function lastRound_(c) {
+  const r = (c.rounds || [])[0];
+  if (!r) return '';
+  const short = function (x) { return String(x >= 100 ? Math.round(x) : Math.round(x * 10) / 10); };
+  const n = Number(r.amountEur) || 0;
+  const size = !n ? '' : n >= 999.5e6 ? '€' + short(n / 1e9) + 'B' : n >= 999.5e3 ? '€' + short(n / 1e6) + 'M' : '€' + Math.max(1, Math.round(n / 1e3)) + 'K';
+  return [text_(r.stage) || 'Funding round', size, text_(r.date)].filter(Boolean).join(' · ');
 }

@@ -30,7 +30,7 @@
     if (v >= 1e6) return `$${short(v / 1e6)}M`;
     return `$${Math.round(v / 1e3)}K`;
   };
-  const FLAGS = ["isUnicorn", "isExit", "isBCorp", "hasFounders", "isHiring", "isNew"];
+  const FLAGS = ["isUnicorn", "isExit", "isBCorp", "hasFounders", "isHiring", "isNew", "isFunded"];
   const SELECTS = ["source", "country", "region", "industry", "status", "yearFrom", "yearTo", "sort"];
 
   let companies = [];
@@ -42,11 +42,15 @@
   let filtered = [];
   let page = 0;
   const selected = new Set();
-  const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false };
+  const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false };
   // "New" = first seen in its source portfolio within NEW_DAYS of the data date.
   const NEW_DAYS = 30;
   let newCutoff = "9999";
   const isNew = (c) => !!c.firstSeen && c.firstSeen >= newCutoff;
+  // Known funding round (Tech.eu, Europe only) in the 12 months before the data date.
+  let fundedCutoff = "9999";
+  const lastRound = (c) => (c.rounds || [])[0] || null;
+  const isFunded = (c) => !!lastRound(c) && lastRound(c).date >= fundedCutoff;
   const STATUS_LABELS = { active: "Active", acquired: "Acquired", public: "Public (IPO)", inactive: "Inactive" };
 
   const $ = (id) => document.getElementById(id);
@@ -145,6 +149,7 @@
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
     const asOf = Date.parse(s?.generatedAt || "") || Date.now();
     newCutoff = new Date(asOf - NEW_DAYS * 86400000).toISOString().slice(0, 10);
+    fundedCutoff = new Date(asOf - 365 * 86400000).toISOString().slice(0, 10);
   }
 
   // ── Filters ──────────────────────────────────────────────────────────────────
@@ -173,6 +178,7 @@
     // Toggles for data a source may not have yet stay hidden until it does.
     document.querySelector('.toggle[data-flag="isHiring"]').hidden = !companies.some((c) => c.isHiring);
     document.querySelector('.toggle[data-flag="isNew"]').hidden = !companies.some(isNew);
+    document.querySelector('.toggle[data-flag="isFunded"]').hidden = !companies.some(isFunded);
     const years = [...counts((c) => c.year).keys()].filter((y) => /^\d{4}$/.test(String(y))).map(Number).sort((a, b) => a - b);
     fillSelect("yearFrom", years.map((y) => [String(y)]));
     fillSelect("yearTo", years.map((y) => [String(y)]));
@@ -214,6 +220,7 @@
       if (flags.hasFounders && !(c.founders || []).length) return false;
       if (flags.isHiring && !c.isHiring) return false;
       if (flags.isNew && !isNew(c)) return false;
+      if (flags.isFunded && !isFunded(c)) return false;
       if (place && idToPoint) {
         const pt = idToPoint.get(c.id);
         if (!pt || pt.key !== place) return false;
@@ -334,6 +341,17 @@
       : h("span", { class: "badge b-hiring" }, "Hiring");
   }
 
+  // "Series A · €12M · Mar 2026", linking to the round on Tech.eu.
+  function roundChip(c) {
+    const r = lastRound(c);
+    const when = new Date(`${r.date}T00:00:00Z`).toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
+    const text = [r.stage || "Funding round", UI.euros(r.amountEur), when].filter(Boolean).join(" · ");
+    const more = c.rounds.length > 1 ? `${c.rounds.length} known rounds. ` : "";
+    const link = extLink(r.url, text, `${more}Latest round${(r.investors || []).length ? ` with ${r.investors.slice(0, 5).join(", ")}` : ""} (Tech.eu Funding Explorer)`);
+    if (link) link.className = "chip chip-round";
+    return link || h("span", { class: "chip" }, text);
+  }
+
   function card(c) {
     const key = c.__uid;
     const isSel = selected.has(key);
@@ -400,6 +418,7 @@
         ? h("span", { class: "chip", title: "Team size" }, `${Number(c.teamSize).toLocaleString()} ${c.teamSize === 1 ? "person" : "people"}`)
         : c.teamSizeRange && h("span", { class: "chip", title: "Team size" }, `${c.teamSizeRange} people`),
       c.stage && !/^(exit|exited)$/i.test(c.stage) && !(c.source === "yc" && c.stage === "Early") && h("span", { class: "chip", title: "Stage" }, c.stage),
+      lastRound(c) && roundChip(c),
       money(c.totalRaised) && h("span", { class: "chip", title: "Total raised, as reported by the source" }, `${money(c.totalRaised)} raised`),
       c.year && h("span", { class: "chip" }, String(c.year)),
       c.program && c.program !== sourceLabel(c.source) && c.program !== SOURCE_SHORT[c.source] && h("span", { class: "chip" }, c.program),
@@ -631,6 +650,7 @@
       if (s[f]) out.push(`--${name}`);
     }
     if (s.isNew) out.push(`--since=${newCutoff}`);
+    if (s.isFunded) out.push(`--funded-since=${fundedCutoff}`);
     // push.js refuses more than 500 by default; leave room to grow.
     if (data.length > 400) out.push(`--limit=${Math.ceil((data.length * 1.25) / 100) * 100}`);
     return out;

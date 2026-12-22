@@ -9,7 +9,7 @@ Get any slice of the dataset into Google Sheets, Airtable, Notion or monday.com,
 | Startups pushed straight into Airtable, Notion or monday.com | [`push.js`](push.js) |
 | The same, automatically every day | [`push.js` in a GitHub Action](#run-it-every-day) |
 
-Every route produces the same columns: Company, **Pipeline stage** (starts at "To review"), Website, Description, Country, Location, Industries, Accelerator, Program, Year, Company status, Signals (unicorn, hiring, exit, ...), Funding stage, Total raised, Team size, Founders, Founder LinkedIn, Company LinkedIn and **Startup ID**.
+Every route produces the same columns: Company, **Pipeline stage** (starts at "To review"), Website, Description, Country, Location, Industries, Accelerator, Program, Year, Company status, Signals (unicorn, hiring, exit, ...), Funding stage, Last round, Total raised, Team size, Founders, Founder LinkedIn, Company LinkedIn and **Startup ID**.
 
 - **Startup ID** is how repeat runs avoid duplicates. Keep that column (you can hide it).
 - **Pipeline stage** is yours. It is filled in once and never changed again, and neither is any column you add.
@@ -99,6 +99,7 @@ The columns it needs are added next to the ones you have; your own columns (incl
 | `--source=` | `yc`, `techstars`, `antler`, `500`, `ef`, `alchemist`, `plugandplay`, `sosv`, `speedrun`, `itucekirdek`, `sparklabs`, `founderinstitute` |
 | `--status=` | `active`, `acquired`, `public`, `inactive` (where the source says) |
 | `--year-from=`, `--year-to=`, `--since=2026-12-01` | Year range; first seen in a portfolio on or after a date |
+| `--funded-since=2026-01-01` | Latest known funding round on or after a date (European companies, from Tech.eu) |
 | `--hiring`, `--unicorn`, `--exit`, `--bcorp`, `--has-founders` | Only companies with that signal |
 | `--ids=yc-airbnb,yc-stripe` | Exact companies |
 | `--dry-run` | Show what matches; send nothing |

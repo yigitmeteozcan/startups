@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:21:53.306Z",
+  "generatedAt": "2026-12-22T14:25:23.514Z",
   "sources": [
     {
       "name": "500",
@@ -121,7 +121,7 @@
       "xlsx": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.xlsx"
     },
     "unicorns": {
-      "count": 123,
+      "count": 130,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/unicorns.json"
     },
     "exits": {
@@ -151,6 +151,21 @@
     "founders": {
       "count": 22126,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/founders.json"
+    },
+    "funding": {
+      "count": 10807,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json",
+      "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv",
+      "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml",
+      "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu"
+    },
+    "events": {
+      "count": 37,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.json",
+      "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
+    },
+    "live": {
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/live.json"
     },
     "leaderboard": {
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/leaderboard.json"

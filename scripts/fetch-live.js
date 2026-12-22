@@ -1,0 +1,25 @@
+#!/usr/bin/env node
+// `npm run fetch:live` — the quick update that runs several times a day between
+// the daily full builds: new funding rounds, hackathons and funding calls, and
+// the lines in the live bar. The company files are only read.
+
+const path = require('path');
+const { updateFunding, readJson } = require('../src/funding');
+const { updateEvents } = require('../src/events');
+const { writeLive } = require('../src/live');
+const { SOURCE_LABELS } = require('../src/dataset');
+
+async function main() {
+  const rootDir = path.resolve(__dirname, '..');
+  const companies = readJson(path.join(rootDir, 'data', 'all.json'), []);
+  if (!companies.length) throw new Error('data/all.json is empty or missing.');
+  const { rounds } = await updateFunding(companies, { rootDir });
+  const events = await updateEvents({ rootDir });
+  const live = writeLive(path.join(rootDir, 'data'), { companies, rounds, events, labels: SOURCE_LABELS });
+  console.log(`✅ Live feed: ${live.items.length} lines.`);
+}
+
+main().catch((err) => {
+  console.error('❌ Live update failed:', err.message);
+  process.exit(1);
+});

@@ -221,6 +221,7 @@ function assignAlsoIn(companies) {
     byDomain.get(d).push(c);
   }
   const alsoIn = new Map();
+  const unicorns = new Set();
   for (const list of byDomain.values()) {
     const sources = new Set(list.map((c) => c.source));
     if (sources.size < 2) continue;
@@ -228,11 +229,14 @@ function assignAlsoIn(companies) {
     const perSource = new Map();
     for (const c of list) perSource.set(c.source, (perSource.get(c.source) || 0) + 1);
     if ([...perSource.values()].some((n) => n > 3)) continue;
+    // A $1B+ valuation is the company's, whichever portfolio reports it.
+    const unicorn = list.some((c) => c.isUnicorn);
     for (const c of list) {
+      if (unicorn) unicorns.add(c);
       alsoIn.set(c, [...sources].filter((s) => s !== c.source).sort());
     }
   }
-  return companies.map((c) => ({ ...c, alsoIn: alsoIn.get(c) || [] }));
+  return companies.map((c) => ({ ...c, isUnicorn: !!c.isUnicorn || unicorns.has(c), alsoIn: alsoIn.get(c) || [] }));
 }
 
 function finalizeCompanies(companies) {

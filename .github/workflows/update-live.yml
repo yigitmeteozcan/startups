@@ -1,0 +1,67 @@
+name: Update live feed
+
+# Between the daily full builds: new funding rounds (Tech.eu), hackathons,
+# funding calls and the live bar. A couple of small JSON requests, no browser.
+on:
+  schedule:
+    - cron: '47 0,3,9,12,15,18,21 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+# Same group as the daily build: they write some of the same files.
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --omit=optional --ignore-scripts
+
+      - name: Fetch rounds and events
+        run: npm run fetch:live
+
+      - name: Commit
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${REPO}.git"
+          git add data
+          # live.json always carries a new timestamp; that alone is not news.
+          if ! git diff --staged --name-only | grep -qv '^data/live\.json$'; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git diff --staged --name-only > /tmp/changed.txt
+          git commit -m "chore: update funding rounds and events ($(date -u +'%Y-%m-%d %H:%M'))"
+          for attempt in 1 2 3 4 5; do
+            if git push origin "HEAD:${BRANCH}"; then
+              # Best effort: serve the new files from jsDelivr right away.
+              while read -r f; do
+                curl -fsS -m 30 -o /dev/null "https://purge.jsdelivr.net/gh/${REPO}@${BRANCH}/${f}" || true
+              done < /tmp/changed.txt
+              exit 0
+            fi
+            git pull --rebase origin "${BRANCH}" || exit 1
+            sleep $((attempt * 3))
+          done
+          echo "::error::Could not push after 5 attempts."
+          exit 1
