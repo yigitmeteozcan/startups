@@ -557,7 +557,7 @@
       if (hits.some(([, n]) => !n)) continue;
       // Share of its deals that fit, with a little credit for doing it often.
       const score = hits.reduce((s, [, n, total]) => s * (n / Math.max(1, total)), 1) ** (1 / (hits.length || 1)) + Math.min(0.35, Math.log10(1 + Math.min(...hits.map((x) => x[1]), fund.rounds)) / 4);
-      out.push({ fund, score, hits: hits.map(([k, n]) => [k, n]) });
+      out.push({ fund, score, hits });
     }
     return out.sort((a, b) => b.score - a.score || b.fund.rounds - a.fund.rounds);
   }

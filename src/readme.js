@@ -288,6 +288,28 @@ Send any filtered list to **Google Sheets, Airtable, Notion or monday.com**, wit
 
 [Setup guide for every tool →](integrations/README.md)
 
+## 🤖 Ask your AI assistant
+
+Let Claude, Cursor or VS Code search the dataset for you. The connector ([MCP server](integrations/README.md#ai-assistants)) is one file: Node 18+, no key, no dependencies.
+
+\`\`\`bash
+curl -O https://raw.githubusercontent.com/yigitmeteozcan/startups/main/integrations/startups-mcp.js
+\`\`\`
+
+\`\`\`bash
+claude mcp add startups -- node "$PWD/startups-mcp.js"
+\`\`\`
+
+Then ask in your own words:
+
+> *Which startups fit a pre-seed fintech fund for Turkey and MENA? Leave out crypto.*
+>
+> *Who leads seed rounds in German climate tech, and what did they back lately?*
+>
+> *Write me a one-page brief on Stripe's closest competitors in Y Combinator.*
+
+[Setup for Claude Desktop, Cursor and VS Code →](integrations/README.md#ai-assistants)
+
 ## 💻 APIs
 
 The base URL for every endpoint is:

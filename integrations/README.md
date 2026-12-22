@@ -1,4 +1,9 @@
-# Push startups into your pipeline
+# Integrations
+
+- [Push startups into your pipeline](#push-startups-into-your-pipeline): Google Sheets, Airtable, Notion, monday.com
+- [AI assistants](#ai-assistants): let Claude, Cursor or VS Code search the dataset
+
+## Push startups into your pipeline
 
 Get any slice of the dataset into Google Sheets, Airtable, Notion or monday.com, and keep it growing without duplicates.
 
@@ -14,7 +19,7 @@ Every route produces the same columns: Company, **Pipeline stage** (starts at "T
 - **Startup ID** is how repeat runs avoid duplicates. Keep that column (you can hide it).
 - **Pipeline stage** is yours. It is filled in once and never changed again, and neither is any column you add.
 
-## From the explorer
+### From the explorer
 
 1. Filter the [explorer](https://yigitmeteozcan.github.io/startups/), or tick the companies you want.
 2. Click **Add to pipeline** and choose your tool.
@@ -22,7 +27,7 @@ Every route produces the same columns: Company, **Pipeline stage** (starts at "T
 
 There is no login, and nothing is sent anywhere: the page only copies or downloads.
 
-## Google Sheets
+### Google Sheets
 
 **Quickest:** paste one of these formulas into an empty tab. Google refreshes it by itself.
 
@@ -44,7 +49,7 @@ There is no login, and nothing is sent anywhere: the page only copies or downloa
 
 It only adds startups that are not in the sheet yet, below your rows. You can edit, sort, move and add columns freely.
 
-## Airtable, Notion and monday.com
+### Airtable, Notion and monday.com
 
 `push.js` is a single file with no dependencies. It needs [Node.js](https://nodejs.org) 18 or newer and a macOS, Linux or Git Bash terminal.
 
@@ -58,7 +63,7 @@ See what a filter matches, without a token and without sending anything:
 node push.js --to=airtable --country=Turkey --dry-run
 ```
 
-### Airtable
+#### Airtable
 
 1. Create a [personal access token](https://airtable.com/create/tokens) with the scopes `data.records:read`, `data.records:write`, `schema.bases:read` and `schema.bases:write`, and give it access to your base.
 2. Copy the base ID from the base's link (it starts with `app`).
@@ -69,7 +74,7 @@ AIRTABLE_TOKEN=YOUR_TOKEN node push.js --to=airtable --base=YOUR_BASE_ID --count
 
 It creates a `Startups` table, or use `--table="My table"` to add to one you have. Airtable's free plan holds 1,000 records per base.
 
-### Notion
+#### Notion
 
 1. Create an [internal integration](https://www.notion.so/my-integrations) and copy its secret.
 2. Open the Notion page where the pipeline should live, then **••• → Connections** and add your integration.
@@ -80,7 +85,7 @@ NOTION_TOKEN=YOUR_TOKEN node push.js --to=notion --page='YOUR_PAGE_LINK' --sourc
 
 The first run creates a "Startup pipeline" database and prints its ID. Use `--database=THAT_ID` from then on (or the link of a database you already have). Add a **Board** view grouped by *Pipeline stage* to drag companies along.
 
-### monday.com
+#### monday.com
 
 1. In monday.com, click your avatar → **Developers** → **API token**.
 2. Copy the board ID: the number at the end of the board's link (`.../boards/1234567890`).
@@ -91,7 +96,7 @@ MONDAY_TOKEN=YOUR_TOKEN node push.js --to=monday --board=YOUR_BOARD_ID --industr
 
 The columns it needs are added next to the ones you have; your own columns (including *Status*) are not touched. No board yet? Leave `--board` out and it creates a private "Startup pipeline" board and prints its ID for next time.
 
-### Filters and options
+#### Filters and options
 
 | Option | Meaning |
 |---|---|
@@ -109,7 +114,7 @@ The columns it needs are added next to the ones you have; your own columns (incl
 
 The easiest way to build a command: filter the explorer, click **Add to pipeline**, pick your tool and copy the command shown there.
 
-### Run it every day
+#### Run it every day
 
 In any GitHub repository of yours (it can be private):
 
@@ -119,8 +124,72 @@ In any GitHub repository of yours (it can be private):
 
 Any scheduler works, for example cron.
 
-## Your token
+### Your token
 
 `push.js` reads the token from the environment and sends it only to the tool you are pushing to. Never paste a token into a website, a chat or a public repository. Keep a copy of the file rather than downloading it on every run, so it only changes when you decide.
 
 Founder names and LinkedIn links come from the accelerators' public pages. If you contact people, follow the privacy and anti-spam rules that apply to you (GDPR, KVKK, CAN-SPAM).
+
+## AI assistants
+
+[`startups-mcp.js`](startups-mcp.js) lets an AI assistant search the dataset. It is an [MCP](https://modelcontextprotocol.io) server in one file: Node 18 or newer, no key, no dependencies. It works in apps that can start a local MCP server, such as Claude Code, Claude Desktop, Cursor and VS Code. It doesn't work on claude.ai in a browser.
+
+Download it to a folder where it can stay:
+
+```bash
+curl -O https://raw.githubusercontent.com/yigitmeteozcan/startups/main/integrations/startups-mcp.js
+```
+
+### Claude Code
+
+```bash
+claude mcp add startups -- node "$PWD/startups-mcp.js"
+```
+
+### Claude Desktop and Cursor
+
+Add this to `claude_desktop_config.json` (**Settings → Developer → Edit Config**) or to `~/.cursor/mcp.json`, with the full path to the file, and restart the app:
+
+```json
+{
+  "mcpServers": {
+    "startups": {
+      "command": "node",
+      "args": ["/full/path/to/startups-mcp.js"]
+    }
+  }
+}
+```
+
+### VS Code
+
+Add this to `.vscode/mcp.json` in your project:
+
+```json
+{
+  "servers": {
+    "startups": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/full/path/to/startups-mcp.js"]
+    }
+  }
+}
+```
+
+### What it can do
+
+| Tool | What it answers |
+|---|---|
+| `search_startups` | Startups by words, accelerator, country, sector, year, status, hiring or recent funding |
+| `get_startup` | One startup: facts, founders, known rounds, similar startups, investors with deals like it |
+| `match_thesis` | Startups that fit a fund thesis in plain words, with the reasons |
+| `find_investors` | Who backs a sector, country or stage in Europe, or the record of one investor |
+| `funding_rounds` | European rounds since 2024 by company, investor, country, sector, stage or size |
+| `whats_new` | The last 7 or 30 days |
+| `open_calls` | Upcoming hackathons and funding calls |
+| `trends` | How sectors, countries and round sizes are changing |
+
+It only reads. The first question downloads the data (up to 27 MB) and keeps it in memory for three hours. Your questions go to your assistant and nowhere else: the server only downloads public files from GitHub, or from jsDelivr if GitHub doesn't answer. To work offline, clone the repository and add `"--data=/full/path/to/startups/data"` after the file name.
+
+Working on the server itself? Edit [`src/mcp.js`](../src/mcp.js), then run `npm run build:mcp`.

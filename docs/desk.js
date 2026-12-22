@@ -75,6 +75,7 @@
     ["Trends", "trends.html", "trends charts statistics numbers insights share"],
     ["This week, ready to post", "week.html", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],
+    ["Connect Claude, Cursor or VS Code", `${GITHUB}/blob/main/integrations/README.md#ai-assistants`, "ai assistant mcp server claude cursor chatgpt agent connect"],
     ["Star it on GitHub", GITHUB, "star github source code repository"],
   ].filter(([, url]) => url.includes("?") || /^http/.test(url) || APPS[url] && links.some((a) => a.getAttribute("href") === url));
   const TRY = [

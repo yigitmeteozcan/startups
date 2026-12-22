@@ -14,6 +14,8 @@
     "rebuild": "node scripts/rebuild.js",
     "restore": "node scripts/restore-source.js",
     "build:readme": "node scripts/build-readme.js",
+    "build:mcp": "node scripts/build-mcp.js",
+    "mcp": "node integrations/startups-mcp.js",
     "export": "node scripts/export.js",
     "push": "node integrations/push.js",
     "get-key": "node scripts/get-key.js",

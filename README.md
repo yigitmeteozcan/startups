@@ -115,7 +115,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 - **23,400** companies across **12** portfolio sources
 - **504** accelerator programs / cohorts
-- **1103** industry verticals
+- **623** industry verticals
 - **120** countries · **104** world regions, across **31** cohort years
 - 🦄 **130** unicorns · 💰 **2,952** exits · 🌱 **29** B Corps · 👤 **22,126** founder profiles
 - 📦 **191** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
@@ -235,6 +235,28 @@ Send any filtered list to **Google Sheets, Airtable, Notion or monday.com**, wit
 
 [Setup guide for every tool →](integrations/README.md)
 
+## 🤖 Ask your AI assistant
+
+Let Claude, Cursor or VS Code search the dataset for you. The connector ([MCP server](integrations/README.md#ai-assistants)) is one file: Node 18+, no key, no dependencies.
+
+```bash
+curl -O https://raw.githubusercontent.com/yigitmeteozcan/startups/main/integrations/startups-mcp.js
+```
+
+```bash
+claude mcp add startups -- node "$PWD/startups-mcp.js"
+```
+
+Then ask in your own words:
+
+> *Which startups fit a pre-seed fintech fund for Turkey and MENA? Leave out crypto.*
+>
+> *Who leads seed rounds in German climate tech, and what did they back lately?*
+>
+> *Write me a one-page brief on Stripe's closest competitors in Y Combinator.*
+
+[Setup for Claude Desktop, Cursor and VS Code →](integrations/README.md#ai-assistants)
+
 ## 💻 APIs
 
 The base URL for every endpoint is:
@@ -335,7 +357,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 ### 🏭 By industry
 
 <details>
-<summary>1103 industry verticals — <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/index.json">index.json</a></summary>
+<summary>623 industry verticals — <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/index.json">index.json</a></summary>
 
 | Industry | Companies | API |
 |---|---|---|
@@ -359,7 +381,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Energy | 474 | [`by-industry/energy.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/energy.json) |
 | E-commerce | 473 | [`by-industry/e-commerce.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/e-commerce.json) |
 | Brand & Retail | 439 | [`by-industry/brand-retail.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brand-retail.json) |
-| Enterprise Software & SaaS | 431 | [`by-industry/enterprise-software-saas.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-software-saas.json) |
+| Enterprise Software & SaaS | 433 | [`by-industry/enterprise-software-saas.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-software-saas.json) |
 | Gaming | 428 | [`by-industry/gaming.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/gaming.json) |
 | Mobility & Physical AI | 420 | [`by-industry/mobility-physical-ai.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/mobility-physical-ai.json) |
 | Internet of Things | 403 | [`by-industry/internet-of-things.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/internet-of-things.json) |
@@ -580,7 +602,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Email | 27 | [`by-industry/email.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/email.json) |
 | Nonprofit | 27 | [`by-industry/nonprofit.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nonprofit.json) |
 | Customer Success | 27 | [`by-industry/customer-success.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/customer-success.json) |
-| USEnterprise Software & SaaS2024 | 27 | [`by-industry/usenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenterprise-software-saas2024.json) |
 | Crypto | 27 | [`by-industry/crypto.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/crypto.json) |
 | Biopharma | 27 | [`by-industry/biopharma.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/biopharma.json) |
 | Dev Tools & DevOps | 27 | [`by-industry/dev-tools-devops.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/dev-tools-devops.json) |
@@ -643,7 +664,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Education & EdTech | 18 | [`by-industry/education-edtech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/education-edtech.json) |
 | Monitoring | 17 | [`by-industry/monitoring.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/monitoring.json) |
 | Mental Health | 17 | [`by-industry/mental-health.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/mental-health.json) |
-| USHealthTech & Biotech2024 | 16 | [`by-industry/ushealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ushealthtech-biotech2024.json) |
 | Sportstech | 16 | [`by-industry/sportstech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/sportstech.json) |
 | Data & Information Tech | 16 | [`by-industry/data-information-tech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/data-information-tech.json) |
 | Commerce / Marketplaces | 16 | [`by-industry/commerce-marketplaces.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/commerce-marketplaces.json) |
@@ -669,7 +689,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Kubernetes | 13 | [`by-industry/kubernetes.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kubernetes.json) |
 | Carbon Capture and Removal | 13 | [`by-industry/carbon-capture-and-removal.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/carbon-capture-and-removal.json) |
 | Airplanes | 13 | [`by-industry/airplanes.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/airplanes.json) |
-| USEnterprise Software & SaaS2022 | 13 | [`by-industry/usenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenterprise-software-saas2022.json) |
 | Subscription | 13 | [`by-industry/subscription.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/subscription.json) |
 | Commerce | 13 | [`by-industry/commerce.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/commerce.json) |
 | Computational Bio | 13 | [`by-industry/computational-bio.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/computational-bio.json) |
@@ -679,7 +698,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Scheduling | 12 | [`by-industry/scheduling.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/scheduling.json) |
 | Cryptocurrency | 12 | [`by-industry/cryptocurrency.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cryptocurrency.json) |
 | DeFi | 12 | [`by-industry/defi.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/defi.json) |
-| SingaporeEnterprise Software & SaaS2024 | 12 | [`by-industry/singaporeenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2024.json) |
 | Impact | 12 | [`by-industry/impact.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/impact.json) |
 | Sports | 12 | [`by-industry/sports.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/sports.json) |
 | Work | 12 | [`by-industry/work.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/work.json) |
@@ -691,7 +709,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Advanced Materials | 11 | [`by-industry/advanced-materials.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/advanced-materials.json) |
 | Autonomous Trucking | 11 | [`by-industry/autonomous-trucking.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/autonomous-trucking.json) |
 | Ghost Kitchens | 11 | [`by-industry/ghost-kitchens.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ghost-kitchens.json) |
-| SingaporeEnterprise Software & SaaS2025 | 11 | [`by-industry/singaporeenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2025.json) |
 | SME Solution | 11 | [`by-industry/sme-solution.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/sme-solution.json) |
 | Artificial Intelligence / Machine Learning | 11 | [`by-industry/artificial-intelligence-machine-learning.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/artificial-intelligence-machine-learning.json) |
 | Microbiome | 11 | [`by-industry/microbiome.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/microbiome.json) |
@@ -702,16 +719,12 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Sleep Tech | 10 | [`by-industry/sleep-tech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/sleep-tech.json) |
 | AR | 10 | [`by-industry/ar.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ar.json) |
 | Chatbot | 10 | [`by-industry/chatbot.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/chatbot.json) |
-| USEnterprise Software & SaaS2025 | 10 | [`by-industry/usenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenterprise-software-saas2025.json) |
-| IndiaEnterprise Software & SaaS2025 | 10 | [`by-industry/indiaenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaenterprise-software-saas2025.json) |
 | CloudTech | 10 | [`by-industry/cloudtech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cloudtech.json) |
 | AI Center of Excellence | 10 | [`by-industry/ai-center-of-excellence.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ai-center-of-excellence.json) |
 | Kids | 9 | [`by-industry/kids.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kids.json) |
 | Emerging Markets | 9 | [`by-industry/emerging-markets.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/emerging-markets.json) |
 | Investments | 9 | [`by-industry/investments.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/investments.json) |
 | Call Center | 9 | [`by-industry/call-center.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/call-center.json) |
-| IndiaFintech2025 | 9 | [`by-industry/indiafintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiafintech2025.json) |
-| USConsumerTech2024 | 9 | [`by-industry/usconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usconsumertech2024.json) |
 | Continental Europe (Amsterdam/Berlin) | 9 | [`by-industry/continental-europe-amsterdam-berlin.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin.json) |
 | Agnostic (all) | 9 | [`by-industry/agnostic-all.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/agnostic-all.json) |
 | Accounting | 9 | [`by-industry/accounting.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/accounting.json) |
@@ -727,13 +740,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Sustainable Fashion | 8 | [`by-industry/sustainable-fashion.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/sustainable-fashion.json) |
 | Fertility Tech | 8 | [`by-industry/fertility-tech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/fertility-tech.json) |
 | Anti-Aging | 8 | [`by-industry/anti-aging.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/anti-aging.json) |
-| Enterprise Software & SaaS2026 | 8 | [`by-industry/enterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-software-saas2026.json) |
-| AustraliaEnterprise Software & SaaS2023 | 8 | [`by-industry/australiaenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenterprise-software-saas2023.json) |
-| AustraliaEnterprise Software & SaaS2024 | 8 | [`by-industry/australiaenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenterprise-software-saas2024.json) |
-| UKEnterprise Software & SaaS2024 | 8 | [`by-industry/ukenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenterprise-software-saas2024.json) |
-| SingaporeEnterprise Software & SaaS2023 | 8 | [`by-industry/singaporeenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2023.json) |
-| GermanyEnterprise Software & SaaS2024 | 8 | [`by-industry/germanyenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyenterprise-software-saas2024.json) |
-| UKEnterprise Software & SaaS2025 | 8 | [`by-industry/ukenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenterprise-software-saas2025.json) |
 | CPG (Consumer packaged goods) | 8 | [`by-industry/cpg-consumer-packaged-goods.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cpg-consumer-packaged-goods.json) |
 | Creative Industry | 8 | [`by-industry/creative-industry.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/creative-industry.json) |
 | Augmented Reality / Virtual Reality | 8 | [`by-industry/augmented-reality-virtual-reality.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/augmented-reality-virtual-reality.json) |
@@ -755,9 +761,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Drug Delivery | 7 | [`by-industry/drug-delivery.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/drug-delivery.json) |
 | Commercial Space Launch | 7 | [`by-industry/commercial-space-launch.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/commercial-space-launch.json) |
 | Geographic Information System | 7 | [`by-industry/geographic-information-system.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/geographic-information-system.json) |
-| AustraliaEnterprise Software & SaaS2020 | 7 | [`by-industry/australiaenterprise-software-saas2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenterprise-software-saas2020.json) |
-| USFintech2024 | 7 | [`by-industry/usfintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usfintech2024.json) |
-| IndiaEnterprise Software & SaaS2023 | 7 | [`by-industry/indiaenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaenterprise-software-saas2023.json) |
 | Direct to Consumer | 7 | [`by-industry/direct-to-consumer.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/direct-to-consumer.json) |
 | Automotive & Mobility | 7 | [`by-industry/automotive-mobility.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/automotive-mobility.json) |
 | HR | 7 | [`by-industry/hr.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/hr.json) |
@@ -782,18 +785,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Mining | 6 | [`by-industry/mining.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/mining.json) |
 | Edge Computing Semiconductors | 6 | [`by-industry/edge-computing-semiconductors.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/edge-computing-semiconductors.json) |
 | Billing | 6 | [`by-industry/billing.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/billing.json) |
-| IndonesiaEnterprise Software & SaaS2024 | 6 | [`by-industry/indonesiaenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiaenterprise-software-saas2024.json) |
-| AustraliaConsumerTech2024 | 6 | [`by-industry/australiaconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaconsumertech2024.json) |
-| USConsumerTech2022 | 6 | [`by-industry/usconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usconsumertech2022.json) |
-| UKEnterprise Software & SaaS2026 | 6 | [`by-industry/ukenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenterprise-software-saas2026.json) |
-| UKEnterprise Software & SaaS2023 | 6 | [`by-industry/ukenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenterprise-software-saas2023.json) |
-| BrazilEnterprise Software & SaaS2024 | 6 | [`by-industry/brazilenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilenterprise-software-saas2024.json) |
-| USEnterprise Software & SaaS2021 | 6 | [`by-industry/usenterprise-software-saas2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenterprise-software-saas2021.json) |
-| CanadaEnterprise Software & SaaS2024 | 6 | [`by-industry/canadaenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaenterprise-software-saas2024.json) |
-| IndiaConsumerTech2025 | 6 | [`by-industry/indiaconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaconsumertech2025.json) |
-| AustraliaEnterprise Software & SaaS2025 | 6 | [`by-industry/australiaenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenterprise-software-saas2025.json) |
-| KoreaConsumerTech2023 | 6 | [`by-industry/koreaconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaconsumertech2023.json) |
-| USHealthTech & Biotech2025 | 6 | [`by-industry/ushealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ushealthtech-biotech2025.json) |
 | FemTech (women's health) | 6 | [`by-industry/femtech-women-s-health.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/femtech-women-s-health.json) |
 | Hospitality | 6 | [`by-industry/hospitality.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/hospitality.json) |
 | Infra | 6 | [`by-industry/infra.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/infra.json) |
@@ -815,15 +806,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Medical Robotics | 5 | [`by-industry/medical-robotics.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/medical-robotics.json) |
 | CRISPR | 5 | [`by-industry/crispr.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/crispr.json) |
 | Swarm AI | 5 | [`by-industry/swarm-ai.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swarm-ai.json) |
-| UKFintech2023 | 5 | [`by-industry/ukfintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukfintech2023.json) |
-| SingaporeEnterprise Software & SaaS2022 | 5 | [`by-industry/singaporeenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2022.json) |
-| IndiaEnterprise Software & SaaS2024 | 5 | [`by-industry/indiaenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaenterprise-software-saas2024.json) |
-| USConsumerTech2023 | 5 | [`by-industry/usconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usconsumertech2023.json) |
-| USEnterprise Software & SaaS2023 | 5 | [`by-industry/usenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenterprise-software-saas2023.json) |
-| SingaporeConsumerTech2022 | 5 | [`by-industry/singaporeconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeconsumertech2022.json) |
-| MalaysiaEnterprise Software & SaaS2025 | 5 | [`by-industry/malaysiaenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiaenterprise-software-saas2025.json) |
-| USDefence & Dual-Use2024 | 5 | [`by-industry/usdefence-dual-use2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usdefence-dual-use2024.json) |
-| KoreaConsumerTech2022 | 5 | [`by-industry/koreaconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaconsumertech2022.json) |
 | Leisure & Entretainment | 5 | [`by-industry/leisure-entretainment.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/leisure-entretainment.json) |
 | Food Software | 5 | [`by-industry/food-software.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/food-software.json) |
 | Enterprise/Infra | 5 | [`by-industry/enterprise-infra.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-infra.json) |
@@ -849,33 +831,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Architecture | 4 | [`by-industry/architecture.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/architecture.json) |
 | Hydrogen Energy | 4 | [`by-industry/hydrogen-energy.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/hydrogen-energy.json) |
 | Swarm Robotics | 4 | [`by-industry/swarm-robotics.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swarm-robotics.json) |
-| IndiaConsumerTech2024 | 4 | [`by-industry/indiaconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaconsumertech2024.json) |
-| AustraliaHealthTech & Biotech2025 | 4 | [`by-industry/australiahealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiahealthtech-biotech2025.json) |
-| IndonesiaEnterprise Software & SaaS2025 | 4 | [`by-industry/indonesiaenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiaenterprise-software-saas2025.json) |
-| IndonesiaIndustrials2024 | 4 | [`by-industry/indonesiaindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiaindustrials2024.json) |
-| SwedenEnterprise Software & SaaS2025 | 4 | [`by-industry/swedenenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenterprise-software-saas2025.json) |
-| KoreaEnterprise Software & SaaS2022 | 4 | [`by-industry/koreaenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaenterprise-software-saas2022.json) |
-| USEnergy & ClimateTech2024 | 4 | [`by-industry/usenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenergy-climatetech2024.json) |
-| SwedenEnterprise Software & SaaS2021 | 4 | [`by-industry/swedenenterprise-software-saas2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenterprise-software-saas2021.json) |
-| IndiaFintech2023 | 4 | [`by-industry/indiafintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiafintech2023.json) |
-| UKConsumerTech2023 | 4 | [`by-industry/ukconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukconsumertech2023.json) |
-| FinlandEnterprise Software & SaaS2024 | 4 | [`by-industry/finlandenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/finlandenterprise-software-saas2024.json) |
-| IndonesiaEnterprise Software & SaaS2023 | 4 | [`by-industry/indonesiaenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiaenterprise-software-saas2023.json) |
-| SingaporeFintech2024 | 4 | [`by-industry/singaporefintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporefintech2024.json) |
-| United Arab EmiratesFintech2024 | 4 | [`by-industry/united-arab-emiratesfintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesfintech2024.json) |
-| IndiaFintech2024 | 4 | [`by-industry/indiafintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiafintech2024.json) |
-| SingaporeFintech2023 | 4 | [`by-industry/singaporefintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporefintech2023.json) |
-| NorwayEnterprise Software & SaaS2024 | 4 | [`by-industry/norwayenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayenterprise-software-saas2024.json) |
-| CanadaEnterprise Software & SaaS2023 | 4 | [`by-industry/canadaenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaenterprise-software-saas2023.json) |
-| KoreaEnterprise Software & SaaS2023 | 4 | [`by-industry/koreaenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaenterprise-software-saas2023.json) |
-| UKEnterprise Software & SaaS2022 | 4 | [`by-industry/ukenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenterprise-software-saas2022.json) |
-| AustraliaFintech2025 | 4 | [`by-industry/australiafintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiafintech2025.json) |
-| UKConsumerTech2022 | 4 | [`by-industry/ukconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukconsumertech2022.json) |
-| UKEnergy & ClimateTech2022 | 4 | [`by-industry/ukenergy-climatetech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenergy-climatetech2022.json) |
-| DenmarkEnterprise Software & SaaS2025 | 4 | [`by-industry/denmarkenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkenterprise-software-saas2025.json) |
-| NorwayReal Estate & PropTech2021 | 4 | [`by-industry/norwayreal-estate-proptech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayreal-estate-proptech2021.json) |
-| MalaysiaEnterprise Software & SaaS2023 | 4 | [`by-industry/malaysiaenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiaenterprise-software-saas2023.json) |
-| SingaporeEnterprise Software & SaaS2026 | 4 | [`by-industry/singaporeenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2026.json) |
 | Utilities (energy, water, waste) | 4 | [`by-industry/utilities-energy-water-waste.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/utilities-energy-water-waste.json) |
 | Gambling | 4 | [`by-industry/gambling.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/gambling.json) |
 | Bio | 4 | [`by-industry/bio.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/bio.json) |
@@ -900,63 +855,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Security Orchestration, Automation and Response (SOAR) | 3 | [`by-industry/security-orchestration-automation-and-response-soar.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/security-orchestration-automation-and-response-soar.json) |
 | Cultured Meat | 3 | [`by-industry/cultured-meat.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/cultured-meat.json) |
 | Trust & Safety | 3 | [`by-industry/trust-safety.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/trust-safety.json) |
-| AustraliaConsumerTech2023 | 3 | [`by-industry/australiaconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaconsumertech2023.json) |
-| AustraliaEnterprise Software & SaaS2021 | 3 | [`by-industry/australiaenterprise-software-saas2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenterprise-software-saas2021.json) |
-| SingaporeConsumerTech2021 | 3 | [`by-industry/singaporeconsumertech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeconsumertech2021.json) |
-| VietnamEnterprise Software & SaaS2025 | 3 | [`by-industry/vietnamenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamenterprise-software-saas2025.json) |
-| SwedenConsumerTech2019 | 3 | [`by-industry/swedenconsumertech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenconsumertech2019.json) |
-| AustraliaConsumerTech2026 | 3 | [`by-industry/australiaconsumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaconsumertech2026.json) |
-| NetherlandsEnterprise Software & SaaS2024 | 3 | [`by-industry/netherlandsenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsenterprise-software-saas2024.json) |
-| IndiaConsumerTech2026 | 3 | [`by-industry/indiaconsumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaconsumertech2026.json) |
-| KoreaIndustrials2024 | 3 | [`by-industry/koreaindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaindustrials2024.json) |
-| SingaporeHealthTech & Biotech2020 | 3 | [`by-industry/singaporehealthtech-biotech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporehealthtech-biotech2020.json) |
-| FinlandEnterprise Software & SaaS2025 | 3 | [`by-industry/finlandenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/finlandenterprise-software-saas2025.json) |
-| NetherlandsEnterprise Software & SaaS2025 | 3 | [`by-industry/netherlandsenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsenterprise-software-saas2025.json) |
-| SingaporeFintech2020 | 3 | [`by-industry/singaporefintech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporefintech2020.json) |
-| AustraliaEnterprise Software & SaaS2022 | 3 | [`by-industry/australiaenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenterprise-software-saas2022.json) |
-| AustraliaConsumerTech2025 | 3 | [`by-industry/australiaconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaconsumertech2025.json) |
-| KoreaHealthTech & Biotech2025 | 3 | [`by-industry/koreahealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreahealthtech-biotech2025.json) |
-| AustraliaIndustrials2026 | 3 | [`by-industry/australiaindustrials2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaindustrials2026.json) |
-| IndiaMobility2024 | 3 | [`by-industry/indiamobility2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiamobility2024.json) |
-| CanadaEnterprise Software & SaaS2026 | 3 | [`by-industry/canadaenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaenterprise-software-saas2026.json) |
-| BrazilConsumerTech2024 | 3 | [`by-industry/brazilconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilconsumertech2024.json) |
-| NetherlandsHealthTech & Biotech2019 | 3 | [`by-industry/netherlandshealthtech-biotech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandshealthtech-biotech2019.json) |
-| SingaporeConsumerTech2023 | 3 | [`by-industry/singaporeconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeconsumertech2023.json) |
-| SingaporeFintech2022 | 3 | [`by-industry/singaporefintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporefintech2022.json) |
-| USFintech2020 | 3 | [`by-industry/usfintech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usfintech2020.json) |
-| SwedenEnterprise Software & SaaS2024 | 3 | [`by-industry/swedenenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenterprise-software-saas2024.json) |
-| SwedenEnterprise Software & SaaS2020 | 3 | [`by-industry/swedenenterprise-software-saas2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenterprise-software-saas2020.json) |
-| IndiaEnterprise Software & SaaS2022 | 3 | [`by-industry/indiaenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaenterprise-software-saas2022.json) |
-| USMobility2024 | 3 | [`by-industry/usmobility2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usmobility2024.json) |
-| USIndustrials2025 | 3 | [`by-industry/usindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usindustrials2025.json) |
-| DenmarkConsumerTech2024 | 3 | [`by-industry/denmarkconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkconsumertech2024.json) |
-| USHealthTech & Biotech2022 | 3 | [`by-industry/ushealthtech-biotech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ushealthtech-biotech2022.json) |
-| SingaporeIndustrials2023 | 3 | [`by-industry/singaporeindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeindustrials2023.json) |
-| KoreaConsumerTech2025 | 3 | [`by-industry/koreaconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaconsumertech2025.json) |
-| CanadaEnterprise Software & SaaS2025 | 3 | [`by-industry/canadaenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaenterprise-software-saas2025.json) |
-| UKHealthTech & Biotech2023 | 3 | [`by-industry/ukhealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukhealthtech-biotech2023.json) |
-| AustraliaHealthTech & Biotech2021 | 3 | [`by-industry/australiahealthtech-biotech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiahealthtech-biotech2021.json) |
-| KenyaEnterprise Software & SaaS2022 | 3 | [`by-industry/kenyaenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyaenterprise-software-saas2022.json) |
-| AustraliaConsumerTech2022 | 3 | [`by-industry/australiaconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaconsumertech2022.json) |
-| IndiaConsumerTech2022 | 3 | [`by-industry/indiaconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaconsumertech2022.json) |
-| NorwayEnergy & ClimateTech2020 | 3 | [`by-industry/norwayenergy-climatetech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayenergy-climatetech2020.json) |
-| USFintech2022 | 3 | [`by-industry/usfintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usfintech2022.json) |
-| AustraliaEnterprise Software & SaaS2026 | 3 | [`by-industry/australiaenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenterprise-software-saas2026.json) |
-| USFintech2023 | 3 | [`by-industry/usfintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usfintech2023.json) |
-| NorwayEnergy & ClimateTech2023 | 3 | [`by-industry/norwayenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayenergy-climatetech2023.json) |
-| AustraliaIndustrials2024 | 3 | [`by-industry/australiaindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaindustrials2024.json) |
-| IndiaMobility2025 | 3 | [`by-industry/indiamobility2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiamobility2025.json) |
-| DenmarkEnergy & ClimateTech2023 | 3 | [`by-industry/denmarkenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkenergy-climatetech2023.json) |
-| JapanHealthTech & Biotech2025 | 3 | [`by-industry/japanhealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanhealthtech-biotech2025.json) |
-| GermanyEnterprise Software & SaaS2025 | 3 | [`by-industry/germanyenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyenterprise-software-saas2025.json) |
-| USIndustrials2024 | 3 | [`by-industry/usindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usindustrials2024.json) |
-| NetherlandsEnterprise Software & SaaS2023 | 3 | [`by-industry/netherlandsenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsenterprise-software-saas2023.json) |
-| AustraliaConsumerTech2020 | 3 | [`by-industry/australiaconsumertech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaconsumertech2020.json) |
-| GermanyEnergy & ClimateTech2022 | 3 | [`by-industry/germanyenergy-climatetech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyenergy-climatetech2022.json) |
-| SingaporeEnterprise Software & SaaS2021 | 3 | [`by-industry/singaporeenterprise-software-saas2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2021.json) |
-| AustraliaFintech2021 | 3 | [`by-industry/australiafintech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiafintech2021.json) |
-| ConsumerTech2026 | 3 | [`by-industry/consumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/consumertech2026.json) |
-| USEnterprise Software & SaaS2020 | 3 | [`by-industry/usenterprise-software-saas2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenterprise-software-saas2020.json) |
 | Banking & Exchange | 3 | [`by-industry/banking-exchange.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/banking-exchange.json) |
 | Talent Management | 3 | [`by-industry/talent-management.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/talent-management.json) |
 | Gig Economy | 3 | [`by-industry/gig-economy.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/gig-economy.json) |
@@ -987,96 +885,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Autonomous Shipping | 2 | [`by-industry/autonomous-shipping.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/autonomous-shipping.json) |
 | DAO | 2 | [`by-industry/dao.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/dao.json) |
 | Skincare | 2 | [`by-industry/skincare.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/skincare.json) |
-| Saudi ArabiaEnterprise Software & SaaS2024 | 2 | [`by-industry/saudi-arabiaenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/saudi-arabiaenterprise-software-saas2024.json) |
-| UKDefence & Dual-Use2025 | 2 | [`by-industry/ukdefence-dual-use2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukdefence-dual-use2025.json) |
-| USReal Estate & PropTech2024 | 2 | [`by-industry/usreal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usreal-estate-proptech2024.json) |
-| IndonesiaFintech2023 | 2 | [`by-industry/indonesiafintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiafintech2023.json) |
-| IndiaDefence & Dual-Use2025 | 2 | [`by-industry/indiadefence-dual-use2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiadefence-dual-use2025.json) |
-| UKReal Estate & PropTech2024 | 2 | [`by-industry/ukreal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukreal-estate-proptech2024.json) |
-| MalaysiaIndustrials2025 | 2 | [`by-industry/malaysiaindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiaindustrials2025.json) |
-| IndonesiaHealthTech & Biotech2025 | 2 | [`by-industry/indonesiahealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiahealthtech-biotech2025.json) |
-| FranceHealthTech & Biotech2024 | 2 | [`by-industry/francehealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/francehealthtech-biotech2024.json) |
-| AustraliaEnterprise Software & SaaS2019 | 2 | [`by-industry/australiaenterprise-software-saas2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenterprise-software-saas2019.json) |
-| JapanReal Estate & PropTech2025 | 2 | [`by-industry/japanreal-estate-proptech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanreal-estate-proptech2025.json) |
-| BrazilEnterprise Software & SaaS2023 | 2 | [`by-industry/brazilenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilenterprise-software-saas2023.json) |
-| UKReal Estate & PropTech2026 | 2 | [`by-industry/ukreal-estate-proptech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukreal-estate-proptech2026.json) |
-| USConsumerTech2020 | 2 | [`by-industry/usconsumertech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usconsumertech2020.json) |
-| UKHealthTech & Biotech2026 | 2 | [`by-industry/ukhealthtech-biotech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukhealthtech-biotech2026.json) |
-| SingaporeEnterprise Software & SaaS2019 | 2 | [`by-industry/singaporeenterprise-software-saas2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2019.json) |
-| VietnamFintech2025 | 2 | [`by-industry/vietnamfintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamfintech2025.json) |
-| USHealthTech & Biotech2020 | 2 | [`by-industry/ushealthtech-biotech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ushealthtech-biotech2020.json) |
-| AustraliaHealthTech & Biotech2023 | 2 | [`by-industry/australiahealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiahealthtech-biotech2023.json) |
-| USReal Estate & PropTech2022 | 2 | [`by-industry/usreal-estate-proptech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usreal-estate-proptech2022.json) |
-| GermanyEnterprise Software & SaaS2026 | 2 | [`by-industry/germanyenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyenterprise-software-saas2026.json) |
-| VietnamConsumerTech2025 | 2 | [`by-industry/vietnamconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamconsumertech2025.json) |
-| CanadaFintech2022 | 2 | [`by-industry/canadafintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadafintech2022.json) |
-| AustraliaFintech2022 | 2 | [`by-industry/australiafintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiafintech2022.json) |
-| DenmarkHealthTech & Biotech2025 | 2 | [`by-industry/denmarkhealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkhealthtech-biotech2025.json) |
-| KenyaFintech2021 | 2 | [`by-industry/kenyafintech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyafintech2021.json) |
-| USEnergy & ClimateTech2023 | 2 | [`by-industry/usenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenergy-climatetech2023.json) |
-| SingaporeReal Estate & PropTech2022 | 2 | [`by-industry/singaporereal-estate-proptech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporereal-estate-proptech2022.json) |
-| NetherlandsHealthTech & Biotech2024 | 2 | [`by-industry/netherlandshealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandshealthtech-biotech2024.json) |
-| United Arab EmiratesConsumerTech2022 | 2 | [`by-industry/united-arab-emiratesconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesconsumertech2022.json) |
-| VietnamEnterprise Software & SaaS2023 | 2 | [`by-industry/vietnamenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamenterprise-software-saas2023.json) |
-| USConsumerTech2025 | 2 | [`by-industry/usconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usconsumertech2025.json) |
-| IndiaHealthTech & Biotech2024 | 2 | [`by-industry/indiahealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiahealthtech-biotech2024.json) |
-| USConsumerTech2021 | 2 | [`by-industry/usconsumertech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usconsumertech2021.json) |
-| SwedenEnterprise Software & SaaS2019 | 2 | [`by-industry/swedenenterprise-software-saas2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenterprise-software-saas2019.json) |
-| NetherlandsEnterprise Software & SaaS2022 | 2 | [`by-industry/netherlandsenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsenterprise-software-saas2022.json) |
-| SingaporeConsumerTech2019 | 2 | [`by-industry/singaporeconsumertech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeconsumertech2019.json) |
-| GermanyEnterprise Software & SaaS2023 | 2 | [`by-industry/germanyenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyenterprise-software-saas2023.json) |
-| GermanyHealthTech & Biotech2022 | 2 | [`by-industry/germanyhealthtech-biotech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyhealthtech-biotech2022.json) |
-| AustraliaDefence & Dual-Use2025 | 2 | [`by-industry/australiadefence-dual-use2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiadefence-dual-use2025.json) |
-| SingaporeEnterprise Software & SaaS2020 | 2 | [`by-industry/singaporeenterprise-software-saas2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2020.json) |
-| CanadaFintech2025 | 2 | [`by-industry/canadafintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadafintech2025.json) |
-| GermanyFintech2024 | 2 | [`by-industry/germanyfintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyfintech2024.json) |
-| DenmarkFintech2022 | 2 | [`by-industry/denmarkfintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkfintech2022.json) |
-| SwedenEnterprise Software & SaaS2026 | 2 | [`by-industry/swedenenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenterprise-software-saas2026.json) |
-| USFintech2021 | 2 | [`by-industry/usfintech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usfintech2021.json) |
-| USMobility2025 | 2 | [`by-industry/usmobility2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usmobility2025.json) |
-| BrazilIndustrials2023 | 2 | [`by-industry/brazilindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilindustrials2023.json) |
-| Saudi ArabiaFintech2025 | 2 | [`by-industry/saudi-arabiafintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/saudi-arabiafintech2025.json) |
-| IndonesiaEnterprise Software & SaaS2022 | 2 | [`by-industry/indonesiaenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiaenterprise-software-saas2022.json) |
-| NetherlandsReal Estate & PropTech2023 | 2 | [`by-industry/netherlandsreal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsreal-estate-proptech2023.json) |
-| SingaporeHealthTech & Biotech2023 | 2 | [`by-industry/singaporehealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporehealthtech-biotech2023.json) |
-| UKEnergy & ClimateTech2023 | 2 | [`by-industry/ukenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenergy-climatetech2023.json) |
-| Continental Europe (Amsterdam/Berlin)Enterprise Software & SaaS2024 | 2 | [`by-industry/continental-europe-amsterdam-berlin-enterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin-enterprise-software-saas2024.json) |
-| KoreaConsumerTech2024 | 2 | [`by-industry/koreaconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaconsumertech2024.json) |
-| Fintech2026 | 2 | [`by-industry/fintech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/fintech2026.json) |
-| CanadaHealthTech & Biotech2026 | 2 | [`by-industry/canadahealthtech-biotech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadahealthtech-biotech2026.json) |
-| JapanConsumerTech2023 | 2 | [`by-industry/japanconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanconsumertech2023.json) |
-| IndiaFintech2022 | 2 | [`by-industry/indiafintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiafintech2022.json) |
-| DenmarkEnterprise Software & SaaS2024 | 2 | [`by-industry/denmarkenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkenterprise-software-saas2024.json) |
-| NetherlandsConsumerTech2022 | 2 | [`by-industry/netherlandsconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsconsumertech2022.json) |
-| JapanEnterprise Software & SaaS2025 | 2 | [`by-industry/japanenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanenterprise-software-saas2025.json) |
-| DenmarkEnergy & ClimateTech2022 | 2 | [`by-industry/denmarkenergy-climatetech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkenergy-climatetech2022.json) |
-| NorwayEnterprise Software & SaaS2023 | 2 | [`by-industry/norwayenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayenterprise-software-saas2023.json) |
-| NorwayFintech2024 | 2 | [`by-industry/norwayfintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayfintech2024.json) |
-| SingaporeConsumerTech2024 | 2 | [`by-industry/singaporeconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeconsumertech2024.json) |
-| Saudi ArabiaReal Estate & PropTech2024 | 2 | [`by-industry/saudi-arabiareal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/saudi-arabiareal-estate-proptech2024.json) |
-| IndonesiaHealthTech & Biotech2023 | 2 | [`by-industry/indonesiahealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiahealthtech-biotech2023.json) |
-| SwedenEnterprise Software & SaaS2023 | 2 | [`by-industry/swedenenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenterprise-software-saas2023.json) |
-| UKFintech2020 | 2 | [`by-industry/ukfintech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukfintech2020.json) |
-| IndiaEnergy & ClimateTech2024 | 2 | [`by-industry/indiaenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaenergy-climatetech2024.json) |
-| NorwayFintech2021 | 2 | [`by-industry/norwayfintech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayfintech2021.json) |
-| SingaporeEnterprise Software & SaaS2018 | 2 | [`by-industry/singaporeenterprise-software-saas2018.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenterprise-software-saas2018.json) |
-| SingaporeFintech2025 | 2 | [`by-industry/singaporefintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporefintech2025.json) |
-| JapanEnterprise Software & SaaS2026 | 2 | [`by-industry/japanenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanenterprise-software-saas2026.json) |
-| KenyaFintech2025 | 2 | [`by-industry/kenyafintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyafintech2025.json) |
-| GermanyHealthTech & Biotech2024 | 2 | [`by-industry/germanyhealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyhealthtech-biotech2024.json) |
-| AustraliaEnergy & ClimateTech2020 | 2 | [`by-industry/australiaenergy-climatetech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenergy-climatetech2020.json) |
-| GermanyIndustrials2024 | 2 | [`by-industry/germanyindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyindustrials2024.json) |
-| UKConsumerTech2024 | 2 | [`by-industry/ukconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukconsumertech2024.json) |
-| Enterprise Software & SaaS2025 | 2 | [`by-industry/enterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-software-saas2025.json) |
-| UKReal Estate & PropTech2023 | 2 | [`by-industry/ukreal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukreal-estate-proptech2023.json) |
-| United Arab EmiratesEnterprise Software & SaaS2026 | 2 | [`by-industry/united-arab-emiratesenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesenterprise-software-saas2026.json) |
-| MalaysiaEnterprise Software & SaaS2026 | 2 | [`by-industry/malaysiaenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiaenterprise-software-saas2026.json) |
-| Saudi ArabiaEnterprise Software & SaaS2025 | 2 | [`by-industry/saudi-arabiaenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/saudi-arabiaenterprise-software-saas2025.json) |
-| KoreaIndustrials2023 | 2 | [`by-industry/koreaindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaindustrials2023.json) |
-| HealthTech & Biotech2026 | 2 | [`by-industry/healthtech-biotech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/healthtech-biotech2026.json) |
-| IndonesiaConsumerTech2024 | 2 | [`by-industry/indonesiaconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiaconsumertech2024.json) |
-| SingaporeEnergy & ClimateTech2022 | 2 | [`by-industry/singaporeenergy-climatetech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenergy-climatetech2022.json) |
-| FranceFintech2023 | 2 | [`by-industry/francefintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/francefintech2023.json) |
 | Network Effects | 2 | [`by-industry/network-effects.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/network-effects.json) |
 | Female Founders | 2 | [`by-industry/female-founders.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/female-founders.json) |
 | Food / AgTech | 2 | [`by-industry/food-agtech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/food-agtech.json) |
@@ -1123,272 +931,6 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Exascale Computing | 1 | [`by-industry/exascale-computing.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/exascale-computing.json) |
 | Neuroinformatics | 1 | [`by-industry/neuroinformatics.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/neuroinformatics.json) |
 | Smart Grid | 1 | [`by-industry/smart-grid.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/smart-grid.json) |
-| CanadaConsumerTech2022 | 1 | [`by-industry/canadaconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaconsumertech2022.json) |
-| VietnamEnergy & ClimateTech2023 | 1 | [`by-industry/vietnamenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamenergy-climatetech2023.json) |
-| NorwayEnergy & ClimateTech2024 | 1 | [`by-industry/norwayenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayenergy-climatetech2024.json) |
-| FinlandHealthTech & Biotech2025 | 1 | [`by-industry/finlandhealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/finlandhealthtech-biotech2025.json) |
-| USEnergy & ClimateTech2026 | 1 | [`by-industry/usenergy-climatetech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenergy-climatetech2026.json) |
-| USHealthTech & Biotech2023 | 1 | [`by-industry/ushealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ushealthtech-biotech2023.json) |
-| BrazilMobility2024 | 1 | [`by-industry/brazilmobility2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilmobility2024.json) |
-| UKEnergy & ClimateTech2025 | 1 | [`by-industry/ukenergy-climatetech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenergy-climatetech2025.json) |
-| IndiaHealthTech & Biotech2025 | 1 | [`by-industry/indiahealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiahealthtech-biotech2025.json) |
-| IndiaMobility2021 | 1 | [`by-industry/indiamobility2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiamobility2021.json) |
-| Saudi ArabiaIndustrials2024 | 1 | [`by-industry/saudi-arabiaindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/saudi-arabiaindustrials2024.json) |
-| CanadaReal Estate & PropTech2023 | 1 | [`by-industry/canadareal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadareal-estate-proptech2023.json) |
-| SwedenEnergy & ClimateTech2019 | 1 | [`by-industry/swedenenergy-climatetech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenergy-climatetech2019.json) |
-| NorwayMobility2024 | 1 | [`by-industry/norwaymobility2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwaymobility2024.json) |
-| IndiaDefence & Dual-Use2026 | 1 | [`by-industry/indiadefence-dual-use2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiadefence-dual-use2026.json) |
-| CanadaHealthTech & Biotech2025 | 1 | [`by-industry/canadahealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadahealthtech-biotech2025.json) |
-| United Arab EmiratesMobility2025 | 1 | [`by-industry/united-arab-emiratesmobility2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesmobility2025.json) |
-| VietnamEnterprise Software & SaaS2026 | 1 | [`by-industry/vietnamenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamenterprise-software-saas2026.json) |
-| CanadaFintech2024 | 1 | [`by-industry/canadafintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadafintech2024.json) |
-| AustraliaFintech2026 | 1 | [`by-industry/australiafintech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiafintech2026.json) |
-| KenyaConsumerTech2023 | 1 | [`by-industry/kenyaconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyaconsumertech2023.json) |
-| CanadaReal Estate & PropTech2024 | 1 | [`by-industry/canadareal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadareal-estate-proptech2024.json) |
-| BrazilConsumerTech2023 | 1 | [`by-industry/brazilconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilconsumertech2023.json) |
-| NigeriaFintech2026 | 1 | [`by-industry/nigeriafintech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nigeriafintech2026.json) |
-| USHealthTech & Biotech2021 | 1 | [`by-industry/ushealthtech-biotech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ushealthtech-biotech2021.json) |
-| NorwayEnterprise Software & SaaS2021 | 1 | [`by-industry/norwayenterprise-software-saas2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayenterprise-software-saas2021.json) |
-| SwedenMobility2022 | 1 | [`by-industry/swedenmobility2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenmobility2022.json) |
-| AustraliaMobility2025 | 1 | [`by-industry/australiamobility2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiamobility2025.json) |
-| SwedenIndustrials2020 | 1 | [`by-industry/swedenindustrials2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenindustrials2020.json) |
-| VietnamEnergy & ClimateTech2022 | 1 | [`by-industry/vietnamenergy-climatetech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamenergy-climatetech2022.json) |
-| CanadaConsumerTech2024 | 1 | [`by-industry/canadaconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaconsumertech2024.json) |
-| AustraliaReal Estate & PropTech2021 | 1 | [`by-industry/australiareal-estate-proptech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiareal-estate-proptech2021.json) |
-| AustraliaIndustrials2022 | 1 | [`by-industry/australiaindustrials2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaindustrials2022.json) |
-| IndonesiaFintech2022 | 1 | [`by-industry/indonesiafintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiafintech2022.json) |
-| CanadaIndustrials2025 | 1 | [`by-industry/canadaindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaindustrials2025.json) |
-| SingaporeHealthTech & Biotech2024 | 1 | [`by-industry/singaporehealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporehealthtech-biotech2024.json) |
-| United Arab EmiratesEnterprise Software & SaaS2025 | 1 | [`by-industry/united-arab-emiratesenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesenterprise-software-saas2025.json) |
-| VietnamIndustrials2025 | 1 | [`by-industry/vietnamindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamindustrials2025.json) |
-| United Arab EmiratesConsumerTech2025 | 1 | [`by-industry/united-arab-emiratesconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesconsumertech2025.json) |
-| SwedenEnergy & ClimateTech2021 | 1 | [`by-industry/swedenenergy-climatetech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenergy-climatetech2021.json) |
-| DenmarkReal Estate & PropTech2024 | 1 | [`by-industry/denmarkreal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkreal-estate-proptech2024.json) |
-| MalaysiaConsumerTech2023 | 1 | [`by-industry/malaysiaconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiaconsumertech2023.json) |
-| UKReal Estate & PropTech2019 | 1 | [`by-industry/ukreal-estate-proptech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukreal-estate-proptech2019.json) |
-| IndiaConsumerTech2021 | 1 | [`by-industry/indiaconsumertech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaconsumertech2021.json) |
-| MalaysiaReal Estate & PropTech2023 | 1 | [`by-industry/malaysiareal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiareal-estate-proptech2023.json) |
-| USEnterprise Software & SaaS2026 | 1 | [`by-industry/usenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenterprise-software-saas2026.json) |
-| GermanyConsumerTech2022 | 1 | [`by-industry/germanyconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyconsumertech2022.json) |
-| SingaporeHealthTech & Biotech2022 | 1 | [`by-industry/singaporehealthtech-biotech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporehealthtech-biotech2022.json) |
-| SwedenReal Estate & PropTech2024 | 1 | [`by-industry/swedenreal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenreal-estate-proptech2024.json) |
-| CanadaEnergy & ClimateTech2023 | 1 | [`by-industry/canadaenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaenergy-climatetech2023.json) |
-| UKReal Estate & PropTech2022 | 1 | [`by-industry/ukreal-estate-proptech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukreal-estate-proptech2022.json) |
-| SingaporeReal Estate & PropTech2018 | 1 | [`by-industry/singaporereal-estate-proptech2018.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporereal-estate-proptech2018.json) |
-| KoreaEnergy & ClimateTech2024 | 1 | [`by-industry/koreaenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaenergy-climatetech2024.json) |
-| SwedenFintech2024 | 1 | [`by-industry/swedenfintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenfintech2024.json) |
-| NigeriaEnterprise Software & SaaS2025 | 1 | [`by-industry/nigeriaenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nigeriaenterprise-software-saas2025.json) |
-| HealthTech & Biotech2021 | 1 | [`by-industry/healthtech-biotech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/healthtech-biotech2021.json) |
-| SingaporeConsumerTech2026 | 1 | [`by-industry/singaporeconsumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeconsumertech2026.json) |
-| UKFintech2022 | 1 | [`by-industry/ukfintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukfintech2022.json) |
-| IndiaMobility2026 | 1 | [`by-industry/indiamobility2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiamobility2026.json) |
-| USDefence & Dual-Use2025 | 1 | [`by-industry/usdefence-dual-use2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usdefence-dual-use2025.json) |
-| SwedenEnergy & ClimateTech2020 | 1 | [`by-industry/swedenenergy-climatetech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenergy-climatetech2020.json) |
-| Continental Europe (Amsterdam/Berlin)HealthTech & Biotech2024 | 1 | [`by-industry/continental-europe-amsterdam-berlin-healthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin-healthtech-biotech2024.json) |
-| AustraliaEnergy & ClimateTech2023 | 1 | [`by-industry/australiaenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenergy-climatetech2023.json) |
-| SingaporeEnergy & ClimateTech2025 | 1 | [`by-industry/singaporeenergy-climatetech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenergy-climatetech2025.json) |
-| UKIndustrials2026 | 1 | [`by-industry/ukindustrials2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukindustrials2026.json) |
-| DenmarkMobility2024 | 1 | [`by-industry/denmarkmobility2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkmobility2024.json) |
-| United Arab EmiratesConsumerTech2024 | 1 | [`by-industry/united-arab-emiratesconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesconsumertech2024.json) |
-| AustraliaIndustrials2023 | 1 | [`by-industry/australiaindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaindustrials2023.json) |
-| USIndustrials2022 | 1 | [`by-industry/usindustrials2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usindustrials2022.json) |
-| NetherlandsFintech2023 | 1 | [`by-industry/netherlandsfintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsfintech2023.json) |
-| UKMobility2023 | 1 | [`by-industry/ukmobility2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukmobility2023.json) |
-| UKReal Estate & PropTech2021 | 1 | [`by-industry/ukreal-estate-proptech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukreal-estate-proptech2021.json) |
-| NigeriaIndustrials2025 | 1 | [`by-industry/nigeriaindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nigeriaindustrials2025.json) |
-| SingaporeHealthTech & Biotech2021 | 1 | [`by-industry/singaporehealthtech-biotech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporehealthtech-biotech2021.json) |
-| KoreaFintech2023 | 1 | [`by-industry/koreafintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreafintech2023.json) |
-| CanadaReal Estate & PropTech2025 | 1 | [`by-industry/canadareal-estate-proptech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadareal-estate-proptech2025.json) |
-| SwedenConsumerTech2022 | 1 | [`by-industry/swedenconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenconsumertech2022.json) |
-| UKFintech2021 | 1 | [`by-industry/ukfintech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukfintech2021.json) |
-| United Arab EmiratesEnergy & ClimateTech2024 | 1 | [`by-industry/united-arab-emiratesenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesenergy-climatetech2024.json) |
-| CanadaIndustrials2022 | 1 | [`by-industry/canadaindustrials2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaindustrials2022.json) |
-| UKConsumerTech2020 | 1 | [`by-industry/ukconsumertech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukconsumertech2020.json) |
-| FranceEnterprise Software & SaaS2024 | 1 | [`by-industry/franceenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/franceenterprise-software-saas2024.json) |
-| MalaysiaReal Estate & PropTech2025 | 1 | [`by-industry/malaysiareal-estate-proptech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiareal-estate-proptech2025.json) |
-| BrazilFintech2023 | 1 | [`by-industry/brazilfintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilfintech2023.json) |
-| United Arab EmiratesFintech2025 | 1 | [`by-industry/united-arab-emiratesfintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesfintech2025.json) |
-| FranceIndustrials2023 | 1 | [`by-industry/franceindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/franceindustrials2023.json) |
-| NetherlandsEnergy & ClimateTech2022 | 1 | [`by-industry/netherlandsenergy-climatetech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsenergy-climatetech2022.json) |
-| JapanIndustrials2026 | 1 | [`by-industry/japanindustrials2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanindustrials2026.json) |
-| SingaporeReal Estate & PropTech2019 | 1 | [`by-industry/singaporereal-estate-proptech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporereal-estate-proptech2019.json) |
-| UKConsumerTech2019 | 1 | [`by-industry/ukconsumertech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukconsumertech2019.json) |
-| IndiaReal Estate & PropTech2023 | 1 | [`by-industry/indiareal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiareal-estate-proptech2023.json) |
-| USDefence & Dual-Use2022 | 1 | [`by-industry/usdefence-dual-use2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usdefence-dual-use2022.json) |
-| UKConsumerTech2021 | 1 | [`by-industry/ukconsumertech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukconsumertech2021.json) |
-| UKConsumerTech2025 | 1 | [`by-industry/ukconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukconsumertech2025.json) |
-| KenyaConsumerTech2021 | 1 | [`by-industry/kenyaconsumertech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyaconsumertech2021.json) |
-| DenmarkEnergy & ClimateTech2021 | 1 | [`by-industry/denmarkenergy-climatetech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkenergy-climatetech2021.json) |
-| VietnamEnterprise Software & SaaS2022 | 1 | [`by-industry/vietnamenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamenterprise-software-saas2022.json) |
-| Continental Europe (Amsterdam/Berlin)Enterprise Software & SaaS2023 | 1 | [`by-industry/continental-europe-amsterdam-berlin-enterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin-enterprise-software-saas2023.json) |
-| IndiaDefence & Dual-Use2023 | 1 | [`by-industry/indiadefence-dual-use2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiadefence-dual-use2023.json) |
-| DenmarkEnterprise Software & SaaS2026 | 1 | [`by-industry/denmarkenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkenterprise-software-saas2026.json) |
-| KenyaEnterprise Software & SaaS2023 | 1 | [`by-industry/kenyaenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyaenterprise-software-saas2023.json) |
-| NorwayConsumerTech2026 | 1 | [`by-industry/norwayconsumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayconsumertech2026.json) |
-| SingaporeEnergy & ClimateTech2021 | 1 | [`by-industry/singaporeenergy-climatetech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeenergy-climatetech2021.json) |
-| KenyaIndustrials2023 | 1 | [`by-industry/kenyaindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyaindustrials2023.json) |
-| UKHealthTech & Biotech2021 | 1 | [`by-industry/ukhealthtech-biotech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukhealthtech-biotech2021.json) |
-| KoreaHealthTech & Biotech2022 | 1 | [`by-industry/koreahealthtech-biotech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreahealthtech-biotech2022.json) |
-| DenmarkHealthTech & Biotech2026 | 1 | [`by-industry/denmarkhealthtech-biotech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkhealthtech-biotech2026.json) |
-| NetherlandsFintech2022 | 1 | [`by-industry/netherlandsfintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsfintech2022.json) |
-| NetherlandsConsumerTech2024 | 1 | [`by-industry/netherlandsconsumertech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsconsumertech2024.json) |
-| USFintech2026 | 1 | [`by-industry/usfintech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usfintech2026.json) |
-| IndonesiaReal Estate & PropTech2024 | 1 | [`by-industry/indonesiareal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiareal-estate-proptech2024.json) |
-| JapanIndustrials2023 | 1 | [`by-industry/japanindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanindustrials2023.json) |
-| SingaporeDefence & Dual-Use2025 | 1 | [`by-industry/singaporedefence-dual-use2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporedefence-dual-use2025.json) |
-| NorwayMobility2021 | 1 | [`by-industry/norwaymobility2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwaymobility2021.json) |
-| SwedenConsumerTech2020 | 1 | [`by-industry/swedenconsumertech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenconsumertech2020.json) |
-| MalaysiaHealthTech & Biotech2026 | 1 | [`by-industry/malaysiahealthtech-biotech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiahealthtech-biotech2026.json) |
-| SwedenHealthTech & Biotech2022 | 1 | [`by-industry/swedenhealthtech-biotech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenhealthtech-biotech2022.json) |
-| United Arab EmiratesHealthTech & Biotech2024 | 1 | [`by-industry/united-arab-emirateshealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emirateshealthtech-biotech2024.json) |
-| SingaporeMobility2020 | 1 | [`by-industry/singaporemobility2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporemobility2020.json) |
-| AustraliaFintech2024 | 1 | [`by-industry/australiafintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiafintech2024.json) |
-| IndonesiaMobility2024 | 1 | [`by-industry/indonesiamobility2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiamobility2024.json) |
-| JapanMobility2025 | 1 | [`by-industry/japanmobility2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanmobility2025.json) |
-| JapanReal Estate & PropTech2023 | 1 | [`by-industry/japanreal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanreal-estate-proptech2023.json) |
-| UKEnergy & ClimateTech2026 | 1 | [`by-industry/ukenergy-climatetech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenergy-climatetech2026.json) |
-| UKHealthTech & Biotech2022 | 1 | [`by-industry/ukhealthtech-biotech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukhealthtech-biotech2022.json) |
-| AustraliaHealthTech & Biotech2024 | 1 | [`by-industry/australiahealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiahealthtech-biotech2024.json) |
-| MalaysiaHealthTech & Biotech2025 | 1 | [`by-industry/malaysiahealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiahealthtech-biotech2025.json) |
-| UKMobility2025 | 1 | [`by-industry/ukmobility2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukmobility2025.json) |
-| SingaporeIndustrials2025 | 1 | [`by-industry/singaporeindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeindustrials2025.json) |
-| SingaporeMobility2022 | 1 | [`by-industry/singaporemobility2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporemobility2022.json) |
-| CanadaConsumerTech2025 | 1 | [`by-industry/canadaconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaconsumertech2025.json) |
-| United Arab EmiratesReal Estate & PropTech2025 | 1 | [`by-industry/united-arab-emiratesreal-estate-proptech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesreal-estate-proptech2025.json) |
-| KenyaHealthTech & Biotech2025 | 1 | [`by-industry/kenyahealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyahealthtech-biotech2025.json) |
-| IndonesiaFintech2024 | 1 | [`by-industry/indonesiafintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiafintech2024.json) |
-| KenyaFintech2022 | 1 | [`by-industry/kenyafintech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyafintech2022.json) |
-| USIndustrials2026 | 1 | [`by-industry/usindustrials2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usindustrials2026.json) |
-| FranceEnterprise Software & SaaS2023 | 1 | [`by-industry/franceenterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/franceenterprise-software-saas2023.json) |
-| BrazilMobility2023 | 1 | [`by-industry/brazilmobility2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilmobility2023.json) |
-| MalaysiaEnterprise Software & SaaS2024 | 1 | [`by-industry/malaysiaenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiaenterprise-software-saas2024.json) |
-| GermanyEnterprise Software & SaaS2022 | 1 | [`by-industry/germanyenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyenterprise-software-saas2022.json) |
-| KenyaMobility2023 | 1 | [`by-industry/kenyamobility2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyamobility2023.json) |
-| SwedenHealthTech & Biotech2024 | 1 | [`by-industry/swedenhealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenhealthtech-biotech2024.json) |
-| USReal Estate & PropTech2023 | 1 | [`by-industry/usreal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usreal-estate-proptech2023.json) |
-| UKIndustrials2024 | 1 | [`by-industry/ukindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukindustrials2024.json) |
-| DenmarkIndustrials2025 | 1 | [`by-industry/denmarkindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkindustrials2025.json) |
-| JapanDefence & Dual-Use2025 | 1 | [`by-industry/japandefence-dual-use2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japandefence-dual-use2025.json) |
-| AustraliaEnergy & ClimateTech2025 | 1 | [`by-industry/australiaenergy-climatetech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenergy-climatetech2025.json) |
-| NorwayIndustrials2023 | 1 | [`by-industry/norwayindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayindustrials2023.json) |
-| BrazilFintech2026 | 1 | [`by-industry/brazilfintech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilfintech2026.json) |
-| KoreaReal Estate & PropTech2025 | 1 | [`by-industry/koreareal-estate-proptech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreareal-estate-proptech2025.json) |
-| NetherlandsHealthTech & Biotech2022 | 1 | [`by-industry/netherlandshealthtech-biotech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandshealthtech-biotech2022.json) |
-| SingaporeHealthTech & Biotech2026 | 1 | [`by-industry/singaporehealthtech-biotech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporehealthtech-biotech2026.json) |
-| SingaporeConsumerTech2020 | 1 | [`by-industry/singaporeconsumertech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeconsumertech2020.json) |
-| SwedenHealthTech & Biotech2021 | 1 | [`by-industry/swedenhealthtech-biotech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenhealthtech-biotech2021.json) |
-| Continental Europe (Amsterdam/Berlin)Fintech2021 | 1 | [`by-industry/continental-europe-amsterdam-berlin-fintech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin-fintech2021.json) |
-| DenmarkIndustrials2022 | 1 | [`by-industry/denmarkindustrials2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkindustrials2022.json) |
-| DenmarkHealthTech & Biotech2024 | 1 | [`by-industry/denmarkhealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkhealthtech-biotech2024.json) |
-| NorwayReal Estate & PropTech2020 | 1 | [`by-industry/norwayreal-estate-proptech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayreal-estate-proptech2020.json) |
-| CanadaEnergy & ClimateTech2024 | 1 | [`by-industry/canadaenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/canadaenergy-climatetech2024.json) |
-| USEnergy & ClimateTech2020 | 1 | [`by-industry/usenergy-climatetech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenergy-climatetech2020.json) |
-| FinlandConsumerTech2026 | 1 | [`by-industry/finlandconsumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/finlandconsumertech2026.json) |
-| Fintech2023 | 1 | [`by-industry/fintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/fintech2023.json) |
-| AustraliaReal Estate & PropTech2022 | 1 | [`by-industry/australiareal-estate-proptech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiareal-estate-proptech2022.json) |
-| AustraliaReal Estate & PropTech2025 | 1 | [`by-industry/australiareal-estate-proptech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiareal-estate-proptech2025.json) |
-| NetherlandsFintech2024 | 1 | [`by-industry/netherlandsfintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsfintech2024.json) |
-| SingaporeFintech2019 | 1 | [`by-industry/singaporefintech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporefintech2019.json) |
-| Continental Europe (Amsterdam/Berlin)ConsumerTech2026 | 1 | [`by-industry/continental-europe-amsterdam-berlin-consumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin-consumertech2026.json) |
-| NigeriaFintech2025 | 1 | [`by-industry/nigeriafintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nigeriafintech2025.json) |
-| UKFintech2025 | 1 | [`by-industry/ukfintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukfintech2025.json) |
-| Industrials2026 | 1 | [`by-industry/industrials2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/industrials2026.json) |
-| AustraliaEnergy & ClimateTech2019 | 1 | [`by-industry/australiaenergy-climatetech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiaenergy-climatetech2019.json) |
-| KoreaEnergy & ClimateTech2022 | 1 | [`by-industry/koreaenergy-climatetech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaenergy-climatetech2022.json) |
-| JapanIndustrials2025 | 1 | [`by-industry/japanindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanindustrials2025.json) |
-| NorwayReal Estate & PropTech2022 | 1 | [`by-industry/norwayreal-estate-proptech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayreal-estate-proptech2022.json) |
-| KoreaEnergy & ClimateTech2023 | 1 | [`by-industry/koreaenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaenergy-climatetech2023.json) |
-| VietnamMobility2024 | 1 | [`by-industry/vietnammobility2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnammobility2024.json) |
-| KenyaEnterprise Software & SaaS2025 | 1 | [`by-industry/kenyaenterprise-software-saas2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyaenterprise-software-saas2025.json) |
-| JapanFintech2026 | 1 | [`by-industry/japanfintech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanfintech2026.json) |
-| United Arab EmiratesEnterprise Software & SaaS2024 | 1 | [`by-industry/united-arab-emiratesenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/united-arab-emiratesenterprise-software-saas2024.json) |
-| AustraliaMobility2026 | 1 | [`by-industry/australiamobility2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiamobility2026.json) |
-| Fintech2025 | 1 | [`by-industry/fintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/fintech2025.json) |
-| GermanyEnergy & ClimateTech2024 | 1 | [`by-industry/germanyenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyenergy-climatetech2024.json) |
-| MalaysiaConsumerTech2026 | 1 | [`by-industry/malaysiaconsumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiaconsumertech2026.json) |
-| Saudi ArabiaConsumerTech2025 | 1 | [`by-industry/saudi-arabiaconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/saudi-arabiaconsumertech2025.json) |
-| KoreaEnterprise Software & SaaS2024 | 1 | [`by-industry/koreaenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreaenterprise-software-saas2024.json) |
-| IndonesiaReal Estate & PropTech2022 | 1 | [`by-industry/indonesiareal-estate-proptech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiareal-estate-proptech2022.json) |
-| VietnamHealthTech & Biotech2022 | 1 | [`by-industry/vietnamhealthtech-biotech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamhealthtech-biotech2022.json) |
-| KoreaReal Estate & PropTech2023 | 1 | [`by-industry/koreareal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreareal-estate-proptech2023.json) |
-| NorwayConsumerTech2020 | 1 | [`by-industry/norwayconsumertech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayconsumertech2020.json) |
-| KoreaReal Estate & PropTech2024 | 1 | [`by-industry/koreareal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreareal-estate-proptech2024.json) |
-| DenmarkConsumerTech2026 | 1 | [`by-industry/denmarkconsumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkconsumertech2026.json) |
-| NetherlandsConsumerTech2023 | 1 | [`by-industry/netherlandsconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsconsumertech2023.json) |
-| SingaporeMobility2024 | 1 | [`by-industry/singaporemobility2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporemobility2024.json) |
-| FranceConsumerTech2023 | 1 | [`by-industry/franceconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/franceconsumertech2023.json) |
-| KoreaDefence & Dual-Use2025 | 1 | [`by-industry/koreadefence-dual-use2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreadefence-dual-use2025.json) |
-| AustraliaReal Estate & PropTech2019 | 1 | [`by-industry/australiareal-estate-proptech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiareal-estate-proptech2019.json) |
-| Continental Europe (Amsterdam/Berlin)Enterprise Software & SaaS2026 | 1 | [`by-industry/continental-europe-amsterdam-berlin-enterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin-enterprise-software-saas2026.json) |
-| GermanyIndustrials2023 | 1 | [`by-industry/germanyindustrials2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/germanyindustrials2023.json) |
-| NorwayEnergy & ClimateTech2022 | 1 | [`by-industry/norwayenergy-climatetech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayenergy-climatetech2022.json) |
-| NorwayConsumerTech2021 | 1 | [`by-industry/norwayconsumertech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayconsumertech2021.json) |
-| JapanHealthTech & Biotech2026 | 1 | [`by-industry/japanhealthtech-biotech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanhealthtech-biotech2026.json) |
-| VietnamEnterprise Software & SaaS2024 | 1 | [`by-industry/vietnamenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamenterprise-software-saas2024.json) |
-| JapanEnterprise Software & SaaS2024 | 1 | [`by-industry/japanenterprise-software-saas2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanenterprise-software-saas2024.json) |
-| SwedenFintech2025 | 1 | [`by-industry/swedenfintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenfintech2025.json) |
-| IndiaReal Estate & PropTech2024 | 1 | [`by-industry/indiareal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiareal-estate-proptech2024.json) |
-| NetherlandsFintech2021 | 1 | [`by-industry/netherlandsfintech2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsfintech2021.json) |
-| Saudi ArabiaFintech2024 | 1 | [`by-industry/saudi-arabiafintech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/saudi-arabiafintech2024.json) |
-| SwedenEnergy & ClimateTech2025 | 1 | [`by-industry/swedenenergy-climatetech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenergy-climatetech2025.json) |
-| NetherlandsEnterprise Software & SaaS2019 | 1 | [`by-industry/netherlandsenterprise-software-saas2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsenterprise-software-saas2019.json) |
-| SingaporeHealthTech & Biotech2019 | 1 | [`by-industry/singaporehealthtech-biotech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporehealthtech-biotech2019.json) |
-| NetherlandsDefence & Dual-Use2023 | 1 | [`by-industry/netherlandsdefence-dual-use2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsdefence-dual-use2023.json) |
-| IndonesiaEnterprise Software & SaaS2018 | 1 | [`by-industry/indonesiaenterprise-software-saas2018.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiaenterprise-software-saas2018.json) |
-| IndiaHealthTech & Biotech2023 | 1 | [`by-industry/indiahealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiahealthtech-biotech2023.json) |
-| SwedenEnterprise Software & SaaS2022 | 1 | [`by-industry/swedenenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenenterprise-software-saas2022.json) |
-| Defence & Dual-Use2026 | 1 | [`by-industry/defence-dual-use2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/defence-dual-use2026.json) |
-| BrazilHealthTech & Biotech2023 | 1 | [`by-industry/brazilhealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilhealthtech-biotech2023.json) |
-| NetherlandsReal Estate & PropTech2024 | 1 | [`by-industry/netherlandsreal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsreal-estate-proptech2024.json) |
-| NorwayConsumerTech2022 | 1 | [`by-industry/norwayconsumertech2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayconsumertech2022.json) |
-| AustraliaReal Estate & PropTech2020 | 1 | [`by-industry/australiareal-estate-proptech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiareal-estate-proptech2020.json) |
-| UKHealthTech & Biotech2024 | 1 | [`by-industry/ukhealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukhealthtech-biotech2024.json) |
-| FranceHealthTech & Biotech2023 | 1 | [`by-industry/francehealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/francehealthtech-biotech2023.json) |
-| NigeriaEnergy & ClimateTech2026 | 1 | [`by-industry/nigeriaenergy-climatetech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nigeriaenergy-climatetech2026.json) |
-| AustraliaFintech2023 | 1 | [`by-industry/australiafintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiafintech2023.json) |
-| NigeriaEnterprise Software & SaaS2026 | 1 | [`by-industry/nigeriaenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/nigeriaenterprise-software-saas2026.json) |
-| SpainIndustrials2025 | 1 | [`by-industry/spainindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/spainindustrials2025.json) |
-| FranceIndustrials2024 | 1 | [`by-industry/franceindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/franceindustrials2024.json) |
-| SwedenConsumerTech2026 | 1 | [`by-industry/swedenconsumertech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenconsumertech2026.json) |
-| NetherlandsIndustrials2020 | 1 | [`by-industry/netherlandsindustrials2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/netherlandsindustrials2020.json) |
-| KenyaFintech2023 | 1 | [`by-industry/kenyafintech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyafintech2023.json) |
-| SwedenFintech2020 | 1 | [`by-industry/swedenfintech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenfintech2020.json) |
-| UKFintech2026 | 1 | [`by-industry/ukfintech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukfintech2026.json) |
-| IndiaIndustrials2025 | 1 | [`by-industry/indiaindustrials2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indiaindustrials2025.json) |
-| KenyaConsumerTech2020 | 1 | [`by-industry/kenyaconsumertech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/kenyaconsumertech2020.json) |
-| AustraliaReal Estate & PropTech2023 | 1 | [`by-industry/australiareal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiareal-estate-proptech2023.json) |
-| FinlandIndustrials2024 | 1 | [`by-industry/finlandindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/finlandindustrials2024.json) |
-| AustraliaFintech2019 | 1 | [`by-industry/australiafintech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiafintech2019.json) |
-| JapanHealthTech & Biotech2024 | 1 | [`by-industry/japanhealthtech-biotech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanhealthtech-biotech2024.json) |
-| UKEnterprise Software & SaaS2019 | 1 | [`by-industry/ukenterprise-software-saas2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/ukenterprise-software-saas2019.json) |
-| SwedenConsumerTech2025 | 1 | [`by-industry/swedenconsumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenconsumertech2025.json) |
-| FranceEnergy & ClimateTech2023 | 1 | [`by-industry/franceenergy-climatetech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/franceenergy-climatetech2023.json) |
-| DenmarkEnterprise Software & SaaS2022 | 1 | [`by-industry/denmarkenterprise-software-saas2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkenterprise-software-saas2022.json) |
-| NorwayReal Estate & PropTech2023 | 1 | [`by-industry/norwayreal-estate-proptech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayreal-estate-proptech2023.json) |
-| JapanFintech2025 | 1 | [`by-industry/japanfintech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanfintech2025.json) |
-| DenmarkHealthTech & Biotech2023 | 1 | [`by-industry/denmarkhealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/denmarkhealthtech-biotech2023.json) |
-| SpainIndustrials2024 | 1 | [`by-industry/spainindustrials2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/spainindustrials2024.json) |
-| NorwayReal Estate & PropTech2024 | 1 | [`by-industry/norwayreal-estate-proptech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwayreal-estate-proptech2024.json) |
-| Saudi ArabiaMobility2025 | 1 | [`by-industry/saudi-arabiamobility2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/saudi-arabiamobility2025.json) |
-| VietnamConsumerTech2023 | 1 | [`by-industry/vietnamconsumertech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnamconsumertech2023.json) |
-| VietnamMobility2022 | 1 | [`by-industry/vietnammobility2022.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vietnammobility2022.json) |
-| KoreaMobility2023 | 1 | [`by-industry/koreamobility2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/koreamobility2023.json) |
-| DEFAULTEnterprise Software & SaaS2026 | 1 | [`by-industry/defaultenterprise-software-saas2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/defaultenterprise-software-saas2026.json) |
-| SwedenMobility2023 | 1 | [`by-industry/swedenmobility2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenmobility2023.json) |
-| MalaysiaMobility2026 | 1 | [`by-industry/malaysiamobility2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/malaysiamobility2026.json) |
-| IndonesiaEnergy & ClimateTech2024 | 1 | [`by-industry/indonesiaenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/indonesiaenergy-climatetech2024.json) |
-| ConsumerTech2025 | 1 | [`by-industry/consumertech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/consumertech2025.json) |
-| SwedenReal Estate & PropTech2019 | 1 | [`by-industry/swedenreal-estate-proptech2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/swedenreal-estate-proptech2019.json) |
-| JapanHealthTech & Biotech2023 | 1 | [`by-industry/japanhealthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/japanhealthtech-biotech2023.json) |
-| AustraliaFintech2020 | 1 | [`by-industry/australiafintech2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/australiafintech2020.json) |
-| SingaporeConsumerTech2018 | 1 | [`by-industry/singaporeconsumertech2018.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporeconsumertech2018.json) |
-| Continental Europe (Amsterdam/Berlin)HealthTech & Biotech2023 | 1 | [`by-industry/continental-europe-amsterdam-berlin-healthtech-biotech2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin-healthtech-biotech2023.json) |
-| Continental Europe (Amsterdam/Berlin)Fintech2026 | 1 | [`by-industry/continental-europe-amsterdam-berlin-fintech2026.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/continental-europe-amsterdam-berlin-fintech2026.json) |
-| Enterprise Software & SaaS2023 | 1 | [`by-industry/enterprise-software-saas2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/enterprise-software-saas2023.json) |
-| USEnergy & ClimateTech2025 | 1 | [`by-industry/usenergy-climatetech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/usenergy-climatetech2025.json) |
-| SingaporeHealthTech & Biotech2025 | 1 | [`by-industry/singaporehealthtech-biotech2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/singaporehealthtech-biotech2025.json) |
-| BrazilEnergy & ClimateTech2024 | 1 | [`by-industry/brazilenergy-climatetech2024.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/brazilenergy-climatetech2024.json) |
-| NorwayDefence & Dual-Use2025 | 1 | [`by-industry/norwaydefence-dual-use2025.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/norwaydefence-dual-use2025.json) |
 | Debt | 1 | [`by-industry/debt.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/debt.json) |
 | CivicTech | 1 | [`by-industry/civictech.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/civictech.json) |
 | VR/AR | 1 | [`by-industry/vr-ar.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-industry/vr-ar.json) |

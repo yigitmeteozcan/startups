@@ -94,3 +94,10 @@ test('finalize: a unicorn in one portfolio is a unicorn in every portfolio it is
   const out = finalizeCompanies([co('yc', 'https://boxy.example', false), co('plugandplay', 'http://www.boxy.example/', true), co('yc', 'https://other.example', false)]);
   assert.deepEqual(out.map((c) => c.isUnicorn), [true, true, false]);
 });
+
+test('Antler tags that glued country, sector and year together become the sector', () => {
+  const { splitGluedTags } = require('../src/finalize');
+  const a = (tags, source = 'antler') => ({ source, tags });
+  const out = splitGluedTags([a(['ConsumerTech', 'CanadaConsumerTech2022']), a(['UKDefence & Dual-Use2025', 'Industrials']), a(['Defence & Dual-Use']), a(['MarsSomething2025']), a(['Web 2024', 'Expo2024'], 'yc')]);
+  assert.deepEqual(out.map((c) => c.tags), [['ConsumerTech'], ['Defence & Dual-Use', 'Industrials'], ['Defence & Dual-Use'], ['MarsSomething2025'], ['Web 2024', 'Expo2024']]);
+});

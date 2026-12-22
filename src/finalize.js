@@ -263,8 +263,23 @@ function assignAlsoIn(companies) {
   return companies.map((c) => ({ ...c, isUnicorn: !!c.isUnicorn || unicorns.has(c), alsoIn: alsoIn.get(c) || [] }));
 }
 
+// An old version of the Antler reader glued country, sector and year into one
+// tag ("CanadaConsumerTech2022"). All three have their own field, so keep only
+// the sector. A tag whose sector isn't known is left alone.
+function splitGluedTags(companies) {
+  const glued = /\S(19|20)\d\d$/;
+  const sectors = new Set();
+  for (const c of companies) if (c.source === 'antler') for (const t of c.tags || []) if (!glued.test(t)) sectors.add(t);
+  const known = [...sectors].sort((a, b) => b.length - a.length);
+  return companies.map((c) => {
+    if (c.source !== 'antler' || !(c.tags || []).some((t) => glued.test(t))) return c;
+    const tags = c.tags.map((t) => (glued.test(t) && known.find((s) => t.slice(0, -4).endsWith(s))) || t);
+    return { ...c, tags: [...new Set(tags)] };
+  });
+}
+
 function finalizeCompanies(companies) {
-  let out = companies.map(repairCompany);
+  let out = splitGluedTags(companies.map(repairCompany));
   out = canonicalizeTags(out);
   out = out.map((c) => ({
     ...c,
@@ -281,6 +296,7 @@ module.exports = {
   repairCompany,
   repairFounders,
   canonicalizeTags,
+  splitGluedTags,
   assignIds,
   assignAlsoIn,
   slugify,
