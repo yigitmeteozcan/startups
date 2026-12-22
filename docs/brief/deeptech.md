@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-22 21:05 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 21:20 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
 
 ## New funding rounds in Europe
@@ -36,13 +36,13 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## Hackathon projects still being built
 
-- **Datathon2 OrbitGuard**: Satellite collision avoidance that checks each move won't cause another collision. 1st place globally, Asia-Pacific and Singapore, IBM Z Datathon 2026. [website](https://148.100.76.224/) · [project](https://github.com/ryash072007/Datathon2-OrbitGuard)
 - **Drouter**: Confidential AI router: the browser verifies sealed hardware before encrypting your prompt. Gemini 4 Argon agent, MongoDB Atlas search, Circle Arc receipts. [website](https://drouter-demo.vercel.app/) · [project](https://github.com/thepigdestroyer/drouter)
+- **Datathon2 OrbitGuard**: Satellite collision avoidance that checks each move won't cause another collision. 1st place globally, Asia-Pacific and Singapore, IBM Z Datathon 2026. [project](https://github.com/ryash072007/Datathon2-OrbitGuard)
 - **VAL**: VAL: Valmet Asset Locator. Turns a 3D scan of a plant room into a digital twin with an offline AI copilot. Since AI Hackathon 2026: 4th in the Valmet challenge, MLH Best Use of Entire winner. [project](https://github.com/Sairanyx/VAL)
 - **Sightline**: Finds missing people in search-and-rescue drone photos, ranks the photos for human review, and keeps a Bayesian map of where to search next. Won Best Use of Technology for Social Good at BCS Hackathon 2026. [website](https://sightline-iota-sandy.vercel.app/) · [project](https://github.com/Drivera0/sightline)
 - **Qscope**: Qiskit simulator that locates drift in a four-qubit chain using Bayesian experiment selection. Georgia Tech Quantum Hackathon winner. [website](https://dobromiriiliev.github.io/#project-qscope) · [project](https://github.com/dobromiriiliev/qscope)
 - **Nightwatch Web**: Streamlit dashboard that flags highway streetlight outages from NASA nighttime satellite data · 1st Place CDG CONNEX Hackathon 2026 [project](https://github.com/phasintech/nightwatch-web)
-- And 18 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 19 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-22 21:15 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 21:20 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
 
 ## New funding rounds in Europe
@@ -59,10 +59,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Project FlyGate**: 1st Place, NVIDIA Agentic AI Hackathon 2026 — Evidence-first agentic AI from drug discovery to pharmacovigilance. [website](https://flygate.kr/) · [project](https://github.com/Team-FlyGate/Project-FlyGate)
 - **Orma Desk**: Orma Desk: collateral management for XRPL lending. Lends against XLS-65 vault shares at their withdrawal value, with 2-of-3 escrow, margin calls and an auditable decision log. Winner, Lending & Borrowing track, XRPL… [website](https://ormaprotocol.com/) · [project](https://github.com/BuzzBallz/orma)
 - **BagiPanen**: 🌾 BagiPanen — 🏆 Grand Champion Indonesia Web3 Hackathon 2026. Tanpa ijon, tanpa tengkulak. Pendanaan modal tanam petani Indonesia di BNB Chain: escrow per musim, pencairan dua kunci (agen AI ERC-8004 + koperasi), bagi… [website](https://bagipanen.ai.id/) · [project](https://github.com/MrPrinceAli/bagipanen)
-- **Datathon2 OrbitGuard**: Satellite collision avoidance that checks each move won't cause another collision. 1st place globally, Asia-Pacific and Singapore, IBM Z Datathon 2026. [website](https://148.100.76.224/) · [project](https://github.com/ryash072007/Datathon2-OrbitGuard)
 - **Maverick**: Hands-free, camera-checked step guidance on smart glasses. 1st place, Worn hackathon. [project](https://github.com/jordanmahmood/Maverick)
 - **Lunar landing site nav**: NASA Space Apps 2026 Local Winner (Best Use of Data) — Interactive 3D lunar landing site evaluator with LRO LOLA DEM analysis, JPL Horizons ephemeris, rover route optimization, and Gemini AI. [website](https://theo7c.github.io/Lunar-landing-site-nav/) · [project](https://github.com/Theo7c/Lunar-landing-site-nav)
-- And 139 more: https://yigitmeteozcan.github.io/startups/projects.html
+- **Pursestrings**: 🏆 3rd place, AI Agents track, NEAR HACKATHON. AI agents that run a shop and a DAO bounty board on NEAR, where money only moves by rules a contract enforces. Chain Signatures, NEAR Intents, Sputnik DAO. Live on testnet. [website](https://www.pursestrings.site/) · [project](https://github.com/Abdul-Jimoh/pursestrings)
+- And 142 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 
