@@ -29,3 +29,24 @@ Hackathons, competitions, funding calls and accelerator deadlines added by peopl
 | `city`, `country`, `summary`, `audience`, `budgetEur` | Optional |
 
 Please add only events you can link to on the organiser's own page, and don't copy listings from sites that forbid it (Devpost and MLH do). `npm test` checks the file.
+
+# Community projects
+
+Hackathon winners and finalists that GitHub's search can't find go on the [Early projects](https://yigitmeteozcan.github.io/startups/projects.html) page through [`projects.json`](projects.json).
+
+**Easiest:** [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=add-project.yml), also for a whole list of finalists.
+
+**With a pull request:** add an entry under `projects`:
+
+```json
+{
+  "name": "Example",
+  "url": "https://example.com",
+  "event": "Example Hack 2027",
+  "result": "winner",
+  "date": "2027-03-15",
+  "summary": "One line about it."
+}
+```
+
+`result` is `winner`, `podium` (2nd or 3rd place), `finalist` or `took-part`; `site` is optional. Link to a public page of the project or the organiser, and leave out email addresses and phone numbers. To take a project off the list, add its GitHub link under `hide`.

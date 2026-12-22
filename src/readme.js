@@ -80,6 +80,7 @@ function renderReadme(meta, stats) {
   const nFunding = (E.funding && E.funding.count) || 0;
   const nEvents = (E.events && E.events.count) || 0;
   const nFunds = (E.funds && E.funds.count) || 0;
+  const nProjects = (E.projects && E.projects.count) || 0;
   const badge = (label, query, color) =>
     `<img alt="${label}" src="https://img.shields.io/badge/dynamic/json?url=${encodeURIComponent(`${B}/stats.json`)}&query=${encodeURIComponent(query)}&label=${encodeURIComponent(label)}&color=${color}">`;
 
@@ -106,7 +107,8 @@ function renderReadme(meta, stats) {
   <a href="${SITE}thesis.html"><b>🎯 Match your thesis</b></a> ·
   <a href="${SITE}investors.html"><b>🏦 Investors</b></a> ·
   <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a><br>
-  <a href="${SITE}events.html"><b>🏁 Hackathons &amp; calls</b></a> ·
+  ${nProjects ? `<a href="${SITE}projects.html"><b>🌱 Early projects</b></a> ·
+  ` : ''}<a href="${SITE}events.html"><b>🏁 Hackathons &amp; calls</b></a> ·
   <a href="${SITE}trends.html"><b>📈 Trends</b></a> ·
   <a href="${SITE}week.html"><b>🗞️ This week</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
@@ -267,6 +269,18 @@ rounds = requests.get("${E.funding.api}").json()
 big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 and r["date"] >= "2026-01-01"]
 \`\`\`
 
+` : ''}${nProjects ? `## 🌱 Early projects: hackathon winners and finalists
+
+[${n(nProjects)} projects](${SITE}projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening.
+
+<p align="center">
+  <a href="${SITE}projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
+</p>
+
+- It is the **team's own claim**, shown as one, and these are projects, not companies yet.
+- Found several times a day with GitHub's official search. No contact details are collected, and a repository that is deleted or made private leaves the list.
+- Did you run a hackathon? [Send the list of finalists](${GH}/issues/new?template=add-project.yml). The same form takes a project off the list.
+
 ` : ''}${nEvents ? `## 🏁 Hackathons, competitions and funding calls
 
 Upcoming [hackathons and funding calls](${SITE}events.html) that startups can apply to, sorted by deadline, with calendar reminders. They come from [Hack Club Hackathons](https://hackathons.hackclub.com/) (for high school students), the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) and [the community](community/README.md). [Add yours](${GH}/issues/new?template=add-event.yml).
@@ -333,7 +347,7 @@ ${B}/
 | Current accelerator session | [\`current.json\`](${B}/current.json) |
 | YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) · [CSV](${B}/hiring.csv) |
 | New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
-${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}${E.jobs ? `| Open jobs at YC companies: title, place, salary, link | [\`jobs.json\`](${E.jobs.api}) |\n` : ''}${E.news ? `| Press coverage of YC companies, newest first | [\`news.json\`](${E.news.api}) |\n` : ''}| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [\`feed.json\`](${(E.feed && E.feed.api) || `${B}/feed.json`}) |
+${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nProjects ? `| Early projects: hackathon winners and finalists on GitHub, best signs first | [\`projects.json\`](${E.projects.api}) |\n` : ''}${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}${E.jobs ? `| Open jobs at YC companies: title, place, salary, link | [\`jobs.json\`](${E.jobs.api}) |\n` : ''}${E.news ? `| Press coverage of YC companies, newest first | [\`news.json\`](${E.news.api}) |\n` : ''}| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [\`feed.json\`](${(E.feed && E.feed.api) || `${B}/feed.json`}) |
 | Digest of the last 7 and 30 days, with a text ready to post | [\`weekly.json\`](${(E.weekly && E.weekly.api) || `${B}/weekly.json`}) |
 | What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |

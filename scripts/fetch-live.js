@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 // `npm run fetch:live` — the quick update that runs several times a day between
-// the daily full builds: new funding rounds, hackathons and funding calls, and
-// the lines in the live bar. The company files are only read.
+// the daily full builds: new funding rounds, hackathons and funding calls,
+// hackathon winners on GitHub, and the lines in the live bar. The company files are only read.
 
 const path = require('path');
 const { updateFunding, readJson } = require('../src/funding');
 const { updateEvents } = require('../src/events');
+const { updateProjects } = require('../src/projects');
 const { writeLive } = require('../src/live');
 const { writeFunds } = require('../src/funds');
 const { writeDigest } = require('../src/digest');
@@ -18,7 +19,10 @@ async function main() {
   const companies = readJson(path.join(rootDir, 'data', 'all.json'), []);
   if (!companies.length) throw new Error('data/all.json is empty or missing.');
   const { rounds } = await updateFunding(companies, { rootDir });
-  const events = await updateEvents({ rootDir });
+  const [events] = await Promise.all([
+    updateEvents({ rootDir }),
+    updateProjects({ rootDir }).catch((err) => console.log(`::warning::Early projects were not updated: ${err.message}`)),
+  ]);
   const live = writeLive(path.join(rootDir, 'data'), { companies, rounds, events, labels: SOURCE_LABELS });
   writeDigest(path.join(rootDir, 'data'), { companies, rounds, events });
   writeFeed(path.join(rootDir, 'data'), { companies, rounds, events, news: readJson(path.join(rootDir, 'data', 'news.json'), []) });

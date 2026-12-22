@@ -21,6 +21,7 @@
   <a href="https://yigitmeteozcan.github.io/startups/thesis.html"><b>🎯 Match your thesis</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/investors.html"><b>🏦 Investors</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/funding.html"><b>💶 Funding rounds</b></a><br>
+  <a href="https://yigitmeteozcan.github.io/startups/projects.html"><b>🌱 Early projects</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/events.html"><b>🏁 Hackathons &amp; calls</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/trends.html"><b>📈 Trends</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/week.html"><b>🗞️ This week</b></a><br>
@@ -214,6 +215,18 @@ rounds = requests.get("https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/
 big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 and r["date"] >= "2026-01-01"]
 ```
 
+## 🌱 Early projects: hackathon winners and finalists
+
+[612 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening.
+
+<p align="center">
+  <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
+</p>
+
+- It is the **team's own claim**, shown as one, and these are projects, not companies yet.
+- Found several times a day with GitHub's official search. No contact details are collected, and a repository that is deleted or made private leaves the list.
+- Did you run a hackathon? [Send the list of finalists](https://github.com/yigitmeteozcan/startups/issues/new?template=add-project.yml). The same form takes a project off the list.
+
 ## 🏁 Hackathons, competitions and funding calls
 
 Upcoming [hackathons and funding calls](https://yigitmeteozcan.github.io/startups/events.html) that startups can apply to, sorted by deadline, with calendar reminders. They come from [Hack Club Hackathons](https://hackathons.hackclub.com/) (for high school students), the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) and [the community](community/README.md). [Add yours](https://github.com/yigitmeteozcan/startups/issues/new?template=add-event.yml).
@@ -282,6 +295,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [`new.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.csv) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml) |
 | Funding rounds since 2024 (Europe), with the accelerators behind them | [`funding.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) |
 | Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [`events.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv) |
+| Early projects: hackathon winners and finalists on GitHub, best signs first | [`projects.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/projects.json) |
 | Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [`funds.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json) |
 | Open jobs at YC companies: title, place, salary, link | [`jobs.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/jobs.json) |
 | Press coverage of YC companies, newest first | [`news.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/news.json) |

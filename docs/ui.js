@@ -113,7 +113,7 @@ window.UI = (() => {
   // Kept in this browser only (localStorage): nothing is sent anywhere.
   const marks = (() => {
     const KEY = "startups:marks";
-    const KINDS = ["saved", "passed", "opened"];
+    const KINDS = ["saved", "passed", "opened", "early"];
     let sets = null;
     const read = () => {
       let raw = {};

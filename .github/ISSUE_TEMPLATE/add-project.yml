@@ -1,0 +1,24 @@
+name: Add or remove an early project
+description: A hackathon winner or finalist for the Early projects page, a whole list of finalists, or one to take off
+title: "Project: "
+labels: [project]
+body:
+  - type: dropdown
+    id: what
+    attributes:
+      label: What would you like to do?
+      options: [Add a project, Add a list of finalists, Take my project off the list]
+    validations: { required: true }
+  - type: input
+    id: event
+    attributes: { label: Hackathon or competition, placeholder: "e2vc x fal Generative Media Hackathon, 28 November 2026" }
+  - type: textarea
+    id: projects
+    attributes:
+      label: Project(s)
+      description: "One per line: name, result (winner, 2nd or 3rd place, finalist), one line on what it does, and a public link. Please leave out email addresses and phone numbers."
+      placeholder: "ZeroShot, winner, what it does, https://"
+    validations: { required: true }
+  - type: input
+    id: proof
+    attributes: { label: Where the results were announced, placeholder: "https://" }
