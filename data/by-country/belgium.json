@@ -133,6 +133,9 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-trudenty"
+    ],
     "rounds": [
       {
         "date": "2024-01-15",
@@ -221,6 +224,9 @@
     "country": "Belgium",
     "alsoIn": [
       "cdl"
+    ],
+    "sameAs": [
+      "cdl-sealution"
     ],
     "rounds": [
       {
@@ -562,6 +568,9 @@
     ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "eic-spott"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -1073,6 +1082,61 @@
     "alsoIn": []
   },
   {
+    "id": "cdl-ailos-robotics",
+    "source": "cdl",
+    "name": "AILOS Robotics",
+    "description": "AILOS is a robotics hardware company that develops advanced gearboxes for joints in modern robotic devices such as humanoids, cobots, exoskeletons, and prosthetic devices. The venture addresses the critical challenge of heavy, inefficient, and unsafe actuation systems in robotics, where conventional gearboxes limit performance and elevate costs. Validated by published IEEE data, our technology makes robots less rigid and offers up to 2x lighter, thereby enhancing speed, safety, and affordability compared to existing solutions.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/10/AILOS-Robotics.jpg",
+    "website": "https://ailos-robotics.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/ailos-robotics/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Seattle",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Belgium",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-12-02",
+        "stage": "Seed",
+        "amountEur": 3500000,
+        "investors": [
+          "Finance&Invest.Brussels",
+          "High-Tech Gründerfonds (HTGF)",
+          "Qbic",
+          "Wallonie Entreprendre"
+        ],
+        "url": "https://funding.tech.eu/deals/21C61078-FFB7-48EB-BB82-D7363D64484B"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
+  },
+  {
     "id": "cdl-d-crbn",
     "source": "cdl",
     "name": "D-CRBN",
@@ -1108,6 +1172,9 @@
     "country": "Belgium",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-d-crbn"
     ],
     "rounds": [
       {
@@ -1160,6 +1227,9 @@
     "alsoIn": [
       "techstars"
     ],
+    "sameAs": [
+      "techstars-sealution"
+    ],
     "rounds": [
       {
         "date": "2023-02-16",
@@ -1172,6 +1242,136 @@
           "Venture Studio Miles Ahead"
         ],
         "url": "https://funding.tech.eu/deals/D8C4FDE6-0879-4761-A969-21B6093AEDBA"
+      }
+    ]
+  },
+  {
+    "id": "era-nox-energy",
+    "source": "era",
+    "name": "NOX Energy",
+    "description": "NOX Energy ‘s platform connects electricity markets with manufacturers of energy-efficient assets like heat pumps, EVs, and solar panels. Because grid operators need to manage demand, they pay us to regulate energy consumption through our AI device-level control and we pass along some of this revenue to the manufacturers, and the end consumers.",
+    "logo": "https://www.eranyc.com/wp-content/uploads/2024/06/NOX-logo.png",
+    "website": "https://www.nox.energy/",
+    "sourceUrl": "https://www.eranyc.com/companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2024,
+    "program": "ERA Summer 2024",
+    "programSlugs": [
+      "era"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Axelle Moortgat",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Louis Clermont",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Martin Michaux",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/energy-nox/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Belgium",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-30",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "100IN",
+          "Fair Capital Impact Fund",
+          "Rise PropTech Fund",
+          "Seeder Fund",
+          "Uneti Ventures",
+          "Volve Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/EAEB8B8D-7EF3-4B15-A9E8-AD5646F7B10F"
+      },
+      {
+        "date": "2024-12-18",
+        "stage": "",
+        "amountEur": 952744,
+        "investors": [
+          "Angel Investors",
+          "Seeder Fund",
+          "Volve Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E9A17708-3FF6-4209-9F17-E18C3550E8EE"
+      }
+    ]
+  },
+  {
+    "id": "seedcamp-powernaut",
+    "source": "seedcamp",
+    "name": "Powernaut",
+    "description": "Virtual power plant for consumers' smart device installations",
+    "logo": "",
+    "website": "http://powernaut.io",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Climate"
+    ],
+    "year": 2024,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Belgium",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-12-11",
+        "stage": "",
+        "amountEur": 2400000,
+        "investors": [
+          "Pitchdrive",
+          "Revent",
+          "Seedcamp",
+          "Syndicate One"
+        ],
+        "url": "https://funding.tech.eu/deals/8FE76F36-02CF-4B1E-A7E9-44FAED6DC6AF"
       }
     ]
   },
@@ -2180,6 +2380,9 @@
     "alsoIn": [
       "cdl"
     ],
+    "sameAs": [
+      "cdl-d-crbn"
+    ],
     "rounds": [
       {
         "date": "2026-05-26",
@@ -2998,6 +3201,9 @@
     "country": "Belgium",
     "alsoIn": [
       "yc"
+    ],
+    "sameAs": [
+      "yc-spott"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",

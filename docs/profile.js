@@ -66,10 +66,21 @@ window.Profile = (() => {
   const brief = (s) => (s.length <= 140 ? s : `${s.slice(0, 140).replace(/\s+\S*$/, "")}…`);
   const plainLinks = (t) => t.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
 
+  // What no public page answers, and who does.
+  function beyond(c, team) {
+    const who = team.sure && team.people[0] ? team.people[0].name : "the founder";
+    return section("Not on any public page", null, h("div", { class: "beyond" },
+      h("ul", {}, [
+        [`Is ${who} who the pitch says?`, "Paperfinch looks behind the name: who it is, then the due diligence checks."],
+        ["Does the pitch hold up?", "Forward it, and the analyst note comes back."],
+        ["Does it fit your fund?", "Judged by your fund’s own rules, with the reasons."],
+      ].map(([q, a]) => h("li", {}, h("b", {}, q), h("span", {}, a)))),
+      h("a", { class: "btn btn-ink", "data-full": "", href: window.Full ? window.Full.call("startup") : "https://cal.com/paperfinch/demo", target: "_blank", rel: "noopener", "aria-haspopup": "dialog" }, "See the full one")));
+  }
+
   // options: heading ("h1" on its own page), fit (thesis result), onOpen(id),
   // onPass(c), onPipe(c), until (a promise: what to wait for before loading more).
   function render(c, { heading = "h2", fit = null, onOpen, onPass, onPipe, until = null } = {}) {
-    const signals = N.signals(c);
     const former = N.formerNames(c);
     const found = { similar: [], investors: [] };
 
@@ -100,11 +111,16 @@ window.Profile = (() => {
       sheet.hidden = !open;
       noteBtn.setAttribute("aria-expanded", String(open));
     });
-    const strip = h("div", { class: "strip" },
-      h("span", { class: "glyph", "aria-hidden": "true" }),
-      h("p", {}, signals.length
+    const news = h("p", {});
+    const drawNews = () => {
+      const signals = N.signals(c);
+      news.replaceChildren(...(signals.length
         ? [h("b", {}, signals.length === 1 ? "Signal: " : "Signals: "), ...signals.slice(0, 4).flatMap((s, i) => [i ? " · " : "", s.url ? extLink(s.url, s.text) : s.text])]
-        : [h("b", {}, "No recent signal. "), "Nothing new about it in the data."]),
+        : [h("b", {}, "No recent signal. "), "Nothing new about it in the data."]));
+    };
+    drawNews();
+    const strip = h("div", { class: "strip" },
+      h("span", { class: "glyph", "aria-hidden": "true" }), news,
       h("div", { class: "strip-acts" }, saveButton(c), pass, emailButton("Email", () => N.mail(c), "btn btn-sm", { title: "Send this startup to someone, from your own mail app", "data-tip": "mail" }), noteBtn));
 
     // ── Name, line, links ──
@@ -144,14 +160,16 @@ window.Profile = (() => {
         (c.rounds || []).length > 0 && section("Known rounds", extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0"), h("ul", { class: "wk-list" }, c.rounds.map(round))),
         window.Tips && window.Tips.sometimes(["note", "week", "founder", "mail", "pipeline"]),
         similar, investors,
-        ask, more));
+        ask, M.investable(c) && beyond(c, team), more));
 
     // The rest needs two more files; wait a moment so flicking through is free.
     setTimeout(async () => {
       await until;
       if (!el.isConnected) return;
-      const [ix, all] = await Promise.all([index().catch(() => null), funds().catch(() => [])]);
+      const [ix, all, movers] = await Promise.all([index().catch(() => null), funds().catch(() => []), load("movers.json").catch(() => null)]);
       if (!el.isConnected) return;
+      c.moving = N.moving(c, movers);
+      if (c.moving.length) drawNews();
       if (ix) {
         found.similar = ix.similar(c, 6);
         if (found.similar.length) {

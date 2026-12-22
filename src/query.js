@@ -2,6 +2,7 @@
 // company list so they are easy to test.
 
 const { readThesis, isEmpty } = require('../docs/match');
+const { once } = require('../docs/find');
 
 const MAX_PARAM_LENGTH = 200;
 const MAX_THESIS_LENGTH = 2000;
@@ -101,11 +102,12 @@ function parseFilters(q = {}) {
     fundedSince: str(q.fundedSince).match(/^\d{4}-\d{2}-\d{2}$/) ? str(q.fundedSince) : '',
     sort: str(q.sort),
     thesis: thesisOf(q.thesis),
+    unique: bool(q.unique) === true,
   };
 }
 
 function filterCompanies(companies, f, haystacks = null) {
-  return companies.filter((c, i) => {
+  const found = companies.filter((c, i) => {
     if (f.search.length) {
       const h = haystacks ? haystacks[i] : haystack(c);
       if (!f.search.every((t) => h.includes(t))) return false;
@@ -144,6 +146,8 @@ function filterCompanies(companies, f, haystacks = null) {
     if (f.fundedSince && !((c.rounds || [])[0] && c.rounds[0].date >= f.fundedSince)) return false;
     return true;
   });
+  // unique=true: one record for a startup that is in several portfolios.
+  return f.unique ? once(found) : found;
 }
 
 const byName = (a, b) =>

@@ -735,7 +735,18 @@
     "country": "Estonia",
     "alsoIn": [],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-08-01",
+        "stage": "",
+        "amountEur": 111000,
+        "investors": [
+          "Techstars Berlin"
+        ],
+        "url": "https://funding.tech.eu/deals/7B44C58F-3C1B-4A7E-C352-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-sorry-as-a-service",
@@ -774,6 +785,30 @@
     "country": "Estonia",
     "alsoIn": [
       "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-sorry-as-a-service"
+    ],
+    "rounds": [
+      {
+        "date": "2016-09-01",
+        "stage": "",
+        "amountEur": 138577,
+        "investors": [
+          "Belron",
+          "L Marks"
+        ],
+        "url": "https://funding.tech.eu/deals/33277C10-379B-4AB9-C362-08D91092C887"
+      },
+      {
+        "date": "2015-04-01",
+        "stage": "",
+        "amountEur": 15000,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://funding.tech.eu/deals/8C0C8044-F829-416C-C363-08D91092C887"
+      }
     ]
   },
   {
@@ -1129,6 +1164,9 @@
     "country": "Estonia",
     "alsoIn": [
       "cdl"
+    ],
+    "sameAs": [
+      "cdl-arf-financial-gmbh"
     ]
   },
   {
@@ -1305,6 +1343,10 @@
       "plugandplay",
       "startupwiseguys"
     ],
+    "sameAs": [
+      "plugandplay-zeew",
+      "startupwiseguys-zeew"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1429,6 +1471,10 @@
       "500",
       "startupwiseguys"
     ],
+    "sameAs": [
+      "500-zeew",
+      "startupwiseguys-zeew"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1539,6 +1585,9 @@
     "country": "Estonia",
     "alsoIn": [
       "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-drivex-technologies"
     ],
     "rounds": [
       {
@@ -1756,6 +1805,163 @@
     "country": "Estonia",
     "alsoIn": [
       "500"
+    ],
+    "sameAs": [
+      "500-arf"
+    ]
+  },
+  {
+    "id": "cdl-gscan",
+    "source": "cdl",
+    "name": "GScan",
+    "description": "GScan is developing fully automated scanners and tomography systems for security, customs, and industrial applications using natural cosmic radiation (called muon tomography). The technology is 100% safe with no artificial ionizing radiation and the scanner reaches record high (99+%) efficiency in classifying materials (e.g., explosives, narcotics, humans, constructional errors, etc) based on material density and atomic data.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/GScan-Logo.png",
+    "website": "https://gscan.eu/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/gscan/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Digital Society"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Estonia",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Estonia",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-03-13",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Angel Investors",
+          "Japanese corporate venture funds",
+          "Markus Villig"
+        ],
+        "url": "https://funding.tech.eu/deals/D66329A9-5C05-4E5C-9F4D-5C0717D35FCC"
+      },
+      {
+        "date": "2022-05-24",
+        "stage": "",
+        "amountEur": 1400000,
+        "investors": [
+          "AS Amalfi",
+          "Hansa Grupp",
+          "Sillever"
+        ],
+        "url": "https://funding.tech.eu/deals/6EF5F110-3328-4299-9D9A-D9FF0EB3ADB7"
+      }
+    ]
+  },
+  {
+    "id": "cdl-menken-trials",
+    "source": "cdl",
+    "name": "Menken Trials",
+    "description": "Menken Trials is developing a streamlined clinical trial platform designed to overcome personnel inefficiencies and enhance the execution of high-quality clinical drug trials, paving the way for seamless progress in medical research. Utilizing our specialized expertise and the power of machine learning, we’re striving to automate up to 60% of critical personnel tasks on our platform.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Menken-Trials-Logo.png",
+    "website": "https://www.menkentrials.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/menken-trials/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Digital Society"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Estonia",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Estonia",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-07-31",
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "Enterprise Estonia"
+        ],
+        "url": "https://funding.tech.eu/deals/F59B42A2-054B-408E-B183-4FEF5F594A81"
+      }
+    ]
+  },
+  {
+    "id": "cdl-vegvisir",
+    "source": "cdl",
+    "name": "Vegvisir",
+    "description": "Vegvisir is developing low-latency mixed reality-based situational awareness systems for manned and unmanned ground vehicles that enable see-through-armour capability and visualize battlefield information.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Vegvisir-CDL.jpg",
+    "website": "https://www.vegvisir.ee/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/vegvisir/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Digital Society"
+    ],
+    "year": 2024,
+    "program": "Creative Destruction Lab Estonia",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Estonia",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-06-29",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Iron Wolf Capital (IWC)"
+        ],
+        "url": "https://funding.tech.eu/deals/A9A006FB-B32F-43C9-A057-0538350906E5"
+      }
     ]
   },
   {
@@ -1794,6 +2000,9 @@
     "country": "Estonia",
     "alsoIn": [
       "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-vool"
     ],
     "rounds": [
       {
@@ -1873,6 +2082,9 @@
     "country": "Estonia",
     "alsoIn": [
       "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-wisboo"
     ]
   },
   {
@@ -2068,6 +2280,9 @@
     "country": "Estonia",
     "alsoIn": [
       "parallel18"
+    ],
+    "sameAs": [
+      "parallel18-wisboo"
     ]
   },
   {
@@ -2384,6 +2599,9 @@
     "country": "Estonia",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-rebelroam"
     ]
   },
   {
@@ -3876,6 +4094,9 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-drivex"
+    ],
     "rounds": [
       {
         "date": "2025-02-05",
@@ -4538,6 +4759,59 @@
     "alsoIn": []
   },
   {
+    "id": "startupwiseguys-cryptoswift",
+    "source": "startupwiseguys",
+    "name": "CryptoSwift",
+    "description": "CryptoSwift is an end-to-end Travel Rule compliance solution, helps crypto companies meet regulatory requirements with ease.",
+    "logo": "",
+    "website": "https://cryptoswift.eu/",
+    "sourceUrl": "https://startupwiseguys.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Data",
+      "Blockchain",
+      "Legal tech"
+    ],
+    "year": "",
+    "program": "Startup Wise Guys",
+    "programSlugs": [
+      "startupwiseguys"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Estonia",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-07-04",
+        "stage": "Pre-Seed",
+        "amountEur": 510000,
+        "investors": [
+          "DEPO Ventures",
+          "industry angels",
+          "Startup Wise Guys",
+          "Tenity"
+        ],
+        "url": "https://funding.tech.eu/deals/39E95D1A-F8C4-432B-8221-70A6C6987958"
+      }
+    ]
+  },
+  {
     "id": "startupwiseguys-unitesync",
     "source": "startupwiseguys",
     "name": "UniteSync",
@@ -4753,6 +5027,9 @@
     "country": "Estonia",
     "alsoIn": [
       "cdl"
+    ],
+    "sameAs": [
+      "cdl-vool"
     ],
     "rounds": [
       {
@@ -5052,6 +5329,9 @@
     "country": "Estonia",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-skeleton-technologies-skeletontech-com"
     ],
     "rounds": [
       {
@@ -5958,6 +6238,9 @@
     "alsoIn": [
       "startupwiseguys"
     ],
+    "sameAs": [
+      "startupwiseguys-skeleton-technologies"
+    ],
     "rounds": [
       {
         "date": "2026-10-14",
@@ -6382,6 +6665,9 @@
     "country": "Estonia",
     "alsoIn": [
       "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-rebelroam"
     ]
   },
   {

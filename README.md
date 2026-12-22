@@ -1,14 +1,14 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 31,163 startups funded by the world's top accelerators.</b><br>
+  <b>The free, open API for 29,772 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · EIC Accelerator<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json"><img alt="companies" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fyigitmeteozcan%2Fstartups%40main%2Fdata%2Fstats.json&query=%24.total&label=companies&color=blue"></a>
+  <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json"><img alt="startups" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fyigitmeteozcan%2Fstartups%40main%2Fdata%2Fstats.json&query=%24.startups&label=startups&color=blue"></a>
   <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json"><img alt="founders" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fyigitmeteozcan%2Fstartups%40main%2Fdata%2Fstats.json&query=%24.founders&label=founders&color=blueviolet"></a>
   <a href="STATS.md"><img alt="updated" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fyigitmeteozcan%2Fstartups%40main%2Fdata%2Fstats.json&query=%24.generatedAt&label=updated&color=informational"></a>
   <a href="https://github.com/yigitmeteozcan/startups/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/yigitmeteozcan/startups?style=flat&color=yellow"></a>
@@ -26,7 +26,9 @@
   <a href="https://yigitmeteozcan.github.io/startups/scout.html"><b>🧭 Scouting Engine</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/events.html"><b>🏁 Hackathons &amp; calls</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/trends.html"><b>📈 Trends</b></a> ·
-  <a href="https://yigitmeteozcan.github.io/startups/week.html"><b>🗞️ This week</b></a><br>
+  <a href="https://yigitmeteozcan.github.io/startups/movers.html"><b>🚀 Movers</b></a> ·
+  <a href="https://yigitmeteozcan.github.io/startups/play.html"><b>🎲 Would you have backed it?</b></a> ·
+    <a href="https://yigitmeteozcan.github.io/startups/week.html"><b>🗞️ This week</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
   <a href="#-schema">Schema</a> ·
@@ -66,7 +68,7 @@ Write what a fund backs in plain words and get [the startups that fit](https://y
 > *We back pre-seed and seed fintech and AI startups in Turkey and MENA. No crypto.*
 
 - **It shows its work.** Each startup says what matches (✓), what is probable (≈) and what the data doesn't know (?). Exited, acquired and closed companies are left out.
-- **Start from a real fund.** Pick one of 2,502 investors and the filters fill in from the sectors, countries and stages it has backed in Europe since 2024.
+- **Start from a real fund.** Pick one of 2,501 investors and the filters fill in from the sectors, countries and stages it has backed in Europe since 2024.
 - **Use it anywhere.** Every thesis is a link you can share, a CSV, a list in your [pipeline](#-push-startups-into-your-pipeline), `--thesis="…"` in [push.js](integrations/README.md) or `?thesis=` on the [REST server](#rest-api-server).
 - **It stays with you.** Matching runs in your browser with [plain rules](docs/match.js), no AI service: what you type isn't sent anywhere.
 
@@ -107,23 +109,23 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | 657 | 12.6% | 27 | 83 | United States | 2007–2026 | 0 |
 | [500 Global](https://500.co/portfolio) | 2,244 | 694 | 30.9% | 18 | 77 | United States | 2009–2026 | 5,221 |
 | [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,213 | 2 | 0.1% | 0 | 35 | Spain | 2015–2026 | 0 |
-| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 21 | 1.1% | 2 | 32 | United States | 2012–2025 | 0 |
-| [Antler](https://www.antler.co/portfolio) | 1,119 | 3 | 0.3% | 2 | 25 | United States | 2018–2026 | 0 |
-| [StartX](https://startx.com/companies) | 876 | 26 | 3.0% | 3 | 9 | United States | — | 0 |
+| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 21 | 1.1% | 2 | 34 | Canada | 2012–2025 | 0 |
+| [Antler](https://www.antler.co/portfolio) | 1,119 | 3 | 0.3% | 2 | 26 | United States | 2018–2026 | 0 |
+| [StartX](https://startx.com/companies) | 876 | 26 | 3.0% | 3 | 11 | United States | — | 0 |
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 44 | 5.5% | 5 | 50 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 2 | 0.4% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | 5 | 0.9% | 0 | 14 | United States | — | 0 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 0 | 34 | United States | 2012–2026 | 1,020 |
-| [ERA](https://www.eranyc.com/companies/) | 384 | 49 | 12.8% | 0 | 3 | United States | 2011–2026 | 775 |
-| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 7 | 2.1% | 2 | 7 | United Kingdom | 2007–2026 | 0 |
+| [ERA](https://www.eranyc.com/companies/) | 384 | 49 | 12.8% | 0 | 5 | United States | 2011–2026 | 775 |
+| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 7 | 2.1% | 2 | 13 | United Kingdom | 2007–2026 | 0 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | 0 | 0.0% | 0 | 12 | United States | 2018–2026 | 656 |
-| [Startmate](https://www.startmate.com/portfolio) | 317 | 6 | 1.9% | 0 | 4 | United States | 2017–2026 | 387 |
+| [Startmate](https://www.startmate.com/portfolio) | 317 | 6 | 1.9% | 0 | 5 | Australia | 2017–2026 | 387 |
 | [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | 25 | 8.2% | 0 | 39 | Estonia | 2012–2023 | 0 |
 | [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | 25 | 9.4% | 0 | 1 | Japan | — | 0 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | 0 | 0.0% | 0 | 1 | Turkey | — | 0 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | 1 | 0.5% | 0 | 8 | Singapore | 2020–2026 | 0 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 196 |
-| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 0 | 0.0% | 1 | 5 | Singapore | — | 327 |
+| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 0 | 0.0% | 1 | 6 | Singapore | — | 327 |
 | [Astana Hub](https://astanahub.com/en/) | 122 | 0 | 0.0% | 0 | 11 | Kazakhstan | 2022–2026 | 0 |
 | [Founder Institute](https://fi.co/graduates) | 101 | 20 | 19.8% | 1 | 33 | United States | — | 119 |
 | [Platanus](https://platan.us/portafolio) | 93 | 0 | 0.0% | 0 | 10 | Chile | 2020–2025 | 0 |
@@ -135,11 +137,11 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-22**
 
-- **31,163** companies across **26** portfolio sources
+- **29,772** startups across **26** portfolio sources, in 31,163 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **682** accelerator programs / cohorts
 - **708** industry verticals
 - **125** countries · **104** world regions, across **31** cohort years
-- 🦄 **229** unicorns · 💰 **3,147** exits · 🌱 **29** B Corps · 👤 **23,604** founder profiles
+- 🦄 **202** unicorns · 💰 **2,951** exits · 🌱 **29** B Corps · 👤 **23,604** founder profiles
 - 📦 **191** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
@@ -186,7 +188,7 @@ curl https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-source/yc.
 # just the unicorns
 curl https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/unicorns.json
 
-# everything (31,163 companies)
+# everything (31,163 records)
 curl https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json
 ```
 
@@ -250,9 +252,18 @@ rounds = requests.get("https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/
 big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 and r["date"] >= "2026-01-01"]
 ```
 
+## 🚀 Movers and a daily quiz
+
+<p align="center">
+  <a href="https://yigitmeteozcan.github.io/startups/movers.html"><img src="docs/screenshot-movers.png" alt="Movers: three lists of startups, by new GitHub stars, points on Hacker News and new job openings" width="760"></a>
+</p>
+
+- [Movers](https://yigitmeteozcan.github.io/startups/movers.html) ([`movers.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json)): startups on the move this week. New GitHub stars, stories on Hacker News, and who just started hiring, counted again several times a day. Attention, not quality.
+- [Would you have backed it?](https://yigitmeteozcan.github.io/startups/play.html) ([`game.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/game.json)): five old startups a day, one line each, no names. Back or pass, then see what became of them. The same five for everybody.
+
 ## 🌱 Early projects: hackathon winners and new launches
 
-[773 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,943 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
+[774 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,943 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
@@ -351,6 +362,8 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Independent AI startups from an open list, newest first | [`indie.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/indie.json) |
 | Who may raise next in Europe, an estimate with its test on the past | [`raise.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/raise.json) · [monthly lists](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/raise-log.json) |
 | What is new, one short Markdown page per field, for your AI to read | [`brief/all.md`](https://yigitmeteozcan.github.io/startups/brief/all.md) · [`llms.txt`](https://yigitmeteozcan.github.io/startups/llms.txt) |
+| Startups on the move: GitHub stars, Hacker News, started hiring | [`movers.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json) |
+| Five old startups a day and what became of them | [`game.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/game.json) |
 | Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [`funds.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json) |
 | Open jobs at YC companies: title, place, salary, link | [`jobs.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/jobs.json) |
 | Press coverage of YC companies, newest first | [`news.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/news.json) |
@@ -1282,44 +1295,44 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Country | Companies | API |
 |---|---|---|
 | United States | 12496 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
-| Japan | 3123 | [`by-country/japan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json) |
-| United Kingdom | 1416 | [`by-country/united-kingdom.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json) |
-| Canada | 920 | [`by-country/canada.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json) |
-| Germany | 649 | [`by-country/germany.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/germany.json) |
-| France | 627 | [`by-country/france.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/france.json) |
+| Japan | 3124 | [`by-country/japan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json) |
+| United Kingdom | 1493 | [`by-country/united-kingdom.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json) |
+| Canada | 1036 | [`by-country/canada.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json) |
+| Germany | 673 | [`by-country/germany.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/germany.json) |
+| France | 646 | [`by-country/france.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/france.json) |
 | India | 531 | [`by-country/india.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/india.json) |
 | Singapore | 509 | [`by-country/singapore.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/singapore.json) |
-| Spain | 440 | [`by-country/spain.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/spain.json) |
+| Spain | 444 | [`by-country/spain.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/spain.json) |
 | Israel | 376 | [`by-country/israel.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/israel.json) |
-| South Korea | 367 | [`by-country/south-korea.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/south-korea.json) |
-| Netherlands | 303 | [`by-country/netherlands.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/netherlands.json) |
-| Italy | 301 | [`by-country/italy.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/italy.json) |
+| South Korea | 368 | [`by-country/south-korea.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/south-korea.json) |
+| Netherlands | 310 | [`by-country/netherlands.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/netherlands.json) |
+| Italy | 305 | [`by-country/italy.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/italy.json) |
+| Australia | 298 | [`by-country/australia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/australia.json) |
 | Turkey | 289 | [`by-country/turkey.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/turkey.json) |
-| Mexico | 249 | [`by-country/mexico.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/mexico.json) |
-| Australia | 245 | [`by-country/australia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/australia.json) |
-| Sweden | 234 | [`by-country/sweden.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/sweden.json) |
-| Denmark | 193 | [`by-country/denmark.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/denmark.json) |
+| Mexico | 254 | [`by-country/mexico.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/mexico.json) |
+| Sweden | 243 | [`by-country/sweden.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/sweden.json) |
+| Denmark | 198 | [`by-country/denmark.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/denmark.json) |
 | United Arab Emirates | 172 | [`by-country/united-arab-emirates.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-arab-emirates.json) |
-| Ireland | 162 | [`by-country/ireland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/ireland.json) |
-| Finland | 159 | [`by-country/finland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/finland.json) |
-| Norway | 156 | [`by-country/norway.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/norway.json) |
+| Ireland | 165 | [`by-country/ireland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/ireland.json) |
+| Finland | 160 | [`by-country/finland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/finland.json) |
+| Norway | 158 | [`by-country/norway.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/norway.json) |
 | Nigeria | 155 | [`by-country/nigeria.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/nigeria.json) |
-| Estonia | 137 | [`by-country/estonia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/estonia.json) |
+| Estonia | 141 | [`by-country/estonia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/estonia.json) |
 | Indonesia | 135 | [`by-country/indonesia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/indonesia.json) |
+| Switzerland | 131 | [`by-country/switzerland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/switzerland.json) |
 | Brazil | 126 | [`by-country/brazil.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/brazil.json) |
-| Switzerland | 123 | [`by-country/switzerland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/switzerland.json) |
 | China | 111 | [`by-country/china.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/china.json) |
 | Saudi Arabia | 107 | [`by-country/saudi-arabia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/saudi-arabia.json) |
 | Malaysia | 101 | [`by-country/malaysia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/malaysia.json) |
-| Chile | 98 | [`by-country/chile.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/chile.json) |
+| Chile | 99 | [`by-country/chile.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/chile.json) |
 | Colombia | 89 | [`by-country/colombia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/colombia.json) |
 | Portugal | 88 | [`by-country/portugal.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/portugal.json) |
 | Argentina | 84 | [`by-country/argentina.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/argentina.json) |
-| Belgium | 80 | [`by-country/belgium.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/belgium.json) |
+| Belgium | 83 | [`by-country/belgium.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/belgium.json) |
+| Austria | 81 | [`by-country/austria.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/austria.json) |
 | Egypt | 79 | [`by-country/egypt.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/egypt.json) |
-| Austria | 78 | [`by-country/austria.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/austria.json) |
 | Kenya | 65 | [`by-country/kenya.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/kenya.json) |
-| Poland | 63 | [`by-country/poland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/poland.json) |
+| Poland | 64 | [`by-country/poland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/poland.json) |
 | Lithuania | 61 | [`by-country/lithuania.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/lithuania.json) |
 | Hong Kong | 59 | [`by-country/hong-kong.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/hong-kong.json) |
 | Kazakhstan | 54 | [`by-country/kazakhstan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/kazakhstan.json) |
@@ -1336,10 +1349,10 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Greece | 22 | [`by-country/greece.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/greece.json) |
 | Latvia | 21 | [`by-country/latvia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/latvia.json) |
 | Iceland | 20 | [`by-country/iceland.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/iceland.json) |
+| Ukraine | 20 | [`by-country/ukraine.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/ukraine.json) |
 | Ghana | 19 | [`by-country/ghana.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/ghana.json) |
 | Cayman Islands | 19 | [`by-country/cayman-islands.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/cayman-islands.json) |
 | New Zealand | 18 | [`by-country/new-zealand.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/new-zealand.json) |
-| Ukraine | 18 | [`by-country/ukraine.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/ukraine.json) |
 | Czechia | 17 | [`by-country/czechia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/czechia.json) |
 | Jordan | 16 | [`by-country/jordan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/jordan.json) |
 | Romania | 16 | [`by-country/romania.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/romania.json) |
@@ -1353,8 +1366,8 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Luxembourg | 8 | [`by-country/luxembourg.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/luxembourg.json) |
 | Uruguay | 8 | [`by-country/uruguay.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/uruguay.json) |
 | Bangladesh | 8 | [`by-country/bangladesh.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/bangladesh.json) |
+| Slovakia | 8 | [`by-country/slovakia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/slovakia.json) |
 | Armenia | 8 | [`by-country/armenia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/armenia.json) |
-| Slovakia | 7 | [`by-country/slovakia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/slovakia.json) |
 | Tanzania | 7 | [`by-country/tanzania.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/tanzania.json) |
 | Kyrgyzstan | 7 | [`by-country/kyrgyzstan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/kyrgyzstan.json) |
 | Bahrain | 7 | [`by-country/bahrain.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/bahrain.json) |
@@ -2151,6 +2164,7 @@ Each company is an object with the following fields:
 | `teamNotes` | string[] | Lines a source listed as founders that aren’t people |
 | `social` | object | `linkedin`, `twitter`, `facebook`, `crunchbase`, `github` URLs |
 | `alsoIn` | string[] | Other portfolios the same company (same website) is in |
+| `sameAs` | string[] | Ids of the other records of the same company. To count each startup once, keep the first record and skip the ids in its `sameAs` |
 | `listed` | boolean | Only present (as `false`) when the company no longer appears in its source portfolio — it is kept, never deleted |
 | `formerNames` | string[] | Previous names: renames seen in its source portfolio, plus former names YC lists (only present if renamed) |
 | `delistedAt` | string | Date the company was first missing from its source portfolio (with `listed: false`) |
@@ -2229,7 +2243,7 @@ Serves the full multi-source dataset from `data/all.json` (or from `DATA_URL`, e
 
 | Endpoint | Description |
 |---|---|
-| `GET /portfolio` | Companies, paginated (`page`, `limit` ≤ 500) and filterable: `search`, `source`, `industry`, `tag`, `country`, `region`, `location`, `program`, `year`, `yearFrom`, `yearTo`, `unicorn`, `exit`, `bcorp`, `current`, `hasFounders`, `status` (e.g. `acquired,public`), `hiring`, `since` (`YYYY-MM-DD`, first listed on/after), `newSince` (first listed on/after and just joined; what “new” means on the site), `fundedSince` (latest known round on/after), `thesis` (plain English, e.g. `Seed-stage fintech in Turkey, no crypto`: best fit first, each company with its `thesisFit`), `sort` (`name-asc`, `name-desc`, `year-asc`, `year-desc`) |
+| `GET /portfolio` | Companies, paginated (`page`, `limit` ≤ 500) and filterable: `search`, `source`, `industry`, `tag`, `country`, `region`, `location`, `program`, `year`, `yearFrom`, `yearTo`, `unicorn`, `exit`, `bcorp`, `current`, `hasFounders`, `status` (e.g. `acquired,public`), `hiring`, `since` (`YYYY-MM-DD`, first listed on/after), `newSince` (first listed on/after and just joined; what “new” means on the site), `fundedSince` (latest known round on/after), `thesis` (plain English, e.g. `Seed-stage fintech in Turkey, no crypto`: best fit first, each company with its `thesisFit`), `unique=true` (one record for a startup that is in several portfolios), `sort` (`name-asc`, `name-desc`, `year-asc`, `year-desc`) |
 | `GET /portfolio.csv` / `GET /portfolio.xlsx` | Same filters, as a download |
 | `GET /portfolio/:idOrName` | One company by id (`yc-airbnb`) or name |
 | `GET /facets` | Every filter value with counts |

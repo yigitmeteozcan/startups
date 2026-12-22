@@ -31,12 +31,14 @@
     "today.html": ["Today", "today", calendar],
     "./": ["Startups", "startups", icon("M3.5 13.5 6.6 5h10.8l3.1 8.5V19h-17z", "M3.5 13.5h5l1.4 2.4h4.2l1.4-2.4h5")],
     "raise.html": ["Radar", "raise", icon("M12 20.5a8.5 8.5 0 1 1 8.5-8.5", "M12 16a4 4 0 1 1 4-4", "M12 12 19 5")],
+    "movers.html": ["Movers", "movers", icon("M4 17.5 10 11l3.6 3.6L20 7.5", "M14.8 7H20.5v5.7")],
     "projects.html": ["Early", "early", icon("M12 20.5v-9", "M12 13.5c0-3.6-2.4-5.8-7-6 .1 4.2 2.7 6.2 7 6z", "M12 11c0-4 2.5-6.6 7.2-7 .1 4.8-2.6 7.2-7.2 7z")],
     "scout.html": ["Scout", "scout", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3z")],
     "thesis.html": ["Thesis", "thesis", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z", "M12 12h.01")],
     "investors.html": ["Investors", "investors", icon("M3.5 9.5 12 4l8.5 5.5z", "M6 10v7M10 10v7M14 10v7M18 10v7", "M3.5 20h17")],
     "funding.html": ["Rounds", "funding", icon("M17 6.8a7 7 0 1 0 0 10.4", "M4 10.5h9.5M4 13.5h8.5")],
     "events.html": ["Events", "events", icon("M6 21V4", "M6 5h11.5l-2.6 4 2.6 4H6")],
+    "play.html": ["Play", "play", icon("M5 5h14v14H5z", "m9 12.2 2.2 2.2L15.2 9.8")],
     "trends.html": ["Trends", "trends", icon("M4 4v16h16", "m7.5 15 3.8-4.8 3 2.8L20 6.5")],
     "week.html": ["Week", "week", icon("M6 3h8.5L19 7.5V21H6z", "M14 3v5h5", "M9 13h7M9 16.5h5")],
   };
@@ -48,8 +50,8 @@
     return h("a", { href: a.getAttribute("href"), class: "app", "aria-current": a.getAttribute("aria-current"), title: a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
   }));
   // Next to the sections, as on a real dock: who makes this.
-  dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", href: "https://paperfinch.io/demo/?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", title: "Paperfinch, the makers of this site: AI analysts for investment teams" },
-    h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Paperfinch")));
+  dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", "data-full": "", href: "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", "aria-haspopup": "dialog", title: "This is Lite. See what the full Paperfinch does" },
+    h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Full one")));
   document.body.append(dock);
 
   // How much is new about what somebody follows; nothing is loaded for others.
@@ -70,9 +72,11 @@
   addEventListener("marks", (e) => { if (e.detail !== "opened") count(); });
   count();
   document.documentElement.classList.add("has-dock");
+  // On a small screen the row scrolls: this page's own icon has to be in it.
+  const mine = dock.querySelector("[aria-current]");
+  if (mine && dock.scrollWidth > dock.clientWidth && mine.offsetLeft + mine.offsetWidth > dock.clientWidth - 20) dock.scrollLeft = mine.offsetLeft - (dock.clientWidth - mine.offsetWidth) / 2;
   const here = links.find((a) => a.hasAttribute("aria-current"));
   if (here) bar.querySelector(".mb-brand").append(h("span", { class: "mb-here", "aria-hidden": "true" }, here.textContent));
-  bar.querySelector(".mb-brand").after(h("a", { class: "mb-by", href: "https://paperfinch.io/?utm_source=startup-portfolios&utm_medium=menu", target: "_blank", rel: "noopener", title: "Paperfinch makes this site: like three more associates on your team" }, "by", h("span", { class: "pf-mark", "aria-hidden": "true" }), "Paperfinch"));
 
   // ── Menu bar: freshness and search ──────────────────────────────────────────
   const status = h("span", { class: "mb-status", hidden: true });
@@ -97,6 +101,8 @@
     ["Every morning: your ChatGPT or Claude reads you the news", "today.html?morning=all", "every morning daily automation automate schedule task agent chatgpt gpt claude ai brief news digest email"],
     ["Your saved startups", "./?list=saved", "saved shortlist list starred favourites mine"],
     ["New startups this month", "./?isNew=1", "new latest recent added month"],
+    ["Movers: GitHub stars, Hacker News, started hiring", "movers.html", "movers moving trending hot github stars hacker news hiring jobs momentum growth signals traction"],
+    ["Would you have backed it? Five startups a day", "play.html", "play game quiz daily five backed pass unicorn guess streak fun"],
     ["Raise radar: who raises next", "raise.html", "raise radar next round soon fundraising predict likely"],
     ["Just out of an accelerator, no round yet", "raise.html?tab=new", "demo day batch graduates new cohort yc raising now"],
     ["Startups that are hiring", "./?isHiring=1", "hiring jobs roles work careers"],
@@ -115,7 +121,7 @@
     ["This week, ready to post", "week.html", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],
     ["Connect Claude, Cursor or VS Code", `${GITHUB}/blob/main/integrations/README.md#ai-assistants`, "ai assistant mcp server claude cursor chatgpt agent connect"],
-    ["Paperfinch: three more associates for your fund", "https://paperfinch.io/demo/?utm_source=startup-portfolios&utm_medium=find", "paperfinch associate associates ai analyst agent due diligence notes demo"],
+    ["Paperfinch, the full one: book a call", "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=find", "full version pricing price call book demo talk contact sales paperfinch associate associates ai analyst agent due diligence notes demo"],
     ["Star it on GitHub", GITHUB, "star github source code repository"],
   ].filter(([, url]) => url.includes("?") || /^http/.test(url) || APPS[url] && links.some((a) => a.getAttribute("href") === url));
   const TRY = [

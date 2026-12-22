@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { lastDay } = require('./events');
 const { investorKey, isGeneric } = require('./funds');
+const { oneRoundEach } = require('./unique');
 const { euros, from } = require('./live');
 
 const PAGE = 'https://yigitmeteozcan.github.io/startups/week.html';
@@ -29,7 +30,7 @@ function digest({ companies = [], rounds = [], events = [], days = 7, now = new 
   const inside = (d) => d >= start && d <= to;
 
   const fresh = companies.filter((c) => c.newSince && inside(c.newSince) && c.listed !== false).sort((a, b) => (a.newSince < b.newSince ? 1 : -1));
-  const recent = rounds.filter((r) => inside(r.date));
+  const recent = oneRoundEach(rounds.filter((r) => inside(r.date)));
   const bySize = [...recent].filter((r) => r.amountEur).sort((a, b) => b.amountEur - a.amountEur);
   const row = (r) => ({ company: r.company, country: r.country, stage: r.stage, amountEur: r.amountEur, date: r.date, investors: r.investors.slice(0, 5), accelerators: r.accelerators || [], url: r.url });
 

@@ -49,6 +49,7 @@
     if (c.websiteStatus === "moved") out.push({ kind: "gone", text: `Its website now leads to ${c.websiteMovedTo}` });
     const last = (c.rounds || [])[0];
     if (last && last.date >= since(365)) out.push({ kind: "round", text: roundText(last), url: http(last.url) });
+    for (const m of c.moving || []) out.push({ kind: "move", text: m.text, url: http(m.url) });
     if (c.raiseSoon) out.push({ kind: "soon", text: `May raise soon: ${c.raiseSoon.times}× the usual chance`, url: `${SITE}raise.html?${new URLSearchParams({ q: c.name })}` });
     const roles = Number(c.openRoles) || 0;
     if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
@@ -64,6 +65,18 @@
     else if (c.isExit) out.push({ kind: "gone", text: "Exited" });
     if (c.listed === false) out.push({ kind: "gone", text: `No longer on the ${accelerator(c.source)} portfolio page` });
     return out;
+  }
+
+  // What data/movers.json says about this startup, or [].
+  function moving(c, movers) {
+    const mine = new Set([c.id, ...(c.sameAs || [])]);
+    const of = (list) => (list || []).find((x) => mine.has(x.id));
+    const star = of(movers && movers.stars), talk = of(movers && movers.talk), hire = of(movers && movers.hiring);
+    return [
+      star && { text: `+${star.gain.toLocaleString("en-US")} GitHub stars ${star.days < 1 ? "today" : star.days === 1 ? "since yesterday" : `in ${star.days} days`}`, url: star.repoUrl },
+      talk && talk.stories[0] && { text: `${talk.points.toLocaleString("en-US")} points on Hacker News this week`, url: talk.stories[0].url },
+      hire && { text: `Started hiring on ${Number(hire.since.slice(8))} ${month(hire.since)}`, url: "" },
+    ].filter(Boolean);
   }
 
   // [label, value] pairs, only for what is known. `about` marks an estimate.
@@ -268,5 +281,5 @@
     return out;
   }
 
-  return { signals, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  return { signals, moving, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });

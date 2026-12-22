@@ -157,7 +157,8 @@
     partial = first;
     take(first.companies);
     renderStats(first);
-    renderNext(first.next);
+    odds = { "": first.next, ...Object.fromEntries(first.picks.map((p) => [p.id, p.next])) };
+    renderNext();
     boxCounts = first.boxes;
     readUrl();
     ready = true;
@@ -186,7 +187,7 @@
       renderStats(stats);
       await buildFilters();
       await breathe();
-      boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isRaising", (c) => c.raiseSoon], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit]].map(([k, f]) => [k, companies.filter(f).length]));
+      boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isRaising", (c) => c.raiseSoon], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit], ["", () => true]].map(([k, f]) => [k, StartupFind.once(companies.filter(f)).length]));
       if (!early) readUrl(); // or what somebody chose in the meantime would be lost
       ready = true;
       arrived();
@@ -206,25 +207,35 @@
     }
   }
 
-  // The best odds of a new round: something to look at while the list arrives.
-  function renderNext(next) {
-    $("next").append(...(next || []).map((x) => {
-      const bar = h("i");
-      bar.style.width = `${Math.min(100, x.chance * 2)}%`;
-      return h("a", { href: `raise.html?q=${encodeURIComponent(x.company)}`, title: `${x.company}${x.country ? `, ${x.country}` : ""}: ${x.chance}% chance of a new round within six months, ${x.times} times the usual. Our estimate` },
-        h("b", {}, x.company), h("i", { "aria-hidden": "true" }, bar), h("span", {}, `${x.chance}%`));
-    }),
-      h("a", { class: "next-all", href: "raise.html" }, "See all →"));
-    $("next").hidden = !next || !next.length;
+  // The best odds of a new round: something to look at while the list arrives,
+  // and in the sector somebody picks.
+  const SECTOR = { ai: "AI", fintech: "Fintech", health: "Healthtech", robotics: "Robotics", saas: "Software", climate: "Cleantech" }; // as raise.html calls them
+  let odds = null; // { "": [...], ai: [...] }
+  function renderNext(picked = []) {
+    if (!odds) return;
+    const one = picked.length === 1 ? picked[0] : "";
+    const some = picked.some((id) => (odds[id] || []).length); // no such sector in the rounds: the list for all
+    const list = some ? picked.flatMap((id) => odds[id] || []).sort((a, b) => b.chance - a.chance).filter((x, i, all) => all.findIndex((y) => y.company === x.company) === i).slice(0, 5) : odds[""];
+    const label = one && some && PICKS.find(([id]) => id === one);
+    $("next").replaceChildren(
+      h("a", { class: "next-ask", href: "raise.html?phase=early", title: "Our estimate for startups after a pre-seed or seed round, tested on the past" }, label ? `Next in ${label[1]}? ` : "Who raises next? ", h("small", {}, "6-month odds")),
+      h("div", { class: "next-list" }, (list || []).map((x) => {
+        const bar = h("i");
+        bar.style.width = `${Math.min(100, x.chance * 3)}%`;
+        return h("a", { href: `raise.html?q=${encodeURIComponent(x.company)}`, title: `${x.company}${x.country ? `, ${x.country}` : ""}: ${x.chance}% chance of a new round within six months, ${x.times} times the usual. Our estimate` },
+          h("b", {}, x.company), h("i", { "aria-hidden": "true" }, bar), h("span", {}, `${x.chance}%`));
+      })),
+      h("a", { class: "next-all", href: `raise.html?${new URLSearchParams({ phase: "early", ...(SECTOR[one] ? { sector: SECTOR[one] } : {}) })}` }, "See all →"));
+    $("next").hidden = !list || !list.length;
   }
 
   function renderStats(s) {
     const stat = (val, label) => h("div", { class: "stat" }, h("b", {}, Number(val || 0).toLocaleString()), h("span", {}, label));
-    const count = (f) => companies.filter(f).length;
+    const count = (f) => StartupFind.once(companies.filter(f)).length;
     $("stats").replaceChildren(
-      stat(s?.total ?? companies.length, "companies"),
-      stat(s?.unicorns ?? count((c) => c.isUnicorn), "unicorns"),
-      stat(s?.exits ?? count((c) => c.isExit), "exits"),
+      stat(s?.startups ?? StartupFind.once(companies).length, "startups"),
+      stat(s?.unique?.unicorns ?? s?.unicorns ?? count((c) => c.isUnicorn), "unicorns"),
+      stat(s?.unique?.exits ?? s?.exits ?? count((c) => c.isExit), "exits"),
       stat(s?.founders ?? companies.reduce((n, c) => n + (c.founders || []).length, 0), "founder profiles"),
       stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators"),
     );
@@ -325,9 +336,10 @@
         fits.set(c, r);
       }
       // Passed on: out of every list but its own (and lists shared by link).
-      if (!mine && !ids && UI.marks.has("passed", c.id)) { hidden++; return false; }
+      if (!mine && !ids && [c.id, ...(c.sameAs || [])].some((id) => UI.marks.has("passed", id))) { hidden++; return false; }
       return true;
     });
+    if (!mine && !ids) filtered = StartupFind.once(filtered);
     passedHidden = hidden;
     if (partial && !asked()) filtered = filtered.slice(0, PER_PAGE); // the others are there for the buttons
     $("ids-pill").hidden = !ids;
@@ -462,11 +474,11 @@
     return filtered.slice(start, start + PER_PAGE);
   }
 
-  const emptyText = () => (partial ? `Getting all ${partial.total.toLocaleString()} startups…` : mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else.");
+  const emptyText = () => (partial ? `Getting all ${partial.startups.toLocaleString()} startups…` : mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else.");
   // While the full list is on its way, the totals come from first.json. Null: not known yet.
   function total() {
     if (!partial) return filtered.length;
-    if (!asked()) return partial.total;
+    if (!asked()) return partial.startups;
     const { themes } = ThesisMatch.fromParam(thesis);
     const pick = thesis && !otherThanThesis() && onlyPicks(ThesisMatch.fromParam(thesis)) && themes.length === 1 && partial.picks.find((p) => p.id === themes[0]);
     return pick ? pick.count : null;
@@ -505,7 +517,7 @@
       boxes: () => {
         const on = FLAGS.filter((f) => flags[f]);
         return [
-          ...BOXES.filter(([id]) => !id || boxCounts[id]).map(([id, label]) => ({ id, label, count: id ? boxCounts[id] : partial ? partial.total : companies.length, on: !mine && !ids && (id ? on.length === 1 && on[0] === id : !on.length) })),
+          ...BOXES.filter(([id]) => !id || boxCounts[id]).map(([id, label]) => ({ id, label, count: id ? boxCounts[id] : partial ? partial.startups : boxCounts[""], on: !mine && !ids && (id ? on.length === 1 && on[0] === id : !on.length) })),
           { id: "saved", label: "Saved", count: UI.marks.count("saved"), on: mine === "saved", group: "Yours" },
           { id: "passed", label: "Passed", count: UI.marks.count("passed"), on: mine === "passed", group: "Yours" },
         ];
@@ -681,7 +693,7 @@
     if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString()), ` ${n === 1 ? "company" : "companies"} selected`);
     else label.textContent = "Select all on page";
     const all = total();
-    $("count").textContent = all === null ? `Searching ${partial.total.toLocaleString()} companies…` : `${plural(all, "company", "companies")} shown${passedHidden ? `, ${passedHidden.toLocaleString()} you passed on hidden` : ""}`;
+    $("count").textContent = all === null ? `Searching ${partial.startups.toLocaleString()} startups…` : `${plural(all, "startup", "startups")}${passedHidden ? `, ${passedHidden.toLocaleString()} you passed on hidden` : ""}`;
     $("cb-all").disabled = Boolean(partial);
     $("bar").classList.toggle("is-asked", asked() && $("found").hidden);
     if (n > 0) showTools(true);
@@ -734,6 +746,7 @@
   function drawPicks(t) {
     for (const b of $("picks").querySelectorAll("[data-pick]")) b.setAttribute("aria-pressed", String(t.themes.includes(b.dataset.pick)));
     const on = onlyPicks(t);
+    renderNext(on ? t.themes : []);
     $("found").hidden = !on;
     const names = on ? t.themes.map((id) => PICKS.find(([x]) => x === id)[1]) : [];
     const what = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : names[0] || "";

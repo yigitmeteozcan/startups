@@ -1,13 +1,23 @@
 // data/trends.json: the numbers behind the Trends page. Plain counts, so any
 // share or change can be worked out (and checked) from them:
 //   cohorts   startups per accelerator, cohort year and sector, and by country
+//
+// Three traps, and what is done about them:
+//   - A startup in two accelerators has two records. In "all" it counts once.
+//   - Accelerators label differently (Antler has no "AI", Seedcamp only since
+//     lately). So a sector counts when a label or the startup's own
+//     description says so, for everybody the same way.
+//   - The accelerators in the list are not the same ones every year. `steady`
+//     compares two periods within the accelerators that have both, each with
+//     the same weight in both.
 //   outcomes  what became of each Y Combinator cohort (the only accelerator
 //             that says for each startup whether it closed)
 //   europe    European funding rounds per month and stage, by country
 
 const fs = require('fs');
 const path = require('path');
-const { THEMES, themesOf } = require('../docs/match');
+const { THEMES, themesOf, fold } = require('../docs/match');
+const { oneEach, oneRoundEach } = require('./unique');
 
 const FIRST_YEAR = 2012;
 const MIN_COHORT = 20; // smaller cohorts say little about a trend
@@ -23,7 +33,35 @@ function median(list) {
   return Math.round(s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2);
 }
 
+// What a startup works on, from its labels and its own description.
+function sectorsOf(c) {
+  const text = fold(`${(c.tags || []).join(', ')}. ${c.description || ''}`);
+  const ids = new Set(themesOf(c.tags));
+  for (const t of THEMES) if (!ids.has(t.id) && t.word.test(text)) ids.add(t.id);
+  return ids;
+}
+
+// Two periods, the same accelerators, the same mix: [share now, share before].
+function steady(list, test, now, before) {
+  const by = new Map();
+  for (const c of list) {
+    const y = Number(c.year);
+    const when = y >= now[0] && y <= now[1] ? 0 : y >= before[0] && y <= before[1] ? 1 : -1;
+    if (when < 0) continue;
+    if (!by.has(c.source)) by.set(c.source, [[0, 0], [0, 0]]);
+    const s = by.get(c.source)[when];
+    s[1]++;
+    if (test(c)) s[0]++;
+  }
+  const both = [...by].filter(([, [a, b]]) => a[1] >= MIN_COHORT && b[1] >= MIN_COHORT);
+  const total = both.reduce((n, [, [a]]) => n + a[1], 0);
+  if (!total) return null;
+  const share = (i) => Math.round((1000 * both.reduce((n, [, s]) => n + (s[0][1] * s[i][0]) / s[i][1], 0)) / total) / 10;
+  return { now: share(0), before: share(1), sources: both.map(([k]) => k).sort() };
+}
+
 function cohorts(companies, thisYear) {
+  companies = companies.map((c) => ({ source: c.source, year: c.year, country: c.country, sameAs: c.sameAs, id: c.id, tags: c.tags, description: c.description, said: Boolean((c.tags || []).length || c.description), ids: sectorsOf(c) }));
   const years = range(FIRST_YEAR, thisYear);
   // Three cohorts now against three cohorts five years earlier.
   const now = [thisYear - 2, thisYear];
@@ -41,8 +79,8 @@ function cohorts(companies, thisYear) {
       const i = y - FIRST_YEAR;
       if (!(i >= 0 && i < years.length)) continue;
       startups[i]++;
-      const ids = [...themesOf(c.tags)];
-      if (ids.length) tagged[i]++;
+      const ids = [...c.ids];
+      if (c.said) tagged[i]++;
       for (const id of ids) themes[id][i]++;
     }
     const total = (key) => Object.values(places[key]).reduce((a, b) => a + b, 0);
@@ -54,12 +92,26 @@ function cohorts(companies, thisYear) {
   };
   const bySource = {};
   for (const c of companies) (bySource[c.source] ||= []).push(c);
-  const sources = { all: count(companies) };
+  const once = oneEach(companies).map((c) => ({ ...c, ids: sectorsOf(c) }));
+  const sources = { all: count(once) };
+  // Where they come from: only within the accelerators that have both periods.
+  const located = once.filter((c) => c.country);
+  const place = steady(located, (c) => c.country !== 'United States', now, before);
+  if (place) sources.all.countries = count(located.filter((c) => place.sources.includes(c.source))).countries;
+  const last = sources.all.tagged.reduce((at, n, i) => (n >= MIN_COHORT ? i : at), 0);
+  const [y1, y0] = [years[last], years[last - 5]];
+  const said = once.filter((c) => c.said);
+  const like = {
+    years: [y1, y0],
+    themes: Object.fromEntries(THEMES.map((t) => [t.id, steady(said, (c) => c.ids.has(t.id), [y1, y1], [y0, y0])]).filter(([, s]) => s && (s.now || s.before)).map(([k, s]) => [k, [s.now, s.before]])),
+    accelerators: (steady(said, () => false, [y1, y1], [y0, y0]) || { sources: [] }).sources,
+    outsideUs: place && { now: place.now, before: place.before, accelerators: place.sources },
+  };
   for (const [source, list] of Object.entries(bySource).sort((a, b) => b[1].length - a[1].length)) {
     const n = count(list);
     if (n.tagged.filter((x) => x >= MIN_COHORT).length >= 4) sources[source] = n;
   }
-  return { years, now, before, minCohort: MIN_COHORT, sources };
+  return { years, now, before, minCohort: MIN_COHORT, steady: like, sources };
 }
 
 function outcomes(companies, thisYear) {
@@ -72,7 +124,7 @@ function outcomes(companies, thisYear) {
 
 function europe(rounds, now) {
   const today = now.toISOString().slice(0, 10);
-  const list = rounds.filter((r) => r.date && r.date <= today);
+  const list = oneRoundEach(rounds.filter((r) => r.date && r.date <= today));
   if (!list.length) return null;
   const months = [];
   for (let m = list.reduce((a, r) => (r.date < a ? r.date : a), today).slice(0, 7); m <= today.slice(0, 7);) {

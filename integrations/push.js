@@ -152,7 +152,7 @@ function filterStartups(companies, a) {
   const whole = String(a.industry || "").trim().toLowerCase();
   if (whole.includes(",") && companies.some((c) => (c.tags || []).some((t) => t.toLowerCase() === whole))) f.industry = [whole];
   const fits = a.thesis ? thesisFilter(a.thesis).fits : () => true;
-  return companies.filter((c) => {
+  const found = companies.filter((c) => {
     if (f.ids.length && !f.ids.includes(String(c.id).toLowerCase())) return false;
     if (terms.length) {
       const hay = [
@@ -179,6 +179,14 @@ function filterStartups(companies, a) {
     if (a["new-since"] && !(c.newSince && c.newSince >= a["new-since"])) return false;
     if (a["funded-since"] && !((c.rounds || [])[0] && c.rounds[0].date >= a["funded-since"])) return false;
     return fits(c);
+  });
+  if (f.ids.length) return found; // picked one by one
+  // A startup that went through two accelerators has two records: one row is enough.
+  const twins = new Set();
+  return found.filter((c) => {
+    if (twins.has(c.id)) return false;
+    for (const id of c.sameAs || []) twins.add(id);
+    return true;
   });
 }
 

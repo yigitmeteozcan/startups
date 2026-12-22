@@ -8,7 +8,7 @@
 
   function say(title, text) {
     $("startup").replaceChildren(h("div", { class: "loading" }, title, h("small", {}, text), h("p", {}, h("a", { class: "btn", href: "./" }, "See all startups"))));
-    document.title = `${title} | Startup Portfolios`;
+    document.title = `${title} | Paperfinch Lite`;
   }
 
   async function draw() {
@@ -28,7 +28,7 @@
     if (id !== (new URLSearchParams(location.search).get("id") || "").slice(0, 160)) return; // moved on meanwhile
     if (!c) { say("No startup with that link", "It may have been typed wrong. Search for its name instead."); return; }
     marks.set("opened", c.id, true);
-    document.title = `${c.name}${c.description ? `: ${F.cut(c.description, 70)}` : ""} | Startup Portfolios`;
+    document.title = `${c.name}${c.description ? `: ${F.cut(c.description, 70)}` : ""} | Paperfinch Lite`;
     $("startup").replaceChildren(window.Profile.render(c, { heading: "h1", onOpen: (to) => { visit(window.Profile.url(to)); return true; } }));
   }
 

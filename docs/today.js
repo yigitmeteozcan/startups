@@ -93,8 +93,8 @@
     const now = open();
     box = now.id;
     drawLists(now);
-    // On a phone the list comes first once something is followed.
-    if (!folded && view.list.length && matchMedia("(max-width: 900px)").matches) $("add").open = false;
+    // On a phone the news comes first, the form is one tap away.
+    if (!folded && matchMedia("(max-width: 900px)").matches) $("add").open = false;
     folded = true;
     const n = view.you.unread;
     document.title = `${n ? `(${n}) ` : ""}Today in startups: what is new for you`;

@@ -1,6 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const { trends, median } = require('../src/trends');
+const { oneEach } = require('../src/unique');
 
 const now = new Date('2026-12-22T09:00:00Z');
 const c = (year, tags, more = {}) => ({ source: 'yc', year, tags, country: 'United States', ...more });
@@ -50,7 +51,7 @@ test('data/trends.json adds up with the dataset', () => {
   const t = require('../data/trends.json');
   const all = require('../data/all.json');
   const years = new Set(t.cohorts.years);
-  assert.equal(t.cohorts.sources.all.startups.reduce((a, b) => a + b, 0), all.filter((x) => years.has(Number(x.year))).length);
+  assert.equal(t.cohorts.sources.all.startups.reduce((a, b) => a + b, 0), oneEach(all).filter((x) => years.has(Number(x.year))).length, 'each startup once, whatever number of accelerators it went through');
   const o = t.outcomes;
   assert.equal([o.exited, o.closed, o.active].flat().reduce((a, b) => a + b, 0), all.filter((x) => x.source === 'yc' && Number(x.year) && Number(x.year) <= Number(t.asOf.slice(0, 4))).length);
   assert.ok(t.europe.months.length >= 24);

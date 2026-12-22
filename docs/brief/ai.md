@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -29,6 +29,19 @@ Nothing new.
 - **Black Forest Labs** (Freiburg, Germany): 23% chance of a new round within 6 months, 4 times the usual. Last: Series B, €258M, 2025-12-01. [source](https://funding.tech.eu/deals/1C4E2603-83CD-4537-AC9F-6A602A329056)
 - **Runware** (London, United Kingdom): 23% chance of a new round within 6 months, 4 times the usual. Last: Series A, €43M, 2025-12-11. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=speedrun-runware) · [source](https://funding.tech.eu/deals/45DDC5CC-5A3E-498F-B468-1AC354868A87)
 - And 59 more: https://yigitmeteozcan.github.io/startups/raise.html
+
+## On the move this week (attention, not quality)
+
+- **OpenCode** (Canada): +3,330 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
+- **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
+- **Firecrawl** (United States): +699 GitHub stars in 25 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
+- **Andon Labs** (United States): 224 points on Hacker News for [Vending-Bench 3](https://news.ycombinator.com/item?id=50960488) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-andon-labs)
+- **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
+- **T3 Chat** (United States): +73 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- **Trigger.dev** (United Kingdom): 113 points on Hacker News for [Making Firecracker Deterministic](https://news.ycombinator.com/item?id=50924597) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-trigger-dev)
+- And 36 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

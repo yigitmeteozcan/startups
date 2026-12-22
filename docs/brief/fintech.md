@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-22 21:43 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -29,6 +29,12 @@ Nothing new.
 - **9fin** (London, United Kingdom): 19% chance of a new round within 6 months, 3.3 times the usual. Last: Series C, €148M, 2026-03-31. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=500-9fin) · [source](https://funding.tech.eu/deals/E81B41D3-BE4A-40FE-A456-30BB2E6295B7)
 - **Morpho** (Paris, France): 19% chance of a new round within 6 months, 3.3 times the usual. Last: a round, €151M, 2026-06-09. [source](https://funding.tech.eu/deals/164C122E-5A98-4A0C-AE01-4C233B39D1FD)
 - And 41 more: https://yigitmeteozcan.github.io/startups/raise.html
+
+## On the move this week (attention, not quality)
+
+- **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
+- **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)
+- **Avout** (United States): started hiring on 2026-12-11, 1 open jobs. Financing the physical buildout of the American frontier [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-avout)
 
 ## Launched on Hacker News
 

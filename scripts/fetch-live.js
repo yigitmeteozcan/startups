@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // `npm run fetch:live` — the quick update that runs several times a day between
 // the daily full builds: new funding rounds, US grants, hackathons and funding calls,
-// hackathon winners on GitHub, launches on Hacker News, and the lines in the live bar. The company files are only read.
+// hackathon winners on GitHub, launches on Hacker News, who is on the move, and the lines in the live bar. The company files are only read.
 
 const path = require('path');
 const { updateFunding, readJson } = require('../src/funding');
@@ -10,6 +10,7 @@ const { updateProjects } = require('../src/projects');
 const { updateLaunches } = require('../src/launches');
 const { updateIndie } = require('../src/indie');
 const { updateGrants } = require('../src/grants');
+const { updateMovers } = require('../src/movers');
 const { writeLive } = require('../src/live');
 const { writeFunds } = require('../src/funds');
 const { writeDigest } = require('../src/digest');
@@ -31,6 +32,8 @@ async function main() {
     updateGrants({ rootDir, companies }).catch((err) => console.log(`::warning::US grants were not updated: ${err.message}`)),
     updateIndie({ rootDir, companies }).catch((err) => console.log(`::warning::Independent AI startups were not updated: ${err.message}`)),
   ]);
+  // After the projects: both use GitHub's search, which counts its questions.
+  await updateMovers({ rootDir, companies }).catch((err) => console.log(`::warning::Movers were not updated: ${err.message}`));
   const live = writeLive(path.join(rootDir, 'data'), { companies, rounds, events, labels: SOURCE_LABELS });
   writeDigest(path.join(rootDir, 'data'), { companies, rounds, events });
   writeFeed(path.join(rootDir, 'data'), { companies, rounds, events, news: readJson(path.join(rootDir, 'data', 'news.json'), []) });

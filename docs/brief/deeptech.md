@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-22 21:43 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -32,6 +32,19 @@ Nothing new.
 - **Isar Aerospace** (Munich, Germany): 28% chance of a new round within 6 months, 4.9 times the usual. Last: Series D+, €270M, 2026-06-09. [source](https://funding.tech.eu/deals/E392A5CA-6DB4-4E54-97C5-90D5C04CC1D4)
 - **Atmos Space Cargo** (Lichtenau, Germany): 28% chance of a new round within 6 months, 4.9 times the usual. Last: Series A, €28M, 2026-04-21. [source](https://funding.tech.eu/deals/2D39A5EA-2984-4472-B786-D69CEEF2FCF4)
 - And 87 more: https://yigitmeteozcan.github.io/startups/raise.html
+
+## On the move this week (attention, not quality)
+
+- **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
+- **Constellation Space** (United States): started hiring on 2026-12-12, 4 open jobs. Physics-grounded autonomy for satellite link forecasts and fleet ops. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-constellation-space)
+- **Asteroid** (United States): +52 GitHub stars in 22 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
+- **Percepta Labs** (United States): 8 points on Hacker News for [Solving the New York Subway Challenge: How Percepta Broke a World Record](https://news.ycombinator.com/item?id=50921304) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-percepta-labs)
+- **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
+- **RMFG** (United States): started hiring on 2026-12-12, 2 open jobs. Advanced Contract MFG for fast moving hardware companies [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rmfg)
+- **Kairox Systems** (United States): started hiring on 2026-12-10, 2 open jobs. Autonomous drones that fly and swim [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kairox-systems)
+- **Bravi** (United States): started hiring on 2026-12-09, 2 open jobs. AI operating system for home improvement manufacturers [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-bravi)
+- **Topos** (United States): started hiring on 2026-12-22, 1 open jobs. Unleashing Swarms [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-topos)
+- And 6 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

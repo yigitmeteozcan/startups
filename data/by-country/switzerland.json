@@ -1321,6 +1321,9 @@
       "speedrun"
     ],
     "founded": 2022,
+    "sameAs": [
+      "speedrun-nunu-ai"
+    ],
     "latestNews": {
       "title": "nunu.ai secures $6m to scale AI Agents for game QA",
       "url": "https://www.pocketgamer.biz/nunuai-secures-6m-to-scale-ai-agents-for-game-qa/",
@@ -2048,6 +2051,9 @@
     "country": "Switzerland",
     "alsoIn": [
       "cdl"
+    ],
+    "sameAs": [
+      "cdl-dotphoton"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3577,6 +3583,9 @@
     "alsoIn": [
       "eic"
     ],
+    "sameAs": [
+      "eic-oxyle"
+    ],
     "rounds": [
       {
         "date": "2025-01-30",
@@ -3796,7 +3805,16 @@
       "country": "Switzerland"
     },
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": 3547297,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/BD4F79FD-1131-44ED-C8E7-08D91092C887"
+      }
+    ]
   },
   {
     "id": "sosv-ipor-labs",
@@ -3858,6 +3876,115 @@
     "alsoIn": []
   },
   {
+    "id": "cdl-cense-ag",
+    "source": "cdl",
+    "name": "Cense AG",
+    "description": "CENSE AG sells software to financial institutions to facilitate crypto compliance as it relates to AML (Anti-Money Laundering), CFT (Countering the Financing of Terrorism) and MiCA (Markets in Crypto-Assets Regulation) regulations. MiCA will come into play in July 2024, enforcing stricter compliance in crypto assets within financial institutions in Europe, many of which will be left unprepared.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/CDL-Cense-Logo.jpg",
+    "website": "https://www.cense.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/cense-ag/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-06-04",
+        "stage": "Seed",
+        "amountEur": 6500000,
+        "investors": [
+          "G+D Ventures",
+          "Rabo Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/A806D6E3-0B12-4894-8F47-867FF0E20E95"
+      }
+    ]
+  },
+  {
+    "id": "cdl-clee-medical",
+    "source": "cdl",
+    "name": "Clee Medical",
+    "description": "Clee Medical is building a real-time intraoperative imaging and AI-driven navigation platform based on Optical Coherence Tomography (OCT), enabling direct, continuous visualization of brain tissue during surgery. By overcoming the limitations of static pre-operative imaging, the system adapts to intraoperative changes and provides ultra-high-resolution insight at the point of care. The result is a step-change in surgical precision, safety, and scalability in neurosurgery.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/07/clee-medical-cdl.jpg",
+    "website": "http://cleemedical.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/clee-medical/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Neuro"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-02-25",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Fongit",
+          "High-Tech Gründerfonds (HTGF)",
+          "Kickfund",
+          "Venture Kick",
+          "Wyss Geneva",
+          "Zürcher Kantonalbank (ZKB)"
+        ],
+        "url": "https://funding.tech.eu/deals/2F8E3FF7-FEC5-4398-8BEC-B8C5458D7923"
+      },
+      {
+        "date": "2025-03-21",
+        "stage": "Grant",
+        "amountEur": 157117,
+        "investors": [
+          "Venture Kick"
+        ],
+        "url": "https://funding.tech.eu/deals/7A61133B-F848-47B6-9F29-16F5ABE178E2"
+      }
+    ]
+  },
+  {
     "id": "cdl-dotphoton",
     "source": "cdl",
     "name": "Dotphoton",
@@ -3892,8 +4019,342 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-dotphoton"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "cdl-lakera-ai",
+    "source": "cdl",
+    "name": "Lakera AI",
+    "description": "Lakera enables companies to build, certify, and safely operate their AI technologies.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/lakera-ai-logo.png",
+    "website": "https://lakera.ai/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/lakera-ai/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-07-24",
+        "stage": "Series A",
+        "amountEur": 18436578,
+        "investors": [
+          "Atomico",
+          "Citi Ventures",
+          "Dropbox Ventures",
+          "Redalpine"
+        ],
+        "url": "https://funding.tech.eu/deals/91720F77-A42D-43E8-91D5-AA7EC8E8EAE2"
+      },
+      {
+        "date": "2023-10-13",
+        "stage": "",
+        "amountEur": 9502090,
+        "investors": [
+          "Redalpine"
+        ],
+        "url": "https://funding.tech.eu/deals/9349A789-8B54-4616-BC42-D18E3554C9D4"
+      }
+    ]
+  },
+  {
+    "id": "cdl-nsave-pka-masref",
+    "source": "cdl",
+    "name": "NSave (pka Masref)",
+    "description": "Masref is a Swiss digital bank that offers freemium USD offshore personal bank accounts for middle class residents in distressed economies, beginning with Lebanon.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/06/NSave-Logo.png",
+    "website": "https://www.masref.ch/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/nsave/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": []
+  },
+  {
+    "id": "cdl-voltiris",
+    "source": "cdl",
+    "name": "Voltiris",
+    "description": "Voltiris enables the energy transition of greenhouses with its solar modules. These modules allow a double use of agricultural land by producing electricity without reducing the yield of greenhouse crops placed underneath the modules. Greenhouse owners can therefore fully leverage the surface of their greenhouses without having to worry about the yield of their crops, hence improving their energetic autonomy, their profitability and their sustainability.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Voltiris-Logo.png",
+    "website": "https://www.voltiris.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/voltiris/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Paris",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-01-28",
+        "stage": "Seed",
+        "amountEur": 5084207,
+        "investors": [
+          "3M Ventures",
+          "EquityPitcher Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3815B92A-9F15-4987-8E5C-459ED5F870B9"
+      },
+      {
+        "date": "2022-12-21",
+        "stage": "Pre-Seed",
+        "amountEur": 1423343,
+        "investors": [
+          "Business Angels Switzerland",
+          "Serpentine Ventures",
+          "SICTIC"
+        ],
+        "url": "https://funding.tech.eu/deals/66F752D7-2BA9-4301-B3B5-ACAECEFB9CD6"
+      }
+    ]
+  },
+  {
+    "id": "cdl-zuriq",
+    "source": "cdl",
+    "name": "ZuriQ",
+    "description": "ZuriQ is developing a scalable trapped-ion quantum computer using a novel 2D ion confinement approach. Unlike competitors constrained by 1D architectures, ZuriQ’s technology enables true 2D grids of ions, offering superior scalability and control. Spun out of ETH Zurich’s quantum computing research, ZuriQ aims to accelerate the path to quantum utility by rapidly increasing qubit numbers in the trapped-ion modality.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/01/ZuriQ-CDL.jpg",
+    "website": "https://www.zuriq.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/zuriq/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2024,
+    "program": "Creative Destruction Lab Global",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-07-28",
+        "stage": "Seed",
+        "amountEur": 22433360,
+        "investors": [
+          "Existing investors",
+          "Extantia Capital",
+          "Firgun Ventures",
+          "FORWARD.one",
+          "Quantonation"
+        ],
+        "url": "https://funding.tech.eu/deals/8B0B4720-5889-4E82-A19B-CDE939CC1646"
+      },
+      {
+        "date": "2025-01-23",
+        "stage": "Seed",
+        "amountEur": 4036909,
+        "investors": [
+          "First Momentum Ventures",
+          "Founderful",
+          "Onsight Ventures",
+          "QAI Ventures",
+          "SquareOne"
+        ],
+        "url": "https://funding.tech.eu/deals/02B40EBC-40D1-402B-9F40-A2789093E15D"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
+  },
+  {
+    "id": "seedcamp-porters",
+    "source": "seedcamp",
+    "name": "Porters",
+    "description": "Digital back-office for banks, starting with garnishments",
+    "logo": "",
+    "website": "http://withporters.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Enterprise"
+    ],
+    "year": 2025,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-02-11",
+        "stage": "Pre-Seed",
+        "amountEur": 2700000,
+        "investors": [
+          "Business Angels",
+          "Earlybird",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/9778FCE0-4BEB-4CE3-AEA0-AFAF9094C0E0"
+      }
+    ]
+  },
+  {
+    "id": "seedcamp-motley",
+    "source": "seedcamp",
+    "name": "Motley",
+    "description": "Automate business reporting and communication for customer success teams",
+    "logo": "",
+    "website": "http://motley.ai",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Enterprise"
+    ],
+    "year": 2025,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-11-06",
+        "stage": "Pre-Seed",
+        "amountEur": 1300616,
+        "investors": [
+          "Angel Investors",
+          "Founders AS",
+          "Kima Ventures",
+          "RTP Global",
+          "Seedcamp",
+          "Tiny VC"
+        ],
+        "url": "https://funding.tech.eu/deals/513BC04B-E50F-4752-B378-C9EC7999B4A4"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.5
+    }
   },
   {
     "id": "eic-verity",
@@ -6448,6 +6909,9 @@
     "country": "Switzerland",
     "alsoIn": [
       "sosv"
+    ],
+    "sameAs": [
+      "sosv-oxyle"
     ],
     "rounds": [
       {

@@ -141,6 +141,16 @@
     return rows.sort((a, b) => b.group - a.group || a.turn - b.turn).map((r) => r.c);
   }
 
+  // A startup in two portfolios has two records (`sameAs`): the first one in the
+  // list stands for both.
+  function once(companies) {
+    const seen = new Set();
+    return companies.filter((c) => {
+      for (const id of c.sameAs || []) if (id !== c.id && !seen.has(c.id)) seen.add(id);
+      return !seen.has(c.id);
+    });
+  }
+
   // "What do you back?": one tap instead of a form. Ids of match.js themes.
   const PICKS = [["ai", "AI"], ["fintech", "Fintech"], ["health", "Health"], ["climate", "Climate"], ["devtools", "Developer tools"], ["robotics", "Robotics"], ["saas", "B2B software"], ["bio", "Biotech"], ["consumer", "Consumer"], ["defence", "Defence"]];
   // The startups that fit, best first; equally good ones keep their order.
@@ -154,5 +164,5 @@
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, freshest, fitting, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, freshest, fitting, once, PICKS, FIELDS };
 });

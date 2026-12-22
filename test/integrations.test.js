@@ -153,7 +153,7 @@ test('push.js filters agree with the REST API on real data', () => {
   ];
   for (const [argv, query] of pairs) {
     const mine = push.filterStartups(ALL, push.parseArgs(argv)).map((c) => c.id);
-    assert.deepEqual(mine, filterCompanies(ALL, parseFilters(query)).map((c) => c.id), argv.join(' '));
+    assert.deepEqual(mine, filterCompanies(ALL, parseFilters({ ...query, unique: 'true' })).map((c) => c.id), argv.join(' '));
     assert.ok(mine.length > 0, `${argv} matches something`);
   }
 });

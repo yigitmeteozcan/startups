@@ -1366,6 +1366,9 @@
       "500"
     ],
     "founded": 2012,
+    "sameAs": [
+      "500-algolia"
+    ],
     "latestNews": {
       "title": "Search API startup Algolia raises $150 million at $2.25 billion valuation – TechCrunch",
       "url": "https://techcrunch.com/2021/07/28/search-api-startup-algolia-raises-150-million-at-2-25-billion-valuation/",
@@ -4562,6 +4565,9 @@
       "cdl"
     ],
     "founded": 2018,
+    "sameAs": [
+      "cdl-mobot"
+    ],
     "latestNews": {
       "title": "Mobot secures capital to grow its fleet of robots that bug-test mobile apps – TechCrunch",
       "url": "https://techcrunch.com/2022/08/15/mobot-secures-capital-to-grow-its-fleet-of-robots-that-bug-test-mobile-apps/",
@@ -5515,6 +5521,9 @@
       "speedrun"
     ],
     "founded": 2019,
+    "sameAs": [
+      "speedrun-rosebud-ai"
+    ],
     "latestNews": {
       "title": "Launch HN: Rosebud (YC S19) – Turn game descriptions into browser games | Hacker News",
       "url": "https://news.ycombinator.com/item?id=38868185",
@@ -6165,7 +6174,18 @@
     },
     "extra": {},
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2018-08-29",
+        "stage": "Seed",
+        "amountEur": 2561913,
+        "investors": [
+          "TLV Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/AACF1B5C-F0CF-4F64-D251-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-paragon-useparagon-com",
@@ -8446,6 +8466,9 @@
     ],
     "founded": 2019,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "seedcamp-questdb"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "QuestDB snares $12M Series A with hosted version coming soon – TechCrunch",
@@ -9533,6 +9556,9 @@
       "plugandplay"
     ],
     "founded": 2017,
+    "sameAs": [
+      "plugandplay-taloflow"
+    ],
     "latestNews": {
       "title": "Taloflow puts AI to work on software vendor selection to reduce costs and save time | TechCrunch",
       "url": "https://techcrunch.com/2024/06/05/taloflow-reduces-cost-and-time-involved-in-software-vendor-selection/",
@@ -10060,6 +10086,10 @@
     ],
     "founded": 2020,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "plugandplay-fintoc",
+      "platanus-fintoc"
+    ],
     "latestNews": {
       "title": "Chilean instant payments API startup Fintoc raises $7 million to turn Mexico into its main market | TechCrunch",
       "url": "https://techcrunch.com/2024/04/25/fintoc-a2a-payments-chile-mexico/",
@@ -10422,6 +10452,9 @@
     ],
     "founded": 2018,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "plugandplay-tint"
+    ],
     "latestNews": {
       "title": "Reflections from our journey to Series A",
       "url": "https://medium.com/tint-blog/reflections-from-our-journey-to-series-a-8591c54d66",
@@ -15768,7 +15801,10 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2021
+    "founded": 2021,
+    "sameAs": [
+      "plugandplay-query-vary"
+    ]
   },
   {
     "id": "yc-poko",
@@ -17437,7 +17473,10 @@
       "startx"
     ],
     "founded": 2022,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "sameAs": [
+      "startx-taro"
+    ]
   },
   {
     "id": "yc-vizzly",
@@ -19135,6 +19174,9 @@
     ],
     "founded": 2023,
     "partner": "Brad Flora",
+    "sameAs": [
+      "cdl-extend-ai"
+    ],
     "latestNews": {
       "title": "Extend Raises $17 Million to Build the Document Processing Cloud | Extend",
       "url": "https://www.extend.ai/resources/series-a",
@@ -20064,6 +20106,9 @@
     ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "startx-dagworks-inc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -38204,6 +38249,9 @@
     ],
     "founded": 2026,
     "partner": "Max Kolysh",
+    "sameAs": [
+      "seedcamp-caveman"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39404,6 +39452,9 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-alphaus-mobingi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39449,6 +39500,9 @@
     "country": "Singapore",
     "alsoIn": [
       "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-appboxo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -39711,6 +39765,9 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-authlete"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39816,6 +39873,9 @@
     "country": "United States",
     "alsoIn": [
       "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-avatour"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -40387,6 +40447,9 @@
     "alsoIn": [
       "techstars"
     ],
+    "sameAs": [
+      "techstars-codementor"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -40439,6 +40502,11 @@
       "era",
       "startx",
       "yc"
+    ],
+    "sameAs": [
+      "yc-techmate",
+      "startx-techmate",
+      "era-techmate"
     ]
   },
   {
@@ -40704,6 +40772,9 @@
     "alsoIn": [
       "cdl"
     ],
+    "sameAs": [
+      "cdl-fluent-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -40918,6 +40989,9 @@
     "country": "Mexico",
     "alsoIn": [
       "yc"
+    ],
+    "sameAs": [
+      "yc-hilos"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -41739,6 +41813,9 @@
     "alsoIn": [
       "era"
     ],
+    "sameAs": [
+      "era-mxhero"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -42223,6 +42300,9 @@
     "alsoIn": [
       "yc"
     ],
+    "sameAs": [
+      "yc-pigeonly"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -42591,6 +42671,9 @@
     "country": "United States",
     "alsoIn": [
       "yc"
+    ],
+    "sameAs": [
+      "yc-rankscience"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -43068,6 +43151,10 @@
       "cdl",
       "techstars"
     ],
+    "sameAs": [
+      "techstars-synervoz-communications",
+      "cdl-synervoz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -43279,6 +43366,10 @@
       "jstartup",
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-trustdock",
+      "jstartup-trustdock-inc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -43378,7 +43469,30 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2016-08-01",
+        "stage": "Series A",
+        "amountEur": 2700000,
+        "investors": [
+          "500 Startups",
+          "Cornerstone Venture Partners (CSVP)",
+          "Shaked Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DE24A746-FBF9-440B-AB96-08D91092C887"
+      },
+      {
+        "date": "2013-01-01",
+        "stage": "Seed",
+        "amountEur": 1515841,
+        "investors": [
+          "Maayan Ventures",
+          "Office of the Chief Scientist of Israel - OCS"
+        ],
+        "url": "https://funding.tech.eu/deals/7286DD23-6119-43B4-AB97-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-uteach",
@@ -43470,6 +43584,9 @@
     "alsoIn": [
       "parallel18"
     ],
+    "sameAs": [
+      "parallel18-uxcam"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -43516,6 +43633,9 @@
     "country": "United States",
     "alsoIn": [
       "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-vela-welcome-getvela-com"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -44098,7 +44218,18 @@
       "country": "Denmark"
     },
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2012-06-01",
+        "stage": "Seed",
+        "amountEur": 1209385,
+        "investors": [
+          "500 Startups"
+        ],
+        "url": "https://funding.tech.eu/deals/9C5DDE88-E6D9-4285-A5E4-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-unbounce",
@@ -44268,6 +44399,9 @@
     "country": "United States",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-cloudability"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -44529,6 +44663,9 @@
     "country": "United States",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-keen-io"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -44828,6 +44965,9 @@
     "country": "United States",
     "alsoIn": [
       "startx"
+    ],
+    "sameAs": [
+      "startx-tinfoil-security"
     ]
   },
   {
@@ -44887,6 +45027,9 @@
     "country": "United States",
     "alsoIn": [
       "startx"
+    ],
+    "sameAs": [
+      "startx-predictionio"
     ]
   },
   {
@@ -45094,6 +45237,9 @@
     "alsoIn": [
       "techstars"
     ],
+    "sameAs": [
+      "techstars-sendgrid"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "twilio.com"
@@ -45191,7 +45337,34 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-01-01",
+        "stage": "Seed",
+        "amountEur": 247097,
+        "investors": [
+          "Seedrs"
+        ],
+        "url": "https://funding.tech.eu/deals/BD0DA5CD-54A9-4793-A11C-08D91092C887"
+      },
+      {
+        "date": "2013-08-01",
+        "stage": "Seed",
+        "amountEur": 75330,
+        "investors": [
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/FDDF69FF-B737-4CBA-A11B-08D91092C887"
+      },
+      {
+        "date": "2012-08-01",
+        "stage": "Seed",
+        "amountEur": 50000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/3054EABD-510D-4687-A11A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-moonfruit",
@@ -45771,7 +45944,52 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-08-01",
+        "stage": "Series A",
+        "amountEur": 5500000,
+        "investors": [
+          "Ilya Sukhar",
+          "James Lindenbaum",
+          "SGVC",
+          "Trilogy Equity Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/B0DA49CA-BE60-428B-ABCC-08D91092C887"
+      },
+      {
+        "date": "2015-02-01",
+        "stage": "Seed",
+        "amountEur": 2700000,
+        "investors": [
+          "500 Startups",
+          "SGVC",
+          "Trilogy Equity Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/1E2D411E-07D9-402C-ABCB-08D91092C887"
+      },
+      {
+        "date": "2013-10-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Microsoft Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/C49CBAC8-3A56-485B-ABCD-08D91092C887"
+      },
+      {
+        "date": "2013-05-01",
+        "stage": "Seed",
+        "amountEur": 1147491,
+        "investors": [
+          "500 Startups",
+          "Microsoft Ventures",
+          "Parker Thompson"
+        ],
+        "url": "https://funding.tech.eu/deals/941E906D-BD70-4F93-ABCE-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-simless",
@@ -46368,6 +46586,9 @@
     "country": "United States",
     "alsoIn": [
       "yc"
+    ],
+    "sameAs": [
+      "yc-trigger"
     ]
   },
   {
@@ -46474,6 +46695,9 @@
     "country": "United States",
     "alsoIn": [
       "yc"
+    ],
+    "sameAs": [
+      "yc-sendhub"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -46638,6 +46862,9 @@
     "country": "United States",
     "alsoIn": [
       "yc"
+    ],
+    "sameAs": [
+      "yc-crocodoc"
     ]
   },
   {
@@ -46682,6 +46909,9 @@
     "country": "United States",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-imrsv"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -47094,6 +47324,9 @@
     "country": "United States",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-astroprint"
     ]
   },
   {
@@ -47470,6 +47703,9 @@
     "alsoIn": [
       "yc"
     ],
+    "sameAs": [
+      "yc-caveman"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -47507,7 +47743,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Germany",
     "alsoIn": [],
     "rounds": [
       {
@@ -47796,7 +48032,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
       {
@@ -47929,6 +48165,9 @@
     "alsoIn": [
       "yc"
     ],
+    "sameAs": [
+      "yc-argil"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -47981,7 +48220,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Netherlands",
     "alsoIn": [],
     "rounds": [
       {
@@ -48117,7 +48356,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "Sweden",
     "alsoIn": [],
     "rounds": [
       {
@@ -48188,7 +48427,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "France",
     "alsoIn": [],
     "rounds": [
       {
@@ -48533,6 +48772,9 @@
     "alsoIn": [
       "yc"
     ],
+    "sameAs": [
+      "yc-questdb"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -48717,6 +48959,9 @@
     "country": "United States",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-codeship"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

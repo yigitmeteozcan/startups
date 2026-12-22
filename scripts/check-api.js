@@ -51,6 +51,8 @@ async function main() {
     ...(meta.endpoints.launches ? [['launches.json', meta.endpoints.launches.api]] : []),
     ...(meta.endpoints.grants ? [['grants.json', meta.endpoints.grants.api]] : []),
     ...(meta.endpoints.indie ? [['indie.json', meta.endpoints.indie.api]] : []),
+    ...(meta.endpoints.movers ? [['movers.json', meta.endpoints.movers.api]] : []),
+    ...(meta.endpoints.game ? [['game.json', meta.endpoints.game.api]] : []),
     ...(meta.endpoints.funds ? [['funds.json', meta.endpoints.funds.api]] : []),
     ...(meta.endpoints.raise ? [['raise.json', meta.endpoints.raise.api]] : []),
     ...(meta.endpoints.weekly ? [['weekly.json', meta.endpoints.weekly.api]] : []),

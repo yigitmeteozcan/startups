@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -25,6 +25,12 @@ Nothing new.
 - **EXEIN** (Rome, Italy): 22% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €234M, 2026-09-15. [source](https://funding.tech.eu/deals/F80996F7-AD22-4028-BBFD-55A23340596A)
 - **Blockbrain** (Stuttgart, Germany): 19% chance of a new round within 6 months, 3.3 times the usual. Last: Series A, €18M, 2026-02-13. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-blockbrain) · [source](https://funding.tech.eu/deals/ACA02018-2DDB-455C-B32F-E0E3B9AD0D3B)
 - And 21 more: https://yigitmeteozcan.github.io/startups/raise.html
+
+## On the move this week (attention, not quality)
+
+- **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
+- **Kairox Systems** (United States): started hiring on 2026-12-10, 2 open jobs. Autonomous drones that fly and swim [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kairox-systems)
+- **Applied Electrodynamics, Inc.** (United States): started hiring on 2026-12-18, 1 open jobs. A new kind of camera that can see through walls. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-applied-electrodynamics-inc)
 
 ## Launched on Hacker News
 

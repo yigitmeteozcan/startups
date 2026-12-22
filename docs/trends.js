@@ -89,12 +89,14 @@
     const last = lastYear(all);
     const share = (id, i) => (all.tagged[i] ? (all.themes[id][i] / all.tagged[i]) * 100 : null);
     const eu = europe && window12(europe.countries.all);
-    const us = all.countries.list.find(([k]) => k === "United States");
+    const same = cohorts.steady || { themes: {}, years: [] };
+    const ai = same.themes.ai || [share("ai", last), share("ai", last - 5)];
+    const abroad = same.outsideUs;
     const tile = (value, label, foot, href) => h("a", { class: "t-tile", href }, h("b", {}, value), h("span", {}, label), h("small", {}, foot));
     const than = (x, before) => (x == null ? "" : `${signed(x, "%")} on the 12 months before${before ? ` (${before})` : ""}`);
     $("stats").replaceChildren(...[
-      tile(pct(share("ai", last)), `of the ${cohorts.years[last]} startups work on AI`, `${pct(share("ai", last - 5))} in ${cohorts.years[last - 5]}`, "thesis.html?thesis=sector.ai"),
-      us && tile(pct(100 - (us[1] / all.countries.now) * 100), "of new accelerator startups are outside the US", `${pct(100 - (us[2] / all.countries.before) * 100)} five years earlier`, "./?view=globe"),
+      tile(pct(ai[0]), `of the ${cohorts.years[last]} startups say they work on AI`, `${pct(ai[1])} in ${cohorts.years[last - 5]}, same accelerators`, "thesis.html?thesis=sector.ai"),
+      abroad && tile(pct(abroad.now), "of new startups here are outside the US", `${pct(abroad.before)} five years earlier, same accelerators`, "./?view=globe"),
       eu && tile(n(eu.rounds[0]), "European rounds in 12 months", than(change(...eu.rounds)), "funding.html"),
       eu && tile(euros(eu.eur[0]), "raised in Europe in 12 months", than(change(...eu.eur)), "funding.html?sort=amount"),
       eu && europe.countries.all.median[0] && tile(euros(europe.countries.all.median[0]), "is the typical European round", `${euros(europe.countries.all.median[1])} the year before`, "funding.html"),
@@ -139,7 +141,7 @@
     ].filter(Boolean).join(""), [
       source !== "all" && legend([["k-accent", accel(source)], ["k-quiet", "All accelerators"]]), grid,
     ], () => table(["Sector", ...years.slice(first, last + 1)], rows.sort((a, b) => b.now - a.now).map((r) => [r.label, ...r.mine.slice(first, last + 1).map(pct)])),
-    `Share of the startups that ${YEAR[M.yearLabel(source)]} each year, by the sectors ${source === "all" ? "their accelerator" : accel(source)} lists for them. A startup can be in several. Every chart runs from 0 to ${max}%.`);
+    `Share of the startups that ${YEAR[M.yearLabel(source)]} each year. A sector counts when ${source === "all" ? "the accelerator" : accel(source)} lists it or the startup’s own description says so, and a startup can be in several. Every chart runs from 0 to ${max}%.${source === "all" && data.cohorts.steady && data.cohorts.steady.themes.ai ? ` The list of accelerators isn’t the same every year: within the ${data.cohorts.steady.accelerators.length} that have both years, AI went from ${pct(data.cohorts.steady.themes.ai[1])} to ${pct(data.cohorts.steady.themes.ai[0])}.` : ""} Startups rewrite their descriptions, so older ones may sound more like AI than they were.`);
   }
 
   function panel(r, { years, first, last, back, max }) {
@@ -215,7 +217,8 @@
     }));
     return card("", "Where they come from", big ? `${big.k}: ${pct(big.now)} of startups that ${YEAR[M.yearLabel(source)]} in ${span(now)}, ${c.before > 0 ? `${pct(big.before)} in ${span(before)}` : "no earlier cohorts"}. The next ten:` : `Share of startups that ${YEAR[M.yearLabel(source)]} in ${span(now)}, by country.`,
       [legend([["k-accent k-dot", span(now)], ...(c.before > 0 ? [["k-quiet k-dot", span(before)]] : [])]), list],
-      () => table(["Country", span(now), "Share", span(before), "Share"], c.list.map(([k, a, b]) => [k, n(a), one(c.now ? (a / c.now) * 100 : 0), n(b), c.before ? one((b / c.before) * 100) : "–"])));
+      () => table(["Country", span(now), "Share", span(before), "Share"], c.list.map(([k, a, b]) => [k, n(a), one(c.now ? (a / c.now) * 100 : 0), n(b), c.before ? one((b / c.before) * 100) : "–"])),
+      source === "all" && data.cohorts.steady && data.cohorts.steady.outsideUs && `Only the ${data.cohorts.steady.outsideUs.accelerators.length} accelerators with cohorts in both periods: a new one on the list would move a country without anything having changed.`);
   }
   const one = (x) => `${x >= 10 ? Math.round(x) : Math.round(x * 10) / 10}%`;
 

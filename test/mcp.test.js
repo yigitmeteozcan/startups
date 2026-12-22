@@ -1,4 +1,5 @@
 const test = require('node:test');
+const { once } = require('../docs/find');
 const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
@@ -44,10 +45,10 @@ test('protocol errors and notifications', async () => {
 
 test('search: filters agree with the dataset', async () => {
   const total = async (a) => Number((await text('search_startups', { ...a, limit: 1 })).match(/of ([\d,]+)|^([\d,]+) found/).slice(1).find(Boolean).replace(/,/g, ''));
-  assert.equal(await total({ accelerator: 'Y Combinator' }), all.filter((c) => c.source === 'yc').length);
-  assert.equal(await total({ accelerator: 'yc, antler', country: 'Turkey' }), all.filter((c) => ['yc', 'antler'].includes(c.source) && c.country === 'Turkey').length);
-  assert.equal(await total({ year_from: 2024, year_to: 2025 }), all.filter((c) => Number(c.year) >= 2024 && Number(c.year) <= 2025).length);
-  assert.equal(await total({ status: 'unicorn' }), all.filter((c) => c.isUnicorn).length);
+  assert.equal(await total({ accelerator: 'Y Combinator' }), once(all.filter((c) => c.source === 'yc')).length);
+  assert.equal(await total({ accelerator: 'yc, antler', country: 'Turkey' }), once(all.filter((c) => ['yc', 'antler'].includes(c.source) && c.country === 'Turkey')).length);
+  assert.equal(await total({ year_from: 2024, year_to: 2025 }), once(all.filter((c) => Number(c.year) >= 2024 && Number(c.year) <= 2025)).length);
+  assert.equal(await total({ status: 'unicorn' }), once(all.filter((c) => c.isUnicorn)).length);
   assert.match(await text('search_startups', { query: 'Stripe', limit: 1 }), /\*\*Stripe\*\* \(id: /);
   assert.match(await text('search_startups', { query: 'collison', limit: 3 }), /Stripe/);
 });

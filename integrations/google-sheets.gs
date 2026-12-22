@@ -64,7 +64,13 @@ function stopDailySync() {
 }
 
 function syncStartups() {
-  var rows = fetchStartups_().filter(matches_).map(toRow_);
+  // A startup that went through two accelerators has two records: one row is enough.
+  var twins = {};
+  var rows = fetchStartups_().filter(matches_).filter(function (c) {
+    if (twins[c.id]) return false;
+    (c.sameAs || []).forEach(function (id) { twins[id] = true; });
+    return true;
+  }).map(toRow_);
   var book = SpreadsheetApp.getActiveSpreadsheet();
   var sheet = book.getSheetByName(CONFIG.sheetName) || book.insertSheet(CONFIG.sheetName);
 

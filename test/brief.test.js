@@ -76,15 +76,20 @@ test('live bar: every kind of news takes its turn, and nothing else fills an emp
     launches: [{ name: 'Tool', summary: 'Does a thing', launchedAt: day, score: 5 }, { name: 'Long ago', summary: 'x', launchedAt: '2026-10-01' }],
     projects: [{ name: 'Proj', event: 'Some Hackathon 2026', result: 'winner', pushedAt: day, score: 3 }, { name: 'Asleep', event: 'Other', result: 'winner', pushedAt: '2026-10-01' }],
     raise: { startups: [{ company: 'Next Co', country: 'Spain', chance: 30, times: 5 }] },
+    movers: { stars: [{ id: 'yc-star', company: 'Star Co', repo: 'star/tool', gain: 1200, days: 1 }, { id: 'yc-quiet', company: 'Quiet Co', repo: 'quiet/tool', gain: 3, days: 7 }], talk: [{ id: 'yc-talk', company: 'Talk Co', points: 90, stories: [{ title: 'A story' }] }], hiring: [{ id: 'yc-jobs', company: 'Jobs Co', country: 'Chile', roles: 4 }] },
+    game: { days: { [now.toISOString().slice(0, 10)]: [{}, { year: 2015, text: 'Boxes for ships' }] } },
   };
   const { items } = buildLive(input);
   const kinds = items.map((x) => x.type);
-  for (const k of ['added', 'round', 'launch', 'project', 'raise', 'total', 'morning', 'card']) assert.ok(kinds.includes(k), k);
-  assert.deepEqual(kinds.slice(0, 2), ['added', 'round'], 'what happened comes first');
+  for (const k of ['added', 'round', 'launch', 'project', 'raise', 'total', 'morning', 'card', 'mover', 'play']) assert.ok(kinds.includes(k), k);
+  assert.deepEqual(kinds.slice(0, 2), ['round', 'mover'], 'what happened comes first');
   const texts = items.map((x) => x.text);
   assert.ok(texts.includes('Next Co from Spain may raise soon: 5 times the usual chance'));
   assert.ok(texts.includes('Proj, a winner of Some Hackathon 2026, is still building'));
-  assert.ok(!texts.some((t) => /Long ago|Asleep/.test(t)));
+  assert.ok(texts.includes('Star Co’s “tool” got 1,200 GitHub stars in 1 day'));
+  assert.ok(texts.includes('Jobs Co from Chile started hiring: 4 open jobs'));
+  assert.ok(texts.includes('2015: “Boxes for ships.” Would you have backed it?'));
+  assert.ok(!texts.some((t) => /Long ago|Asleep|Quiet Co/.test(t)));
   assert.equal(buildLive({ now, launches: input.launches, raise: input.raise }).items.length, 0);
   // The bar only opens pages of this site, and knows every kind.
   const js = fs.readFileSync(path.join(__dirname, '../docs/live.js'), 'utf8');

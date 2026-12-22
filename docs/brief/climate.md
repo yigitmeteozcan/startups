@@ -1,6 +1,6 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -34,6 +34,10 @@ Nothing new.
 - **SatVu** (London, United Kingdom): 24% chance of a new round within 6 months, 4.1 times the usual. Last: a round, €34M, 2026-02-17. [source](https://funding.tech.eu/deals/5F35B353-E5AB-4B8F-9D5F-E44158164259)
 - **RIFT** (Eindhoven, Netherlands): 24% chance of a new round within 6 months, 4.1 times the usual. Last: Series B, €114M, 2026-03-03. [source](https://funding.tech.eu/deals/B58020D0-87F8-4970-A447-E8F1AD51AFAC)
 - And 67 more: https://yigitmeteozcan.github.io/startups/raise.html
+
+## On the move this week (attention, not quality)
+
+- **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
 
 ## Launched on Hacker News
 

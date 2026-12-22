@@ -137,7 +137,7 @@ const TOOLS = [
       const themes = themesFrom(a.sector);
       const from = whole(a.year_from, 1990, 2100, 0), to = whole(a.year_to, 1990, 2100, 0);
       const since = date(a.raised_since, 'raised_since'), fresh = date(a.new_since, 'new_since');
-      const out = [];
+      let out = [];
       for (const c of all) {
         if (sources.size && !sources.has(c.source)) continue;
         if (places.size && !places.has(c.country)) continue;
@@ -160,6 +160,8 @@ const TOOLS = [
         }
         out.push({ c, score });
       }
+      const kept = new Set(F.once(out.map((x) => x.c)));
+      out = out.filter((x) => kept.has(x.c)); // one that is in two portfolios is listed once
       const byNew = (x, y) => (Number(y.c.year) || 0) - (Number(x.c.year) || 0);
       out.sort(a.sort === 'name' ? (x, y) => x.c.name.localeCompare(y.c.name) : a.sort === 'newest' ? (x, y) => String(y.c.newSince || '').localeCompare(String(x.c.newSince || '')) || byNew(x, y) : (x, y) => y.score - x.score || byNew(x, y));
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
@@ -215,7 +217,7 @@ const TOOLS = [
       if (M.isEmpty(thesis)) throw new ToolError('I could not read a sector, place, stage, year, team size or accelerator in that thesis. Example: "Seed-stage climate startups in Germany, no hardware".');
       if (a.confirmed_only === true) thesis.confirmed = true;
       const all = await load('all.json');
-      const ranked = M.rank(all, thesis);
+      const ranked = M.rank(all, thesis, { once: true });
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = ranked.slice(skip, skip + n);
       const mark = { yes: '✓', likely: '≈', unknown: '?' };

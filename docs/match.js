@@ -304,7 +304,15 @@
       const r = m(company);
       if (r) out.push({ company, ...r });
     }
-    return out.sort((a, b) => b.score - a.score);
+    out.sort((a, b) => b.score - a.score);
+    if (!(opts && opts.once)) return out;
+    // A startup in two portfolios has two records: the one that fits better stays.
+    const twins = new Set();
+    return out.filter(({ company: c }) => {
+      if (twins.has(c.id)) return false;
+      for (const id of c.sameAs || []) twins.add(id);
+      return true;
+    });
   }
 
   // ── A thesis ───────────────────────────────────────────────────────────────

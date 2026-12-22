@@ -324,7 +324,15 @@ modules["match.js"] = (module, exports, load) => {
       const r = m(company);
       if (r) out.push({ company, ...r });
     }
-    return out.sort((a, b) => b.score - a.score);
+    out.sort((a, b) => b.score - a.score);
+    if (!(opts && opts.once)) return out;
+    // A startup in two portfolios has two records: the one that fits better stays.
+    const twins = new Set();
+    return out.filter(({ company: c }) => {
+      if (twins.has(c.id)) return false;
+      for (const id of c.sameAs || []) twins.add(id);
+      return true;
+    });
   }
 
   // ── A thesis ───────────────────────────────────────────────────────────────
@@ -743,6 +751,16 @@ modules["find.js"] = (module, exports, load) => {
     return rows.sort((a, b) => b.group - a.group || a.turn - b.turn).map((r) => r.c);
   }
 
+  // A startup in two portfolios has two records (`sameAs`): the first one in the
+  // list stands for both.
+  function once(companies) {
+    const seen = new Set();
+    return companies.filter((c) => {
+      for (const id of c.sameAs || []) if (id !== c.id && !seen.has(c.id)) seen.add(id);
+      return !seen.has(c.id);
+    });
+  }
+
   // "What do you back?": one tap instead of a form. Ids of match.js themes.
   const PICKS = [["ai", "AI"], ["fintech", "Fintech"], ["health", "Health"], ["climate", "Climate"], ["devtools", "Developer tools"], ["robotics", "Robotics"], ["saas", "B2B software"], ["bio", "Biotech"], ["consumer", "Consumer"], ["defence", "Defence"]];
   // The startups that fit, best first; equally good ones keep their order.
@@ -756,7 +774,7 @@ modules["find.js"] = (module, exports, load) => {
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, freshest, fitting, PICKS, FIELDS };
+  return { build, open, cut, words, sourceOf, freshest, fitting, once, PICKS, FIELDS };
 });
 };
 
@@ -813,6 +831,7 @@ modules["note.js"] = (module, exports, load) => {
     if (c.websiteStatus === "moved") out.push({ kind: "gone", text: `Its website now leads to ${c.websiteMovedTo}` });
     const last = (c.rounds || [])[0];
     if (last && last.date >= since(365)) out.push({ kind: "round", text: roundText(last), url: http(last.url) });
+    for (const m of c.moving || []) out.push({ kind: "move", text: m.text, url: http(m.url) });
     if (c.raiseSoon) out.push({ kind: "soon", text: `May raise soon: ${c.raiseSoon.times}× the usual chance`, url: `${SITE}raise.html?${new URLSearchParams({ q: c.name })}` });
     const roles = Number(c.openRoles) || 0;
     if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
@@ -828,6 +847,18 @@ modules["note.js"] = (module, exports, load) => {
     else if (c.isExit) out.push({ kind: "gone", text: "Exited" });
     if (c.listed === false) out.push({ kind: "gone", text: `No longer on the ${accelerator(c.source)} portfolio page` });
     return out;
+  }
+
+  // What data/movers.json says about this startup, or [].
+  function moving(c, movers) {
+    const mine = new Set([c.id, ...(c.sameAs || [])]);
+    const of = (list) => (list || []).find((x) => mine.has(x.id));
+    const star = of(movers && movers.stars), talk = of(movers && movers.talk), hire = of(movers && movers.hiring);
+    return [
+      star && { text: `+${star.gain.toLocaleString("en-US")} GitHub stars ${star.days < 1 ? "today" : star.days === 1 ? "since yesterday" : `in ${star.days} days`}`, url: star.repoUrl },
+      talk && talk.stories[0] && { text: `${talk.points.toLocaleString("en-US")} points on Hacker News this week`, url: talk.stories[0].url },
+      hire && { text: `Started hiring on ${Number(hire.since.slice(8))} ${month(hire.since)}`, url: "" },
+    ].filter(Boolean);
   }
 
   // [label, value] pairs, only for what is known. `about` marks an estimate.
@@ -1032,7 +1063,7 @@ modules["note.js"] = (module, exports, load) => {
     return out;
   }
 
-  return { signals, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  return { signals, moving, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });
 };
 
@@ -1176,7 +1207,7 @@ const TOOLS = [
       const themes = themesFrom(a.sector);
       const from = whole(a.year_from, 1990, 2100, 0), to = whole(a.year_to, 1990, 2100, 0);
       const since = date(a.raised_since, 'raised_since'), fresh = date(a.new_since, 'new_since');
-      const out = [];
+      let out = [];
       for (const c of all) {
         if (sources.size && !sources.has(c.source)) continue;
         if (places.size && !places.has(c.country)) continue;
@@ -1199,6 +1230,8 @@ const TOOLS = [
         }
         out.push({ c, score });
       }
+      const kept = new Set(F.once(out.map((x) => x.c)));
+      out = out.filter((x) => kept.has(x.c)); // one that is in two portfolios is listed once
       const byNew = (x, y) => (Number(y.c.year) || 0) - (Number(x.c.year) || 0);
       out.sort(a.sort === 'name' ? (x, y) => x.c.name.localeCompare(y.c.name) : a.sort === 'newest' ? (x, y) => String(y.c.newSince || '').localeCompare(String(x.c.newSince || '')) || byNew(x, y) : (x, y) => y.score - x.score || byNew(x, y));
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
@@ -1254,7 +1287,7 @@ const TOOLS = [
       if (M.isEmpty(thesis)) throw new ToolError('I could not read a sector, place, stage, year, team size or accelerator in that thesis. Example: "Seed-stage climate startups in Germany, no hardware".');
       if (a.confirmed_only === true) thesis.confirmed = true;
       const all = await load('all.json');
-      const ranked = M.rank(all, thesis);
+      const ranked = M.rank(all, thesis, { once: true });
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = ranked.slice(skip, skip + n);
       const mark = { yes: '✓', likely: '≈', unknown: '?' };

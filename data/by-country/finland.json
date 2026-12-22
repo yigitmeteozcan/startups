@@ -75,7 +75,18 @@
     "country": "Finland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Innogy Innovation Hub"
+        ],
+        "url": "https://funding.tech.eu/deals/3275C50E-2132-4988-D76F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-glen-health",
@@ -153,7 +164,19 @@
     "country": "Finland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Seed",
+        "amountEur": 2000000,
+        "investors": [
+          "Dubai Angel Investors",
+          "May Nasrallah"
+        ],
+        "url": "https://funding.tech.eu/deals/301E0C13-466E-459D-D74D-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-validproof",
@@ -305,6 +328,9 @@
     "country": "Finland",
     "alsoIn": [
       "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-pibox"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1230,7 +1256,16 @@
     "country": "Finland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2013-07-01",
+        "stage": "Seed",
+        "amountEur": 305810,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/32FF82C5-FE07-4DC8-9738-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-hinsta",
@@ -1558,7 +1593,62 @@
     "country": "Finland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": 12000000,
+        "investors": [
+          "Ascend Capital Partners",
+          "Denso Corporation",
+          "Faurecia"
+        ],
+        "url": "https://funding.tech.eu/deals/29223E06-9110-48A6-C94F-08D91092C887"
+      },
+      {
+        "date": "2016-09-01",
+        "stage": "Growth/Late",
+        "amountEur": 10000000,
+        "investors": [
+          "Infosto",
+          "Inventure"
+        ],
+        "url": "https://funding.tech.eu/deals/E23C5787-0E5E-49C2-C94D-08D91092C887"
+      },
+      {
+        "date": "2016-07-01",
+        "stage": "Debt",
+        "amountEur": 12000000,
+        "investors": [
+          "European Investment Bank"
+        ],
+        "url": "https://funding.tech.eu/deals/AA6EB2BB-9F64-4640-C94E-08D91092C887"
+      },
+      {
+        "date": "2013-03-01",
+        "stage": "Series B",
+        "amountEur": 9140072,
+        "investors": [
+          "Infosto",
+          "Inventure",
+          "Tekes",
+          "Troika Dialog"
+        ],
+        "url": "https://funding.tech.eu/deals/8A5E0B7E-5CC3-44DF-C94C-08D91092C887"
+      },
+      {
+        "date": "2010-09-01",
+        "stage": "Series A",
+        "amountEur": 4700000,
+        "investors": [
+          "Infosto",
+          "Inventure",
+          "Tekes"
+        ],
+        "url": "https://funding.tech.eu/deals/26E52837-A718-43FF-C94B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-seatom",
@@ -1877,6 +1967,60 @@
     "alsoIn": []
   },
   {
+    "id": "cdl-agate-sensors",
+    "source": "cdl",
+    "name": "Agate Sensors",
+    "description": "AGATE Sensors is commercializing a software-defined and controlled ultraminiaturized pixel-based, nanometer-accurate, mass-producible, spectral measurement and imaging chipset technology. The sensors enable new high-spectral data-intensive use cases and applications within defence and security, smart wearables, consumer electronics, and industrial systems.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/08/agate-cdl.jpg",
+    "website": "https://www.agatesensors.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/agate-sensors/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Digital Society"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Estonia",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Finland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-09",
+        "stage": "Seed",
+        "amountEur": 5600000,
+        "investors": [
+          "Business Finland",
+          "LIFTT",
+          "Voima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/32DF9195-EC34-4C1A-8A5F-67C7B18225A1"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.5
+    }
+  },
+  {
     "id": "cdl-spindrive",
     "source": "cdl",
     "name": "SpinDrive",
@@ -1912,6 +2056,9 @@
     "country": "Finland",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-spindrive"
     ],
     "rounds": [
       {
@@ -2022,6 +2169,9 @@
     "country": "Finland",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-pibox"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3331,6 +3481,9 @@
     "country": "Finland",
     "alsoIn": [
       "cdl"
+    ],
+    "sameAs": [
+      "cdl-spindrive"
     ],
     "rounds": [
       {

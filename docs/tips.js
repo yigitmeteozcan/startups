@@ -1,14 +1,12 @@
 "use strict";
-// Small cards about Paperfinch, the company that makes this site, shown when
-// they fit what somebody is doing: open an analyst note and it says how to get
-// a better one. Nobody sees one before the site has given them something: a
+// Small cards about the full Paperfinch, shown when they fit what somebody is
+// doing on Lite: open an analyst note and it says how to get a better one. Nobody sees one before the site has given them something: a
 // list for a sector, a startup, a search, a chat full of names. The rules that
 // keep them bearable are in one place, below.
 // What was shown is remembered in this browser only; nothing is sent anywhere.
 
 window.Tips = (() => {
   const { h, marks } = window.UI;
-  const DEMO = "https://paperfinch.io/demo/";
   const GAME = "https://games.paperfinch.io/";
   const KEY = "startups:tips";
   const MIN = 60000, DAY = 86400000;
@@ -16,13 +14,16 @@ window.Tips = (() => {
   // cards. again: before the same one returns. between: between two cards that
   // sit in a page's content (0: on every page).
   const RULES = [
-    { apart: 25000, perDay: 16, again: 1 * DAY, afterClose: 7 * DAY, between: 0 },
-    { apart: 15 * MIN, perDay: 2, again: 7 * DAY, afterClose: 30 * DAY, between: 1 * DAY },
-    { apart: 1 * DAY, perDay: 1, again: 14 * DAY, afterClose: 60 * DAY, between: 3 * DAY },
-    { apart: 7 * DAY, perDay: 1, again: 30 * DAY, afterClose: 90 * DAY, between: 7 * DAY },
+    { apart: 20000, perDay: 24, again: DAY / 4, afterClose: 2 * DAY, between: 0 },
+    { apart: 3 * MIN, perDay: 8, again: 1 * DAY, afterClose: 7 * DAY, between: 10 * MIN },
+    { apart: 30 * MIN, perDay: 3, again: 3 * DAY, afterClose: 14 * DAY, between: 1 * DAY },
+    { apart: 1 * DAY, perDay: 1, again: 14 * DAY, afterClose: 30 * DAY, between: 3 * DAY },
   ];
 
   const READ = 40000; // reading a page this long counts as having got something
+  // Somebody who keeps clicking sees one after the third thing they do, then
+  // after every fourth, also when no card belongs to exactly that click.
+  const FIRST = 3, EVERY = 4;
 
   // on: what has to be clicked, wait: how long (ms) after that. stay: or how long
   // a page has to be read. press: a button of the page to press instead of a link.
@@ -54,8 +55,26 @@ window.Tips = (() => {
     screen: { title: "Reading them one by one?", text: "That is an associate’s job, and Paperfinch is like having three more. Forward a pitch and a note comes back, written to your fund’s own rules." },
     search: { title: "Still looking?", text: "Paperfinch’s scout looks for founders who match your fund, before any round." },
     shortlist: { title: "Good shortlist. Who does the homework?", text: "Paperfinch writes the notes, checks the founders and keeps the pipeline up to date, on your own servers." },
+    lite: { title: "This is the Lite version", text: "It knows what is public. The full Paperfinch knows your fund: its rules, its inbox and its pipeline." },
+    call: { title: "Want this for your own deal flow?", text: "Book a call and see what the full one does with the pitches in your inbox: note, founder check, pipeline." },
     game: { title: "You say no like a VC", text: "Put it to the test: raise a $50M fund, read the pitches and back ten companies in VC Simulator.", cta: "Play the game", url: GAME },
   };
+
+  // For somebody busy on a page: what fits there, whatever they clicked.
+  const POOLS = {
+    "index.html": ["screen", "lite", "hours", "more", "note", "call", "filter", "pipeline"],
+    "startup.html": ["note", "founder", "lite", "week", "call", "pipeline"],
+    "funding.html": ["news", "more", "hours", "lite", "call", "sheet"],
+    "raise.html": ["raise", "watching", "lite", "more", "call", "scout"],
+    "projects.html": ["early", "more", "lite", "hours", "call"],
+    "investors.html": ["lp", "more", "lite", "call", "card"],
+    "events.html": ["event", "hours", "lite", "call"],
+    "thesis.html": ["scout", "note", "lite", "call"],
+    "scout.html": ["engine", "early", "call"],
+    "movers.html": ["watching", "early", "lite", "hours", "call"],
+    "play.html": ["note", "founder", "lite", "call"],
+  };
+  const POOL = ["hours", "lite", "more", "week", "call"];
 
   // One quiet line at the end of a page, above the footer.
   const ENDS = {
@@ -64,6 +83,7 @@ window.Tips = (() => {
     "projects.html": ["Want these found for you?", "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round."],
     "thesis.html": ["This matches public data.", "Paperfinch works from your fund’s own rules, on the pitches in your inbox."],
     "investors.html": ["Raising a fund yourself?", "Paperfinch’s LP agent finds and qualifies the investors who could back it."],
+    "movers.html": ["Something moved. Who writes the note?", "Paperfinch does, before your meeting: the deck, the founders, the market, against your fund’s own rules."],
     "raise.html": ["A round is coming. Will you hear of it first?", "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round."],
     "funding.html": ["Read the news with an analyst.", "Select a founder’s name in an article and Paperfinch shows who it is."],
     "events.html": ["A hundred exhibitors, one afternoon?", "Forward the list to Paperfinch and it finds the ones worth meeting."],
@@ -80,10 +100,12 @@ window.Tips = (() => {
 
   const here = location.pathname.split("/").pop() || "index.html";
   const fits = (t) => !t.page || t.page.split(" ").includes(here);
-  const link = (id) => `${TIPS[id].url || DEMO}?${new URLSearchParams({ utm_source: "startup-portfolios", utm_medium: "tip", utm_campaign: id })}`;
+  const link = (id) => (TIPS[id].url ? `${TIPS[id].url}?${new URLSearchParams({ utm_source: "startup-portfolios", utm_medium: "tip", utm_campaign: id })}` : window.Full.call("tip", id));
 
   // ── What was shown, and what may be shown now ───────────────────────────────
   let state = {};
+  // "?cards=new" shows them as to somebody new, to look at them again.
+  if (new URLSearchParams(location.search).get("cards") === "new") { try { localStorage.removeItem(KEY); } catch (_) { /* private window */ } }
   function read() {
     try { state = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) { /* private window or broken value */ }
     if (typeof state !== "object" || Array.isArray(state)) state = {};
@@ -109,9 +131,10 @@ window.Tips = (() => {
     const x = h("button", { type: "button", class: "nudge-x", "aria-label": "Close" }, "×");
     const less = h("button", { type: "button", class: "nudge-less" }, "Show less");
     const el = h("aside", { class: `nudge ${cls}`, "aria-label": "From the makers of this site", dataset: { id } },
-      h("div", { class: "nudge-from" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, "Paperfinch"), h("span", {}, "makes this site")), x,
+      h("div", { class: "nudge-from" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, "Paperfinch"), h("span", {}, "the full one")), x,
       h("b", { class: "nudge-title" }, say(t.title)), h("p", {}, say(t.text)),
-      h("div", { class: "nudge-acts" }, t.press ? h("button", { type: "button", class: "btn btn-sm btn-ink nudge-go" }, t.cta) : h("a", { class: "btn btn-sm btn-ink nudge-go", href: link(id), target: "_blank", rel: "noopener" }, t.cta || "See it in the demo"), less));
+      h("div", { class: "nudge-acts" }, t.press ? h("button", { type: "button", class: "btn btn-sm btn-ink nudge-go" }, t.cta) : h("a", { class: "btn btn-sm btn-ink nudge-go", href: link(id), target: "_blank", rel: "noopener" }, t.cta || "See the full one"),
+        !t.press && !t.url && h("a", { class: "nudge-demo", href: window.Full.demo("tip", id), target: "_blank", rel: "noopener" }, "Demo"), less));
     el.querySelector(".nudge-go").addEventListener("click", () => { onClose(false); if (t.press) document.querySelector(t.press).click(); });
     x.addEventListener("click", () => { read(); state.closed[id] = Date.now(); keep(); onClose(true); });
     less.addEventListener("click", () => {
@@ -129,8 +152,11 @@ window.Tips = (() => {
 
   let open = null;
   const inView = (id) => [...document.querySelectorAll(`.nudge-in[data-id="${id}"]`)].some((e) => { const r = e.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; });
-  function pop(id) {
-    if (open || inView(id) || !allowed(id)) return;
+  const fresh = (ids) => ids.filter((x) => allowed(x) && !inView(x)).sort((a, b) => (state.seen[a] || 0) - (state.seen[b] || 0))[0];
+  function pop(wanted) {
+    if (open) return;
+    const id = fresh([wanted]) || fresh(POOLS[here] || POOL);
+    if (!id) return;
     state.seen[id] = Date.now();
     keep();
     open = card(id, "nudge-pop", () => { if (open) open.remove(); open = null; });
@@ -139,23 +165,37 @@ window.Tips = (() => {
   addEventListener("keydown", (e) => { if (e.key === "Escape" && open && open.contains(document.activeElement)) open.querySelector(".nudge-x").click(); });
 
   // A moment after the click, once the page is in front and no window is open.
-  let timer;
+  // Clicking on doesn't put it off: the newest reason, at the earliest time.
+  let timer, due = Infinity;
   function soon(id, wait = 1600) {
     clearTimeout(timer);
+    due = Math.min(due, Date.now() + wait);
     timer = setTimeout(() => {
+      due = Infinity;
       if (document.hidden || document.querySelector("dialog[open]")) soon(id, 1200);
       else pop(id);
-    }, wait);
+    }, Math.max(900, due - Date.now()));
   }
 
   // ── What sets them off ──────────────────────────────────────────────────────
   document.addEventListener("click", (e) => {
     if (!(e.target instanceof Element) || e.target.closest(".nudge")) return;
     const id = Object.keys(TIPS).find((k) => TIPS[k].on && fits(TIPS[k]) && e.target.closest(TIPS[k].on));
-    if (!id) return;
-    give();
-    soon(id, TIPS[id].wait);
+    if (id) { give(); soon(id, TIPS[id].wait); }
+    if (e.target.closest("button, a, summary, [role=button], .mail") && !e.target.closest(".live, [data-full]")) act(undefined, Boolean(id));
   }, true);
+  // Counted over the pages of one visit; opening the next page is one of them.
+  const VISIT = "startups:acts";
+  let acts = 0;
+  try { acts = Number(sessionStorage.getItem(VISIT)) || 0; } catch (_) { /* counts per page then */ }
+  function act(wait, own) { // own: this click already has a card about itself
+    acts++;
+    try { sessionStorage.setItem(VISIT, String(acts)); } catch (_) { /* counts per page then */ }
+    if (own || acts < FIRST || (acts - FIRST) % EVERY) return;
+    give();
+    soon((POOLS[here] || POOL)[0], wait);
+  }
+  if (acts) setTimeout(() => act(5000), 0);
 
   const start = { saved: marks.count("saved"), passed: marks.count("passed") };
   let opened = 0;
@@ -170,7 +210,9 @@ window.Tips = (() => {
   // The third search in a row.
   const asked = new Set();
   document.addEventListener("change", (e) => {
+    if (e.target instanceof Element && e.target.matches("select")) act();
     if (!(e.target instanceof Element) || !e.target.matches("#q") || !e.target.value.trim()) return;
+    act();
     give();
     if (asked.add(e.target.value.trim().toLowerCase()).size === 3) soon("search");
   });
@@ -187,7 +229,7 @@ window.Tips = (() => {
   const end = ENDS[here], foot = document.querySelector("footer.wrap");
   if (end && foot && got() && !(state.less >= 2)) {
     foot.before(h("aside", { class: "wrap pf-end", "aria-label": "From the makers of this site" }, h("p", {}, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, end[0]), ` ${end[1]}`),
-      h("a", { href: `${DEMO}?${new URLSearchParams({ utm_source: "startup-portfolios", utm_medium: "end", utm_campaign: here.replace(".html", "") })}`, target: "_blank", rel: "noopener" }, "Try the demo →")));
+      h("a", { href: window.Full.call("end", here.replace(".html", "")), target: "_blank", rel: "noopener" }, "See the full one →")));
   }
 
   // One card in the content of a page, or null when it isn't time for one. Of
@@ -213,9 +255,9 @@ window.Tips = (() => {
     return other ? [...nodes.slice(0, nth), el, ...nodes.slice(nth, two), other, ...nodes.slice(two)] : [...nodes.slice(0, nth), el, ...nodes.slice(nth)];
   }
 
-  // For something opened again and again, like a startup: the second one, then every third.
+  // For something opened again and again, like a startup: every second one.
   let calls = 0;
-  const sometimes = (ids) => (calls++ % 3 === 1 ? inline(ids) : null);
+  const sometimes = (ids) => (calls++ % 2 === 1 ? inline(ids) : null);
 
   return { inline, between, sometimes, about };
 })();

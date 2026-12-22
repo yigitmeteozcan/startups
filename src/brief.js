@@ -11,7 +11,7 @@ const { FIELDS, file } = require('../docs/morning.js');
 const SITE = 'https://yigitmeteozcan.github.io/startups/';
 const DAY = 86400000;
 const DAYS = 7;
-const MOST = { rounds: 20, grants: 6, added: 15, raise: 5, launches: 6, projects: 6, events: 6 };
+const MOST = { rounds: 20, grants: 6, added: 15, raise: 5, movers: 9, launches: 6, projects: 6, events: 6 };
 
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 const flat = (s, max = 220) => {
@@ -34,7 +34,7 @@ const themesOf = (words) => {
 // A field of the picker is one or more themes; "all" is everything.
 const inField = (field, themes) => field.id === 'all' || field.themes.some((t) => themes.has(t));
 
-function sections({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, labels = {}, now }) {
+function sections({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, labels = {}, now }) {
   const today = day(now), since = day(now.getTime() - DAYS * DAY);
   const byId = new Map(companies.map((c) => [c.id, c]));
   const place = (x) => [x.city || (x.extra && x.extra.city), x.country].filter(Boolean).join(', ');
@@ -71,6 +71,15 @@ function sections({ companies = [], rounds = [], events = [], launches = [], pro
         themes: themesOf((x.sectors || []).join(', ')),
         text: `**${flat(x.company, 80)}** (${place(x)}): ${x.chance}% chance of a new round within ${raise.months} months, ${x.times} times the usual. Last: ${x.last.stage || 'a round'}, ${euros(x.last.amountEur)}, ${x.last.date}. ${[x.id && link('startup page', page(x.id)), link('source', x.last.url)].filter(Boolean).join(' · ')}`,
       })),
+    },
+    {
+      id: 'movers', title: 'On the move this week (attention, not quality)', more: 'movers.html',
+      // One of each kind in turn: starred, talked about, started hiring.
+      list: Array.from({ length: 150 }, (_, i) => [
+        [(movers || {}).stars, (x) => `+${x.gain.toLocaleString('en-US')} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} days`} for ${link(x.repo, x.repoUrl)}${x.code ? `: ${flat(x.code)}` : ''}`],
+        [(movers || {}).talk, (x) => `${x.points} points on Hacker News for ${link(x.stories[0].title, x.stories[0].url)}`],
+        [(movers || {}).hiring, (x) => `started hiring on ${x.since}${x.roles ? `, ${x.roles} open jobs` : ''}${x.about ? `. ${flat(x.about)}` : ''}`],
+      ].map(([list, say]) => { const x = (list || [])[i]; return x && { themes: themesOf(`${((byId.get(x.id) || {}).tags || []).join(', ')}. ${x.about}`), text: `**${flat(x.company, 80)}**${x.country ? ` (${x.country})` : ''}: ${say(x)} ${link('startup page', page(x.id))}` }; }).filter(Boolean)).flat(),
     },
     {
       id: 'launches', title: 'Launched on Hacker News', more: 'projects.html',
@@ -131,7 +140,7 @@ function updateBriefs(rootDir, { companies, labels, now } = {}) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(rootDir, 'data', name), 'utf8')); } catch (_) { return fallback; } };
   return writeBriefs(rootDir, {
     companies, labels, now, rounds: read('funding.json', []), events: read('events.json', []), raise: read('raise.json', null),
-    launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []),
+    launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), movers: read('movers.json', null),
   });
 }
 

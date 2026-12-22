@@ -1,0 +1,88 @@
+"use strict";
+// Movers: data/movers.json, made by src/movers.js several times a day. Three
+// boards side by side: GitHub stars, Hacker News, started hiring.
+
+(() => {
+  const { $, h, extLink, getJson, fmt, safeUrl, shareMenu, SITE } = window.UI;
+  const FIRST = 10;
+  const n = (x) => Number(x || 0).toLocaleString("en-US");
+  const days = (d) => (d < 1 ? "today" : d === 1 ? "since yesterday" : `in ${d} days`);
+  const open = new Set();
+  let data = null;
+
+  function since(t) {
+    const min = Math.max(0, Math.round((Date.now() - Date.parse(t)) / 60000));
+    return min < 2 ? "just now" : min < 90 ? `${min} min ago` : min < 2880 ? `${Math.round(min / 60)} h ago` : `on ${fmt(t.slice(0, 10), { year: undefined })}`;
+  }
+
+  // The way a number went, as a small line. A few points are no line yet.
+  function spark(list) {
+    if (!list || list.length < 4) return null;
+    const NS = "http://www.w3.org/2000/svg";
+    const lo = Math.min(...list), span = Math.max(...list) - lo || 1;
+    const svg = document.createElementNS(NS, "svg");
+    for (const [k, v] of Object.entries({ viewBox: "0 0 64 20", class: "mv-spark", "aria-hidden": "true" })) svg.setAttribute(k, v);
+    const p = document.createElementNS(NS, "polyline");
+    p.setAttribute("points", list.map((v, i) => `${(1 + (i * 62) / (list.length - 1)).toFixed(1)},${(18 - (16 * (v - lo)) / span).toFixed(1)}`).join(" "));
+    svg.append(p);
+    return svg;
+  }
+
+  const BOARDS = [
+    {
+      id: "stars", title: "GitHub stars", sub: () => `In ${data.days.stars} days, or since a new project began`,
+      row: (x) => ({ up: `+${n(x.gain)}`, unit: days(x.days), line: spark(x.line), text: x.code || x.about, foot: [extLink(x.repoUrl, x.repo.split("/")[1]), `${n(x.stars)} stars`, x.born && `started ${fmt(x.born, { year: undefined })}`] }),
+      none: "Counting began today. The first moves show up tomorrow.",
+    },
+    {
+      id: "talk", title: "Hacker News", sub: () => `Points for stories from their website in ${data.days.talk} days`,
+      row: (x) => ({ up: n(x.points), unit: "points", text: extLink(x.stories[0].url, x.stories[0].title), foot: [`${n(x.comments)} comments`, x.stories.length + x.more > 1 && `${x.stories.length + x.more} stories`, fmt(x.stories[0].date, { year: undefined })] }),
+      none: "Nobody was talked about this week.",
+    },
+    {
+      id: "hiring", title: "Started hiring", sub: () => `First seen looking for people in the last ${data.days.hiring} days`,
+      row: (x) => ({ up: x.roles ? n(x.roles) : "New", unit: x.roles ? (x.roles === 1 ? "open job" : "open jobs") : "hiring", text: x.about, foot: [safeUrl(x.jobsUrl) && extLink(x.jobsUrl, "Jobs"), x.team && `team of ${n(x.team)}`, `since ${fmt(x.since, { year: undefined })}`] }),
+      none: "Nobody new this week.",
+    },
+  ];
+
+  function item(x, r, i) {
+    return h("li", { class: "mv-row" },
+      h("span", { class: "mv-n" }, String(i + 1)),
+      h("div", { class: "mv-main" },
+        h("div", { class: "mv-name" }, h("a", { href: `startup.html?${new URLSearchParams({ id: x.id })}` }, x.company), x.unicorn && h("span", { class: "chip" }, "$1B+"), x.exit && !x.unicorn && h("span", { class: "chip" }, "Exit"), x.country && h("small", {}, x.country)),
+        h("p", {}, r.text),
+        h("div", { class: "mv-foot" }, r.foot.filter(Boolean).map((f) => h("span", {}, f)))),
+      h("div", { class: "mv-up" }, h("b", {}, r.up), h("span", {}, r.unit), r.line));
+  }
+
+  function render() {
+    $("results").replaceChildren(...BOARDS.map((b) => {
+      const list = data[b.id] || [];
+      const shown = open.has(b.id) ? list : list.slice(0, FIRST);
+      const more = list.length > shown.length && h("button", { type: "button", class: "btn mv-more" }, `All ${n(list.length)}`);
+      if (more) more.addEventListener("click", () => { open.add(b.id); render(); });
+      return h("section", { class: "mv-board", id: b.id, "aria-label": b.title },
+        h("h2", {}, b.title), h("p", { class: "mv-sub" }, b.sub()),
+        shown.length ? h("ol", {}, shown.map((x, i) => item(x, b.row(x), i))) : h("p", { class: "mv-none" }, b.none),
+        more);
+    }));
+  }
+
+  $("btn-share").addEventListener("click", () => {
+    const top = (list, f) => (list || []).slice(0, 3).map(f).join("\n");
+    shareMenu($("btn-share"), {
+      url: `${SITE}movers.html`,
+      text: `Startups on the move this week\n\nGitHub\n${top(data.stars, (x) => `▲ ${x.company} +${n(x.gain)} stars`)}\n\nHacker News\n${top(data.talk, (x) => `▲ ${x.company} ${n(x.points)} points`)}\n\nStarted hiring\n${top(data.hiring, (x) => `▲ ${x.company}${x.roles ? `, ${x.roles} jobs` : ""}`)}`,
+    });
+  });
+
+  const get = () => getJson("movers.json").then((d) => {
+    data = d;
+    $("count").textContent = `Counted ${since(d.updatedAt)}, ${n(d.watched.repositories)} GitHub projects watched`;
+    $("btn-share").disabled = false;
+    render();
+  });
+  get().then(() => setInterval(() => { if (!document.hidden) get().catch(() => {}); }, 15 * 60000))
+    .catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the board.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));
+})();

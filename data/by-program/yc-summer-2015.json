@@ -285,6 +285,9 @@
       "cdl"
     ],
     "founded": 2013,
+    "sameAs": [
+      "cdl-teabot"
+    ],
     "latestNews": {
       "title": "Meet teaBOT, the tea-making robot for offices",
       "url": "https://www.bizjournals.com/chicago/inno/stories/profiles/2022/06/30/teabot-office-tea-machine.html",
@@ -402,6 +405,9 @@
       "500"
     ],
     "founded": 2014,
+    "sameAs": [
+      "500-ironclad"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Ironclad Hits $200 Million ARR As Legal Tech Race Heats up - Business Insider",
@@ -523,6 +529,9 @@
     "country": "United States",
     "alsoIn": [
       "500"
+    ],
+    "sameAs": [
+      "500-this-is-l"
     ]
   },
   {
@@ -839,6 +848,9 @@
       "cdl"
     ],
     "founded": 2015,
+    "sameAs": [
+      "cdl-partnerstack"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1730,7 +1742,36 @@
     },
     "extra": {},
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2015-11-01",
+        "stage": "Early VC",
+        "amountEur": 8169193,
+        "investors": [
+          "Sherpa Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/AF4E55DF-32D2-49A9-A9B8-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 1340602,
+        "investors": [
+          "Felicis Ventures",
+          "Seedcamp",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/2ADB38CB-8032-4A5A-A9B6-08D91092C887"
+      },
+      {
+        "date": "2014-01-01",
+        "stage": "Seed",
+        "amountEur": 72511,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/626EB447-1B8E-4789-A9B7-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-shotput",
@@ -2319,7 +2360,20 @@
     "extra": {},
     "country": "France",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "rounds": [
+      {
+        "date": "2015-10-01",
+        "stage": "Early VC",
+        "amountEur": null,
+        "investors": [
+          "ACE and Company",
+          "Orange Digital Ventures",
+          "The Family"
+        ],
+        "url": "https://funding.tech.eu/deals/28442CBE-6862-4FF8-BCAB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-apollo-health",
@@ -2442,7 +2496,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2014
+    "founded": 2014,
+    "sameAs": [
+      "500-willing"
+    ]
   },
   {
     "id": "yc-bistrobot",
@@ -2545,6 +2602,9 @@
     "country": "United States",
     "alsoIn": [
       "startx"
+    ],
+    "sameAs": [
+      "startx-bluecrew"
     ]
   },
   {
@@ -2721,6 +2781,9 @@
       "500"
     ],
     "partner": "Harshita Arora",
+    "sameAs": [
+      "500-chaldal"
+    ],
     "latestNews": {
       "title": "The Chaldal story: They dreamt of serving 30 orders a day. Now they are eyeing one lakh daily orders",
       "url": "https://www.tbsnews.net/features/panorama/chaldal-story-they-dreamt-serving-30-orders-day-now-they-are-eyeing-one-lakh-daily",
@@ -2881,6 +2944,9 @@
     ],
     "founded": 2016,
     "partner": "Garry Tan",
+    "sameAs": [
+      "startx-drip-capital"
+    ],
     "latestNews": {
       "title": "Fintech Startup Drip Raises $175 Million for Cross-Border Trade",
       "url": "https://www.bloomberg.com/news/articles/2021-10-28/fintech-startup-drip-raises-175-million-for-cross-border-trade?srnd=markets-vp",
@@ -3266,6 +3332,9 @@
     "country": "United States",
     "alsoIn": [
       "500"
+    ],
+    "sameAs": [
+      "500-markhor"
     ]
   },
   {
@@ -3877,6 +3946,9 @@
       "500"
     ],
     "founded": 2015,
+    "sameAs": [
+      "500-paro"
+    ],
     "latestNews": {
       "title": "FTV Capital Invests $160 Million in Plate IQ",
       "url": "https://www.wsj.com/articles/ftv-capital-invests-160-million-in-plate-iq-11636023601",
@@ -4047,7 +4119,11 @@
       "500",
       "era"
     ],
-    "founded": 2013
+    "founded": 2013,
+    "sameAs": [
+      "500-scentbird",
+      "era-scentbird"
+    ]
   },
   {
     "id": "yc-seva-coffee",
@@ -4340,6 +4416,9 @@
     "country": "Singapore",
     "alsoIn": [
       "500"
+    ],
+    "sameAs": [
+      "500-xfers"
     ]
   },
   {
@@ -4678,6 +4757,9 @@
       "500"
     ],
     "founded": 2013,
+    "sameAs": [
+      "500-dattch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4856,6 +4938,9 @@
       "500"
     ],
     "founded": 2011,
+    "sameAs": [
+      "500-the-ticket-fairy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5282,6 +5367,9 @@
       "startx"
     ],
     "founded": 2013,
+    "sameAs": [
+      "startx-nebia"
+    ],
     "latestNews": {
       "title": "Mark Cuban's bidet brand buys shower startup that wooed Tim Cook • TechCrunch",
       "url": "https://techcrunch.com/2023/01/26/mark-cuban-brondell-acquires-shower-nebia-tim-cook/",
@@ -5393,6 +5481,9 @@
     "country": "United States",
     "alsoIn": [
       "500"
+    ],
+    "sameAs": [
+      "500-platejoy"
     ]
   },
   {
@@ -5641,6 +5732,9 @@
       "plugandplay"
     ],
     "founded": 2014,
+    "sameAs": [
+      "plugandplay-eight-sleep"
+    ],
     "openRoles": 13,
     "latestNews": {
       "title": "Eight Sleep raises $50M at $1.5B valuation",

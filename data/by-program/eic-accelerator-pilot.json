@@ -1261,6 +1261,10 @@
       "cdl",
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-path-keeper-surgical",
+      "cdl-pathkeeper-surgical"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1688,6 +1692,9 @@
     "country": "Ireland",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-geowox"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3206,7 +3213,31 @@
       }
     ],
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-05-07",
+        "stage": "",
+        "amountEur": 29000000,
+        "investors": [
+          "Export and Investment Fund of Denmark (EIFO)",
+          "Jolt Capital",
+          "NGP Capital",
+          "Swisscanto Private Equity"
+        ],
+        "url": "https://funding.tech.eu/deals/B6FF3362-AC59-42BB-B4C1-D0E8FB376E27"
+      },
+      {
+        "date": "2018-12-05",
+        "stage": "",
+        "amountEur": 6300000,
+        "investors": [
+          "Jolt Capital",
+          "NGP Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/D93CB8C0-1ADA-4808-D55A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "eic-abbelight",
@@ -8734,6 +8765,9 @@
     "alsoIn": [
       "sosv"
     ],
+    "sameAs": [
+      "sosv-smartex"
+    ],
     "rounds": [
       {
         "date": "2022-11-03",
@@ -13367,6 +13401,9 @@
     "country": "Switzerland",
     "alsoIn": [
       "sosv"
+    ],
+    "sameAs": [
+      "sosv-oxyle"
     ],
     "rounds": [
       {

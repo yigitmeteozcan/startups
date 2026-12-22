@@ -37,6 +37,9 @@
     "country": "Ireland",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-swiftcomply"
     ]
   },
   {
@@ -173,6 +176,9 @@
     "country": "Ireland",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-akara-robotics"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -464,7 +470,16 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "futuristic-technologies.com"
+    "websiteMovedTo": "futuristic-technologies.com",
+    "rounds": [
+      {
+        "date": "2018-01-01",
+        "stage": "",
+        "amountEur": 1250730,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/C01D6791-DB2A-49FB-CB6C-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-trezeo",
@@ -700,6 +715,9 @@
     "country": "Ireland",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-geowox"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1693,6 +1711,9 @@
     ],
     "founded": 2020,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "plugandplay-protex-ai"
+    ],
     "openRoles": 8,
     "latestNews": {
       "title": "Amazon And Tesla Use This Company’s AI To Prevent Warehouse Accidents",
@@ -2436,6 +2457,9 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-shippo"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2836,6 +2860,9 @@
     "alsoIn": [
       "eic"
     ],
+    "sameAs": [
+      "eic-nuritas"
+    ],
     "rounds": [
       {
         "date": "2021-11-15",
@@ -2973,6 +3000,9 @@
     "country": "Ireland",
     "alsoIn": [
       "cdl"
+    ],
+    "sameAs": [
+      "cdl-lios"
     ]
   },
   {
@@ -3031,7 +3061,34 @@
       "country": "Ireland"
     },
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-10-01",
+        "stage": "Early VC",
+        "amountEur": 9100000,
+        "investors": [
+          "News Corp"
+        ],
+        "url": "https://funding.tech.eu/deals/056CF1EF-0B05-4AF0-A5EB-08D91092C887"
+      },
+      {
+        "date": "2011-12-01",
+        "stage": "Early VC",
+        "amountEur": null,
+        "investors": [
+          "ACT Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/AA53ADFD-CF15-4673-A5EA-08D91092C887"
+      },
+      {
+        "date": "2011-10-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/0914C1F1-3C51-4502-A5E9-08D91092C887"
+      }
+    ]
   },
   {
     "id": "sosv-silicon-republic",
@@ -3135,6 +3192,9 @@
     "alsoIn": [
       "eic"
     ],
+    "sameAs": [
+      "eic-ostoform"
+    ],
     "rounds": [
       {
         "date": "2021-10-26",
@@ -3216,6 +3276,9 @@
     "country": "Ireland",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-metabolomic-diagnostics"
     ]
   },
   {
@@ -3587,6 +3650,9 @@
     "country": "Ireland",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-croivalve"
     ],
     "rounds": [
       {
@@ -4170,6 +4236,73 @@
     "alsoIn": []
   },
   {
+    "id": "cdl-equal1",
+    "source": "cdl",
+    "name": "Equal1",
+    "description": "Equal1 is developing a full-stack quantum computer based on spin-qubits produced on existing semiconductor processes, integrating support, readout and error correction electronics on the same chip as the qubit array. When mapping data between classical and quantum systems, data bandwidth and speed become limited, preventing large-scale use cases. Equal1’s solution integrates optimized embedded software, electronics, and cryomechanical systems to enhance bandwidth and speed. Having quantum and classical resources on the same chip enables the creation of compact and accessible processors.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/equal1.jpg",
+    "website": "https://www.equal1.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/equal1/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Quantum"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Ireland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-15",
+        "stage": "",
+        "amountEur": 51617343,
+        "investors": [
+          "Atlantic Bridge",
+          "Elkstone",
+          "Enterprise Ireland",
+          "Ireland Strategic Investment Fund (ISIF)",
+          "Matterwave Ventures",
+          "the European Innovation Council Fund (EICF)",
+          "TNO Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/946379C1-AE1A-4D95-BD37-806003091FA0"
+      },
+      {
+        "date": "2025-02-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "TNO"
+        ],
+        "url": "https://funding.tech.eu/deals/D9DCE05A-F4D6-46AE-84A6-C801D8396360"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 23,
+      "times": 3.9
+    }
+  },
+  {
     "id": "cdl-lios",
     "source": "cdl",
     "name": "Lios",
@@ -4205,7 +4338,159 @@
     "country": "Ireland",
     "alsoIn": [
       "sosv"
+    ],
+    "sameAs": [
+      "sosv-lios"
     ]
+  },
+  {
+    "id": "cdl-xocean",
+    "source": "cdl",
+    "name": "XOCEAN",
+    "description": "XOCEAN offers fixed price, turnkey data collection services to marine surveyors, companies, and agencies using satellite-controlled unmanned surface vessels (USVs). From mapping the seabed to environmental monitoring, the platform operates 24/7, accelerating project delivery at one-third the cost of conventional methods.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2019/06/XOcean-Company.png",
+    "website": "http://xocean.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/xocean/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "Creative Destruction Lab Atlantic",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Ireland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-01-09",
+        "stage": "",
+        "amountEur": 115000000,
+        "investors": [
+          "1GT fund",
+          "CC Industries",
+          "Climate Investment",
+          "S2G Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5B8C56A2-B52E-499B-831E-EA118F241C2B"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "",
+        "amountEur": 7900000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/8CDEE1D9-BE95-4AC3-E020-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "startx-neurovalens",
+    "source": "startx",
+    "name": "Neurovalens",
+    "description": "",
+    "logo": "https://startx.com/system/companies/logos/000/001/425/medium/Neurovalens-Logo.jpg?1734349092",
+    "website": "http://neurovalens.com",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Ireland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-08-20",
+        "stage": "",
+        "amountEur": 6940428,
+        "investors": [
+          "Angel Co-Fund",
+          "Innovation Ulster",
+          "Investment Fund for Northern Ireland (IFNI)",
+          "IQ Capital",
+          "Whiterock"
+        ],
+        "url": "https://funding.tech.eu/deals/6F2AA507-4F4C-4C67-B534-7CF9C879E632"
+      },
+      {
+        "date": "2024-04-08",
+        "stage": "",
+        "amountEur": 2447695,
+        "investors": [
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/414633AA-5264-449B-876F-FB19B9AE715B"
+      },
+      {
+        "date": "2020-07-20",
+        "stage": "",
+        "amountEur": 5599596,
+        "investors": [
+          "IQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/C17AAF17-0283-44AA-EC8A-08D91092C887"
+      },
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 5400000,
+        "investors": [
+          "Wharton Asset Management"
+        ],
+        "url": "https://funding.tech.eu/deals/CC14E364-05BC-4118-EC89-08D91092C887"
+      },
+      {
+        "date": "2017-06-20",
+        "stage": "Seed",
+        "amountEur": 1256884,
+        "investors": [
+          "Angel CoFund",
+          "Beltrae Partners",
+          "techstart NI"
+        ],
+        "url": "https://funding.tech.eu/deals/C3ED5A6C-8DED-493A-EC88-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "id": "eic-akara-robotics",
@@ -4256,6 +4541,9 @@
     "country": "Ireland",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-akara-robotics"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -4800,6 +5088,9 @@
     "country": "Ireland",
     "alsoIn": [
       "sosv"
+    ],
+    "sameAs": [
+      "sosv-ostoform"
     ],
     "rounds": [
       {
@@ -5510,6 +5801,9 @@
     "country": "Ireland",
     "alsoIn": [
       "sosv"
+    ],
+    "sameAs": [
+      "sosv-croivalve"
     ],
     "rounds": [
       {
@@ -6316,6 +6610,9 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-nuritas"
+    ],
     "rounds": [
       {
         "date": "2021-11-15",
@@ -6713,6 +7010,9 @@
     "country": "Ireland",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-swiftcomply"
     ]
   },
   {
@@ -7088,6 +7388,9 @@
     "country": "Ireland",
     "alsoIn": [
       "sosv"
+    ],
+    "sameAs": [
+      "sosv-metabolomic-diagnostics"
     ]
   },
   {
@@ -7601,6 +7904,9 @@
     "country": "Ireland",
     "alsoIn": [
       "techstars"
+    ],
+    "sameAs": [
+      "techstars-geowox"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

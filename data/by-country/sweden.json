@@ -457,7 +457,20 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2014-10-01",
+        "stage": "Debt",
+        "amountEur": 79472,
+        "investors": [
+          "Disney Accelerator",
+          "Right Side Capital Management",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/65BA2CF2-11CA-4132-A58D-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-tinitell",
@@ -2275,6 +2288,9 @@
     "alsoIn": [
       "cdl"
     ],
+    "sameAs": [
+      "cdl-arkion"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -2836,6 +2852,57 @@
     ]
   },
   {
+    "id": "antler-endform",
+    "source": "antler",
+    "name": "Endform",
+    "description": "End to end Playwright tests",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fa5f19fa83db08f6db6fb.png&w=1080&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
+    "website": "https://endform.dev/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise Software & SaaS"
+    ],
+    "year": "",
+    "program": "Antler",
+    "programSlugs": [
+      "antler"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-07",
+    "country": "Sweden",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-03-31",
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "Alliance VC",
+          "Angel Investors",
+          "Antler",
+          "First Fellow Partners",
+          "Greens Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/34FF16FE-17EE-407A-A4A3-1A30F9CB2D7C"
+      }
+    ]
+  },
+  {
     "id": "antler-equality-check",
     "source": "antler",
     "name": "Equality Check",
@@ -2978,6 +3045,55 @@
     },
     "country": "Sweden",
     "alsoIn": []
+  },
+  {
+    "id": "antler-hedda",
+    "source": "antler",
+    "name": "Hedda",
+    "description": "AI bid procurement platform",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F9c69f75a0442ec8b171b.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
+    "website": "https://www.hedda.ai/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise Software & SaaS"
+    ],
+    "year": "",
+    "program": "Antler",
+    "programSlugs": [
+      "antler"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-07",
+    "country": "Sweden",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-09-25",
+        "stage": "Pre-Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "Antler",
+          "WaveVentures",
+          "Zenith Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/D892E1B1-5E13-43A0-921A-6E77F518F93B"
+      }
+    ]
   },
   {
     "id": "antler-hypertype",
@@ -3617,6 +3733,57 @@
     "contactEmail": "hello@pryvx.com"
   },
   {
+    "id": "antler-solvapay",
+    "source": "antler",
+    "name": "SolvaPay",
+    "description": "Add payments to your AI agent, workflow or app with SolvaPay. Integrate in 5 minutes.",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F685781d6bb314e52d36c.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
+    "website": "https://solvapay.com/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Antler",
+    "programSlugs": [
+      "antler"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/solvapay",
+      "twitter": "https://x.com/solvapay",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-07",
+    "country": "Sweden",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@solvapay.com",
+    "rounds": [
+      {
+        "date": "2026-04-15",
+        "stage": "Pre-Seed",
+        "amountEur": 2400000,
+        "investors": [
+          "Antler",
+          "Greens Ventures",
+          "MS&AD Ventures",
+          "Redstone"
+        ],
+        "url": "https://funding.tech.eu/deals/1328781F-B856-46F1-98F8-16CF70AD8FB8"
+      }
+    ]
+  },
+  {
     "id": "antler-sortrace",
     "source": "antler",
     "name": "Sortrace",
@@ -3817,6 +3984,63 @@
         "amountEur": 2374044,
         "investors": [],
         "url": "https://funding.tech.eu/deals/A2464BE7-9BC6-47F0-95DB-4653C7852CBE"
+      }
+    ]
+  },
+  {
+    "id": "antler-tonada",
+    "source": "antler",
+    "name": "Tonada",
+    "description": "Tonada generates 100% original, royalty-free music for brands that adapts in real time to your environment. Zero PRO fees, zero royalties. Just one subscription.",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F659d93e71f2607cc8170.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
+    "website": "https://www.tonada.com/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ConsumerTech"
+    ],
+    "year": "",
+    "program": "Antler",
+    "programSlugs": [
+      "antler"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tonadaai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-07",
+    "country": "Sweden",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-05-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Angel Investors",
+          "Antler",
+          "Dora Palfi Osika",
+          "Guillermo Rauch",
+          "Ingrid Bojner",
+          "Karaoke Club",
+          "Mattias Miksche",
+          "RTP Global",
+          "Spintop Ventures",
+          "Triple A VC",
+          "undisclosed investors"
+        ],
+        "url": "https://funding.tech.eu/deals/F180E2BA-4C7B-4F96-B24D-F5FD367550F8"
       }
     ]
   },
@@ -4456,7 +4680,38 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/833197DF-2686-4169-C90D-08D91092C887"
+      },
+      {
+        "date": "2017-07-01",
+        "stage": "Seed",
+        "amountEur": 876271,
+        "investors": [
+          "Soläng Invest",
+          "Spintop Ventures",
+          "Victor & Victor"
+        ],
+        "url": "https://funding.tech.eu/deals/84AB3D37-A4BB-4E99-C90C-08D91092C887"
+      },
+      {
+        "date": "2016-12-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Capital A Partners",
+          "Plus 8 Equity",
+          "Spintop Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/373558C6-E4BB-4CE0-C90B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-campanja",
@@ -4503,7 +4758,30 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2014-02-01",
+        "stage": "Series A",
+        "amountEur": 3699319,
+        "investors": [
+          "David Axmark",
+          "Draper Esprit",
+          "Hoxton Ventures",
+          "Ram Shiram"
+        ],
+        "url": "https://funding.tech.eu/deals/AF89169B-6CE9-4103-927F-08D91092C887"
+      },
+      {
+        "date": "2012-06-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Hoxton Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F8DAA49F-02F6-4C7E-927E-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-gardskapital",
@@ -4834,6 +5112,9 @@
     "alsoIn": [
       "eic"
     ],
+    "sameAs": [
+      "eic-embedl"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "embedl.com",
@@ -4952,6 +5233,9 @@
     "country": "Sweden",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-elonroad"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -5186,7 +5470,40 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series C",
+        "amountEur": 4366812,
+        "investors": [
+          "Balderton Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/20E27AFC-8E29-4313-D866-08D91092C887"
+      },
+      {
+        "date": "2016-07-01",
+        "stage": "Series B",
+        "amountEur": 9100000,
+        "investors": [
+          "Bauer Media",
+          "Draper Esprit",
+          "Nokia Growth Partners",
+          "SparkLabs Global Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/89E8F7DF-AA36-47E3-D865-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Series A",
+        "amountEur": 4859298,
+        "investors": [
+          "Bauer Media",
+          "SparkLabs Global Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C3DFF227-54EF-4B0B-D864-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-westra-materials",
@@ -5225,6 +5542,9 @@
     "country": "Sweden",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-westra-materials"
     ]
   },
   {
@@ -5781,6 +6101,75 @@
     "alsoIn": []
   },
   {
+    "id": "cdl-acorai",
+    "source": "cdl",
+    "name": "Acorai",
+    "description": "Acorai has developed a non-invasive intracardiac pressure monitoring device to improve heart failure management. The intracardiac pressures are the single most important vital signs for managing heart failure patients but are only available through invasive methods on the market today. The Acorai Heart Monitor is built on a multi-sensor hardware architecture and machine learning models trained on deep proprietary clinical datasets. Through unparalleled accuracy and robustness Acorai is able to improve patient outcomes and reduce the global burden of heart failure.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Acorai-Logo.png",
+    "website": "https://acorai.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/acorai/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Berlin",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-12-02",
+        "stage": "",
+        "amountEur": 4200000,
+        "investors": [
+          "European Innovation Council (EIC) Fund",
+          "Private investor",
+          "Taiwan Medical University"
+        ],
+        "url": "https://funding.tech.eu/deals/401074FA-9AA2-4655-9083-6D07F63EB6D1"
+      },
+      {
+        "date": "2024-01-22",
+        "stage": "",
+        "amountEur": 3673095,
+        "investors": [
+          "CerraCap Ventures",
+          "KHP Ventures",
+          "the Carma Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/F79D9859-4F6A-4783-BB8F-88444BD94E6F"
+      },
+      {
+        "date": "2023-11-14",
+        "stage": "Grant",
+        "amountEur": 2300000,
+        "investors": [
+          "European Commission"
+        ],
+        "url": "https://funding.tech.eu/deals/06954346-1C65-4756-9CB5-4F40322DC0EF"
+      }
+    ]
+  },
+  {
     "id": "cdl-airforestry",
     "source": "cdl",
     "name": "AirForestry",
@@ -5816,6 +6205,9 @@
     "country": "Sweden",
     "alsoIn": [
       "eic"
+    ],
+    "sameAs": [
+      "eic-airforestry"
     ],
     "rounds": [
       {
@@ -5889,6 +6281,9 @@
     "alsoIn": [
       "antler"
     ],
+    "sameAs": [
+      "antler-arkion"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5929,6 +6324,246 @@
         "url": "https://funding.tech.eu/deals/7A400D5C-D981-49AB-FC2A-08D91092C887"
       }
     ]
+  },
+  {
+    "id": "cdl-monava",
+    "source": "cdl",
+    "name": "Monava",
+    "description": "Monava uses patent pending acoustic technology to develop the next generation of drone detection sensors by “seeing” any sound source nearby. This acoustic-based approach is cost-effective and scalable, allowing rapid deployment over large surveillance areas without reliance on expensive or complex sensor setups. Through accurate and immediate threat detection, the solution supports timely mitigation measures to protect lives and infrastructure from drone-related risks.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/08/monava-cdl.jpg",
+    "website": "https://www.monava.io/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/monava/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Digital Society"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Estonia",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-08-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Foundry Ventures",
+          "Gungnir Capital",
+          "Hede Capital Partners AB"
+        ],
+        "url": "https://funding.tech.eu/deals/451AECB4-FE6C-48ED-9E0E-6483D9B74332"
+      }
+    ]
+  },
+  {
+    "id": "cdl-paebbl",
+    "source": "cdl",
+    "name": "Paebbl",
+    "description": "Paebbl is a CO2 repurposing company. They turn CO2 into fillers that can store CO2 in products the world needs such as paper and construction materials.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/06/Paebbl-Logo.png",
+    "website": "https://www.paebbl.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/paebbl/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-10-09",
+        "stage": "Series A",
+        "amountEur": 22816464,
+        "investors": [
+          "2050 VC",
+          "Aurum Impact",
+          "Capnamic",
+          "Grantham Foundation",
+          "Holcim",
+          "Jan-Hendrik Goldbeck",
+          "Pale Blue Dot",
+          "The Climate Pledge Fund (Amazon)"
+        ],
+        "url": "https://funding.tech.eu/deals/2A094261-F34B-458F-8FD3-259DAC4DB6A0"
+      },
+      {
+        "date": "2022-10-25",
+        "stage": "Seed",
+        "amountEur": 8000000,
+        "investors": [
+          "Evergreen ' 2050 ' fund",
+          "Grantham Foundation",
+          "Pale Blue Dot",
+          "Walerud Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5E2A9412-A232-4773-807C-37D22A4EB7D2"
+      }
+    ]
+  },
+  {
+    "id": "seedcamp-vessla",
+    "source": "seedcamp",
+    "name": "Vessla",
+    "description": "Agentic OS for facility management operations",
+    "logo": "",
+    "website": "http://vessla.ai",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Enterprise"
+    ],
+    "year": 2026,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-10-19",
+        "stage": "Pre-Seed",
+        "amountEur": 2939866,
+        "investors": [
+          "Angel Investors",
+          "Fredrik Hjelm",
+          "Inception Fund",
+          "Lukas Saari",
+          "Seedcamp",
+          "Tiny VC"
+        ],
+        "url": "https://funding.tech.eu/deals/ADB068D8-48DC-4CFD-8D87-46ED6C89FEA4"
+      }
+    ]
+  },
+  {
+    "id": "seedcamp-rerun",
+    "source": "seedcamp",
+    "name": "Rerun",
+    "description": "Open-source visualiser and data infrastructure platform built for Physical AI, robotics, and spatial computing",
+    "logo": "",
+    "website": "http://rerun.io",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools",
+      "AI"
+    ],
+    "year": 2022,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-03-21",
+        "stage": "Seed",
+        "amountEur": 15600000,
+        "investors": [
+          "Costanoa Ventures",
+          "Eric Jang",
+          "Guillermo Rauch",
+          "Nicolas Dessaigne",
+          "Oliver Cameron",
+          "Point Nine",
+          "Seedcamp",
+          "Sunflower Capital",
+          "Wes McKinney"
+        ],
+        "url": "https://funding.tech.eu/deals/1F1981AA-2035-4735-A628-A64436EAC8FB"
+      },
+      {
+        "date": "2022-06-21",
+        "stage": "",
+        "amountEur": 3033175,
+        "investors": [
+          "Angel Investors",
+          "Costanoa Ventures",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/49EB3FD6-B46D-402D-8D38-55D6B9F88F04"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "id": "eic-kasi-technologies",
@@ -6893,6 +7528,9 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "sameAs": [
+      "plugandplay-embedl"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "embedl.com",
@@ -6984,6 +7622,9 @@
     "country": "Sweden",
     "alsoIn": [
       "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-elonroad"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -8051,6 +8692,9 @@
     "alsoIn": [
       "cdl"
     ],
+    "sameAs": [
+      "cdl-airforestry"
+    ],
     "rounds": [
       {
         "date": "2024-10-10",
@@ -8081,7 +8725,12 @@
         ],
         "url": "https://funding.tech.eu/deals/72347BBF-9834-411F-8CF6-282F30871A5D"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "id": "eic-pixelgen-technologies",
@@ -8512,6 +9161,9 @@
     "country": "Sweden",
     "alsoIn": [
       "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-westra-materials"
     ]
   },
   {

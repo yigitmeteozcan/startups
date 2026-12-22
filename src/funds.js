@@ -7,6 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 const { fold, themesOf, STAGE_OF } = require('../docs/match');
+const { oneRoundEach } = require('./unique');
 
 const MIN_ROUNDS = 3;
 
@@ -89,7 +90,7 @@ function buildFunds(rounds, { min = MIN_ROUNDS } = {}) {
 
 function writeFunds(dataDir, rounds) {
   if (!(rounds || []).length) return [];
-  const funds = buildFunds(rounds);
+  const funds = buildFunds(oneRoundEach(rounds));
   fs.writeFileSync(path.join(dataDir, 'funds.json'), `[\n${funds.map((f) => JSON.stringify(f)).join(',\n')}\n]\n`);
   return funds;
 }

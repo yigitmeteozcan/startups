@@ -15,19 +15,19 @@
 <meta name="author" content="Paperfinch" />
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#1827aa" />
-<title>Startup Portfolios Explorer — 31,000+ accelerator-backed startups</title>
-<meta name="description" content="Search, filter and export 31,000+ startups from 26 accelerators worldwide: Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Seedcamp, Creative Destruction Lab, Startmate, Astana Hub and more — with founders, industries, countries and exits. Free open dataset and API." />
+<title>Paperfinch Lite: 29,000+ accelerator-backed startups, free and open</title>
+<meta name="description" content="Search, filter and export 29,000+ startups from 26 accelerators worldwide: Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Seedcamp, Creative Destruction Lab, Startmate, Astana Hub and more — with founders, industries, countries and exits. Free open dataset and API." />
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Startup Portfolios API" />
-<meta property="og:title" content="Startup Portfolios Explorer — 31,000+ accelerator-backed startups" />
+<meta property="og:site_name" content="Paperfinch Lite" />
+<meta property="og:title" content="Paperfinch Lite: 29,000+ accelerator-backed startups, free and open" />
 <meta property="og:description" content="Search, filter and export the portfolios of 26 accelerators worldwide: Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Seedcamp, Creative Destruction Lab, Startmate, Astana Hub and more. Free JSON / CSV / Excel API, updated daily." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-preview.png" />
 <meta property="og:image:width" content="1280" />
 <meta property="og:image:height" content="640" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Startup Portfolios Explorer — 31,000+ accelerator-backed startups" />
+<meta name="twitter:title" content="Paperfinch Lite: 29,000+ accelerator-backed startups, free and open" />
 <meta name="twitter:description" content="The portfolios of 26 accelerators worldwide, from YC and Techstars to Seedcamp, Startmate and Astana Hub — searchable, filterable, exportable. Free open API." />
 <meta name="twitter:image" content="https://yigitmeteozcan.github.io/startups/social-preview.png" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -36,6 +36,7 @@
 <link rel="preload" href="first.json" as="fetch" crossorigin />
 <link rel="stylesheet" href="style.css" />
 <script src="ui.js" defer></script>
+<script src="full.js" defer></script>
 <script src="match.js" defer></script>
 <script src="find.js" defer></script>
 <script src="follow.js" defer></script>
@@ -43,6 +44,7 @@
 <script src="tips.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="live.js" defer></script>
+<script src="play.js" defer></script>
 <script src="pipeline.js" defer></script>
 <script src="note.js" defer></script>
 <script src="profile.js" defer></script>
@@ -52,23 +54,26 @@
 <body>
 <a class="skip" href="#results">Skip to results</a>
 <div class="menubar" id="menubar">
-  <a class="mb-brand" href="./"><span class="glyph" aria-hidden="true"></span><b>Startup Portfolios</b></a>
+  <a class="mb-brand" href="./" title="Paperfinch Lite: free and open startup data"><span class="pf-mark" aria-hidden="true"></span><b>Paperfinch <i>Lite</i></b></a>
   <nav class="mb-nav" aria-label="Sections">
     <a href="today.html">Today</a>
     <a href="./" aria-current="page">Startups</a>
     <a href="raise.html">Raise radar</a>
+    <a href="movers.html">Movers</a>
     <a href="projects.html">Early projects</a>
     <a href="scout.html">Scouting</a>
     <a href="thesis.html">Thesis match</a>
     <a href="investors.html">Investors</a>
     <a href="funding.html">Funding rounds</a>
     <a href="events.html">Hackathons &amp; calls</a>
+    <a href="play.html">Daily game</a>
     <a href="trends.html">Trends</a>
     <a href="week.html">This week</a>
   </nav>
   <div class="mb-side">
     <a class="mb-link" href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
     <a class="mb-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star<span> on GitHub</span></a>
+    <a class="mb-full" data-full href="https://cal.com/paperfinch/demo?utm_source=startup-portfolios&amp;utm_medium=menu" target="_blank" rel="noopener" aria-haspopup="dialog">See the full one</a>
   </div>
 </div>
 <aside class="live" id="live" aria-label="Latest changes"></aside>
@@ -78,7 +83,8 @@
   <h1>Find startups <span class="u">before they raise.</span></h1>
   <div class="stats" id="stats" aria-label="Dataset totals"></div>
 
-  <nav class="next" id="next" aria-label="May raise next"><a class="next-ask" href="raise.html" title="Our estimate from announced rounds. Of the 100 best odds on five days in the past, one in five raised within six months, against one in 17 of all">Who raises next? <small>6-month odds</small></a></nav>
+  <nav class="next" id="next" aria-label="May raise next"><a class="next-ask" href="raise.html?phase=early">Who raises next? <small>6-month odds</small></a></nav>
+  <div class="quiz" id="quiz" role="group" aria-label="Would you have backed it?"><b class="quiz-head">Would you have backed it?</b></div>
 
   <div class="search-row search-one">
     <label class="sr-only" for="q">Search companies</label>
@@ -244,7 +250,8 @@
     <p>Free and open: <a href="https://github.com/yigitmeteozcan/startups">JSON, CSV and Excel API</a>, updated daily.</p>
   </div>
   <div class="made">
-    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">Like three more associates on your team</span></a>
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener"><span><b>Paperfinch Lite</b>, made by</span><span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">Like three more associates on your team</span></a>
+    <a data-full href="https://cal.com/paperfinch/demo?utm_source=startup-portfolios&amp;utm_medium=footer" target="_blank" rel="noopener" aria-haspopup="dialog">See the full one</a>
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>

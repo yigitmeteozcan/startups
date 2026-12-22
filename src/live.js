@@ -4,6 +4,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { oneRoundEach } = require('./unique');
 const { lastDay } = require('./events');
 const { xmlEscape } = require('./xml');
 
@@ -22,7 +23,7 @@ function euros(n) {
 // "Turkey" reads fine after "from"; these need "the".
 const from = (c) => (/^(United|Netherlands|Philippines|Bahamas|Czech Republic|Dominican Republic)/.test(c) ? `the ${c}` : c);
 
-function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, labels = {}, now = new Date() }) {
+function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, game = null, labels = {}, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - DAYS * 86400000);
   const label = (s) => labels[s] || s;
@@ -53,7 +54,7 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     });
 
   // Rounds of the last days: companies in this dataset first, then the largest.
-  const recent = rounds.filter((r) => r.date > since && r.date <= today);
+  const recent = oneRoundEach(rounds.filter((r) => r.date > since && r.date <= today));
   const funded = recent
     .filter((r) => r.amountEur || (r.portfolio || []).length)
     .sort((a, b) => ((b.portfolio || []).length > 0) - ((a.portfolio || []).length > 0) || (b.amountEur || 0) - (a.amountEur || 0))
@@ -91,7 +92,7 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
 
   // Startups with the best odds of a new round, in our own portfolios first.
   const line = (t, max = 96) => (t.length <= max ? t : `${t.slice(0, max).replace(/\s+\S*$/, '')}…`);
-  const watch = ((raise && raise.startups) || []).slice(0, 60).sort((a, b) => !!b.id - !!a.id || b.chance - a.chance).slice(0, 7).map((x) => ({
+  const watch = ((raise && raise.startups) || []).filter((x) => x.phase !== 'later').sort((a, b) => b.chance - a.chance).slice(0, 60).sort((a, b) => !!b.id - !!a.id || b.chance - a.chance).slice(0, 7).map((x) => ({
     type: 'raise', date: today, country: x.country, count: 1,
     text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} may raise soon: ${x.times} times the usual chance`,
     url: `raise.html?q=${encodeURIComponent(x.company)}`,
@@ -104,17 +105,30 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     .sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 6).map((x) => ({
       type: 'project', date: x.pushedAt, country: '', count: 1, text: line(`${x.name}, ${x.result === 'winner' ? 'a winner' : 'a finalist'} of ${x.event}, is still building`), url: `projects.html?q=${encodeURIComponent(x.name)}`,
     }));
+  // Who is starred, talked about or started hiring this week.
+  const M = movers || {};
+  const n = (x) => Number(x).toLocaleString('en-US');
+  const turns = (...lists) => Array.from({ length: Math.max(0, ...lists.map((l) => l.length)) }, (_, i) => lists.map((l) => l[i]).filter(Boolean)).flat();
+  const moving = turns(
+    (M.stars || []).filter((x) => x.gain >= 50).slice(0, 4).map((x) => ({ id: x.id, text: `${x.company}’s “${x.repo.split('/')[1]}” got ${n(x.gain)} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} ${x.days === 1 ? 'day' : 'days'}`}`, at: 'stars' })),
+    (M.talk || []).filter((x) => x.points >= 40).slice(0, 4).map((x) => ({ id: x.id, text: line(`${x.company} on Hacker News, ${n(x.points)} points: ${x.stories[0].title}`), at: 'talk' })),
+    (M.hiring || []).filter((x) => x.roles >= 3).slice(0, 4).map((x) => ({ id: x.id, text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} started hiring: ${n(x.roles)} open jobs`, at: 'hiring' })),
+  ).map((x) => ({ type: 'mover', date: today, country: '', count: 1, text: x.text, url: `startup.html?id=${encodeURIComponent(x.id)}` }));
+  const five = game && game.days && game.days[today];
+  const quiz = five ? [{ type: 'play', date: today, country: '', count: 1, text: `${five[1].year}: “${five[1].text}.” Would you have backed it?`, url: 'play.html' }] : [];
+
   const sum = recent.reduce((n, r) => n + (r.amountEur || 0), 0);
   const total = recent.length ? [{ type: 'total', date: today, country: '', count: recent.length, text: `${recent.length} rounds in Europe, ${euros(sum)} raised in seven days`, url: 'week.html' }] : [];
   const morning = [{ type: 'morning', date: today, country: '', count: 1, text: 'Have your own ChatGPT read this to you every morning', url: 'today.html?morning=all' }];
 
   // Take turns, so the bar doesn't read like one long list. What somebody did
   // comes first; with nothing new there is no bar, whatever else there is to say.
-  const queues = [added.slice(0, 10), funded, launched, watch, granted, upcoming, building];
+  const queues = [funded, moving, added.slice(0, 10), watch, launched, granted, upcoming, building];
   const items = [];
   if (added.length || funded.length || upcoming.length) {
     while (items.length < MAX_ITEMS && queues.some((q) => q.length)) for (const q of queues) if (q.length) items.push(q.shift());
-    items.splice(3, 0, ...total);
+    items.splice(2, 0, ...quiz);
+    items.splice(5, 0, ...total);
     items.splice(8, 0, ...morning);
     items.splice(18, 0, { type: 'card', date: today, country: '', count: 1, text: 'What kind of fund are you? Get your card: rank, type and who you back', url: 'investors.html?card=' });
   }
@@ -179,7 +193,7 @@ function toFundingFeed(rounds, { labels = {}, now = new Date() } = {}) {
 
 function writeLive(dataDir, input) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')); } catch (_) { return fallback; } };
-  const live = buildLive({ launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), ...input });
+  const live = buildLive({ launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), movers: read('movers.json', null), game: read('game.json', null), ...input });
   if ((input.rounds || []).length) fs.writeFileSync(path.join(dataDir, 'funding.xml'), toFundingFeed(input.rounds, input));
   fs.writeFileSync(path.join(dataDir, 'live.json'), `${JSON.stringify(live, null, 1)}\n`);
   return live;

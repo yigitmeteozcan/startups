@@ -10,8 +10,8 @@
   if (!bar) return;
   const EVERY = 5500;
   const REFRESH = 10 * 60 * 1000;
-  const KINDS = { added: "New", round: "Funding", grant: "US grant", event: "Coming up", raise: "Watch", launch: "Launched", project: "Building", total: "This week", morning: "For you", card: "For you" };
-  const UNDATED = new Set(["raise", "total", "morning", "card"]);
+  const KINDS = { added: "New", round: "Funding", grant: "US grant", event: "Coming up", raise: "Watch", launch: "Launched", project: "Building", total: "This week", morning: "For you", card: "For you", mover: "Moving", play: "Today’s five" };
+  const UNDATED = new Set(["raise", "total", "morning", "card", "mover", "play"]);
 
   const store = {
     get: () => { try { return Number(localStorage.getItem("live-closed")) || 0; } catch (_) { return 0; } },
@@ -34,7 +34,7 @@
   const close = h("button", { type: "button", class: "live-btn", "aria-label": "Hide this bar for a day" }, "✕");
 
   // Only links within this site, as written by src/live.js.
-  const inSite = (u) => (/^(\.\/|(funding|events|startup|week|raise|projects|today|investors)\.html)(\?[^#]*)?$/.test(u) ? u : "./");
+  const inSite = (u) => (/^(\.\/|(funding|events|startup|week|raise|projects|today|investors|movers|play)\.html)(\?[^#]*)?$/.test(u) ? u : "./");
 
   function show(n) {
     i = (n + items.length) % items.length;

@@ -106,7 +106,7 @@
   function apply({ keepPage = false } = {}) {
     drawBrief();
     const empty = M.isEmpty(t);
-    if (companies) ranked = empty ? [] : M.rank(companies, t);
+    if (companies) ranked = empty ? [] : M.rank(companies, t, { once: true });
     if (!keepPage) page = 0;
     const param = M.toParam(t);
     const q = param ? `?${new URLSearchParams({ thesis: param })}` : "";

@@ -15,6 +15,8 @@ const { markNew } = require('./newness');
 const { applyYcPages, jobsAndNews, loadPages } = require('./sources/yc-pages');
 const { applyWebsites, loadWebsites } = require('./websites');
 const { writeTrends } = require('./trends');
+const { countStartups, once } = require('./unique');
+const { writeGame } = require('./game');
 const { writeLeads } = require('./leads');
 const { writeFirstScreen } = require('./first-screen');
 const { writeRaise } = require('./raise');
@@ -258,6 +260,9 @@ function computeStats(companies) {
     leaderboard: buildLeaderboard(companies),
     generatedAt: new Date().toISOString(),
     total: companies.length,
+    // One that is in two portfolios counts once here.
+    startups: countStartups(companies),
+    unique: { unicorns: once(companies.filter((c) => c.isUnicorn)).length, exits: once(companies.filter((c) => c.isExit)).length },
     bySource: Object.fromEntries(countBy(companies, (c) => c.source)),
     unicorns: companies.filter((c) => c.isUnicorn).length,
     exits: companies.filter((c) => c.isExit).length,
@@ -303,7 +308,8 @@ _Auto-generated from the dataset on ${stats.generatedAt.slice(0, 10)}._
 
 | Metric | Count |
 |---|---|
-| Total companies | **${stats.total.toLocaleString()}** |
+| Startups | **${stats.startups.toLocaleString()}** |
+| Portfolio entries (a startup in two accelerators has two) | **${stats.total.toLocaleString()}** |
 | 🦄 Unicorns ($1B+) | **${stats.unicorns}** |
 | 💰 Exits | **${stats.exits}** |
 | 🌱 B Corps | **${stats.bCorps}** |
@@ -371,7 +377,13 @@ function complete(companies, rootDir = '.') {
   applyYcPages(out, pages);
   applyWebsites(out, loadWebsites(rootDir));
   shareFacts(out);
-  if (fs.existsSync(path.join(rootDir, 'data', '_state', 'funding.json'))) applyFunding(out, loadFunding(rootDir).state);
+  if (fs.existsSync(path.join(rootDir, 'data', '_state', 'funding.json'))) {
+    const { rounds, state } = loadFunding(rootDir);
+    applyFunding(out, state);
+    // A country only its funding round knows.
+    const land = new Map(rounds.flatMap((r) => (r.country ? (r.portfolio || []).map((id) => [id, r.country]) : [])));
+    for (const c of out) if (!c.country && land.has(c.id)) c.country = land.get(c.id);
+  }
   return markNew(out);
 }
 
@@ -482,6 +494,9 @@ function writeDataset(
   writeJson(path.join(base, 'leaderboard.json'), { generatedAt: stats.generatedAt, accelerators: stats.leaderboard });
   fs.writeFileSync(path.resolve(rootDir, 'STATS.md'), renderStatsMarkdown(stats));
 
+  // Five old startups a day: "Would you have backed it?"
+  const game = writeGame(base, companies);
+
   // The live bar's lines, from today's companies, rounds and events.
   const funding = readJson(path.join(base, 'funding.json'), []);
   const events = readJson(path.join(base, 'events.json'), []);
@@ -520,6 +535,9 @@ function writeDataset(
     launches: readJson(path.join(base, 'launches.json'), []).length,
     indie: readJson(path.join(base, 'indie.json'), []).length,
     grants: readJson(path.join(base, 'grants.json'), []).length,
+    movers: (({ stars = [], talk = [], hiring = [] }) => stars.length + talk.length + hiring.length)(readJson(path.join(base, 'movers.json'), {})),
+    game: Object.keys(game.days).length,
+    startups: stats.startups,
   };
   const status = buildSourceStatus(stats.bySource, sourceStatus, prevMeta, stats.generatedAt);
   const meta = buildMeta({
@@ -653,6 +671,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
     cdn: CDN_BASE,
     raw: RAW_BASE,
     total: counts.all,
+    startups: counts.startups,
     endpoints: {
       all: { count: counts.all, api: url('all.json'), csv: url('all.csv'), xlsx: url('all.xlsx') },
       unicorns: { count: counts.unicorns, api: url('unicorns.json') },
@@ -668,6 +687,8 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),
       ...(counts.grants ? { grants: { count: counts.grants, api: url('grants.json'), credit: 'NSF Award Search, public data of the US government', note: 'US startups that won an SBIR or STTR grant of the National Science Foundation since 2024, newest first.' } } : {}),
+      ...(counts.movers ? { movers: { count: counts.movers, api: url('movers.json'), note: 'Startups on the move: new GitHub stars, Hacker News stories, started hiring; counted several times a day' } } : {}),
+      ...(counts.game ? { game: { count: counts.game, api: url('game.json'), note: 'Would you have backed it? Five old startups a day, with the answers' } } : {}),
       ...(counts.indie ? { indie: { count: counts.indie, api: url('indie.json'), note: 'Independent AI startups from the open list awesome-ai-startups (CC0), newest first.' } } : {}),
       ...(counts.launches ? { launches: { count: counts.launches, api: url('launches.json'), note: 'Products shown on Hacker News that sound like a company, in the makers’ own words' } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),

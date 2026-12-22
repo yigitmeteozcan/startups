@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 22:16 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -25,6 +25,15 @@ Nothing new.
 - **Reduced** (Copenhagen, Denmark): 15% chance of a new round within 6 months, 2.6 times the usual. Last: Series A, €4M, 2026-02-20. [source](https://funding.tech.eu/deals/56FC83F2-3268-4582-909C-CB3CD7C8D631)
 - **Planet A Foods** (Munich, Germany): 15% chance of a new round within 6 months, 2.6 times the usual. Last: Series B, €28M, 2024-12-06. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-planet-a-foods) · [source](https://funding.tech.eu/deals/C0A5DEAD-8C71-4C67-B4A5-BE62106F9459)
 - And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
+
+## On the move this week (attention, not quality)
+
+- **T3 Chat** (United States): +73 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
+- **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
+- **Jinko** (France): started hiring on 2026-12-16, 2 open jobs. Travel Search & Booking Infrastructure for AI agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jinko)
+- **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
+- **Before Health** (United States): started hiring on 2026-12-12, 1 open jobs. Building the last wearable. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-before-health)
 
 ## Launched on Hacker News
 

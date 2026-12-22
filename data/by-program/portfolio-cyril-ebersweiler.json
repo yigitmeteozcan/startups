@@ -113,7 +113,29 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "stage": "Series A",
+        "amountEur": 3700000,
+        "investors": [
+          "Innovacom",
+          "SOSV"
+        ],
+        "url": "https://funding.tech.eu/deals/DBF0C55F-EEB9-4AD4-B515-08D91092C887"
+      },
+      {
+        "date": "2015-06-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "CapHorn Invest",
+          "Innovacom"
+        ],
+        "url": "https://funding.tech.eu/deals/2A6C6AF1-C7B6-4AC9-B514-08D91092C887"
+      }
+    ]
   },
   {
     "id": "sosv-formlabs",
@@ -647,6 +669,9 @@
     "country": "United States",
     "alsoIn": [
       "startx"
+    ],
+    "sameAs": [
+      "startx-shapertools"
     ]
   },
   {

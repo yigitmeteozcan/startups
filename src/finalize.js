@@ -7,6 +7,7 @@
 //   + id       stable unique key, e.g. "yc-airbnb"
 //   + country  normalized country ("USA" / "UNITED STATES" -> "United States")
 //   + alsoIn   other portfolios the same company (same website) appears in
+//   + sameAs   ids of the other records of the same company
 //   + acquirer    who bought it, when the name says so ("Swifty (acq. by Revolut)")
 //   + teamNotes   lines of a team text that are not a person ("3 patents")
 // Optional detail fields (status, teamSize, teamSizeRange, totalRaised, stage,
@@ -331,22 +332,39 @@ function assignAlsoIn(companies) {
     byDomain.get(d).push(c);
   }
   const alsoIn = new Map();
+  const sameAs = new Map();
   const unicorns = new Set();
+  const plain = (c) => String(c.name || '').normalize('NFKD').toLowerCase().replace(/\s*\(.*?\)|,?\s+(inc|ltd|llc|gmbh|corp|limited)\.?$/g, '').replace(/[^\p{L}\p{N}]/gu, '');
   for (const list of byDomain.values()) {
     const sources = new Set(list.map((c) => c.source));
-    if (sources.size < 2) continue;
+    if (sources.size < 2) {
+      // Two programmes of one accelerator: only under the same name.
+      if (list.length < 2) continue;
+      for (const c of list) {
+        const same = list.filter((o) => o !== c && plain(o) === plain(c)).map((o) => o.id);
+        if (same.length) sameAs.set(c, same);
+      }
+      continue;
+    }
     // A domain used by many companies within one source is a shared host.
     const perSource = new Map();
     for (const c of list) perSource.set(c.source, (perSource.get(c.source) || 0) + 1);
     if ([...perSource.values()].some((n) => n > 3)) continue;
     // A $1B+ valuation is the company's, whichever portfolio reports it.
     const unicorn = list.some((c) => c.isUnicorn);
+    // Two startups of one portfolio on one website: only names tell who is who.
+    const mixed = list.some((c) => list.some((o) => o.source === c.source && plain(o) !== plain(c)));
     for (const c of list) {
       if (unicorn) unicorns.add(c);
       alsoIn.set(c, [...sources].filter((s) => s !== c.source).sort());
+      const same = list.filter((o) => o !== c && (!mixed || plain(o) === plain(c))).map((o) => o.id);
+      if (same.length) sameAs.set(c, same);
     }
   }
-  return companies.map((c) => ({ ...c, isUnicorn: !!c.isUnicorn || unicorns.has(c), alsoIn: alsoIn.get(c) || [] }));
+  return companies.map(({ sameAs: _, ...c0 }, i) => {
+    const c = companies[i];
+    return { ...c0, isUnicorn: !!c.isUnicorn || unicorns.has(c), alsoIn: alsoIn.get(c) || [], ...(sameAs.has(c) ? { sameAs: sameAs.get(c) } : {}) };
+  });
 }
 
 // An old version of the Antler reader glued country, sector and year into one
@@ -395,12 +413,21 @@ function shareFacts(companies) {
   return companies;
 }
 
+// Where the portfolio doesn't say the country, the ending of the website often
+// does. Only endings that were right for at least nine in ten of the startups
+// whose country is known (.it, .fr or .id are too often just a nice name).
+const ENDINGS = { ca: 'Canada', uk: 'United Kingdom', de: 'Germany', jp: 'Japan', au: 'Australia', kr: 'South Korea', cl: 'Chile', ch: 'Switzerland', tr: 'Turkey', mx: 'Mexico', nl: 'Netherlands', dk: 'Denmark' };
+function countryOfSite(website) {
+  const d = domainOf(website);
+  return (d && !SHARED_HOSTS.has(d) && ENDINGS[d.split('.').pop()]) || '';
+}
+
 function finalizeCompanies(companies) {
   let out = splitGluedTags(dropSharedSocial(companies.map(repairCompany)));
   out = canonicalizeTags(out);
   out = out.map((c) => ({
     ...c,
-    country: deriveCountry(c),
+    country: deriveCountry(c) || countryOfSite(c.website),
     isUnicorn: !!c.isUnicorn || isKnownUnicorn(c.website),
   }));
   out = assignIds(out);

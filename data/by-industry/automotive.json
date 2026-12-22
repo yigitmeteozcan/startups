@@ -343,6 +343,9 @@
       "startx"
     ],
     "founded": 2013,
+    "sameAs": [
+      "startx-alchemy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -901,6 +904,9 @@
       "plugandplay"
     ],
     "founded": 2017,
+    "sameAs": [
+      "plugandplay-zendar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "zendar.ai"
@@ -1395,7 +1401,10 @@
     "alsoIn": [
       "techstars"
     ],
-    "founded": 2020
+    "founded": 2020,
+    "sameAs": [
+      "techstars-blink-last-mile"
+    ]
   },
   {
     "id": "yc-mecho-autotech",
@@ -1643,6 +1652,9 @@
     ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "plugandplay-revoy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2873,7 +2885,28 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-01-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "500 Startups",
+          "David Buttress",
+          "Forward Partners",
+          "Klaus Nyengaard"
+        ],
+        "url": "https://funding.tech.eu/deals/9BB03042-439C-4AB0-A699-08D91092C887"
+      },
+      {
+        "date": "2015-04-01",
+        "stage": "Seed",
+        "amountEur": 439984,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/62E485BB-987E-422B-A698-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-drover-ai",
@@ -3026,6 +3059,9 @@
     "country": "Malaysia",
     "alsoIn": [
       "sosv"
+    ],
+    "sameAs": [
+      "sosv-imotorbike"
     ]
   },
   {
@@ -3408,6 +3444,9 @@
     "country": "United States",
     "alsoIn": [
       "cdl"
+    ],
+    "sameAs": [
+      "cdl-preteckt"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

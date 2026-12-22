@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:35:36.401Z",
+  "generatedAt": "2026-12-22T22:33:57.894Z",
   "sources": [
     {
       "name": "500",
@@ -239,6 +239,7 @@
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
   "total": 31163,
+  "startups": 29772,
   "endpoints": {
     "all": {
       "count": 31163,
@@ -299,7 +300,7 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
     },
     "projects": {
-      "count": 773,
+      "count": 774,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/projects.json",
       "note": "Hackathon results as the teams state them on GitHub"
     },
@@ -308,6 +309,16 @@
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json",
       "credit": "NSF Award Search, public data of the US government",
       "note": "US startups that won an SBIR or STTR grant of the National Science Foundation since 2024, newest first."
+    },
+    "movers": {
+      "count": 66,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json",
+      "note": "Startups on the move: new GitHub stars, Hacker News stories, started hiring; counted several times a day"
+    },
+    "game": {
+      "count": 28,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/game.json",
+      "note": "Would you have backed it? Five old startups a day, with the answers"
     },
     "indie": {
       "count": 1943,
@@ -320,7 +331,7 @@
       "note": "Products shown on Hacker News that sound like a company, in the makers’ own words"
     },
     "funds": {
-      "count": 2502,
+      "count": 2501,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json",
       "credit": "Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu"
     },
@@ -5442,31 +5453,31 @@
       {
         "name": "Japan",
         "slug": "japan",
-        "count": 3123,
+        "count": 3124,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json"
       },
       {
         "name": "United Kingdom",
         "slug": "united-kingdom",
-        "count": 1416,
+        "count": 1493,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json"
       },
       {
         "name": "Canada",
         "slug": "canada",
-        "count": 920,
+        "count": 1036,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json"
       },
       {
         "name": "Germany",
         "slug": "germany",
-        "count": 649,
+        "count": 673,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/germany.json"
       },
       {
         "name": "France",
         "slug": "france",
-        "count": 627,
+        "count": 646,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/france.json"
       },
       {
@@ -5484,7 +5495,7 @@
       {
         "name": "Spain",
         "slug": "spain",
-        "count": 440,
+        "count": 444,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/spain.json"
       },
       {
@@ -5496,20 +5507,26 @@
       {
         "name": "South Korea",
         "slug": "south-korea",
-        "count": 367,
+        "count": 368,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/south-korea.json"
       },
       {
         "name": "Netherlands",
         "slug": "netherlands",
-        "count": 303,
+        "count": 310,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/netherlands.json"
       },
       {
         "name": "Italy",
         "slug": "italy",
-        "count": 301,
+        "count": 305,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/italy.json"
+      },
+      {
+        "name": "Australia",
+        "slug": "australia",
+        "count": 298,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/australia.json"
       },
       {
         "name": "Turkey",
@@ -5520,25 +5537,19 @@
       {
         "name": "Mexico",
         "slug": "mexico",
-        "count": 249,
+        "count": 254,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/mexico.json"
-      },
-      {
-        "name": "Australia",
-        "slug": "australia",
-        "count": 245,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/australia.json"
       },
       {
         "name": "Sweden",
         "slug": "sweden",
-        "count": 234,
+        "count": 243,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/sweden.json"
       },
       {
         "name": "Denmark",
         "slug": "denmark",
-        "count": 193,
+        "count": 198,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/denmark.json"
       },
       {
@@ -5550,19 +5561,19 @@
       {
         "name": "Ireland",
         "slug": "ireland",
-        "count": 162,
+        "count": 165,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/ireland.json"
       },
       {
         "name": "Finland",
         "slug": "finland",
-        "count": 159,
+        "count": 160,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/finland.json"
       },
       {
         "name": "Norway",
         "slug": "norway",
-        "count": 156,
+        "count": 158,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/norway.json"
       },
       {
@@ -5574,7 +5585,7 @@
       {
         "name": "Estonia",
         "slug": "estonia",
-        "count": 137,
+        "count": 141,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/estonia.json"
       },
       {
@@ -5584,16 +5595,16 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/indonesia.json"
       },
       {
+        "name": "Switzerland",
+        "slug": "switzerland",
+        "count": 131,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/switzerland.json"
+      },
+      {
         "name": "Brazil",
         "slug": "brazil",
         "count": 126,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/brazil.json"
-      },
-      {
-        "name": "Switzerland",
-        "slug": "switzerland",
-        "count": 123,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/switzerland.json"
       },
       {
         "name": "China",
@@ -5616,7 +5627,7 @@
       {
         "name": "Chile",
         "slug": "chile",
-        "count": 98,
+        "count": 99,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/chile.json"
       },
       {
@@ -5640,20 +5651,20 @@
       {
         "name": "Belgium",
         "slug": "belgium",
-        "count": 80,
+        "count": 83,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/belgium.json"
+      },
+      {
+        "name": "Austria",
+        "slug": "austria",
+        "count": 81,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/austria.json"
       },
       {
         "name": "Egypt",
         "slug": "egypt",
         "count": 79,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/egypt.json"
-      },
-      {
-        "name": "Austria",
-        "slug": "austria",
-        "count": 78,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/austria.json"
       },
       {
         "name": "Kenya",
@@ -5664,7 +5675,7 @@
       {
         "name": "Poland",
         "slug": "poland",
-        "count": 63,
+        "count": 64,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/poland.json"
       },
       {
@@ -5764,6 +5775,12 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/iceland.json"
       },
       {
+        "name": "Ukraine",
+        "slug": "ukraine",
+        "count": 20,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/ukraine.json"
+      },
+      {
         "name": "Ghana",
         "slug": "ghana",
         "count": 19,
@@ -5780,12 +5797,6 @@
         "slug": "new-zealand",
         "count": 18,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/new-zealand.json"
-      },
-      {
-        "name": "Ukraine",
-        "slug": "ukraine",
-        "count": 18,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/ukraine.json"
       },
       {
         "name": "Czechia",
@@ -5866,16 +5877,16 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/bangladesh.json"
       },
       {
+        "name": "Slovakia",
+        "slug": "slovakia",
+        "count": 8,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/slovakia.json"
+      },
+      {
         "name": "Armenia",
         "slug": "armenia",
         "count": 8,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/armenia.json"
-      },
-      {
-        "name": "Slovakia",
-        "slug": "slovakia",
-        "count": 7,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/slovakia.json"
       },
       {
         "name": "Tanzania",
