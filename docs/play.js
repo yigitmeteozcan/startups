@@ -21,6 +21,13 @@
   const company = (q) => h("a", { href: `startup.html?${new URLSearchParams({ id: q.id })}` }, q.name);
   const button = (label, yes) => h("button", { type: "button", class: yes ? "btn btn-ink" : "btn", "data-back": yes ? "1" : "0" }, label);
 
+  // Days in a row with all five answered, up to the day given.
+  function daysInRow(t = Date.now()) {
+    let n = 0;
+    for (; answers(local(t)).length === 5; t -= DAY) n++;
+    return n;
+  }
+
   // ── One question on the home page ───────────────────────────────────────────
   const strip = $("quiz");
   async function home() {
@@ -31,8 +38,9 @@
     const ask = () => {
       const q = five[0];
       const said = answers(day);
+      const row = daysInRow(Date.now() - DAY); // who played yesterday has something to lose
       if (!said) {
-        strip.replaceChildren(h("b", { class: "quiz-head" }, "Would you have backed it?"), h("span", { class: "quiz-line" }, h("q", { title: about(q) }, q.text), h("small", {}, about(q))),
+        strip.replaceChildren(h("b", { class: "quiz-head" }, row ? `Day ${row + 1} in a row:` : "Would you have backed it?"), h("span", { class: "quiz-line" }, h("q", { title: about(q) }, q.text), h("small", {}, about(q))),
           h("span", { class: "quiz-do" }, button("Pass", false), button("Back it", true)));
       } else {
         const good = right(q, said[0]);
@@ -102,9 +110,7 @@
       if (right(list[i], a)) ok++;
       if (a === "1") { backed++; if (big(list[i])) won++; }
     }
-    let streak = 0;
-    for (let t = Date.now(); answers(local(t)).length === 5; t -= DAY) streak++;
-    return { n, ok, backed, won, streak };
+    return { n, ok, backed, won, streak: daysInRow() };
   }
   function untilNext() {
     const d = new Date();

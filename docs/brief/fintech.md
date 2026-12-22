@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-22 23:12 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 23:32 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -36,10 +36,19 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
+- **Routable** (United States): npm downloads up 76% in a week, to 145,446: [jest-scss-transform](https://www.npmjs.com/package/jest-scss-transform) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-routable)
 - **Freya** (Turkey): #331 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
+- **STARK BANK** (United States): npm downloads up 8% in a week, to 1,276,884: [starkbank-ecdsa](https://www.npmjs.com/package/starkbank-ecdsa) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-stark-bank)
 - **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
 - **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)
+- **Rainbow** (United States): npm downloads up 13% in a week, to 234,020: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
+- **Metal** (United States): npm downloads up 63% in a week, to 10,569: [@getmetal/metal-sdk](https://www.npmjs.com/package/@getmetal/metal-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-metal-metal-ai)
+- **Gusto** (United States): npm downloads up 37% in a week, to 16,134: [@gusto/embedded-react-sdk](https://www.npmjs.com/package/@gusto/embedded-react-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gusto)
+- **Invopop** (Spain): npm downloads up 294% in a week, to 2,133: [@invopop/gobl-worker](https://www.npmjs.com/package/@invopop/gobl-worker) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-invopop)
 - **Avout** (United States): started hiring on 2026-12-11, 1 open jobs. Financing the physical buildout of the American frontier [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-avout)
+- **Jerry** (United States): npm downloads up 36% in a week, to 9,495: [nest-casl](https://www.npmjs.com/package/nest-casl) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jerry)
+- **Notte** (United States): npm downloads up 22% in a week, to 10,762: [notte-sdk](https://www.npmjs.com/package/notte-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-notte)
+- And 4 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

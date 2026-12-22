@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-22 23:08 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 23:32 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -58,8 +58,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Exin Therapeutics** (United States): started hiring on 2026-12-22, 1 open jobs. Agentic platform for predictive neuro drug discovery [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-exin-therapeutics)
 - **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
 - **Novelcare** (United States): started hiring on 2026-12-16, 1 open jobs. Empowering every doctor and every patient to participate in research [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
+- **Gusto** (United States): npm downloads up 37% in a week, to 16,134: [@gusto/embedded-react-sdk](https://www.npmjs.com/package/@gusto/embedded-react-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gusto)
 - **Before Health** (United States): started hiring on 2026-12-12, 1 open jobs. Building the last wearable. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-before-health)
 - **Substrate** (United States): started hiring on 2026-12-10, 1 open jobs. Artificial Intelligence for your medical billing team [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-substrate-substrate-cc)
+- And 1 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
