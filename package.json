@@ -27,7 +27,8 @@
     "node": ">=18.0.0"
   },
   "overrides": {
-    "uuid": "^11.1.1"
+    "uuid": "^11.1.1",
+    "unzipper": "^0.12.5"
   },
   "devDependencies": {
     "all-the-cities": "^3.1.0"
