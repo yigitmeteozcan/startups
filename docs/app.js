@@ -34,6 +34,7 @@
   const SELECTS = ["source", "country", "region", "industry", "status", "yearFrom", "yearTo", "sort"];
 
   let companies = [];
+  let ready = false; // the filters in the address have been read
   let view = "list";      // "inbox" | "list" | "globe"
   let thesis = "";        // fund thesis in its link form, see match.js
   let fits = null;        // company -> { fit, reasons } while a thesis is on
@@ -135,6 +136,7 @@
       buildFilters();
       boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit]].map(([k, f]) => [k, companies.filter(f).length]));
       readUrl();
+      ready = true;
       if (place || view === "globe") await ensureGeo().catch(() => {});
       apply({ keepPage: true });
       showView(view);
@@ -331,6 +333,7 @@
   }
 
   function writeUrl(push) {
+    if (!ready) return; // or the address would lose filters nobody has read yet
     const s = state();
     const p = new URLSearchParams();
     if (s.q) p.set("q", s.q);
@@ -373,7 +376,7 @@
     const p = new URLSearchParams({ ids: list.map((c) => c.id).join(",") });
     UI.email(window.StartupNote.mailList(list, { url: list.length <= SHARE_MAX ? `${location.origin}${location.pathname}?${p}` : "" }));
   });
-  addEventListener("marks", (e) => { if (e.detail === "opened") return; apply({ keepPage: true }); writeUrl(false); });
+  addEventListener("marks", (e) => { if (!ready || e.detail === "opened") return; apply({ keepPage: true }); writeUrl(false); });
 
   $("thesis-clear").addEventListener("click", () => { thesis = ""; apply(); writeUrl(true); });
 
