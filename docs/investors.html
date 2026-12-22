@@ -30,7 +30,9 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="morning.js" defer></script>
 <script src="live.js" defer></script>
+<script src="fundcard.js" defer></script>
 <script src="investors.js" defer></script>
 </head>
 <body>
@@ -40,6 +42,7 @@
   <nav class="mb-nav" aria-label="Sections">
     <a href="today.html">Today</a>
     <a href="./">Startups</a>
+    <a href="raise.html">Raise radar</a>
     <a href="projects.html">Early projects</a>
     <a href="scout.html">Scouting</a>
     <a href="thesis.html">Thesis match</a>
@@ -89,7 +92,7 @@
   <div class="view-row" id="brief-row" hidden><button type="button" class="place-pill" id="brief-pill" aria-label="Clear thesis"></button></div>
   <div class="toolbar">
     <span class="count toolbar-left" id="count" role="status" aria-live="polite"></span>
-    <div class="toolbar-actions"><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
+    <div class="toolbar-actions"><button type="button" class="btn btn-ink" id="btn-card" aria-haspopup="dialog" disabled>Get your fund’s card</button><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading investors…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
@@ -97,7 +100,7 @@
 
 <footer class="wrap">
   <div class="made">
-    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">AI analysts for investment teams</span></a>
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">Like three more associates on your team</span></a>
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>

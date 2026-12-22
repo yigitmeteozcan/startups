@@ -316,7 +316,7 @@
     cdl: "creative destruction lab|cdl", startx: "startx", parallel18: "parallel ?18", era: "era nyc|entrepreneurs roundtable",
     seedcamp: "seedcamp", startmate: "startmate", startupwiseguys: "startup wise ?guys", jstartup: "j-startup|jstartup",
     iterative: "iterative(?: vc)", surge: "peak xv|surge accelerator", astanahub: "astana ?hub|silkway accelerator", platanus: "platanus",
-    baobab: "baobab",
+    baobab: "baobab", eic: "eic accelerator|european innovation council|sme instrument",
   };
   const ACCELERATOR_NAMES = {
     yc: "Y Combinator", techstars: "Techstars", antler: "Antler", 500: "500 Global", ef: "Entrepreneur First", alchemist: "Alchemist", plugandplay: "Plug and Play",
@@ -324,7 +324,7 @@
     cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab Network",
+    baobab: "Baobab Network", eic: "EIC Accelerator (EU)",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
   // What a startup's year means: these accelerators publish when it was founded,

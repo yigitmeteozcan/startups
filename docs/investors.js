@@ -59,6 +59,12 @@
       h("div", { class: "fund-text shares" }, list.map(([k, n]) => h("span", { class: `share${on(k) ? " share-on" : ""}`, title: `${n} of ${of} rounds` }, name(k), h("b", {}, `${Math.max(1, Math.round((n / of) * 100))}%`)))));
   }
 
+  function card(f) {
+    const b = h("button", { type: "button", class: "btn btn-sm", "aria-haspopup": "dialog", title: `${f.name} in one picture, to share` }, "Card");
+    b.addEventListener("click", () => window.FundCard.open(window.UI, funds, f.name));
+    return b;
+  }
+
   function row({ fund: f }, t) {
     const places = M.countriesOf(t.places);
     const fill = (name) => {
@@ -83,7 +89,8 @@
           h("a", { class: "btn btn-sm btn-ink", href: `thesis.html?${new URLSearchParams({ fund: f.name })}`, title: `Accelerator startups that look like what ${f.name} backs` }, "Startups that fit"),
           window.Follow.button("investor", () => f.name, f.name),
           h("a", { class: "btn btn-sm", href: `scout.html?${new URLSearchParams({ mode: "startups", for: `Startups that fit ${f.name}` })}`, title: `Look for startups nobody lists yet that fit ${f.name}, with your own ChatGPT or Claude` }, "Scout"),
-          h("a", { class: "btn btn-sm", href: `funding.html?${new URLSearchParams({ q: f.name })}` }, "Its rounds"))));
+          h("a", { class: "btn btn-sm", href: `funding.html?${new URLSearchParams({ q: f.name })}` }, "Its rounds"),
+          card(f))));
   }
 
   function readUrl() {
@@ -131,7 +138,11 @@
     fill("country", count("countries"), (k) => k);
     const stages = new Map(count("stages"));
     fill("stage", M.STAGES.filter((s) => stages.has(s.id)).map((s) => [s.id, stages.get(s.id)]), M.stageLabel);
+    const asked = new URLSearchParams(location.search).get("card"); // a card somebody shared
     readUrl();
     apply(true);
+    $("btn-card").disabled = false;
+    $("btn-card").addEventListener("click", () => window.FundCard.open(window.UI, funds, ""));
+    if (asked !== null) window.FundCard.open(window.UI, funds, asked);
   }).catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the investors.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));
 })();

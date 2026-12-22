@@ -125,7 +125,7 @@
       more.addEventListener("click", () => { shown += STEP; draw(); });
       out.push(more);
     }
-    $("results").replaceChildren(...window.Tips.between(["scout", "news", "mail"], out, 9));
+    $("results").replaceChildren(...window.Tips.between(["week", "scout", "news", "mail"], out, 9));
   }
 
   // ── Following something new ─────────────────────────────────────────────────

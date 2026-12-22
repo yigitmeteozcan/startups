@@ -1702,7 +1702,9 @@
       "country": "Ireland"
     },
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@akara.ai"
@@ -2092,7 +2094,12 @@
         ],
         "url": "https://funding.tech.eu/deals/E5D41085-A279-4FDF-91D6-9780790728CB"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "techstars-fantasmo",

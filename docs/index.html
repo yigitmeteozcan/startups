@@ -15,20 +15,20 @@
 <meta name="author" content="Paperfinch" />
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#1827aa" />
-<title>Startup Portfolios Explorer — 28,000+ accelerator-backed startups</title>
-<meta name="description" content="Search, filter and export 28,000+ startups from 25 accelerators worldwide: Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Seedcamp, Creative Destruction Lab, Startmate, Astana Hub and more — with founders, industries, countries and exits. Free open dataset and API." />
+<title>Startup Portfolios Explorer — 31,000+ accelerator-backed startups</title>
+<meta name="description" content="Search, filter and export 31,000+ startups from 26 accelerators worldwide: Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Seedcamp, Creative Destruction Lab, Startmate, Astana Hub and more — with founders, industries, countries and exits. Free open dataset and API." />
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Startup Portfolios API" />
-<meta property="og:title" content="Startup Portfolios Explorer — 28,000+ accelerator-backed startups" />
-<meta property="og:description" content="Search, filter and export the portfolios of 25 accelerators worldwide: Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Seedcamp, Creative Destruction Lab, Startmate, Astana Hub and more. Free JSON / CSV / Excel API, updated daily." />
+<meta property="og:title" content="Startup Portfolios Explorer — 31,000+ accelerator-backed startups" />
+<meta property="og:description" content="Search, filter and export the portfolios of 26 accelerators worldwide: Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Seedcamp, Creative Destruction Lab, Startmate, Astana Hub and more. Free JSON / CSV / Excel API, updated daily." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-preview.png" />
 <meta property="og:image:width" content="1280" />
 <meta property="og:image:height" content="640" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Startup Portfolios Explorer — 28,000+ accelerator-backed startups" />
-<meta name="twitter:description" content="The portfolios of 25 accelerators worldwide, from YC and Techstars to Seedcamp, Startmate and Astana Hub — searchable, filterable, exportable. Free open API." />
+<meta name="twitter:title" content="Startup Portfolios Explorer — 31,000+ accelerator-backed startups" />
+<meta name="twitter:description" content="The portfolios of 26 accelerators worldwide, from YC and Techstars to Seedcamp, Startmate and Astana Hub — searchable, filterable, exportable. Free open API." />
 <meta name="twitter:image" content="https://yigitmeteozcan.github.io/startups/social-preview.png" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="alternate" type="application/atom+xml" title="New startups" href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml" />
@@ -41,6 +41,7 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="morning.js" defer></script>
 <script src="live.js" defer></script>
 <script src="pipeline.js" defer></script>
 <script src="note.js" defer></script>
@@ -55,6 +56,7 @@
   <nav class="mb-nav" aria-label="Sections">
     <a href="today.html">Today</a>
     <a href="./" aria-current="page">Startups</a>
+    <a href="raise.html">Raise radar</a>
     <a href="projects.html">Early projects</a>
     <a href="scout.html">Scouting</a>
     <a href="thesis.html">Thesis match</a>
@@ -73,8 +75,10 @@
 <div class="sheet">
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero">
-  <h1>Every startup from the world’s top <span class="u">accelerators.</span></h1>
+  <h1>Find startups <span class="u">before they raise.</span></h1>
   <div class="stats" id="stats" aria-label="Dataset totals"></div>
+
+  <nav class="next" id="next" aria-label="May raise next"><a class="next-ask" href="raise.html" title="Our estimate from announced rounds. Of the 100 best odds on five days in the past, one in five raised within six months, against one in 17 of all">Who raises next? <small>6-month odds</small></a></nav>
 
   <div class="search-row search-one">
     <label class="sr-only" for="q">Search companies</label>
@@ -131,6 +135,7 @@
       <button type="button" class="toggle" data-flag="isHiring" aria-pressed="false" hidden>Hiring now</button>
       <button type="button" class="toggle" data-flag="isNew" aria-pressed="false" hidden title="Just joined an accelerator and first listed in the last 30 days. Older startups that were listed late are left out">New this month</button>
       <button type="button" class="toggle" data-flag="isFunded" aria-pressed="false" hidden>Raised in the last year</button>
+      <button type="button" class="toggle" data-flag="isRaising" aria-pressed="false" hidden title="Our estimate, from the rounds before">May raise soon</button>
       <button type="button" class="btn btn-link" id="reset">Reset filters</button>
     </div>
   </div>
@@ -239,7 +244,7 @@
     <p>Free and open: <a href="https://github.com/yigitmeteozcan/startups">JSON, CSV and Excel API</a>, updated daily.</p>
   </div>
   <div class="made">
-    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">AI analysts for investment teams</span></a>
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">Like three more associates on your team</span></a>
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>
@@ -271,6 +276,7 @@
     <a href="https://platan.us/portafolio">Platanus</a>,
     <a href="https://thebaobabnetwork.com/portfolio">Baobab Network</a>,
     <a href="https://girisimler.itucekirdek.com/">İTÜ Çekirdek</a>,
+    <a href="https://cordis.europa.eu/">EIC Accelerator, from CORDIS</a> (© European Union, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>),
     <a href="https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups">Plug and Play</a> ·
     Funding rounds: <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) ·
     Not affiliated with any of them.

@@ -1286,7 +1286,12 @@
         ],
         "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 16,
+      "times": 2.8
+    }
   },
   {
     "id": "yc-scape",
@@ -1860,7 +1865,12 @@
         ],
         "url": "https://funding.tech.eu/deals/8817580B-0B6B-4FC1-BD95-3BEF9F88733C"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.5
+    }
   },
   {
     "id": "yc-elyra",
@@ -2615,7 +2625,12 @@
         ],
         "url": "https://funding.tech.eu/deals/2E8308CF-ACFF-4CC8-B854-CF677C7718F5"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "id": "antler-digility",
@@ -3273,7 +3288,12 @@
         ],
         "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.8
+    }
   },
   {
     "id": "antler-multiply",
@@ -3933,7 +3953,12 @@
         ],
         "url": "https://funding.tech.eu/deals/0EC536BB-DFF7-435D-8B90-E382E8419E8A"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "id": "antler-xnomad",
@@ -4638,7 +4663,12 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/38DE8556-30B9-45FA-EF38-08D91092C887"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.2
+    }
   },
   {
     "id": "plugandplay-emsense",
@@ -4715,7 +4745,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "embedl.com",
@@ -4832,7 +4864,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5103,7 +5137,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ]
   },
   {
     "id": "plugandplay-jord-innovation",
@@ -5659,6 +5695,44 @@
     "alsoIn": []
   },
   {
+    "id": "cdl-airforestry",
+    "source": "cdl",
+    "name": "AirForestry",
+    "description": "AirForestry is the world’s first company to harvest trees from above with drones. The beachhead market is tree thinning – precisely removing small and sick trees to allow the remaining trees to grow larger, healthier and more valuable, increasing growth by 16%. AirForestry offers an automated, non-invasive, and sustainable alternative to harmful state-of-the-art forestry methods, reducing reliance on diesel-powered land-based machinery which requires clear-cutting 20% of forests for access roads.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/AirForestry.jpg",
+    "website": "http://airforestry.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/airforestry/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "eic"
+    ]
+  },
+  {
     "id": "cdl-arkion",
     "source": "cdl",
     "name": "Arkion",
@@ -5733,5 +5807,6093 @@
         "url": "https://funding.tech.eu/deals/7A400D5C-D981-49AB-FC2A-08D91092C887"
       }
     ]
+  },
+  {
+    "id": "eic-kasi-technologies",
+    "source": "eic",
+    "name": "Kasi Technologies",
+    "description": "NESS Dual Hybrid Systems – Cost-effective CO2 solutions to increased Vehicle Electrification and Efficiency",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190138361",
+    "location": "Smedjebacken, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Smedjebacken",
+      "country": "Sweden",
+      "eicId": "895556090"
+    },
+    "grants": [
+      {
+        "date": "2022-03-29",
+        "amountEur": 1998658,
+        "program": "EIC Accelerator",
+        "project": "NESS – New Electrified Supercharging System",
+        "url": "https://cordis.europa.eu/project/id/190138361"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-intelligent-implants-sweden",
+    "source": "eic",
+    "name": "Intelligent Implants Sweden",
+    "description": "SmartFuse: Game-changer to create a new gold-standard for spinal fusion surgery with wirelessly technology",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190159768",
+    "location": "Mölndal, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Mölndal",
+      "country": "Sweden",
+      "eicId": "894475025"
+    },
+    "grants": [
+      {
+        "date": "2022-07-08",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "SmartFuse",
+        "url": "https://cordis.europa.eu/project/id/190159768"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-scandinavian-real-heart",
+    "source": "eic",
+    "name": "Scandinavian Real Heart",
+    "description": "The first Total Artificial Heart (TAH) that truly mimics the human heart and has the potential to revolutionise the market",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190157517",
+    "location": "Vasteras, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Vasteras",
+      "country": "Sweden",
+      "eicId": "891244925"
+    },
+    "grants": [
+      {
+        "date": "2022-08-01",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "ArtOfHeart",
+        "url": "https://cordis.europa.eu/project/id/190157517"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-edvince",
+    "source": "eic",
+    "name": "Edvince",
+    "description": "EDV2209 – a Paradigm shift in the treatment of stroke.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190148437",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "890087618"
+    },
+    "grants": [
+      {
+        "date": "2022-08-03",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "EDVance",
+        "url": "https://cordis.europa.eu/project/id/190148437"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-syntach",
+    "source": "eic",
+    "name": "Syntach",
+    "description": "Syntach CS is a groundbreaking, life-saving device for long-term cardiac support that restores the natural function of the heart’s mitral plane movement in patients suffering from left ventricular heart failure.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190120429",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "910536576"
+    },
+    "grants": [
+      {
+        "date": "2022-08-31",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "Heart Function Support",
+        "url": "https://cordis.europa.eu/project/id/190120429"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-minalyze",
+    "source": "eic",
+    "name": "Minalyze",
+    "description": "The datasets generated by Minalyzer CS, our patented sensor (SE1000537, granted in Sweden, Finland, Canada and Australia), are characterised by the highest quality and consistency.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190149849",
+    "location": "Savedalen, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics",
+      "Data",
+      "Manufacturing"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Savedalen",
+      "country": "Sweden",
+      "eicId": "890177440"
+    },
+    "grants": [
+      {
+        "date": "2022-09-14",
+        "amountEur": 1944337,
+        "program": "EIC Accelerator",
+        "project": "SensAI Mining",
+        "url": "https://cordis.europa.eu/project/id/190149849"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-xenergic",
+    "source": "eic",
+    "name": "Xenergic",
+    "description": "Xenergic’s mission is to design SRAM that revolutionise system-on-chip power efficiency.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190138948",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Climate",
+      "Robotics"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "907367877"
+    },
+    "grants": [
+      {
+        "date": "2022-09-14",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "HIGH-MEMO",
+        "url": "https://cordis.europa.eu/project/id/190138948"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-elicera-therapeutics",
+    "source": "eic",
+    "name": "Elicera Therapeutics",
+    "description": "ITANK: a nuniversal technology to boost the efficacy of CAR T cell therapies by inducing dual mode-of-actio",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190129097",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "890218568"
+    },
+    "grants": [
+      {
+        "date": "2022-09-26",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "CD20CARNAPT",
+        "url": "https://cordis.europa.eu/project/id/190129097"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-alignedbio",
+    "source": "eic",
+    "name": "Alignedbio",
+    "description": "Novel highly sensitive NanoWire sensors for disease biomarker analysis",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190196128",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Robotics",
+      "Semiconductors"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "895432027"
+    },
+    "grants": [
+      {
+        "date": "2022-10-06",
+        "amountEur": 2315944,
+        "program": "EIC Accelerator",
+        "project": "NanoWi",
+        "url": "https://cordis.europa.eu/project/id/190196128"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cellevate",
+    "source": "eic",
+    "name": "Cellevate",
+    "description": "SBMP - disrupting the manufacturing of biological drugs through a ground-breaking nanotechnology-based microcarrier",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190187799",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "909397505"
+    },
+    "grants": [
+      {
+        "date": "2022-11-11",
+        "amountEur": 2485858,
+        "program": "EIC Accelerator",
+        "project": "SBMP-microcarrier",
+        "url": "https://cordis.europa.eu/project/id/190187799"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-stream-analyse-sweden",
+    "source": "eic",
+    "name": "Stream Analyse Sweden",
+    "description": "End to end Real-time Interactive Edge AI analytics platform for Industry and Automotive",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190115974",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Mobility",
+      "Data"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "893080456"
+    },
+    "grants": [
+      {
+        "date": "2022-11-21",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "sa.engine",
+        "url": "https://cordis.europa.eu/project/id/190115974"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-reliefed",
+    "source": "eic",
+    "name": "Reliefed",
+    "description": "Reliefed has developed a disruptive 3D-iExtrusion manufacturing technology that allows, for the first time, to produce tab cooled battery packs, delivering higher charging rates and lower costs while increasing lifetime and safety.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190176840",
+    "location": "Varberg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility",
+      "Manufacturing"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Varberg",
+      "country": "Sweden",
+      "eicId": "937456889"
+    },
+    "grants": [
+      {
+        "date": "2022-12-19",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "Reliefed",
+        "url": "https://cordis.europa.eu/project/id/190176840"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-hexagem",
+    "source": "eic",
+    "name": "Hexagem",
+    "description": "Next-Generation Indium Gallium Nitride Micro LEDs",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190127219",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors"
+    ],
+    "year": 2019,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "905399553"
+    },
+    "grants": [
+      {
+        "date": "2022-12-13",
+        "amountEur": 2230784,
+        "program": "EIC Accelerator",
+        "project": "InGaNious",
+        "url": "https://cordis.europa.eu/project/id/190127219"
+      },
+      {
+        "date": "2019-07-23",
+        "amountEur": 2044472,
+        "program": "SME Instrument Phase 2",
+        "project": "eleGaNt",
+        "url": "https://cordis.europa.eu/project/id/872737"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-c-lindhextend",
+    "source": "eic",
+    "name": "C Lindhextend",
+    "description": "Xtend U – An Amputee solution for a life without pain, blisters and infections",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190163665",
+    "location": "Halmstad, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Halmstad",
+      "country": "Sweden",
+      "eicId": "898319426"
+    },
+    "grants": [
+      {
+        "date": "2022-12-14",
+        "amountEur": 1646117,
+        "program": "EIC Accelerator",
+        "project": "XTEND U",
+        "url": "https://cordis.europa.eu/project/id/190163665"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-chassis-autonomy-sba",
+    "source": "eic",
+    "name": "Chassis Autonomy Sba",
+    "description": "Fail-operational safety – making autonomous vehicles a reality",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190106489",
+    "location": "Trollhattan, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Mobility"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trollhattan",
+      "country": "Sweden",
+      "eicId": "885942129"
+    },
+    "grants": [
+      {
+        "date": "2023-04-05",
+        "amountEur": 2497305,
+        "program": "EIC Accelerator",
+        "project": "TrueSbW",
+        "url": "https://cordis.europa.eu/project/id/190106489"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-reselo",
+    "source": "eic",
+    "name": "Reselo",
+    "description": "Sustainable rubber for the environment.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190132096",
+    "location": "Halmstad, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Foodtech"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Halmstad",
+      "country": "Sweden",
+      "eicId": "888886952"
+    },
+    "grants": [
+      {
+        "date": "2023-01-30",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "NORDIC BIO-RUBBER",
+        "url": "https://cordis.europa.eu/project/id/190132096"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ekkono-solutions",
+    "source": "eic",
+    "name": "Ekkono Solutions",
+    "description": "Ekkono Synthesis: Federated Learning for the Industrial IoT",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190171211",
+    "location": "Traslovslage, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Climate",
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Traslovslage",
+      "country": "Sweden",
+      "eicId": "900196279"
+    },
+    "grants": [
+      {
+        "date": "2023-04-20",
+        "amountEur": 2499875,
+        "program": "EIC Accelerator",
+        "project": "Ekkono FLIIoT",
+        "url": "https://cordis.europa.eu/project/id/190171211"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-sightic-analytics",
+    "source": "eic",
+    "name": "Sightic Analytics",
+    "description": "AI-based software for digital drug testing",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190138223",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "887361724"
+    },
+    "grants": [
+      {
+        "date": "2023-04-14",
+        "amountEur": 2456775,
+        "program": "EIC Accelerator",
+        "project": "EYESCANNER",
+        "url": "https://cordis.europa.eu/project/id/190138223"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cyto365",
+    "source": "eic",
+    "name": "CYTO365",
+    "description": "CYTO365 is developing RondeO® - a revolutionary medical stopcock to be used with intravenous drug administration sets (IV sets).",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190103560",
+    "location": "Hoganas, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Hoganas",
+      "country": "Sweden",
+      "eicId": "890130104"
+    },
+    "grants": [
+      {
+        "date": "2023-04-14",
+        "amountEur": 1941782,
+        "program": "EIC Accelerator",
+        "project": "RondelO",
+        "url": "https://cordis.europa.eu/project/id/190103560"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-embedl",
+    "source": "eic",
+    "name": "EmbeDL",
+    "description": "EmbeDL is a Software Development Kit installed on premises to optimise complex DL models on embedded hardware systems.",
+    "logo": "",
+    "website": "http://embedl.ai",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190109922",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Climate",
+      "Robotics"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "902594410"
+    },
+    "grants": [
+      {
+        "date": "2023-03-19",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "EmbeDL",
+        "url": "https://cordis.europa.eu/project/id/190109922"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "embedl.com",
+    "rounds": [
+      {
+        "date": "2025-06-18",
+        "stage": "Seed",
+        "amountEur": 5500000,
+        "investors": [
+          "Chalmers Ventures",
+          "Fairpoint Capital",
+          "SEB GreenTech VC",
+          "Spintop Ventures",
+          "STOAF"
+        ],
+        "url": "https://funding.tech.eu/deals/0616339E-494E-48AA-ADC8-70A9C495D130"
+      },
+      {
+        "date": "2023-06-20",
+        "stage": "",
+        "amountEur": 1800000,
+        "investors": [
+          "Almi Invest",
+          "Butterfly Ventures",
+          "Chalmers Ventures",
+          "S-E Bankens Utvecklingsstiftelse",
+          "Spintop Ventures",
+          "STOAF"
+        ],
+        "url": "https://funding.tech.eu/deals/50DC3159-00C4-4C03-AB42-F3191470C866"
+      },
+      {
+        "date": "2020-11-03",
+        "stage": "Seed",
+        "amountEur": 230000,
+        "investors": [
+          "Almi Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/9550E8EA-8C90-4207-E5BF-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "eic-elonroad",
+    "source": "eic",
+    "name": "Elonroad",
+    "description": "On-the-go charging system for heavy electric vehicles in ports and other closed loop applications",
+    "logo": "",
+    "website": "http://elonroad.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190141800",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility",
+      "Logistics"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/elonroad",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "894775531"
+    },
+    "grants": [
+      {
+        "date": "2023-07-17",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "Elonroad",
+        "url": "https://cordis.europa.eu/project/id/190141800"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-05-29",
+        "stage": "",
+        "amountEur": 8300000,
+        "investors": [
+          "HICO Investment Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B737EAD7-42F6-4510-AF9E-814C2BD3F4A5"
+      }
+    ]
+  },
+  {
+    "id": "eic-nobula3d",
+    "source": "eic",
+    "name": "Nobula3D",
+    "description": "Nobula – Breaking the glass ceiling in Additive Manufacturing through laser-assisted glass 3D printing",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190122644",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "887624691"
+    },
+    "grants": [
+      {
+        "date": "2023-07-18",
+        "amountEur": 2499875,
+        "program": "EIC Accelerator",
+        "project": "NOBULA",
+        "url": "https://cordis.europa.eu/project/id/190122644"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-inossia",
+    "source": "eic",
+    "name": "Inossia",
+    "description": "The Inossia Cement Softener is an additive (a softener) for bone cements that lowers their stiffness by 50-75% and adjusts it to that of the bone it is injected into.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190175074",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "927492952"
+    },
+    "grants": [
+      {
+        "date": "2023-07-14",
+        "amountEur": 2298325,
+        "program": "EIC Accelerator",
+        "project": "SMART-SOFT",
+        "url": "https://cordis.europa.eu/project/id/190175074"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-enerpoly",
+    "source": "eic",
+    "name": "Enerpoly",
+    "description": "With the H2020 ENERZ-101009255 grant, Enerpoly successfully developed a zinc-ion battery cell product using production equipment typical to lithium-ion batteries.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190111595",
+    "location": "Rosersberg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rosersberg",
+      "country": "Sweden",
+      "eicId": "902726621"
+    },
+    "grants": [
+      {
+        "date": "2023-12-07",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "EUROZIP",
+        "url": "https://cordis.europa.eu/project/id/190111595"
+      },
+      {
+        "date": "2020-10-01",
+        "amountEur": 1634472,
+        "program": "EIC Accelerator pilot",
+        "project": "ENERZ",
+        "url": "https://cordis.europa.eu/project/id/101009255"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-molecular-attraction",
+    "source": "eic",
+    "name": "Molecular Attraction",
+    "description": "Molecular Attraction is a pioneer in mosquito-specific phagostimulants and pheromones.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190187847",
+    "location": "Nacka, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Nacka",
+      "country": "Sweden",
+      "eicId": "894816950"
+    },
+    "grants": [
+      {
+        "date": "2023-11-24",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "SemioMVC",
+        "url": "https://cordis.europa.eu/project/id/190187847"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-zigrid",
+    "source": "eic",
+    "name": "Zigrid",
+    "description": "Together these features make ZIGRID ideal to produce electricity in power and processing industries.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101145296",
+    "location": "Nora, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Nora",
+      "country": "Sweden",
+      "eicId": "891205543"
+    },
+    "grants": [
+      {
+        "date": "2023-11-17",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "ZiGrid Technology",
+        "url": "https://cordis.europa.eu/project/id/101145296"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-neogap-therapeutics",
+    "source": "eic",
+    "name": "Neogap Therapeutics",
+    "description": "Innovative approach to an Individualised T-Cell Immunotherapy for cancer, using Personalised Tumour Trained Lymphocytes (pTTL) that is reliable, cost-effective, scalable and easy to implement",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190185439",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "905776883"
+    },
+    "grants": [
+      {
+        "date": "2023-11-21",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "NEOpTTL",
+        "url": "https://cordis.europa.eu/project/id/190185439"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-iaroca",
+    "source": "eic",
+    "name": "Iaroca",
+    "description": "Acorai Heart Monitor - Non-invasive multi-sensor device for heart failure monitoring",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101145549",
+    "location": "Domsten, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Robotics"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Domsten",
+      "country": "Sweden",
+      "eicId": "892747649"
+    },
+    "grants": [
+      {
+        "date": "2024-02-11",
+        "amountEur": 2299633,
+        "program": "EIC Accelerator",
+        "project": "AHM",
+        "url": "https://cordis.europa.eu/project/id/101145549"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-qlucore",
+    "source": "eic",
+    "name": "Qlucore",
+    "description": "Qlucore is developing visualisation-based analytical solutions with an established position in the next-generation sequencing (NGS) market.",
+    "logo": "",
+    "website": "https://www.qlucore.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101161230",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "952941193"
+    },
+    "grants": [
+      {
+        "date": "2024-04-25",
+        "amountEur": 2491650,
+        "program": "EIC Accelerator",
+        "project": "QIandQD",
+        "url": "https://cordis.europa.eu/project/id/101161230"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cellfion",
+    "source": "eic",
+    "name": "Cellfion",
+    "description": "Development and manufacturing of forest-based membranes for electrochemical energy devices",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101161627",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility",
+      "Manufacturing"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "886273578"
+    },
+    "grants": [
+      {
+        "date": "2024-05-26",
+        "amountEur": 2435182,
+        "program": "EIC Accelerator",
+        "project": "CNF Membrane",
+        "url": "https://cordis.europa.eu/project/id/101161627"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-gedea-biotech",
+    "source": "eic",
+    "name": "Gedea Biotech",
+    "description": "Breakthrough dual-action OTC tablet for treatment and prevention of both bacterial and fungal vaginitis",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101164403",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "911525006"
+    },
+    "grants": [
+      {
+        "date": "2024-06-07",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "pHyph",
+        "url": "https://cordis.europa.eu/project/id/101164403"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-compular",
+    "source": "eic",
+    "name": "Compular",
+    "description": "Compular has developed an advanced Molecular Dynamics (MD) simulation software, tailored to battery R&D, that enables replacing much of the tedious laboratory process with a simulation-based approach.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101165323",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "889141674"
+    },
+    "grants": [
+      {
+        "date": "2024-06-07",
+        "amountEur": 2328679,
+        "program": "EIC Accelerator",
+        "project": "COMPULAR",
+        "url": "https://cordis.europa.eu/project/id/101165323"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-millow",
+    "source": "eic",
+    "name": "Millow",
+    "description": "In response to this situation, Millow has developed to TRL6 a novel solid state dry fermentation production technology for mycelium-plant meat analogues.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101165614",
+    "location": "Stenkullen, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Foodtech"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stenkullen",
+      "country": "Sweden",
+      "eicId": "890322843"
+    },
+    "grants": [
+      {
+        "date": "2024-06-07",
+        "amountEur": 2441250,
+        "program": "EIC Accelerator",
+        "project": "MEATLOW",
+        "url": "https://cordis.europa.eu/project/id/101165614"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-multi4-medical",
+    "source": "eic",
+    "name": "MULTI4 Medical",
+    "description": "Multi4 - the first surgical instrument for bladder cancer treatment through a 20-minute outpatient procedure",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101188461",
+    "location": "Jonkoping, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Jonkoping",
+      "country": "Sweden",
+      "eicId": "904336918"
+    },
+    "grants": [
+      {
+        "date": "2024-10-18",
+        "amountEur": 2493000,
+        "program": "EIC Accelerator",
+        "project": "Multi4",
+        "url": "https://cordis.europa.eu/project/id/101188461"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-pharmnovo",
+    "source": "eic",
+    "name": "PharmNovo",
+    "description": "PharmNovo aims to develop novel drugs with superior clinical properties to treat patients suffering from chronic pain using knowledge and experience in drug design and G protein-coupled receptor pharmacology.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101188409",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "899229771"
+    },
+    "grants": [
+      {
+        "date": "2024-11-28",
+        "amountEur": 2493000,
+        "program": "EIC Accelerator",
+        "project": "PN6047-DOBRA",
+        "url": "https://cordis.europa.eu/project/id/101188409"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-blixt-tech",
+    "source": "eic",
+    "name": "Blixt Tech",
+    "description": "X-Verter®: Cell-level Controlled Battery System enabling software defined power",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101188740",
+    "location": "Kista, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Kista",
+      "country": "Sweden",
+      "eicId": "905611789"
+    },
+    "grants": [
+      {
+        "date": "2024-12-12",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "X-Verter",
+        "url": "https://cordis.europa.eu/project/id/101188740"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-melt-marble",
+    "source": "eic",
+    "name": "Melt&Marble",
+    "description": "Melt&Marble (M&M) is a Sweden-based company that specializes in developing exceptional fats for plant-based foods.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101188773",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "945668521"
+    },
+    "grants": [
+      {
+        "date": "2024-12-16",
+        "amountEur": 2485840,
+        "program": "EIC Accelerator",
+        "project": "Melt and Marble",
+        "url": "https://cordis.europa.eu/project/id/101188773"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-saveggy",
+    "source": "eic",
+    "name": "Saveggy",
+    "description": "Saveggy has developed an edible, biodegradable, plant-based coating for fruits and vegetables to reduce both food and packaging waste.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101218158",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Foodtech"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "892450441"
+    },
+    "grants": [
+      {
+        "date": "2025-05-30",
+        "amountEur": 2181440,
+        "program": "EIC Accelerator",
+        "project": "CRISP",
+        "url": "https://cordis.europa.eu/project/id/101218158"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-blykalla",
+    "source": "eic",
+    "name": "Blykalla",
+    "description": "Blykalla is developing a breakthrough innovation to decarbonise baseload energy supply.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101218548",
+    "location": "Oskarshamn, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oskarshamn",
+      "country": "Sweden",
+      "eicId": "940686116"
+    },
+    "grants": [
+      {
+        "date": "2025-06-02",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "SEALER",
+        "url": "https://cordis.europa.eu/project/id/101218548"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-corpower-ocean",
+    "source": "eic",
+    "name": "CorPower Ocean",
+    "description": "Informed by 40 years of hydrodynamic research, CorPower Ocean developed and proven at TRL 7 a unique Wave Energy Converter (WEC) technology that makes devices naturally protected in storms and uses novel control technology that strongly amplifies the power capture in regular waves.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101218387",
+    "location": "Hagersten, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Agriculture"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Hagersten",
+      "country": "Sweden",
+      "eicId": "941915009"
+    },
+    "grants": [
+      {
+        "date": "2025-06-04",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "CORPACK",
+        "url": "https://cordis.europa.eu/project/id/101218387"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-enairon",
+    "source": "eic",
+    "name": "Enairon",
+    "description": "Enairon air compressor technology addresses this inefficiency by introducing the first fluid type compressor design.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101218062",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "906060996"
+    },
+    "grants": [
+      {
+        "date": "2025-06-04",
+        "amountEur": 2473955,
+        "program": "EIC Accelerator",
+        "project": "Airon",
+        "url": "https://cordis.europa.eu/project/id/101218062"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-superintelligence-computing-systems-sicsai",
+    "source": "eic",
+    "name": "Superintelligence Computing Systems SICSAI",
+    "description": "Foundation AGI model for Industrial Robots",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101218436",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics",
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "880228538"
+    },
+    "grants": [
+      {
+        "date": "2025-06-13",
+        "amountEur": 2389166,
+        "program": "EIC Accelerator",
+        "project": "HYPER",
+        "url": "https://cordis.europa.eu/project/id/101218436"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-airforestry",
+    "source": "eic",
+    "name": "AirForestry",
+    "description": "Aerial Drone-based Automated Tree Harvesting System for Sustainable Forestry",
+    "logo": "",
+    "website": "http://airforestry.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101217657",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Robotics"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "884215917"
+    },
+    "grants": [
+      {
+        "date": "2025-06-19",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "ADATHA",
+        "url": "https://cordis.europa.eu/project/id/101217657"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": [
+      "cdl"
+    ]
+  },
+  {
+    "id": "eic-pixelgen-technologies",
+    "source": "eic",
+    "name": "Pixelgen Technologies",
+    "description": "Proximity Network Assay: driving the future of high-resolution protein interactomics in 3D for precision medicine, drug discovery, and molecular diagnostics",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101247618",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "875793310"
+    },
+    "grants": [
+      {
+        "date": "2025-09-29",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "PNA",
+        "url": "https://cordis.europa.eu/project/id/101247618"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-zparq",
+    "source": "eic",
+    "name": "Zparq",
+    "description": "At Zparq, we have developed an innovative cooling system that allows us to reduce the size of our POD motor, which is now 10 times smaller in weight and volume than any other existing POD motor in the market.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101248010",
+    "location": "Naca, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Naca",
+      "country": "Sweden",
+      "eicId": "880832945"
+    },
+    "grants": [
+      {
+        "date": "2025-09-29",
+        "amountEur": 2499333,
+        "program": "EIC Accelerator",
+        "project": "ZPARQ-Z10",
+        "url": "https://cordis.europa.eu/project/id/101248010"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nordic-bio-graphite",
+    "source": "eic",
+    "name": "Nordic Bio-Graphite",
+    "description": "Nordic Bio-Graphite (NBG) is developing a fossil-free, bio-based graphite to address the growing demand for sustainable materials in electric vehicle (EV) batteries, green steel production, and other industrial applications.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101248478",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility",
+      "Logistics",
+      "Manufacturing"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "888896652"
+    },
+    "grants": [
+      {
+        "date": "2025-10-02",
+        "amountEur": 1936557,
+        "program": "EIC Accelerator",
+        "project": "Fossil-Free Graphite",
+        "url": "https://cordis.europa.eu/project/id/101248478"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-alzecure-pharma",
+    "source": "eic",
+    "name": "AlzeCure Pharma",
+    "description": "ACD856 - Revolutionising Alzheimer’s disease treatment through disease-modifying and cognitive-enhancing therapy",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101217724",
+    "location": "Huddinge, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Huddinge",
+      "country": "Sweden",
+      "eicId": "911246713"
+    },
+    "grants": [
+      {
+        "date": "2025-11-11",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "NeuroRestore ACD856",
+        "url": "https://cordis.europa.eu/project/id/101217724"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-arguseye",
+    "source": "eic",
+    "name": "ArgusEye",
+    "description": "With EIC support, we aim to adapt our technology, build facilities for LSPR sensor chip manufacturing, and expand on markets, positioning ArgusEye as a global leader in real-time, plug-and-play analytical solutions for bioprocessing.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101294979",
+    "location": "Linköping, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Robotics"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Linköping",
+      "country": "Sweden",
+      "eicId": "908804641"
+    },
+    "grants": [
+      {
+        "date": "2026-05-29",
+        "amountEur": 2499976,
+        "program": "EIC Accelerator",
+        "project": "ArgusEye",
+        "url": "https://cordis.europa.eu/project/id/101294979"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-altris",
+    "source": "eic",
+    "name": "Altris",
+    "description": "-) Recycling Challenges – Complex designs and lack of standardized recycling processes Altris develops and produces Fennac™, a highly sodiated Prussian Blue Analogue (PBA) cathode active material (CAM) for Na-ion batteries, made from sodium-cyanide, iron sulfate, sodium hydroxide, and sulfuric acid.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101293932",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Logistics"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "899897228"
+    },
+    "grants": [
+      {
+        "date": "2026-05-29",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "NASCALE",
+        "url": "https://cordis.europa.eu/project/id/101293932"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nitrocapt",
+    "source": "eic",
+    "name": "NitroCapt",
+    "description": "Bringing a Novel Electrified, Modular Production of Nitrogen Fertilizers TO the Market",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101296600",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Foodtech"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "894761272"
+    },
+    "grants": [
+      {
+        "date": "2026-05-29",
+        "amountEur": 2449125,
+        "program": "EIC Accelerator",
+        "project": "NITROCAPT SUNIFIX",
+        "url": "https://cordis.europa.eu/project/id/101296600"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-celwise",
+    "source": "eic",
+    "name": "Celwise",
+    "description": "Celwise has developed a breakthrough thermoforming technology that overcomes the limitations of legacy fibre technologies.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101297331",
+    "location": "Norrköping, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Norrköping",
+      "country": "Sweden",
+      "eicId": "928470324"
+    },
+    "grants": [
+      {
+        "date": "2026-05-29",
+        "amountEur": 2499416,
+        "program": "EIC Accelerator",
+        "project": "CELWISE",
+        "url": "https://cordis.europa.eu/project/id/101297331"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-westra-materials",
+    "source": "eic",
+    "name": "Westra Materials",
+    "description": "ODIN: Organic Durable INnovations for batteries and electronics",
+    "logo": "",
+    "website": "https://www.westramaterials.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101297884",
+    "location": "Norrkoping, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Logistics"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Norrkoping",
+      "country": "Sweden",
+      "eicId": "888962030"
+    },
+    "grants": [
+      {
+        "date": "2026-05-29",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "ODIN",
+        "url": "https://cordis.europa.eu/project/id/101297884"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": [
+      "plugandplay"
+    ]
+  },
+  {
+    "id": "eic-cognibotics",
+    "source": "eic",
+    "name": "Cognibotics",
+    "description": "Empowering EU Logistics and Manufacturing with Cooperative Hybrid-Kinematic Robots",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101315030",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics",
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "942512529"
+    },
+    "grants": [
+      {
+        "date": "2026-09-28",
+        "amountEur": 2498422,
+        "program": "EIC Accelerator",
+        "project": "HKM1800",
+        "url": "https://cordis.europa.eu/project/id/101315030"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-radar-reticence",
+    "source": "eic",
+    "name": "Radar Reticence",
+    "description": "Radar Reticence develops the world’s first interference-free radar waveform architecture designed for automotive applications.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101331786",
+    "location": "Linkoping, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Robotics"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Linkoping",
+      "country": "Sweden",
+      "eicId": "867477791"
+    },
+    "grants": [
+      {
+        "date": "2026-09-28",
+        "amountEur": 2495063,
+        "program": "EIC Accelerator",
+        "project": "SIFFRA",
+        "url": "https://cordis.europa.eu/project/id/101331786"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-reactional-music-group",
+    "source": "eic",
+    "name": "Reactional Music Group",
+    "description": "Reactional Music Group AB is a Swedish deep-tech company pioneering programmable, personalised, and monetizable music in interactive media.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101330418",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "871251770"
+    },
+    "grants": [
+      {
+        "date": "2026-09-23",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "REACT",
+        "url": "https://cordis.europa.eu/project/id/101330418"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nfg",
+    "source": "eic",
+    "name": "NFG",
+    "description": "Novatron Fusion Group AB (NFG) is a European deep-tech company developing the NOVATRON, a next-generation mirror-based fusion system -for generation of baseload power and industrial heat - with a patented concave magnetic geometry enabling inherently stable plasma confinement.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101330999",
+    "location": "Bromma, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bromma",
+      "country": "Sweden",
+      "eicId": "887579101"
+    },
+    "grants": [
+      {
+        "date": "2026-10-02",
+        "amountEur": 2491125,
+        "program": "EIC Accelerator",
+        "project": "Novatron CMMR",
+        "url": "https://cordis.europa.eu/project/id/101330999"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cinnober",
+    "source": "eic",
+    "name": "Cinnober",
+    "description": "The objective of this project is to create a real-time risk margining and multi-asset client clearing product for banks.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666635",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "936057179"
+    },
+    "grants": [
+      {
+        "date": "2015-03-23",
+        "amountEur": 1636753,
+        "program": "SME Instrument Phase 2",
+        "project": "TRADECC",
+        "url": "https://cordis.europa.eu/project/id/666635"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-mantex",
+    "source": "eic",
+    "name": "Mantex",
+    "description": "Mantex proposes to build a novel biomass scanner for the measurement of inhomogeneous biomass that will be based on its 1st generation solution for the pulp and paper industry.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666644",
+    "location": "Kista, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Kista",
+      "country": "Sweden",
+      "eicId": "936694372"
+    },
+    "grants": [
+      {
+        "date": "2015-03-31",
+        "amountEur": 1634885,
+        "program": "SME Instrument Phase 2",
+        "project": "BioValue",
+        "url": "https://cordis.europa.eu/project/id/666644"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-arcam",
+    "source": "eic",
+    "name": "Arcam",
+    "description": "Arcam is a Swedish SME who uniquely design and supply electron beam additive manufacturing (EBM) machines.",
+    "logo": "",
+    "website": "http://www.arcam.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666788",
+    "location": "Molndal, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Molndal",
+      "country": "Sweden",
+      "eicId": "966420313"
+    },
+    "grants": [
+      {
+        "date": "2015-04-18",
+        "amountEur": 1648035,
+        "program": "SME Instrument Phase 2",
+        "project": "EBMPerform",
+        "url": "https://cordis.europa.eu/project/id/666788"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-innoheat-sweden",
+    "source": "eic",
+    "name": "Innoheat Sweden",
+    "description": "HEALEX – High Efficiency Air Liquid Heat Exchanger An innovative, new heat exchanger that improves energy efficiency in cooling and ventilation systems",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666841",
+    "location": "Malmö, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Malmö",
+      "country": "Sweden",
+      "eicId": "936945796"
+    },
+    "grants": [
+      {
+        "date": "2015-04-13",
+        "amountEur": 1029544,
+        "program": "SME Instrument Phase 2",
+        "project": "HEALEX",
+        "url": "https://cordis.europa.eu/project/id/666841"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-volumental",
+    "source": "eic",
+    "name": "Volumental",
+    "description": "The key differentiator for Volumental is that our proprietary software algorithms can produce high-accuracy 3D models using inexpensive hardware.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666610",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "935412614"
+    },
+    "grants": [
+      {
+        "date": "2015-03-30",
+        "amountEur": 1460900,
+        "program": "SME Instrument Phase 2",
+        "project": "VSP",
+        "url": "https://cordis.europa.eu/project/id/666610"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-doremir",
+    "source": "eic",
+    "name": "DoReMIR",
+    "description": "Automatic music transcription of polyphonic audio",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666438",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "941139106"
+    },
+    "grants": [
+      {
+        "date": "2015-05-19",
+        "amountEur": 2086263,
+        "program": "SME Instrument Phase 2",
+        "project": "DoReMIR",
+        "url": "https://cordis.europa.eu/project/id/666438"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-immunovia",
+    "source": "eic",
+    "name": "Immunovia",
+    "description": "Clinical validation of a serum protein biomarker signature for the early diagnosis of pancreatic cancer.",
+    "logo": "",
+    "website": "http://www.immunovia.se",
+    "sourceUrl": "https://cordis.europa.eu/project/id/672454",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "955486279"
+    },
+    "grants": [
+      {
+        "date": "2015-07-15",
+        "amountEur": 4244969,
+        "program": "SME Instrument Phase 2",
+        "project": "IMMPACT",
+        "url": "https://cordis.europa.eu/project/id/672454"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-saferme",
+    "source": "eic",
+    "name": "Saferme",
+    "description": "The objective of ThunderMaps’ HomeHub Horizon 2020 project is to develop a city-level communication platform that enables all public authorities in a city to make geo-targeted (personalized) mobile communication with citizens - making information & services easier to access & use.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/684092",
+    "location": "Hoviksnas, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Hoviksnas",
+      "country": "Sweden",
+      "eicId": "931403119"
+    },
+    "grants": [
+      {
+        "date": "2015-08-21",
+        "amountEur": 732200,
+        "program": "SME Instrument Phase 2",
+        "project": "THUNDHUB",
+        "url": "https://cordis.europa.eu/project/id/684092"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-biovica-international",
+    "source": "eic",
+    "name": "Biovica International",
+    "description": "Clinical validation of the DiviTum assay in two high profile clinical studies in Europe",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/684862",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "937966042"
+    },
+    "grants": [
+      {
+        "date": "2015-08-26",
+        "amountEur": 682506,
+        "program": "SME Instrument Phase 2",
+        "project": "BIOVALID",
+        "url": "https://cordis.europa.eu/project/id/684862"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-opsis",
+    "source": "eic",
+    "name": "Opsis",
+    "description": "Development and demonstration of an innovative FT-NIR-based system for food content analysis",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/697633",
+    "location": "Furulund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Furulund",
+      "country": "Sweden",
+      "eicId": "934562603"
+    },
+    "grants": [
+      {
+        "date": "2015-10-15",
+        "amountEur": 2308250,
+        "program": "SME Instrument Phase 2",
+        "project": "FAME",
+        "url": "https://cordis.europa.eu/project/id/697633"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-sol",
+    "source": "eic",
+    "name": "Sol",
+    "description": "Sol Voltaics has developed SolFilm, a nanowire-based photovoltaic film cell which can be integrated on existing Silicon PV modules to create a tandem module device, improving conversion efficiency by more than 50%.",
+    "logo": "",
+    "website": "http://www.solvoltaics.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/696519",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Semiconductors"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "998898338"
+    },
+    "grants": [
+      {
+        "date": "2015-11-30",
+        "amountEur": 1740375,
+        "program": "SME Instrument Phase 2",
+        "project": "NanoSol",
+        "url": "https://cordis.europa.eu/project/id/696519"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-hovding",
+    "source": "eic",
+    "name": "Hövding",
+    "description": "Compared with traditional helmets, Hövding is more than three times better shock absorbance, can withstand multiple mpacts in one accident, reduce head rotation, provides much larger protection area and stabilizes head and neck in the accident.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/718705",
+    "location": "Malmö, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Malmö",
+      "country": "Sweden",
+      "eicId": "934438831"
+    },
+    "grants": [
+      {
+        "date": "2016-03-21",
+        "amountEur": 1377439,
+        "program": "SME Instrument Phase 2",
+        "project": "The Invisible Helmet",
+        "url": "https://cordis.europa.eu/project/id/718705"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ifoodbag",
+    "source": "eic",
+    "name": "ifoodbag",
+    "description": "Ifoodbag addresses the challenge of the ‘last mile’ of the food retail industry with a unique, low-cost, low-footprint, reusable hybrid carrier bag system that enables food to be kept cold/frozen for up to 24 hours.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/718922",
+    "location": "Taby, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics",
+      "Foodtech"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Taby",
+      "country": "Sweden",
+      "eicId": "924892091"
+    },
+    "grants": [
+      {
+        "date": "2016-04-07",
+        "amountEur": 1689002,
+        "program": "SME Instrument Phase 2",
+        "project": "ifoodbag gen2",
+        "url": "https://cordis.europa.eu/project/id/718922"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-svenska-aerogel",
+    "source": "eic",
+    "name": "Svenska Aerogel",
+    "description": "Svenska Aerogel has developed an aerogel-type nano-material “Quartzene®” which can be produced at a 70-90% reduction in cost.",
+    "logo": "",
+    "website": "https://www.aerogel.se",
+    "sourceUrl": "https://cordis.europa.eu/project/id/718823",
+    "location": "Gavle, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gavle",
+      "country": "Sweden",
+      "eicId": "952665325"
+    },
+    "grants": [
+      {
+        "date": "2016-04-28",
+        "amountEur": 1004576,
+        "program": "SME Instrument Phase 2",
+        "project": "Quartzene",
+        "url": "https://cordis.europa.eu/project/id/718823"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-clinical-laserthermia-systems",
+    "source": "eic",
+    "name": "Clinical Laserthermia Systems",
+    "description": "Clinical validation and commercialization of innovative immunostimulating Interstitial Laser Thermotherapy",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/725151",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "921400867"
+    },
+    "grants": [
+      {
+        "date": "2016-07-24",
+        "amountEur": 2136358,
+        "program": "SME Instrument Phase 2",
+        "project": "INTHER",
+        "url": "https://cordis.europa.eu/project/id/725151"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ferroamp-elektronik",
+    "source": "eic",
+    "name": "Ferroamp Elektronik",
+    "description": "A modular power electronic inverter based on a local DC nanogrid for solar, storage and smart grids",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/733538",
+    "location": "Spanga, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Spanga",
+      "country": "Sweden",
+      "eicId": "934799283"
+    },
+    "grants": [
+      {
+        "date": "2016-07-29",
+        "amountEur": 1384312,
+        "program": "SME Instrument Phase 2",
+        "project": "FerroHub",
+        "url": "https://cordis.europa.eu/project/id/733538"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nelson-garden",
+    "source": "eic",
+    "name": "Nelson Garden",
+    "description": "The ultimate priming solution scaling up seed storability length",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/739254",
+    "location": "Tingsryd, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tingsryd",
+      "country": "Sweden",
+      "eicId": "930567949"
+    },
+    "grants": [
+      {
+        "date": "2016-10-21",
+        "amountEur": 1206247,
+        "program": "SME Instrument Phase 2",
+        "project": "VITASEED",
+        "url": "https://cordis.europa.eu/project/id/739254"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-echandia-marine",
+    "source": "eic",
+    "name": "Echandia Marine",
+    "description": "Green Fast Ferry - the world’s first 30 knots battery powered Air Supported commuter ferry",
+    "logo": "",
+    "website": "https://www.echandiamarine.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/738295",
+    "location": "Solna, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Solna",
+      "country": "Sweden",
+      "eicId": "949729038"
+    },
+    "grants": [
+      {
+        "date": "2016-11-10",
+        "amountEur": 611685,
+        "program": "SME Instrument Phase 2",
+        "project": "GFF",
+        "url": "https://cordis.europa.eu/project/id/738295"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-luxbright",
+    "source": "eic",
+    "name": "Luxbright",
+    "description": "LXB tech includes X-ray tubes that are related to an innovative electron emitter & an X-ray device using it, & bring Luxbright to the forefront of X-ray imaging by offering low dose, low power consumption & fast switching.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/739367",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "937840912"
+    },
+    "grants": [
+      {
+        "date": "2016-12-12",
+        "amountEur": 1911457,
+        "program": "SME Instrument Phase 2",
+        "project": "ColdNano-X",
+        "url": "https://cordis.europa.eu/project/id/739367"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-betagenon",
+    "source": "eic",
+    "name": "Betagenon",
+    "description": "Betagenon has developed and pre-validated the first candidate AMPK activator drug in T2 diabetics, a key regulator of energy balance, both on a single cell level and the whole organism level.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/754268",
+    "location": "Umea, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Umea",
+      "country": "Sweden",
+      "eicId": "918542956"
+    },
+    "grants": [
+      {
+        "date": "2017-02-08",
+        "amountEur": 1823238,
+        "program": "SME Instrument Phase 2",
+        "project": "AMPK-DIAB",
+        "url": "https://cordis.europa.eu/project/id/754268"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-corline",
+    "source": "eic",
+    "name": "Corline",
+    "description": "Improving kidney transplantation outcome with Renaparin® for patients with End-Stage Renal Disease by attenuating graft ischemia reperfusion injury",
+    "logo": "",
+    "website": "http://www.corline.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/756195",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "985352385"
+    },
+    "grants": [
+      {
+        "date": "2017-02-02",
+        "amountEur": 2362681,
+        "program": "SME Instrument Phase 2",
+        "project": "Renaparin",
+        "url": "https://cordis.europa.eu/project/id/756195"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-coloreel-group",
+    "source": "eic",
+    "name": "Coloreel Group",
+    "description": "Revolutionary instant thread colouring technology for industrial embroidery",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/755757",
+    "location": "Jonkoping, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Jonkoping",
+      "country": "Sweden",
+      "eicId": "936911167"
+    },
+    "grants": [
+      {
+        "date": "2017-03-01",
+        "amountEur": 2089063,
+        "program": "SME Instrument Phase 2",
+        "project": "ITC",
+        "url": "https://cordis.europa.eu/project/id/755757"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-senzagen",
+    "source": "eic",
+    "name": "SenzaGen",
+    "description": "The first predictive in vitro assay for the identification of respiratory sensitizers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/756014",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "934277520"
+    },
+    "grants": [
+      {
+        "date": "2017-02-27",
+        "amountEur": 2421800,
+        "program": "SME Instrument Phase 2",
+        "project": "GARDair",
+        "url": "https://cordis.europa.eu/project/id/756014"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cintoc",
+    "source": "eic",
+    "name": "Cintoc",
+    "description": "EcoBioMass – harvesting forest energy biomass in the 21st century",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/768291",
+    "location": "Lycksele, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lycksele",
+      "country": "Sweden",
+      "eicId": "921242272"
+    },
+    "grants": [
+      {
+        "date": "2017-04-20",
+        "amountEur": 1299550,
+        "program": "SME Instrument Phase 2",
+        "project": "EcoBioMass",
+        "url": "https://cordis.europa.eu/project/id/768291"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-acast",
+    "source": "eic",
+    "name": "Acast",
+    "description": "To fill this gap, Acast was created in 2014.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/768093",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "919603069"
+    },
+    "grants": [
+      {
+        "date": "2017-06-27",
+        "amountEur": 2220313,
+        "program": "SME Instrument Phase 2",
+        "project": "PODAPP",
+        "url": "https://cordis.europa.eu/project/id/768093"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-scandinavian-biopharma",
+    "source": "eic",
+    "name": "Scandinavian Biopharma",
+    "description": "ETVAX – the first oral vaccine for protection against traveller’s diarrhoea caused by ETEC",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778253",
+    "location": "Solna, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Solna",
+      "country": "Sweden",
+      "eicId": "934767079"
+    },
+    "grants": [
+      {
+        "date": "2017-08-09",
+        "amountEur": 2992750,
+        "program": "SME Instrument Phase 2",
+        "project": "ETVAX",
+        "url": "https://cordis.europa.eu/project/id/778253"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-verigraft",
+    "source": "eic",
+    "name": "Verigraft",
+    "description": "Personalized Tissue-Engineered Veins as the first Cure for Patients with Chronic Venous Insufficiency",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778620",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "943501929"
+    },
+    "grants": [
+      {
+        "date": "2017-08-09",
+        "amountEur": 2184604,
+        "program": "SME Instrument Phase 2",
+        "project": "P-TEV",
+        "url": "https://cordis.europa.eu/project/id/778620"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-idogen",
+    "source": "eic",
+    "name": "Idogen",
+    "description": "ANTHEM: A Novel Tolerogenic vaccine for the treatment of antibodies in HaEMophilia",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778424",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "915190830"
+    },
+    "grants": [
+      {
+        "date": "2017-08-30",
+        "amountEur": 2868734,
+        "program": "SME Instrument Phase 2",
+        "project": "ANTHEM",
+        "url": "https://cordis.europa.eu/project/id/778424"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-winfoor",
+    "source": "eic",
+    "name": "Winfoor",
+    "description": "Demonstration of a disruptive rotor blade concept for large wind turbines",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778553",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "934820526"
+    },
+    "grants": [
+      {
+        "date": "2017-11-25",
+        "amountEur": 1577394,
+        "program": "SME Instrument Phase 2",
+        "project": "TRIBLADE",
+        "url": "https://cordis.europa.eu/project/id/778553"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-starcounter",
+    "source": "eic",
+    "name": "Starcounter",
+    "description": "Starcounter proposes a fundamentally new approach and technology for developing and deploying enterprise software.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/784399",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "931193405"
+    },
+    "grants": [
+      {
+        "date": "2017-09-19",
+        "amountEur": 2186011,
+        "program": "SME Instrument Phase 2",
+        "project": "Starcounter",
+        "url": "https://cordis.europa.eu/project/id/784399"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-symcel",
+    "source": "eic",
+    "name": "SymCel",
+    "description": "SymCel provides a novel cell-based assay tool for real-time cellular bioenergetics measurements.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/784514",
+    "location": "Spanga, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech",
+      "Climate"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Spanga",
+      "country": "Sweden",
+      "eicId": "924089610"
+    },
+    "grants": [
+      {
+        "date": "2017-11-17",
+        "amountEur": 3572568,
+        "program": "SME Instrument Phase 2",
+        "project": "BADGER",
+        "url": "https://cordis.europa.eu/project/id/784514"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-wiraya",
+    "source": "eic",
+    "name": "Wiraya",
+    "description": "European mobile telecom operators struggle with low customer satisfaction and loyalty in highly competitive markets resulting in high churn (an average mobile operator churn of 14% means that an operator with 5m customers loses 700,000 customers each year), lower ARPU and a high marketing spend to win new customers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/806124",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Telecom"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "912230778"
+    },
+    "grants": [
+      {
+        "date": "2018-02-08",
+        "amountEur": 2031624,
+        "program": "SME Instrument Phase 2",
+        "project": "WAI",
+        "url": "https://cordis.europa.eu/project/id/806124"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-bioservo-technologies",
+    "source": "eic",
+    "name": "Bioservo Technologies",
+    "description": "The First Soft Robotic Glove for Hand Injury Prevention and Rehabilitation",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/801945",
+    "location": "Kista, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Kista",
+      "country": "Sweden",
+      "eicId": "941195948"
+    },
+    "grants": [
+      {
+        "date": "2018-04-03",
+        "amountEur": 2289971,
+        "program": "SME Instrument Phase 2",
+        "project": "iHand",
+        "url": "https://cordis.europa.eu/project/id/801945"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-pharem-biotech",
+    "source": "eic",
+    "name": "Pharem Biotech",
+    "description": "As the total EU yearly investments in its wastewater treatment facilities and related infrastructure are expected to reach €25bn per year in 2015-2020, Pharem Biotech is addressing the market of 70,000 facilities in EU processing 100bn litres of water per day in total.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/804453",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech",
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "916644763"
+    },
+    "grants": [
+      {
+        "date": "2018-04-06",
+        "amountEur": 2073750,
+        "program": "SME Instrument Phase 2",
+        "project": "PFS",
+        "url": "https://cordis.europa.eu/project/id/804453"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-saltx",
+    "source": "eic",
+    "name": "SaltX",
+    "description": "The efficiency advance is enabled by SaltX’s innovation that uses nano-coated salt + matrix as a heat storage medium – both are protected by patents.",
+    "logo": "",
+    "website": "http://www.climatewell.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/806766",
+    "location": "Hagersten, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Hagersten",
+      "country": "Sweden",
+      "eicId": "997914758"
+    },
+    "grants": [
+      {
+        "date": "2018-06-01",
+        "amountEur": 1980212,
+        "program": "SME Instrument Phase 2",
+        "project": "GasHeatPumpSaltX",
+        "url": "https://cordis.europa.eu/project/id/806766"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-tla-targeted-immunotherapies",
+    "source": "eic",
+    "name": "Tla Targeted Immunotherapies",
+    "description": "Novel Personalized Cellular Therapy Approach for Immune Diseases",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/812021",
+    "location": "Sollentuna, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Sollentuna",
+      "country": "Sweden",
+      "eicId": "916941680"
+    },
+    "grants": [
+      {
+        "date": "2018-06-29",
+        "amountEur": 2695000,
+        "program": "SME Instrument Phase 2",
+        "project": "TLA-Gut",
+        "url": "https://cordis.europa.eu/project/id/812021"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-gleechi",
+    "source": "eic",
+    "name": "Gleechi",
+    "description": "Gleechi develops VirtualGrasp – the first and only standard software solution that creates realistic real-time hand animation & hand-to-object interaction in virtual environments.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/954575",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Gaming"
+    ],
+    "year": 2018,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "926117686"
+    },
+    "grants": [
+      {
+        "date": "2020-06-08",
+        "amountEur": 490084,
+        "program": "EIC Accelerator pilot",
+        "project": "VirtualGrasp",
+        "url": "https://cordis.europa.eu/project/id/954575"
+      },
+      {
+        "date": "2018-09-26",
+        "amountEur": 2043038,
+        "program": "SME Instrument Phase 2",
+        "project": "VirtualGrasp",
+        "url": "https://cordis.europa.eu/project/id/829467"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-swegan",
+    "source": "eic",
+    "name": "SweGaN",
+    "description": "SweGaN has developed a patent-protected production tool and methodology for producing very high quality GaN material grown on a Silicon Carbide substrate.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/823260",
+    "location": "Linkoping, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Linkoping",
+      "country": "Sweden",
+      "eicId": "923998527"
+    },
+    "grants": [
+      {
+        "date": "2018-09-27",
+        "amountEur": 1648194,
+        "program": "SME Instrument Phase 2",
+        "project": "CoolHEMT",
+        "url": "https://cordis.europa.eu/project/id/823260"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-combigene",
+    "source": "eic",
+    "name": "CombiGene",
+    "description": "CombiGene’s strategic operations are currently aligned to establish CG01 as a novel epilepsy treatment.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/823282",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "921941642"
+    },
+    "grants": [
+      {
+        "date": "2018-08-28",
+        "amountEur": 3361348,
+        "program": "SME Instrument Phase 2",
+        "project": "CG01",
+        "url": "https://cordis.europa.eu/project/id/823282"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ans",
+    "source": "eic",
+    "name": "ANS",
+    "description": "The largest quantities of energy are used by industry (29%) and in transportation (27%).",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/823307",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "972654115"
+    },
+    "grants": [
+      {
+        "date": "2018-08-28",
+        "amountEur": 1692511,
+        "program": "SME Instrument Phase 2",
+        "project": "Triboconditioning",
+        "url": "https://cordis.europa.eu/project/id/823307"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-inuheat",
+    "source": "eic",
+    "name": "Inuheat",
+    "description": "Inuheat is an innovative Swedish company who focuses on developing wearable heating systems which can be easily integrated in clothing.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/811418",
+    "location": "Hovas, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Hovas",
+      "country": "Sweden",
+      "eicId": "913988030"
+    },
+    "grants": [
+      {
+        "date": "2018-08-21",
+        "amountEur": 1933896,
+        "program": "SME Instrument Phase 2",
+        "project": "MAXHEAT",
+        "url": "https://cordis.europa.eu/project/id/811418"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-xzero",
+    "source": "eic",
+    "name": "Xzero",
+    "description": "Recognizing a significant business opportunity, XZERO has developed a new Key Enabling Technology for the complete removal of “killer particles”.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/811908",
+    "location": "Bromma, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bromma",
+      "country": "Sweden",
+      "eicId": "933305774"
+    },
+    "grants": [
+      {
+        "date": "2018-08-03",
+        "amountEur": 1299183,
+        "program": "SME Instrument Phase 2",
+        "project": "ULTRAWAT",
+        "url": "https://cordis.europa.eu/project/id/811908"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-dafo-brand",
+    "source": "eic",
+    "name": "Dafo Brand",
+    "description": "Dafo Brand AB is a leading fire protection system provider with over 30 years of experience in manufacturing, supplying and training services for a plethora of industries.",
+    "logo": "",
+    "website": "http://www.dafo.se",
+    "sourceUrl": "https://cordis.europa.eu/project/id/806842",
+    "location": "Tyreso, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tyreso",
+      "country": "Sweden",
+      "eicId": "952385965"
+    },
+    "grants": [
+      {
+        "date": "2018-03-05",
+        "amountEur": 1013199,
+        "program": "SME Instrument Phase 2",
+        "project": "LiionFire",
+        "url": "https://cordis.europa.eu/project/id/806842"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-klimator",
+    "source": "eic",
+    "name": "Klimator",
+    "description": "Connected cars for real time smart road maintenance and increased driving safety",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/811562",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "999676666"
+    },
+    "grants": [
+      {
+        "date": "2018-05-15",
+        "amountEur": 988779,
+        "program": "SME Instrument Phase 2",
+        "project": "Klimator-RSI",
+        "url": "https://cordis.europa.eu/project/id/811562"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ilya-pharma",
+    "source": "eic",
+    "name": "Ilya Pharma",
+    "description": "ILYA PHARMA AB is a Swedish spin-out biotech company from Uppsala that develops next-generation biologics to treat wounds in skin and mucosa.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/960913",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech"
+    ],
+    "year": 2018,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "917075249"
+    },
+    "grants": [
+      {
+        "date": "2020-11-26",
+        "amountEur": 1360362,
+        "program": "EIC Accelerator pilot",
+        "project": "WHILYAS-2",
+        "url": "https://cordis.europa.eu/project/id/960913"
+      },
+      {
+        "date": "2018-04-03",
+        "amountEur": 2992575,
+        "program": "SME Instrument Phase 2",
+        "project": "WHILYAS",
+        "url": "https://cordis.europa.eu/project/id/804438"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-prismatic-sensors",
+    "source": "eic",
+    "name": "Prismatic Sensors",
+    "description": "Our solution is a novel photon counting spectrally resolved detector, developed and fully owned by the SME Prismatic Sensors.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/830294",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "929854223"
+    },
+    "grants": [
+      {
+        "date": "2018-10-22",
+        "amountEur": 2409225,
+        "program": "SME Instrument Phase 2",
+        "project": "PCSCT",
+        "url": "https://cordis.europa.eu/project/id/830294"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-lipum",
+    "source": "eic",
+    "name": "Lipum",
+    "description": "Both RA and JIA are important cause of disability and generate high costs of healthcare and lost productivityLipum AB is a Swedish SME founded in 2010 with the aim to bring to the market a new biological drug for chronic inflammatory diseases.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829741",
+    "location": "Umea, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Umea",
+      "country": "Sweden",
+      "eicId": "919391318"
+    },
+    "grants": [
+      {
+        "date": "2018-10-31",
+        "amountEur": 2219689,
+        "program": "SME Instrument Phase 2",
+        "project": "Notid",
+        "url": "https://cordis.europa.eu/project/id/829741"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-bico-group",
+    "source": "eic",
+    "name": "Bico Group",
+    "description": "High Throughput Bioprinting of Tumour Models for Drug Development and Oncology Research",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829846",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "920200007"
+    },
+    "grants": [
+      {
+        "date": "2018-10-29",
+        "amountEur": 2450327,
+        "program": "SME Instrument Phase 2",
+        "project": "TUMOURPRINT",
+        "url": "https://cordis.europa.eu/project/id/829846"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-wememove",
+    "source": "eic",
+    "name": "Wememove",
+    "description": "Wememove is a Swedish SME led by Magnus Jonsson, a successful serial entrepreneur, and Christer Norström, a PhD and a former CEO of the Swedish Institute of Computer Science.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/848927",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "941451640"
+    },
+    "grants": [
+      {
+        "date": "2019-02-08",
+        "amountEur": 1858688,
+        "program": "SME Instrument Phase 2",
+        "project": "Racefox",
+        "url": "https://cordis.europa.eu/project/id/848927"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-elypta",
+    "source": "eic",
+    "name": "Elypta",
+    "description": "Elypta, Sweden, has developed the first metabolism-based liquid biopsy to detect early-stage recurrences.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/849251",
+    "location": "Solna, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Solna",
+      "country": "Sweden",
+      "eicId": "911910484"
+    },
+    "grants": [
+      {
+        "date": "2019-02-27",
+        "amountEur": 2342671,
+        "program": "SME Instrument Phase 2",
+        "project": "AURORAX",
+        "url": "https://cordis.europa.eu/project/id/849251"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-klaria",
+    "source": "eic",
+    "name": "Klaria",
+    "description": "Klaria's business concept is based on developing and commercializing innovative, fast-acting medicinal products with clear competitive benefits in the therapeutic fields of migraine and cancer-related pain.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829615",
+    "location": "Uppsala, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Uppsala",
+      "country": "Sweden",
+      "eicId": "910856773"
+    },
+    "grants": [
+      {
+        "date": "2018-10-25",
+        "amountEur": 2031574,
+        "program": "SME Instrument Phase 2",
+        "project": "RAPID",
+        "url": "https://cordis.europa.eu/project/id/829615"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-furhat-robotics",
+    "source": "eic",
+    "name": "Furhat Robotics",
+    "description": "At Furhat Robotics we are developing the 1st scalable social robotics platform.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/858896",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Foodtech"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "930638759"
+    },
+    "grants": [
+      {
+        "date": "2019-04-29",
+        "amountEur": 2259600,
+        "program": "SME Instrument Phase 2",
+        "project": "Furhat",
+        "url": "https://cordis.europa.eu/project/id/858896"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-manomotion",
+    "source": "eic",
+    "name": "ManoMotion",
+    "description": "Revolutionize the way humans interact with technology",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/858632",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "904116825"
+    },
+    "grants": [
+      {
+        "date": "2019-05-21",
+        "amountEur": 2174594,
+        "program": "SME Instrument Phase 2",
+        "project": "RealHands",
+        "url": "https://cordis.europa.eu/project/id/858632"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-zeropoint-technologies",
+    "source": "eic",
+    "name": "Zeropoint Technologies",
+    "description": "Dramatic hardware and energy savings in computer servers by doubling memory capacity and bandwidth using novel general-purpose compression",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/858498",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Robotics"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "917368092"
+    },
+    "grants": [
+      {
+        "date": "2019-04-12",
+        "amountEur": 971224,
+        "program": "SME Instrument Phase 2",
+        "project": "MaxiMem",
+        "url": "https://cordis.europa.eu/project/id/858498"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-climate-recovery-ind",
+    "source": "eic",
+    "name": "Climate Recovery Ind",
+    "description": "Safevent: New Generation of Fire-Resistant Hvac Ducts & Fittings",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/859357",
+    "location": "Kalmar, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Construction"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Kalmar",
+      "country": "Sweden",
+      "eicId": "912881357"
+    },
+    "grants": [
+      {
+        "date": "2019-06-14",
+        "amountEur": 1673875,
+        "program": "SME Instrument Phase 2",
+        "project": "SAFEVENT",
+        "url": "https://cordis.europa.eu/project/id/859357"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-min",
+    "source": "eic",
+    "name": "MIN",
+    "description": "Deep Green Island Mode 2",
+    "logo": "",
+    "website": "https://www.minesto.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/872404",
+    "location": "Vastra Frolunda, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Vastra Frolunda",
+      "country": "Sweden",
+      "eicId": "954584470"
+    },
+    "grants": [
+      {
+        "date": "2019-07-11",
+        "amountEur": 2353143,
+        "program": "SME Instrument Phase 2",
+        "project": "DGIM2",
+        "url": "https://cordis.europa.eu/project/id/872404"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-seatwirl",
+    "source": "eic",
+    "name": "SeaTwirl",
+    "description": "The first robust and cost-effective floating vertical axis wind turbine for deep water offshore",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/874042",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "911719200"
+    },
+    "grants": [
+      {
+        "date": "2019-08-13",
+        "amountEur": 2482025,
+        "program": "SME Instrument Phase 2",
+        "project": "SeaTwirl",
+        "url": "https://cordis.europa.eu/project/id/874042"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-acosense",
+    "source": "eic",
+    "name": "Acosense",
+    "description": "ACOSENSE enables the better transformation of wood chips to high quality fibers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/880935",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "935355384"
+    },
+    "grants": [
+      {
+        "date": "2019-09-06",
+        "amountEur": 1371303,
+        "program": "SME Instrument Phase 2",
+        "project": "ACOSENSE",
+        "url": "https://cordis.europa.eu/project/id/880935"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-epishine",
+    "source": "eic",
+    "name": "Epishine",
+    "description": "Our goal of 25M IoT Energy Harvesting modules/year by 2024 will create €100M revenue and 288 jobs for Epishine, and an additional 234 jobs in the production ecosystem.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/872155",
+    "location": "Linkoping, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Linkoping",
+      "country": "Sweden",
+      "eicId": "912565913"
+    },
+    "grants": [
+      {
+        "date": "2019-09-11",
+        "amountEur": 2328044,
+        "program": "SME Instrument Phase 2",
+        "project": "Epishine LEH",
+        "url": "https://cordis.europa.eu/project/id/872155"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-vardinnovation-sverige",
+    "source": "eic",
+    "name": "Vardinnovation Sverige",
+    "description": "Optimal use of healthcare resources through AI-guided support of healthcare professionals",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/880707",
+    "location": "Malmö, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Malmö",
+      "country": "Sweden",
+      "eicId": "901890190"
+    },
+    "grants": [
+      {
+        "date": "2019-11-05",
+        "amountEur": 1895854,
+        "program": "SME Instrument Phase 2",
+        "project": "Medical Express",
+        "url": "https://cordis.europa.eu/project/id/880707"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cellcomb",
+    "source": "eic",
+    "name": "Cellcomb",
+    "description": "Cost-efficient and safe cellulosic food pad",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/946887",
+    "location": "Saffle, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Saffle",
+      "country": "Sweden",
+      "eicId": "900956371"
+    },
+    "grants": [
+      {
+        "date": "2020-03-02",
+        "amountEur": 2303115,
+        "program": "EIC Accelerator pilot",
+        "project": "CellSorb",
+        "url": "https://cordis.europa.eu/project/id/946887"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-colzyx",
+    "source": "eic",
+    "name": "Colzyx",
+    "description": "Basing on a ground-breaking discovery of wound healing and antimicrobial properties of human collagen VI and parts thereof, Colzyx has developed a product that has the potential to revolutionise wound management and create a new category of bioactive wound dressings.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/947034",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "909038120"
+    },
+    "grants": [
+      {
+        "date": "2020-04-24",
+        "amountEur": 2514575,
+        "program": "EIC Accelerator pilot",
+        "project": "WOUNDCOM",
+        "url": "https://cordis.europa.eu/project/id/947034"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-handiscover-sweden",
+    "source": "eic",
+    "name": "Handiscover Sweden",
+    "description": "A game-changing booking website designed to help 1bn people with a disability enjoy accessible accommodation that can suit their specific needs and allow them to travel worry-free",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/953297",
+    "location": "Bastad, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bastad",
+      "country": "Sweden",
+      "eicId": "900697672"
+    },
+    "grants": [
+      {
+        "date": "2020-05-06",
+        "amountEur": 1616388,
+        "program": "EIC Accelerator pilot",
+        "project": "Handiscover",
+        "url": "https://cordis.europa.eu/project/id/953297"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-hamlet-pharma",
+    "source": "eic",
+    "name": "Hamlet Pharma",
+    "description": "The Swedish company Hamlet Pharma provides new cancer treatments based on a peptide-based molecular approach for targeting and killing tumour cells with greater precision.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/954360",
+    "location": "Lund, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lund",
+      "country": "Sweden",
+      "eicId": "905772712"
+    },
+    "grants": [
+      {
+        "date": "2020-06-11",
+        "amountEur": 1995165,
+        "program": "EIC Accelerator pilot",
+        "project": "HAMLET-BC",
+        "url": "https://cordis.europa.eu/project/id/954360"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-invoier",
+    "source": "eic",
+    "name": "Invoier",
+    "description": "European companies will be more competitive by Invoice Risk Prediction and a Truly Transparent and Fair Global Factoring Spot Market.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/946938",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "901061907"
+    },
+    "grants": [
+      {
+        "date": "2020-03-18",
+        "amountEur": 1604293,
+        "program": "EIC Accelerator pilot",
+        "project": "IRP",
+        "url": "https://cordis.europa.eu/project/id/946938"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-interlinked",
+    "source": "eic",
+    "name": "Interlinked",
+    "description": "Prevention of injuries to patients and nurses due to intravenous line dislodgement",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/961967",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "907569540"
+    },
+    "grants": [
+      {
+        "date": "2020-08-20",
+        "amountEur": 1740030,
+        "program": "EIC Accelerator pilot",
+        "project": "ReLink",
+        "url": "https://cordis.europa.eu/project/id/961967"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-modvion",
+    "source": "eic",
+    "name": "Modvion",
+    "description": "Modvion is a wood construction engineering company founded in 2016.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/959151",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Construction"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "912164139"
+    },
+    "grants": [
+      {
+        "date": "2020-08-25",
+        "amountEur": 2427762,
+        "program": "EIC Accelerator pilot",
+        "project": "Modvion",
+        "url": "https://cordis.europa.eu/project/id/959151"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-mimbly",
+    "source": "eic",
+    "name": "Mimbly",
+    "description": "Mimbox - Greywater optimisation and microplastic mitigation for washing machines",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101010214",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Foodtech"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "910176318"
+    },
+    "grants": [
+      {
+        "date": "2020-09-09",
+        "amountEur": 1850625,
+        "program": "EIC Accelerator pilot",
+        "project": "MIMBOX",
+        "url": "https://cordis.europa.eu/project/id/101010214"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-heart-aerospace",
+    "source": "eic",
+    "name": "Heart Aerospace",
+    "description": "Heart Aerospace is a Swedish start-up that makes electric aircraft for regional air travel.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101010327",
+    "location": "Gothenburg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Space",
+      "Travel"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eicId": "894212155"
+    },
+    "grants": [
+      {
+        "date": "2020-11-24",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator pilot",
+        "project": "QualE-fly",
+        "url": "https://cordis.europa.eu/project/id/101010327"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-the-loop-factory",
+    "source": "eic",
+    "name": "The Loop Factory",
+    "description": "The Loop Factory has developed Yangi, the world’s first manufacturing machine to unlock a true substitute to plastic in rigid packaging: low-cost, 3D fibre-based packaging production at scale.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/968384",
+    "location": "Varberg, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2021,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Varberg",
+      "country": "Sweden",
+      "eicId": "905143861"
+    },
+    "grants": [
+      {
+        "date": "2021-03-08",
+        "amountEur": 569902,
+        "program": "EIC Accelerator pilot",
+        "project": "YANGI",
+        "url": "https://cordis.europa.eu/project/id/968384"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-empe-diagnostics",
+    "source": "eic",
+    "name": "Empe Diagnostics",
+    "description": "An Adaptable Multiflow Diagnostic Platform to Genetically Identify Drug Resistant Infection",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/969112",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2021,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stockholm",
+      "country": "Sweden",
+      "eicId": "913981337"
+    },
+    "grants": [
+      {
+        "date": "2021-05-18",
+        "amountEur": 2485525,
+        "program": "EIC Accelerator pilot",
+        "project": "mfloDx",
+        "url": "https://cordis.europa.eu/project/id/969112"
+      }
+    ],
+    "country": "Sweden",
+    "alsoIn": []
   }
 ]

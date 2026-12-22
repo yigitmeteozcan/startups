@@ -8,12 +8,14 @@ const { updateFunding, readJson } = require('../src/funding');
 const { updateEvents } = require('../src/events');
 const { updateProjects } = require('../src/projects');
 const { updateLaunches } = require('../src/launches');
+const { updateIndie } = require('../src/indie');
 const { writeLive } = require('../src/live');
 const { writeFunds } = require('../src/funds');
 const { writeDigest } = require('../src/digest');
 const { writeFeed } = require('../src/feed');
 const { writeTrends } = require('../src/trends');
 const { writeLeads } = require('../src/leads');
+const { updateBriefs } = require('../src/brief');
 const { SOURCE_LABELS } = require('../src/dataset');
 
 async function main() {
@@ -25,12 +27,14 @@ async function main() {
     updateEvents({ rootDir }),
     updateProjects({ rootDir }).catch((err) => console.log(`::warning::Early projects were not updated: ${err.message}`)),
     updateLaunches({ rootDir, companies }).catch((err) => console.log(`::warning::Hacker News launches were not updated: ${err.message}`)),
+    updateIndie({ rootDir, companies }).catch((err) => console.log(`::warning::Independent AI startups were not updated: ${err.message}`)),
   ]);
   const live = writeLive(path.join(rootDir, 'data'), { companies, rounds, events, labels: SOURCE_LABELS });
   writeDigest(path.join(rootDir, 'data'), { companies, rounds, events });
   writeFeed(path.join(rootDir, 'data'), { companies, rounds, events, news: readJson(path.join(rootDir, 'data', 'news.json'), []) });
   writeTrends(path.join(rootDir, 'data'), { companies, rounds });
   writeLeads(path.join(rootDir, 'data'));
+  updateBriefs(rootDir, { companies, labels: SOURCE_LABELS });
   const funds = writeFunds(path.join(rootDir, 'data'), rounds);
   console.log(`   Investors: ${funds.length} with three or more rounds.`);
   console.log(`✅ Live feed: ${live.items.length} lines.`);

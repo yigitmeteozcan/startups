@@ -35,7 +35,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -3536,7 +3538,12 @@
         ],
         "url": "https://funding.tech.eu/deals/84F1E1C1-2AC7-4A14-A280-5487F3CE0670"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "id": "plugandplay-arca-dynamics",
@@ -3839,7 +3846,12 @@
         ],
         "url": "https://funding.tech.eu/deals/28C9B5F0-2E03-441D-BBA9-B9B6A2C2D65C"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 12,
+      "times": 2.1
+    }
   },
   {
     "id": "plugandplay-involve-space",
@@ -3876,7 +3888,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "involvespace.eu"
@@ -4052,7 +4066,12 @@
         ],
         "url": "https://funding.tech.eu/deals/859AFBA0-BDCB-4A30-B85C-3B4232EF6A1D"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.8
+    }
   },
   {
     "id": "plugandplay-arsenale",
@@ -4519,7 +4538,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5036,7 +5057,8 @@
     },
     "country": "Italy",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "eic"
     ],
     "rounds": [
       {
@@ -5059,7 +5081,12 @@
         ],
         "url": "https://funding.tech.eu/deals/05D4530B-6596-4933-B9EE-4C8C05451E0B"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "plugandplay-beaconforce",
@@ -5797,6 +5824,7 @@
     },
     "country": "Italy",
     "alsoIn": [
+      "eic",
       "plugandplay"
     ],
     "rounds": [
@@ -5820,7 +5848,12 @@
         ],
         "url": "https://funding.tech.eu/deals/05D4530B-6596-4933-B9EE-4C8C05451E0B"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "cdl-arca-dynamics",
@@ -5872,6 +5905,44 @@
         ],
         "url": "https://funding.tech.eu/deals/13C803BB-311F-456F-BD5D-5CB133EAD418"
       }
+    ]
+  },
+  {
+    "id": "cdl-eye4nir",
+    "source": "cdl",
+    "name": "EYE4NIR",
+    "description": "EYE4NIR develops imaging sensors that combine silicon and germanium photodiodes with a custom readout circuit to overcome the poor performance of conventional visible-spectrum systems in low-light and adverse weather. The technology enables seamless switching between VIS-NIR and SWIR detection while reducing production costs by up to 200× compared to traditional InGaAs sensors, achieving superior performance and affordability validated by independent research.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/07/eye4nir-cdl.jpg",
+    "website": "https://www.eye4nir.com",
+    "sourceUrl": "https://creativedestructionlab.com/companies/eye4nir/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Milan",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Italy",
+    "alsoIn": [
+      "eic"
     ]
   },
   {
@@ -7025,5 +7096,6752 @@
         "url": "https://funding.tech.eu/deals/3ADB9686-E381-4F31-ACD3-7FE54B92A09A"
       }
     ]
+  },
+  {
+    "id": "eic-voiseed",
+    "source": "eic",
+    "name": "Voiseed",
+    "description": "Voiseed will offer Voice as a Service so that entertainment, e-learning and advertising companies will be enabled to generate and dub virtual voices into any target language, keeping the required prosody.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190181809",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "892687218"
+    },
+    "grants": [
+      {
+        "date": "2022-06-17",
+        "amountEur": 2072266,
+        "program": "EIC Accelerator",
+        "project": "ETTS",
+        "url": "https://cordis.europa.eu/project/id/190181809"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-engenome",
+    "source": "eic",
+    "name": "Engenome",
+    "description": "A novel bioinformatics SaaS platform to identify and classify the pathogenicity of single genomic variants and oligogenic variant combinations for the diagnosis and treatment of genetic diseases",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190164416",
+    "location": "Pavia, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Pavia",
+      "country": "Italy",
+      "eicId": "915893110"
+    },
+    "grants": [
+      {
+        "date": "2022-04-28",
+        "amountEur": 1682538,
+        "program": "EIC Accelerator",
+        "project": "eVai",
+        "url": "https://cordis.europa.eu/project/id/190164416"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-greenbone-ortho",
+    "source": "eic",
+    "name": "Greenbone Ortho",
+    "description": "The Holy Grail in Bone regeneration",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190178589",
+    "location": "Faenza RA, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Faenza RA",
+      "country": "Italy",
+      "eicId": "925192015"
+    },
+    "grants": [
+      {
+        "date": "2022-08-25",
+        "amountEur": 2458129,
+        "program": "EIC Accelerator",
+        "project": "GreenBone",
+        "url": "https://cordis.europa.eu/project/id/190178589"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-circular-materials",
+    "source": "eic",
+    "name": "Circular Materials",
+    "description": "Circular Materials has developed a sustainable technology to efficiently remove and recover the heavy metals present in industrial wastewaters, ideal for the surface treatment industry (in particular to recover polluting and toxic metals like chromium).",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190149727",
+    "location": "Cambiago MI, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Cambiago MI",
+      "country": "Italy",
+      "eicId": "896934945"
+    },
+    "grants": [
+      {
+        "date": "2022-07-29",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "STOP WASTIN’ ME",
+        "url": "https://cordis.europa.eu/project/id/190149727"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-rise-technology",
+    "source": "eic",
+    "name": "Rise Technology",
+    "description": "Industrial Selective PLAting for Solar Heterojunction",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190190195",
+    "location": "Rome, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rome",
+      "country": "Italy",
+      "eicId": "951246118"
+    },
+    "grants": [
+      {
+        "date": "2022-09-16",
+        "amountEur": 2449440,
+        "program": "EIC Accelerator",
+        "project": "iSPLASH",
+        "url": "https://cordis.europa.eu/project/id/190190195"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-agade",
+    "source": "eic",
+    "name": "Agade",
+    "description": "An Anti-Gravity Active Device for Exoskeletons to Reduce the Impact of Work-Related Musculoskeletal Disorders in the Logistics, Retailing and Manufacturing Sectors.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190137729",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Climate",
+      "Logistics",
+      "Robotics"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "894433121"
+    },
+    "grants": [
+      {
+        "date": "2022-10-14",
+        "amountEur": 1820106,
+        "program": "EIC Accelerator",
+        "project": "AGADE(Anti-Gravity Active Device for Exoskeletons)",
+        "url": "https://cordis.europa.eu/project/id/190137729"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-s-i-t-sordina-iort-technologies",
+    "source": "eic",
+    "name": "S.I.T. - Sordina Iort Technologies",
+    "description": "LIACFLASH: a life changing IOeRT technology for oncology care",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190151856",
+    "location": "Vicenza, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Vicenza",
+      "country": "Italy",
+      "eicId": "895799560"
+    },
+    "grants": [
+      {
+        "date": "2022-12-09",
+        "amountEur": 2499963,
+        "program": "EIC Accelerator",
+        "project": "LIAC FLASH",
+        "url": "https://cordis.europa.eu/project/id/190151856"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-alvus",
+    "source": "eic",
+    "name": "Alvus",
+    "description": "A complete biomethane set, from agricultural byproducts to energy, a new concept for the exploitation of agricultural residues.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190163360",
+    "location": "Bolzano, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Construction",
+      "Agriculture"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bolzano",
+      "country": "Italy",
+      "eicId": "891185561"
+    },
+    "grants": [
+      {
+        "date": "2023-05-23",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "Alvus",
+        "url": "https://cordis.europa.eu/project/id/190163360"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-energy-dome",
+    "source": "eic",
+    "name": "Energy Dome",
+    "description": "CO2 based Utility-Scale Long Duration Energy Storage",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190124655",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "891366757"
+    },
+    "grants": [
+      {
+        "date": "2023-04-05",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "CO2 Battery",
+        "url": "https://cordis.europa.eu/project/id/190124655"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-tensive",
+    "source": "eic",
+    "name": "Tensive",
+    "description": "A natural breast for cancer survivors: resorbable implant supporting tissue regeneration",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190163787",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "937689883"
+    },
+    "grants": [
+      {
+        "date": "2023-04-07",
+        "amountEur": 2498600,
+        "program": "EIC Accelerator",
+        "project": "regenera",
+        "url": "https://cordis.europa.eu/project/id/190163787"
+      },
+      {
+        "date": "2018-05-25",
+        "amountEur": 1889170,
+        "program": "SME Instrument Phase 2",
+        "project": "REGENERA",
+        "url": "https://cordis.europa.eu/project/id/812002"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-valuebiotech",
+    "source": "eic",
+    "name": "Valuebiotech",
+    "description": "Transforming everyday surgery into a painless and scarless experience",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190106476",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "940775065"
+    },
+    "grants": [
+      {
+        "date": "2023-03-28",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "M.I.L.A.N.O. Robot",
+        "url": "https://cordis.europa.eu/project/id/190106476"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-newronika",
+    "source": "eic",
+    "name": "Newronika",
+    "description": "Differently from other DBS systems on the market, the AlphaDBS can be programmed with two different types of stimulation: conventional DBS, which is implemented also by other DBS systems, and adaptive DBS (aDBS) that automatically adjusts the energy delivered to patient using a biosignal, local field potential (LFP), i",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190186802",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "905791142"
+    },
+    "grants": [
+      {
+        "date": "2023-02-27",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "alphadbs",
+        "url": "https://cordis.europa.eu/project/id/190186802"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-xfarm-technologies-italia",
+    "source": "eic",
+    "name": "Xfarm Technologies Italia",
+    "description": "Real-time automatic monitoring and ML-based prediction of pest insects",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190183494",
+    "location": "Valmacca, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Agriculture"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Valmacca",
+      "country": "Italy",
+      "eicId": "889931157"
+    },
+    "grants": [
+      {
+        "date": "2023-01-26",
+        "amountEur": 870625,
+        "program": "EIC Accelerator",
+        "project": "xTrap",
+        "url": "https://cordis.europa.eu/project/id/190183494"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-finapp",
+    "source": "eic",
+    "name": "Finapp",
+    "description": "Finapps Cosmic Ray Neutron Sensing (CRNS) probes are novel, next-generation, water-content estimators with a broad range of applications.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190124200",
+    "location": "Montegrotto Terme, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics",
+      "Agriculture"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Montegrotto Terme",
+      "country": "Italy",
+      "eicId": "888209601"
+    },
+    "grants": [
+      {
+        "date": "2023-08-16",
+        "amountEur": 2078472,
+        "program": "EIC Accelerator",
+        "project": "finapp cosmic ray neutron sensing",
+        "url": "https://cordis.europa.eu/project/id/190124200"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-hpcc-system",
+    "source": "eic",
+    "name": "Hpcc System",
+    "description": "The New Generation Needle by Needle Knitting Machine",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190117316",
+    "location": "Calenzano, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Fashion"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Calenzano",
+      "country": "Italy",
+      "eicId": "885711851"
+    },
+    "grants": [
+      {
+        "date": "2023-09-27",
+        "amountEur": 1534750,
+        "program": "EIC Accelerator",
+        "project": "NbyN",
+        "url": "https://cordis.europa.eu/project/id/190117316"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-3bee",
+    "source": "eic",
+    "name": "3Bee",
+    "description": "Clear, scalable and scientific framework to measure terrestrial biodiversity",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101144456",
+    "location": "Trezzo Sull'Adda, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare",
+      "Robotics"
+    ],
+    "year": 2019,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trezzo Sull'Adda",
+      "country": "Italy",
+      "eicId": "912226316"
+    },
+    "grants": [
+      {
+        "date": "2023-12-12",
+        "amountEur": 2252715,
+        "program": "EIC Accelerator",
+        "project": "Biodiversity Credits",
+        "url": "https://cordis.europa.eu/project/id/101144456"
+      },
+      {
+        "date": "2019-07-10",
+        "amountEur": 988750,
+        "program": "SME Instrument Phase 2",
+        "project": "HIVE-TECH",
+        "url": "https://cordis.europa.eu/project/id/871234"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nano-tech",
+    "source": "eic",
+    "name": "Nano-Tech",
+    "description": "High-temperature, flame retardant, recyclable and low environmental footprint composite material for aerospace industry.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101144824",
+    "location": "Ascoli Piceno, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Ascoli Piceno",
+      "country": "Italy",
+      "eicId": "903979764"
+    },
+    "grants": [
+      {
+        "date": "2024-01-25",
+        "amountEur": 2456038,
+        "program": "EIC Accelerator",
+        "project": "C-PREG 400",
+        "url": "https://cordis.europa.eu/project/id/101144824"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-d-orbit",
+    "source": "eic",
+    "name": "D-Orbit",
+    "description": "Thanks to this innovation, D-ORBIT will provide diverse IOS such as life extension and orbital relocation.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101144903",
+    "location": "Fino Mornasco Co, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Space",
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Fino Mornasco Co",
+      "country": "Italy",
+      "eicId": "952900162"
+    },
+    "grants": [
+      {
+        "date": "2024-02-09",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "ASTROLIFT",
+        "url": "https://cordis.europa.eu/project/id/101144903"
+      },
+      {
+        "date": "2016-01-12",
+        "amountEur": 1960485,
+        "program": "SME Instrument Phase 2",
+        "project": "D3",
+        "url": "https://cordis.europa.eu/project/id/711193"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-moi",
+    "source": "eic",
+    "name": "Moi",
+    "description": "Continuous Fiber Manufacturing for Industry",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101161751",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "906079426"
+    },
+    "grants": [
+      {
+        "date": "2024-05-26",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "CFM4Industry",
+        "url": "https://cordis.europa.eu/project/id/101161751"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-betaglue-therapeutics",
+    "source": "eic",
+    "name": "Betaglue Therapeutics",
+    "description": "A Novel ‘Radiotherapy from Within’ Platform Technology for the Targeted Treatment of Solid Tumours Called ‘BAT-90’",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101164662",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "890525670"
+    },
+    "grants": [
+      {
+        "date": "2024-06-07",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "BAT-90",
+        "url": "https://cordis.europa.eu/project/id/101164662"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-klisbio",
+    "source": "eic",
+    "name": "KLISBio",
+    "description": "KLISBio has developed SILKBridge, a novel cost-effective nerve guide made of silk fibroin for safe and efficient peripheral nerve repair.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101161926",
+    "location": "Bresso, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bresso",
+      "country": "Italy",
+      "eicId": "930147454"
+    },
+    "grants": [
+      {
+        "date": "2024-06-07",
+        "amountEur": 2495500,
+        "program": "EIC Accelerator",
+        "project": "KLISBio",
+        "url": "https://cordis.europa.eu/project/id/101161926"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-diamante",
+    "source": "eic",
+    "name": "Diamante",
+    "description": "Revolutionizing Autoimmune Therapy: Antigen Specific Immunotherapy for Rheumatoid Arthritis with Virus Nanoparticles",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101189019",
+    "location": "Verona, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Verona",
+      "country": "Italy",
+      "eicId": "917030920"
+    },
+    "grants": [
+      {
+        "date": "2024-12-08",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "DIAMANTE",
+        "url": "https://cordis.europa.eu/project/id/101189019"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-eye4nir",
+    "source": "eic",
+    "name": "EYE4NIR",
+    "description": "Semiconductors are key for Europe's competitive leadership in the era of the digital economy; EYE4NIR aims to grow and become a key fabless player in the ecosystem.",
+    "logo": "",
+    "website": "https://www.eye4nir.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101188959",
+    "location": "Calolziocorte, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Robotics",
+      "Semiconductors"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Calolziocorte",
+      "country": "Italy",
+      "eicId": "889969375"
+    },
+    "grants": [
+      {
+        "date": "2024-12-05",
+        "amountEur": 2498402,
+        "program": "EIC Accelerator",
+        "project": "CHEERS",
+        "url": "https://cordis.europa.eu/project/id/101188959"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": [
+      "cdl"
+    ]
+  },
+  {
+    "id": "eic-nanophoria",
+    "source": "eic",
+    "name": "NanoPhoria",
+    "description": "Inhalable therapeutic nanoformulations for non-invasive and selective treatments of the diseased heart",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101217536",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "890776803"
+    },
+    "grants": [
+      {
+        "date": "2025-05-30",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "NP-MP1",
+        "url": "https://cordis.europa.eu/project/id/101217536"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-star-tric",
+    "source": "eic",
+    "name": "Star Tric",
+    "description": "StarTric - A novel transcatheter medical device to treat Tricuspid Regurgitation",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101217016",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "885748226"
+    },
+    "grants": [
+      {
+        "date": "2025-06-03",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "StarTric",
+        "url": "https://cordis.europa.eu/project/id/101217016"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-aindo",
+    "source": "eic",
+    "name": "Aindo",
+    "description": "At Aindo, we have developed SyDAi, a novel synthetic data platform that empowers companies to generate high-quality and high-privacy synthetic data.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101218531",
+    "location": "Trieste, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Fintech",
+      "Healthcare",
+      "Data"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trieste",
+      "country": "Italy",
+      "eicId": "898715671"
+    },
+    "grants": [
+      {
+        "date": "2025-06-20",
+        "amountEur": 2080086,
+        "program": "EIC Accelerator",
+        "project": "SydAi",
+        "url": "https://cordis.europa.eu/project/id/101218531"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-adaptronics",
+    "source": "eic",
+    "name": "AdapTronics",
+    "description": "AdapTronics, a spin-off from the University of Bologna, develops and commercializes electro-adhesive robotic gripper interfaces enabling the versatile grasping of any object.",
+    "logo": "",
+    "website": "http://adaptronics.it",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101298152",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "881255962"
+    },
+    "grants": [
+      {
+        "date": "2026-06-05",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "SpacEAAL",
+        "url": "https://cordis.europa.eu/project/id/101298152"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "rounds": [
+      {
+        "date": "2026-02-26",
+        "stage": "",
+        "amountEur": 2500000,
+        "investors": [
+          "EIC Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/45B93C72-EC43-4D72-8ABD-3DCCFB766801"
+      },
+      {
+        "date": "2025-11-05",
+        "stage": "",
+        "amountEur": 3150000,
+        "investors": [
+          "360 Capital",
+          "Galaxia",
+          "Obloo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/05D4530B-6596-4933-B9EE-4C8C05451E0B"
+      }
+    ]
+  },
+  {
+    "id": "eic-fluid-wire-robotics",
+    "source": "eic",
+    "name": "Fluid Wire Robotics",
+    "description": "Dexterous Arm for Non-Terrestrial Environments",
+    "logo": "",
+    "website": "https://www.fluidwirerobotics.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101296893",
+    "location": "Pisa, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fluid-wire-robotics",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Pisa",
+      "country": "Italy",
+      "eicId": "873200985"
+    },
+    "grants": [
+      {
+        "date": "2026-06-01",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "DANTE",
+        "url": "https://cordis.europa.eu/project/id/101296893"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-02-18",
+        "stage": "Grant",
+        "amountEur": 2500000,
+        "investors": [
+          "European Innovation Council Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/39C4D72B-3D6E-4D48-9E85-56C9B34E3612"
+      },
+      {
+        "date": "2024-12-18",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Deep Blue Ventures (DBV)"
+        ],
+        "url": "https://funding.tech.eu/deals/9A32EE2A-76AE-41E8-B7D0-ACCEDF578E39"
+      },
+      {
+        "date": "2024-07-09",
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [
+          "Pariter Robotics",
+          "RoboIT",
+          "Scientifica Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E6A672CA-3139-4609-B04F-D833B8333078"
+      }
+    ]
+  },
+  {
+    "id": "eic-involve-space",
+    "source": "eic",
+    "name": "Involve Space",
+    "description": "Autonomous Intelligent Monitoring for Real-Time Stratospheric Earth Observation",
+    "logo": "",
+    "website": "https://www.involvespace.it",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101297828",
+    "location": "Canzo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Space"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/involvespace",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Canzo",
+      "country": "Italy",
+      "eicId": "883820254"
+    },
+    "grants": [
+      {
+        "date": "2026-05-29",
+        "amountEur": 2487118,
+        "program": "EIC Accelerator",
+        "project": "INVOLVE SPACE",
+        "url": "https://cordis.europa.eu/project/id/101297828"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "involvespace.eu"
+  },
+  {
+    "id": "eic-rarearth",
+    "source": "eic",
+    "name": "RarEarth",
+    "description": "RarEarth is a deep-tech company that has developed a fully integrated circular technology for the production of high-performance NdFeB permanent magnets in Europe.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101315037",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "879695426"
+    },
+    "grants": [
+      {
+        "date": "2026-09-28",
+        "amountEur": 2476031,
+        "program": "EIC Accelerator",
+        "project": "RarEarth",
+        "url": "https://cordis.europa.eu/project/id/101315037"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-lualdi",
+    "source": "eic",
+    "name": "Lualdi",
+    "description": "Cost competitive eco-friendly and acoustic wooden doors for indoor applications",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666425",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "935437543"
+    },
+    "grants": [
+      {
+        "date": "2015-04-09",
+        "amountEur": 576027,
+        "program": "SME Instrument Phase 2",
+        "project": "ECO-SILENTWOOD",
+        "url": "https://cordis.europa.eu/project/id/666425"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-stam",
+    "source": "eic",
+    "name": "Stam",
+    "description": "STAM, SKA and OptiNav are three high-tech SMEs, that have developed and validate till TRL 6 a system for active debris removal with nets, through an ESA contract (4000109361/13/NL/RA) within the Clean Space initiative.",
+    "logo": "",
+    "website": "http://www.stamtech.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666758",
+    "location": "Genova GE, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Genova GE",
+      "country": "Italy",
+      "eicId": "916965542"
+    },
+    "grants": [
+      {
+        "date": "2015-03-23",
+        "amountEur": 282034,
+        "program": "SME Instrument Phase 2",
+        "project": "ADR1EN",
+        "url": "https://cordis.europa.eu/project/id/666758"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-coelux",
+    "source": "eic",
+    "name": "CoeLux",
+    "description": "Upgrade of the LED source and the optical design, which allows incorporating a radically new LED system, exclusively designed for CoeLux.",
+    "logo": "",
+    "website": "https://www.coelux.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/666794",
+    "location": "Lomazzo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lomazzo",
+      "country": "Italy",
+      "eicId": "985646392"
+    },
+    "grants": [
+      {
+        "date": "2015-04-22",
+        "amountEur": 2179363,
+        "program": "SME Instrument Phase 2",
+        "project": "CoeLux VR",
+        "url": "https://cordis.europa.eu/project/id/666794"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-costruzioni-strumenti-oftalmici-c-s-o",
+    "source": "eic",
+    "name": "Costruzioni Strumenti Oftalmici C.S.O",
+    "description": "An innovative double technologies medical device for corneal diseases.",
+    "logo": "",
+    "website": "https://www.csoitalia.it",
+    "sourceUrl": "https://cordis.europa.eu/project/id/673447",
+    "location": "Badia A Settimo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Badia A Settimo",
+      "country": "Italy",
+      "eicId": "951927834"
+    },
+    "grants": [
+      {
+        "date": "2015-05-06",
+        "amountEur": 1965868,
+        "program": "SME Instrument Phase 2",
+        "project": "MD-SD-OCT",
+        "url": "https://cordis.europa.eu/project/id/673447"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-zinco",
+    "source": "eic",
+    "name": "Zinco",
+    "description": "Founded in 2002 in Brescia, Northern Italy, our company Zinco Service is an international provider in advanced technical services, consultancy and training for the hot dip galvanizing (HDG) industry.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/672910",
+    "location": "Brescia, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Brescia",
+      "country": "Italy",
+      "eicId": "952790552"
+    },
+    "grants": [
+      {
+        "date": "2015-06-01",
+        "amountEur": 495863,
+        "program": "SME Instrument Phase 2",
+        "project": "e-Furnace",
+        "url": "https://cordis.europa.eu/project/id/672910"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-solergy-italia",
+    "source": "eic",
+    "name": "Solergy Italia",
+    "description": "COGEM CPV - An innovative Ceramic Heatsprider within HCPV (High Concentration Photovoltaic) Technology",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/674311",
+    "location": "Formello, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Formello",
+      "country": "Italy",
+      "eicId": "935716224"
+    },
+    "grants": [
+      {
+        "date": "2015-06-08",
+        "amountEur": 2098456,
+        "program": "SME Instrument Phase 2",
+        "project": "Cogem CPVTM",
+        "url": "https://cordis.europa.eu/project/id/674311"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-atp",
+    "source": "eic",
+    "name": "ATP",
+    "description": "Development of a new technology for production of Skeletons in composite materials for realization of pre-cast tunnel segments.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/672267",
+    "location": "Angri, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Angri",
+      "country": "Italy",
+      "eicId": "952811989"
+    },
+    "grants": [
+      {
+        "date": "2015-06-19",
+        "amountEur": 793494,
+        "program": "SME Instrument Phase 2",
+        "project": "COMPOSKE",
+        "url": "https://cordis.europa.eu/project/id/672267"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-diatech-pharmacogenetics",
+    "source": "eic",
+    "name": "Diatech Pharmacogenetics",
+    "description": "Lung cancEr fusiOn geNes: a new dIagnostic Device",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/673953",
+    "location": "Jesi, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Jesi",
+      "country": "Italy",
+      "eicId": "934919078"
+    },
+    "grants": [
+      {
+        "date": "2015-06-21",
+        "amountEur": 1465439,
+        "program": "SME Instrument Phase 2",
+        "project": "LEONID",
+        "url": "https://cordis.europa.eu/project/id/673953"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cimberio",
+    "source": "eic",
+    "name": "Cimberio",
+    "description": "Smart interoperable electronic active valve, control eco-system and service to achieve superior building efficiency and user awareness",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/684086",
+    "location": "San Maurizio D Opaglio, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "San Maurizio D Opaglio",
+      "country": "Italy",
+      "eicId": "937015830"
+    },
+    "grants": [
+      {
+        "date": "2015-07-07",
+        "amountEur": 1611400,
+        "program": "SME Instrument Phase 2",
+        "project": "SMARTCIM",
+        "url": "https://cordis.europa.eu/project/id/684086"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-aleph",
+    "source": "eic",
+    "name": "Aleph",
+    "description": "Large Format Textile Printing",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/684596",
+    "location": "Lurate Caccivio, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Lurate Caccivio",
+      "country": "Italy",
+      "eicId": "930085277"
+    },
+    "grants": [
+      {
+        "date": "2015-06-29",
+        "amountEur": 892465,
+        "program": "SME Instrument Phase 2",
+        "project": "LaForte",
+        "url": "https://cordis.europa.eu/project/id/684596"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-mobil-tech-di-barin-luca-and-c",
+    "source": "eic",
+    "name": "Mobil Tech di Barin Luca and C",
+    "description": "Cost-effective Combined Heat and Power generator for camping vans",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/684516",
+    "location": "Varedo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Varedo",
+      "country": "Italy",
+      "eicId": "930507615"
+    },
+    "grants": [
+      {
+        "date": "2015-07-12",
+        "amountEur": 474224,
+        "program": "SME Instrument Phase 2",
+        "project": "CHeaP",
+        "url": "https://cordis.europa.eu/project/id/684516"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-societa-agricola-serenissima",
+    "source": "eic",
+    "name": "Società Agricola Serenissima",
+    "description": "Design of an agricultural greenhouse for intensive growing of microalgae in fresh / sea water with a syngas production plant and organic farming of chickens and pigs outdoors.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/683515",
+    "location": "Conselve, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech",
+      "Climate",
+      "Construction",
+      "Foodtech"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Conselve",
+      "country": "Italy",
+      "eicId": "932678184"
+    },
+    "grants": [
+      {
+        "date": "2015-07-22",
+        "amountEur": 2488150,
+        "program": "SME Instrument Phase 2",
+        "project": "ECO-LOGIC GREEN FARM",
+        "url": "https://cordis.europa.eu/project/id/683515"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ml-engraving",
+    "source": "eic",
+    "name": "ML Engraving",
+    "description": "Created 15 years ago, the innovative Italian company ML Engraving SRL is one of the leaders in laser engraving and texturing on moulds/dies and parts for automotive and consumer goods industries in one of the most industrialised regions in Europe, Lombardia.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/685317",
+    "location": "Onore, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Mobility",
+      "Manufacturing"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Onore",
+      "country": "Italy",
+      "eicId": "939108411"
+    },
+    "grants": [
+      {
+        "date": "2015-07-25",
+        "amountEur": 827881,
+        "program": "SME Instrument Phase 2",
+        "project": "INFINITE",
+        "url": "https://cordis.europa.eu/project/id/685317"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-elettrosystem",
+    "source": "eic",
+    "name": "Elettrosystem",
+    "description": "Located in Scurzolengo, city with a high concentration of technology, robotics and automation companies,our Company, ELETTROSYSTEM SAS, is an expert for designing and building high technology solutions through assembly and testing process machines.",
+    "logo": "",
+    "website": "http://www.elettrosystem.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/696747",
+    "location": "Scurzolengo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Scurzolengo",
+      "country": "Italy",
+      "eicId": "996657444"
+    },
+    "grants": [
+      {
+        "date": "2015-10-23",
+        "amountEur": 1892852,
+        "program": "SME Instrument Phase 2",
+        "project": "TWIMP",
+        "url": "https://cordis.europa.eu/project/id/696747"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-flexbimec-international",
+    "source": "eic",
+    "name": "FLEXBIMEC International",
+    "description": "PREcise Fluids mEteRing EquipmEnt",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/696776",
+    "location": "Albinea, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Albinea",
+      "country": "Italy",
+      "eicId": "936391053"
+    },
+    "grants": [
+      {
+        "date": "2015-10-23",
+        "amountEur": 1027075,
+        "program": "SME Instrument Phase 2",
+        "project": "REFEREE",
+        "url": "https://cordis.europa.eu/project/id/696776"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-palu",
+    "source": "eic",
+    "name": "Palu",
+    "description": "Advanced Next Generation Landing System",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/698530",
+    "location": "Gallarate VA, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gallarate VA",
+      "country": "Italy",
+      "eicId": "938093209"
+    },
+    "grants": [
+      {
+        "date": "2015-11-30",
+        "amountEur": 912215,
+        "program": "SME Instrument Phase 2",
+        "project": "ANGELS",
+        "url": "https://cordis.europa.eu/project/id/698530"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-varvel",
+    "source": "eic",
+    "name": "Varvel",
+    "description": "Development of a new gearbox without lubricants for low OM costs, higher efficiency, and oiless applications",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/697098",
+    "location": "Crespellano, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Crespellano",
+      "country": "Italy",
+      "eicId": "938142679"
+    },
+    "grants": [
+      {
+        "date": "2015-12-09",
+        "amountEur": 1071293,
+        "program": "SME Instrument Phase 2",
+        "project": "SMARTGEARBOX",
+        "url": "https://cordis.europa.eu/project/id/697098"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-soltigua",
+    "source": "eic",
+    "name": "Soltigua",
+    "description": "Re-deployable solar boilers based on concentrating solar collecotors for ESCO type sale of thermal energy to industrial processes.",
+    "logo": "",
+    "website": "http://www.soltigua.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/711935",
+    "location": "Gambettola, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gambettola",
+      "country": "Italy",
+      "eicId": "966952455"
+    },
+    "grants": [
+      {
+        "date": "2015-12-18",
+        "amountEur": 2025207,
+        "program": "SME Instrument Phase 2",
+        "project": "Re-Deploy",
+        "url": "https://cordis.europa.eu/project/id/711935"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-mosaicoon",
+    "source": "eic",
+    "name": "Mosaicoon",
+    "description": "Tiles: the first platform for shared entertainment",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/698662",
+    "location": "Palermo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Palermo",
+      "country": "Italy",
+      "eicId": "927098841"
+    },
+    "grants": [
+      {
+        "date": "2016-01-12",
+        "amountEur": 1156204,
+        "program": "SME Instrument Phase 2",
+        "project": "TILES",
+        "url": "https://cordis.europa.eu/project/id/698662"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-eco4cloud",
+    "source": "eic",
+    "name": "Eco4Cloud",
+    "description": "Eco4Cloud is the only company in the world that is developing a hierarchical architecture for the efficient distribution of the workload on a multi-site scenario, called EcoMultiCloud.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/712363",
+    "location": "Rende, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rende",
+      "country": "Italy",
+      "eicId": "936073960"
+    },
+    "grants": [
+      {
+        "date": "2016-01-19",
+        "amountEur": 747209,
+        "program": "SME Instrument Phase 2",
+        "project": "EcoMultiCloud",
+        "url": "https://cordis.europa.eu/project/id/712363"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cogisen",
+    "source": "eic",
+    "name": "Cogisen",
+    "description": "COGISEN has developed a revolutionary software-only gaze-tracking solution named SENCOGI® with the backing of three venture capital funds (€ 2,9 million invested).",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/710145",
+    "location": "Naples, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Naples",
+      "country": "Italy",
+      "eicId": "928156335"
+    },
+    "grants": [
+      {
+        "date": "2016-02-12",
+        "amountEur": 1999550,
+        "program": "SME Instrument Phase 2",
+        "project": "SENCOGI",
+        "url": "https://cordis.europa.eu/project/id/710145"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-testori-aero-supply",
+    "source": "eic",
+    "name": "Testori Aero Supply",
+    "description": "Testori Aero Supply (TAS) has found a way to overcome this deadlock: it has developed a test method for 16g monolithic models that certifies cushions only, independently from the crash test on the whole seat.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/711347",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "938166638"
+    },
+    "grants": [
+      {
+        "date": "2016-02-15",
+        "amountEur": 1280926,
+        "program": "SME Instrument Phase 2",
+        "project": "16gAirTest-Phase2",
+        "url": "https://cordis.europa.eu/project/id/711347"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ima",
+    "source": "eic",
+    "name": "IMA",
+    "description": "Objective of the INSPUR project is to bring to the market a fully sustainable and solvent-less manufacturing process for the polyurethane direct and transfer coating of fabrics, knits, nonwovens or other substrates.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/711591",
+    "location": "Mortara, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Mortara",
+      "country": "Italy",
+      "eicId": "931768324"
+    },
+    "grants": [
+      {
+        "date": "2016-02-25",
+        "amountEur": 732372,
+        "program": "SME Instrument Phase 2",
+        "project": "INSPUR",
+        "url": "https://cordis.europa.eu/project/id/711591"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-datawizard",
+    "source": "eic",
+    "name": "Datawizard",
+    "description": "Your digital source for medication awareness : “Your health is a choice, choose to know”",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/711824",
+    "location": "Rome, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Biotech"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rome",
+      "country": "Italy",
+      "eicId": "934716057"
+    },
+    "grants": [
+      {
+        "date": "2016-03-17",
+        "amountEur": 1959563,
+        "program": "SME Instrument Phase 2",
+        "project": "PW",
+        "url": "https://cordis.europa.eu/project/id/711824"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-survey-lab",
+    "source": "eic",
+    "name": "Survey Lab",
+    "description": "Implemented MOnitoring system for structural DIsplacement",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/720121",
+    "location": "Rome, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rome",
+      "country": "Italy",
+      "eicId": "954488149"
+    },
+    "grants": [
+      {
+        "date": "2016-02-28",
+        "amountEur": 553875,
+        "program": "SME Instrument Phase 2",
+        "project": "I.MODI",
+        "url": "https://cordis.europa.eu/project/id/720121"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-macchine-speciali",
+    "source": "eic",
+    "name": "Macchine Speciali",
+    "description": "New PTFE Production Process for High Value Applications",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/710279",
+    "location": "Concorezzo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction",
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Concorezzo",
+      "country": "Italy",
+      "eicId": "936162424"
+    },
+    "grants": [
+      {
+        "date": "2016-04-27",
+        "amountEur": 1092875,
+        "program": "SME Instrument Phase 2",
+        "project": "ProPApp",
+        "url": "https://cordis.europa.eu/project/id/710279"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-proxentia",
+    "source": "eic",
+    "name": "Proxentia",
+    "description": "Sensor Technology for Food analYsis",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/718855",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Foodtech"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "951370472"
+    },
+    "grants": [
+      {
+        "date": "2016-04-27",
+        "amountEur": 761915,
+        "program": "SME Instrument Phase 2",
+        "project": "STEFY",
+        "url": "https://cordis.europa.eu/project/id/718855"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-plc-system",
+    "source": "eic",
+    "name": "PLC System",
+    "description": "PLC System is an Italian medium company acting as a EPC and/or supplier for electrical plants/substations engineering and construction and as a IPP (independent power producer).",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/717957",
+    "location": "Acerra NA, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Acerra NA",
+      "country": "Italy",
+      "eicId": "940962566"
+    },
+    "grants": [
+      {
+        "date": "2016-05-10",
+        "amountEur": 1909637,
+        "program": "SME Instrument Phase 2",
+        "project": "ProGeo",
+        "url": "https://cordis.europa.eu/project/id/717957"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-sun-gen",
+    "source": "eic",
+    "name": "SUN GEN",
+    "description": "Breakthrough high performance cost competitive solar concentration system for combined heat and power generation",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/710995",
+    "location": "Castelnovo NE Monti, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Castelnovo NE Monti",
+      "country": "Italy",
+      "eicId": "952298859"
+    },
+    "grants": [
+      {
+        "date": "2016-06-08",
+        "amountEur": 814947,
+        "program": "SME Instrument Phase 2",
+        "project": "FOCALSTREAM",
+        "url": "https://cordis.europa.eu/project/id/710995"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-poggipolini",
+    "source": "eic",
+    "name": "Poggipolini",
+    "description": "Cost-effective high speed Production for Fasteners in Titanium for the automotive industry",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/724958",
+    "location": "San Lazzaro di Savena Bologna, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Space",
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "San Lazzaro di Savena Bologna",
+      "country": "Italy",
+      "eicId": "938456474"
+    },
+    "grants": [
+      {
+        "date": "2016-06-08",
+        "amountEur": 1797250,
+        "program": "SME Instrument Phase 2",
+        "project": "PROFIT",
+        "url": "https://cordis.europa.eu/project/id/724958"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-prophos-chemicals",
+    "source": "eic",
+    "name": "Prophos Chemicals",
+    "description": "Innovative solution for phosphate recovery from exhausted extinguishing powders",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/724586",
+    "location": "San Giovanni in Croce, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "San Giovanni in Croce",
+      "country": "Italy",
+      "eicId": "938517584"
+    },
+    "grants": [
+      {
+        "date": "2016-06-15",
+        "amountEur": 1913637,
+        "program": "SME Instrument Phase 2",
+        "project": "PHOSave",
+        "url": "https://cordis.europa.eu/project/id/724586"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-enter",
+    "source": "eic",
+    "name": "Enter",
+    "description": "WINE Tech, supported by ENTER, developed an innovative bottling technology system: RiCaMo.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/726510",
+    "location": "Minerbe, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Minerbe",
+      "country": "Italy",
+      "eicId": "926419841"
+    },
+    "grants": [
+      {
+        "date": "2016-06-22",
+        "amountEur": 446600,
+        "program": "SME Instrument Phase 2",
+        "project": "RiCaMo",
+        "url": "https://cordis.europa.eu/project/id/726510"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-advanced-microturbines",
+    "source": "eic",
+    "name": "Advanced Microturbines",
+    "description": "Advanced Microturbines and FAST’s AirWatt project is a Phase 1 winning project from the Horizon 2020 SME Instrument call of June 2014.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/732493",
+    "location": "Genova GE, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Genova GE",
+      "country": "Italy",
+      "eicId": "938084285"
+    },
+    "grants": [
+      {
+        "date": "2016-08-01",
+        "amountEur": 496250,
+        "program": "SME Instrument Phase 2",
+        "project": "AirWatt",
+        "url": "https://cordis.europa.eu/project/id/732493"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-phi-drive",
+    "source": "eic",
+    "name": "Phi Drive",
+    "description": "PREcession-based drive mechanisms for high-PREcision energy-efficient POSitionining devices",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/733209",
+    "location": "Torino TO, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Torino TO",
+      "country": "Italy",
+      "eicId": "938240358"
+    },
+    "grants": [
+      {
+        "date": "2016-08-02",
+        "amountEur": 1072276,
+        "program": "SME Instrument Phase 2",
+        "project": "PRE2POS",
+        "url": "https://cordis.europa.eu/project/id/733209"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-dianax",
+    "source": "eic",
+    "name": "Dianax",
+    "description": "Portable Diagnostic Medical Device Based on Lab-on-Chip for Detection of Protein Biomarkers of Medical Interest.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/733515",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "934753984"
+    },
+    "grants": [
+      {
+        "date": "2016-07-26",
+        "amountEur": 2171137,
+        "program": "SME Instrument Phase 2",
+        "project": "PLATINUM",
+        "url": "https://cordis.europa.eu/project/id/733515"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-fonderie-cervati",
+    "source": "eic",
+    "name": "Fonderie Cervati",
+    "description": "Cost-effective aluminium die casting for automotive industry",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/733619",
+    "location": "Brescia, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Brescia",
+      "country": "Italy",
+      "eicId": "934522251"
+    },
+    "grants": [
+      {
+        "date": "2016-07-27",
+        "amountEur": 995510,
+        "program": "SME Instrument Phase 2",
+        "project": "FC21S",
+        "url": "https://cordis.europa.eu/project/id/733619"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-glomeria-therapeutics",
+    "source": "eic",
+    "name": "Glomeria Therapeutics",
+    "description": "TheraPD: Smart and safer automated peritoneal dialysis by means of sterile connectivity, bio-sensors control systems and more biocompatible solutions for preventing rapid degradation of peritoneal mem",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/733108",
+    "location": "Chieti, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Telecom"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Chieti",
+      "country": "Italy",
+      "eicId": "919729557"
+    },
+    "grants": [
+      {
+        "date": "2016-09-24",
+        "amountEur": 2838126,
+        "program": "SME Instrument Phase 2",
+        "project": "TheraPD",
+        "url": "https://cordis.europa.eu/project/id/733108"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-electronic-systems",
+    "source": "eic",
+    "name": "Electronic Systems",
+    "description": "Innovative and compact process for recycling rubber suitable to improve the environmental footprint of the tyre industry over the life-cycle",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/733676",
+    "location": "Momo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Momo",
+      "country": "Italy",
+      "eicId": "924450450"
+    },
+    "grants": [
+      {
+        "date": "2016-09-30",
+        "amountEur": 2479750,
+        "program": "SME Instrument Phase 2",
+        "project": "REW-TYRES",
+        "url": "https://cordis.europa.eu/project/id/733676"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-greenrail",
+    "source": "eic",
+    "name": "Greenrail",
+    "description": "The goals of the project are: - obtain the homologation of Greenrail Basic sleeper through the pilot activity with RFI (Rete Ferroviaria Italiana), following the certification regulations; - R&D investments on Greenrail Solar, LinkBox and Piezo by 2018; - commercialisation and manufacturing plant.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/738373",
+    "location": "Rome, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rome",
+      "country": "Italy",
+      "eicId": "938202043"
+    },
+    "grants": [
+      {
+        "date": "2016-09-30",
+        "amountEur": 2290836,
+        "program": "SME Instrument Phase 2",
+        "project": "Greenrail",
+        "url": "https://cordis.europa.eu/project/id/738373"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-eicas-automazione",
+    "source": "eic",
+    "name": "Eicas Automazione",
+    "description": "Highly accurate, flexible, robust and scalable multicamera system for spacecraft autonomous attitude determination through low cost cameras",
+    "logo": "",
+    "website": "https://www.eicas.it",
+    "sourceUrl": "https://cordis.europa.eu/project/id/738589",
+    "location": "Turin, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Turin",
+      "country": "Italy",
+      "eicId": "996478867"
+    },
+    "grants": [
+      {
+        "date": "2016-09-30",
+        "amountEur": 1182470,
+        "program": "SME Instrument Phase 2",
+        "project": "ARGO",
+        "url": "https://cordis.europa.eu/project/id/738589"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-civitanavi-systems",
+    "source": "eic",
+    "name": "Civitanavi Systems",
+    "description": "We are Civitanavi Systems, a high-tech European SME operating in the international marketplace, retaining cutting edge expertise in the emerging Fiber Optic Gyroscope (FOG) technology, applied to Inertial Reference Systems (standard avionic equipments) for civil avionic applications.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/738851",
+    "location": "Porto Sant'elpidio, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Porto Sant'elpidio",
+      "country": "Italy",
+      "eicId": "934691128"
+    },
+    "grants": [
+      {
+        "date": "2016-10-06",
+        "amountEur": 1491558,
+        "program": "SME Instrument Phase 2",
+        "project": "NICENAV",
+        "url": "https://cordis.europa.eu/project/id/738851"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ngw",
+    "source": "eic",
+    "name": "NGW",
+    "description": "\"Led by inventor Carmen Lamacchia, New Gluten World (NGW) is a company that aims at bringing on the market its revolutionary proprietary technology that will be used in milling processes to detoxify gluten in wheat.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/732640",
+    "location": "Foggia FG, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Foggia FG",
+      "country": "Italy",
+      "eicId": "926391420"
+    },
+    "grants": [
+      {
+        "date": "2016-10-16",
+        "amountEur": 1265192,
+        "program": "SME Instrument Phase 2",
+        "project": "New Gluten World",
+        "url": "https://cordis.europa.eu/project/id/732640"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-fractalgarden",
+    "source": "eic",
+    "name": "Fractalgarden",
+    "description": "Boosting Energy Efficiency Trough Social Smart Grid Network",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/739264",
+    "location": "Sesto San Giovanni Milano, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Sesto San Giovanni Milano",
+      "country": "Italy",
+      "eicId": "930078681"
+    },
+    "grants": [
+      {
+        "date": "2016-12-15",
+        "amountEur": 857657,
+        "program": "SME Instrument Phase 2",
+        "project": "Socialsmartgrid",
+        "url": "https://cordis.europa.eu/project/id/739264"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-antares-vision",
+    "source": "eic",
+    "name": "Antares Vision",
+    "description": "Automatic inspection of lyophilized preparations through innovative ICT control system",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/738523",
+    "location": "Travagliato BR, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech",
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Travagliato BR",
+      "country": "Italy",
+      "eicId": "930083240"
+    },
+    "grants": [
+      {
+        "date": "2016-12-23",
+        "amountEur": 1716791,
+        "program": "SME Instrument Phase 2",
+        "project": "LYO-CHECK",
+        "url": "https://cordis.europa.eu/project/id/738523"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ingeniars",
+    "source": "eic",
+    "name": "IngeniArs",
+    "description": "SIMPLE perfectly matches the business strategy of IngeniArs, which has already successfully deployed products for several space missions, such, as example, SpaceWire solutions which are considered as pre-requisites for SpFi.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/757038",
+    "location": "Pisa, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Pisa",
+      "country": "Italy",
+      "eicId": "937397622"
+    },
+    "grants": [
+      {
+        "date": "2017-01-10",
+        "amountEur": 639051,
+        "program": "SME Instrument Phase 2",
+        "project": "SIMPLE",
+        "url": "https://cordis.europa.eu/project/id/757038"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-zehus",
+    "source": "eic",
+    "name": "Zehus",
+    "description": "We are ZEHUS and represent an European excellence in the field of human-electric transport vehicles.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/756656",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "937991650"
+    },
+    "grants": [
+      {
+        "date": "2017-02-08",
+        "amountEur": 2417013,
+        "program": "SME Instrument Phase 2",
+        "project": "BITRIDE BIKE SHARING",
+        "url": "https://cordis.europa.eu/project/id/756656"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nevexn",
+    "source": "eic",
+    "name": "NeveXN",
+    "description": "NeveXN developed a technology able to produce high quality snow at temperatures above 0°, in all weather condition and without any chemical additives.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/756998",
+    "location": "Rovereto TN, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rovereto TN",
+      "country": "Italy",
+      "eicId": "934714796"
+    },
+    "grants": [
+      {
+        "date": "2017-02-13",
+        "amountEur": 1266532,
+        "program": "SME Instrument Phase 2",
+        "project": "SnowRESolution",
+        "url": "https://cordis.europa.eu/project/id/756998"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-alitec",
+    "source": "eic",
+    "name": "Alitec",
+    "description": "Pushing forward irradiation monitoring efficiency in the PV industry",
+    "logo": "",
+    "website": "https://www.alitec.eu",
+    "sourceUrl": "https://cordis.europa.eu/project/id/757166",
+    "location": "Filattiera, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Filattiera",
+      "country": "Italy",
+      "eicId": "988828089"
+    },
+    "grants": [
+      {
+        "date": "2017-02-20",
+        "amountEur": 669762,
+        "program": "SME Instrument Phase 2",
+        "project": "ESA 2.0",
+        "url": "https://cordis.europa.eu/project/id/757166"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-labservices",
+    "source": "eic",
+    "name": "LabServices",
+    "description": "Real time, automatic and remote-activated sampling system for industrial odour emissions compliant with the European Standard EN 13725",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/756865",
+    "location": "Anzola Dell Emilia, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "Manufacturing"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Anzola Dell Emilia",
+      "country": "Italy",
+      "eicId": "938074488"
+    },
+    "grants": [
+      {
+        "date": "2017-03-11",
+        "amountEur": 997588,
+        "program": "SME Instrument Phase 2",
+        "project": "ODORPREP",
+        "url": "https://cordis.europa.eu/project/id/756865"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-pollution",
+    "source": "eic",
+    "name": "Pollution",
+    "description": "Pollution, in collaboration with the Institute for Microelectronics and Microsystems (CNR-IMM), has developed a new MEMS for gas chromatography (MicroGC) which integrates a unique analytical MEMS-Column capable to obtain the best performances never achieved in the market.",
+    "logo": "",
+    "website": "https://www.pollution.it",
+    "sourceUrl": "https://cordis.europa.eu/project/id/756439",
+    "location": "Budrio BO, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Budrio BO",
+      "country": "Italy",
+      "eicId": "952966316"
+    },
+    "grants": [
+      {
+        "date": "2017-04-04",
+        "amountEur": 1314817,
+        "program": "SME Instrument Phase 2",
+        "project": "PICOGC",
+        "url": "https://cordis.europa.eu/project/id/756439"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-i-c-m-a-san-giorgio-industria-costruzioni-macchine-e-affini",
+    "source": "eic",
+    "name": "I.C.M.A. San Giorgio Industria Costruzioni Macchine e Affini",
+    "description": "An Eco-Innovative Alternative to Plywood",
+    "logo": "",
+    "website": "http://www.icmasangiorgio.it/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/766649",
+    "location": "San Giorgio SU Legnano, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "San Giorgio SU Legnano",
+      "country": "Italy",
+      "eicId": "973493844"
+    },
+    "grants": [
+      {
+        "date": "2017-05-22",
+        "amountEur": 1751691,
+        "program": "SME Instrument Phase 2",
+        "project": "ECOSHEET-PRO",
+        "url": "https://cordis.europa.eu/project/id/766649"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-co-stamp",
+    "source": "eic",
+    "name": "CO Stamp",
+    "description": "PUZZLE_DIE: an innovative solution for a faster and cheaper car weight reduction to help carmakers to meet European limits to CO2 emissions.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/766907",
+    "location": "Sirone, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Sirone",
+      "country": "Italy",
+      "eicId": "924421059"
+    },
+    "grants": [
+      {
+        "date": "2017-05-31",
+        "amountEur": 100956,
+        "program": "SME Instrument Phase 2",
+        "project": "PUZZLE_DIE",
+        "url": "https://cordis.europa.eu/project/id/766907"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-repossi-macchine-agricole",
+    "source": "eic",
+    "name": "Repossi Macchine Agricole",
+    "description": "A Novel Double Wheel Rake Machine to provide high quality fodder and high operational speed",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778475",
+    "location": "Casorate Primo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Casorate Primo",
+      "country": "Italy",
+      "eicId": "917748623"
+    },
+    "grants": [
+      {
+        "date": "2017-06-28",
+        "amountEur": 959480,
+        "program": "SME Instrument Phase 2",
+        "project": "RA-RAKE",
+        "url": "https://cordis.europa.eu/project/id/778475"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-glassup",
+    "source": "eic",
+    "name": "GlassUp",
+    "description": "Delivering contextual information in a hands-free experience, optimized for users engaged in action sports",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778161",
+    "location": "Modena, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Modena",
+      "country": "Italy",
+      "eicId": "947015366"
+    },
+    "grants": [
+      {
+        "date": "2017-08-09",
+        "amountEur": 1078000,
+        "program": "SME Instrument Phase 2",
+        "project": "Uno-sport",
+        "url": "https://cordis.europa.eu/project/id/778161"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-tecnofilm",
+    "source": "eic",
+    "name": "Tecnofilm",
+    "description": "Tecnofilm is a leading Italian company specialised in the production of functionalised polyolefins and specialty compounds.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/777888",
+    "location": "Sant'elpidio a Mare, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Sant'elpidio a Mare",
+      "country": "Italy",
+      "eicId": "917479545"
+    },
+    "grants": [
+      {
+        "date": "2017-08-01",
+        "amountEur": 1124725,
+        "program": "SME Instrument Phase 2",
+        "project": "ECOMOBI",
+        "url": "https://cordis.europa.eu/project/id/777888"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cogne-macchine-tessili",
+    "source": "eic",
+    "name": "Cogne Macchine Tessili",
+    "description": "Cogne Macchine Tessili (COGNETEX) and ELETTRONICA GF (EGF)'s FIBRESPIN, is a Phase 1 winning project from the Horizon 2020 SME Instrument.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/777862",
+    "location": "Imola BO, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Imola BO",
+      "country": "Italy",
+      "eicId": "927163637"
+    },
+    "grants": [
+      {
+        "date": "2017-08-10",
+        "amountEur": 1324483,
+        "program": "SME Instrument Phase 2",
+        "project": "FIBRESPIN",
+        "url": "https://cordis.europa.eu/project/id/777862"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-hydronit",
+    "source": "eic",
+    "name": "Hydronit",
+    "description": "HYDRONIT is a company established in 2003 whose core business focuses on research, development and production of smart modular hydraulic power packs and relevant components for the mobile industry, for which we strive for excellence.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/779020",
+    "location": "Varedo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Varedo",
+      "country": "Italy",
+      "eicId": "930104289"
+    },
+    "grants": [
+      {
+        "date": "2017-08-03",
+        "amountEur": 903367,
+        "program": "SME Instrument Phase 2",
+        "project": "MIDRAULICS",
+        "url": "https://cordis.europa.eu/project/id/779020"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-budri-societa-per-azioni",
+    "source": "eic",
+    "name": "Budri Societa Per Azioni",
+    "description": "SLIM: Strong, Lightweight and Indestructible Marble",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778339",
+    "location": "Mirandola, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Mirandola",
+      "country": "Italy",
+      "eicId": "918954624"
+    },
+    "grants": [
+      {
+        "date": "2017-07-21",
+        "amountEur": 1693642,
+        "program": "SME Instrument Phase 2",
+        "project": "SLIM",
+        "url": "https://cordis.europa.eu/project/id/778339"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-idroedil",
+    "source": "eic",
+    "name": "Idroedil",
+    "description": "Solaris energy tobacco for the creation of a European sustainable biojet fuel value chain",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778030",
+    "location": "Taggia IM, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility",
+      "Foodtech"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Taggia IM",
+      "country": "Italy",
+      "eicId": "911760619"
+    },
+    "grants": [
+      {
+        "date": "2017-08-09",
+        "amountEur": 749406,
+        "program": "SME Instrument Phase 2",
+        "project": "SOLARIS",
+        "url": "https://cordis.europa.eu/project/id/778030"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-produtech",
+    "source": "eic",
+    "name": "Produtech",
+    "description": "With continuous innovation efforts, PRODUTECH is a notable actor on the global market with 166 customers in Europe and 22 customers outside the EU (India, North America and Far East), thanks to a worldwide distribution network.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/783598",
+    "location": "Albano Sant'alessandro, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Albano Sant'alessandro",
+      "country": "Italy",
+      "eicId": "924152854"
+    },
+    "grants": [
+      {
+        "date": "2017-09-01",
+        "amountEur": 1202373,
+        "program": "SME Instrument Phase 2",
+        "project": "Efficoil",
+        "url": "https://cordis.europa.eu/project/id/783598"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-comesvil",
+    "source": "eic",
+    "name": "Comesvil",
+    "description": "Fast rAdio technologieS for uninterrupTed TRAin to traCKside communicationS",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/767942",
+    "location": "Villaricca, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Villaricca",
+      "country": "Italy",
+      "eicId": "929761394"
+    },
+    "grants": [
+      {
+        "date": "2017-09-12",
+        "amountEur": 1659438,
+        "program": "SME Instrument Phase 2",
+        "project": "FAST-TRACKS",
+        "url": "https://cordis.europa.eu/project/id/767942"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nice-filler",
+    "source": "eic",
+    "name": "Nice Filler",
+    "description": "High Performing Advanced Material Platform for Active and Intelligent Food Packaging: Cronogard™",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/783696",
+    "location": "Napoli NA, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Napoli NA",
+      "country": "Italy",
+      "eicId": "924951261"
+    },
+    "grants": [
+      {
+        "date": "2017-09-20",
+        "amountEur": 1103368,
+        "program": "SME Instrument Phase 2",
+        "project": "Cronogard",
+        "url": "https://cordis.europa.eu/project/id/783696"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-taitus-software-italia",
+    "source": "eic",
+    "name": "Taitus Software Italia",
+    "description": "High Efficiency Real-Time Multithreading Engine for Space applications",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/783850",
+    "location": "Monte Porzio Catone, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Monte Porzio Catone",
+      "country": "Italy",
+      "eicId": "997928338"
+    },
+    "grants": [
+      {
+        "date": "2017-09-20",
+        "amountEur": 812393,
+        "program": "SME Instrument Phase 2",
+        "project": "HERMES",
+        "url": "https://cordis.europa.eu/project/id/783850"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ablio",
+    "source": "eic",
+    "name": "Ablio",
+    "description": "Innovative model of a simultaneous translation service, consisting in a cloud-based software platform that delivers audio translations to venue audience through automated managed Wi-Fi networks.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/784345",
+    "location": "Rome, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rome",
+      "country": "Italy",
+      "eicId": "918356910"
+    },
+    "grants": [
+      {
+        "date": "2017-09-28",
+        "amountEur": 772959,
+        "program": "SME Instrument Phase 2",
+        "project": "ST WI-FI",
+        "url": "https://cordis.europa.eu/project/id/784345"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-lfs",
+    "source": "eic",
+    "name": "LFS",
+    "description": "Nature, Technology and Design",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/784480",
+    "location": "Pordenone, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Pordenone",
+      "country": "Italy",
+      "eicId": "916910737"
+    },
+    "grants": [
+      {
+        "date": "2017-09-26",
+        "amountEur": 1746391,
+        "program": "SME Instrument Phase 2",
+        "project": "NATEDE",
+        "url": "https://cordis.europa.eu/project/id/784480"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-topjet",
+    "source": "eic",
+    "name": "Topjet",
+    "description": "Super Productive Line Printing Inkjet",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778498",
+    "location": "Fiorano Modenese, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Fiorano Modenese",
+      "country": "Italy",
+      "eicId": "930512368"
+    },
+    "grants": [
+      {
+        "date": "2017-10-11",
+        "amountEur": 1571182,
+        "program": "SME Instrument Phase 2",
+        "project": "SUPPLEPRINT",
+        "url": "https://cordis.europa.eu/project/id/778498"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-mbn-nanomaterialia",
+    "source": "eic",
+    "name": "Mbn Nanomaterialia",
+    "description": "BOOSTing the industrial application of green carbides by thermal spraying in protective coatings",
+    "logo": "",
+    "website": "http://www.mbn.it",
+    "sourceUrl": "https://cordis.europa.eu/project/id/784596",
+    "location": "Carbonera, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Carbonera",
+      "country": "Italy",
+      "eicId": "998647787"
+    },
+    "grants": [
+      {
+        "date": "2017-10-31",
+        "amountEur": 740163,
+        "program": "SME Instrument Phase 2",
+        "project": "BoosT",
+        "url": "https://cordis.europa.eu/project/id/784596"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-dofren",
+    "source": "eic",
+    "name": "Dofren",
+    "description": "Decubitus Ulcers Diseases Diagnoses by means of Smart ICT Anti-Decubitus System based on known Ulcers Activity Biomarkers",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/783594",
+    "location": "Pradamano Ud, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Pradamano Ud",
+      "country": "Italy",
+      "eicId": "926625869"
+    },
+    "grants": [
+      {
+        "date": "2018-02-07",
+        "amountEur": 1294225,
+        "program": "SME Instrument Phase 2",
+        "project": "JUMPAIR",
+        "url": "https://cordis.europa.eu/project/id/783594"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-is-clean-air-italia",
+    "source": "eic",
+    "name": "IS Clean Air Italia",
+    "description": "Filter-less water-based Air Pollution Abatement system",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/806756",
+    "location": "Rome, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rome",
+      "country": "Italy",
+      "eicId": "910577801"
+    },
+    "grants": [
+      {
+        "date": "2018-02-20",
+        "amountEur": 1279569,
+        "program": "SME Instrument Phase 2",
+        "project": "APA",
+        "url": "https://cordis.europa.eu/project/id/806756"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-marcold-group",
+    "source": "eic",
+    "name": "Marcold Group",
+    "description": "Optimum, sustainable solution for seed drying and conservation",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/805969",
+    "location": "Gazoldo Degli Ippoliti, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gazoldo Degli Ippoliti",
+      "country": "Italy",
+      "eicId": "925407161"
+    },
+    "grants": [
+      {
+        "date": "2018-02-23",
+        "amountEur": 794150,
+        "program": "SME Instrument Phase 2",
+        "project": "DryCoolerSeeds",
+        "url": "https://cordis.europa.eu/project/id/805969"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-t-g-r",
+    "source": "eic",
+    "name": "T.G.R",
+    "description": "Novel electric stair climber to break barriers in transport of disabled people and goods through a safe, quick and comfortable movement",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/786001",
+    "location": "Bologna BO, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bologna BO",
+      "country": "Italy",
+      "eicId": "917492640"
+    },
+    "grants": [
+      {
+        "date": "2018-03-19",
+        "amountEur": 861242,
+        "program": "SME Instrument Phase 2",
+        "project": "SIRENA",
+        "url": "https://cordis.europa.eu/project/id/786001"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-vegea",
+    "source": "eic",
+    "name": "Vegea",
+    "description": "Vegea is a young start-up with a solid chemical background with long experience in natural polymers and industrial processes, constituted by researchers coming from the academy with a strong entrepreneurial inclination.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/805055",
+    "location": "Bergamo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Agriculture",
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bergamo",
+      "country": "Italy",
+      "eicId": "912514018"
+    },
+    "grants": [
+      {
+        "date": "2018-04-03",
+        "amountEur": 561312,
+        "program": "SME Instrument Phase 2",
+        "project": "VegeaTextile",
+        "url": "https://cordis.europa.eu/project/id/805055"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-leaf-space",
+    "source": "eic",
+    "name": "Leaf Space",
+    "description": "The First Global Ground Station Network to Fully Exploit Microsatellites Data",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/806628",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "931281481"
+    },
+    "grants": [
+      {
+        "date": "2018-03-17",
+        "amountEur": 1312063,
+        "program": "SME Instrument Phase 2",
+        "project": "Leaf Line",
+        "url": "https://cordis.europa.eu/project/id/806628"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-italkem",
+    "source": "eic",
+    "name": "Italkem",
+    "description": "Italkem has developed, in a single product, an innovative crosslinker with superior characteristics.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/806773",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "914392229"
+    },
+    "grants": [
+      {
+        "date": "2018-03-23",
+        "amountEur": 1041889,
+        "program": "SME Instrument Phase 2",
+        "project": "Green-linker",
+        "url": "https://cordis.europa.eu/project/id/806773"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ompi",
+    "source": "eic",
+    "name": "Ompi",
+    "description": "Fuel Efficency and Emission S Reduction System for the Maritime and Road Transport Industries",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/806821",
+    "location": "Albinea, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Mobility"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Albinea",
+      "country": "Italy",
+      "eicId": "919085962"
+    },
+    "grants": [
+      {
+        "date": "2018-04-05",
+        "amountEur": 429781,
+        "program": "SME Instrument Phase 2",
+        "project": "AQUASONIC DIESEL",
+        "url": "https://cordis.europa.eu/project/id/806821"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-air",
+    "source": "eic",
+    "name": "Air",
+    "description": "FAIR meets such requirements, developing a cloud-based ecosystem to commercialize big data and machine learning based insurance, turning customers into subscribers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/805970",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Insurance"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "913860669"
+    },
+    "grants": [
+      {
+        "date": "2018-06-15",
+        "amountEur": 1328338,
+        "program": "SME Instrument Phase 2",
+        "project": "FAIR",
+        "url": "https://cordis.europa.eu/project/id/805970"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-aeris-group",
+    "source": "eic",
+    "name": "AERIS Group",
+    "description": "The AERIS Group, is located near Bergamo, Italy and specializes in the design, development, manufacturing and commissioning of air technological applications, ranging from air conditioning through to removal and heat recovery.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/811349",
+    "location": "Clusone, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Clusone",
+      "country": "Italy",
+      "eicId": "919035425"
+    },
+    "grants": [
+      {
+        "date": "2018-04-26",
+        "amountEur": 1326724,
+        "program": "SME Instrument Phase 2",
+        "project": "IHS",
+        "url": "https://cordis.europa.eu/project/id/811349"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-irriland",
+    "source": "eic",
+    "name": "Irriland",
+    "description": "In 2013, and based on the client’s feedback, Irriland started developing PROTECTOR.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/822123",
+    "location": "Guastalla, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Guastalla",
+      "country": "Italy",
+      "eicId": "913998603"
+    },
+    "grants": [
+      {
+        "date": "2018-07-10",
+        "amountEur": 1058196,
+        "program": "SME Instrument Phase 2",
+        "project": "PROTECTOR",
+        "url": "https://cordis.europa.eu/project/id/822123"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ikoi",
+    "source": "eic",
+    "name": "Ikoi",
+    "description": "The original AcidLess Separation technology developed by IKOI (currently at TRL6) permits to obtain an effective separation of gold from precious metals alloys without using any chemicals.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/822464",
+    "location": "Cassola, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Cassola",
+      "country": "Italy",
+      "eicId": "918087735"
+    },
+    "grants": [
+      {
+        "date": "2018-07-04",
+        "amountEur": 1312675,
+        "program": "SME Instrument Phase 2",
+        "project": "ALS2",
+        "url": "https://cordis.europa.eu/project/id/822464"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-monozukuri-societa-per-azioni",
+    "source": "eic",
+    "name": "Monozukuri - Societa' Per Azioni",
+    "description": "A revolutionary I/O Planning Solution for 2.5D & 3D Nanoelectronic Systems Design",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/822917",
+    "location": "Roma RM, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Roma RM",
+      "country": "Italy",
+      "eicId": "934783278"
+    },
+    "grants": [
+      {
+        "date": "2018-07-02",
+        "amountEur": 825300,
+        "program": "SME Instrument Phase 2",
+        "project": "HIPER",
+        "url": "https://cordis.europa.eu/project/id/822917"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-oilsafe",
+    "source": "eic",
+    "name": "OilSafe",
+    "description": "OilSafe is an Italian SME funded in 1998.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829735",
+    "location": "Modena, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Modena",
+      "country": "Italy",
+      "eicId": "912229323"
+    },
+    "grants": [
+      {
+        "date": "2018-08-21",
+        "amountEur": 1750989,
+        "program": "SME Instrument Phase 2",
+        "project": "CLEAN CABINET",
+        "url": "https://cordis.europa.eu/project/id/829735"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-pulverit",
+    "source": "eic",
+    "name": "Pulverit",
+    "description": "Low Curing Temperature and Energy Efficient Powder Coatings",
+    "logo": "",
+    "website": "http://www.pulverit.it",
+    "sourceUrl": "https://cordis.europa.eu/project/id/825511",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "952986492"
+    },
+    "grants": [
+      {
+        "date": "2018-09-25",
+        "amountEur": 1452469,
+        "program": "SME Instrument Phase 2",
+        "project": "PULVERCOAT",
+        "url": "https://cordis.europa.eu/project/id/825511"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-chino-io",
+    "source": "eic",
+    "name": "Chino.io",
+    "description": "The Data Security Platform for Health Application Developers",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/822995",
+    "location": "Rovereto, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Cybersecurity",
+      "Robotics"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rovereto",
+      "country": "Italy",
+      "eicId": "928335591"
+    },
+    "grants": [
+      {
+        "date": "2018-07-23",
+        "amountEur": 1005375,
+        "program": "SME Instrument Phase 2",
+        "project": "Chino.io",
+        "url": "https://cordis.europa.eu/project/id/822995"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-sqim",
+    "source": "eic",
+    "name": "Sqim",
+    "description": "Natural-Grown Flooring for Circular Buildings",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/823392",
+    "location": "Inarzo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Inarzo",
+      "country": "Italy",
+      "eicId": "927307294"
+    },
+    "grants": [
+      {
+        "date": "2018-09-05",
+        "amountEur": 1503299,
+        "program": "SME Instrument Phase 2",
+        "project": "MOGU floor",
+        "url": "https://cordis.europa.eu/project/id/823392"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-metco",
+    "source": "eic",
+    "name": "Metco",
+    "description": "Eco-Innovative Water-Based Inks for the Ceramic Sectors",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/822144",
+    "location": "Valsamoggia, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Valsamoggia",
+      "country": "Italy",
+      "eicId": "932521141"
+    },
+    "grants": [
+      {
+        "date": "2018-07-02",
+        "amountEur": 994963,
+        "program": "SME Instrument Phase 2",
+        "project": "ECO-INK",
+        "url": "https://cordis.europa.eu/project/id/822144"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cellply",
+    "source": "eic",
+    "name": "Cellply",
+    "description": "ONCOlogic patient profiling and personalized treatment through SMART bedside diagnostics",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/823614",
+    "location": "Bologna, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bologna",
+      "country": "Italy",
+      "eicId": "945462687"
+    },
+    "grants": [
+      {
+        "date": "2018-07-10",
+        "amountEur": 2343950,
+        "program": "SME Instrument Phase 2",
+        "project": "ONCOSMART",
+        "url": "https://cordis.europa.eu/project/id/823614"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-blubrake",
+    "source": "eic",
+    "name": "BluBrake",
+    "description": "We are BluBrake and represent a high-tech European SME specialized in active braking control in two wheeled vehicles.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/823116",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "920740200"
+    },
+    "grants": [
+      {
+        "date": "2018-07-18",
+        "amountEur": 2081013,
+        "program": "SME Instrument Phase 2",
+        "project": "BB6S Active",
+        "url": "https://cordis.europa.eu/project/id/823116"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ubt",
+    "source": "eic",
+    "name": "UBT",
+    "description": "Cutting edge microwave imaging device for safe and accurate breast cancer screening",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/830265",
+    "location": "Frazione Rivotorto, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Frazione Rivotorto",
+      "country": "Italy",
+      "eicId": "918924942"
+    },
+    "grants": [
+      {
+        "date": "2018-10-10",
+        "amountEur": 1393114,
+        "program": "SME Instrument Phase 2",
+        "project": "MammoWave",
+        "url": "https://cordis.europa.eu/project/id/830265"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-dune",
+    "source": "eic",
+    "name": "Dune",
+    "description": "The main goals of the project are: a) acquire a leading position in the localisation market for first responders and CIs; b) a turnover of 24 M€ within the end of the 3rd year; c) the break-even for commercialisation at end of the 1st year; d) an increase of qualified personnel in DUNE of approx.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/820867",
+    "location": "Rome, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rome",
+      "country": "Italy",
+      "eicId": "999752714"
+    },
+    "grants": [
+      {
+        "date": "2018-11-20",
+        "amountEur": 661285,
+        "program": "SME Instrument Phase 2",
+        "project": "PROTECT",
+        "url": "https://cordis.europa.eu/project/id/820867"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-simol",
+    "source": "eic",
+    "name": "Simol",
+    "description": "We at SIMOL, after years of R&D, developed Novel Jack the first fully automated jack in the market.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/830101",
+    "location": "Luzzara RE, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agriculture"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Luzzara RE",
+      "country": "Italy",
+      "eicId": "914009079"
+    },
+    "grants": [
+      {
+        "date": "2018-10-29",
+        "amountEur": 1042189,
+        "program": "SME Instrument Phase 2",
+        "project": "Novel Jack",
+        "url": "https://cordis.europa.eu/project/id/830101"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-n-p-t",
+    "source": "eic",
+    "name": "N.P.T",
+    "description": "Advanced Sylil Modified Polymers for Commercial Transportation and Automotive Elastic Adhesive Markets",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/848560",
+    "location": "Valsamoggia Bo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Valsamoggia Bo",
+      "country": "Italy",
+      "eicId": "917744355"
+    },
+    "grants": [
+      {
+        "date": "2019-02-28",
+        "amountEur": 1167943,
+        "program": "SME Instrument Phase 2",
+        "project": "Advanced-SiMP",
+        "url": "https://cordis.europa.eu/project/id/848560"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-rain",
+    "source": "eic",
+    "name": "Rain",
+    "description": "RAINOLVE is a multi-sensor coupled with intelligent cloud-based platform with vast botanical and agronomical database to calculate and check the exact plant water, fertilizer and light needs in function of each site conditions.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/850054",
+    "location": "Milano MI, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milano MI",
+      "country": "Italy",
+      "eicId": "918704655"
+    },
+    "grants": [
+      {
+        "date": "2019-02-20",
+        "amountEur": 1238350,
+        "program": "SME Instrument Phase 2",
+        "project": "RAINOLVE",
+        "url": "https://cordis.europa.eu/project/id/850054"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-pwd-industrial-filtration",
+    "source": "eic",
+    "name": "Pwd Industrial Filtration",
+    "description": "Novel technology for industrial Pressing, Washing and Drying in manufacturing of specialty compounds",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/858898",
+    "location": "Altavilla Vincentina, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech",
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Altavilla Vincentina",
+      "country": "Italy",
+      "eicId": "910542008"
+    },
+    "grants": [
+      {
+        "date": "2019-05-13",
+        "amountEur": 2449300,
+        "program": "SME Instrument Phase 2",
+        "project": "PWD",
+        "url": "https://cordis.europa.eu/project/id/858898"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-xnext",
+    "source": "eic",
+    "name": "Xnext",
+    "description": "Xnext is a small Italian high-tech company that has the ambition of revolutionizing the quality inspection in the food sector and the ultimate goal of providing a decisive contribution for the solution of food contamination problems.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/849381",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "918557409"
+    },
+    "grants": [
+      {
+        "date": "2019-04-08",
+        "amountEur": 2276723,
+        "program": "SME Instrument Phase 2",
+        "project": "XSpectra",
+        "url": "https://cordis.europa.eu/project/id/849381"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-guidetti",
+    "source": "eic",
+    "name": "Guidetti",
+    "description": "Guidetti is an Italian company with more than 30 years of experience providing solutions to the metal recycling sector.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/858064",
+    "location": "Renazzo Cento FE, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Renazzo Cento FE",
+      "country": "Italy",
+      "eicId": "912049970"
+    },
+    "grants": [
+      {
+        "date": "2019-06-27",
+        "amountEur": 1906733,
+        "program": "SME Instrument Phase 2",
+        "project": "MRP",
+        "url": "https://cordis.europa.eu/project/id/858064"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-deref",
+    "source": "eic",
+    "name": "Deref",
+    "description": "Integrated Refractory and Steel Recovery",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/859087",
+    "location": "Genoa, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Genoa",
+      "country": "Italy",
+      "eicId": "917805659"
+    },
+    "grants": [
+      {
+        "date": "2019-07-23",
+        "amountEur": 2851210,
+        "program": "SME Instrument Phase 2",
+        "project": "ReStoRe",
+        "url": "https://cordis.europa.eu/project/id/859087"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-garbo",
+    "source": "eic",
+    "name": "Garbo",
+    "description": "Industrial scale PET chemical recycling via an innovative glycolysis process",
+    "logo": "",
+    "website": "http://www.garbosrl.net",
+    "sourceUrl": "https://cordis.europa.eu/project/id/871386",
+    "location": "Cerano NO, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Cerano NO",
+      "country": "Italy",
+      "eicId": "952763295"
+    },
+    "grants": [
+      {
+        "date": "2019-07-30",
+        "amountEur": 1349848,
+        "program": "SME Instrument Phase 2",
+        "project": "ChemPET",
+        "url": "https://cordis.europa.eu/project/id/871386"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-tanaza",
+    "source": "eic",
+    "name": "Tanaza",
+    "description": "Tanaza thinks that the current market conditions allow the disaggregation of hardware and software to occur also in the Wi-Fi networking market and make the same disruption happen.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/873466",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Telecom"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "924307666"
+    },
+    "grants": [
+      {
+        "date": "2019-07-17",
+        "amountEur": 1624350,
+        "program": "SME Instrument Phase 2",
+        "project": "TanazaOS",
+        "url": "https://cordis.europa.eu/project/id/873466"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cubbit",
+    "source": "eic",
+    "name": "Cubbit",
+    "description": "While around 70% of the revenues made by traditional cloud providers are burnt into direct operating costs, Cubbit is the first provider that turns the costs into a revenue stream as it gains a margin on every domestic server activated.",
+    "logo": "",
+    "website": "https://cubbit.io",
+    "sourceUrl": "https://cordis.europa.eu/project/id/874313",
+    "location": "Bologna, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/cubbit",
+      "twitter": "https://twitter.com/_cubbit",
+      "facebook": "https://facebook.com/cubbit.io",
+      "crunchbase": "https://crunchbase.com/organization/cubbit"
+    },
+    "extra": {
+      "city": "Bologna",
+      "country": "Italy",
+      "eicId": "908323424"
+    },
+    "grants": [
+      {
+        "date": "2019-09-25",
+        "amountEur": 1918750,
+        "program": "SME Instrument Phase 2",
+        "project": "Community Cloud",
+        "url": "https://cordis.europa.eu/project/id/874313"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": [
+      "techstars"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-07-16",
+        "stage": "",
+        "amountEur": 11465786,
+        "investors": [
+          "2100 Ventures",
+          "Azimut Libera Impresa",
+          "CDP Venture Capital",
+          "ETF Partners",
+          "Eurenergia",
+          "Fabio Fregi",
+          "Growth Engine",
+          "Hydra",
+          "Joe Zadeh",
+          "LocalGlobe",
+          "Moonstone",
+          "Primo Ventures",
+          "Verve Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/9BDC9075-0F9A-4287-98EA-01C4943F40AE"
+      },
+      {
+        "date": "2021-07-15",
+        "stage": "",
+        "amountEur": 7000000,
+        "investors": [
+          "CDP Venture Capital",
+          "Digitech Fund",
+          "Family Office of Massimo Prelz Oltramonti",
+          "Gellify",
+          "Primo Ventures",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/A797AD66-3FA3-4777-9395-7E787325F074"
+      }
+    ]
+  },
+  {
+    "id": "eic-upsurgeon",
+    "source": "eic",
+    "name": "UpSurgeOn",
+    "description": "The first hybrid simulation platform for neurosurgery",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/880895",
+    "location": "Assago MI, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Education"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Assago MI",
+      "country": "Italy",
+      "eicId": "910357417"
+    },
+    "grants": [
+      {
+        "date": "2019-10-22",
+        "amountEur": 1208256,
+        "program": "SME Instrument Phase 2",
+        "project": "UpSurgeOn Academy",
+        "url": "https://cordis.europa.eu/project/id/880895"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-met",
+    "source": "eic",
+    "name": "MET",
+    "description": "Vegetable Ozone Therapy Crops Sanitized Naturally from Seed to Feed",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/873055",
+    "location": "San Lazzaro Di Savena, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Agriculture"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "San Lazzaro Di Savena",
+      "country": "Italy",
+      "eicId": "930334567"
+    },
+    "grants": [
+      {
+        "date": "2019-10-31",
+        "amountEur": 755403,
+        "program": "SME Instrument Phase 2",
+        "project": "OXIR",
+        "url": "https://cordis.europa.eu/project/id/873055"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-teklab",
+    "source": "eic",
+    "name": "Teklab",
+    "description": "Our innovation, TEM, is a control system for new and existing industrial and commercial refrigeration appliances (retrofit) that combines TEKLAB high technology and proprietary algorithms.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/879726",
+    "location": "Modena, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Modena",
+      "country": "Italy",
+      "eicId": "912133778"
+    },
+    "grants": [
+      {
+        "date": "2019-10-31",
+        "amountEur": 1409685,
+        "program": "SME Instrument Phase 2",
+        "project": "TEM",
+        "url": "https://cordis.europa.eu/project/id/879726"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cos-b-i-costruzione-bobine-italia",
+    "source": "eic",
+    "name": "Cos.B.I. Costruzione Bobine Italia",
+    "description": "An innovative axial turbine for conversion of hydro-kinetics energy to electricity in rivers and canals",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/879255",
+    "location": "Milan, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Milan",
+      "country": "Italy",
+      "eicId": "911665656"
+    },
+    "grants": [
+      {
+        "date": "2019-12-02",
+        "amountEur": 1096988,
+        "program": "SME Instrument Phase 2",
+        "project": "HyKinetics",
+        "url": "https://cordis.europa.eu/project/id/879255"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-point-plastic",
+    "source": "eic",
+    "name": "Point Plastic",
+    "description": "Point Plastic offers FRA-PET, a game-changing additive to produce fully recyclable PET barrier package for food preservation.",
+    "logo": "",
+    "website": "http://www.pointplastic.it",
+    "sourceUrl": "https://cordis.europa.eu/project/id/945906",
+    "location": "Anagni, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Climate",
+      "Foodtech"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Anagni",
+      "country": "Italy",
+      "eicId": "952096226"
+    },
+    "grants": [
+      {
+        "date": "2020-03-16",
+        "amountEur": 1241056,
+        "program": "EIC Accelerator pilot",
+        "project": "FRA-PET",
+        "url": "https://cordis.europa.eu/project/id/945906"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-diapath",
+    "source": "eic",
+    "name": "Diapath",
+    "description": "Our company, DIAPATH SpA, is developing an innovative solution to these problems, Origin.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/946648",
+    "location": "Martinengo, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Manufacturing"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Martinengo",
+      "country": "Italy",
+      "eicId": "909465211"
+    },
+    "grants": [
+      {
+        "date": "2020-03-26",
+        "amountEur": 1975712,
+        "program": "EIC Accelerator pilot",
+        "project": "Origin",
+        "url": "https://cordis.europa.eu/project/id/946648"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-liquidweb",
+    "source": "eic",
+    "name": "LiquidWeb",
+    "description": "The first mental joystick based on Artificial Intelligence for Multi-Modal Human Machine Interaction",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/947336",
+    "location": "Siena, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Robotics"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Siena",
+      "country": "Italy",
+      "eicId": "934266171"
+    },
+    "grants": [
+      {
+        "date": "2020-04-28",
+        "amountEur": 747250,
+        "program": "EIC Accelerator pilot",
+        "project": "BrainControl",
+        "url": "https://cordis.europa.eu/project/id/947336"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-wise",
+    "source": "eic",
+    "name": "Wise",
+    "description": "The Percutaneous Spinal Cord Stimulation Paddle Lead (SCS ExpertTM) proposed by WISE is a foldable lead fit for minimally invasive percutaneous implantation, which can be achieved by neurosurgeons and anesthetists.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/959546",
+    "location": "Cologno Monzese Mi, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Cologno Monzese Mi",
+      "country": "Italy",
+      "eicId": "967232494"
+    },
+    "grants": [
+      {
+        "date": "2020-08-06",
+        "amountEur": 2318013,
+        "program": "EIC Accelerator pilot",
+        "project": "PercPad",
+        "url": "https://cordis.europa.eu/project/id/959546"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-tecno-italia",
+    "source": "eic",
+    "name": "Tecno Italia",
+    "description": "Tecno Italia (TI) is an International leader in the manufacturing of Screen-Printing Machines for the Ceramic Industry, with special attention to environmental pollution’s issues.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101007342",
+    "location": "Formigine, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Formigine",
+      "country": "Italy",
+      "eicId": "910463826"
+    },
+    "grants": [
+      {
+        "date": "2020-10-01",
+        "amountEur": 1382347,
+        "program": "EIC Accelerator pilot",
+        "project": "Glazetile",
+        "url": "https://cordis.europa.eu/project/id/101007342"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-prima-industries",
+    "source": "eic",
+    "name": "Prima Industries",
+    "description": "Innovative Prima system to clean and Polish Bottles",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101009302",
+    "location": "Correggio, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Correggio",
+      "country": "Italy",
+      "eicId": "912233979"
+    },
+    "grants": [
+      {
+        "date": "2020-10-07",
+        "amountEur": 554925,
+        "program": "EIC Accelerator pilot",
+        "project": "PPB",
+        "url": "https://cordis.europa.eu/project/id/101009302"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-tomapaint",
+    "source": "eic",
+    "name": "TomaPaint",
+    "description": "TomaPaint is an award winning green startup founded in March 2019 that has developed a high performance bioresin obtained from industrial tomato processing by-products.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101009114",
+    "location": "Sant'ilario D'enza, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Foodtech",
+      "Manufacturing"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Sant'ilario D'enza",
+      "country": "Italy",
+      "eicId": "898720133"
+    },
+    "grants": [
+      {
+        "date": "2020-10-23",
+        "amountEur": 2091639,
+        "program": "EIC Accelerator pilot",
+        "project": "TOMAPAINT",
+        "url": "https://cordis.europa.eu/project/id/101009114"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-dazetechnology",
+    "source": "eic",
+    "name": "Dazetechnology",
+    "description": "The first automatic conductive charger for electric vehicles",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/968403",
+    "location": "Bergamo BG, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2021,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bergamo BG",
+      "country": "Italy",
+      "eicId": "913908490"
+    },
+    "grants": [
+      {
+        "date": "2021-05-21",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator pilot",
+        "project": "DazePlug",
+        "url": "https://cordis.europa.eu/project/id/968403"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
   }
 ]

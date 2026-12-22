@@ -18,6 +18,7 @@ const { deriveCountry } = require('./data/countries');
 const { isKnownUnicorn, domainOf } = require('./data/unicorns');
 const { cleanText, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
 const { SHARED_HOSTS } = require('./shared-hosts');
+const M = require('../docs/match.js');
 
 // Slug used for slice file names (by-industry/fintech.json, ...). Must stay
 // byte-for-byte the same as before so existing endpoint URLs keep working.
@@ -40,7 +41,7 @@ function idSlug(s) {
 // Keep `extra` to a small whitelist. The full raw record (YC long_description,
 // Q&A, duplicate urls, etc.) bloats all.json past jsDelivr's 20 MB per-file
 // limit; these are the only raw fields the CSV/stats/explorer read.
-const EXTRA_KEEP = ['city', 'state_province', 'country', 'investor'];
+const EXTRA_KEEP = ['city', 'state_province', 'country', 'investor', 'eicId'];
 function slimExtra(extra) {
   const e = extra || {};
   const kept = {};
@@ -291,6 +292,34 @@ function assignIds(companies) {
   });
 }
 
+// The EU's records rarely name a website. When a startup of the same name and
+// country (or, where a portfolio doesn't say the country, of the same field) is
+// in another portfolio with its website, it is the same company.
+function borrowSites(companies) {
+  const key = (s) => String(s || '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  const without = companies.filter((c) => c.source === 'eic' && !c.website && key(c.name).length > 4);
+  if (!without.length) return companies;
+  const wanted = new Set(without.map((c) => key(c.name)));
+  const by = new Map();
+  for (const c of companies) {
+    const k = key(c.name);
+    if (c.source === 'eic' || !c.website || !wanted.has(k)) continue;
+    if (!by.has(k)) by.set(k, []);
+    by.get(k).push(c);
+  }
+  const site = new Map();
+  for (const c of without) {
+    const same = (by.get(key(c.name)) || []).filter((o) => (o.country ? o.country === c.country : sharesTheme(o, c)));
+    if (new Set(same.map((o) => domainOf(o.website))).size === 1) site.set(c, same[0].website);
+  }
+  return companies.map((c) => (site.has(c) ? { ...c, website: site.get(c) } : c));
+}
+function sharesTheme(a, b) {
+  const of = (c) => M.THEMES.filter((t) => t.word.test(M.fold(`${(c.tags || []).join(', ')}. ${c.description || ''}`))).map((t) => t.id);
+  const mine = of(a);
+  return of(b).some((t) => mine.includes(t));
+}
+
 // alsoIn: the other portfolios a company (matched by website domain) is in,
 // e.g. SendGrid is in both Techstars and 500 Global.
 function assignAlsoIn(companies) {
@@ -375,7 +404,7 @@ function finalizeCompanies(companies) {
     isUnicorn: !!c.isUnicorn || isKnownUnicorn(c.website),
   }));
   out = assignIds(out);
-  return shareFacts(assignAlsoIn(out));
+  return shareFacts(assignAlsoIn(borrowSites(out)));
 }
 
 module.exports = {

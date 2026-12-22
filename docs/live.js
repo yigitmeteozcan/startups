@@ -10,7 +10,8 @@
   if (!bar) return;
   const EVERY = 5500;
   const REFRESH = 10 * 60 * 1000;
-  const KINDS = { added: "New", round: "Funding", event: "Coming up" };
+  const KINDS = { added: "New", round: "Funding", event: "Coming up", raise: "Watch", launch: "Launched", project: "Building", total: "This week", morning: "For you", card: "For you" };
+  const UNDATED = new Set(["raise", "total", "morning", "card"]);
 
   const store = {
     get: () => { try { return Number(localStorage.getItem("live-closed")) || 0; } catch (_) { return 0; } },
@@ -23,6 +24,7 @@
   let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let hover = false;
   let first = true;
+  let checked = "";
   const kind = h("span", { class: "live-kind" });
   const line = h("a", { class: "live-line", href: "./" });
   const when = h("span", { class: "live-when" });
@@ -32,7 +34,7 @@
   const close = h("button", { type: "button", class: "live-btn", "aria-label": "Hide this bar for a day" }, "✕");
 
   // Only links within this site, as written by src/live.js.
-  const inSite = (u) => (/^(\.\/|funding\.html|events\.html|startup\.html|week\.html)(\?[^#]*)?$/.test(u) ? u : "./");
+  const inSite = (u) => (/^(\.\/|(funding|events|startup|week|raise|projects|today|investors)\.html)(\?[^#]*)?$/.test(u) ? u : "./");
 
   function show(n) {
     i = (n + items.length) % items.length;
@@ -42,8 +44,9 @@
     line.textContent = it.text.replace(/\d{4}-\d{2}-\d{2}/g, (d) => fmt(d, { year: undefined }));
     line.setAttribute("href", inSite(it.url));
     line.title = line.textContent;
+    line.toggleAttribute("data-morning", it.type === "morning"); // opens its box instead of a page
     const left = daysFromToday(it.date);
-    when.textContent = it.type === "event" ? (left === 0 ? "today" : left === 1 ? "tomorrow" : `in ${left} days`) : ago(it.date);
+    when.textContent = it.type === "total" ? `checked ${ago(checked)}` : UNDATED.has(it.type) ? "" : it.type === "event" ? (left === 0 ? "today" : left === 1 ? "tomorrow" : `in ${left} days`) : ago(it.date);
     line.classList.remove("in");
     void line.offsetWidth; // restart the fade
     line.classList.add("in");
@@ -58,6 +61,7 @@
   async function refresh() {
     const live = first ? await load("live.json") : await getJson("live.json"); // shared with the menu bar
     first = false;
+    checked = live.generatedAt || "";
     // Deadlines that passed since the file was written are not "coming up".
     const list = (live.items || []).filter((x) => x && x.text && x.date && (x.type !== "event" || daysFromToday(x.date) >= 0));
     const before = items.length ? items[i].text : "";

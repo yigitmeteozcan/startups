@@ -1,7 +1,8 @@
 "use strict";
-// Early projects, in two lists: hackathon winners and finalists on GitHub
+// Early projects, in three lists: hackathon winners and finalists on GitHub
 // (data/projects.json) and launches on Hacker News that sound like a company
-// (data/launches.json). Both are the makers' own words, and the page says so.
+// (data/launches.json), and AI startups that founders put on an open list
+// themselves (data/indie.json). All in the makers' own words, and the page says so.
 
 (() => {
   const { $, h, extLink, safeUrl, load, iso, fmt, today, fold, pager, marks, emailButton } = window.UI;
@@ -33,6 +34,14 @@
       text: (l) => [l.name, l.summary, l.about, l.site],
       stats: (n, month) => [[n(() => true), "launches"], [n((l) => l.signs.includes("customers") || l.signs.includes("pricing")), "with customers or prices"], [n((l) => l.openSource), "open source"], [n((l) => l.launchedAt >= month), "from the last 30 days"]],
       card: launchCard,
+    },
+    indie: {
+      file: "indie.json", tab: "Independent AI", noun: ["startup", "startups"], toggles: ["saved"],
+      kinds: { dev: "Developer tools", agents: "Agents", sales: "Sales", work: "Work", media: "Video & design", life: "Health & learning", money: "Money" }, kindOf: (x) => [x.kind],
+      sorts: { popular: (a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }) }, popular: "Sort: name", best: "Sort: newest",
+      text: (x) => [x.name, x.summary, x.site],
+      stats: (n, month) => [[n(() => true), "startups"], [n((x) => x.listedAt >= month), "from the last 30 days"], [n((x) => x.kind === "dev"), "developer tools"], [n((x) => x.kind === "agents"), "agents"]],
+      card: indieCard,
     },
   };
   const TESTS = { building: (p) => p.stillBuilding, site: (p) => Boolean(p.site), open: (l) => l.openSource, saved: (p) => marks.has("early", p.id) };
@@ -73,7 +82,7 @@
     return b;
   }
   const mailText = (lines) => lines.filter((l, i, a) => l || a[i - 1]).join("\n");
-  const foundOn = (p) => `Found on ${location.origin}${location.pathname}?${new URLSearchParams({ ...(list === "launches" ? { list } : {}), q: p.name })}`;
+  const foundOn = (p) => `Found on ${location.origin}${location.pathname}?${new URLSearchParams({ ...(list === "hackathons" ? {} : { list }), q: p.name })}`;
   const themeChips = (p) => p.themes.slice(0, 3).map((t) => THEMES.has(t) && h("span", { class: "chip chip-src" }, THEMES.get(t)));
 
   // ── Hackathon projects ──────────────────────────────────────────────────────
@@ -129,6 +138,19 @@
       h("div", { class: "event-act" }, saveBtn(l), emailButton("Email it", () => launchMail(l))));
   }
 
+  // ── Independent AI startups ─────────────────────────────────────────────────
+  function indieCard(x) {
+    const mail = () => ({ subject: `Independent AI startup: ${x.name}`, body: mailText([x.summary, "", `Website: ${x.site}`, "", foundOn(x)]) });
+    return h("article", { class: "event proj" },
+      h("div", { class: "place place-hn", "aria-hidden": "true" }, "AI"),
+      h("div", { class: "body" },
+        h("div", { class: "name" }, extLink(x.site, x.name) || x.name, x.listedAt >= iso(today() - 14 * 86400000) && h("span", { class: "badge b-uni" }, "new on the list")),
+        h("div", { class: "desc" }, x.summary),
+        h("div", { class: "meta" }, extLink(x.site, host(x.site), { class: "chip" }), LISTS.indie.kinds[x.kind] && h("span", { class: "chip chip-src" }, LISTS.indie.kinds[x.kind]), themeChips(x),
+          h("span", {}, `On the list since ${fmt(x.listedAt)}`))),
+      h("div", { class: "event-act" }, saveBtn(x), emailButton("Email it", mail)));
+  }
+
   // ── The address, and which list ─────────────────────────────────────────────
   function readUrl() {
     const p = new URLSearchParams(location.search);
@@ -161,6 +183,8 @@
     for (const k of Object.keys(on)) $(k).hidden = !L.toggles.includes(k);
     document.querySelectorAll("[data-about]").forEach((el) => { el.hidden = el.dataset.about !== list; });
     $("sort").querySelector('[value="popular"]').textContent = L.popular;
+    $("sort").querySelector('[value="signals"]').textContent = L.best || "Sort: best signs";
+    $("sort").querySelector('[value="newest"]').hidden = !L.sorts.newest;
     let data;
     try {
       data = await load(L.file);

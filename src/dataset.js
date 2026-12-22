@@ -17,6 +17,9 @@ const { applyWebsites, loadWebsites } = require('./websites');
 const { writeTrends } = require('./trends');
 const { writeLeads } = require('./leads');
 const { writeFirstScreen } = require('./first-screen');
+const { writeRaise } = require('./raise');
+const { writeCalendars } = require('./calendar');
+const { updateBriefs } = require('./brief');
 const { xmlEscape } = require('./xml');
 
 // jsDelivr refuses to serve files larger than 20 MB, so all.json is written
@@ -128,6 +131,7 @@ const CSV_COLUMNS = [
   ['website_checked_at', (c) => c.websiteCheckedAt || ''],
   ['website_moved_to', (c) => c.websiteMovedTo || ''],
   ['new_since', (c) => c.newSince || ''],
+  ['raise_chance_6m', (c) => c.raiseSoon?.chance ?? ''],
 ];
 
 function toCsv(companies) {
@@ -385,6 +389,8 @@ function writeDataset(
   const prevMeta = readJsonIfExists(path.join(base, 'meta.json'));
 
   companies = complete(companies, rootDir);
+  // Who may raise next, guessed from the rounds; also noted on the startups.
+  const raise = writeRaise(base, companies, { funding: readJson(path.join(base, 'funding.json'), []) });
 
   // Full dataset (JSON + CSV; XLSX is written separately).
   writeJson(path.join(base, 'all.json'), companies, { compact: true });
@@ -488,7 +494,11 @@ function writeDataset(
   writeTrends(base, { companies, rounds: funding });
   writeLeads(base);
   // Only for the dataset the site reads, not for one written elsewhere.
-  if (base === path.resolve(rootDir, 'data')) writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt);
+  if (base === path.resolve(rootDir, 'data')) {
+    writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise);
+    writeCalendars(path.resolve(rootDir), events, stats.generatedAt);
+    updateBriefs(path.resolve(rootDir), { companies, labels: SOURCE_LABELS });
+  }
 
   // Meta — the catalog of every endpoint (like yc-oss/api meta.json).
   const counts = {
@@ -504,9 +514,11 @@ function writeDataset(
     news: news.length,
     funding: funding.length,
     funds: funds.length,
+    raise: raise ? { count: raise.startups.length, ranked: raise.companies, months: raise.months, days: raise.test.days.length, top: raise.test.top, rate: raise.test.rate, usual: raise.test.usual } : null,
     events: events.length,
     projects: readJson(path.join(base, 'projects.json'), []).length,
     launches: readJson(path.join(base, 'launches.json'), []).length,
+    indie: readJson(path.join(base, 'indie.json'), []).length,
   };
   const status = buildSourceStatus(stats.bySource, sourceStatus, prevMeta, stats.generatedAt);
   const meta = buildMeta({
@@ -575,6 +587,7 @@ const SOURCE_SITES = {
   astanahub: 'https://astanahub.com/en/',
   platanus: 'https://platan.us/portafolio',
   baobab: 'https://thebaobabnetwork.com/portfolio',
+  eic: 'https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en',
 };
 
 const SOURCE_LABELS = {
@@ -603,6 +616,7 @@ const SOURCE_LABELS = {
   astanahub: 'Astana Hub',
   platanus: 'Platanus',
   baobab: 'Baobab Network',
+  eic: 'EIC Accelerator (EU)',
 };
 
 function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = {}, dataDir = null }) {
@@ -652,8 +666,10 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),
+      ...(counts.indie ? { indie: { count: counts.indie, api: url('indie.json'), note: 'Independent AI startups from the open list awesome-ai-startups (CC0), newest first.' } } : {}),
       ...(counts.launches ? { launches: { count: counts.launches, api: url('launches.json'), note: 'Products shown on Hacker News that sound like a company, in the makers’ own words' } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
+      ...(counts.raise ? { raise: { count: counts.raise.count, api: url('raise.json'), log: url('raise-log.json'), tested: (({ count, ...rest }) => rest)(counts.raise), note: 'Our estimate of who raises next, with how earlier ones did. Not investment advice' } } : {}),
       feed: { days: 30, api: url('feed.json') },
       weekly: { api: url('weekly.json') },
       trends: { api: url('trends.json') },

@@ -17,7 +17,7 @@
     cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab Network",
+    baobab: "Baobab Network", eic: "EIC Accelerator (EU)",
   };
   const SOURCE_SHORT = {
     techstars: "Techstars", yc: "YC", antler: "Antler", 500: "500",
@@ -26,7 +26,7 @@
     sparklabs: "SparkLabs", founderinstitute: "FI",
     cdl: "CDL", startx: "StartX", parallel18: "parallel18", era: "ERA", seedcamp: "Seedcamp", startmate: "Startmate",
     startupwiseguys: "SWG", jstartup: "J-Startup", iterative: "Iterative", surge: "Surge", astanahub: "Astana Hub", platanus: "Platanus",
-    baobab: "Baobab",
+    baobab: "Baobab", eic: "EIC",
   };
   // 1500000 -> "$1.5M"
   const money = (n) => {
@@ -37,7 +37,7 @@
     if (v >= 1e6) return `$${short(v / 1e6)}M`;
     return `$${Math.round(v / 1e3)}K`;
   };
-  const FLAGS = ["isUnicorn", "isExit", "isBCorp", "hasFounders", "isHiring", "isNew", "isFunded"];
+  const FLAGS = ["isUnicorn", "isExit", "isBCorp", "hasFounders", "isHiring", "isNew", "isFunded", "isRaising"];
   const SELECTS = ["source", "country", "region", "industry", "status", "yearFrom", "yearTo", "sort"];
 
   let companies = [];
@@ -60,7 +60,7 @@
   let filtered = [];
   let page = 0;
   const selected = new Set();
-  const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false };
+  const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false, isRaising: false };
   // "New" = just joined its accelerator and first listed within NEW_DAYS of the
   // data date. Old companies that were only listed late have no `newSince`.
   const NEW_DAYS = 30;
@@ -157,6 +157,7 @@
     partial = first;
     take(first.companies);
     renderStats(first);
+    renderNext(first.next);
     boxCounts = first.boxes;
     readUrl();
     ready = true;
@@ -185,7 +186,7 @@
       renderStats(stats);
       await buildFilters();
       await breathe();
-      boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit]].map(([k, f]) => [k, companies.filter(f).length]));
+      boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isRaising", (c) => c.raiseSoon], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit]].map(([k, f]) => [k, companies.filter(f).length]));
       if (!early) readUrl(); // or what somebody chose in the meantime would be lost
       ready = true;
       arrived();
@@ -203,6 +204,18 @@
       if (partial) { UI.toast("Only the newest startups are here", `The full list didn’t load: ${problem}`); return; }
       $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the dataset.", h("small", {}, problem)));
     }
+  }
+
+  // The best odds of a new round: something to look at while the list arrives.
+  function renderNext(next) {
+    $("next").append(...(next || []).map((x) => {
+      const bar = h("i");
+      bar.style.width = `${Math.min(100, x.chance * 2)}%`;
+      return h("a", { href: `raise.html?q=${encodeURIComponent(x.company)}`, title: `${x.company}${x.country ? `, ${x.country}` : ""}: ${x.chance}% chance of a new round within six months, ${x.times} times the usual. Our estimate` },
+        h("b", {}, x.company), h("i", { "aria-hidden": "true" }, bar), h("span", {}, `${x.chance}%`));
+    }),
+      h("a", { class: "next-all", href: "raise.html" }, "See all →"));
+    $("next").hidden = !next || !next.length;
   }
 
   function renderStats(s) {
@@ -250,6 +263,7 @@
     document.querySelector('.toggle[data-flag="isHiring"]').hidden = !companies.some((c) => c.isHiring);
     document.querySelector('.toggle[data-flag="isNew"]').hidden = !companies.some(isNew);
     document.querySelector('.toggle[data-flag="isFunded"]').hidden = !companies.some(isFunded);
+    document.querySelector('.toggle[data-flag="isRaising"]').hidden = !companies.some((c) => c.raiseSoon);
     const years = [...counts((c) => c.year).keys()].filter((y) => /^\d{4}$/.test(String(y))).map(Number).sort((a, b) => a - b);
     fillSelect("yearFrom", years.map((y) => [String(y)]));
     fillSelect("yearTo", years.map((y) => [String(y)]));
@@ -300,6 +314,7 @@
       if (flags.isHiring && !c.isHiring) return false;
       if (flags.isNew && !isNew(c)) return false;
       if (flags.isFunded && !isFunded(c)) return false;
+      if (flags.isRaising && !c.raiseSoon) return false;
       if (place && idToPoint) {
         const pt = idToPoint.get(c.id);
         if (!pt || pt.key !== place) return false;
@@ -465,7 +480,7 @@
     } else if (same && slice.length && slice.map((c) => c.__uid).join() === [...list.querySelectorAll(".card")].map((el) => el.dataset.key).join()) {
       // The full list has the same first page: leave what somebody is reading.
     } else if (slice.length) {
-      list.replaceChildren(...window.Tips.between(["scout", "note", "sheet"], slice.map(card)));
+      list.replaceChildren(...window.Tips.between(["more", "scout", "note", "sheet"], slice.map(card)));
     } else {
       list.replaceChildren(h("div", { class: "loading" }, partial ? "One moment" : "No matches.", h("small", {}, emptyText())));
     }
@@ -476,7 +491,7 @@
 
   // ── Inbox ───────────────────────────────────────────────────────────────────
   let pushed = false; // on a phone, "Back" closes the open startup
-  const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isFunded", "Raised past year"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
+  const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isRaising", "May raise soon"], ["isFunded", "Raised past year"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
   function setBox(id) {
     for (const f of FLAGS) setFlag(f, f === id);
     mine = id === "saved" || id === "passed" ? id : "";

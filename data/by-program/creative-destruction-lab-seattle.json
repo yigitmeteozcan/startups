@@ -296,7 +296,12 @@
         ],
         "url": "https://funding.tech.eu/deals/21C61078-FFB7-48EB-BB82-D7363D64484B"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "cdl-alphaone-robotics",
@@ -1805,8 +1810,10 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Germany",
+    "alsoIn": [
+      "eic"
+    ]
   },
   {
     "id": "cdl-proteotype-diagnostics",

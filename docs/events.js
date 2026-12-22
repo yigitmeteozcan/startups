@@ -2,9 +2,9 @@
 // Hackathons, competitions and funding calls: data/events.json.
 
 (() => {
-  const { $, h, extLink, getJson, euros, iso, fmt, today, daysFromToday, download, fold, pager, DAY } = window.UI;
+  const { $, h, extLink, getJson, euros, iso, fmt, today, daysFromToday, menu, fold, pager, DAY } = window.UI;
   const PER_PAGE = 30;
-  const TYPES = { hackathon: "Hackathon", competition: "Competition", "funding-call": "Funding call", accelerator: "Accelerator" };
+  const TYPES = { hackathon: "Hackathon", competition: "Competition", "funding-call": "Funding call", accelerator: "Accelerator", conference: "Conference" };
   const MODES = { online: "Online", "in-person": "In person", hybrid: "Hybrid" };
   let events = [];
   let filtered = [];
@@ -50,8 +50,8 @@
     const dates = e.deadline
       ? `Apply by ${fmt(e.deadline)}`
       : e.end && e.end !== e.start ? `${fmt(e.start, { year: undefined })} – ${fmt(e.end)}` : fmt(e.start);
-    const cal = h("button", { type: "button", class: "btn btn-sm" }, "Add to calendar");
-    cal.addEventListener("click", () => download(`${fold(e.name).replace(/[^a-z0-9]+/g, "-").slice(0, 60).replace(/^-|-$/g, "") || "event"}.ics`, "text/calendar;charset=utf-8", ics(e)));
+    const cal = h("button", { type: "button", class: "btn btn-sm", "aria-haspopup": "menu" }, "Add to calendar");
+    cal.addEventListener("click", () => menu(cal, EventCalendar.add(e)));
     return h("article", { class: "event" },
       h("div", { class: `event-date${!past && n >= 0 && n <= 14 ? " soon" : ""}`, "aria-hidden": "true" }, h("b", {}, String(Number(d.slice(8)))), h("span", {}, fmt(d, { day: undefined, year: undefined })), h("i", {}, d.slice(0, 4))),
       h("div", { class: "body" },
@@ -65,30 +65,6 @@
           e.audience && h("span", { class: "chip" }, e.audience),
           extLink(e.sourceUrl, e.source, { class: "via" }))),
       !past && h("div", { class: "event-act" }, cal));
-  }
-
-  // One all-day entry (RFC 5545): the deadline, or the days of the event.
-  function ics(e) {
-    const esc = (s) => String(s || "").replace(/\\/g, "\\\\").replace(/\r?\n/g, "\\n").replace(/([,;])/g, "\\$1");
-    const compact = (d) => d.replace(/-/g, "");
-    const from = e.deadline || e.start;
-    const to = iso(Date.parse(`${e.deadline || e.end || e.start}T00:00:00Z`) + DAY);
-    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Startup Portfolios//Events//EN", "BEGIN:VEVENT",
-      `UID:${e.id}@startup-portfolios`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, "")}`,
-      `DTSTART;VALUE=DATE:${compact(from)}`, `DTEND;VALUE=DATE:${compact(to)}`,
-      `SUMMARY:${esc(e.deadline ? `Deadline: ${e.name}` : e.name)}`, `DESCRIPTION:${esc(`${e.summary ? `${e.summary}\n` : ""}${e.url}`)}`,
-      e.city || e.country ? `LOCATION:${esc([e.city, e.country].filter(Boolean).join(", "))}` : "", `URL:${e.url}`, "END:VEVENT", "END:VCALENDAR"].filter(Boolean);
-    // Lines longer than 75 bytes are folded.
-    const enc = new TextEncoder();
-    return lines.map((l) => {
-      let out = "", size = 0;
-      for (const ch of l) {
-        const n = enc.encode(ch).length;
-        if (size + n > 73) { out += "\r\n "; size = 1; }
-        out += ch; size += n;
-      }
-      return out;
-    }).join("\r\n") + "\r\n";
   }
 
   function readUrl() {
@@ -116,6 +92,7 @@
   $("place").addEventListener("change", () => apply());
   $("types").addEventListener("click", (ev) => { const b = ev.target.closest("[data-type]"); if (b) { type = b.dataset.type; apply(); } });
   $("past").addEventListener("click", () => { past = !past; apply(); });
+  $("subscribe").addEventListener("click", () => menu($("subscribe"), EventCalendar.subscribe()));
 
   getJson("events.json").then((data) => {
     events = data.filter((e) => e && e.name && last(e));
@@ -125,7 +102,8 @@
     const n = (k) => open.filter((e) => e.type === k).length;
     $("stats").replaceChildren(
       stat(String(n("hackathon")), "hackathons"),
-      stat(String(open.length - n("hackathon")), "calls and competitions"),
+      stat(String(open.length - n("hackathon") - n("conference")), "calls and competitions"),
+      stat(String(n("conference")), "conferences"),
       stat(euros(open.reduce((a, e) => a + (e.budgetEur || 0), 0)) || "–", "in open calls"),
       stat(String(open.filter((e) => daysFromToday(e.deadline || e.start) <= 14).length), "in the next 14 days"),
     );

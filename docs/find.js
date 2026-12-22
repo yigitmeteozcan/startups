@@ -20,7 +20,7 @@
 
   // ── The index file ──────────────────────────────────────────────────────────
   // Rows are arrays (see FIELDS); sources, countries and themes are positions in
-  // the lists at the top, which keeps 28,000 startups under 1 MB on the wire.
+  // the lists at the top, which keeps 31,000 startups under 1 MB on the wire.
   function build(companies) {
     const lists = { sources: [], countries: [], themes: [] };
     const seen = { sources: new Map(), countries: new Map(), themes: new Map() };

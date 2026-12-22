@@ -16,7 +16,7 @@
       "founderProfiles": 12222,
       "withFounders": 6386,
       "hiring": 1469,
-      "alsoInOtherPortfolios": 339
+      "alsoInOtherPortfolios": 343
     },
     {
       "source": "plugandplay",
@@ -34,7 +34,7 @@
       "founderProfiles": 0,
       "withFounders": 0,
       "hiring": 0,
-      "alsoInOtherPortfolios": 566
+      "alsoInOtherPortfolios": 585
     },
     {
       "source": "techstars",
@@ -52,7 +52,7 @@
       "founderProfiles": 0,
       "withFounders": 0,
       "hiring": 0,
-      "alsoInOtherPortfolios": 270
+      "alsoInOtherPortfolios": 278
     },
     {
       "source": "500",
@@ -70,7 +70,25 @@
       "founderProfiles": 5221,
       "withFounders": 2184,
       "hiring": 0,
-      "alsoInOtherPortfolios": 286
+      "alsoInOtherPortfolios": 287
+    },
+    {
+      "source": "eic",
+      "label": "EIC Accelerator (EU)",
+      "companies": 2213,
+      "exits": 2,
+      "exitRate": 0.1,
+      "unicorns": 0,
+      "unicornRate": 0,
+      "countries": 35,
+      "topCountry": "Spain",
+      "firstYear": 2015,
+      "lastYear": 2026,
+      "medianYear": 2019,
+      "founderProfiles": 0,
+      "withFounders": 0,
+      "hiring": 0,
+      "alsoInOtherPortfolios": 70
     },
     {
       "source": "cdl",
@@ -80,7 +98,7 @@
       "exitRate": 1.1,
       "unicorns": 2,
       "unicornRate": 0.1,
-      "countries": 30,
+      "countries": 32,
       "topCountry": "United States",
       "firstYear": 2012,
       "lastYear": 2025,
@@ -88,7 +106,7 @@
       "founderProfiles": 0,
       "withFounders": 0,
       "hiring": 0,
-      "alsoInOtherPortfolios": 289
+      "alsoInOtherPortfolios": 313
     },
     {
       "source": "antler",
@@ -106,7 +124,7 @@
       "founderProfiles": 0,
       "withFounders": 0,
       "hiring": 0,
-      "alsoInOtherPortfolios": 68
+      "alsoInOtherPortfolios": 69
     },
     {
       "source": "startx",
@@ -142,7 +160,7 @@
       "founderProfiles": 1632,
       "withFounders": 722,
       "hiring": 0,
-      "alsoInOtherPortfolios": 100
+      "alsoInOtherPortfolios": 106
     },
     {
       "source": "ef",
@@ -232,7 +250,7 @@
       "founderProfiles": 0,
       "withFounders": 0,
       "hiring": 0,
-      "alsoInOtherPortfolios": 32
+      "alsoInOtherPortfolios": 33
     },
     {
       "source": "speedrun",
@@ -286,7 +304,7 @@
       "founderProfiles": 0,
       "withFounders": 0,
       "hiring": 0,
-      "alsoInOtherPortfolios": 24
+      "alsoInOtherPortfolios": 26
     },
     {
       "source": "jstartup",
@@ -451,13 +469,14 @@
       "alsoInOtherPortfolios": 5
     }
   ],
-  "generatedAt": "2026-12-22T20:42:36.532Z",
-  "total": 28950,
+  "generatedAt": "2026-12-22T21:15:48.520Z",
+  "total": 31163,
   "bySource": {
     "500": 2244,
     "yc": 6467,
     "plugandplay": 5668,
     "techstars": 5208,
+    "eic": 2213,
     "cdl": 1923,
     "antler": 1119,
     "startx": 876,
@@ -481,7 +500,7 @@
     "baobab": 62
   },
   "unicorns": 229,
-  "exits": 3145,
+  "exits": 3147,
   "bCorps": 29,
   "currentSession": 0,
   "delisted": 191,
@@ -512,18 +531,18 @@
     "2012": 416,
     "2013": 411,
     "2014": 560,
-    "2015": 829,
-    "2016": 922,
-    "2017": 1063,
-    "2018": 1201,
-    "2019": 1425,
-    "2020": 1532,
-    "2021": 1905,
-    "2022": 2154,
-    "2023": 2257,
-    "2024": 2248,
-    "2025": 1797,
-    "2026": 1381,
+    "2015": 1040,
+    "2016": 1137,
+    "2017": 1294,
+    "2018": 1449,
+    "2019": 1716,
+    "2020": 1780,
+    "2021": 1939,
+    "2022": 2390,
+    "2023": 2426,
+    "2024": 2389,
+    "2025": 1898,
+    "2026": 1469,
     "2027": 37
   },
   "topCountries": [
@@ -537,11 +556,19 @@
     ],
     [
       "United Kingdom",
-      1298
+      1416
     ],
     [
       "Canada",
       920
+    ],
+    [
+      "Germany",
+      649
+    ],
+    [
+      "France",
+      627
     ],
     [
       "India",
@@ -552,40 +579,32 @@
       509
     ],
     [
-      "Germany",
-      399
+      "Spain",
+      440
     ],
     [
-      "France",
-      384
+      "Israel",
+      376
     ],
     [
       "South Korea",
       367
     ],
     [
-      "Turkey",
-      280
+      "Netherlands",
+      303
     ],
     [
-      "Israel",
-      249
+      "Italy",
+      301
+    ],
+    [
+      "Turkey",
+      289
     ],
     [
       "Mexico",
       249
-    ],
-    [
-      "Australia",
-      245
-    ],
-    [
-      "United Arab Emirates",
-      172
-    ],
-    [
-      "Italy",
-      159
     ]
   ],
   "topCities": [
@@ -603,11 +622,15 @@
     ],
     [
       "London",
-      315
+      347
     ],
     [
       "San Francisco",
       184
+    ],
+    [
+      "Paris",
+      174
     ],
     [
       "Los Angeles",
@@ -620,10 +643,6 @@
     [
       "Seattle",
       120
-    ],
-    [
-      "Paris",
-      116
     ],
     [
       "Chicago",
@@ -642,12 +661,12 @@
       99
     ],
     [
-      "Brooklyn",
-      85
+      "Berlin",
+      96
     ],
     [
-      "Boulder",
-      81
+      "Brooklyn",
+      85
     ]
   ],
   "byRegion": [
@@ -1078,12 +1097,20 @@
       1403
     ],
     [
+      "SME Instrument Phase 2",
+      1150
+    ],
+    [
       "Antler",
       1119
     ],
     [
       "StartX",
       876
+    ],
+    [
+      "EIC Accelerator",
+      776
     ],
     [
       "Entrepreneur First",
@@ -1114,30 +1141,22 @@
       326
     ],
     [
+      "EIC Accelerator pilot",
+      287
+    ],
+    [
       "Techstars New York City Accelerator",
       279
-    ],
-    [
-      "YC Winter 2023",
-      275
-    ],
-    [
-      "J-Startup",
-      267
-    ],
-    [
-      "Creative Destruction Lab Vancouver",
-      264
     ]
   ],
   "topIndustries": [
     [
       "Fintech",
-      3162
+      3181
     ],
     [
       "AI",
-      2453
+      2698
     ],
     [
       "SaaS",
@@ -1148,6 +1167,10 @@
       1685
     ],
     [
+      "Healthcare",
+      1492
+    ],
+    [
       "Consumer",
       1293
     ],
@@ -1156,8 +1179,8 @@
       1165
     ],
     [
-      "Healthcare",
-      1043
+      "Climate",
+      919
     ],
     [
       "Health",
@@ -1170,6 +1193,10 @@
     [
       "Infrastructure",
       787
+    ],
+    [
+      "Manufacturing",
+      765
     ],
     [
       "Industrials",
@@ -1188,6 +1215,10 @@
       618
     ],
     [
+      "Robotics",
+      602
+    ],
+    [
       "E-commerce",
       583
     ],
@@ -1198,18 +1229,6 @@
     [
       "Insurtech",
       557
-    ],
-    [
-      "Climate tech",
-      540
-    ],
-    [
-      "Enterprise",
-      523
-    ],
-    [
-      "Deeptech",
-      493
     ]
   ]
 }

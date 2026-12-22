@@ -5,6 +5,8 @@
 //   eu         EU Funding & Tenders Portal: EIC calls and "cascade funding"
 //              open calls that startups or SMEs can apply to (Commission
 //              content, reusable with the source acknowledged)
+//   conf       tech-conferences/conference-data on GitHub (MIT), the topics where
+//              founders and engineers meet
 //   community  community/events.json in this repository (issues / pull requests)
 //
 // Devpost and MLH are left out on purpose: their terms don't allow it.
@@ -36,7 +38,7 @@ const httpUrl = (u) => {
 };
 const clip = (s, n) => (s.length <= n ? s : `${s.slice(0, n).replace(/\s+\S*$/, '')}…`);
 
-const TYPES = ['hackathon', 'competition', 'funding-call', 'accelerator'];
+const TYPES = ['hackathon', 'competition', 'funding-call', 'accelerator', 'conference'];
 const MODES = ['online', 'in-person', 'hybrid'];
 
 // "Hà Đông" is fine; names with stray combining marks ("Īṭahari̇̄") lose theirs.
@@ -261,6 +263,44 @@ const csvCell = (v) => {
 };
 const toEventsCsv = (events) => `${[CSV_COLUMNS, ...events.map((e) => CSV_COLUMNS.map((c) => e[c]))].map((r) => r.map(csvCell).join(',')).join('\r\n')}\r\n`;
 
+// ── Conferences ──────────────────────────────────────────────────────────────
+
+const CONF = 'https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences';
+const CONF_TOPICS = ['general', 'data', 'product', 'leadership', 'security', 'iot', 'networking', 'api', 'opensource', 'devops', 'ux'];
+const PLACES = { 'U.S.A.': 'United States', USA: 'United States', 'U.K.': 'United Kingdom', UK: 'United Kingdom', 'Czech Republic': 'Czechia', Czechia: 'Czechia' };
+
+// "3rd International Conference on Artificial Intelligence and Data Science": a
+// name for selling paper slots, not a place where founders meet.
+const PAPER_MILL = /\b(international conference|global summit|world congress|global conference) on\b|^artificial intelligence$/i;
+
+function parseConferences(rows) {
+  if (!Array.isArray(rows)) throw new Error('unexpected response');
+  return rows.filter((e) => e && e.name && !PAPER_MILL.test(clean(e.name)) && httpUrl(e.url) && /^\d{4}-\d\d-\d\d$/.test(e.startDate || '')).map((e) => {
+    // "San Francisco, CA" is a city; "Online" is not.
+    const city = /^online$/i.test(clean(e.city)) ? '' : clean(e.city);
+    const country = /^online$/i.test(clean(e.country)) ? '' : PLACES[clean(e.country)] || clean(e.country);
+    return {
+      id: `conf-${slugify(clean(e.name))}-${e.startDate.slice(0, 7)}`,
+      type: 'conference', name: clean(e.name), summary: '',
+      start: e.startDate, end: day(e.endDate) >= e.startDate ? day(e.endDate) : e.startDate, deadline: '',
+      mode: city ? (e.online ? 'hybrid' : 'in-person') : 'online', city, country,
+      audience: '', url: httpUrl(e.url), source: 'tech-conferences',
+    };
+  });
+}
+
+async function fetchConferences(fetchFn, today) {
+  const years = [Number(today.slice(0, 4)), Number(today.slice(0, 4)) + 1];
+  const lists = await Promise.all(years.flatMap((y) => CONF_TOPICS.map(async (topic) => {
+    const res = await fetchFn(`${CONF}/${y}/${topic}.json`, { headers: HEADERS });
+    if (res.status === 404) return []; // nothing in that topic yet
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return parseConferences(await res.json());
+  })));
+  // Many are in two topics; only what is still to come is worth adding.
+  return [...new Map(lists.flat().map((e) => [e.id, e])).values()].filter((e) => e.end >= today);
+}
+
 async function updateEvents({ rootDir, now = new Date(), fetchFn = fetchWithTimeout, log = console.log } = {}) {
   const file = path.join(rootDir, 'data', 'events.json');
   const today = day(now);
@@ -270,7 +310,7 @@ async function updateEvents({ rootDir, now = new Date(), fetchFn = fetchWithTime
   // A community entry that was edited or removed must not linger.
   events = mergeEvents(events.filter((e) => e.source !== 'Community'), community.events.map((e) => ({ ...e, firstSeen: undefined })), today)
     .map((e) => (e.source === 'Community' ? { ...e, firstSeen: (readJson(file, []).find((x) => x.id === e.id) || {}).firstSeen || today } : e));
-  for (const [name, run] of [['Hack Club', () => fetchHackClub(fetchFn)], ['EU Funding & Tenders', () => fetchEu(fetchFn, today)]]) {
+  for (const [name, run] of [['Hack Club', () => fetchHackClub(fetchFn)], ['EU Funding & Tenders', () => fetchEu(fetchFn, today)], ['Conference', () => fetchConferences(fetchFn, today)]]) {
     try {
       const fresh = await run();
       if (!fresh.length) throw new Error('no events returned');
@@ -286,4 +326,4 @@ async function updateEvents({ rootDir, now = new Date(), fetchFn = fetchWithTime
   return events;
 }
 
-module.exports = { updateEvents, parseHackClub, parseEuCall, parseCommunity, mergeEvents, toEventsCsv, lastDay, TYPES, MODES };
+module.exports = { updateEvents, parseHackClub, parseEuCall, parseConferences, parseCommunity, mergeEvents, toEventsCsv, lastDay, TYPES, MODES };

@@ -127,7 +127,9 @@ window.Profile = (() => {
     const facts = h("dl", { class: "facts" }, N.facts(c).map(([k, v]) => h("div", {}, h("dt", {}, k), h("dd", {}, v))));
 
     const team = N.team(c);
-    const ask = N.questions(c);
+    const ask = h("div", {});
+    const drawAsk = () => { const list = N.questions(c, found); ask.replaceChildren(...(list.length ? [section("What to ask", null, h("ul", { class: "asks" }, list.map((q) => h("li", {}, q))))] : [])); };
+    drawAsk();
     const similar = h("div", {});
     const investors = h("div", {});
     const more = heading !== "h1" && h("a", { class: "p-full", href: url(c.id) }, "Open its page →");
@@ -140,10 +142,9 @@ window.Profile = (() => {
           ? h("ul", { class: "people" }, team.people.map(founder))
           : h("p", { class: "p-note" }, `${team.people.length} names, without saying who founded it: ${team.people.map((f) => f.name).join(", ")}.`)),
         (c.rounds || []).length > 0 && section("Known rounds", extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0"), h("ul", { class: "wk-list" }, c.rounds.map(round))),
-        window.Tips && window.Tips.sometimes(["note", "founder", "mail", "pipeline"]),
+        window.Tips && window.Tips.sometimes(["note", "week", "founder", "mail", "pipeline"]),
         similar, investors,
-        ask.length > 0 && section("Ask the founders", null, h("p", { class: "p-note" }, "The data doesn’t say:"), h("ul", { class: "asks" }, ask.map((q) => h("li", {}, q)))),
-        more));
+        ask, more));
 
     // The rest needs two more files; wait a moment so flicking through is free.
     setTimeout(async () => {
@@ -154,6 +155,7 @@ window.Profile = (() => {
       if (ix) {
         found.similar = ix.similar(c, 6);
         if (found.similar.length) {
+          drawAsk();
           similar.replaceChildren(section("Similar startups", h("a", { href: `scout.html?${new URLSearchParams({ mode: "startups", for: `Startups like ${c.name}${c.description ? ` (${brief(c.description)})` : ""}, before they raise. Not ${c.name} itself.` })}`, title: "With your own ChatGPT or Claude" }, "Scout for new ones →"), h("ul", { class: "alike" }, found.similar.map(({ row }) => {
             const a = h("a", { href: url(row.id) }, h("b", {}, row.name), h("span", {}, [N.accelerator(row.source), row.country, row.year].filter(Boolean).join(" · ")), row.description && h("small", {}, row.description));
             if (onOpen) a.addEventListener("click", (e) => { if (!e.metaKey && !e.ctrlKey && !e.shiftKey && onOpen(row.id)) e.preventDefault(); });

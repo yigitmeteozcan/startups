@@ -3191,7 +3191,9 @@
       "country": "Portugal"
     },
     "country": "Portugal",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "didimo.co"
@@ -3586,7 +3588,9 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6502,7 +6506,12 @@
         ],
         "url": "https://funding.tech.eu/deals/9F2421D6-32BE-4952-AE6D-6899302E9AC6"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "id": "techstars-blue-fever",

@@ -114,7 +114,7 @@ const TOOLS = [
   {
     name: 'search_startups',
     title: 'Search startups',
-    description: 'Search over 28,000 startups backed by 25 accelerators worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
+    description: 'Search over 31,000 startups backed by 26 accelerators worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
     input: {
       query: str('Words that must appear in the name, description, tags or founders, e.g. "payroll" or "Collison"'),
       accelerator: str('One or more, comma-separated: "Y Combinator, Antler"'),

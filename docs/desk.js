@@ -30,6 +30,7 @@
   const APPS = {
     "today.html": ["Today", "today", calendar],
     "./": ["Startups", "startups", icon("M3.5 13.5 6.6 5h10.8l3.1 8.5V19h-17z", "M3.5 13.5h5l1.4 2.4h4.2l1.4-2.4h5")],
+    "raise.html": ["Radar", "raise", icon("M12 20.5a8.5 8.5 0 1 1 8.5-8.5", "M12 16a4 4 0 1 1 4-4", "M12 12 19 5")],
     "projects.html": ["Early", "early", icon("M12 20.5v-9", "M12 13.5c0-3.6-2.4-5.8-7-6 .1 4.2 2.7 6.2 7 6z", "M12 11c0-4 2.5-6.6 7.2-7 .1 4.8-2.6 7.2-7.2 7z")],
     "scout.html": ["Scout", "scout", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3z")],
     "thesis.html": ["Thesis", "thesis", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z", "M12 12h.01")],
@@ -71,7 +72,7 @@
   document.documentElement.classList.add("has-dock");
   const here = links.find((a) => a.hasAttribute("aria-current"));
   if (here) bar.querySelector(".mb-brand").append(h("span", { class: "mb-here", "aria-hidden": "true" }, here.textContent));
-  bar.querySelector(".mb-brand").after(h("a", { class: "mb-by", href: "https://paperfinch.io/?utm_source=startup-portfolios&utm_medium=menu", target: "_blank", rel: "noopener", title: "Paperfinch makes this site: AI analysts for investment teams" }, "by", h("span", { class: "pf-mark", "aria-hidden": "true" }), "Paperfinch"));
+  bar.querySelector(".mb-brand").after(h("a", { class: "mb-by", href: "https://paperfinch.io/?utm_source=startup-portfolios&utm_medium=menu", target: "_blank", rel: "noopener", title: "Paperfinch makes this site: like three more associates on your team" }, "by", h("span", { class: "pf-mark", "aria-hidden": "true" }), "Paperfinch"));
 
   // ── Menu bar: freshness and search ──────────────────────────────────────────
   const status = h("span", { class: "mb-status", hidden: true });
@@ -91,8 +92,13 @@
   const GITHUB = "https://github.com/yigitmeteozcan/startups";
   const PLACES = [
     ["Today: what is new for you", "today.html", "today new feed following follow news unread inbox alerts"],
+    ["Independent AI startups", "projects.html?list=indie", "indie independent ai startups bootstrapped pre-seed list new products solo founder"],
+    ["Fund card: what kind of fund are you?", "investors.html?card=", "fund card share picture my fund rank wrapped type"],
+    ["Every morning: your ChatGPT or Claude reads you the news", "today.html?morning=all", "every morning daily automation automate schedule task agent chatgpt gpt claude ai brief news digest email"],
     ["Your saved startups", "./?list=saved", "saved shortlist list starred favourites mine"],
     ["New startups this month", "./?isNew=1", "new latest recent added month"],
+    ["Raise radar: who raises next", "raise.html", "raise radar next round soon fundraising predict likely"],
+    ["Just out of an accelerator, no round yet", "raise.html?tab=new", "demo day batch graduates new cohort yc raising now"],
     ["Startups that are hiring", "./?isHiring=1", "hiring jobs roles work careers"],
     ["Startups that raised in the last year", "./?isFunded=1", "raised funded money rounds"],
     ["Unicorns", "./?isUnicorn=1", "unicorns billion valuation"],
@@ -108,7 +114,7 @@
     ["This week, ready to post", "week.html", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],
     ["Connect Claude, Cursor or VS Code", `${GITHUB}/blob/main/integrations/README.md#ai-assistants`, "ai assistant mcp server claude cursor chatgpt agent connect"],
-    ["Paperfinch: AI analysts for your fund", "https://paperfinch.io/demo/?utm_source=startup-portfolios&utm_medium=find", "paperfinch ai analyst agent due diligence notes demo"],
+    ["Paperfinch: three more associates for your fund", "https://paperfinch.io/demo/?utm_source=startup-portfolios&utm_medium=find", "paperfinch associate associates ai analyst agent due diligence notes demo"],
     ["Star it on GitHub", GITHUB, "star github source code repository"],
   ].filter(([, url]) => url.includes("?") || /^http/.test(url) || APPS[url] && links.some((a) => a.getAttribute("href") === url));
   const TRY = [

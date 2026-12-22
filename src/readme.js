@@ -80,8 +80,10 @@ function renderReadme(meta, stats) {
   const nFunding = (E.funding && E.funding.count) || 0;
   const nEvents = (E.events && E.events.count) || 0;
   const nFunds = (E.funds && E.funds.count) || 0;
+  const raise = E.raise || {};
   const nProjects = (E.projects && E.projects.count) || 0;
   const nLaunches = (E.launches && E.launches.count) || 0;
+  const nIndie = (E.indie && E.indie.count) || 0;
   const badge = (label, query, color) =>
     `<img alt="${label}" src="https://img.shields.io/badge/dynamic/json?url=${encodeURIComponent(`${B}/stats.json`)}&query=${encodeURIComponent(query)}&label=${encodeURIComponent(label)}&color=${color}">`;
 
@@ -90,7 +92,7 @@ function renderReadme(meta, stats) {
 <p align="center">
   <b>The free, open API for ${n(stats.total)} startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
-  Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network<br>
+  Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · EIC Accelerator<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
 </p>
 
@@ -163,7 +165,11 @@ Write what a fund backs in plain words and get [the startups that fit](${SITE}th
 
 Raising instead? [Investors](${SITE}investors.html) works the other way round: choose your sector, country and stage to see who already backs startups like yours.
 
-### 📈 See what's changing
+${raise.api ? `### 📡 See who may raise next
+
+[Raise radar](${SITE}raise.html) ranks ${n(raise.tested.ranked)} European startups by the odds of a new round in the next ${raise.tested.months} months, from the date, size and stage of the last one, the sector and the investors. We tested it on ${raise.tested.days} days in the past, using only what was known that day: **${Math.round(raise.tested.rate)}% of the top ${raise.tested.top} raised within ${raise.tested.months} months, against ${Math.round(raise.tested.usual)}% of all**. The first list of every month is [kept unchanged](${raise.log}), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [\`raise.json\`](${raise.api}).
+
+` : ''}### 📈 See what's changing
 
 [Trends](${SITE}trends.html) turns the dataset into charts you can filter and link to: which sectors each accelerator picks, where new startups come from, what became of every Y Combinator cohort, and how much is raised in Europe each month and at each stage. Every chart has its numbers as a table, and all of them are in [\`trends.json\`](${(E.trends && E.trends.api) || `${B}/trends.json`}).
 
@@ -274,7 +280,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ` : ''}${nProjects ? `## 🌱 Early projects: hackathon winners and new launches
 
-[${n(nProjects)} projects](${SITE}projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening.${nLaunches ? ` A second list has [${n(nLaunches)} products shown on Hacker News](${SITE}projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist.` : ''}
+[${n(nProjects)} projects](${SITE}projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening.${nLaunches ? ` A second list has [${n(nLaunches)} products shown on Hacker News](${SITE}projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist.` : ''}${nIndie ? ` A third has [${n(nIndie)} independent AI startups](${SITE}projects.html?list=indie) that founders added to an open list themselves, the newest first.` : ''}
 
 <p align="center">
   <a href="${SITE}projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
@@ -297,9 +303,9 @@ The dataset has the startups that are already in a portfolio. To find the ones t
 - Nothing is sent until you press send, and the file never sends a message for you.
 - Don't trust it? The page has a second button that asks your AI to explain the file without following it.
 
-${nEvents ? `## 🏁 Hackathons, competitions and funding calls
+${nEvents ? `## 🏁 Hackathons, conferences and funding calls
 
-Upcoming [hackathons and funding calls](${SITE}events.html) that startups can apply to, sorted by deadline, with calendar reminders. They come from [Hack Club Hackathons](https://hackathons.hackclub.com/) (for high school students), the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) and [the community](community/README.md). [Add yours](${GH}/issues/new?template=add-event.yml).
+Upcoming [hackathons, conferences and funding calls](${SITE}events.html) sorted by deadline, each with a draft for your Google, Outlook or Apple calendar, or [all of them at once](${SITE}events.html). They come from [Hack Club Hackathons](https://hackathons.hackclub.com/) (for high school students), the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/), the open [conference list](https://github.com/tech-conferences/conference-data) (MIT) and [the community](community/README.md). [Add yours](${GH}/issues/new?template=add-event.yml).
 
 ` : ''}## 🔌 Push startups into your pipeline
 
@@ -342,6 +348,8 @@ Then ask in your own words:
 
 [Setup for Claude Desktop, Cursor and VS Code →](integrations/README.md#ai-assistants)
 
+**Or have it read to you.** [Every morning](${SITE}today.html?morning=all) writes the request for a scheduled task: pick a field and a time, and your own ChatGPT or Claude opens with it filled in. Each day it reads one short page ([the AI one](${SITE}brief/ai.md), for example) and tells you what is new.
+
 ## 💻 APIs
 
 The base URL for every endpoint is:
@@ -363,7 +371,8 @@ ${B}/
 | Current accelerator session | [\`current.json\`](${B}/current.json) |
 | YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) · [CSV](${B}/hiring.csv) |
 | New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
-${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nProjects ? `| Early projects: hackathon winners and finalists on GitHub, best signs first | [\`projects.json\`](${E.projects.api}) |\n` : ''}${nLaunches ? `| Hacker News launches that sound like a company, best signs first | [\`launches.json\`](${E.launches.api}) |\n` : ''}${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}${E.jobs ? `| Open jobs at YC companies: title, place, salary, link | [\`jobs.json\`](${E.jobs.api}) |\n` : ''}${E.news ? `| Press coverage of YC companies, newest first | [\`news.json\`](${E.news.api}) |\n` : ''}| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [\`feed.json\`](${(E.feed && E.feed.api) || `${B}/feed.json`}) |
+${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nProjects ? `| Early projects: hackathon winners and finalists on GitHub, best signs first | [\`projects.json\`](${E.projects.api}) |\n` : ''}${nLaunches ? `| Hacker News launches that sound like a company, best signs first | [\`launches.json\`](${E.launches.api}) |\n` : ''}${nIndie ? `| Independent AI startups from an open list, newest first | [\`indie.json\`](${E.indie.api}) |\n` : ''}${raise.api ? `| Who may raise next in Europe, an estimate with its test on the past | [\`raise.json\`](${raise.api}) · [monthly lists](${raise.log}) |\n` : ''}| What is new, one short Markdown page per field, for your AI to read | [\`brief/all.md\`](${SITE}brief/all.md) · [\`llms.txt\`](${SITE}llms.txt) |
+${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}${E.jobs ? `| Open jobs at YC companies: title, place, salary, link | [\`jobs.json\`](${E.jobs.api}) |\n` : ''}${E.news ? `| Press coverage of YC companies, newest first | [\`news.json\`](${E.news.api}) |\n` : ''}| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [\`feed.json\`](${(E.feed && E.feed.api) || `${B}/feed.json`}) |
 | Digest of the last 7 and 30 days, with a text ready to post | [\`weekly.json\`](${(E.weekly && E.weekly.api) || `${B}/weekly.json`}) |
 | What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |
@@ -437,7 +446,7 @@ Each company is an object with the following fields:
 | Field | Type | Description |
 |---|---|---|
 | \`id\` | string | Stable unique id, e.g. \`yc-airbnb\` |
-| \`source\` | string | Portfolio source (\`techstars\`, \`yc\`, \`antler\`, \`500\`, \`ef\`, \`alchemist\`, \`plugandplay\`, \`sosv\`, \`speedrun\`, \`itucekirdek\`, \`sparklabs\`, \`founderinstitute\`, \`cdl\`, \`startx\`, \`parallel18\`, \`era\`, \`seedcamp\`, \`startmate\`, \`startupwiseguys\`, \`jstartup\`, \`iterative\`, \`surge\`, \`astanahub\`, \`platanus\`, \`baobab\`) |
+| \`source\` | string | Portfolio source (\`techstars\`, \`yc\`, \`antler\`, \`500\`, \`ef\`, \`alchemist\`, \`plugandplay\`, \`sosv\`, \`speedrun\`, \`itucekirdek\`, \`sparklabs\`, \`founderinstitute\`, \`cdl\`, \`startx\`, \`parallel18\`, \`era\`, \`seedcamp\`, \`startmate\`, \`startupwiseguys\`, \`jstartup\`, \`iterative\`, \`surge\`, \`astanahub\`, \`platanus\`, \`baobab\`, \`eic\`) |
 | \`name\` | string | Company name |
 | \`description\` | string | Short description |
 | \`website\` | string | Company website URL |
@@ -461,6 +470,8 @@ Each company is an object with the following fields:
 | \`teamSizeRange\` | string | Team size band, e.g. \`11-50\` (SOSV, Alchemist) |
 | \`totalRaised\` | number | Total funding raised in USD, as reported by the source (SOSV, Alchemist) |
 | \`rounds\` | object[] | Known funding rounds, newest first: \`date\`, \`stage\`, \`amountEur\`, \`investors\`, \`url\` (European companies, from Tech.eu; only present when known) |
+| \`grants\` | object[] | EU grants it won in the EIC Accelerator or the SME Instrument before it, newest first: \`date\`, \`amountEur\`, \`program\`, \`project\`, \`url\` (from CORDIS) |
+| \`raiseSoon\` | object | European startups that may raise soon: \`months\` since the last round, \`chance\` of a new round within six months in percent, \`times\` the usual chance. An estimate, see \`raise.json\` |
 | \`isHiring\` | boolean | Hiring right now; open roles are at \`sourceUrl\` + \`/jobs\` (YC) |
 | \`stage\` | string | Stage as the source labels it: \`Early\` / \`Growth\` (YC); \`Pre-Seed\`, \`Seed\`, \`Series A\` … (500, SOSV, Alchemist) |
 | \`topCompany\` | boolean | On YC's top companies list (only present when \`true\`) |
@@ -515,7 +526,7 @@ See **[STATS.md](STATS.md)** for charts — companies per year, top countries an
 
 ## 🔄 How it stays fresh
 
-A scheduled job pulls each source — Techstars from its public search index, Y Combinator from its public company directory, 500 Global, Entrepreneur First, Alchemist, Plug and Play and SOSV from their public JSON endpoints, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek from their public portfolio pages, Antler via a headless browser, and thirteen more accelerators from Canada to Kazakhstan from their public lists (Astana Hub’s are kept by hand from its news articles) — merges them into one dataset, rebuilds every JSON/CSV/XLSX file, regenerates the stats and this README, and commits the result. Between those daily builds, a small job checks for new funding rounds, hackathons and calls several times a day.
+A scheduled job pulls each source — Techstars from its public search index, Y Combinator from its public company directory, 500 Global, Entrepreneur First, Alchemist, Plug and Play and SOSV from their public JSON endpoints, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek from their public portfolio pages, Antler via a headless browser, thirteen more accelerators from Canada to Kazakhstan from their public lists (Astana Hub’s are kept by hand from its news articles), and the EU’s EIC Accelerator from CORDIS — merges them into one dataset, rebuilds every JSON/CSV/XLSX file, regenerates the stats and this README, and commits the result. Between those daily builds, a small job checks for new funding rounds, hackathons and calls several times a day.
 
 Guard rails keep a bad scrape from damaging the data:
 
@@ -573,7 +584,7 @@ Spotted a wrong or missing company? [Open a data issue](${GH}/issues/new?templat
 
 ## 📄 License
 
-The code is [MIT](LICENSE)-licensed. The data is sourced from the public Techstars, Y Combinator, Antler, 500 Global, Entrepreneur First, Alchemist, Plug and Play, SOSV, a16z speedrun, SparkLabs, Founder Institute, İTÜ Çekirdek, Creative Destruction Lab, StartX, parallel18, ERA, Seedcamp, Startmate, Startup Wise Guys, J-Startup, Iterative, Surge, Astana Hub, Platanus and Baobab Network portfolios and remains subject to each provider's terms — the MIT license covers the code, not their data. This project is not affiliated with or endorsed by any of them. Funding rounds are from the [Tech.eu Funding Explorer](https://funding.tech.eu/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): if you reuse them, credit Tech.eu and link to it; we normalize country names and add the links to accelerators. Hackathons are from [Hack Club Hackathons](https://hackathons.hackclub.com/), and funding calls from the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) (© European Union, reused with the source acknowledged, summaries shortened). City coordinates in \`geo.json\` come from [GeoNames](https://www.geonames.org/) (CC BY 4.0); the globe uses [globe.gl](https://github.com/vasturiano/globe.gl) (MIT) and [Natural Earth](https://www.naturalearthdata.com/) country shapes (public domain); the explorer is set in [Geist](https://github.com/vercel/geist-font) (SIL OFL 1.1). To request a correction to a company or founder record, [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md).
+The code is [MIT](LICENSE)-licensed. The data is sourced from the public Techstars, Y Combinator, Antler, 500 Global, Entrepreneur First, Alchemist, Plug and Play, SOSV, a16z speedrun, SparkLabs, Founder Institute, İTÜ Çekirdek, Creative Destruction Lab, StartX, parallel18, ERA, Seedcamp, Startmate, Startup Wise Guys, J-Startup, Iterative, Surge, Astana Hub, Platanus and Baobab Network portfolios and from the EIC Accelerator’s projects in [CORDIS](https://cordis.europa.eu/) (© European Union, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names and descriptions shortened) and remains subject to each provider's terms — the MIT license covers the code, not their data. This project is not affiliated with or endorsed by any of them. Funding rounds are from the [Tech.eu Funding Explorer](https://funding.tech.eu/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): if you reuse them, credit Tech.eu and link to it; we normalize country names and add the links to accelerators. Hackathons are from [Hack Club Hackathons](https://hackathons.hackclub.com/), conferences from [tech-conferences](https://github.com/tech-conferences/conference-data) (MIT), independent AI startups from [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) (CC0), and funding calls from the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) (© European Union, reused with the source acknowledged, summaries shortened). City coordinates in \`geo.json\` come from [GeoNames](https://www.geonames.org/) (CC BY 4.0); the globe uses [globe.gl](https://github.com/vasturiano/globe.gl) (MIT) and [Natural Earth](https://www.naturalearthdata.com/) country shapes (public domain); the explorer is set in [Geist](https://github.com/vercel/geist-font) (SIL OFL 1.1). To request a correction to a company or founder record, [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md).
 `;
 }
 

@@ -16,13 +16,13 @@ window.Tips = (() => {
   // cards. again: before the same one returns. between: between two cards that
   // sit in a page's content (0: on every page).
   const RULES = [
-    { apart: 40000, perDay: 8, again: 2 * DAY, afterClose: 14 * DAY, between: 0 },
+    { apart: 25000, perDay: 16, again: 1 * DAY, afterClose: 7 * DAY, between: 0 },
     { apart: 15 * MIN, perDay: 2, again: 7 * DAY, afterClose: 30 * DAY, between: 1 * DAY },
     { apart: 1 * DAY, perDay: 1, again: 14 * DAY, afterClose: 60 * DAY, between: 3 * DAY },
     { apart: 7 * DAY, perDay: 1, again: 30 * DAY, afterClose: 90 * DAY, between: 7 * DAY },
   ];
 
-  const READ = 60000; // reading a page this long counts as having got something
+  const READ = 40000; // reading a page this long counts as having got something
 
   // on: what has to be clicked, wait: how long (ms) after that. stay: or how long
   // a page has to be read. press: a button of the page to press instead of a link.
@@ -34,6 +34,7 @@ window.Tips = (() => {
     picks: { title: "Would you have backed them early?", text: "Raise a $50M fund, read the pitches and pick ten companies in VC Simulator.", cta: "Play the game", url: GAME, on: "[data-box=isUnicorn], [data-box=isExit], [data-flag=isUnicorn], [data-flag=isExit]" },
     mail: { title: "Your analysts can answer by email too", text: "Forward a pitch to Paperfinch and you get the analyst note. Reply “push” and it is in your pipeline.", on: ".mail-btn, #btn-mail" },
     founder: { title: "Check the founder in one click", text: "Paperfinch works on any page: select a name to see who it is, then run due diligence checks.", on: ".person-links a, .match-people a, .f-links a", page: "index.html startup.html thesis.html", stay: 60000 },
+    raise: { title: (c) => (c.sector ? `Everyone can see who raises next in ${c.sector}` : "Everyone can see who raises next"), text: "This list knows announced rounds. Paperfinch’s scout looks for founders who match your fund’s own rules, before the first one.", on: "[data-sector], [data-phase], [data-tab]", wait: 9000, page: "raise.html" },
     scout: { title: "Find them before they raise", text: "Everyone can see the startups on this page. Paperfinch’s scout looks for founders who match your fund before any round.", on: "#go, #tries button, #btn-link", page: "thesis.html" },
     early: { title: "Want these found for you?", text: "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round.", on: ".proj .name a, .proj .event-act button" },
     engine: { title: "How were the names?", text: "That was Lite, one text file. The full Scouting Engine knows your fund’s own rules and sends founders to your inbox, before any round.", cta: "Compare the two", press: "[data-lite]", on: "#open-chatgpt, #open-claude, #copy-all", page: "scout.html" },
@@ -43,8 +44,14 @@ window.Tips = (() => {
     event: { title: "Too many startups at one event?", text: "Forward the exhibitor list to Paperfinch and it finds the ones worth meeting.", on: ".event .name a, .event-act button" },
     news: { title: "Read funding news with an analyst", text: "Select a founder’s name in an article and Paperfinch shows who it is, or writes a note on the startup.", on: ".round a, .wk-list a", page: "funding.html week.html", stay: 30000 },
     lp: { title: "Raising a fund yourself?", text: "Paperfinch’s LP agent finds and qualifies the investors who could back it.", on: ".fund a", page: "investors.html", stay: 30000 },
-    hours: { title: "What would AI save your team?", text: "Paperfinch’s dashboard sets the analyst hours it saves against what the AI costs.", page: "trends.html today.html", stay: 30000 },
-    screen: { title: "Reading them one by one?", text: "Forward the pitches you get to Paperfinch. Each one comes back as a note written to your fund’s own rules." },
+    hours: { title: "An associate has 40 hours a week", text: "How many go to reading pitches, checking founders and typing notes? Paperfinch does that part, and its dashboard shows the hours you got back.", page: "trends.html today.html", stay: 25000 },
+    more: { title: "Who on your team reads all of these?", text: "Paperfinch is like three more associates: it reads the pitches, checks the founders and writes the notes.", on: "#pager button, .more-btn", page: "index.html funding.html raise.html projects.html investors.html" },
+    morning: { title: "Your chat reads the news. Who reads your inbox?", text: "Paperfinch reads every pitch you forward, like three more associates, and answers with a note written to your fund’s own rules.", on: "[data-mo-open], [data-mo-copy]", wait: 2500 },
+    card: { title: "Now you know your type", text: "Give it to Paperfinch: it reads every pitch by your fund’s own rules, like three more associates.", on: "#btn-card, .fc-acts button", page: "investors.html", wait: 6000 },
+    filter: { title: "Filters find what is already listed", text: "Paperfinch’s scout looks for founders who match your fund’s own rules before they are on any list.", on: "#filters-btn, #filters .toggle", wait: 18000 },
+    week: { title: "Monday’s homework, done before Monday", text: "Read the pitches, check the founders, write the notes, fill the pipeline: Paperfinch does an associate’s week from your inbox.", page: "week.html startup.html", stay: 40000 },
+    watching: { title: "Three associates could check these odds", text: "Or you ask Paperfinch: forward a deck and get the note, the founder check and the pipeline entry back.", page: "raise.html", stay: 30000 },
+    screen: { title: "Reading them one by one?", text: "That is an associate’s job, and Paperfinch is like having three more. Forward a pitch and a note comes back, written to your fund’s own rules." },
     search: { title: "Still looking?", text: "Paperfinch’s scout looks for founders who match your fund, before any round." },
     shortlist: { title: "Good shortlist. Who does the homework?", text: "Paperfinch writes the notes, checks the founders and keeps the pipeline up to date, on your own servers." },
     game: { title: "You say no like a VC", text: "Put it to the test: raise a $50M fund, read the pitches and back ten companies in VC Simulator.", cta: "Play the game", url: GAME },
@@ -52,14 +59,15 @@ window.Tips = (() => {
 
   // One quiet line at the end of a page, above the footer.
   const ENDS = {
-    "index.html": ["Every fund can see this list.", "Paperfinch’s scout finds founders who match your fund before they are on one."],
+    "index.html": ["You could hire three associates for this list.", "Or let Paperfinch read the pitches, check the founders and write the notes."],
     "startup.html": ["Got a pitch from a startup like this?", "Forward it to Paperfinch and get the analyst note, written to your fund’s own rules."],
     "projects.html": ["Want these found for you?", "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round."],
     "thesis.html": ["This matches public data.", "Paperfinch works from your fund’s own rules, on the pitches in your inbox."],
     "investors.html": ["Raising a fund yourself?", "Paperfinch’s LP agent finds and qualifies the investors who could back it."],
+    "raise.html": ["A round is coming. Will you hear of it first?", "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round."],
     "funding.html": ["Read the news with an analyst.", "Select a founder’s name in an article and Paperfinch shows who it is."],
     "events.html": ["A hundred exhibitors, one afternoon?", "Forward the list to Paperfinch and it finds the ones worth meeting."],
-    "trends.html": ["What would AI save your team?", "Paperfinch’s dashboard sets the analyst hours it saves against what the AI costs."],
+    "trends.html": ["An associate has 40 hours a week.", "Paperfinch takes the reading, the checking and the notes, and shows the hours you got back."],
     "today.html": ["Too much to read?", "Forward a newsletter to Paperfinch and it answers with the rounds that fit your fund."],
     "week.html": ["Too much to read?", "Forward a newsletter to Paperfinch and it answers with the rounds that fit your fund."],
   };
@@ -199,12 +207,15 @@ window.Tips = (() => {
   // Puts it after the nth result; short lists stay as they are.
   function between(ids, nodes, nth = 6) {
     const el = nodes.length > nth + 2 && inline(ids);
-    return el ? [...nodes.slice(0, nth), el, ...nodes.slice(nth)] : nodes;
+    if (!el) return nodes;
+    // A long page has room for a second one, about something else.
+    const two = nth + 12, other = !state.less && nodes.length > two + 2 && inline([].concat(ids).filter((x) => x !== el.dataset.id));
+    return other ? [...nodes.slice(0, nth), el, ...nodes.slice(nth, two), other, ...nodes.slice(two)] : [...nodes.slice(0, nth), el, ...nodes.slice(nth)];
   }
 
-  // For something opened again and again, like a startup: the second one, then every fourth.
+  // For something opened again and again, like a startup: the second one, then every third.
   let calls = 0;
-  const sometimes = (ids) => (calls++ % 4 === 1 ? inline(ids) : null);
+  const sometimes = (ids) => (calls++ % 3 === 1 ? inline(ids) : null);
 
   return { inline, between, sometimes, about };
 })();

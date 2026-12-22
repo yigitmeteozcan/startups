@@ -30,6 +30,7 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="morning.js" defer></script>
 <script src="live.js" defer></script>
 <script src="note.js" defer></script>
 <script src="projects.js" defer></script>
@@ -41,6 +42,7 @@
   <nav class="mb-nav" aria-label="Sections">
     <a href="today.html">Today</a>
     <a href="./">Startups</a>
+    <a href="raise.html">Raise radar</a>
     <a href="projects.html" aria-current="page">Early projects</a>
     <a href="scout.html">Scouting</a>
     <a href="thesis.html">Thesis match</a>
@@ -63,6 +65,7 @@
   <p class="lede">
     <span data-about="hackathons">Hackathon winners and finalists on GitHub, in the teams’ own words. The ones still being built weeks later come first.</span>
     <span data-about="launches" hidden>Products shown on Hacker News in the last months that sound like a company: prices, customers, a team, a waitlist.</span>
+    <span data-about="indie" hidden>AI startups without a big round, from an open list that founders add themselves to. The newest come first.</span>
   </p>
   <div class="lists-row">
     <div class="view-switch" id="lists" role="group" aria-label="List"></div>
@@ -95,17 +98,19 @@
 
 <footer class="wrap">
   <div class="made">
-    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">AI analysts for investment teams</span></a>
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">Like three more associates on your team</span></a>
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>
     These are projects, not companies yet, in the makers’ own words. Hackathon results were not checked with the organisers.
     “Still building” means the code changed in the last 30 days and at least two weeks after it went online.
     What a launch “mentions” is read from its post by fixed rules, and can be wrong. Usernames are not kept.
+    Independent AI startups: <a href="https://github.com/nowork-studio/awesome-ai-startups">awesome-ai-startups</a> (CC0), one sentence each from that list.
     No contact details are collected. Is one of these yours and you want it off the list?
     <a href="https://github.com/yigitmeteozcan/startups/issues/new?template=add-project.yml">Tell us</a>, or make the repository private. ·
-    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/projects.json">Hackathons</a> and
-    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/launches.json">launches</a> as JSON
+    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/projects.json">Hackathons</a>,
+    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/launches.json">launches</a> and
+    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/indie.json">independent AI</a> as JSON
   </p>
 </footer>
 </div>

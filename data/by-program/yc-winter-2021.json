@@ -4780,7 +4780,12 @@
         ],
         "url": "https://funding.tech.eu/deals/0502B000-CF47-49FE-B2BE-CDDAC428EC8D"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 17,
+      "times": 2.9
+    }
   },
   {
     "id": "yc-cashbook",
@@ -9715,7 +9720,12 @@
         ],
         "url": "https://funding.tech.eu/deals/A5B1D67B-CCF0-4264-B2BC-9F8C8008F59D"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.9
+    }
   },
   {
     "id": "yc-remora",
@@ -19088,6 +19098,7 @@
     "extra": {},
     "country": "Lithuania",
     "alsoIn": [
+      "eic",
       "startupwiseguys"
     ],
     "founded": 2020,

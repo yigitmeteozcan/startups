@@ -30,7 +30,9 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="morning.js" defer></script>
 <script src="live.js" defer></script>
+<script src="calendar.js" defer></script>
 <script src="events.js" defer></script>
 </head>
 <body>
@@ -40,6 +42,7 @@
   <nav class="mb-nav" aria-label="Sections">
     <a href="today.html">Today</a>
     <a href="./">Startups</a>
+    <a href="raise.html">Raise radar</a>
     <a href="projects.html">Early projects</a>
     <a href="scout.html">Scouting</a>
     <a href="thesis.html">Thesis match</a>
@@ -60,7 +63,7 @@
 <header class="wrap hero hero-sm">
   <h1>What to apply to <span class="u">next.</span></h1>
   <p class="lede">
-    <span>Hackathons, competitions and funding calls, by deadline.</span>
+    <span>Hackathons, conferences and funding calls, by date.</span>
     <span class="quiet">Add one to your calendar, or add your own to the list.</span>
   </p>
   <div class="stats" id="stats" aria-label="Upcoming events"></div>
@@ -77,6 +80,7 @@
     <div class="view-switch" id="types" role="group" aria-label="Type"></div>
     <button type="button" class="toggle" id="past" aria-pressed="false">Show past</button>
     <span class="count row-end" id="count" role="status" aria-live="polite"></span>
+    <button type="button" class="btn btn-ink" id="subscribe" aria-haspopup="menu" title="All of them in your own calendar, always up to date">Get all in my calendar</button>
     <a class="btn" href="https://github.com/yigitmeteozcan/startups/issues/new?template=add-event.yml" target="_blank" rel="noopener">Add an event</a>
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading events…</div></div>
@@ -85,11 +89,12 @@
 
 <footer class="wrap">
   <div class="made">
-    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">AI analysts for investment teams</span></a>
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">Like three more associates on your team</span></a>
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>
     Hackathons: <a href="https://hackathons.hackclub.com/">Hack Club Hackathons</a> (for high school students).
+    Conferences: <a href="https://github.com/tech-conferences/conference-data">tech-conferences</a> (MIT), kept by its community.
     Funding calls: <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/">EU Funding &amp; Tenders Portal</a>, © European Union, open calls that mention startups or SMEs, shortened here.
     Always check the rules and the deadline on the organiser’s page. ·
     <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.json">JSON</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv">CSV</a>

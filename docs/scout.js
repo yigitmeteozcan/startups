@@ -122,7 +122,7 @@
       $("after").replaceChildren(h("b", {}, "Got your names?"),
         h("ul", {},
           h("li", {}, "Type ", h("b", {}, "more"), " in the same chat for another round."),
-          h("li", {}, "Already in an accelerator? ", h("a", { href: "./" }, "Search 28,000+ portfolio startups"), "."),
+          h("li", {}, "Already in an accelerator? ", h("a", { href: "./" }, "Search 31,000+ portfolio startups"), "."),
           h("li", {}, "Too few, or too well known? Say so in the chat: it changes where it looks.")),
         h("div", { class: "sc-go" }, again, lite("See what the full engine adds")));
     });

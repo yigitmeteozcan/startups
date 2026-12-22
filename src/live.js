@@ -8,7 +8,7 @@ const { lastDay } = require('./events');
 const { xmlEscape } = require('./xml');
 
 const DAYS = 7;
-const MAX_ITEMS = 24;
+const MAX_ITEMS = 40;
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 
 // 3000000 -> "€3M", 6224159 -> "€6.2M"
@@ -22,7 +22,7 @@ function euros(n) {
 // "Turkey" reads fine after "from"; these need "the".
 const from = (c) => (/^(United|Netherlands|Philippines|Bahamas|Czech Republic|Dominican Republic)/.test(c) ? `the ${c}` : c);
 
-function buildLive({ companies = [], rounds = [], events = [], labels = {}, now = new Date() }) {
+function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], raise = null, labels = {}, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - DAYS * 86400000);
   const label = (s) => labels[s] || s;
@@ -73,7 +73,7 @@ function buildLive({ companies = [], rounds = [], events = [], labels = {}, now 
     .filter((e) => e.name.length <= 70) // the bar is one line
     .filter((e) => (e.deadline ? e.deadline >= today && e.deadline <= soon : e.start >= today && e.start <= soon))
     .sort((a, b) => (lastDay(a) < lastDay(b) ? -1 : 1));
-  const pick = [...next.filter((e) => e.type !== 'hackathon').sort((a, b) => (b.budgetEur || 0) - (a.budgetEur || 0)).slice(0, 4), ...next.filter((e) => e.type === 'hackathon').slice(0, 3)];
+  const pick = [...next.filter((e) => e.type !== 'hackathon' && e.type !== 'conference').sort((a, b) => (b.budgetEur || 0) - (a.budgetEur || 0)).slice(0, 4), ...next.filter((e) => e.type === 'hackathon').slice(0, 3), ...next.filter((e) => e.type === 'conference' && e.city).slice(0, 2)];
   const upcoming = pick.map((e) => ({
     type: 'event',
     date: e.deadline || e.start,
@@ -83,10 +83,35 @@ function buildLive({ companies = [], rounds = [], events = [], labels = {}, now 
     url: `events.html?q=${encodeURIComponent(e.name)}`,
   }));
 
-  // Alternate the three kinds so the bar doesn't read like one long list.
-  const queues = [added.slice(0, 10), funded, upcoming];
+  // Startups with the best odds of a new round, in our own portfolios first.
+  const line = (t, max = 96) => (t.length <= max ? t : `${t.slice(0, max).replace(/\s+\S*$/, '')}…`);
+  const watch = ((raise && raise.startups) || []).slice(0, 60).sort((a, b) => !!b.id - !!a.id || b.chance - a.chance).slice(0, 7).map((x) => ({
+    type: 'raise', date: today, country: x.country, count: 1,
+    text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} may raise soon: ${x.times} times the usual chance`,
+    url: `raise.html?q=${encodeURIComponent(x.company)}`,
+  }));
+  const launched = launches.filter((x) => x.launchedAt > day(now.getTime() - 14 * 86400000) && x.name && x.summary)
+    .sort((a, b) => (a.launchedAt < b.launchedAt ? 1 : a.launchedAt > b.launchedAt ? -1 : (b.score || 0) - (a.score || 0))).slice(0, 7).map((x) => ({
+      type: 'launch', date: x.launchedAt, country: '', count: 1, text: line(`${x.name}: ${x.summary}`), url: `projects.html?list=launches&q=${encodeURIComponent(x.name)}`,
+    }));
+  const building = projects.filter((x) => x.pushedAt > since && x.event && x.name)
+    .sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 6).map((x) => ({
+      type: 'project', date: x.pushedAt, country: '', count: 1, text: line(`${x.name}, ${x.result === 'winner' ? 'a winner' : 'a finalist'} of ${x.event}, is still building`), url: `projects.html?q=${encodeURIComponent(x.name)}`,
+    }));
+  const sum = recent.reduce((n, r) => n + (r.amountEur || 0), 0);
+  const total = recent.length ? [{ type: 'total', date: today, country: '', count: recent.length, text: `${recent.length} rounds in Europe, ${euros(sum)} raised in seven days`, url: 'week.html' }] : [];
+  const morning = [{ type: 'morning', date: today, country: '', count: 1, text: 'Have your own ChatGPT read this to you every morning', url: 'today.html?morning=all' }];
+
+  // Take turns, so the bar doesn't read like one long list. What somebody did
+  // comes first; with nothing new there is no bar, whatever else there is to say.
+  const queues = [added.slice(0, 10), funded, launched, watch, upcoming, building];
   const items = [];
-  while (items.length < MAX_ITEMS && queues.some((q) => q.length)) for (const q of queues) if (q.length) items.push(q.shift());
+  if (added.length || funded.length || upcoming.length) {
+    while (items.length < MAX_ITEMS && queues.some((q) => q.length)) for (const q of queues) if (q.length) items.push(q.shift());
+    items.splice(3, 0, ...total);
+    items.splice(8, 0, ...morning);
+    items.splice(18, 0, { type: 'card', date: today, country: '', count: 1, text: 'What kind of fund are you? Get your card: rank, type and who you back', url: 'investors.html?card=' });
+  }
 
   return {
     generatedAt: now.toISOString(),
@@ -147,7 +172,8 @@ function toFundingFeed(rounds, { labels = {}, now = new Date() } = {}) {
 }
 
 function writeLive(dataDir, input) {
-  const live = buildLive(input);
+  const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')); } catch (_) { return fallback; } };
+  const live = buildLive({ launches: read('launches.json', []), projects: read('projects.json', []), raise: read('raise.json', null), ...input });
   if ((input.rounds || []).length) fs.writeFileSync(path.join(dataDir, 'funding.xml'), toFundingFeed(input.rounds, input));
   fs.writeFileSync(path.join(dataDir, 'live.json'), `${JSON.stringify(live, null, 1)}\n`);
   return live;

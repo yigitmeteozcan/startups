@@ -131,7 +131,7 @@ test('YC detail fields, hiring.json and new.json', () => {
   assert.equal(meta.endpoints.hiring.count, 1);
   assert.equal(meta.endpoints.new.count, 1);
   const csv = fs.readFileSync(path.join(root, 'data', 'all.csv'), 'utf8').split('\n');
-  assert.match(csv[0], /,status,team_size,is_hiring,stage,top_company,first_seen,team_size_range,total_raised,last_round_date,last_round_stage,last_round_eur,founded,open_roles,yc_partner,acquirer,company_github,website_status,website_checked_at,website_moved_to,new_since$/);
+  assert.match(csv[0], /,status,team_size,is_hiring,stage,top_company,first_seen,team_size_range,total_raised,last_round_date,last_round_stage,last_round_eur,founded,open_roles,yc_partner,acquirer,company_github,website_status,website_checked_at,website_moved_to,new_since,raise_chance_6m$/);
 });
 
 test('scoreboard, founder directory and the new-companies Atom feed', () => {

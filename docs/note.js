@@ -49,6 +49,7 @@
     if (c.websiteStatus === "moved") out.push({ kind: "gone", text: `Its website now leads to ${c.websiteMovedTo}` });
     const last = (c.rounds || [])[0];
     if (last && last.date >= since(365)) out.push({ kind: "round", text: roundText(last), url: http(last.url) });
+    if (c.raiseSoon) out.push({ kind: "soon", text: `May raise soon: ${c.raiseSoon.times}× the usual chance`, url: `${SITE}raise.html?${new URLSearchParams({ q: c.name })}` });
     const roles = Number(c.openRoles) || 0;
     if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
     const press = c.latestNews;
@@ -78,6 +79,7 @@
       ["Stage", M.investable(c) && stage.ids ? stage.text : ""],
       ["Team", c.teamSize ? `${Number(c.teamSize).toLocaleString("en-US")} ${Number(c.teamSize) === 1 ? "person" : "people"}` : c.teamSizeRange ? `${c.teamSizeRange} people` : ""],
       ["Raised", usd > 0 ? `$${short(usd)}, as reported by ${accelerator(c.source)}` : ""],
+      ["EU grant", (c.grants || []).slice(0, 2).map((g) => `€${short(g.amountEur)} from the ${g.program}, ${String(g.date).slice(0, 4)}`).join("; ")],
       ["Industries", (c.tags || []).slice(0, 6).join(", ")],
       ["YC partner", c.partner || ""],
       ["Website check", siteCheck(c)],
@@ -93,16 +95,74 @@
     return { people, sure, title: sure ? "Founders" : `People listed by ${accelerator(c.source)}` };
   }
 
-  // What to ask, because the data can't say.
-  function questions(c, { now = new Date() } = {}) {
+  // ── What to ask ───────────────────────────────────────────────────────────
+  // Questions that decide something about a startup in this field, the narrow
+  // fields first. Which of them a startup gets depends on its id, so two of one
+  // field don't read the same.
+  const ASK = [
+    ["bio", ["What is the first indication, and when is the first patient dosed?", "Which result would make them stop?", "Who owns the patents: the company or a university?"]],
+    ["space", ["What has flown already, and what flies next?", "How much of the revenue comes from agencies, and how much from companies?"]],
+    ["semis", ["Is there working silicon, and at which foundry?", "Which design wins are signed, not promised?"]],
+    ["insurance", ["Who carries the risk, and how have the claims looked so far?", "What does it know about a risk that an insurer doesn’t?"]],
+    ["crypto", ["What would users miss if the token were gone?", "How much of the volume comes from the same few wallets?"]],
+    ["security", ["What did it catch at a customer that their last tool missed?", "Which tool gets switched off once this one is in?"]],
+    ["defence", ["Is there a contract with a budget behind it, or a pilot?", "Which countries is it allowed to sell to?"]],
+    ["health", ["Who pays for it: the hospital, the insurer or the patient?", "Which approval does it need in its first market, and when is that due?", "What does a clinic do differently since it uses this?"]],
+    ["agri", ["What does a farmer get back per hectare in the first season?", "How does it get through a year without a harvest to sell to?"]],
+    ["climate", ["What does a customer save in the first year, without subsidies?", "Who signed the first large order, and what made them sign?", "Do customers buy it for the savings or because of the rules?"]],
+    ["robotics", ["What does one unit cost to build today, and what at a thousand?", "How many hours does one run before a person has to step in?", "Do customers buy it, rent it or pay for the work it does?"], /robot|drone|hardware|sensor|device|wearable|machine\b|manufactur/],
+    ["fintech", ["Does it hold its own licence, or work under a partner’s?", "What does it keep of each transaction after fraud and losses?", "What stops a bank from offering the same thing?"]],
+    ["mobility", ["What does one vehicle earn after energy, upkeep and insurance?", "Which city or operator has renewed, and at what price?"]],
+    ["logistics", ["What share of a customer’s shipments goes through it?", "Who loses margin when this works, and what will they do about it?"]],
+    ["marketplace", ["Which side is harder to get, and what does one cost?", "How many buyers and sellers deal directly after the first order?"]],
+    ["edtech", ["Who pays: the school, the parent or the learner, and do they renew?", "How many finish what they start?"]],
+    ["proptech", ["How long from the first call to a signed building?", "Whose job on the site gets shorter, and who signs for it?"]],
+    ["food", ["How many buy it a second time?", "What is left per item after the shop takes its share?"]],
+    ["travel", ["What does a booking cost to win, and how many come back?"]],
+    ["gaming", ["How many still play after 30 days?", "What does a new player cost, and what do they bring in?"]],
+    ["fashion", ["What share comes back as returns?", "How many buy again without a discount?"]],
+    ["legal", ["Who is liable when it gets an answer wrong?"]],
+    ["hr", ["What do companies stop paying for once it is in?"]],
+    ["devtools", ["How many teams run it in production, and how many of them pay?", "What happens when a cloud provider ships the same thing?", "Who inside a customer fights to keep it?"]],
+    ["ai", ["What is still worth paying for when the model underneath gets cheaper, or does this by itself?", "Whose data is it trained on, and do the contracts allow that?", "How often is it wrong, and who notices first?", "What does it cost to serve one customer, and is that going down?"]],
+    ["industrial", ["How long does a line stand still while it is put in?", "Which factory has ordered a second one?"]],
+    ["commerce", ["What is left of an order after ads and returns?", "How many orders come from people who came back on their own?"]],
+    ["media", ["How much of the audience comes on its own, without a platform sending it?"]],
+    ["marketing", ["Can a customer show the sale it brought in, or only the clicks?"]],
+    ["data", ["Which of its data can’t a rival buy or scrape?"]],
+    ["saas", ["How long from the first call to a signed contract?", "What did customers use before, and what did it take to switch?", "Do customers pay more in their second year than in their first?"]],
+    ["consumer", ["How many still use it after 30 days?", "How many come from a friend instead of an ad?"]],
+  ].map(([id, list, only]) => ({ theme: M.THEMES.find((t) => t.id === id), list, only })).filter((x) => x.theme);
+  const pickOf = (id, list) => list[[...String(id || "")].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) >>> 0, 7) % list.length];
+
+  // Up to four things worth asking this startup: first what its own record
+  // raises, then what its field turns on. Nothing that fits, no questions.
+  function questions(c, { similar = [], now = new Date() } = {}) {
     if (!M.investable(c)) return [];
     const out = [];
-    if (!(c.rounds || []).length && !(Number(c.totalRaised) > 0)) out.push("How much has it raised so far, and from whom?");
-    if (!M.stageOf(c, now.getFullYear()).ids) out.push("What stage is it at?");
-    if (!c.teamSize && !c.teamSizeRange) out.push("How big is the team?");
-    if (!team(c).people.length || !team(c).sure) out.push("Who are the founders?");
-    out.push("Is it raising now, how much and on what terms?");
-    return out;
+    const months = (d) => Math.floor((now - Date.parse(`${d}T00:00:00Z`)) / (30.44 * DAY));
+    const last = (c.rounds || []).find((r) => r.date && r.stage !== "Grant");
+    const grant = (c.grants || [])[0];
+    const age = now.getFullYear() - Number(c.year);
+    if (c.websiteStatus === "down" || c.websiteStatus === "parked") out.push("Its website is gone. Is it still running, and as what?");
+    if (last) {
+      const n = months(last.date), sum = last.amountEur ? `the €${short(last.amountEur)}` : "that round";
+      if (n >= 9 && n < 48) out.push(`It last raised ${n} months ago. How long does ${sum} still last, and what has to be true before the next round?`);
+      else if (n < 9) out.push(`What does ${last.amountEur ? `the €${short(last.amountEur)} from ${month(last.date)}` : `the round from ${month(last.date)}`} have to prove, and by when?`);
+    } else if (grant && grant.amountEur) {
+      const money = `€${short(grant.amountEur)}`, year = String(grant.date).slice(0, 4);
+      out.push(pickOf(c.id, now.getFullYear() - year >= 4
+        ? [`What came out of the ${money} EU grant from ${year}, and who pays for that today?`, `The EU gave it ${money} in ${year}. Is that product on the market now, and what does it earn?`]
+        : [`What is the ${money} EU grant from ${year} building, and what is still missing before it can be sold?`, `The EU put ${money} into it in ${year}. Who is waiting to buy the result?`, `What will be done when the ${money} EU grant from ${year} is spent, and what comes after it?`]));
+    }
+    const rival = similar.map((x) => x.row || x).find((x) => x && x.name);
+    if (rival) out.push(`Why would a customer pick it over ${rival.name}?`);
+    if (Number(c.openRoles) >= 8) out.push(`It has ${c.openRoles} open roles. Which one holds everything up?`);
+    const words = M.fold(`${(c.tags || []).join(", ")}. ${c.description || ""}`);
+    const field = ASK.filter((x) => x.theme.word.test(words) && (!x.only || x.only.test(words))).slice(0, 2);
+    for (const x of field) out.push(pickOf(c.id, x.list));
+    if (age >= 6 && age < 40 && !last && !grant && out.length < 3) out.push(`It joined ${accelerator(c.source)} in ${c.year}. Is it growing today, holding steady or looking for a buyer?`);
+    return out.slice(0, 4);
   }
 
   // The note as Markdown, ready for an email, Notion or a CRM.
@@ -123,8 +183,8 @@
     }
     if (similar.length) lines.push("", "## Similar startups", ...similar.map(({ row }) => `- ${row.name} (${[accelerator(row.source), row.country].filter(Boolean).join(", ")})${row.description ? `: ${row.description}` : ""}`));
     if (investors.length) lines.push("", "## Investors with deals like this in Europe", ...investors.map(({ fund }) => `- ${fund.name}, ${fund.rounds} rounds since 2024`));
-    const q = questions(c, { now });
-    if (q.length) lines.push("", "## Ask the founders", ...q.map((x) => `- ${x}`));
+    const q = questions(c, { similar, now });
+    if (q.length) lines.push("", "## What to ask", ...q.map((x) => `- ${x}`));
     lines.push("", `Source: ${SITE}startup.html?id=${encodeURIComponent(c.id || "")} (${now.toISOString().slice(0, 10)})`);
     return lines.join("\n");
   }

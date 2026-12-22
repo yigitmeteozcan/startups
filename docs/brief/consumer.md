@@ -1,0 +1,42 @@
+# Startup brief: Consumer
+
+Updated 2026-12-22 21:05 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+
+## New funding rounds in Europe
+
+- 2026-12-18: **MR. ALPS** (Zurich, Switzerland, Travel) raised an undisclosed amount, from Loyal VC. [source](https://funding.tech.eu/deals/8B1C80DC-6D75-48EC-A45B-7261DBB63513)
+- 2026-12-16: **Cumbaya** (Leuven, Belgium, Travel) raised €1.5M, from Allusion, VLAIO. [source](https://funding.tech.eu/deals/B82CB939-4593-4BD3-A3E4-5B3BAE2ECC31)
+- 2026-12-16: **Nocla** (Amsterdam, Denmark, Foodtech) raised €1M, from Medley, Export and Investment Fund of Denmark (EIFO). [source](https://funding.tech.eu/deals/96D67A29-20F0-499E-B5C7-98AF58FC9B79)
+
+## New startups in accelerators
+
+- 2026-12-17: **calmea** (Switzerland, Y Combinator): Making every bed on earth monitor your health. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-calmea) · [website](https://www.calmea.com)
+
+## May raise next (our estimate, not news)
+
+- **Mews** (Amsterdam, Netherlands): 24% chance of a new round within 6 months, 4.2 times the usual. Last: Series D+, €255M, 2026-01-23. [source](https://funding.tech.eu/deals/CBA622EF-8DE7-4278-9CBE-DDABE133C557)
+- **Standing Ovation** (Paris, France): 20% chance of a new round within 6 months, 3.5 times the usual. Last: Series B, €30M, 2026-03-31. [source](https://funding.tech.eu/deals/79BD340B-A2B5-4658-848D-4C56C4073724)
+- **Naboo** (Paris, France): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series B, €59M, 2026-02-10. [source](https://funding.tech.eu/deals/D7119E8D-3978-4339-ACC3-07B6367DDB3B)
+- **Reduced** (Copenhagen, Denmark): 15% chance of a new round within 6 months, 2.6 times the usual. Last: Series A, €4M, 2026-02-20. [source](https://funding.tech.eu/deals/56FC83F2-3268-4582-909C-CB3CD7C8D631)
+- **Planet A Foods** (Munich, Germany): 15% chance of a new round within 6 months, 2.6 times the usual. Last: Series B, €28M, 2024-12-06. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-planet-a-foods) · [source](https://funding.tech.eu/deals/C0A5DEAD-8C71-4C67-B4A5-BE62106F9459)
+- And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
+
+## Launched on Hacker News
+
+Nothing new.
+
+## Hackathon projects still being built
+
+- **Omniaudit**: Adobe University Hackathon 2026 Round 3 Winner: OmniAudit-GEO Agent Skill Marketplace (agentskills.io spec) for Website AI Discoverability & On-Site Engagement [website](https://omniaudit.streamlit.app/) · [project](https://github.com/SH20RAJ/omniaudit)
+- **NoSlop**: NoSlop, winner of the Lovable × GRYT AI hackathon: story-led marketing skill and local review dashboard for any brand. Research, Trial Reels and TikTok workflows, exact approvals, publishing, measurement and recycling. [website](https://noslop-marketing.lovable.app/) · [project](https://github.com/MTADTA/media-engine)
+- **Claus For Alarm**: Claus for Alarm - a Connecticut College hackathon 1st place, "Best Game," for a winter-sports tower defense made in Godot 4.7. [project](https://github.com/quentin-drucker/claus-for-alarm)
+- **Aldo Rematch**: Agent that routes inspected shoe returns to resale buyers under Python business rules, plus a resell / liquidate / donate break-even model. 2nd of 10 finalist teams, McGill Bensadoun Retail Gen AI Hackathon with ALDO… [website](https://doraaadorable.github.io/aldo-case-study.html) · [project](https://github.com/Doraaadorable/aldo-rematch)
+- **Hot Shelf**: AI vision agent that scores fresh produce displays from store cameras and flags restocking. 1st place, AI @Retail Hackathon (SONAE × 42 Porto) [project](https://github.com/ThiagoCh1/hot-shelf)
+- **Corner Bench**: Does a support bot put the answer on the first screen? A code-graded LLM eval in a real 380x600 chat widget. Consumer AI Safety track winner, Frontier AI Evals Hackathon at Cornell. [project](https://github.com/alexanderjoos/corner-bench)
+- And 1 more: https://yigitmeteozcan.github.io/startups/projects.html
+
+## Deadlines and hackathons in the next three weeks
+
+- apply by 2026-12-31: **BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)**, for startups and smes [details](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840)
+- starts 2027-01-08: **checkpoint 1 — games for good** (online), for high school students [details](https://checkpointhacks.org/)

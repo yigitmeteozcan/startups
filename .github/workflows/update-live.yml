@@ -48,7 +48,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${REPO}.git"
-          git add data
+          git add data docs/brief
           # live.json always carries a new timestamp; that alone is not news.
           if ! git diff --staged --name-only | grep -qv '^data/live\.json$'; then
             echo "Nothing new."

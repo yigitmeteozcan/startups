@@ -1,0 +1,36 @@
+# Startup Portfolios
+
+> Open, free data on startups: the portfolios of 26 accelerators worldwide (Y Combinator, Techstars, 500 Global, Antler, EIC Accelerator and more), European funding rounds since 2024, who may raise next, investors, early projects and deadlines. No key, no sign-up. Updated several times a day.
+
+Facts carry a date and a link to their source. Estimates are called estimates. When you use this, keep the links, and credit Tech.eu (CC BY 4.0) for funding rounds.
+
+## What is new, one short page each (Markdown)
+
+- [Everything](https://yigitmeteozcan.github.io/startups/brief/all.md)
+- [AI](https://yigitmeteozcan.github.io/startups/brief/ai.md)
+- [Fintech](https://yigitmeteozcan.github.io/startups/brief/fintech.md)
+- [Health and biotech](https://yigitmeteozcan.github.io/startups/brief/health.md)
+- [Climate and energy](https://yigitmeteozcan.github.io/startups/brief/climate.md)
+- [Software](https://yigitmeteozcan.github.io/startups/brief/software.md)
+- [Security and defence](https://yigitmeteozcan.github.io/startups/brief/security.md)
+- [Deep tech](https://yigitmeteozcan.github.io/startups/brief/deeptech.md)
+- [Consumer](https://yigitmeteozcan.github.io/startups/brief/consumer.md)
+- [Mobility](https://yigitmeteozcan.github.io/startups/brief/mobility.md)
+
+## Data (JSON)
+
+- [meta.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/meta.json): start here, it lists every file with its address and count
+- [search.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/search.json): all startups, short records
+- [funding.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json): European rounds with investors
+- [raise.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/raise.json): who may raise next, with the test on past days
+- [funds.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json): investors and what they back
+- [projects.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/projects.json): hackathon winners and finalists still building
+- [launches.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/launches.json): product launches on Hacker News
+- [indie.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/indie.json): independent AI startups, newest first
+- [events.json](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.json): hackathons, funding calls and conferences
+
+## Tools
+
+- [MCP server](https://github.com/yigitmeteozcan/startups/blob/main/integrations/README.md#ai-assistants): one file, no install, for Claude, Cursor, VS Code and others
+- [Scouting manual](https://yigitmeteozcan.github.io/startups/scout.md): how to find startups and founders nobody has listed yet
+- [Schema and examples](https://github.com/yigitmeteozcan/startups#-schema)

@@ -13,7 +13,9 @@ const DAY = 86400000;
 
 const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
 
-function firstScreen(companies, generatedAt) {
+const NEXT = 5; // startups in the "Who raises next?" line
+
+function firstScreen(companies, generatedAt, raise) {
   const now = new Date(generatedAt);
   const order = F.freshest(companies, generatedAt);
   // The same limits as in docs/app.js.
@@ -36,19 +38,21 @@ function firstScreen(companies, generatedAt) {
     boxes: {
       isNew: count((c) => c.newSince && c.newSince >= newSince && c.listed !== false),
       isFunded: count((c) => (c.rounds || []).length > 0 && c.rounds[0].date >= fundedSince),
+      isRaising: count((c) => Boolean(c.raiseSoon)),
       isHiring: count((c) => c.isHiring),
       isUnicorn: count((c) => c.isUnicorn),
       isExit: count((c) => c.isExit),
     },
     picks,
+    next: ((raise && raise.startups) || []).slice().sort((a, b) => b.chance - a.chance).slice(0, NEXT).map(({ company, country, chance, times }) => ({ company, country, chance, times })),
     companies: [...kept.values()],
   };
 }
 
-function writeFirstScreen(rootDir, companies, generatedAt) {
+function writeFirstScreen(rootDir, companies, generatedAt, raise) {
   const dir = path.join(rootDir, 'docs');
   if (!fs.existsSync(dir)) return null; // a dataset written elsewhere, as in the tests
-  const first = firstScreen(companies, generatedAt);
+  const first = firstScreen(companies, generatedAt, raise);
   fs.writeFileSync(path.join(dir, 'first.json'), `${JSON.stringify(first)}\n`);
   return first;
 }

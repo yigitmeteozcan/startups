@@ -4,9 +4,9 @@ _Auto-generated from the dataset on 2026-12-22._
 
 | Metric | Count |
 |---|---|
-| Total companies | **28,950** |
+| Total companies | **31,163** |
 | 🦄 Unicorns ($1B+) | **229** |
-| 💰 Exits | **3145** |
+| 💰 Exits | **3147** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **23,604** |
 | Current session | **0** |
@@ -19,6 +19,7 @@ _Auto-generated from the dataset on 2026-12-22._
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | 500 | 2,244 |
+| eic | 2,213 |
 | cdl | 1,923 |
 | antler | 1,119 |
 | startx | 876 |
@@ -61,94 +62,94 @@ _Auto-generated from the dataset on 2026-12-22._
 2011  ███░░░░░░░░░░░░░░░░░░░░░░░░░ 278
 2012  █████░░░░░░░░░░░░░░░░░░░░░░░ 416
 2013  █████░░░░░░░░░░░░░░░░░░░░░░░ 411
-2014  ███████░░░░░░░░░░░░░░░░░░░░░ 560
-2015  ██████████░░░░░░░░░░░░░░░░░░ 829
-2016  ███████████░░░░░░░░░░░░░░░░░ 922
-2017  █████████████░░░░░░░░░░░░░░░ 1063
-2018  ███████████████░░░░░░░░░░░░░ 1201
-2019  ██████████████████░░░░░░░░░░ 1425
-2020  ███████████████████░░░░░░░░░ 1532
-2021  ████████████████████████░░░░ 1905
-2022  ███████████████████████████░ 2154
-2023  ████████████████████████████ 2257
-2024  ████████████████████████████ 2248
-2025  ██████████████████████░░░░░░ 1797
-2026  █████████████████░░░░░░░░░░░ 1381
+2014  ██████░░░░░░░░░░░░░░░░░░░░░░ 560
+2015  ████████████░░░░░░░░░░░░░░░░ 1040
+2016  █████████████░░░░░░░░░░░░░░░ 1137
+2017  ███████████████░░░░░░░░░░░░░ 1294
+2018  █████████████████░░░░░░░░░░░ 1449
+2019  ████████████████████░░░░░░░░ 1716
+2020  █████████████████████░░░░░░░ 1780
+2021  ██████████████████████░░░░░░ 1939
+2022  ████████████████████████████ 2390
+2023  ████████████████████████████ 2426
+2024  ████████████████████████████ 2389
+2025  ██████████████████████░░░░░░ 1898
+2026  █████████████████░░░░░░░░░░░ 1469
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 37
 ```
 
 ## Top countries
 1. **United States** — 12496
 2. **Japan** — 3123
-3. **United Kingdom** — 1298
+3. **United Kingdom** — 1416
 4. **Canada** — 920
-5. **India** — 531
-6. **Singapore** — 509
-7. **Germany** — 399
-8. **France** — 384
-9. **South Korea** — 367
-10. **Turkey** — 280
-11. **Israel** — 249
-12. **Mexico** — 249
-13. **Australia** — 245
-14. **United Arab Emirates** — 172
-15. **Italy** — 159
+5. **Germany** — 649
+6. **France** — 627
+7. **India** — 531
+8. **Singapore** — 509
+9. **Spain** — 440
+10. **Israel** — 376
+11. **South Korea** — 367
+12. **Netherlands** — 303
+13. **Italy** — 301
+14. **Turkey** — 289
+15. **Mexico** — 249
 
 ## Top cities
 1. **Tokyo** — 2880
 2. **Silicon Valley** — 1600
 3. **New York City** — 410
-4. **London** — 315
+4. **London** — 347
 5. **San Francisco** — 184
-6. **Los Angeles** — 139
-7. **Boston** — 123
-8. **Seattle** — 120
-9. **Paris** — 116
+6. **Paris** — 174
+7. **Los Angeles** — 139
+8. **Boston** — 123
+9. **Seattle** — 120
 10. **Chicago** — 114
 11. **Austin** — 111
 12. **Calgary** — 107
 13. **Toronto** — 99
-14. **Brooklyn** — 85
-15. **Boulder** — 81
+14. **Berlin** — 96
+15. **Brooklyn** — 85
 
 ## Top programs
 1. **Plug and Play** — 5668
 2. **500 Global** — 1403
-3. **Antler** — 1119
-4. **StartX** — 876
-5. **Entrepreneur First** — 546
-6. **Creative Destruction Lab Toronto** — 496
-7. **parallel18** — 456
-8. **YC Winter 2022** — 401
-9. **YC Summer 2021** — 390
-10. **YC Winter 2021** — 337
-11. **Seedcamp** — 326
-12. **Techstars New York City Accelerator** — 279
-13. **YC Winter 2023** — 275
-14. **J-Startup** — 267
-15. **Creative Destruction Lab Vancouver** — 264
+3. **SME Instrument Phase 2** — 1150
+4. **Antler** — 1119
+5. **StartX** — 876
+6. **EIC Accelerator** — 776
+7. **Entrepreneur First** — 546
+8. **Creative Destruction Lab Toronto** — 496
+9. **parallel18** — 456
+10. **YC Winter 2022** — 401
+11. **YC Summer 2021** — 390
+12. **YC Winter 2021** — 337
+13. **Seedcamp** — 326
+14. **EIC Accelerator pilot** — 287
+15. **Techstars New York City Accelerator** — 279
 
 ## Top industries
-1. **Fintech** — 3162
-2. **AI** — 2453
+1. **Fintech** — 3181
+2. **AI** — 2698
 3. **SaaS** — 2028
 4. **Artificial intelligence and machine learning** — 1685
-5. **Consumer** — 1293
-6. **Mobile** — 1165
-7. **Healthcare** — 1043
-8. **Health** — 893
-9. **Developer Tools** — 795
-10. **Infrastructure** — 787
-11. **Industrials** — 721
-12. **Health & Longevity** — 660
-13. **Engineering, Product and Design** — 641
-14. **Energy** — 618
-15. **E-commerce** — 583
-16. **Healthtech** — 563
-17. **Insurtech** — 557
-18. **Climate tech** — 540
-19. **Enterprise** — 523
-20. **Deeptech** — 493
+5. **Healthcare** — 1492
+6. **Consumer** — 1293
+7. **Mobile** — 1165
+8. **Climate** — 919
+9. **Health** — 893
+10. **Developer Tools** — 795
+11. **Infrastructure** — 787
+12. **Manufacturing** — 765
+13. **Industrials** — 721
+14. **Health & Longevity** — 660
+15. **Engineering, Product and Design** — 641
+16. **Energy** — 618
+17. **Robotics** — 602
+18. **E-commerce** — 583
+19. **Healthtech** — 563
+20. **Insurtech** — 557
 
 ## By region
 1. **Americas** — 5697

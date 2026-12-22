@@ -3917,7 +3917,9 @@
       "country": "Ireland"
     },
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ]
   },
   {
     "id": "techstars-safello",
@@ -4413,7 +4415,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -151011,5 +151015,124 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "eic-swiftcomply",
+    "source": "eic",
+    "name": "SwiftComply",
+    "description": "SwiftComply has developed an innovative and exciting new approach to delivering and monitoring hospitality compliance.",
+    "logo": "",
+    "website": "https://swiftcomply.io",
+    "sourceUrl": "https://cordis.europa.eu/project/id/779071",
+    "location": "Dublin 8, Ireland",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Defense",
+      "Travel"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/swiftcomply",
+      "twitter": "https://twitter.com/SwiftComply",
+      "facebook": "https://facebook.com/SwiftComply",
+      "crunchbase": "https://crunchbase.com/organization/swiftcomply-ie"
+    },
+    "extra": {
+      "city": "Dublin 8",
+      "country": "Ireland",
+      "eicId": "916900261"
+    },
+    "grants": [
+      {
+        "date": "2017-08-09",
+        "amountEur": 1548959,
+        "program": "SME Instrument Phase 2",
+        "project": "SwiftC",
+        "url": "https://cordis.europa.eu/project/id/779071"
+      }
+    ],
+    "country": "Ireland",
+    "alsoIn": [
+      "techstars"
+    ]
+  },
+  {
+    "id": "eic-rated-power",
+    "source": "eic",
+    "name": "Rated Power",
+    "description": "PvDesign® accelerates and optimises the Design of Utility-Scale Photovoltaic plants",
+    "logo": "",
+    "website": "https://ratedpower.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/874144",
+    "location": "Madrid, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/11060588",
+      "twitter": "https://twitter.com/rated_power",
+      "facebook": "https://facebook.com/pages/category/Product-Service/RatedPower-2112503709030261/",
+      "crunchbase": "https://crunchbase.com/organization/ratedpower"
+    },
+    "extra": {
+      "city": "Madrid",
+      "country": "Spain",
+      "eicId": "911383677"
+    },
+    "grants": [
+      {
+        "date": "2019-07-23",
+        "amountEur": 1506313,
+        "program": "SME Instrument Phase 2",
+        "project": "pvDesign",
+        "url": "https://cordis.europa.eu/project/id/874144"
+      }
+    ],
+    "country": "Spain",
+    "alsoIn": [
+      "techstars"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-14",
+        "stage": "Series A",
+        "amountEur": 5200000,
+        "investors": [
+          "Seaya Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5B34B3E8-0E70-4024-99CD-A75D8230389A"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/3A974CE9-9E37-4B63-DC74-08D91092C887"
+      }
+    ]
   }
 ]

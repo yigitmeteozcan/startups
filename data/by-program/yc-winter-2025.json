@@ -6467,7 +6467,12 @@
         ],
         "url": "https://funding.tech.eu/deals/8E67EBB2-5673-4917-A60D-3062693E32D0"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 17,
+      "times": 2.9
+    }
   },
   {
     "id": "yc-general-trajectory",
@@ -8926,7 +8931,9 @@
     },
     "extra": {},
     "country": "Belgium",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "founded": 2024,
     "partner": "Tom Blomfield",
     "openRoles": 1,

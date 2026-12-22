@@ -53,12 +53,24 @@ test('the analyst note states what is known and asks for the rest', () => {
   assert.match(text, /^# PayCo\n\nPayments for small shops\.\n/);
   assert.match(text, /Accelerator: Antler/);
   assert.match(text, /- Ada Example, CEO: https:\/\/www\.linkedin\.com\/in\/ada-example/);
-  assert.match(text, /How much has it raised so far/);
-  assert.doesNotMatch(text, /Who are the founders/);
+  assert.match(text, /## What to ask\n- .*\?/);
+  assert.doesNotMatch(text, /Who are the founders|How big is the team|What stage/);
   assert.match(text, /startup\.html\?id=antler-payco \(2026-12-22\)$/);
   assert.doesNotMatch(text, /undefined|null|NaN/);
   assert.doesNotMatch(N.note({ id: 'yc-x', name: 'X', source: 'yc' }, { now }), /undefined|null|NaN/, 'an almost empty record reads fine too');
   assert.deepEqual(N.questions({ ...companies[0], isExit: true, status: 'acquired' }, { now }), [], 'no questions for a company that is gone');
+});
+
+test('what to ask comes from the startup: its field, its last round, its rivals', () => {
+  const at = (x) => N.questions({ id: 'yc-a', name: 'A', source: 'yc', year: 2025, tags: [], ...x }, { now, similar: x.similar || [] });
+  const bio = at({ description: 'Gene therapy for a rare disease', tags: ['Biotech'] }), fin = at({ description: 'Payments for shops', tags: ['Fintech'] });
+  assert.ok(bio.length && fin.length && !bio.some((q) => fin.includes(q)));
+  assert.match(at({ rounds: [{ date: '2025-10-01', stage: 'Seed', amountEur: 3e6 }] })[0], /14 months ago.*€3M/);
+  assert.match(at({ rounds: [{ date: '2026-11-01', stage: 'Seed', amountEur: 3e6 }] })[0], /€3M from Nov 2026/);
+  assert.match(at({ grants: [{ date: '2023-05-02', amountEur: 2.5e6 }] })[0], /€2\.5M/);
+  assert.deepEqual(at({ similar: [{ row: { name: 'Rival' } }] }), ['Why would a customer pick it over Rival?']);
+  const many = Array.from({ length: 40 }, (_, i) => N.questions({ id: `yc-${i}`, name: 'A', source: 'yc', year: 2025, tags: ['AI'], description: '' }, { now })[0]);
+  assert.ok(new Set(many).size >= 3, 'startups of one field do not all get the same question');
 });
 
 test('investors are suggested only where the data covers the country', () => {
@@ -136,7 +148,7 @@ test('a long list of names without roles is not called the founders', () => {
   assert.deepEqual([Note.team(names(3)).title, Note.team(names(3)).sure], ['Founders', true]);
   assert.deepEqual([Note.team(names(100)).title, Note.team(names(100)).sure], ['People listed by 500 Global', false]);
   assert.equal(Note.team(names(9, { linkedin: 'https://www.linkedin.com/in/x' })).sure, true);
-  assert.ok(Note.questions(names(100)).includes('Who are the founders?'));
+  assert.deepEqual(Note.questions(names(100)), [], 'nothing to say about its field: no questions, not a list of blanks');
   assert.ok(!Note.mail(names(100)).body.includes('Founders:'));
   assert.ok(Note.note(names(100)).includes('## People listed by 500 Global'));
 });

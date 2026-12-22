@@ -1,0 +1,177 @@
+"use strict";
+// Raise radar: data/raise.json, made by src/raise.js. European startups by how
+// likely it is that they announce another round in the next six months, with
+// the reason and how good earlier guesses were.
+
+(() => {
+  const { $, h, extLink, getJson, euros, iso, fmt, today, download, csv, fold, pager, shareMenu, SITE } = window.UI;
+  const PER_PAGE = 25;
+  const PHASES = { "": "All", early: "Pre-seed & seed", a: "Series A", later: "Series B and later" };
+  const PICKS = ["AI", "Fintech", "Healthtech", "Energy", "Cybersecurity", "Robotics", "Space", "Software", "Cleantech"];
+  let data = null;
+  let list = [];
+  let page = 0;
+  let sector = "";
+  let phase = "";
+  let tab = "next";
+
+  const oneIn = (pct) => Math.max(1, Math.round(100 / pct));
+  const words = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+  const number = (n) => words[n] || String(n);
+
+  function apply(keep) {
+    if (tab === "new") {
+      list = data.justFinished.filter((x) => matches(x, [x.name, x.description, x.program, x.country, x.themes.join(" ")]));
+    } else {
+      list = data.startups.filter((x) => (!sector || x.sectors.includes(sector)) && (!phase || x.phase === phase) &&
+        matches(x, [x.company, x.country, x.city, x.sectors.join(" "), x.last.investors.join(" | ")]));
+    }
+    const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
+    page = keep ? Math.min(page, pages - 1) : 0;
+    render(pages);
+    writeUrl();
+  }
+  function matches(x, texts) {
+    const terms = fold($("q").value).split(/\s+/).filter(Boolean);
+    const hay = terms.length ? fold(texts.join("\n")) : "";
+    return (!$("country").value || x.country === $("country").value) && terms.every((t) => hay.includes(t));
+  }
+
+  function row(x, i) {
+    const l = x.last;
+    const name = x.id ? h("a", { href: `startup.html?${new URLSearchParams({ id: x.id })}` }, x.company) : extLink(x.url, x.company);
+    return h("article", { class: "rr" },
+      h("div", { class: "rr-chance" }, h("b", {}, `${x.chance}%`), h("span", {}, `${x.times}× usual`)),
+      h("div", { class: "rr-main" },
+        h("div", { class: "name" }, h("span", { class: "rr-n" }, `${page * PER_PAGE + i + 1}`), name),
+        h("div", { class: "meta" }, h("span", {}, [x.city, x.country].filter(Boolean).join(", ")), x.sectors.map((s) => h("span", { class: "chip" }, s))),
+        h("p", { class: "rr-why" }, x.why.join(" · "))),
+      h("div", { class: "round-side" },
+        h("b", { class: l.amountEur ? "" : "undisclosed" }, l.amountEur ? euros(l.amountEur) : "Undisclosed"),
+        h("span", {}, `${l.stage || "Last round"}, ${fmt(l.date, { day: undefined })}`),
+        extLink(l.url, "Source")));
+  }
+  function newRow(x) {
+    return h("article", { class: "rr rr-new" },
+      h("div", { class: "rr-main" },
+        h("div", { class: "name" }, h("a", { href: `startup.html?${new URLSearchParams({ id: x.id })}` }, x.name)),
+        h("p", { class: "desc" }, x.description),
+        h("div", { class: "meta" }, h("span", { class: "chip chip-src" }, x.program), x.country && h("span", {}, x.country), x.themes.slice(0, 3).map((s) => h("span", { class: "chip" }, s)))));
+  }
+
+  function render(pages) {
+    const isNext = tab === "next";
+    for (const b of document.querySelectorAll("[data-tab]")) b.setAttribute("aria-pressed", String(b.dataset.tab === tab));
+    for (const b of document.querySelectorAll("[data-sector]")) b.setAttribute("aria-pressed", String(b.dataset.sector === sector));
+    for (const b of document.querySelectorAll("[data-phase]")) b.setAttribute("aria-pressed", String(b.dataset.phase === phase));
+    $("picks").hidden = $("phases").hidden = !isNext;
+    const t = data.test.byPhase[phase];
+    $("proof").hidden = isNext && !t; // the headline says it for the whole list
+    $("proof").replaceChildren(...(isNext
+      ? [t && h("b", {}, `Tested on the past: ${Math.round(t.rate)}%`), t && ` of the top ${data.test.top} here raised within six months. Usual: ${Math.round(t.usual)}%.`].filter(Boolean)
+      : [h("b", {}, "No guess here, only a fact: "), "their programme just ended and no round is known yet. This is when most of them raise."]));
+    $("count").textContent = `${list.length.toLocaleString()} ${list.length === 1 ? "startup" : "startups"}`;
+    $("btn-csv").disabled = $("btn-share").disabled = !list.length;
+    const slice = list.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
+    $("results").replaceChildren(...(slice.length
+      ? window.Tips.between(["watching", "raise", "early"], slice.map(isNext ? row : newRow), 8)
+      : [h("div", { class: "loading" }, "Nobody matches.", h("small", {}, "Try another sector or country."))]));
+    pager($("pager"), page, pages, (p) => { page = p; render(pages); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
+  }
+
+  // ── How good is it? ─────────────────────────────────────────────────────────
+  function bars(el, rows, max) {
+    const SVG = "http://www.w3.org/2000/svg";
+    el.replaceChildren(...rows.map(([label, value, text, soft]) => {
+      const svg = document.createElementNS(SVG, "svg");
+      svg.setAttribute("viewBox", "0 0 100 10");
+      svg.setAttribute("preserveAspectRatio", "none");
+      svg.setAttribute("aria-hidden", "true");
+      const rect = document.createElementNS(SVG, "rect");
+      for (const [k, v] of Object.entries({ x: 0, y: 0, height: 10, width: Math.max(0.6, (100 * value) / max) })) rect.setAttribute(k, v);
+      svg.append(rect);
+      return h("div", { class: `rr-bar${soft ? " is-soft" : ""}` }, h("span", {}, label), svg, h("b", {}, text));
+    }));
+  }
+  function how() {
+    const t = data.test;
+    bars($("test"), [...t.days.map((d) => [fmt(d.date, { day: undefined }), d.hits, `${d.hits} of ${d.of}`]), ["All startups", t.usual, `${t.usual} of 100`, true]], Math.max(...t.days.map((d) => d.hits)));
+    bars($("sectors"), data.sectors.slice(0, 12).map((s) => [s.sector, s.within18Months, `${Math.round(s.within18Months)}%`]), data.sectors[0].within18Months);
+    const rec = data.record.at(-1);
+    const hits = data.record.flatMap((x) => x.hits);
+    $("record").replaceChildren(
+      h("p", {}, "The first list of every month is saved in ", h("a", { href: "https://github.com/yigitmeteozcan/startups/blob/main/data/raise-log.json" }, "a public file"), " and never changed. ",
+        hits.length ? `${hits.length} of the startups on it have raised since.` : `The first one is from ${fmt(rec.date)}. Whoever raises from it shows up here.`),
+      ...(hits.length ? [h("ul", { class: "wk-list" }, hits.slice(0, 12).map((x) => h("li", {}, extLink(x.url, x.company), ` ${x.amountEur ? euros(x.amountEur) : "a round"}, ${fmt(x.date)}`)))] : []));
+  }
+
+  // ── Address, buttons ────────────────────────────────────────────────────────
+  function readUrl() {
+    const p = new URLSearchParams(location.search);
+    $("q").value = p.get("q") || "";
+    sector = data.startups.some((x) => x.sectors.includes(p.get("sector"))) ? p.get("sector") : "";
+    phase = p.get("phase") in PHASES ? p.get("phase") : "";
+    tab = p.get("tab") === "new" ? "new" : "next";
+    const c = p.get("country") || "";
+    $("country").value = [...$("country").options].some((o) => o.value === c) ? c : "";
+    page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
+  }
+  function params() {
+    const p = new URLSearchParams();
+    if (tab === "new") p.set("tab", "new");
+    if ($("q").value.trim()) p.set("q", $("q").value.trim());
+    if (sector && tab === "next") p.set("sector", sector);
+    if (phase && tab === "next") p.set("phase", phase);
+    if ($("country").value) p.set("country", $("country").value);
+    return p;
+  }
+  function writeUrl(push) {
+    const p = params();
+    if (page) p.set("page", String(page + 1));
+    const url = `${location.pathname}${p.size ? `?${p}` : ""}`;
+    if (url !== `${location.pathname}${location.search}`) history[push ? "pushState" : "replaceState"](null, "", url);
+  }
+  const what = () => [phase && PHASES[phase], sector, $("country").value && `in ${$("country").value}`].filter(Boolean).join(" ");
+
+  $("btn-share").addEventListener("click", () => {
+    const names = list.slice(0, 5).map((x, i) => `${i + 1}. ${x.company || x.name}`).join("\n");
+    const w = what();
+    shareMenu($("btn-share"), {
+      url: `${SITE}raise.html${params().size ? `?${params()}` : ""}`,
+      text: tab === "next"
+        ? `Who raises next${w ? ` (${w})` : ""}?\n\n${names}\n\nTested on the past: ${Math.round((data.test.byPhase[phase] || data.test).rate)}% of the top ${data.test.top} raised within 6 months. The usual is ${Math.round((data.test.byPhase[phase] || data.test).usual)}%.`
+        : `Just out of the accelerator, no round announced yet${w ? ` (${w})` : ""}:\n\n${names}`,
+    });
+  });
+  $("btn-csv").addEventListener("click", () => download(`raise-radar-${iso(today())}.csv`, "text/csv;charset=utf-8", "\ufeff", csv(tab === "next"
+    ? [["Company", "Country", "City", "Sectors", "Chance in 6 months (%)", "Times the usual", "Last round", "Stage", "Amount (EUR)", "Investors", "Why", "Link"],
+      ...list.map((x) => [x.company, x.country, x.city, x.sectors.join(", "), x.chance, x.times, x.last.date, x.last.stage, x.last.amountEur || "", x.last.investors.join(", "), x.why.join("; "), x.url])]
+    : [["Company", "Description", "Program", "Country", "Link"], ...list.map((x) => [x.name, x.description, x.program, x.country, `${SITE}startup.html?id=${encodeURIComponent(x.id)}`])])));
+
+  let t;
+  $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(apply, 150); });
+  $("country").addEventListener("change", () => apply());
+  document.addEventListener("click", (e) => {
+    const b = e.target instanceof Element && e.target.closest("[data-tab], [data-sector], [data-phase]");
+    if (!b || !data) return;
+    if ("tab" in b.dataset) tab = b.dataset.tab;
+    else if ("sector" in b.dataset) sector = sector === b.dataset.sector ? "" : b.dataset.sector;
+    else phase = b.dataset.phase;
+    apply();
+  });
+  addEventListener("popstate", () => { if (data) { readUrl(); apply(true); } });
+
+  getJson("raise.json").then((d) => {
+    data = d;
+    const T = d.test;
+    $("lede").replaceChildren(h("span", {}, "European startups, ranked by the odds of a new round in six months. ", h("b", {}, `One in ${number(oneIn(T.rate))}`), ` of our top ${T.top} did it, usually it is one in ${number(oneIn(T.usual))}. `, h("a", { href: "#how" }, "See the test")));
+    $("picks").replaceChildren(h("b", {}, "What do you back?"), ...PICKS.map((s) => h("button", { type: "button", class: "toggle", "data-sector": s, "aria-pressed": "false" }, s)));
+    $("phases").replaceChildren(...Object.entries(PHASES).map(([k, v]) => h("button", { type: "button", class: "seg", "data-phase": k, "aria-pressed": "false" }, v)));
+    const n = new Map();
+    for (const x of [...d.startups, ...d.justFinished]) if (x.country) n.set(x.country, (n.get(x.country) || 0) + 1);
+    $("country").append(...[...n.keys()].sort().map((c) => h("option", { value: c }, c)));
+    readUrl();
+    apply(true);
+    how();
+  }).catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the radar.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));
+})();

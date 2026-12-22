@@ -876,7 +876,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -8231,7 +8233,12 @@
         ],
         "url": "https://funding.tech.eu/deals/E1B18B97-A58B-40D1-8A92-FAAAA4EF26CE"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "id": "yc-antigen",
@@ -12816,7 +12823,12 @@
         ],
         "url": "https://funding.tech.eu/deals/E8D633C2-7AFE-4F6B-A2A2-CE4B958854AE"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "startupwiseguys-cylock",
@@ -13783,6 +13795,937 @@
       "country": "Ukraine"
     },
     "country": "Ukraine",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-giskard",
+    "source": "eic",
+    "name": "Giskard",
+    "description": "Quality Assurance for AI",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190198093",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Cybersecurity"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Paris",
+      "country": "France",
+      "eicId": "886120609"
+    },
+    "grants": [
+      {
+        "date": "2023-08-22",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "Giskard",
+        "url": "https://cordis.europa.eu/project/id/190198093"
+      }
+    ],
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-alias-robotics",
+    "source": "eic",
+    "name": "Alias Robotics",
+    "description": "\"Alias Robotics is a leading player in the cybersecurity for robotics market.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101161136",
+    "location": "Vitoria-Gasteiz, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Cybersecurity",
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Vitoria-Gasteiz",
+      "country": "Spain",
+      "eicId": "910202702"
+    },
+    "grants": [
+      {
+        "date": "2024-06-16",
+        "amountEur": 2499875,
+        "program": "EIC Accelerator",
+        "project": "RIS",
+        "url": "https://cordis.europa.eu/project/id/101161136"
+      }
+    ],
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-neuraltrust",
+    "source": "eic",
+    "name": "NeuralTrust",
+    "description": "NeuralTrust is a pioneering company in cybersecurity for Generative AI, addressing the multifaceted risks associated with this rapidly evolving technology.",
+    "logo": "",
+    "website": "https://www.neuraltrust.ai",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101247606",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Cybersecurity"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/neuraltrust",
+      "twitter": "https://x.com/NeuralTrustAI",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Barcelona",
+      "country": "Spain",
+      "eicId": "875397065"
+    },
+    "grants": [
+      {
+        "date": "2025-10-01",
+        "amountEur": 2360424,
+        "program": "EIC Accelerator",
+        "project": "NeuralTrust",
+        "url": "https://cordis.europa.eu/project/id/101247606"
+      }
+    ],
+    "country": "Spain",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-06-17",
+        "stage": "Seed",
+        "amountEur": 17254767,
+        "investors": [
+          "Alstin Capital",
+          "Banc Sabadell",
+          "EA Ventures Plug and Play Fund",
+          "Finaves (IESE)",
+          "Kibo Ventures",
+          "Seaya Ventures",
+          "VentureFriends"
+        ],
+        "url": "https://funding.tech.eu/deals/FAAFCF97-D96A-4837-83E3-30BBB8798790"
+      }
+    ]
+  },
+  {
+    "id": "eic-falqon-systems",
+    "source": "eic",
+    "name": "Falqon Systems",
+    "description": "Next-Generation Quantum Key Distribution for a Secure Digital Future",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101247760",
+    "location": "Delft, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Delft",
+      "country": "Netherlands",
+      "eicId": "887932472"
+    },
+    "grants": [
+      {
+        "date": "2025-11-07",
+        "amountEur": 2490162,
+        "program": "EIC Accelerator",
+        "project": "NEXUS",
+        "url": "https://cordis.europa.eu/project/id/101247760"
+      }
+    ],
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-groove-quantum",
+    "source": "eic",
+    "name": "Groove Quantum",
+    "description": "Manufacturing quantum advantage via scalable germanium quantum processors",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101248173",
+    "location": "Delft, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Biotech",
+      "Cybersecurity",
+      "Manufacturing"
+    ],
+    "year": 2025,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Delft",
+      "country": "Netherlands",
+      "eicId": "879161635"
+    },
+    "grants": [
+      {
+        "date": "2025-11-12",
+        "amountEur": 2499875,
+        "program": "EIC Accelerator",
+        "project": "DISQO",
+        "url": "https://cordis.europa.eu/project/id/101248173"
+      }
+    ],
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cyberridge",
+    "source": "eic",
+    "name": "CyberRidge",
+    "description": "Now is the right time for a paradigm change from mathematics to photonics solutions like CyberRidge, as we provide the only commercially-available photonic encryption solution to protect data from cybersecurity attacks for post-quantum computing.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101218274",
+    "location": "Tel Aviv, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "eicId": "883127286"
+    },
+    "grants": [
+      {
+        "date": "2026-04-10",
+        "amountEur": 2488500,
+        "program": "EIC Accelerator",
+        "project": "CyberRidge - Carmel",
+        "url": "https://cordis.europa.eu/project/id/101218274"
+      }
+    ],
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-sensity",
+    "source": "eic",
+    "name": "Sensity",
+    "description": "Foundational security layer for deepfake detection",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101331901",
+    "location": "Amsterdam, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Insurance",
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "eicId": "900261657"
+    },
+    "grants": [
+      {
+        "date": "2026-09-23",
+        "amountEur": 2479190,
+        "program": "EIC Accelerator",
+        "project": "SENSITY",
+        "url": "https://cordis.europa.eu/project/id/101331901"
+      }
+    ],
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-arima-software-design",
+    "source": "eic",
+    "name": "Arima Software Design",
+    "description": "Hdiv: Self-Protected Web Applications",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/696973",
+    "location": "Donostia, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Cybersecurity"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Donostia",
+      "country": "Spain",
+      "eicId": "949981917"
+    },
+    "grants": [
+      {
+        "date": "2015-11-19",
+        "amountEur": 272125,
+        "program": "SME Instrument Phase 2",
+        "project": "HDIV",
+        "url": "https://cordis.europa.eu/project/id/696973"
+      }
+    ],
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-applied-security",
+    "source": "eic",
+    "name": "Applied Security",
+    "description": "Cyber-Security Visualization and CAD-Tool for the Vulnerability Assessment of Critical Infrastructures",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/673980",
+    "location": "Grosswallstadt, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Cybersecurity"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Grosswallstadt",
+      "country": "Germany",
+      "eicId": "953015107"
+    },
+    "grants": [
+      {
+        "date": "2016-02-16",
+        "amountEur": 740688,
+        "program": "SME Instrument Phase 2",
+        "project": "CyberWiz",
+        "url": "https://cordis.europa.eu/project/id/673980"
+      }
+    ],
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-reaqta",
+    "source": "eic",
+    "name": "ReaQta",
+    "description": "Protection Beyond Operating System - Development of the next generation cyber security solution",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/726818",
+    "location": "Valletta, Malta",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Valletta",
+      "country": "Malta",
+      "eicId": "927071002"
+    },
+    "grants": [
+      {
+        "date": "2016-09-15",
+        "amountEur": 406618,
+        "program": "SME Instrument Phase 2",
+        "project": "ProBOS",
+        "url": "https://cordis.europa.eu/project/id/726818"
+      }
+    ],
+    "country": "Malta",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-countercraft",
+    "source": "eic",
+    "name": "Countercraft",
+    "description": "Intelligence campaigns in the digital realms",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/767383",
+    "location": "San Sebastian, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "San Sebastian",
+      "country": "Spain",
+      "eicId": "918131967"
+    },
+    "grants": [
+      {
+        "date": "2017-08-09",
+        "amountEur": 1133563,
+        "program": "SME Instrument Phase 2",
+        "project": "COUNTERCRAFT",
+        "url": "https://cordis.europa.eu/project/id/767383"
+      }
+    ],
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cyberus-labs",
+    "source": "eic",
+    "name": "Cyberus Labs",
+    "description": "Cyberus Labs is developing a novel cyber security platform for ultra-secure Internet of Things (IoT) networks.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/822641",
+    "location": "Katowice, Poland",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Robotics",
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Katowice",
+      "country": "Poland",
+      "eicId": "910826024"
+    },
+    "grants": [
+      {
+        "date": "2018-09-13",
+        "amountEur": 1979338,
+        "program": "SME Instrument Phase 2",
+        "project": "ELIoT Pro",
+        "url": "https://cordis.europa.eu/project/id/822641"
+      }
+    ],
+    "country": "Poland",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-chino-io",
+    "source": "eic",
+    "name": "Chino.io",
+    "description": "The Data Security Platform for Health Application Developers",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/822995",
+    "location": "Rovereto, Italy",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Cybersecurity",
+      "Robotics"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rovereto",
+      "country": "Italy",
+      "eicId": "928335591"
+    },
+    "grants": [
+      {
+        "date": "2018-07-23",
+        "amountEur": 1005375,
+        "program": "SME Instrument Phase 2",
+        "project": "Chino.io",
+        "url": "https://cordis.europa.eu/project/id/822995"
+      }
+    ],
+    "country": "Italy",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-smowltech",
+    "source": "eic",
+    "name": "Smowltech",
+    "description": "A Continuous Identity Authentication Monitoring System for Online Services Using Automatic Face, Voice and Keystroke Recognition",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/811319",
+    "location": "San Sebastian, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "San Sebastian",
+      "country": "Spain",
+      "eicId": "930260459"
+    },
+    "grants": [
+      {
+        "date": "2018-09-13",
+        "amountEur": 587475,
+        "program": "SME Instrument Phase 2",
+        "project": "SMOWL",
+        "url": "https://cordis.europa.eu/project/id/811319"
+      }
+    ],
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-odi",
+    "source": "eic",
+    "name": "ODI",
+    "description": "A revolutionary cybersecurity SaaS helping small-medium business (SMEs) to protect their networks like large corporates do!",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/858879",
+    "location": "Rosh Haayin, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Rosh Haayin",
+      "country": "Israel",
+      "eicId": "909340566"
+    },
+    "grants": [
+      {
+        "date": "2019-07-25",
+        "amountEur": 1948713,
+        "program": "SME Instrument Phase 2",
+        "project": "ODIX 2.0",
+        "url": "https://cordis.europa.eu/project/id/858879"
+      }
+    ],
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ssh",
+    "source": "eic",
+    "name": "SSH",
+    "description": "The proposed work will allow SSH to complete the development of the PrivX product family, build necessary interfaces to create a vibrant ecosystem around the product, and take it to the markets.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/881221",
+    "location": "Helsinki, Finland",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Robotics"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Helsinki",
+      "country": "Finland",
+      "eicId": "905659222"
+    },
+    "grants": [
+      {
+        "date": "2019-09-26",
+        "amountEur": 2049646,
+        "program": "SME Instrument Phase 2",
+        "project": "EPICA",
+        "url": "https://cordis.europa.eu/project/id/881221"
+      }
+    ],
+    "country": "Finland",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-guardtime",
+    "source": "eic",
+    "name": "Guardtime",
+    "description": "Guardtime AS, a pioneer in hash-based cryptography and production-grade blockchain technology implementation, has developed a breakthrough solution for log security - TrueTrail (TT).",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/881092",
+    "location": "Tallinn, Estonia",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2020,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tallinn",
+      "country": "Estonia",
+      "eicId": "919399660"
+    },
+    "grants": [
+      {
+        "date": "2020-02-07",
+        "amountEur": 1885857,
+        "program": "SME Instrument Phase 2",
+        "project": "TNT",
+        "url": "https://cordis.europa.eu/project/id/881092"
+      }
+    ],
+    "country": "Estonia",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-illusive-networks",
+    "source": "eic",
+    "name": "Illusive Networks",
+    "description": "\"Cyber threats have evolved from relatively harmless to powerful dangers to businesses with implications on the bottom line, reputation, privacy & more.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/879953",
+    "location": "Tel Aviv, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2020,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "eicId": "900079394"
+    },
+    "grants": [
+      {
+        "date": "2020-02-24",
+        "amountEur": 1905750,
+        "program": "SME Instrument Phase 2",
+        "project": "CYBER-PDR",
+        "url": "https://cordis.europa.eu/project/id/879953"
+      }
+    ],
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-crypto-quantique",
+    "source": "eic",
+    "name": "Crypto Quantique",
+    "description": "In response to this need, Crypto Quantique has developed a unique Key Provisioning Architecture, underpinned by a true Physically Unclonable Function (PUF) that exploits the phenomenon of quantum tunnelling to generate unforgeable cryptographic keys to secure data communications.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/946280",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Robotics"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "London",
+      "country": "United Kingdom",
+      "eicId": "898036089"
+    },
+    "grants": [
+      {
+        "date": "2020-04-20",
+        "amountEur": 1674203,
+        "program": "EIC Accelerator pilot",
+        "project": "Crypto-Inside",
+        "url": "https://cordis.europa.eu/project/id/946280"
+      }
+    ],
+    "country": "United Kingdom",
     "alsoIn": []
   }
 ]

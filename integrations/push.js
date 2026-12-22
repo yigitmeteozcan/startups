@@ -54,6 +54,7 @@ const SOURCE_LABELS = {
   seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
   iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
   baobab: "Baobab Network",
+  eic: "EIC Accelerator (EU)",
 };
 const STATUS = { active: "Active", inactive: "Inactive", acquired: "Acquired", public: "Public" };
 const FIRST_STAGE = "To review";

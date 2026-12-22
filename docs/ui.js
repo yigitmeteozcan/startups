@@ -244,6 +244,56 @@ window.UI = (() => {
     return img;
   }
 
+  // A small menu under a button: [{ label, note, href } or { label, note, run }].
+  const SITE = "https://yigitmeteozcan.github.io/startups/";
+  let closeMenu = null;
+  function menu(button, items) {
+    const again = closeMenu && closeMenu.button === button;
+    if (closeMenu) closeMenu();
+    if (again) return;
+    const el = h("div", { class: "menu", role: "menu" }, items.map((x) => {
+      const inside = [h("b", {}, x.label), x.note && h("small", {}, x.note)];
+      const a = x.href ? h("a", { role: "menuitem", href: x.href, target: x.here ? null : "_blank", rel: "noopener" }, inside) : h("button", { type: "button", role: "menuitem" }, inside);
+      a.addEventListener("click", () => { closeMenu(); if (x.run) x.run(); });
+      return a;
+    }));
+    (button.closest("dialog[open]") || document.body).append(el); // a window in front covers the rest of the page
+    const r = button.getBoundingClientRect();
+    el.style.left = `${Math.max(8, Math.min(r.left, innerWidth - el.offsetWidth - 8))}px`;
+    const below = r.bottom + 6 + el.offsetHeight < innerHeight - 90;
+    el.style.top = `${Math.max(8, below ? r.bottom + 6 : r.top - 6 - el.offsetHeight)}px`;
+    button.setAttribute("aria-expanded", "true");
+    const outside = (e) => { if (!el.contains(e.target) && !button.contains(e.target)) closeMenu(); };
+    const keys = (e) => {
+      const all = [...el.children], i = all.indexOf(document.activeElement);
+      if (e.key === "Escape") { closeMenu(); button.focus(); }
+      else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); all[(i + (e.key === "ArrowDown" ? 1 : all.length - 1)) % all.length].focus(); }
+    };
+    closeMenu = () => {
+      el.remove();
+      button.setAttribute("aria-expanded", "false");
+      document.removeEventListener("pointerdown", outside, true);
+      document.removeEventListener("keydown", keys, true);
+      removeEventListener("scroll", closeMenu, true);
+      closeMenu = null;
+    };
+    closeMenu.button = button;
+    document.addEventListener("pointerdown", outside, true);
+    document.addEventListener("keydown", keys, true);
+    addEventListener("scroll", closeMenu, true);
+    el.firstChild.focus({ preventScroll: true });
+  }
+
+  // Post it: X and LinkedIn open with the text filled in, nothing is sent.
+  function shareMenu(button, { text, url }) {
+    menu(button, [
+      { label: "Post on X", note: "Opens with the text filled in", href: `https://x.com/intent/post?${new URLSearchParams({ text, url })}` },
+      { label: "Post on LinkedIn", note: "Opens with the text filled in", href: `https://www.linkedin.com/feed/?${new URLSearchParams({ shareActive: "true", text: `${text}\n\n${url}` })}` },
+      { label: "Copy text and link", run: () => navigator.clipboard.writeText(`${text}\n\n${url}`).then(() => toast("Copied", "Text and link are ready to paste."), () => toast("Couldn’t copy", "Your browser didn’t allow it.")) },
+      { label: "Copy link only", run: () => navigator.clipboard.writeText(url).then(() => toast("Copied", url), () => toast("Couldn’t copy", "Your browser didn’t allow it.")) },
+    ]);
+  }
+
   // "Page 2 of 9" with previous / next buttons.
   function pager(el, page, pages, go) {
     el.hidden = pages <= 1;
@@ -255,5 +305,5 @@ window.UI = (() => {
     el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString()}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
-  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, SITE, DAY };
 })();

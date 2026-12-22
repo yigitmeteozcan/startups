@@ -1333,7 +1333,12 @@
         ],
         "url": "https://funding.tech.eu/deals/859BE2CB-5417-4650-930C-172418C6D2D0"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "id": "yc-audun",
@@ -2176,7 +2181,9 @@
       "country": "Norway"
     },
     "country": "Norway",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -2258,7 +2265,12 @@
         ],
         "url": "https://funding.tech.eu/deals/C76BE4B5-64C6-42F1-99BD-4B7E3A1D0B62"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "antler-paldo",
@@ -2742,7 +2754,12 @@
         ],
         "url": "https://funding.tech.eu/deals/F19ABDA4-5C89-411D-B494-3CA026FD9E14"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "antler-sustie",
@@ -2885,7 +2902,12 @@
         ],
         "url": "https://funding.tech.eu/deals/18F2F0A0-B827-41AC-9759-7194ACD37817"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "id": "antler-visoid",
@@ -3154,7 +3176,9 @@
       "country": "Norway"
     },
     "country": "Norway",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -3430,7 +3454,9 @@
       "country": "Norway"
     },
     "country": "Norway",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3847,6 +3873,44 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "id": "cdl-domore-diagnostics",
+    "source": "cdl",
+    "name": "DoMore Diagnostics",
+    "description": "DoMore Diagnostics uses digital biomarkers developed with AI to make personalized treatment decisions simple and accessible for cancer patients. Its unique digital biomarkers predict patient outcomes from routine tumor tissue slides and can be seamlessly integrated into pathologists’ existing workflow. The lead product Histotype Px® Colorectal is a CE-IVDD marked outcome prediction marker for stage II and III colorectal cancer that informs the decision of whether to provide adjuvant chemotherapy following surgical resection of the tumor.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/DMD.jpg",
+    "website": "https://www.domorediagnostics.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/domore-diagnostics/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab Berlin",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Norway",
+    "alsoIn": [
+      "eic"
+    ]
+  },
+  {
     "id": "cdl-korall-engineering",
     "source": "cdl",
     "name": "Korall Engineering",
@@ -3940,7 +4004,12 @@
         ],
         "url": "https://funding.tech.eu/deals/F19ABDA4-5C89-411D-B494-3CA026FD9E14"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "startupwiseguys-simlogic-ex-skillup",
@@ -3976,6 +4045,3424 @@
     "extra": {
       "country": "Norway"
     },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-celerway-communication",
+    "source": "eic",
+    "name": "Celerway Communication",
+    "description": "Celerway GO mini, your office network in your pocket",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190100437",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Telecom"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "947553425"
+    },
+    "grants": [
+      {
+        "date": "2022-05-24",
+        "amountEur": 2439500,
+        "program": "EIC Accelerator",
+        "project": "Celerway GO mini",
+        "url": "https://cordis.europa.eu/project/id/190100437"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-cageeye",
+    "source": "eic",
+    "name": "Cageeye",
+    "description": "Bluegrove Welfare Shield tackles an unresolved major issue in aquaculture: fish welfare; by introducing the most advanced salmon welfare monitoring and prediction solution.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190185094",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Climate"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "897788060"
+    },
+    "grants": [
+      {
+        "date": "2022-06-29",
+        "amountEur": 2497241,
+        "program": "EIC Accelerator",
+        "project": "Bluegrove Welfare Shield",
+        "url": "https://cordis.europa.eu/project/id/190185094"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ocean-oasis",
+    "source": "eic",
+    "name": "Ocean Oasis",
+    "description": "Ocean Oasis (Norway) is a start-up focused on offering a clean alternative to current desalination solutions, making freshwater more available in coastal areas without large infrastructure investments.",
+    "logo": "",
+    "website": "https://oceanoasis.co/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190150864",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/oceanoasis",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "890127873"
+    },
+    "grants": [
+      {
+        "date": "2022-07-08",
+        "amountEur": 2271153,
+        "program": "EIC Accelerator",
+        "project": "ReWater",
+        "url": "https://cordis.europa.eu/project/id/190150864"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": [
+      "antler"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-08-28",
+        "stage": "Grant",
+        "amountEur": 6000000,
+        "investors": [
+          "European Executive Agency on Climate, Infrastructure and Environment (CINEA)"
+        ],
+        "url": "https://funding.tech.eu/deals/4D865E0D-851A-4BEA-9614-6F8CD8E2A9E8"
+      }
+    ]
+  },
+  {
+    "id": "eic-digifarm",
+    "source": "eic",
+    "name": "DigiFarm",
+    "description": "Detecting the world's most accurate field boundaries",
+    "logo": "",
+    "website": "https://digifarm.io",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190112197",
+    "location": "Hamar, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Space",
+      "Agriculture"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Hamar",
+      "country": "Norway",
+      "eicId": "898666783"
+    },
+    "grants": [
+      {
+        "date": "2022-10-06",
+        "amountEur": 1767500,
+        "program": "EIC Accelerator",
+        "project": "CropCloud",
+        "url": "https://cordis.europa.eu/project/id/190112197"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "eic-invivo-bionics",
+    "source": "eic",
+    "name": "Invivo Bionics",
+    "description": "A life-changing PREssure Sensor System for UROdynamics to solve global urinary storage and voiding problems",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190154656",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "898658926"
+    },
+    "grants": [
+      {
+        "date": "2022-10-27",
+        "amountEur": 2499000,
+        "program": "EIC Accelerator",
+        "project": "PRESSURO",
+        "url": "https://cordis.europa.eu/project/id/190154656"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-hemispherian",
+    "source": "eic",
+    "name": "Hemispherian",
+    "description": "Clinical validation of GLIX1: a small molecule that targets epigenetic changes in cancer cells to treat glioblastoma multiforme (GBM), the highest global unmet need in oncology.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190184696",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "898354540"
+    },
+    "grants": [
+      {
+        "date": "2022-12-15",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "CureGLIO",
+        "url": "https://cordis.europa.eu/project/id/190184696"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-glucoset",
+    "source": "eic",
+    "name": "Glucoset",
+    "description": "Closing the Loop In Critical Care",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101331650",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Robotics",
+      "Foodtech"
+    ],
+    "year": 2018,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "925423457"
+    },
+    "grants": [
+      {
+        "date": "2026-09-23",
+        "amountEur": 2499998,
+        "program": "EIC Accelerator",
+        "project": "CLICC",
+        "url": "https://cordis.europa.eu/project/id/101331650"
+      },
+      {
+        "date": "2022-12-14",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "MAGIC",
+        "url": "https://cordis.europa.eu/project/id/190140677"
+      },
+      {
+        "date": "2018-08-28",
+        "amountEur": 2376150,
+        "program": "SME Instrument Phase 2",
+        "project": "GlucoSet",
+        "url": "https://cordis.europa.eu/project/id/822653"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-oivi",
+    "source": "eic",
+    "name": "Oivi",
+    "description": "Oivi provides affordable eye care for all and prevent unnecessary blindness by providing a low-cost camera for retinal (fundus) photography, with fully automated image capture and diagnostics.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190126744",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2022,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "899604385"
+    },
+    "grants": [
+      {
+        "date": "2022-12-16",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "iScan",
+        "url": "https://cordis.europa.eu/project/id/190126744"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-iris-ai",
+    "source": "eic",
+    "name": "Iris AI",
+    "description": "A Digital R&D team member, automating scientific knowledge handling, allowing European R&D to increase their speed of innovation",
+    "logo": "",
+    "website": "https://iris.ai",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190120980",
+    "location": "Stabekk, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/iris-ai",
+      "twitter": "https://x.com/theirisai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stabekk",
+      "country": "Norway",
+      "eicId": "923979903"
+    },
+    "grants": [
+      {
+        "date": "2023-04-14",
+        "amountEur": 1447352,
+        "program": "EIC Accelerator",
+        "project": "The Digital R&D team member",
+        "url": "https://cordis.europa.eu/project/id/190120980"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": [
+      "500"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-05-29",
+        "stage": "",
+        "amountEur": 7640000,
+        "investors": [
+          "Silverline Capital",
+          "The European Innovation Council (EIC) Accelerator Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/D8F76900-250D-48B3-9AC1-7270515A13E7"
+      },
+      {
+        "date": "2023-01-11",
+        "stage": "",
+        "amountEur": 14400000,
+        "investors": [
+          "EIC Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/065F1FC9-3B4F-43EC-972B-ED40CB3E672C"
+      },
+      {
+        "date": "2017-04-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Founders Factory"
+        ],
+        "url": "https://funding.tech.eu/deals/FDE362E7-10EF-4B40-C033-08D91092C887"
+      },
+      {
+        "date": "2017-04-01",
+        "stage": "Seed",
+        "amountEur": 1870732,
+        "investors": [
+          "Bakken & Baeck Invest",
+          "INDEX: Design to improve life",
+          "Nordic Impact"
+        ],
+        "url": "https://funding.tech.eu/deals/A5AC6FC4-4AD3-4175-C98C-08D91092C887"
+      },
+      {
+        "date": "2016-07-01",
+        "stage": "Seed",
+        "amountEur": 350000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/768149D5-D348-45B1-C98B-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "eic-picterus",
+    "source": "eic",
+    "name": "Picterus",
+    "description": "Picterus is developing the first digital platform to enable NNJ screening by parents and caregivers at home, and a timely referral to healthcare services.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190162545",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "905362596"
+    },
+    "grants": [
+      {
+        "date": "2023-08-28",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "Picterus Jaundice mHealth platform",
+        "url": "https://cordis.europa.eu/project/id/190162545"
+      },
+      {
+        "date": "2020-04-03",
+        "amountEur": 1663904,
+        "program": "EIC Accelerator pilot",
+        "project": "Picterus",
+        "url": "https://cordis.europa.eu/project/id/946013"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-excess-engineering",
+    "source": "eic",
+    "name": "Excess Engineering",
+    "description": "Electrification of heavy machinery",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/190160802",
+    "location": "Sandnes, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction"
+    ],
+    "year": 2023,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Sandnes",
+      "country": "Norway",
+      "eicId": "890816767"
+    },
+    "grants": [
+      {
+        "date": "2023-11-20",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "Electric Actuator",
+        "url": "https://cordis.europa.eu/project/id/190160802"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nanopower-semiconductor",
+    "source": "eic",
+    "name": "Nanopower Semiconductor",
+    "description": "Intelligent power management integrated circuits for a greener, more efficient Internet of Things",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101145204",
+    "location": "Kristiansand, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Robotics",
+      "Semiconductors"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Kristiansand",
+      "country": "Norway",
+      "eicId": "885318225"
+    },
+    "grants": [
+      {
+        "date": "2024-02-09",
+        "amountEur": 846781,
+        "program": "EIC Accelerator",
+        "project": "NANOPOWER",
+        "url": "https://cordis.europa.eu/project/id/101145204"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-ocean-visuals",
+    "source": "eic",
+    "name": "Ocean Visuals",
+    "description": "Hyper-Spectral Laser Induced Fluorescence LiDAR to detect Submerged Oil over Water in real-time on a molecular level.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101160873",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "924119292"
+    },
+    "grants": [
+      {
+        "date": "2024-06-07",
+        "amountEur": 1839780,
+        "program": "EIC Accelerator",
+        "project": "OWL",
+        "url": "https://cordis.europa.eu/project/id/101160873"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-domore-diagnostics",
+    "source": "eic",
+    "name": "DoMore Diagnostics",
+    "description": "DoMore Diagnostics (DoMore Dx) delivers pioneering diagnostics software that enables personalized cancer treatment in a simple and cost-efficient way.",
+    "logo": "",
+    "website": "https://www.domorediagnostics.com/",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101161792",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "883003805"
+    },
+    "grants": [
+      {
+        "date": "2024-06-27",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator",
+        "project": "Histotype Px",
+        "url": "https://cordis.europa.eu/project/id/101161792"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": [
+      "cdl"
+    ]
+  },
+  {
+    "id": "eic-kitemill",
+    "source": "eic",
+    "name": "Kitemill",
+    "description": "Kitemill is a global leading airborne wind energy (AWE) technology developer founded in 2008, based in Norway.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101189207",
+    "location": "Voss, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2019,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Voss",
+      "country": "Norway",
+      "eicId": "952362200"
+    },
+    "grants": [
+      {
+        "date": "2024-11-28",
+        "amountEur": 2499000,
+        "program": "EIC Accelerator",
+        "project": "AWE-KM2",
+        "url": "https://cordis.europa.eu/project/id/101189207"
+      },
+      {
+        "date": "2019-09-24",
+        "amountEur": 2442116,
+        "program": "SME Instrument Phase 2",
+        "project": "AWE",
+        "url": "https://cordis.europa.eu/project/id/881193"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nadeno-nanoscience",
+    "source": "eic",
+    "name": "Nadeno Nanoscience",
+    "description": "Transformative nanotechnology drug delivery platform enabling eradication of micrometastases in ovarian cancer",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101296865",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2026,
+    "program": "EIC Accelerator",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "881975702"
+    },
+    "grants": [
+      {
+        "date": "2026-05-29",
+        "amountEur": 2499999,
+        "program": "EIC Accelerator",
+        "project": "PACAndTreat",
+        "url": "https://cordis.europa.eu/project/id/101296865"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-polewall",
+    "source": "eic",
+    "name": "Polewall",
+    "description": "Disruptive Free Space Optics solution for small cell backhaul",
+    "logo": "",
+    "website": "http://www.polewall.com",
+    "sourceUrl": "https://cordis.europa.eu/project/id/673868",
+    "location": "Kristiansand, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Kristiansand",
+      "country": "Norway",
+      "eicId": "953698375"
+    },
+    "grants": [
+      {
+        "date": "2015-06-18",
+        "amountEur": 1601791,
+        "program": "SME Instrument Phase 2",
+        "project": "StreetHopper",
+        "url": "https://cordis.europa.eu/project/id/673868"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-elop",
+    "source": "eic",
+    "name": "Elop",
+    "description": "Based on a novel smart design (patent pending) for ultrasonic Image data capture from solid materials like concrete, shall the project develop and implement a fully functional model of a hand held NDT/E (Non-Destructive Testing /Evaluation) instrument.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/698081",
+    "location": "Hamar, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Hamar",
+      "country": "Norway",
+      "eicId": "935460726"
+    },
+    "grants": [
+      {
+        "date": "2015-10-15",
+        "amountEur": 1294626,
+        "program": "SME Instrument Phase 2",
+        "project": "COBRI",
+        "url": "https://cordis.europa.eu/project/id/698081"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-norsk-hummer-drift",
+    "source": "eic",
+    "name": "Norsk Hummer Drift",
+    "description": "Large-scale piloting and market maturation of a novel process for sustainable European lobster aqua- and mariculture",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/698221",
+    "location": "Tustna, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2015,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tustna",
+      "country": "Norway",
+      "eicId": "927103109"
+    },
+    "grants": [
+      {
+        "date": "2015-11-17",
+        "amountEur": 1171299,
+        "program": "SME Instrument Phase 2",
+        "project": "SELAM",
+        "url": "https://cordis.europa.eu/project/id/698221"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-planktonic",
+    "source": "eic",
+    "name": "Planktonic",
+    "description": "Cultivated barnacle offspring – the solution for realizing marine aquaculture growth",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/859055",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "957124415"
+    },
+    "grants": [
+      {
+        "date": "2019-07-10",
+        "amountEur": 1519503,
+        "program": "SME Instrument Phase 2",
+        "project": "MAXIPLAN",
+        "url": "https://cordis.europa.eu/project/id/859055"
+      },
+      {
+        "date": "2016-01-28",
+        "amountEur": 1402975,
+        "program": "SME Instrument Phase 2",
+        "project": "CryoPlankton2",
+        "url": "https://cordis.europa.eu/project/id/711906"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-biovotec",
+    "source": "eic",
+    "name": "Biovotec",
+    "description": "BIOVOTEC aims to pursue a major market opportunity by developing a novel biomaterial based cost-effective wound dressings that can be used for initial treatment of all wounds at risk of delayed or non-healing, reducing the incidence of chronic wounds.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/712445",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Manufacturing"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "936362923"
+    },
+    "grants": [
+      {
+        "date": "2016-02-05",
+        "amountEur": 644288,
+        "program": "SME Instrument Phase 2",
+        "project": "BIOCURE",
+        "url": "https://cordis.europa.eu/project/id/712445"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-abyssus",
+    "source": "eic",
+    "name": "Abyssus",
+    "description": "Large-scale piloting and market maturation of a disruptive technology comprising a fully automatic survey system dramatically reducing the operational cost of handling swarms of autonomous sensornodes",
+    "logo": "",
+    "website": "https://www.abyssus.no",
+    "sourceUrl": "https://cordis.europa.eu/project/id/726849",
+    "location": "Asker, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Asker",
+      "country": "Norway",
+      "eicId": "984756417"
+    },
+    "grants": [
+      {
+        "date": "2016-06-08",
+        "amountEur": 1122024,
+        "program": "SME Instrument Phase 2",
+        "project": "Oceanid",
+        "url": "https://cordis.europa.eu/project/id/726849"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-seram-coatings",
+    "source": "eic",
+    "name": "Seram Coatings",
+    "description": "New generation wear and corrosion coating enabling European industry growth",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/738789",
+    "location": "Porsgrunn, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors"
+    ],
+    "year": 2016,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Porsgrunn",
+      "country": "Norway",
+      "eicId": "927681714"
+    },
+    "grants": [
+      {
+        "date": "2016-11-19",
+        "amountEur": 1968170,
+        "program": "SME Instrument Phase 2",
+        "project": "ThermaSiC",
+        "url": "https://cordis.europa.eu/project/id/738789"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-sfd",
+    "source": "eic",
+    "name": "SFD",
+    "description": "SPG will mature and validate a unique, chemical-free, and cost-effective technology preventing sea lice infestation in salmon farms and contributing to a more sustainable parasite control, with no additional environmental impact.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/756150",
+    "location": "Stavanger, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Agriculture",
+      "Manufacturing"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stavanger",
+      "country": "Norway",
+      "eicId": "918318110"
+    },
+    "grants": [
+      {
+        "date": "2017-02-08",
+        "amountEur": 1761375,
+        "program": "SME Instrument Phase 2",
+        "project": "SPG",
+        "url": "https://cordis.europa.eu/project/id/756150"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-msg-aviation",
+    "source": "eic",
+    "name": "Msg Aviation",
+    "description": "A Novel Solution for Aircraft Washing and De-Icing",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/756435",
+    "location": "Skien, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Defense"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Skien",
+      "country": "Norway",
+      "eicId": "919768551"
+    },
+    "grants": [
+      {
+        "date": "2017-03-03",
+        "amountEur": 2485921,
+        "program": "SME Instrument Phase 2",
+        "project": "Runway-Star",
+        "url": "https://cordis.europa.eu/project/id/756435"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-voca",
+    "source": "eic",
+    "name": "Voca",
+    "description": "OPTILIFT - offshore lifting and logistics",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/767636",
+    "location": "Kristiansand, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Kristiansand",
+      "country": "Norway",
+      "eicId": "934796276"
+    },
+    "grants": [
+      {
+        "date": "2017-05-21",
+        "amountEur": 1539518,
+        "program": "SME Instrument Phase 2",
+        "project": "OptiLift",
+        "url": "https://cordis.europa.eu/project/id/767636"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-codeit",
+    "source": "eic",
+    "name": "CodeIT",
+    "description": "CodeIT Electronic Manufacturing Record Book",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/767138",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "924389146"
+    },
+    "grants": [
+      {
+        "date": "2017-06-19",
+        "amountEur": 1233530,
+        "program": "SME Instrument Phase 2",
+        "project": "eMRB",
+        "url": "https://cordis.europa.eu/project/id/767138"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-otechos",
+    "source": "eic",
+    "name": "Otechos",
+    "description": "First liquid tolerant Centric Reciprocating Compressor enabled to Pump (CRCP)",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101011053",
+    "location": "Tvedestrand, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2017,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tvedestrand",
+      "country": "Norway",
+      "eicId": "930674649"
+    },
+    "grants": [
+      {
+        "date": "2020-11-24",
+        "amountEur": 2314113,
+        "program": "EIC Accelerator pilot",
+        "project": "CRCP",
+        "url": "https://cordis.europa.eu/project/id/101011053"
+      },
+      {
+        "date": "2017-06-09",
+        "amountEur": 1596875,
+        "program": "SME Instrument Phase 2",
+        "project": "CRC",
+        "url": "https://cordis.europa.eu/project/id/767272"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-aquafarm-equipment",
+    "source": "eic",
+    "name": "Aquafarm Equipment",
+    "description": "Novel closed-cage system for high-value marine aquaculture",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778453",
+    "location": "Forde i Hordaland, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Forde i Hordaland",
+      "country": "Norway",
+      "eicId": "924471984"
+    },
+    "grants": [
+      {
+        "date": "2017-07-10",
+        "amountEur": 1880812,
+        "program": "SME Instrument Phase 2",
+        "project": "NEPTUN",
+        "url": "https://cordis.europa.eu/project/id/778453"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-respinor",
+    "source": "eic",
+    "name": "Respinor",
+    "description": "Under Eurostars and Horizon 2020 SME Phase 1 grants, Respinor has developed a first version of DiaMon and initiated clinical studies.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/768260",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "924017248"
+    },
+    "grants": [
+      {
+        "date": "2017-07-11",
+        "amountEur": 2988500,
+        "program": "SME Instrument Phase 2",
+        "project": "DiaMon",
+        "url": "https://cordis.europa.eu/project/id/768260"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-norhard",
+    "source": "eic",
+    "name": "Norhard",
+    "description": "Environmentally efficient full profile drilling solution",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778602",
+    "location": "Tonstad, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tonstad",
+      "country": "Norway",
+      "eicId": "913126476"
+    },
+    "grants": [
+      {
+        "date": "2017-08-09",
+        "amountEur": 1968312,
+        "program": "SME Instrument Phase 2",
+        "project": "ECO-DRILLING",
+        "url": "https://cordis.europa.eu/project/id/778602"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-kcl",
+    "source": "eic",
+    "name": "KCL",
+    "description": "First stabilisation device to enable rotation-free and rotation-controlled lifting and loading of cargo and goods by cranes or helicopters to make transportation more efficient, reliable and safe",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/783518",
+    "location": "Asker, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Asker",
+      "country": "Norway",
+      "eicId": "916555620"
+    },
+    "grants": [
+      {
+        "date": "2017-10-05",
+        "amountEur": 1706338,
+        "program": "SME Instrument Phase 2",
+        "project": "YawSTOP",
+        "url": "https://cordis.europa.eu/project/id/783518"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-dacon",
+    "source": "eic",
+    "name": "Dacon",
+    "description": "Guided (Ultra)sonic Waves for High Performance Deepwater Pipeline Inspection",
+    "logo": "",
+    "website": "https://www.dacon.no",
+    "sourceUrl": "https://cordis.europa.eu/project/id/778998",
+    "location": "Stabekk, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2017,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stabekk",
+      "country": "Norway",
+      "eicId": "998870984"
+    },
+    "grants": [
+      {
+        "date": "2017-11-25",
+        "amountEur": 1006238,
+        "program": "SME Instrument Phase 2",
+        "project": "VERNE",
+        "url": "https://cordis.europa.eu/project/id/778998"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-signicat",
+    "source": "eic",
+    "name": "Signicat",
+    "description": "Trusted online service for identity assurance",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/784247",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "923279854"
+    },
+    "grants": [
+      {
+        "date": "2018-01-10",
+        "amountEur": 1358462,
+        "program": "SME Instrument Phase 2",
+        "project": "IDAaaS",
+        "url": "https://cordis.europa.eu/project/id/784247"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-piql",
+    "source": "eic",
+    "name": "Piql",
+    "description": "In the Piql-GO Phase 2 project we will address and implement the findings of our SME Phase 1 (GA#674422) to enable rapid and successful commercialisation of our Services.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/804477",
+    "location": "Drammen, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Drammen",
+      "country": "Norway",
+      "eicId": "935101923"
+    },
+    "grants": [
+      {
+        "date": "2018-03-16",
+        "amountEur": 1993950,
+        "program": "SME Instrument Phase 2",
+        "project": "Piql-GO",
+        "url": "https://cordis.europa.eu/project/id/804477"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-tocircle-power-systems",
+    "source": "eic",
+    "name": "Tocircle Power Systems",
+    "description": "Waste heat recovery for industrial heat intensive processes",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/805689",
+    "location": "Glomfjord, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Semiconductors",
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Glomfjord",
+      "country": "Norway",
+      "eicId": "915683202"
+    },
+    "grants": [
+      {
+        "date": "2018-04-13",
+        "amountEur": 1138607,
+        "program": "SME Instrument Phase 2",
+        "project": "Hot chips",
+        "url": "https://cordis.europa.eu/project/id/805689"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-hy5",
+    "source": "eic",
+    "name": "Hy5",
+    "description": "A 3D printed, affordable myoelectrical prosthetic hand of personalizeable size for optimal comfort and functionality",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/805900",
+    "location": "Raufoss, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Raufoss",
+      "country": "Norway",
+      "eicId": "910561117"
+    },
+    "grants": [
+      {
+        "date": "2018-04-11",
+        "amountEur": 1431062,
+        "program": "SME Instrument Phase 2",
+        "project": "HelpingHAND",
+        "url": "https://cordis.europa.eu/project/id/805900"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-tag-sensors",
+    "source": "eic",
+    "name": "Tag Sensors",
+    "description": "Improving the global cold chain with cutting-edge temperature monitoring solution",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829943",
+    "location": "Mo I Rana, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Mo I Rana",
+      "country": "Norway",
+      "eicId": "919010787"
+    },
+    "grants": [
+      {
+        "date": "2018-09-13",
+        "amountEur": 1403283,
+        "program": "SME Instrument Phase 2",
+        "project": "SensaSticker",
+        "url": "https://cordis.europa.eu/project/id/829943"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-alginor",
+    "source": "eic",
+    "name": "Alginor",
+    "description": "Demonstration And Commercialisation Of The AORTA-innovation",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101011290",
+    "location": "Haugesund, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2018,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Haugesund",
+      "country": "Norway",
+      "eicId": "927546884"
+    },
+    "grants": [
+      {
+        "date": "2020-11-05",
+        "amountEur": 2494517,
+        "program": "EIC Accelerator pilot",
+        "project": "DACOTA",
+        "url": "https://cordis.europa.eu/project/id/101011290"
+      },
+      {
+        "date": "2018-08-29",
+        "amountEur": 1939263,
+        "program": "SME Instrument Phase 2",
+        "project": "AORTA 2",
+        "url": "https://cordis.europa.eu/project/id/830698"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-retyre",
+    "source": "eic",
+    "name": "reTyre",
+    "description": "ReTyre is a revolutionary tyre system allowing the user to easily adapt their tyres to their immediate needs, greatly improving their experience and safety.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829300",
+    "location": "Trollasen, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trollasen",
+      "country": "Norway",
+      "eicId": "924959312"
+    },
+    "grants": [
+      {
+        "date": "2018-09-26",
+        "amountEur": 752063,
+        "program": "SME Instrument Phase 2",
+        "project": "reinventing the tyre",
+        "url": "https://cordis.europa.eu/project/id/829300"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-adigo-mekatronikk",
+    "source": "eic",
+    "name": "Adigo Mekatronikk",
+    "description": "Weeding robot for precision farming reducing herbicide usage by 95%",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829983",
+    "location": "SKI, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Agriculture"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "SKI",
+      "country": "Norway",
+      "eicId": "968502127"
+    },
+    "grants": [
+      {
+        "date": "2018-09-05",
+        "amountEur": 1690788,
+        "program": "SME Instrument Phase 2",
+        "project": "Asterix",
+        "url": "https://cordis.europa.eu/project/id/829983"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-airthings",
+    "source": "eic",
+    "name": "Airthings",
+    "description": "Long-term testing of airtightness to increase energy efficiency in buildings.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/823073",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "892555104"
+    },
+    "grants": [
+      {
+        "date": "2018-07-25",
+        "amountEur": 1716960,
+        "program": "SME Instrument Phase 2",
+        "project": "LTT",
+        "url": "https://cordis.europa.eu/project/id/823073"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-phi",
+    "source": "eic",
+    "name": "PHI",
+    "description": "Production and Harvest International AS (PHI) is a seafood company with harvesting, processing and refrigeration technology expertise.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829941",
+    "location": "Midsund, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Midsund",
+      "country": "Norway",
+      "eicId": "909102431"
+    },
+    "grants": [
+      {
+        "date": "2018-10-22",
+        "amountEur": 1736000,
+        "program": "SME Instrument Phase 2",
+        "project": "nanoICE",
+        "url": "https://cordis.europa.eu/project/id/829941"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-includeos",
+    "source": "eic",
+    "name": "includeOS",
+    "description": "IncludeOS provides IoT devices with 96% enhanced security and reduced footprint, in an all-in-one concept: OS and application are developed, deployed and run as one thing.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/829668",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "912135233"
+    },
+    "grants": [
+      {
+        "date": "2018-10-22",
+        "amountEur": 1242281,
+        "program": "SME Instrument Phase 2",
+        "project": "includeOS",
+        "url": "https://cordis.europa.eu/project/id/829668"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-northern-tech",
+    "source": "eic",
+    "name": "Northern.Tech",
+    "description": "Securing the worlds connected devices through open source and ease of use",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/822375",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2018,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "917879476"
+    },
+    "grants": [
+      {
+        "date": "2018-11-20",
+        "amountEur": 2076620,
+        "program": "SME Instrument Phase 2",
+        "project": "MENDER",
+        "url": "https://cordis.europa.eu/project/id/822375"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-bondura-technology",
+    "source": "eic",
+    "name": "Bondura Technology",
+    "description": "Market Disruptive Pin Technology for Improving Heavy Machinery Operations and Safety",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/849085",
+    "location": "Bryne, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Bryne",
+      "country": "Norway",
+      "eicId": "921694001"
+    },
+    "grants": [
+      {
+        "date": "2019-02-20",
+        "amountEur": 1093750,
+        "program": "SME Instrument Phase 2",
+        "project": "BTPin",
+        "url": "https://cordis.europa.eu/project/id/849085"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-elliptic-laboratories",
+    "source": "eic",
+    "name": "Elliptic Laboratories",
+    "description": "Scale-up of INNER MAGIC and INNER REFLECTION: Virtual Ultrasound Sensors for Smart Devices.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/849692",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "927997449"
+    },
+    "grants": [
+      {
+        "date": "2019-01-30",
+        "amountEur": 2161247,
+        "program": "SME Instrument Phase 2",
+        "project": "IMIR-UP",
+        "url": "https://cordis.europa.eu/project/id/849692"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-seaweed-solutions",
+    "source": "eic",
+    "name": "Seaweed Solutions",
+    "description": "Launching first large-scale organic seaweed-to-food cultivation and processing in EU",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/849793",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "922917947"
+    },
+    "grants": [
+      {
+        "date": "2019-02-08",
+        "amountEur": 1660881,
+        "program": "SME Instrument Phase 2",
+        "project": "SeaBest",
+        "url": "https://cordis.europa.eu/project/id/849793"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-greenbird-integration-technology",
+    "source": "eic",
+    "name": "Greenbird Integration Technology",
+    "description": "A cloud based integration platform as a service (iPaaS) for data management and operations of smart meters",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/850370",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "905106031"
+    },
+    "grants": [
+      {
+        "date": "2019-01-30",
+        "amountEur": 1875388,
+        "program": "SME Instrument Phase 2",
+        "project": "Metercloud",
+        "url": "https://cordis.europa.eu/project/id/850370"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-zwipe",
+    "source": "eic",
+    "name": "Zwipe",
+    "description": "Zwipe is a WORLD LEADING BIOMETRIC PAYMENT company and has developed the world’s first contact and contactless payment card with an integrated Fingerprint sensor without the need for a battery or a fixed power supply due to our patented energy harvest method.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/849538",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Climate",
+      "Robotics"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "904449050"
+    },
+    "grants": [
+      {
+        "date": "2019-03-29",
+        "amountEur": 2297400,
+        "program": "SME Instrument Phase 2",
+        "project": "ZWIPE",
+        "url": "https://cordis.europa.eu/project/id/849538"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-pre-diagnostics",
+    "source": "eic",
+    "name": "Pre Diagnostics",
+    "description": "A blood based biomarker identifying early Alzheimer Disease's pathology",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/849834",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "917144119"
+    },
+    "grants": [
+      {
+        "date": "2019-05-24",
+        "amountEur": 2355791,
+        "program": "SME Instrument Phase 2",
+        "project": "VERDAD",
+        "url": "https://cordis.europa.eu/project/id/849834"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-nec-oncoimmunity",
+    "source": "eic",
+    "name": "Nec Oncoimmunity",
+    "description": "Machine learning software to design personalized neoantigen vaccines tailored to specific vaccine delivery systems",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/850078",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "934031043"
+    },
+    "grants": [
+      {
+        "date": "2019-04-05",
+        "amountEur": 2200406,
+        "program": "SME Instrument Phase 2",
+        "project": "MEDIVAC",
+        "url": "https://cordis.europa.eu/project/id/850078"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-epiguard",
+    "source": "eic",
+    "name": "EpiGuard",
+    "description": "The Opportunity: Partnering with a world-class design and engineering team, EpiGuard wants to position EpiShuttle as the gold standard for SIUs in the emergency workflow.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/848951",
+    "location": "Gamle Fredrikstad, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Gamle Fredrikstad",
+      "country": "Norway",
+      "eicId": "921019463"
+    },
+    "grants": [
+      {
+        "date": "2019-07-11",
+        "amountEur": 1999375,
+        "program": "SME Instrument Phase 2",
+        "project": "EpiShuttle 2.0",
+        "url": "https://cordis.europa.eu/project/id/848951"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-alva-industries",
+    "source": "eic",
+    "name": "Alva Industries",
+    "description": "Production Method for Ironless Electric Motors",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/873397",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "912415757"
+    },
+    "grants": [
+      {
+        "date": "2019-09-10",
+        "amountEur": 2204965,
+        "program": "SME Instrument Phase 2",
+        "project": "PROMINEL",
+        "url": "https://cordis.europa.eu/project/id/873397"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-mazemap",
+    "source": "eic",
+    "name": "MazeMap",
+    "description": "MazeMap AS are global first-movers and we have developed a unique AI/Machine Learning solution for 1) automating map generation at low-cost and 2) allowing customisation, integration and ownership of the data for customers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/872288",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "918713579"
+    },
+    "grants": [
+      {
+        "date": "2019-09-16",
+        "amountEur": 2071563,
+        "program": "SME Instrument Phase 2",
+        "project": "SmartMap",
+        "url": "https://cordis.europa.eu/project/id/872288"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-future-technology",
+    "source": "eic",
+    "name": "Future Technology",
+    "description": "Subsea Cooler for Offshore Wind HVDC transformer platforms",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/873403",
+    "location": "Sandefjord, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Sandefjord",
+      "country": "Norway",
+      "eicId": "900970242"
+    },
+    "grants": [
+      {
+        "date": "2019-09-24",
+        "amountEur": 2499999,
+        "program": "SME Instrument Phase 2",
+        "project": "COOLWIND",
+        "url": "https://cordis.europa.eu/project/id/873403"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-touchnetix",
+    "source": "eic",
+    "name": "TouchNetix",
+    "description": "AXiom – a first of its kind Human-Machine Interface Chip designed for the automotive industry",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/880726",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "904106834"
+    },
+    "grants": [
+      {
+        "date": "2019-10-25",
+        "amountEur": 2463127,
+        "program": "SME Instrument Phase 2",
+        "project": "HMI4auto",
+        "url": "https://cordis.europa.eu/project/id/880726"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-energynest",
+    "source": "eic",
+    "name": "EnergyNest",
+    "description": "EnergyNest has developed a breakthrough Thermal Battery solution that enables a step-change in improved efficiency, flexibility, and environmental performance for the power and industrial manufacturing sectors.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/859232",
+    "location": "Billingstad, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Manufacturing"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Billingstad",
+      "country": "Norway",
+      "eicId": "937524789"
+    },
+    "grants": [
+      {
+        "date": "2019-11-05",
+        "amountEur": 1435350,
+        "program": "SME Instrument Phase 2",
+        "project": "HEAT2VALUE",
+        "url": "https://cordis.europa.eu/project/id/859232"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-green-sealice-solutions",
+    "source": "eic",
+    "name": "Green Sealice Solutions",
+    "description": "Effective and environmentally friendly mechanical treatment for salmon delousing",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/880470",
+    "location": "Mandal, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Climate",
+      "Agriculture"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Mandal",
+      "country": "Norway",
+      "eicId": "903505046"
+    },
+    "grants": [
+      {
+        "date": "2019-11-11",
+        "amountEur": 1386000,
+        "program": "SME Instrument Phase 2",
+        "project": "DeBug",
+        "url": "https://cordis.europa.eu/project/id/880470"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-minuendo",
+    "source": "eic",
+    "name": "Minuendo",
+    "description": "Hearing protection device with situational awareness and alerts for the Industrial sector",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/946836",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Manufacturing"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "904667688"
+    },
+    "grants": [
+      {
+        "date": "2020-03-26",
+        "amountEur": 781322,
+        "program": "EIC Accelerator pilot",
+        "project": "MINUENDO INDUSTRY",
+        "url": "https://cordis.europa.eu/project/id/946836"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-norwegian-lobster-farm",
+    "source": "eic",
+    "name": "Norwegian Lobster Farm",
+    "description": "Novel Automated System for Farming of European Lobster",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/880911",
+    "location": "Finnoy, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics",
+      "Agriculture"
+    ],
+    "year": 2019,
+    "program": "SME Instrument Phase 2",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Finnoy",
+      "country": "Norway",
+      "eicId": "950361575"
+    },
+    "grants": [
+      {
+        "date": "2019-10-17",
+        "amountEur": 1313113,
+        "program": "SME Instrument Phase 2",
+        "project": "AUTOMARUS",
+        "url": "https://cordis.europa.eu/project/id/880911"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-sensibel",
+    "source": "eic",
+    "name": "sensiBel",
+    "description": "\"sensiBel is a Norwegian deep-tech start-up specialized in optical MEMS microphone technology.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/953378",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "911727833"
+    },
+    "grants": [
+      {
+        "date": "2020-06-05",
+        "amountEur": 2500000,
+        "program": "EIC Accelerator pilot",
+        "project": "OptiMEMS2",
+        "url": "https://cordis.europa.eu/project/id/953378"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-onio",
+    "source": "eic",
+    "name": "ONiO",
+    "description": "ONiO is a Norwegian SME focused on the development of self-powered, battery-free solutions to the IoT market.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101010348",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Robotics",
+      "Semiconductors"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "915828993"
+    },
+    "grants": [
+      {
+        "date": "2020-10-06",
+        "amountEur": 2495500,
+        "program": "EIC Accelerator pilot",
+        "project": "WISE",
+        "url": "https://cordis.europa.eu/project/id/101010348"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-sensocure",
+    "source": "eic",
+    "name": "Sensocure",
+    "description": "Sensocure is an ambitious Norwegian company, established in 2011, to commercialise IscAlert, the World's first implantable micro sensor for the early detection of ischemia.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/960129",
+    "location": "Skoppum, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Robotics"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Skoppum",
+      "country": "Norway",
+      "eicId": "935024129"
+    },
+    "grants": [
+      {
+        "date": "2020-10-15",
+        "amountEur": 1958513,
+        "program": "EIC Accelerator pilot",
+        "project": "IscAlert",
+        "url": "https://cordis.europa.eu/project/id/960129"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-evoy",
+    "source": "eic",
+    "name": "Evoy",
+    "description": "Evoy has developed a breakthrough patented electric propulsion system for boats in the 20-to-40-foot segment, E-G2.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101010233",
+    "location": "Floro, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Data"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Floro",
+      "country": "Norway",
+      "eicId": "898965349"
+    },
+    "grants": [
+      {
+        "date": "2020-11-05",
+        "amountEur": 2313100,
+        "program": "EIC Accelerator pilot",
+        "project": "Electric Voyage",
+        "url": "https://cordis.europa.eu/project/id/101010233"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-innomar",
+    "source": "eic",
+    "name": "Innomar",
+    "description": "Disruptive concept and technology for sustainable fisheries",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101009793",
+    "location": "Fevik, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Foodtech"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Fevik",
+      "country": "Norway",
+      "eicId": "894595305"
+    },
+    "grants": [
+      {
+        "date": "2020-12-04",
+        "amountEur": 2414825,
+        "program": "EIC Accelerator pilot",
+        "project": "SUNFISH",
+        "url": "https://cordis.europa.eu/project/id/101009793"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-wavefoil",
+    "source": "eic",
+    "name": "Wavefoil",
+    "description": "We, at Wavefoil, have developed the first ever retractable bow foils.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101010259",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Logistics"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "903299115"
+    },
+    "grants": [
+      {
+        "date": "2020-12-10",
+        "amountEur": 2110092,
+        "program": "EIC Accelerator pilot",
+        "project": "SmartWings",
+        "url": "https://cordis.europa.eu/project/id/101010259"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-n2-applied",
+    "source": "eic",
+    "name": "N2 Applied",
+    "description": "N2 Applied (N2) is a Norwegian technology company with a mission to fundamentally improve global food production by increasing yield and reducing emissions.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/101008819",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Foodtech"
+    ],
+    "year": 2020,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Oslo",
+      "country": "Norway",
+      "eicId": "897018462"
+    },
+    "grants": [
+      {
+        "date": "2020-11-10",
+        "amountEur": 2302599,
+        "program": "EIC Accelerator pilot",
+        "project": "SmartNitroFarm",
+        "url": "https://cordis.europa.eu/project/id/101008819"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-mode-sensors",
+    "source": "eic",
+    "name": "Mode Sensors",
+    "description": "Mode Sensors developed a revolutionary solution for fluid monitoring, the Re:Balans patch sensor, a non-invasive, connected, disposable and wearable sensor for remote and continuous monitoring of body hydration.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/969065",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Robotics"
+    ],
+    "year": 2021,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "919107884"
+    },
+    "grants": [
+      {
+        "date": "2021-02-17",
+        "amountEur": 2497250,
+        "program": "EIC Accelerator pilot",
+        "project": "ReBalans",
+        "url": "https://cordis.europa.eu/project/id/969065"
+      }
+    ],
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "eic-crayonano",
+    "source": "eic",
+    "name": "CrayoNano",
+    "description": "CrayoNano has developed a completely new UVC LED called SteriLED which will reach these cost-performance targets for the first time, backed by a growing portfolio of market and industry players.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://cordis.europa.eu/project/id/969264",
+    "location": "Trondheim, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2021,
+    "program": "EIC Accelerator pilot",
+    "programSlugs": [
+      "eic"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Trondheim",
+      "country": "Norway",
+      "eicId": "948716358"
+    },
+    "grants": [
+      {
+        "date": "2021-05-31",
+        "amountEur": 2403188,
+        "program": "EIC Accelerator pilot",
+        "project": "SteriLED",
+        "url": "https://cordis.europa.eu/project/id/969264"
+      }
+    ],
     "country": "Norway",
     "alsoIn": []
   }
