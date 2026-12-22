@@ -1929,7 +1929,7 @@
       "yc-winter-2016"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -2568,7 +2568,7 @@
       "yc-winter-2017"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -16516,7 +16516,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Kim Yong-jae, David Joo",
+        "name": "Kim Yong-jae",
+        "role": "CEO",
+        "linkedin": ""
+      },
+      {
+        "name": "David Joo",
         "role": "CEO",
         "linkedin": ""
       }

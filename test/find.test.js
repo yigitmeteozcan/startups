@@ -129,3 +129,14 @@ test('a batch that has not started yet is a batch, not a year somebody joined', 
   assert.deepEqual(N.facts(c, { now }).find(([k]) => k === 'Batch'), ['Batch', '2027']);
   assert.ok(N.facts({ ...c, year: 2026 }, { now }).some(([k, v]) => k === 'Joined' && v === '2026'));
 });
+
+test('a long list of names without roles is not called the founders', () => {
+  const Note = require('../docs/note.js');
+  const names = (n, more = {}) => ({ id: '500-acme', name: 'Acme', source: '500', year: 2025, founders: Array.from({ length: n }, (_, i) => ({ name: `Person ${i}`, ...more })) });
+  assert.deepEqual([Note.team(names(3)).title, Note.team(names(3)).sure], ['Founders', true]);
+  assert.deepEqual([Note.team(names(100)).title, Note.team(names(100)).sure], ['People listed by 500 Global', false]);
+  assert.equal(Note.team(names(9, { linkedin: 'https://www.linkedin.com/in/x' })).sure, true);
+  assert.ok(Note.questions(names(100)).includes('Who are the founders?'));
+  assert.ok(!Note.mail(names(100)).body.includes('Founders:'));
+  assert.ok(Note.note(names(100)).includes('## People listed by 500 Global'));
+});

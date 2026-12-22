@@ -16,7 +16,7 @@
 const { addHttps, cleanTags, collapseSpaces, splitFounderNames, stripUrlSignature } = require('./normalize');
 const { deriveCountry } = require('./data/countries');
 const { isKnownUnicorn, domainOf } = require('./data/unicorns');
-const { cleanText, cleanWebsite, readFounder, readName } = require('./clean');
+const { cleanText, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
 const { SHARED_HOSTS } = require('./shared-hosts');
 
 // Slug used for slice file names (by-industry/fintech.json, ...). Must stay
@@ -87,9 +87,9 @@ function repairFounders(founders, source, notes = []) {
   for (const f of Array.isArray(founders) ? founders : []) {
     if (!f) continue;
     const base = typeof f === 'string' ? { name: f } : f;
-    const names = source === 'alchemist' ? splitFounderNames(base.name) : [collapseSpaces(base.name)];
+    const names = source === 'alchemist' ? splitFounderNames(base.name) : splitPeople(collapseSpaces(base.name));
     for (const listed of names) {
-      const { name, role, note } = readFounder(listed, collapseSpaces(base.role));
+      const { name, role, note } = readFounder(listed, (names.length > 1 && readFounder(listed).role) || collapseSpaces(base.role));
       if (note && !notes.includes(note)) notes.push(note);
       if (!name) continue;
       const entry = repairFounderLinks({
@@ -113,7 +113,12 @@ function repairFounders(founders, source, notes = []) {
       out.push(entry);
     }
   }
-  return out;
+  // "Georges" next to "Georges De Feu": the same line, read twice.
+  return out.filter((f) => {
+    const again = !/\s/.test(f.name) && !f.linkedin && !f.bio && out.some((o) => o !== f && o.name.startsWith(`${f.name} `));
+    if (again && !notes.includes(f.name)) notes.push(f.name);
+    return !again;
+  });
 }
 
 function fixAntlerWebsite(url) {
@@ -137,7 +142,7 @@ function repairCompany(c) {
   if (former.length) out.formerNames = former;
   if (read.acquired) {
     out.isExit = true;
-    if (!out.status) out.status = 'acquired';
+    if (!out.status || out.status === 'active') out.status = 'acquired';
     if (read.acquirer) out.acquirer = read.acquirer;
   }
   // SOSV has a founding "year" of 2018.11.

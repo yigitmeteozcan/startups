@@ -801,6 +801,15 @@ modules["note.js"] = (module, exports, load) => {
     ].filter(([, v]) => v);
   }
 
+  // Who the source names as founders. A portfolio sometimes lists everyone at a
+  // startup there (one has 100 names, no roles or links): those are shown as
+  // what they are, people the source lists.
+  function team(c) {
+    const people = (c.founders || []).filter((f) => f && f.name);
+    const sure = people.length <= 8 || people.some((f) => f.role || f.linkedin);
+    return { people, sure, title: sure ? "Founders" : `People listed by ${accelerator(c.source)}` };
+  }
+
   // What to ask, because the data can't say.
   function questions(c, { now = new Date() } = {}) {
     if (!M.investable(c)) return [];
@@ -808,7 +817,7 @@ modules["note.js"] = (module, exports, load) => {
     if (!(c.rounds || []).length && !(Number(c.totalRaised) > 0)) out.push("How much has it raised so far, and from whom?");
     if (!M.stageOf(c, now.getFullYear()).ids) out.push("What stage is it at?");
     if (!c.teamSize && !c.teamSizeRange) out.push("How big is the team?");
-    if (!(c.founders || []).some((f) => f && f.name)) out.push("Who are the founders?");
+    if (!team(c).people.length || !team(c).sure) out.push("Who are the founders?");
     out.push("Is it raising now, how much and on what terms?");
     return out;
   }
@@ -822,9 +831,9 @@ modules["note.js"] = (module, exports, load) => {
     if (http((c.social || {}).linkedin)) lines.push(`LinkedIn: ${c.social.linkedin}`);
     const s = signals(c, { now });
     if (s.length) lines.push("", "## Signals", ...s.map((x) => `- ${x.text}`));
-    const people = (c.founders || []).filter((f) => f && f.name);
+    const { people, title } = team(c);
     if (people.length) {
-      lines.push("", "## Founders", ...people.map((f) => `- ${[f.name, [f.role, f.active === false && "former"].filter(Boolean).join(", ")].filter(Boolean).join(", ")}${http(f.linkedin) ? `: ${f.linkedin}` : ""}`));
+      lines.push("", `## ${title}`, ...people.map((f) => `- ${[f.name, [f.role, f.active === false && "former"].filter(Boolean).join(", ")].filter(Boolean).join(", ")}${http(f.linkedin) ? `: ${f.linkedin}` : ""}`));
     }
     if ((c.rounds || []).length) {
       lines.push("", "## Known rounds", ...c.rounds.map((r) => `- ${roundText(r).replace(/^Raised /, "")}${(r.investors || []).length ? `, with ${r.investors.join(", ")}` : ""}`), "Rounds: Tech.eu Funding Explorer, CC BY 4.0");
@@ -848,7 +857,7 @@ modules["note.js"] = (module, exports, load) => {
 
   // One startup, for a colleague.
   function mail(c, { now = new Date() } = {}) {
-    const people = (c.founders || []).filter((f) => f && f.name && f.active !== false).slice(0, 4);
+    const people = team(c).sure ? team(c).people.filter((f) => f.active !== false).slice(0, 4) : [];
     const news = signals(c, { now }).slice(0, 3).map((s) => s.text);
     const lines = [c.name, cut(c.description, 260), ""];
     for (const [k, v] of facts(c, { now })) if (!["Website check", "YC partner"].includes(k)) lines.push(`${k}: ${cut(v, 90)}`);
@@ -916,7 +925,7 @@ modules["note.js"] = (module, exports, load) => {
     return out;
   }
 
-  return { signals, formerNames, facts, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  return { signals, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });
 };
 

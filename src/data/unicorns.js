@@ -54,6 +54,11 @@ const DOMAINS = new Set(
     'helionenergy.com', 'oklo.com', 'rigetti.com', 'geckorobotics.com', 'formlabs.com', 'solugen.com',
     'ginkgobioworks.com', 'billiontoone.com', 'athelas.com', 'opentrons.com', 'upsidefoods.com',
     'perfectdayfoods.com', 'notco.ai',
+    // $1B+ valuation reported in the press linked from their YC page (data/news.json)
+    'modelml.com', 'tractian.com', 'blacksmith.sh', 'corgi.com', 'hubble.com', 'anglehealth.com',
+    'afterquery.com', 'emergent.sh', 'goradar.com', 'exa.ai', 'slash.com', 'eightsleep.com',
+    'onebrief.com', 'hightouch.com', 'speak.com', 'apollo.io', 'vendr.com', 'captivateiq.com',
+    'papa.com', 'truepill.com', 'outschool.com', 'prometheusfuels.com',
     // Other notable
     'rappi.com', 'truebill.com', 'mux.com',
   ].map((d) => d.toLowerCase())

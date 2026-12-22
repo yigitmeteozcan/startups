@@ -11319,7 +11319,7 @@
       "yc-winter-2017"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -20843,7 +20843,7 @@
       "yc-summer-2017"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "acquired",
@@ -28000,11 +28000,6 @@
         "name": "Gillian Tee",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "Homage Investor relations Not needed",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -28017,7 +28012,10 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Homage Investor relations Not needed"
+    ]
   },
   {
     "id": "500-hometouch",
@@ -29271,11 +29269,6 @@
         "name": "Ayush Srivastava",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "MoneyTor Finance Team Not needed",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -29288,7 +29281,10 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "MoneyTor Finance Team Not needed"
+    ]
   },
   {
     "id": "500-82-labs",
@@ -31372,11 +31368,6 @@
         "name": "Wong Whei Meng",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "Finance Team Not Needed",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -31389,7 +31380,10 @@
       "country": "Malaysia"
     },
     "country": "Malaysia",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Finance Team Not Needed"
+    ]
   },
   {
     "id": "500-spider-fleet",
@@ -32664,11 +32658,6 @@
         "name": "Andre Gunawan",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "XWork Management Not needed",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -32681,7 +32670,10 @@
       "country": "Indonesia"
     },
     "country": "Indonesia",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "XWork Management Not needed"
+    ]
   },
   {
     "id": "500-souqalmal",
@@ -36926,22 +36918,7 @@
     "totalRaised": 26039581,
     "founders": [
       {
-        "name": "Georges",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Georges De Feu",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Friedrich Shiller Universitat Jena",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Dries",
         "role": "",
         "linkedin": ""
       },
@@ -36951,17 +36928,7 @@
         "linkedin": ""
       },
       {
-        "name": "KU Leuven Belgium",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Elke De Witte",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Ph.D. in Neurolinguistics",
         "role": "",
         "linkedin": ""
       },
@@ -36983,7 +36950,12 @@
     "country": "United States",
     "alsoIn": [],
     "teamNotes": [
-      "School"
+      "School",
+      "Friedrich Shiller Universitat Jena",
+      "KU Leuven Belgium",
+      "Ph.D. in Neurolinguistics",
+      "Georges",
+      "Dries"
     ]
   },
   {
@@ -37064,11 +37036,6 @@
         "linkedin": ""
       },
       {
-        "name": "Stanford Alumni",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Product manager and design background",
         "role": "",
         "linkedin": ""
@@ -37080,16 +37047,6 @@
       },
       {
         "name": "Chief of Security Strategy",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Founder of WhiteHat Security",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Former Chief Security Office",
         "role": "",
         "linkedin": ""
       },
@@ -37123,7 +37080,10 @@
     "teamNotes": [
       "Founders",
       "Queensland University of Technology",
-      "Advisors"
+      "Advisors",
+      "Stanford Alumni",
+      "Founder of WhiteHat Security",
+      "Former Chief Security Office"
     ]
   },
   {
@@ -37298,13 +37258,13 @@
     "totalRaised": 4800000,
     "founders": [
       {
-        "name": "CSN Murthy- CEO",
-        "role": "",
+        "name": "CSN Murthy",
+        "role": "CEO",
         "linkedin": ""
       },
       {
-        "name": "Atul Sharma- CTO",
-        "role": "",
+        "name": "Atul Sharma",
+        "role": "CTO",
         "linkedin": ""
       },
       {
@@ -38279,11 +38239,6 @@
         "name": "Amit Tewari",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "IIT Engineering",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -38296,7 +38251,10 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "IIT Engineering"
+    ]
   },
   {
     "id": "alchemist-salesrep-ai",
@@ -42572,7 +42530,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "김현지, 김슬기",
+        "name": "김현지",
+        "role": "CEO",
+        "linkedin": ""
+      },
+      {
+        "name": "김슬기",
         "role": "CEO",
         "linkedin": ""
       }

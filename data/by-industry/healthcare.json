@@ -7036,7 +7036,7 @@
       "yc-summer-2017"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "acquired",
@@ -9124,7 +9124,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 20,
     "isHiring": false,
     "stage": "Early",
@@ -10664,7 +10664,7 @@
       "yc-summer-2018"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -46960,11 +46960,6 @@
         "name": "Bhavjot Kaur",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "Investor Relations Clinikk Not needed",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -46977,7 +46972,10 @@
       "country": "India"
     },
     "country": "India",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Investor Relations Clinikk Not needed"
+    ]
   },
   {
     "id": "500-clivi",
@@ -47689,11 +47687,6 @@
         "name": "Gillian Tee",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "Homage Investor relations Not needed",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -47706,7 +47699,10 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Homage Investor relations Not needed"
+    ]
   },
   {
     "id": "500-homegp",
@@ -48560,11 +48556,6 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Pilleve Pilleve Team",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Yossuf Albanawi",
         "role": "",
         "linkedin": ""
@@ -48585,7 +48576,10 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Pilleve Pilleve Team"
+    ]
   },
   {
     "id": "500-prevenotics",
@@ -48623,11 +48617,6 @@
         "linkedin": ""
       },
       {
-        "name": "Prevenotics IR",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "황성훈",
         "role": "",
         "linkedin": ""
@@ -48643,7 +48632,10 @@
       "country": "South Korea"
     },
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Prevenotics IR"
+    ]
   },
   {
     "id": "500-public-goods",
@@ -59274,7 +59266,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "김현지, 김슬기",
+        "name": "김현지",
+        "role": "CEO",
+        "linkedin": ""
+      },
+      {
+        "name": "김슬기",
         "role": "CEO",
         "linkedin": ""
       }

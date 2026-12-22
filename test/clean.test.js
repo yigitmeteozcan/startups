@@ -51,6 +51,19 @@ test('founders: titles, letter case, and lines that are not a person', () => {
   assert.deepEqual(repairCompany(c), c, 'running it again changes nothing');
 });
 
+test('founders: schools, mailboxes and past jobs are notes; two people in one line are two people', () => {
+  const people = (names, source = 'alchemist', role = '') => { const c = repairCompany(base({ source, founders: names.map((name) => ({ name, role })) })); assert.deepEqual(repairCompany(c), c, 'running it again changes nothing'); return [c.founders.map((x) => [x.name, x.role].filter(Boolean).join(' | ')), c.teamNotes || []]; };
+  const notes = ['KU Leuven Belgium', 'Ph.D. in Neurolinguistics', 'Stanford MBA.', 'former HP Fellow', 'Co-Founder RUBRIC', 'Founder of WhiteHat Security', 'Northwestern Medical School', 'Principal Systems Engineer', 'Investor Relations Team Not Needed', 'Lemin Inc.', 'H2O IR'];
+  for (const n of notes) assert.deepEqual(people([n], '500'), [[], [n]], n);
+  assert.deepEqual(people(['Georges', 'Georges De Feu']), [['Georges De Feu'], ['Georges']]);
+  assert.deepEqual(people(['Himza — Founder', 'Atul Sharma- CTO', 'Don Ward —former Microsoft', 'Rick Bentley (UC Berkeley', 'Co-CEO and Co-Founder Grigori Dzekon'])[0], ['Himza | Founder', 'Atul Sharma | CTO', 'Don Ward | former Microsoft', 'Rick Bentley | UC Berkeley', 'Grigori Dzekon | Co-CEO and Co-Founder']);
+  assert.deepEqual(people(['Kim Yong-jae, David Joo'], 'sparklabs', 'CEO')[0], ['Kim Yong-jae | CEO', 'David Joo | CEO']);
+  assert.deepEqual(people(['김현지, 김슬기'], 'sparklabs')[0], ['김현지', '김슬기']);
+  assert.deepEqual(people(['Kaveh Azartash, Dhonam Pemba (Co-Founder)'], 'sparklabs', 'CEO')[0], ['Kaveh Azartash | CEO', 'Dhonam Pemba | Co-Founder']);
+  const same = ['Owen Phillips, PhD', 'Thanh Tran, CPA, CMA', 'Preston McGee, Jr.', 'Jasper van Leuven', 'Noah Stanford', 'Mit Patel', 'Anne-Marie Droste', 'Natalia Khosla, MD'];
+  assert.deepEqual(people(same, 'yc'), [same, []]);
+});
+
 test('hiring ends with the startup; facts are shared between portfolios', () => {
   assert.equal(repairCompany(base({ isHiring: true, listed: false })).isHiring, false);
   assert.equal(repairCompany(base({ isHiring: true, status: 'inactive' })).isHiring, false);

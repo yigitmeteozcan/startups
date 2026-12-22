@@ -21776,7 +21776,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 20,
     "isHiring": false,
     "stage": "Early",
@@ -22056,7 +22056,7 @@
       "yc-winter-2018"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -27935,7 +27935,7 @@
       "yc-summer-2018"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -40893,18 +40893,18 @@
     "teamSizeRange": "11-50",
     "founders": [
       {
-        "name": "Co-CEO Charles Stucki",
-        "role": "",
+        "name": "Charles Stucki",
+        "role": "Co-CEO",
         "linkedin": ""
       },
       {
-        "name": "Co-CEO and Co-Founder Grigori Dzekon",
-        "role": "",
+        "name": "Grigori Dzekon",
+        "role": "Co-CEO and Co-Founder",
         "linkedin": ""
       },
       {
-        "name": "Co-Founder and CTO Igor Tarasenko",
-        "role": "",
+        "name": "Igor Tarasenko",
+        "role": "Co-Founder and CTO",
         "linkedin": ""
       }
     ],
@@ -40989,11 +40989,6 @@
         "linkedin": ""
       },
       {
-        "name": "UCLA Anderson School of Management",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "headed Business Development at BellaDati",
         "role": "",
         "linkedin": ""
@@ -41014,7 +41009,10 @@
       "country": "Czechia"
     },
     "country": "Czechia",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "UCLA Anderson School of Management"
+    ]
   },
   {
     "id": "alchemist-safemode",
@@ -41080,17 +41078,7 @@
         "linkedin": ""
       },
       {
-        "name": "Practical engineering degree in Design",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Danny Umansky",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "[B.SC] in Computer Since",
         "role": "",
         "linkedin": ""
       }
@@ -41105,7 +41093,11 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Practical engineering degree in Design",
+      "[B.SC] in Computer Since"
+    ]
   },
   {
     "id": "alchemist-wisdom",
@@ -41131,11 +41123,6 @@
     "teamSizeRange": "1-10",
     "founders": [
       {
-        "name": "Technical CEO.",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Writes about Unicode.",
         "role": "",
         "linkedin": ""
@@ -41153,7 +41140,8 @@
     "country": "United States",
     "alsoIn": [],
     "teamNotes": [
-      "2 prior data startups."
+      "2 prior data startups.",
+      "Technical CEO."
     ]
   },
   {

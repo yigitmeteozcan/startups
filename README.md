@@ -95,17 +95,17 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 
 | Accelerator | Companies | Exits | Exit rate | Unicorns | Countries | Top country | Years | Founder profiles |
 |---|--:|--:|--:|--:|--:|---|---|--:|
-| [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | 897 | 13.9% | 95 | 85 | United States | 2005–2027 | 12,222 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | 558 | 9.8% | 49 | 76 | Japan | — | 0 |
+| [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | 897 | 13.9% | 117 | 85 | United States | 2005–2027 | 12,222 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | 558 | 9.8% | 51 | 76 | Japan | — | 0 |
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | 657 | 12.6% | 27 | 83 | United States | 2007–2026 | 0 |
-| [500 Global](https://500.co/portfolio) | 2,244 | 694 | 30.9% | 18 | 77 | United States | 2009–2026 | 5,239 |
+| [500 Global](https://500.co/portfolio) | 2,244 | 694 | 30.9% | 18 | 77 | United States | 2009–2026 | 5,221 |
 | [Antler](https://www.antler.co/portfolio) | 1,119 | 3 | 0.3% | 2 | 25 | United States | 2018–2026 | 0 |
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 44 | 5.5% | 5 | 50 | United States | 1990–2026 | 1,632 |
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 2 | 0.4% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
-| [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 0 | 34 | United States | 2012–2026 | 1,052 |
+| [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 0 | 34 | United States | 2012–2026 | 1,020 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | 0 | 0.0% | 0 | 12 | United States | 2018–2026 | 656 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | 0 | 0.0% | 0 | 1 | Turkey | — | 0 |
-| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 187 |
+| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 196 |
 | [Founder Institute](https://fi.co/graduates) | 101 | 19 | 18.8% | 1 | 33 | United States | — | 119 |
 
 _Rates reflect what each accelerator publishes: some list every startup they have worked with, others only the ones they invested in, and exits / unicorns are only as complete as each source marks them. Treat this as a starting point, not a ranking._
@@ -118,7 +118,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 - **504** accelerator programs / cohorts
 - **623** industry verticals
 - **120** countries · **104** world regions, across **31** cohort years
-- 🦄 **197** unicorns · 💰 **2,979** exits · 🌱 **29** B Corps · 👤 **22,156** founder profiles
+- 🦄 **221** unicorns · 💰 **2,979** exits · 🌱 **29** B Corps · 👤 **22,115** founder profiles
 - 📦 **191** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness

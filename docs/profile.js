@@ -124,7 +124,7 @@ window.Profile = (() => {
 
     const facts = h("dl", { class: "facts" }, N.facts(c).map(([k, v]) => h("div", {}, h("dt", {}, k), h("dd", {}, v))));
 
-    const people = (c.founders || []).filter((f) => f && f.name);
+    const team = N.team(c);
     const ask = N.questions(c);
     const similar = h("div", {});
     const investors = h("div", {});
@@ -134,7 +134,9 @@ window.Profile = (() => {
       h("div", { class: "p-body" }, head,
         fit && section("Fits your thesis", null, fitReasons(fit.reasons)),
         facts,
-        people.length > 0 && section("Founders", null, h("ul", { class: "people" }, people.map(founder))),
+        team.people.length > 0 && section(team.title, null, team.sure
+          ? h("ul", { class: "people" }, team.people.map(founder))
+          : h("p", { class: "p-note" }, `${team.people.length} names, without saying who founded it: ${team.people.map((f) => f.name).join(", ")}.`)),
         (c.rounds || []).length > 0 && section("Known rounds", extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0"), h("ul", { class: "wk-list" }, c.rounds.map(round))),
         similar, investors,
         ask.length > 0 && section("Ask the founders", null, h("p", { class: "p-note" }, "The data doesn’t say:"), h("ul", { class: "asks" }, ask.map((q) => h("li", {}, q)))),

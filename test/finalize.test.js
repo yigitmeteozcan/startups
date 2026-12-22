@@ -107,3 +107,8 @@ test('an id stays the same when a junk website is cleared', () => {
   const out = finalizeCompanies([co('https://www.frich.co.jp'), co('https://N/A')]);
   assert.deepEqual(out.map((c) => [c.id, c.website]), [['plugandplay-frich-frich-co-jp', 'https://www.frich.co.jp'], ['plugandplay-frich-n', '']]);
 });
+
+test('a name that says it was acquired beats a status nobody updated', () => {
+  const [c] = finalizeCompanies([{ source: 'yc', name: 'Tarjimly (Acquired)', status: 'active', tags: [], founders: [], social: {}, extra: {} }]);
+  assert.deepEqual([c.id, c.status, c.isExit], ['yc-tarjimly-acquired', 'acquired', true]);
+});

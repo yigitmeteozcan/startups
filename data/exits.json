@@ -49269,7 +49269,7 @@
       "yc-summer-2017"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "acquired",
@@ -52152,7 +52152,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "acquired",
     "teamSize": 20,
     "isHiring": false,
     "stage": "Early",
@@ -57301,7 +57301,7 @@
       "yc-summer-2019"
     ],
     "isExit": true,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "acquired",
@@ -81099,11 +81099,6 @@
         "name": "John Lee",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "H2O IR",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -81118,6 +81113,9 @@
     "country": "South Korea",
     "alsoIn": [
       "sparklabs"
+    ],
+    "teamNotes": [
+      "H2O IR"
     ]
   },
   {
@@ -82605,11 +82603,6 @@
         "name": "Gio Stoppiello",
         "role": "",
         "linkedin": ""
-      },
-      {
-        "name": "Newswhip Legal Team",
-        "role": "",
-        "linkedin": ""
       }
     ],
     "social": {
@@ -82623,6 +82616,9 @@
     },
     "country": "Ireland",
     "alsoIn": [],
+    "teamNotes": [
+      "Newswhip Legal Team"
+    ],
     "rounds": [
       {
         "date": "2023-02-14",
@@ -108991,11 +108987,6 @@
         "linkedin": ""
       },
       {
-        "name": "Lemin Inc.",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Koki Shimada",
         "role": "",
         "linkedin": ""
@@ -109018,7 +109009,10 @@
     "country": "United States",
     "alsoIn": [],
     "listed": false,
-    "delistedAt": "2026-12-17"
+    "delistedAt": "2026-12-17",
+    "teamNotes": [
+      "Lemin Inc."
+    ]
   },
   {
     "id": "500-cesanta",
@@ -113144,8 +113138,8 @@
         "linkedin": ""
       },
       {
-        "name": "Sergey Shubenkov (MS Physics",
-        "role": "",
+        "name": "Sergey Shubenkov",
+        "role": "MS Physics",
         "linkedin": ""
       },
       {
@@ -115622,11 +115616,6 @@
         "linkedin": ""
       },
       {
-        "name": "UCLA Anderson School of Management",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "headed Business Development at BellaDati",
         "role": "",
         "linkedin": ""
@@ -115647,7 +115636,10 @@
       "country": "Czechia"
     },
     "country": "Czechia",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "UCLA Anderson School of Management"
+    ]
   },
   {
     "id": "alchemist-cirrosecure-acq-palo-alto-networks",
@@ -115717,17 +115709,7 @@
         "linkedin": ""
       },
       {
-        "name": "Practical engineering degree in Design",
-        "role": "",
-        "linkedin": ""
-      },
-      {
         "name": "Danny Umansky",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "[B.SC] in Computer Since",
         "role": "",
         "linkedin": ""
       }
@@ -115742,7 +115724,11 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Practical engineering degree in Design",
+      "[B.SC] in Computer Since"
+    ]
   },
   {
     "id": "alchemist-roxy",
@@ -115993,13 +115979,7 @@
     "isCurrentSession": false,
     "status": "acquired",
     "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Ex Joost",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -116010,7 +115990,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Ex Joost"
+    ]
   },
   {
     "id": "alchemist-aero-systems-west",
@@ -139485,7 +139468,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Baemoon Jeon, Yonghee Yoo",
+        "name": "Baemoon Jeon",
+        "role": "CEO",
+        "linkedin": ""
+      },
+      {
+        "name": "Yonghee Yoo",
         "role": "CEO",
         "linkedin": ""
       }
@@ -139949,7 +139937,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Kim Yong-jae, David Joo",
+        "name": "Kim Yong-jae",
+        "role": "CEO",
+        "linkedin": ""
+      },
+      {
+        "name": "David Joo",
         "role": "CEO",
         "linkedin": ""
       }
@@ -140075,7 +140068,12 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Choi Si-won, Kim Jae-hong",
+        "name": "Choi Si-won",
+        "role": "CEO",
+        "linkedin": ""
+      },
+      {
+        "name": "Kim Jae-hong",
         "role": "CEO",
         "linkedin": ""
       }

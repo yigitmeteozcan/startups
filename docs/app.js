@@ -493,7 +493,8 @@
     ];
 
     // Founders: photo, name (role) and every public profile link we have.
-    const founders = (c.founders || []).filter((f) => f && f.name).map((f) => {
+    const team = StartupNote.team(c);
+    const founders = (team.sure ? team.people : []).map((f) => {
       const avatarUrl = safeUrl(f.avatar);
       let avatar = null;
       if (avatarUrl) {
@@ -512,7 +513,8 @@
         (f.role || f.active === false) && h("span", { class: "f-role" }, ` (${[f.role, f.active === false && "former"].filter(Boolean).join(", ")})`),
         links.length > 0 && h("span", { class: "f-links" }, links));
     });
-    const founderLine = founders.length ? h("div", { class: "founders" }, founders) : null;
+    const founderLine = founders.length ? h("div", { class: "founders" }, founders)
+      : team.people.length ? h("div", { class: "founders" }, `${team.title}: ${team.people.length} names`) : null;
 
     const former = StartupNote.formerNames(c);
     const soc = c.social || {};

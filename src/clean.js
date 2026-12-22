@@ -82,6 +82,37 @@ const RE_PERSON_PAREN_TITLE = new RegExp(`^(${PERSON})\\s*\\(\\s*(${TITLE}\\b[^)
 // Lines of a team text that were read as people.
 const NOT_A_PERSON = /^https?:|\]?\(?\[?https?:\/\/|^\d|\b(patents?|yrs|years|engineers|funded research|senior member|under 30|semiconductors?|technology|r&d)\b/i;
 
+// Mailbox names, schools, degrees and past jobs from the same kind of text.
+const NOT_A_NAME = [
+  /\b(?:team|alumni|alumn[ai]|alumnus)\b.*$/i,
+  /\bnot needed\b/i,
+  /^(?:former|ex)\s/i,
+  /^(?:Co-?)?Founder(?: of)?\s+[A-Z]{3,}$/,
+  /^(?:co-?)?founder of\s/i,
+  /\b(?:universit(?:y|at|ät|é|eit)|college|institute of|school of|medical school)\b/i,
+  /^(?:KU Leuven|IIT|MIT|Stanford|Harvard|Cornell|UC Berkeley|UCLA)\b.*\b(?:Belgium|Engineering|MBA|CS|PhD)\b\.?$/i,
+  /^(?:ph\.?d\.?|b\.?a\.?|\[?b\.?sc\]?\.?|m\.?sc\.?|mba)\s+(?:in|uc|from|of)\b/i,
+  /\bdegree in\b|\]\s+in\s|\bphd founders\b|\bto date$|\badvisory board$/i,
+  /^(?:principal |senior |lead |software |systems |infra )*engineer$/i,
+  /^technical ceo\.?$/i,
+  /\s(?:inc|llc|ltd|gmbh)\.?$|\sIR$/i,
+];
+const isNotPerson = (s) => NOT_A_PERSON.test(s) || NOT_A_NAME.some((re) => re.test(s));
+// "Co-CEO and Co-Founder Grigori Dzekon", "Himza — Founder", "Atul Sharma- CTO"
+const JOB = '(?:co-?ceo|co-?founder|founder|c[eotpfm]o)';
+const RE_JOBS_THEN_ANY = new RegExp(`^(${JOB}(?:(?: and | & |, )${JOB})*)\\s+(?=\\S+ \\S)`, 'i');
+const RE_DASH_JOB = /^(\p{Lu}[\p{L}'’.]*(?:\s+\p{Lu}[\p{L}'’.]*){0,3})(?:\s+[-–—]\s*|[-–—]\s+)((?:former|ex-|infra|software|co-?founder|founder|engineer|c[eotpfm]o)\b.*)$/iu;
+const RE_IS_A = /^(.+?) is an? ([a-z][a-z ]+)$/;
+const RE_OPEN_PAREN = /^([^()]+?)\s*\(([^()]+)$/;
+
+// "Kim Yong-jae, David Joo" -> two people. "Owen Phillips, PhD" stays one.
+const FULL_NAME = /^(?:\p{Lu}[\p{L}'’.-]*(?:\s+[\p{L}][\p{L}'’.-]*){1,3}|\p{Script=Hangul}{2,4})(?:\s*\([^()]*\))?$/u;
+function splitPeople(value) {
+  const parts = String(value || '').split(/\s*,\s*/).filter(Boolean);
+  const people = parts.length > 1 && parts.every((x) => FULL_NAME.test(x) && !isNotPerson(x) && !new RegExp(`\\b${TITLE}\\b`, 'i').test(x.replace(/\([^()]*\)$/, '')));
+  return people ? parts : [value];
+}
+
 const PARTICLES = new Set(['de', 'da', 'di', 'del', 'dos', 'van', 'von', 'der', 'den', 'la', 'le', 'bin', 'al', 'el', 'y', 'e']);
 const capital = (w) => w.replace(/(^|[-'’])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
 // "frost li" and "LIU YI SHU" -> "Frost Li", "Liu Yi Shu". Mixed case is left alone.
@@ -96,20 +127,26 @@ function nameCase(name) {
 
 // One founder as listed -> { name, role } or { note } when it isn't a person.
 function readFounder(rawName, rawRole = '') {
-  let name = cleanText(rawName).replace(/^_+|_+(?=:|$)/g, '').replace(/\*\*/g, '').replace(/^\[([^\][]+)\]$/, '$1').replace(/\s+/g, ' ').replace(/\s+\.$/, '').trim();
+  let name = cleanText(rawName).replace(/^_+|_+(?=:|$)/g, '').replace(/\*\*/g, '').replace(/^\[([^\][]+)\]$/, '$1').replace(/\s+/g, ' ').replace(/\s+\.$/, '').replace(/[\s,]+$/, '').trim();
   let role = String(rawRole || '').trim();
   if (!name) return { name: '', role };
   let m;
-  if ((m = RE_TITLE_FIRST.exec(name)) && !NOT_A_PERSON.test(m[2])) {
+  if ((m = RE_TITLE_FIRST.exec(name)) && !isNotPerson(m[2])) {
     name = m[2].trim();
     role = role || m[1].replace(/^co-?\s?founders?$/i, 'Co-founder').replace(/^c[a-z]o$/i, (t) => t.toUpperCase());
+  } else if ((m = RE_JOBS_THEN_ANY.exec(name)) && FULL_NAME.test(name.slice(m[0].length)) && !isNotPerson(name.slice(m[0].length))) {
+    role = role || m[1];
+    name = name.slice(m[0].length);
+  } else if ((m = RE_DASH_JOB.exec(name)) || (m = RE_IS_A.exec(name)) || (m = RE_OPEN_PAREN.exec(name))) {
+    name = m[1].trim();
+    role = role || m[2].trim();
   } else if ((m = RE_PERSON_PAREN_TITLE.exec(name)) || (m = RE_PERSON_COMMA_TITLE.exec(name)) || (m = RE_PERSON_THEN.exec(name))) {
     name = m[1].trim();
     role = role || m[2].trim();
-  } else if (RE_ONLY_TITLE.test(name) || NOT_A_PERSON.test(name)) {
+  } else if (RE_ONLY_TITLE.test(name) || isNotPerson(name)) {
     return { note: name };
   }
   return { name: nameCase(name), role };
 }
 
-module.exports = { cleanText, decodeEntities, readName, cleanWebsite, readFounder, nameCase };
+module.exports = { cleanText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };

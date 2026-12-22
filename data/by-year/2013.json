@@ -6130,7 +6130,7 @@
       "yc-winter-2013"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -15864,13 +15864,7 @@
     "isCurrentSession": false,
     "status": "acquired",
     "teamSizeRange": "1-10",
-    "founders": [
-      {
-        "name": "Ex Joost",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
+    "founders": [],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -15881,7 +15875,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "teamNotes": [
+      "Ex Joost"
+    ]
   },
   {
     "id": "alchemist-placements-io",
@@ -17726,8 +17723,13 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Kaveh Azartash, Dhonam Pemba (Co-Founder)",
+        "name": "Kaveh Azartash",
         "role": "CEO",
+        "linkedin": ""
+      },
+      {
+        "name": "Dhonam Pemba",
+        "role": "Co-Founder",
         "linkedin": ""
       }
     ],
