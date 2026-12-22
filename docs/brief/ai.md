@@ -1,7 +1,7 @@
 # Startup brief: AI
 
-Updated 2026-12-22 21:15 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
@@ -11,6 +11,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
 - 2026-12-16: **AI Clearing** (Warsaw, Poland, AI) raised €30M, Series B, from Prudence Ventures, Future Energy Ventures, Movens VC, Vinci. [source](https://funding.tech.eu/deals/2CC78BCD-7228-4B8B-BC06-EF33DED9F0EB)
 - 2026-12-16: **GraceX** (Rome, Italy, AI) raised €7.7M, Pre-Seed, from MamaVentures, United Ventures, Riccardo Zacconi, Vento. [source](https://funding.tech.eu/deals/35B1E460-3C58-4E5E-B4EE-E5431BC34C66)
+
+## US startups that won a government grant (last 30 days)
+
+Nothing new.
 
 ## New startups in accelerators
 

@@ -109,6 +109,7 @@
     ["Match a fund thesis", "thesis.html", "thesis match fit fund"],
     ["Investors and what they back", "investors.html", "investors funds vc backers"],
     ["Funding rounds in Europe", "funding.html", "funding rounds deals raised europe"],
+    ["US startups with a new grant", "funding.html?in=us", "us usa america grants sbir sttr nsf seed fund deep tech raised"],
     ["Hackathons, competitions and calls", "events.html", "hackathons events competitions grants calls deadlines apply"],
     ["Trends", "trends.html", "trends charts statistics numbers insights share"],
     ["This week, ready to post", "week.html", "week digest newsletter linkedin post"],

@@ -57,13 +57,13 @@ window.UI = (() => {
   }
 
   // 3000000 -> "€3M"
-  function euros(n) {
+  function euros(n, sign = "€") {
     const v = Number(n);
     if (!(v > 0)) return "";
     const short = (x) => String(x >= 100 ? Math.round(x) : Math.round(x * 10) / 10);
-    if (v >= 999.5e6) return `€${short(v / 1e9)}B`;
-    if (v >= 999.5e3) return `€${short(v / 1e6)}M`;
-    return `€${Math.max(1, Math.round(v / 1e3))}K`;
+    if (v >= 999.5e6) return `${sign}${short(v / 1e9)}B`;
+    if (v >= 999.5e3) return `${sign}${short(v / 1e6)}M`;
+    return `${sign}${Math.max(1, Math.round(v / 1e3))}K`;
   }
 
   // Dates are plain "YYYY-MM-DD"; read them as UTC so nobody sees the day before.

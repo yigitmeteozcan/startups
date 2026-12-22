@@ -1,7 +1,7 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-22 21:05 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:35 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
@@ -13,6 +13,11 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-16: **Apersys** (Zurich, Switzerland, Healthtech) raised €7.5M, from new shareholders, existing shareholders. [source](https://funding.tech.eu/deals/214995CE-D3C2-4A2C-A839-6C20DF2D1D93)
 - 2026-12-16: **Prescriby** (Reykjavík, Iceland, Healthtech) raised €1.2M, from Festen, Heilsa Kría, Crowberry Capital, Omega. [source](https://funding.tech.eu/deals/23F70569-AF70-4C71-ACE5-CC9870405A35)
 - 2026-12-16: **Doctario** (Munich, Germany, Healthtech) raised €915K, Pre-Seed, from Altitude, Maximilian Greschke, Carla Naumann. [source](https://funding.tech.eu/deals/10241A38-FF07-4AAE-AE1F-146932672F66)
+
+## US startups that won a government grant (last 30 days)
+
+- 2026-12-14: **Segmedix** (Fairport, New York) won $1.2M (SBIR Phase II) for: SI-Powered Prostate MRI Analysis Software. [website](https://segmedix.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2640809)
+- 2026-12-14: **Theracea Pharma** (Tucson, Arizona) won $1.2M (SBIR Phase II) for: Development of 18F-radiotracer Kits for Assessment of Immunotherapy by Positron Emission Tomography. [website](https://theracea.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605196)
 
 ## New startups in accelerators
 

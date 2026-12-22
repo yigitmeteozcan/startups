@@ -519,6 +519,7 @@ function writeDataset(
     projects: readJson(path.join(base, 'projects.json'), []).length,
     launches: readJson(path.join(base, 'launches.json'), []).length,
     indie: readJson(path.join(base, 'indie.json'), []).length,
+    grants: readJson(path.join(base, 'grants.json'), []).length,
   };
   const status = buildSourceStatus(stats.bySource, sourceStatus, prevMeta, stats.generatedAt);
   const meta = buildMeta({
@@ -666,6 +667,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),
+      ...(counts.grants ? { grants: { count: counts.grants, api: url('grants.json'), credit: 'NSF Award Search, public data of the US government', note: 'US startups that won an SBIR or STTR grant of the National Science Foundation since 2024, newest first.' } } : {}),
       ...(counts.indie ? { indie: { count: counts.indie, api: url('indie.json'), note: 'Independent AI startups from the open list awesome-ai-startups (CC0), newest first.' } } : {}),
       ...(counts.launches ? { launches: { count: counts.launches, api: url('launches.json'), note: 'Products shown on Hacker News that sound like a company, in the makers’ own words' } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),

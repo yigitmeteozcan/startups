@@ -10,7 +10,7 @@
   if (!bar) return;
   const EVERY = 5500;
   const REFRESH = 10 * 60 * 1000;
-  const KINDS = { added: "New", round: "Funding", event: "Coming up", raise: "Watch", launch: "Launched", project: "Building", total: "This week", morning: "For you", card: "For you" };
+  const KINDS = { added: "New", round: "Funding", grant: "US grant", event: "Coming up", raise: "Watch", launch: "Launched", project: "Building", total: "This week", morning: "For you", card: "For you" };
   const UNDATED = new Set(["raise", "total", "morning", "card"]);
 
   const store = {

@@ -1,7 +1,7 @@
 # Startup brief: Fintech
 
-Updated 2026-12-22 21:05 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
@@ -12,6 +12,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **SkildMind** (Geneva, Switzerland, Fintech) raised €54K, from FIF Seed Digital. [source](https://funding.tech.eu/deals/621CACAC-3E59-4317-B2A1-B101A09C25C5)
 - 2026-12-16: **Yonder** (London, United Kingdom, Fintech) raised €47M, from Seedcamp, Natwest, RTP Global, Northzone. [source](https://funding.tech.eu/deals/05D62B3D-87EA-4D54-A04F-48A9F8C026C0)
 - 2026-12-16: **GoDutch** (Amsterdam, Netherlands, Fintech) raised €12M, Series A, from Dutch Dragons, Fj Labs, Swan Capital, Luxembourg Finance House. [source](https://funding.tech.eu/deals/1685E467-504D-4BCF-82A2-431BEF990B95)
+
+## US startups that won a government grant (last 30 days)
+
+Nothing new.
 
 ## New startups in accelerators
 

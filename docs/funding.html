@@ -9,13 +9,13 @@
 <meta name="author" content="Paperfinch" />
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#1827aa" />
-<title>European startup funding rounds, updated daily</title>
-<meta name="description" content="Who raised, how much, from whom: European startup funding rounds since 2024, searchable by investor, country, sector and stage, with accelerator-backed companies marked. Free CSV and JSON." />
+<title>Startup funding rounds, updated daily</title>
+<meta name="description" content="Who raised, how much, from whom: startup funding rounds in Europe since 2024 and US startups with a new grant, searchable by investor, place, sector and stage. Free CSV and JSON." />
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/funding.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Startup Portfolios API" />
-<meta property="og:title" content="European startup funding rounds, updated daily" />
-<meta property="og:description" content="Who raised, how much, from whom: European startup funding rounds since 2024, searchable by investor, country, sector and stage, with accelerator-backed companies marked. Free CSV and JSON." />
+<meta property="og:title" content="Startup funding rounds, updated daily" />
+<meta property="og:description" content="Who raised, how much, from whom: startup funding rounds in Europe since 2024 and US startups with a new grant, searchable by investor, place, sector and stage. Free CSV and JSON." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/funding.html" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-funding.png" />
 <meta property="og:image:width" content="1280" />
@@ -63,10 +63,12 @@
 <header class="wrap hero hero-sm">
   <h1>Who just <span class="u">raised.</span></h1>
   <p class="lede">
-    <span>European startup funding rounds since 2024, updated through the day.</span>
-    <span class="quiet">Search by company or investor. Accelerator-backed companies link to their founders.</span>
+    <span data-in="eu">European startup funding rounds since 2024, updated through the day.</span>
+    <span data-in="us" hidden>US startups that won a grant from the National Science Foundation since 2024, and what they build with it.</span>
+    <span class="quiet">Accelerator-backed companies link to their founders.</span>
   </p>
   <div class="stats" id="stats" aria-label="Totals of the rounds shown"></div>
+  <div class="view-switch" id="lists" role="group" aria-label="List"></div>
   <div class="search-row">
     <label class="sr-only" for="q">Search rounds</label>
     <input type="search" id="q" placeholder="Search companies, investors, cities…" autocomplete="off" />
@@ -82,7 +84,7 @@
         <option value="ytd">This year</option>
         <option value="365">Last 12 months</option>
       </select></div>
-    <div class="field"><label for="country">Country</label><select id="country"><option value="">All countries</option></select></div>
+    <div class="field"><label for="country" id="place-label">Country</label><select id="country"><option value="">All countries</option></select></div>
     <div class="field"><label for="sector">Sector</label><select id="sector"><option value="">All sectors</option></select></div>
     <div class="field"><label for="stage">Stage</label><select id="stage"><option value="">All stages</option></select></div>
     <div class="field"><label for="min">Amount</label>
@@ -106,7 +108,7 @@
   <div class="investors" id="investors" hidden></div>
   <div class="toolbar">
     <span class="count toolbar-left" id="count" role="status" aria-live="polite"></span>
-    <div class="toolbar-actions"><button type="button" class="btn btn-ink" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Get this every morning</button><a class="btn" href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml" title="Subscribe in Slack or any feed reader">RSS feed</a><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
+    <div class="toolbar-actions"><button type="button" class="btn btn-ink" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Get this every morning</button><a class="btn" data-in="eu" href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml" title="Subscribe in Slack or any feed reader">RSS feed</a><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading rounds…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
@@ -118,10 +120,12 @@
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>
-    Funding data: <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Every round links to its page there.
+    Rounds in Europe: <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Every round links to its page there.
     Amounts in euros at the ECB rate of the day; we added the accelerator links. Equity, debt and grants are counted together, and undisclosed amounts are left out of totals.
     Something wrong or missing? Tech.eu takes corrections at the address on its site. ·
-    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json">JSON</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv">CSV</a>
+    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json">JSON</a> · <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv">CSV</a><br />
+    Grants in the US: <a href="https://www.nsf.gov/awardsearch/">NSF Award Search</a>, public data of the US government (SBIR and STTR, called America's Seed Fund). What a startup builds is the title of its project; we added sectors and accelerator links. ·
+    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json">JSON</a>
   </p>
 </footer>
 </div>

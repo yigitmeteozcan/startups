@@ -1,12 +1,16 @@
 # Startup brief: Mobility
 
-Updated 2026-12-22 21:05 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
 - 2026-12-16: **Powerdot** (Lisbon, Portugal, Transportation) raised €358M, Debt, from European banks. [source](https://funding.tech.eu/deals/8F50728A-3761-4EEF-B5D3-4D28495C4339)
 - 2026-12-16: **Morpheus Logistik** (Dortmund, Germany, Transportation) raised €10M, from Eisen Fendt, Andreas Schröter, Ralf Rottmann, German state of North Rhine-Westphalia. [source](https://funding.tech.eu/deals/5BFFE573-F52F-479E-AB47-4ED48FE8B772)
+
+## US startups that won a government grant (last 30 days)
+
+Nothing new.
 
 ## New startups in accelerators
 

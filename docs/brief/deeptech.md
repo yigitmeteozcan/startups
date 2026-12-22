@@ -1,7 +1,7 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-22 21:20 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
@@ -14,6 +14,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-16: **MemStera** (Nijmegen, Netherlands, Semiconductors) raised €2.5M, from Province of Gelderland, Positron Ventures, PhotonVentures, PhotonDelta. [source](https://funding.tech.eu/deals/74E8225B-5D7C-471C-91C2-8D039225E9FC)
 - 2026-12-16: **Biomixing** (Seville, Spain, Deeptech) raised €2M, from Fundalogy Unicaja, Clave Capital, Axon Partners Group, Jaime Ventura. [source](https://funding.tech.eu/deals/12DC8315-0410-4C64-83B7-1C71A020A60F)
 - 2026-12-16: **CircuitNinja** (Prague, Czechia, Hardware) raised €600K, Pre-Seed, from Purple Ventures, Miton, BUDETO. [source](https://funding.tech.eu/deals/3B4F1672-7295-4FD5-B328-2E196EA344DF)
+
+## US startups that won a government grant (last 30 days)
+
+Nothing new.
 
 ## New startups in accelerators
 

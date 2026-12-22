@@ -1,13 +1,17 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-22 21:05 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
 - 2026-12-17: **Powersize** (Leamington Spa, United Kingdom, Energy and Defence) raised €529K. [source](https://funding.tech.eu/deals/F939816A-A164-4B0D-B545-03568770DF94)
 - 2026-12-17: **Raven Controls** (Glasgow, United Kingdom, Cybersecurity) raised an undisclosed amount, Growth/Late, from Blue Star Innovation Partners. [source](https://funding.tech.eu/deals/4D8A6BD8-D3BF-411F-8F42-36FAC4DFAABE)
+
+## US startups that won a government grant (last 30 days)
+
+Nothing new.
 
 ## New startups in accelerators
 

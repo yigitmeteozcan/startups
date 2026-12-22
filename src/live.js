@@ -22,7 +22,7 @@ function euros(n) {
 // "Turkey" reads fine after "from"; these need "the".
 const from = (c) => (/^(United|Netherlands|Philippines|Bahamas|Czech Republic|Dominican Republic)/.test(c) ? `the ${c}` : c);
 
-function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], raise = null, labels = {}, now = new Date() }) {
+function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, labels = {}, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - DAYS * 86400000);
   const label = (s) => labels[s] || s;
@@ -67,6 +67,12 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
       url: `funding.html?q=${encodeURIComponent(r.company)}`,
     }));
 
+  // US startups with a new grant; the NSF enters them in batches, so two weeks.
+  const granted = grants.filter((g) => g.date > day(now.getTime() - 14 * 86400000) && g.date <= today && g.amountUsd)
+    .sort((a, b) => ((b.portfolio || []).length > 0) - ((a.portfolio || []).length > 0) || (a.date < b.date ? 1 : -1)).slice(0, 5).map((g) => ({
+      type: 'grant', date: g.date, country: 'United States', count: 1, text: `${g.company} from ${g.state === 'Washington, D.C.' ? g.state : g.state || 'the United States'} won ${euros(g.amountUsd).replace('€', '$')} from the US government`, url: `funding.html?in=us&q=${encodeURIComponent(g.company)}`,
+    }));
+
   // Deadlines and events that are close.
   const soon = day(now.getTime() + 21 * 86400000);
   const next = events
@@ -104,7 +110,7 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
 
   // Take turns, so the bar doesn't read like one long list. What somebody did
   // comes first; with nothing new there is no bar, whatever else there is to say.
-  const queues = [added.slice(0, 10), funded, launched, watch, upcoming, building];
+  const queues = [added.slice(0, 10), funded, launched, watch, granted, upcoming, building];
   const items = [];
   if (added.length || funded.length || upcoming.length) {
     while (items.length < MAX_ITEMS && queues.some((q) => q.length)) for (const q of queues) if (q.length) items.push(q.shift());
@@ -173,7 +179,7 @@ function toFundingFeed(rounds, { labels = {}, now = new Date() } = {}) {
 
 function writeLive(dataDir, input) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')); } catch (_) { return fallback; } };
-  const live = buildLive({ launches: read('launches.json', []), projects: read('projects.json', []), raise: read('raise.json', null), ...input });
+  const live = buildLive({ launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), ...input });
   if ((input.rounds || []).length) fs.writeFileSync(path.join(dataDir, 'funding.xml'), toFundingFeed(input.rounds, input));
   fs.writeFileSync(path.join(dataDir, 'live.json'), `${JSON.stringify(live, null, 1)}\n`);
   return live;

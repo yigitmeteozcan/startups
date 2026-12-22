@@ -1,6 +1,8 @@
 "use strict";
-// Funding rounds page: data/funding.json (Tech.eu Funding Explorer, CC BY 4.0),
-// with the rounds of companies in this dataset linked to their profile.
+// Funding rounds page, two lists: every round in Europe (data/funding.json,
+// Tech.eu Funding Explorer, CC BY 4.0) and US startups that won a grant of the
+// National Science Foundation (data/grants.json). Companies in this dataset are
+// linked to their profile.
 
 (() => {
   const { $, h, extLink, getJson, euros, at, iso, fmt, today, download, csv, fold, pager, DAY } = window.UI;
@@ -15,6 +17,20 @@
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
     baobab: "Baobab Network", eic: "EIC Accelerator (EU)",
   };
+  // Sums are never mixed: one list is in euros, the other in dollars.
+  const LISTS = {
+    eu: {
+      file: "funding.json", tab: "Rounds in Europe", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
+      money: (n) => euros(n), sum: "disclosed", mid: "median round", find: "Search companies, investors, cities…", sourceTitle: (r) => `Tech.eu Funding Explorer${r.reportedBy ? `, reported by ${r.reportedBy}` : ""}`,
+    },
+    us: {
+      file: "grants.json", tab: "US startup grants", noun: ["grant", "grants"], place: (r) => r.state, placeName: ["State", "All states"], stages: ["SBIR Phase I", "SBIR Phase II", "STTR Phase I", "STTR Phase II"],
+      money: (n) => euros(n, "$"), sum: "granted", mid: "typical grant", find: "Search companies, technologies, cities…", sourceTitle: () => "The award at the National Science Foundation",
+    },
+  };
+  const loaded = {};
+  let list = "eu";
+  let L = LISTS.eu;
   let rounds = [];
   let hay = [];
   let filtered = [];
@@ -41,12 +57,12 @@
     filtered = rounds.filter((r, i) =>
       terms.every((t) => hay[i].includes(t)) &&
       (!from || r.date >= from) &&
-      (!s.country || r.country === s.country) &&
+      (!s.country || L.place(r) === s.country) &&
       (!s.sector || r.sectors.includes(s.sector)) &&
       (!s.stage || r.stage === s.stage) &&
-      (!min || (r.amountEur || 0) >= min) &&
+      (!min || r.amount >= min) &&
       (!backed || (r.portfolio || []).length > 0));
-    if (s.sort === "amount") filtered.sort((a, b) => (b.amountEur || 0) - (a.amountEur || 0));
+    if (s.sort === "amount") filtered.sort((a, b) => b.amount - a.amount);
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
     render(pages);
@@ -54,26 +70,26 @@
   }
 
   function render(pages) {
-    const sizes = filtered.map((r) => r.amountEur).filter(Boolean).sort((a, b) => a - b);
+    const sizes = filtered.map((r) => r.amount).filter(Boolean).sort((a, b) => a - b);
     const stat = (v, label) => h("div", { class: "stat" }, h("b", {}, v), h("span", {}, label));
     $("stats").replaceChildren(
-      stat(filtered.length.toLocaleString(), "rounds"),
-      stat(euros(sizes.reduce((a, b) => a + b, 0)) || "–", "disclosed"),
-      stat(sizes.length ? euros(sizes[Math.floor((sizes.length - 1) / 2)]) : "–", "median round"),
+      stat(filtered.length.toLocaleString(), L.noun[1]),
+      stat(L.money(sizes.reduce((a, b) => a + b, 0)) || "–", L.sum),
+      stat(sizes.length ? L.money(sizes[Math.floor((sizes.length - 1) / 2)]) : "–", L.mid),
       stat(filtered.filter((r) => (r.portfolio || []).length).length.toLocaleString(), "accelerator-backed"),
     );
-    $("count").textContent = `${filtered.length.toLocaleString()} ${filtered.length === 1 ? "round" : "rounds"}`;
+    $("count").textContent = `${filtered.length.toLocaleString()} ${L.noun[filtered.length === 1 ? 0 : 1]}`;
     $("btn-csv").disabled = !filtered.length;
 
     // Who invests most in what is on screen: click one to see their rounds.
     const inv = new Map();
-    for (const r of filtered) for (const x of r.investors) inv.set(x, (inv.get(x) || 0) + 1);
+    if (list === "eu") for (const r of filtered) for (const x of r.investors) inv.set(x, (inv.get(x) || 0) + 1);
     const top = [...inv.entries()].filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, 10);
     $("investors").hidden = !top.length;
     $("investors").replaceChildren(h("span", { class: "inv-label" }, "Most active investors"), ...top.map(([name, n]) => investorButton(name, n)));
 
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
-    $("results").replaceChildren(...(slice.length ? window.Tips.between(["news", "more", "lp", "note"], slice.map(row), 8) : [h("div", { class: "loading" }, "No rounds match.", h("small", {}, "Try a longer period or remove a filter."))]));
+    $("results").replaceChildren(...(slice.length ? window.Tips.between(["news", "more", "lp", "note"], slice.map(row), 8) : [h("div", { class: "loading" }, `No ${L.noun[1]} match.`, h("small", {}, "Try a longer period or remove a filter."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(pages); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
   }
 
@@ -84,20 +100,21 @@
   }
 
   function row(r) {
-    const where = [r.city, r.country].filter(Boolean).join(", ");
-    const people = r.investors.flatMap((x, i) => [i ? ", " : null, investorButton(x)]);
+    const where = [r.city, L.place(r)].filter((x, i, all) => x && !(i && x.startsWith(`${all[0]},`))).join(", ");
+    const people = list === "us" ? [] : r.investors.flatMap((x, i) => [i ? ", " : null, investorButton(x)]);
     const ours = (r.portfolio || []).length > 0;
     return h("article", { class: "round" },
       h("time", { datetime: r.date }, fmt(r.date)),
       h("div", { class: "round-main" },
-        h("div", { class: "name" }, extLink(r.companyUrl || r.url, r.company),
+        h("div", { class: "name" }, extLink(r.companyUrl || r.site || r.url, r.company),
           ours && h("a", { class: "badge b-new", href: `startup.html?${new URLSearchParams({ id: r.portfolio[0] })}`, title: "Founders, links and startups like it" }, `${(r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", ")} →`)),
+        r.summary && h("p", { class: "round-what" }, r.summary),
         h("div", { class: "meta" }, where && h("span", {}, where), r.sectors.map((s) => h("span", { class: "chip" }, s))),
-        r.investors.length > 0 && h("div", { class: "round-inv" }, people)),
+        people.length > 0 && h("div", { class: "round-inv" }, people)),
       h("div", { class: "round-side" },
-        h("b", { class: r.amountEur ? "" : "undisclosed" }, r.amountEur ? euros(r.amountEur) : "Undisclosed"),
+        h("b", { class: r.amount ? "" : "undisclosed" }, r.amount ? L.money(r.amount) : "Undisclosed"),
         h("span", {}, r.stage || "Round"),
-        extLink(r.url, "Source", { title: `Tech.eu Funding Explorer${r.reportedBy ? `, reported by ${r.reportedBy}` : ""}` })));
+        extLink(r.url, "Source", { title: L.sourceTitle(r) })));
   }
 
   function readUrl() {
@@ -112,6 +129,7 @@
   }
   function writeUrl(push) {
     const p = new URLSearchParams();
+    if (list !== "eu") p.set("in", list);
     if ($("q").value.trim()) p.set("q", $("q").value.trim());
     for (const id of SELECTS) if ($(id).value) p.set(id, $(id).value);
     if (backed) p.set("backed", "1");
@@ -130,20 +148,53 @@
   $("backed").addEventListener("click", () => { setBacked(!backed); apply(); });
   $("reset").addEventListener("click", () => { $("q").value = ""; for (const id of SELECTS) $(id).value = ""; setBacked(false); apply(); });
   $("filters-btn").addEventListener("click", () => $("filters-btn").setAttribute("aria-expanded", String($("filters").classList.toggle("open"))));
-  addEventListener("popstate", () => { readUrl(); apply(true); });
-  $("btn-csv").addEventListener("click", () => download(`funding-rounds-${iso(today())}.csv`, "text/csv;charset=utf-8", "\ufeff", csv([
+  addEventListener("popstate", () => show(listOf(), true));
+  $("lists").append(...Object.entries(LISTS).map(([k, x]) => h("button", { type: "button", class: "seg", "data-list": k, "aria-pressed": "false" }, x.tab)));
+  $("lists").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-list]");
+    if (b && b.dataset.list !== list) show(b.dataset.list);
+  });
+  $("btn-csv").addEventListener("click", () => download(`${list === "us" ? "us-startup-grants" : "funding-rounds"}-${iso(today())}.csv`, "text/csv;charset=utf-8", "\ufeff", csv(list === "us" ? [
+    ["Date", "Company", "What it builds", "State", "City", "Sectors", "Grant", "Amount (USD)", "Website", "Accelerators", "Link", "Source"],
+    ...filtered.map((r) => [r.date, r.company, r.summary, r.state, r.city, r.sectors.join(", "), r.stage, r.amount || "", r.site || "", (r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", "), r.url, r.source]),
+  ] : [
     ["Date", "Company", "Country", "City", "Sectors", "Stage", "Amount (EUR)", "Investors", "Accelerators", "Link", "Source"],
     ...filtered.map((r) => [r.date, r.company, r.country, r.city, r.sectors.join(", "), r.stage, r.amountEur || "", r.investors.join(", "), (r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", "), r.url, r.source]),
   ])));
 
-  getJson("funding.json").then((data) => {
-    rounds = data.filter((r) => r && r.company && !Number.isNaN(at(r.date)));
-    hay = rounds.map((r) => fold([r.company, r.city, r.country, r.stage, r.sectors.join(" "), r.investors.join(" | ")].join("\n")));
-    fill("country", counts((r) => r.country));
-    fill("sector", counts((r) => r.sectors));
-    const byStage = new Map(counts((r) => r.stage));
-    fill("stage", STAGES.filter((s) => byStage.has(s)).map((s) => [s, byStage.get(s)]));
-    readUrl();
-    apply(true);
-  }).catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the rounds.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));
+  const listOf = () => (new URLSearchParams(location.search).get("in") === "us" ? "us" : "eu");
+
+  // Show one of the two lists: from the address, or empty filters after a click.
+  async function show(which, fromUrl) {
+    list = which;
+    L = LISTS[which];
+    document.querySelectorAll("[data-list]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.list === which)));
+    document.querySelectorAll("[data-in]").forEach((el) => { el.hidden = el.dataset.in !== which; });
+    try {
+      if (!loaded[which]) {
+        $("results").replaceChildren(h("div", { class: "loading" }, `Loading ${L.noun[1]}…`));
+        const data = await getJson(L.file);
+        loaded[which] = data.filter((r) => r && r.company && !Number.isNaN(at(r.date))).map((r) => ({ ...r, amount: r.amountEur || r.amountUsd || 0 }));
+      }
+      if (list !== which) return; // another tab was clicked meanwhile
+      rounds = loaded[which];
+      hay = rounds.map((r) => fold([r.company, r.city, L.place(r), r.country, r.stage, r.summary, r.sectors.join(" "), r.investors.join(" | ")].join("\n")));
+      $("place-label").textContent = L.placeName[0];
+      $("country").replaceChildren(h("option", { value: "" }, L.placeName[1]));
+      $("sector").replaceChildren(h("option", { value: "" }, "All sectors"));
+      $("stage").replaceChildren(h("option", { value: "" }, which === "us" ? "All grants" : "All stages"));
+      for (const o of $("min").options) if (o.value) o.textContent = `${L.money(o.value)} or more`;
+      $("q").placeholder = L.find;
+      fill("country", counts(L.place));
+      fill("sector", counts((r) => r.sectors));
+      const byStage = new Map(counts((r) => r.stage));
+      fill("stage", L.stages.filter((s) => byStage.has(s)).map((s) => [s, byStage.get(s)]));
+      if (fromUrl) readUrl();
+      else { for (const id of SELECTS) if (["country", "sector", "stage"].includes(id)) $(id).value = ""; page = 0; }
+      apply(fromUrl);
+    } catch (err) {
+      $("results").replaceChildren(h("div", { class: "loading" }, `Couldn't load the ${L.noun[1]}.`, h("small", {}, `${err.message}. Check your connection and refresh the page.`)));
+    }
+  }
+  show(listOf(), true);
 })();

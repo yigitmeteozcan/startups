@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // `npm run fetch:live` — the quick update that runs several times a day between
-// the daily full builds: new funding rounds, hackathons and funding calls,
+// the daily full builds: new funding rounds, US grants, hackathons and funding calls,
 // hackathon winners on GitHub, launches on Hacker News, and the lines in the live bar. The company files are only read.
 
 const path = require('path');
@@ -9,6 +9,7 @@ const { updateEvents } = require('../src/events');
 const { updateProjects } = require('../src/projects');
 const { updateLaunches } = require('../src/launches');
 const { updateIndie } = require('../src/indie');
+const { updateGrants } = require('../src/grants');
 const { writeLive } = require('../src/live');
 const { writeFunds } = require('../src/funds');
 const { writeDigest } = require('../src/digest');
@@ -27,6 +28,7 @@ async function main() {
     updateEvents({ rootDir }),
     updateProjects({ rootDir }).catch((err) => console.log(`::warning::Early projects were not updated: ${err.message}`)),
     updateLaunches({ rootDir, companies }).catch((err) => console.log(`::warning::Hacker News launches were not updated: ${err.message}`)),
+    updateGrants({ rootDir, companies }).catch((err) => console.log(`::warning::US grants were not updated: ${err.message}`)),
     updateIndie({ rootDir, companies }).catch((err) => console.log(`::warning::Independent AI startups were not updated: ${err.message}`)),
   ]);
   const live = writeLive(path.join(rootDir, 'data'), { companies, rounds, events, labels: SOURCE_LABELS });

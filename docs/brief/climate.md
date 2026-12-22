@@ -1,7 +1,7 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-22 21:05 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
@@ -17,6 +17,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-16: **Qvantum** (Stockholm, Sweden, Energy) raised €30M, Series D+, from IMAS Foundation, Thomas Von Koch. [source](https://funding.tech.eu/deals/9F7305B6-B6DC-44E6-9C29-6E31AF9E475C)
 - 2026-12-16: **SKAIY** (Southampton, United Kingdom, Energy) raised €2.9M, from ACF investors, Green Angel Ventures, Ascension Ventures, Granpool Ventures. [source](https://funding.tech.eu/deals/DFA16905-5B35-4512-AAC7-08B4208C9007)
 - 2026-12-16: **Next-Gen Leather** (Madrid, Spain, Cleantech) raised €2.6M, from BeAble Capital. [source](https://funding.tech.eu/deals/F9E13CA2-B6F4-48F0-9DE0-1BC050471AE3)
+
+## US startups that won a government grant (last 30 days)
+
+Nothing new.
 
 ## New startups in accelerators
 

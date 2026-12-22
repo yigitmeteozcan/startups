@@ -1,11 +1,15 @@
 # Startup brief: Software
 
-Updated 2026-12-22 21:05 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:35 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
 - 2026-12-22: **OASYS NOW** (Delft, Netherlands, Legaltech) raised €3M, Seed, from Egas Holding, TenNine.vc, Carmen van Vilsteren, AtVenture. [source](https://funding.tech.eu/deals/5F03BC99-2162-4B6E-AF52-EA7F4DEF67A6)
+
+## US startups that won a government grant (last 30 days)
+
+- 2026-12-14: **Theracea Pharma** (Tucson, Arizona) won $1.2M (SBIR Phase II) for: Development of 18F-radiotracer Kits for Assessment of Immunotherapy by Positron Emission Tomography. [website](https://theracea.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605196)
 
 ## New startups in accelerators
 

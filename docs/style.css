@@ -352,6 +352,7 @@ input::placeholder { color: var(--quiet); }
 .bar .btn, .bar .seg { padding-top: 7px; padding-bottom: 7px; font-size: 13px; }
 .bar .btn { padding-left: 12px; padding-right: 12px; }
 #btn-clear:disabled { display: none; }
+.hero > .view-switch { justify-self: start; align-self: flex-start; width: fit-content; max-width: 100%; margin-bottom: 10px; }
 .view-switch { display: inline-flex; border: 1px solid var(--line2); background: var(--card); }
 .seg { background: transparent; color: var(--label); border: 0; padding: 8px 16px; font: inherit; font-size: 13.5px; font-weight: 500; cursor: pointer; }
 .seg + .seg { border-left: 1px solid var(--line2); }
@@ -798,8 +799,8 @@ textarea::placeholder { color: var(--quiet); }
   .brief-more > * { flex: 1 1 44%; max-width: none; }
   .brief-more input { flex-basis: 100%; }
   .brief-more #since { flex-basis: 44%; }
-  :is(#results-by, #types) { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
-  :is(#results-by, #types) .seg { flex: none; }
+  :is(#results-by, #types, #lists) { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  :is(#results-by, #types, #lists) .seg { flex: none; }
   .lists-row .view-switch { width: 100%; }
   .lists-row .seg { flex: 1; padding: 8px 6px; }
   .fit-row .view-switch { width: 100%; }

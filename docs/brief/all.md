@@ -1,7 +1,7 @@
 # Startup brief: Everything
 
-Updated 2026-12-22 21:20 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0.
+Updated 2026-12-22 21:35 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
 
@@ -26,6 +26,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-18: **Selma Finance** (Helsinki, Switzerland, Fintech) raised €1.3M, from Republic Europe. [source](https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692)
 - 2026-12-18: **Lyyli AI** (Mikkeli, Finland, Software) raised €160K, Pre-Seed, from Gorilla Capital, South Savo Growth Fund, Expion Oy. [source](https://funding.tech.eu/deals/47EEB11E-0059-434D-A22A-DAE75C5BBC3A)
 - And 41 more: https://yigitmeteozcan.github.io/startups/funding.html
+
+## US startups that won a government grant (last 30 days)
+
+- 2026-12-21: **Underlying Pathos** (Sacramento, California) won $293K (SBIR Phase I) for: Closed-Loop Neuro-Linguistic Modeling for Real-Time Error Detection and Decision-Support Under Extreme Pressure. [website](https://underlyingpathos.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2638005)
+- 2026-12-14: **Segmedix** (Fairport, New York) won $1.2M (SBIR Phase II) for: SI-Powered Prostate MRI Analysis Software. [website](https://segmedix.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2640809)
+- 2026-12-14: **Theracea Pharma** (Tucson, Arizona) won $1.2M (SBIR Phase II) for: Development of 18F-radiotracer Kits for Assessment of Immunotherapy by Positron Emission Tomography. [website](https://theracea.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605196)
 
 ## New startups in accelerators
 
