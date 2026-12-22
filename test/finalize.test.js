@@ -37,6 +37,27 @@ test('founders: duplicates merged without losing roles or LinkedIn', () => {
   assert.equal(twins.length, 2);
 });
 
+test('founder links: address typos fixed, other links moved to their own field, nothing lost', () => {
+  const fix = (linkedin, more = {}) => { const [f] = repairFounders([{ name: 'Ada', role: '', linkedin, ...more }], 'yc'); return [f.linkedin, f.github || f.twitter || f.website || '']; };
+  assert.deepEqual(fix('http://linkedin/in/ada'), ['https://www.linkedin.com/in/ada', '']);
+  assert.deepEqual(fix('https://htttp://ca.linkedin.com/in/ada'), ['https://www.linkedin.com/in/ada', '']);
+  assert.deepEqual(fix('https://linked.in/in/ada'), ['https://www.linkedin.com/in/ada', '']);
+  assert.deepEqual(fix('https://www.google.com/url?sa=t&url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fada&usg=x'), ['https://www.linkedin.com/in/ada', '']);
+  assert.deepEqual(fix('https://github.com/ada'), ['', 'https://github.com/ada']);
+  assert.deepEqual(fix('https://x.com/ada'), ['', 'https://x.com/ada']);
+  assert.deepEqual(fix('https://ada.dev'), ['', 'https://ada.dev']);
+  assert.deepEqual(fix('https://null'), ['', '']);
+  for (const ok of ['https://linkedin.com/in/ada', 'https://pk.linkedin.com/in/ada', 'http://lnkd.in/k69', 'https://Paul Alan']) assert.equal(fix(ok)[0], ok);
+  assert.equal(repairFounders([{ name: 'Ada', linkedin: 'https://ada.dev', website: 'https://ada.org' }], 'yc')[0].linkedin, 'https://ada.dev', 'never overwrites a link');
+});
+
+test('names lose leftover punctuation, not their own; years are whole', () => {
+  const name = (n) => repairCompany(base({ name: n })).name;
+  assert.deepEqual(['Relive -', 'Samaria Inc Ltd,', 'Adsmom Inc.,', 'Warmly,', 'PAUI \u200b', 'A - B'].map(name), ['Relive', 'Samaria Inc Ltd', 'Adsmom Inc.', 'Warmly,', 'PAUI', 'A - B']);
+  assert.equal(repairCompany(base({ year: 2018.11 })).year, 2018);
+  assert.equal(repairCompany(base({ year: '' })).year, '');
+});
+
 test('Alchemist double-spaced names become two founders', () => {
   const out = repairFounders([{ name: 'Edith Harbaugh  John Kodumal', role: '', linkedin: '' }], 'alchemist');
   assert.deepEqual(out.map((f) => f.name), ['Edith Harbaugh', 'John Kodumal']);

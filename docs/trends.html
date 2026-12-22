@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Strict CSP: only our own scripts and styles; data comes from GitHub / jsDelivr. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="author" content="Paperfinch" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#1827aa" />
+<title>Startup trends: sectors, countries, rounds and exits | Startup Portfolios</title>
+<meta name="description" content="What accelerators pick, where new startups come from, what became of them and how much is raised in Europe. Interactive charts from open data, counted again every day." />
+<link rel="canonical" href="https://yigitmeteozcan.github.io/startups/trends.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Startup Portfolios API" />
+<meta property="og:title" content="What’s changing in startups" />
+<meta property="og:description" content="What accelerators pick, where new startups come from, what became of them and how much is raised in Europe. Interactive charts from open data, counted again every day." />
+<meta property="og:url" content="https://yigitmeteozcan.github.io/startups/trends.html" />
+<meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-trends.png" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="640" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="style.css" />
+<script src="ui.js" defer></script>
+<script src="match.js" defer></script>
+<script src="find.js" defer></script>
+<script src="desk.js" defer></script>
+<script src="live.js" defer></script>
+<script src="trends.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#cohorts">Skip to results</a>
+<div class="menubar" id="menubar">
+  <a class="mb-brand" href="./"><span class="glyph" aria-hidden="true"></span><b>Startup Portfolios</b></a>
+  <nav class="mb-nav" aria-label="Sections">
+    <a href="./">Startups</a>
+    <a href="thesis.html">Thesis match</a>
+    <a href="investors.html">Investors</a>
+    <a href="funding.html">Funding rounds</a>
+    <a href="events.html">Hackathons &amp; calls</a>
+    <a href="trends.html" aria-current="page">Trends</a>
+    <a href="week.html">This week</a>
+  </nav>
+  <div class="mb-side">
+    <a class="mb-link" href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
+    <a class="mb-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star<span> on GitHub</span></a>
+  </div>
+</div>
+<aside class="live" id="live" aria-label="Latest changes"></aside>
+<div class="sheet">
+<span class="fold" aria-hidden="true"></span>
+<header class="wrap hero hero-sm">
+  <h1>What’s changing in <span class="u">startups.</span></h1>
+  <p class="lede"><span>What accelerators pick, where founders build and how much they raise, counted again every day.</span></p>
+  <div class="t-tiles" id="stats" aria-label="Headline numbers"></div>
+</header>
+
+<main class="wrap t-page">
+  <section aria-labelledby="t-cohorts">
+    <div class="t-head">
+      <h2 id="t-cohorts">Accelerator startups</h2>
+      <label class="t-pick">Accelerator <select id="source"><option value="all">All accelerators</option></select></label>
+    </div>
+    <div class="t-grid" id="cohorts" tabindex="-1"><div class="loading">Loading the trends…</div></div>
+  </section>
+
+  <section id="eu" aria-labelledby="t-europe">
+    <div class="t-head">
+      <h2 id="t-europe">Money in Europe</h2>
+      <div class="view-switch" role="group" aria-label="Measure">
+        <button type="button" class="seg" id="m-rounds" aria-pressed="true">Rounds</button>
+        <button type="button" class="seg" id="m-eur" aria-pressed="false">Money</button>
+      </div>
+      <label class="t-pick">Country <select id="country"><option value="all">All of Europe</option></select></label>
+    </div>
+    <div class="t-grid" id="europe"></div>
+  </section>
+
+  <section id="side" aria-labelledby="t-board">
+    <div class="t-head"><h2 id="t-board">Accelerators side by side</h2></div>
+    <div id="board"></div>
+    <p class="t-note">Older programs have had more time for exits, so compare exit rates with the starting year in mind.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="made">
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b></a>
+    <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
+  </div>
+  <p>
+    Startups are counted from the accelerators’ own portfolio pages, rounds from the <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), Europe since 2024.
+    Every number is in <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/trends.json">trends.json</a>, free to reuse.
+  </p>
+</footer>
+</div>
+</body>
+</html>

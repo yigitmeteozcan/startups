@@ -9,6 +9,7 @@ const { updateEvents } = require('../src/events');
 const { writeLive } = require('../src/live');
 const { writeFunds } = require('../src/funds');
 const { writeDigest } = require('../src/digest');
+const { writeTrends } = require('../src/trends');
 const { SOURCE_LABELS } = require('../src/dataset');
 
 async function main() {
@@ -19,6 +20,7 @@ async function main() {
   const events = await updateEvents({ rootDir });
   const live = writeLive(path.join(rootDir, 'data'), { companies, rounds, events, labels: SOURCE_LABELS });
   writeDigest(path.join(rootDir, 'data'), { companies, rounds, events });
+  writeTrends(path.join(rootDir, 'data'), { companies, rounds });
   const funds = writeFunds(path.join(rootDir, 'data'), rounds);
   console.log(`   Investors: ${funds.length} with three or more rounds.`);
   console.log(`✅ Live feed: ${live.items.length} lines.`);

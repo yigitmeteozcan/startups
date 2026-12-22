@@ -80,7 +80,7 @@ function normalizeSosv(d, names = {}) {
     region: '',
     subregion: '',
     tags: [...new Set(termNames('tx_category'))],
-    year: cohortYear.length ? Math.min(...cohortYear) : founded >= 1990 && founded <= 2100 ? founded : '',
+    year: cohortYear.length ? Math.min(...cohortYear) : founded >= 1990 && founded <= 2100 ? Math.floor(founded) : '',
     program: cohorts.join(', ') || programs.join(', ') || 'SOSV',
     programSlugs: ['sosv'],
     isExit: stages.includes('Exit'),

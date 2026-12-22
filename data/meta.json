@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:43:19.365Z",
+  "generatedAt": "2026-12-22T15:55:29.641Z",
   "sources": [
     {
       "name": "500",
@@ -172,6 +172,9 @@
     "weekly": {
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/weekly.json"
     },
+    "trends": {
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/trends.json"
+    },
     "search": {
       "count": 23400,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/search.json"
@@ -316,7 +319,7 @@
       {
         "name": "2018",
         "slug": "2018",
-        "count": 959,
+        "count": 960,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2018.json"
       },
       {
@@ -450,12 +453,6 @@
         "slug": "2004",
         "count": 1,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2004.json"
-      },
-      {
-        "name": "2018.11",
-        "slug": "2018-11",
-        "count": 1,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2018-11.json"
       }
     ],
     "by-program": [

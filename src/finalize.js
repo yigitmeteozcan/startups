@@ -59,6 +59,23 @@ function fixLogo(logo, source) {
 //  - exact repeats of the same person (500 Global lists some people twice) are
 //    merged, keeping whichever role / LinkedIn either copy has. Two entries with
 //    the same name but different LinkedIn URLs stay separate.
+// The LinkedIn field is typed in by hand at the source. Typos of the address
+// ("linkedin/in/ada", "htttp://www.linkedin.com/in/ada", a Google redirect) are
+// put right; a GitHub, X or personal link moves to the field it belongs in.
+function repairFounderLinks(f) {
+  const url = String(f.linkedin || '');
+  if (!url || /^https?:\/\/([a-z0-9-]+\.)*(linkedin\.com|lnkd\.in)(\/|$)/i.test(url)) return f;
+  let text = url;
+  try { text = decodeURIComponent(url); } catch (_) { /* keep as typed */ }
+  const typo = /(?:linkedin|linkdin|linked)(?:\.com|\.in)?\/(in|pub)\/([^\s?&#]+)/i.exec(text);
+  if (typo) return { ...f, linkedin: `https://www.linkedin.com/${typo[1].toLowerCase()}/${typo[2]}` };
+  if (/^https?:\/\/(null|none|undefined|n\/a|-)\/?$/i.test(url)) return { ...f, linkedin: '' };
+  const host = (/^https?:\/\/([a-z0-9-]+(?:\.[a-z0-9-]+)+)(?:[/?#]|$)/i.exec(url) || [])[1];
+  if (!host || /linked|google/i.test(host.replace(/^scholar\.google/, 'scholar'))) return f; // can't tell: leave it
+  const field = /(^|\.)github\.com$/i.test(host) ? 'github' : /(^|\.)(x|twitter)\.com$/i.test(host) ? 'twitter' : 'website';
+  return f[field] ? f : { ...f, linkedin: '', [field]: url };
+}
+
 function repairFounders(founders, source) {
   const out = [];
   const byName = new Map();
@@ -68,12 +85,12 @@ function repairFounders(founders, source) {
     const names = source === 'alchemist' ? splitFounderNames(base.name) : [collapseSpaces(base.name)];
     for (const name of names) {
       if (!name) continue;
-      const entry = {
+      const entry = repairFounderLinks({
         ...base,
         name,
         role: collapseSpaces(base.role),
         linkedin: names.length === 1 ? addHttps(base.linkedin) : '',
-      };
+      });
       if (entry.avatar) entry.avatar = stripUrlSignature(entry.avatar);
       const prev = byName.get(name.toLowerCase());
       if (prev && !(prev.linkedin && entry.linkedin && prev.linkedin !== entry.linkedin)) {
@@ -98,9 +115,16 @@ function fixAntlerWebsite(url) {
   return /^[a-z0-9-]+(\.[a-z0-9-]+)+(\/.*)?$/i.test(rest) && /\.[a-z]{2,}(\/|$)/i.test(rest) ? rest : '';
 }
 
+const INVISIBLE = /[\u200b\u2060\ufeff]/g; // zero-width leftovers of copy and paste
+
 function repairCompany(c) {
   const out = { ...c };
-  out.name = collapseSpaces(c.name);
+  // "Relive -", "Samaria Inc Ltd,": leftovers of a longer line. The slug, and so
+  // the id, stays the same. "Warmly," is really called that.
+  out.name = collapseSpaces(String(c.name || '').replace(INVISIBLE, '')).replace(/\s+[-–]$/, '').replace(/\b(Inc|Ltd|LLC|Co|Corp)(\.?),$/i, '$1$2');
+  out.description = String(c.description || '').replace(INVISIBLE, '');
+  // SOSV has a founding "year" of 2018.11.
+  if (Number(c.year) > 0) out.year = Math.floor(Number(c.year));
 
   // Antler's card scrape put the company name in `description` and the tagline
   // in `location`. Move the tagline back where it belongs.

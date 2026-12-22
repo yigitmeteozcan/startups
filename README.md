@@ -3,7 +3,7 @@
 <p align="center">
   <b>The free, open API for 23,400 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
-  JSON, CSV and Excel — with founder profiles (LinkedIn, X, GitHub), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
+  JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
 </p>
 
 <p align="center">
@@ -21,6 +21,7 @@
   <a href="https://yigitmeteozcan.github.io/startups/investors.html"><b>🏦 Investors</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/funding.html"><b>💶 Funding rounds</b></a><br>
   <a href="https://yigitmeteozcan.github.io/startups/events.html"><b>🏁 Hackathons &amp; calls</b></a> ·
+  <a href="https://yigitmeteozcan.github.io/startups/trends.html"><b>📈 Trends</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/week.html"><b>🗞️ This week</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
@@ -71,6 +72,14 @@ Write what a fund backs in plain words and get [the startups that fit](https://y
 
 Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors.html) works the other way round: choose your sector, country and stage to see who already backs startups like yours.
 
+### 📈 See what's changing
+
+[Trends](https://yigitmeteozcan.github.io/startups/trends.html) turns the dataset into charts you can filter and link to: which sectors each accelerator picks, where new startups come from, what became of every Y Combinator cohort, and how much is raised in Europe each month and at each stage. Every chart has its numbers as a table, and all of them are in [`trends.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/trends.json).
+
+<p align="center">
+  <a href="https://yigitmeteozcan.github.io/startups/trends.html"><img src="docs/screenshot-trends.png" alt="Trends: headline numbers, and one small chart per sector showing its share of accelerator startups since 2012" width="760"></a>
+</p>
+
 ### 🌍 See where they are
 
 Switch the [explorer](https://yigitmeteozcan.github.io/startups/?view=globe) to **Globe** and spin the planet: every startup is placed at its city (or its country when the city is unknown), filters apply live, and clicking a point lists the companies there. The same data is available as [`geo.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/geo.json) for your own maps.
@@ -107,7 +116,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 - **23,400** companies across **12** portfolio sources
 - **504** accelerator programs / cohorts
 - **1103** industry verticals
-- **120** countries · **104** world regions, across **32** cohort years
+- **120** countries · **104** world regions, across **31** cohort years
 - 🦄 **130** unicorns · 💰 **2,952** exits · 🌱 **29** B Corps · 👤 **22,126** founder profiles
 - 📦 **191** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
@@ -254,6 +263,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | What changed in the last 7 days, as shown in the live bar | [`live.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/live.json) |
 | Founder directory — every founder profile with company, role and links | [`founders.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/founders.json) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [`leaderboard.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/leaderboard.json) |
+| Trend numbers: sectors and countries per cohort, Y Combinator outcomes, European rounds per month and stage | [`trends.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/trends.json) |
 | Small search index: id, name, accelerator, country, year, themes and one line for every startup | [`search.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/search.json) |
 | Aggregate stats | [`stats.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/stats.json) |
 | Map points — companies grouped by city / country with coordinates | [`geo.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/geo.json) |
@@ -284,7 +294,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 ### 🎓 By year
 
 <details>
-<summary>32 cohort years — <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/index.json">index.json</a></summary>
+<summary>31 cohort years — <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/index.json">index.json</a></summary>
 
 | Year | Companies | API |
 |---|---|---|
@@ -297,8 +307,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | 2021 | 1522 | [`by-year/2021.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2021.json) |
 | 2020 | 1219 | [`by-year/2020.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2020.json) |
 | 2019 | 1149 | [`by-year/2019.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2019.json) |
-| 2018.11 | 1 | [`by-year/2018-11.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2018-11.json) |
-| 2018 | 959 | [`by-year/2018.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2018.json) |
+| 2018 | 960 | [`by-year/2018.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2018.json) |
 | 2017 | 890 | [`by-year/2017.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2017.json) |
 | 2016 | 824 | [`by-year/2016.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2016.json) |
 | 2015 | 755 | [`by-year/2015.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-year/2015.json) |
@@ -2213,7 +2222,7 @@ Each company is an object with the following fields:
 | `region` | string | World region (e.g. Americas) |
 | `subregion` | string | World subregion (e.g. North America) |
 | `tags` | string[] | Industry verticals / tags |
-| `year` | number | First session (cohort) year |
+| `year` | number | Year it joined its first program. For a16z speedrun, Entrepreneur First, SparkLabs and some SOSV startups: the year it was founded |
 | `program` | string | Accelerator program name |
 | `programSlugs` | string[] | Program slug(s) |
 | `founders` | object[] | Founders: `name`, `role`, `linkedin`, and where available `twitter`, `github`, `website`, `bio`, `avatar`, `active` (`false` for former founders) (YC profiles are filled in from ycombinator.com; EF, 500, Alchemist, a16z speedrun, SparkLabs and Founder Institute from their portfolios) |

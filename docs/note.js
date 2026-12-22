@@ -60,7 +60,7 @@
     const program = c.program && c.program !== accelerator(c.source) ? c.program : "";
     return [
       ["Accelerator", [[accelerator(c.source), program && !program.includes(accelerator(c.source)) ? `(${program})` : ""].filter(Boolean).join(" "), ...(c.alsoIn || []).map(accelerator)].join(", ")],
-      ["Joined", c.year ? String(c.year) : ""],
+      [M.yearLabel(c.source), c.year ? String(c.year) : ""],
       ["Based in", place(c)],
       ["Stage", M.investable(c) && stage.ids ? stage.text : ""],
       ["Team", c.teamSize ? `${Number(c.teamSize).toLocaleString("en-US")} ${Number(c.teamSize) === 1 ? "person" : "people"}` : c.teamSizeRange ? `${c.teamSizeRange} people` : ""],

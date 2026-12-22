@@ -88,7 +88,7 @@ function renderReadme(meta, stats) {
 <p align="center">
   <b>The free, open API for ${n(stats.total)} startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
-  JSON, CSV and Excel — with founder profiles (LinkedIn, X, GitHub), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
+  JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
 </p>
 
 <p align="center">
@@ -106,6 +106,7 @@ function renderReadme(meta, stats) {
   <a href="${SITE}investors.html"><b>🏦 Investors</b></a> ·
   <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a><br>
   <a href="${SITE}events.html"><b>🏁 Hackathons &amp; calls</b></a> ·
+  <a href="${SITE}trends.html"><b>📈 Trends</b></a> ·
   <a href="${SITE}week.html"><b>🗞️ This week</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
@@ -155,6 +156,14 @@ Write what a fund backs in plain words and get [the startups that fit](${SITE}th
 </p>
 
 Raising instead? [Investors](${SITE}investors.html) works the other way round: choose your sector, country and stage to see who already backs startups like yours.
+
+### 📈 See what's changing
+
+[Trends](${SITE}trends.html) turns the dataset into charts you can filter and link to: which sectors each accelerator picks, where new startups come from, what became of every Y Combinator cohort, and how much is raised in Europe each month and at each stage. Every chart has its numbers as a table, and all of them are in [\`trends.json\`](${(E.trends && E.trends.api) || `${B}/trends.json`}).
+
+<p align="center">
+  <a href="${SITE}trends.html"><img src="docs/screenshot-trends.png" alt="Trends: headline numbers, and one small chart per sector showing its share of accelerator startups since 2012" width="760"></a>
+</p>
 
 ### 🌍 See where they are
 
@@ -304,6 +313,7 @@ ${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind
 | What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`}) |
+| Trend numbers: sectors and countries per cohort, Y Combinator outcomes, European rounds per month and stage | [\`trends.json\`](${(E.trends && E.trends.api) || `${B}/trends.json`}) |
 | Small search index: id, name, accelerator, country, year, themes and one line for every startup | [\`search.json\`](${(E.search && E.search.api) || `${B}/search.json`}) |
 | Aggregate stats | [\`stats.json\`](${B}/stats.json) |
 | Map points — companies grouped by city / country with coordinates | [\`geo.json\`](${B}/geo.json) |
@@ -382,7 +392,7 @@ Each company is an object with the following fields:
 | \`region\` | string | World region (e.g. Americas) |
 | \`subregion\` | string | World subregion (e.g. North America) |
 | \`tags\` | string[] | Industry verticals / tags |
-| \`year\` | number | First session (cohort) year |
+| \`year\` | number | Year it joined its first program. For a16z speedrun, Entrepreneur First, SparkLabs and some SOSV startups: the year it was founded |
 | \`program\` | string | Accelerator program name |
 | \`programSlugs\` | string[] | Program slug(s) |
 | \`founders\` | object[] | Founders: \`name\`, \`role\`, \`linkedin\`, and where available \`twitter\`, \`github\`, \`website\`, \`bio\`, \`avatar\`, \`active\` (\`false\` for former founders) (YC profiles are filled in from ycombinator.com; EF, 500, Alchemist, a16z speedrun, SparkLabs and Founder Institute from their portfolios) |

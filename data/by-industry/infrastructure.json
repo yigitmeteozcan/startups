@@ -700,7 +700,46 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-10-31",
+        "stage": "Seed",
+        "amountEur": 6180894,
+        "investors": [
+          "Amadeus Capital Partners",
+          "Capricorn Capital Partners",
+          "Forefront Venture Partners",
+          "Playfair Capital",
+          "Portfolio Ventures Angel Fund",
+          "Praetura Ventures",
+          "Techstars",
+          "Verstra Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/21829745-1CC0-4D15-B1F7-01FBFBF7D759"
+      },
+      {
+        "date": "2021-05-17",
+        "stage": "Series A",
+        "amountEur": 9058717,
+        "investors": [
+          "Amadeus Capital Partners",
+          "Octopus Ventures",
+          "Playfair Capital",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/6EF9CB83-33BF-4272-AA49-3568898CCFC3"
+      },
+      {
+        "date": "2020-04-16",
+        "stage": "Seed",
+        "amountEur": 2292947,
+        "investors": [
+          "Amadeus Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/C47F911F-92E5-4EFA-EA62-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-post-quantum",
@@ -10147,7 +10186,56 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-03-16",
+        "stage": "Series B",
+        "amountEur": 18876829,
+        "investors": [
+          "AlbionVC",
+          "Amadeus Capital Partners",
+          "Bright Pixel",
+          "Cambridge Innovation Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/F0D8EA2E-63A7-4269-B6BF-934D7D71C94F"
+      },
+      {
+        "date": "2020-11-18",
+        "stage": "Series A",
+        "amountEur": 7925434,
+        "investors": [
+          "AlbionVC",
+          "Cambridge Innovation Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/0B60CCC8-8D5B-4900-F20D-08D91092C887"
+      },
+      {
+        "date": "2019-01-01",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Amadeus Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/69548BAC-8E8A-4489-F20C-08D91092C887"
+      },
+      {
+        "date": "2016-01-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/455F18EF-6B42-49E0-F20A-08D91092C887"
+      },
+      {
+        "date": "2014-11-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/DA73C5E7-0BE2-413A-F20B-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-rely-io",
@@ -13316,7 +13404,7 @@
     "id": "yc-clustrix",
     "source": "yc",
     "name": "Clustrix",
-    "description": "Clustrix provides the leading scale-out relational database engineered for the cloud or data center. ClustrixDB is a drop-in replacement for MySQL and an ideal solution for high-transaction, high-value workloads typically found in businesses such as ad tech, e-commerce, gaming, and large web and mobile businesses.\r\n\r\nOur customers use ClustrixDB for critical business applications that support massive transactional volume. ClustrixDB delivers more than twenty-five trillion transactions per month for customers including AOL, Nielsen, Match, MakeMyTrip, Photobox, Rakuten, and Symantec.\r\n\r\nHeadquartered in San Francisco, Clustrix is funded by HighBar Partners, Sequoia Capital, U.S. Venture Partners, ATA Ventures, and Y Combinator. ClustrixDB is available in software that runs on commodity hardware and on any cloud.\r\n\r\nVisit www.clustrix.com to learn more.\r\n\r\nFollow @Clustrix on Twitter and \"like\"​ us on Facebook!\r\n\r\n#BetterSQL",
+    "description": "Clustrix provides the leading scale-out relational database engineered for the cloud or data center. ClustrixDB is a drop-in replacement for MySQL and an ideal solution for high-transaction, high-value workloads typically found in businesses such as ad tech, e-commerce, gaming, and large web and mobile businesses.\r\n\r\nOur customers use ClustrixDB for critical business applications that support massive transactional volume. ClustrixDB delivers more than twenty-five trillion transactions per month for customers including AOL, Nielsen, Match, MakeMyTrip, Photobox, Rakuten, and Symantec.\r\n\r\nHeadquartered in San Francisco, Clustrix is funded by HighBar Partners, Sequoia Capital, U.S. Venture Partners, ATA Ventures, and Y Combinator. ClustrixDB is available in software that runs on commodity hardware and on any cloud.\r\n\r\nVisit www.clustrix.com to learn more.\r\n\r\nFollow @Clustrix on Twitter and \"like\" us on Facebook!\r\n\r\n#BetterSQL",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/080d82509504fa711e8b698a0b2f1575b1ec8d4e.png",
     "website": "http://clustrix.com",
     "sourceUrl": "https://www.ycombinator.com/companies/clustrix",
@@ -16700,10 +16788,11 @@
       {
         "name": "Michael Dwan",
         "role": "Founder",
-        "linkedin": "https://github.com/michael-dwan",
+        "linkedin": "",
         "twitter": "https://twitter.com/michaeldwan",
         "bio": "Hi, I’m Michael. I’m a software designer and engineer living in Colorado. I build things that I find useful, which often leads me to toward developer tools. I care a lot about delightful user experiences. I also care a lot about building healthy engineering teams that invest in the next generation of engineers.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de9549e7bc09f08c7538020fb0afda55710e3860.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de9549e7bc09f08c7538020fb0afda55710e3860.jpg",
+        "github": "https://github.com/michael-dwan"
       },
       {
         "name": "Jerome Gravel-Niquet",
@@ -18324,7 +18413,24 @@
     },
     "extra": {},
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-11-10",
+        "stage": "Series A",
+        "amountEur": 15069319,
+        "investors": [
+          "Andreas Lundgren",
+          "BoxGroup",
+          "Creandum",
+          "Lowercarbon Capital",
+          "Matt Cohler",
+          "MyClimateJourney",
+          "Skyfall Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C01172C0-24C9-4FB0-8755-7DE08238D826"
+      }
+    ]
   },
   {
     "id": "yc-opencode",
@@ -22150,7 +22256,38 @@
     },
     "extra": {},
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-06-28",
+        "stage": "",
+        "amountEur": 3182134,
+        "investors": [
+          "Cindy Bi",
+          "Jamie Su",
+          "Stage 2 Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/B3A6CAB8-B83B-4E1B-B31C-155B915094AC"
+      },
+      {
+        "date": "2022-10-19",
+        "stage": "",
+        "amountEur": 511352,
+        "investors": [
+          "Y-Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/2618C52F-8D0B-4ED3-9020-D3ADE49DC368"
+      },
+      {
+        "date": "2022-04-05",
+        "stage": "Seed",
+        "amountEur": 1796622,
+        "investors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/9B9BC6BB-48F4-4ADA-BBBA-3E02F9B2056B"
+      }
+    ]
   },
   {
     "id": "yc-lume-lume-ai",
@@ -24809,7 +24946,7 @@
       {
         "name": "Denzell Ford",
         "role": "Founder/CTO",
-        "linkedin": "https://linkdin.com/in/denzell-ford",
+        "linkedin": "https://www.linkedin.com/in/denzell-ford",
         "twitter": "https://twitter.com/cdxker",
         "bio": "Find me at https://github.com/cdxker. I'm mostly active on x",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cd5cbf22ed11a4cfd6f8c6a76af57272a04a0299.jpg"
@@ -35506,9 +35643,10 @@
       {
         "name": "Lance Vick",
         "role": "Founder/CTO",
-        "linkedin": "https://lance.dev",
+        "linkedin": "",
         "bio": "Technology sovereignty maximalist. Lead security architect at Caution. Former security lead at Turnkey, BitGo, Unit 410, Pebble. Founded Stagex Linux distribution, and #! decentralized hackerspace. Experienced in Linux hardening, privacy, software engineering, security auditing, cryptographic key management, tamper evidence, HSMs, and supply chain security. Frequently internet infamous for exposing security negligence. Prolific mechanical puzzle collector, lockpicker, and hardware hacker.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/45728fc907c9915858fe6304bbdb25700f05d67b.jpg"
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/45728fc907c9915858fe6304bbdb25700f05d67b.jpg",
+        "website": "https://lance.dev"
       }
     ],
     "social": {

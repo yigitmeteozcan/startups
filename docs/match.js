@@ -262,7 +262,7 @@
       if (t.since) {
         const y = Number(c.year);
         if (!y) add("unknown", "Year not known");
-        else if (y >= t.since) add("yes", `Joined in ${y}`);
+        else if (y >= t.since) add("yes", `${yearLabel(c.source)} in ${y}`);
         else return null;
       }
       if (t.teamMin || t.teamMax) {
@@ -315,6 +315,10 @@
     sosv: "SOSV", speedrun: "a16z speedrun", itucekirdek: "İTÜ Çekirdek", sparklabs: "SparkLabs", founderinstitute: "Founder Institute",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
+  // What a startup's year means: these accelerators publish when it was founded,
+  // the others when it joined. SOSV does a bit of both.
+  const yearLabel = (source) => (["speedrun", "ef", "sparklabs"].includes(source) ? "Founded" : source === "sosv" ? "Joined or founded" : "Joined");
+
   function clean(t = {}) {
     const arr = (v) => (Array.isArray(v) ? v : []).map(String);
     const int = (v, lo, hi) => { const n = parseInt(v, 10); return n >= lo && n <= hi ? n : 0; };
@@ -558,5 +562,5 @@
     return out.sort((a, b) => b.score - a.score || b.fund.rounds - a.fund.rounds);
   }
 
-  return { THEMES, STAGES, REGIONS, COUNTRIES, STAGE_OF, ACCELERATOR_NAMES, investable, fold, themesOf, themesOfTag, countriesOf, stageOf, stageLabel, matcher, match, rank, clean, isEmpty, toParam, fromParam, describe, parseThesis, readThesis, fromFund, rankFunds };
+  return { THEMES, STAGES, REGIONS, COUNTRIES, STAGE_OF, ACCELERATOR_NAMES, yearLabel, investable, fold, themesOf, themesOfTag, countriesOf, stageOf, stageLabel, matcher, match, rank, clean, isEmpty, toParam, fromParam, describe, parseThesis, readThesis, fromFund, rankFunds };
 });

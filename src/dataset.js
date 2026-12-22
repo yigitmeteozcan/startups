@@ -10,6 +10,7 @@ const { writeLive } = require('./live');
 const { writeFunds } = require('./funds');
 const { writeDigest } = require('./digest');
 const { writeSearchIndex } = require('./search-index');
+const { writeTrends } = require('./trends');
 const { xmlEscape } = require('./xml');
 
 // jsDelivr refuses to serve files larger than 20 MB, so all.json is written
@@ -454,6 +455,7 @@ function writeDataset(
   const funds = writeFunds(base, funding);
   writeDigest(base, { companies, rounds: funding, events });
   writeSearchIndex(base, companies);
+  writeTrends(base, { companies, rounds: funding });
 
   // Meta — the catalog of every endpoint (like yc-oss/api meta.json).
   const counts = {
@@ -586,6 +588,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
       weekly: { api: url('weekly.json') },
+      trends: { api: url('trends.json') },
       search: { count: counts.all, api: url('search.json') },
       live: { api: url('live.json') },
       leaderboard: { api: url('leaderboard.json') },
