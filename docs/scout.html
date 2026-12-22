@@ -10,12 +10,12 @@
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#1827aa" />
 <title>Scouting Engine: find startups and founders with your own ChatGPT or Claude</title>
-<meta name="description" content="Say who you want to find. Your own ChatGPT or Claude opens with the message filled in, and scouts startups and founders before everyone else does. Free, open, early version." />
+<meta name="description" content="Say who you want to find. Your own ChatGPT or Claude opens with the message filled in, and scouts startups and founders before everyone else does. A free, open file made by Paperfinch." />
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/scout.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Startup Portfolios API" />
 <meta property="og:title" content="Scouting Engine: find startups and founders with your own ChatGPT or Claude" />
-<meta property="og:description" content="Say who you want to find. Your own ChatGPT or Claude opens with the message filled in, and scouts startups and founders before everyone else does. Free, open, early version." />
+<meta property="og:description" content="Say who you want to find. Your own ChatGPT or Claude opens with the message filled in, and scouts startups and founders before everyone else does. A free, open file made by Paperfinch." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/scout.html" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-scout.png" />
 <meta property="og:image:width" content="1280" />
@@ -59,7 +59,7 @@
 <div class="sheet">
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero hero-sm">
-  <h1>Scouting <span class="u">Engine</span> <span class="early-tag">Early version</span></h1>
+  <h1>Scouting <span class="u">Engine</span> <button type="button" class="lite-tag" data-lite aria-haspopup="dialog"><b>Lite</b> What’s in the full one?</button></h1>
   <p class="lede">
     <span>Finds startups and founders before everyone else does, in your own ChatGPT or Claude. We fill in the message, you press send.</span>
   </p>
@@ -81,7 +81,31 @@
       <button type="button" class="btn" id="copy-all">Copy for another AI</button>
     </div>
     <p class="sc-note" id="goal-note" role="status">Nothing is sent until you press send in the chat. What you type stays on this page until you open one.</p>
+    <div class="sc-after-open" id="after" hidden></div>
     <details class="sc-more"><summary>See the exact message</summary><pre id="message" tabindex="0"></pre></details>
+  </section>
+
+  <section class="sc-why" aria-labelledby="sc-why">
+    <h2 id="sc-why">Why not just ask your chat to scout?</h2>
+    <div class="why-two">
+      <div>
+        <h3>“Find me climate startups in Kenya”</h3>
+        <ul class="why-no">
+          <li>It tends to take the first names it finds.</li>
+          <li>Those come from articles everyone has read.</li>
+          <li>Without a date or proof, an old company looks new.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>The same line, with SCOUT.md</h3>
+        <ul class="why-yes">
+          <li>It has to go through at least 30 names from 5 kinds of source before it answers.</li>
+          <li>It looks for 35 signals, like a free tool that gets a price or a PhD that just ended.</li>
+          <li>9 checks. Fail one and the name is out.</li>
+          <li>Each name comes with a link, a date and a doubt.</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <div class="sc-grid">
@@ -136,14 +160,38 @@
 
   <aside class="sc-full" aria-label="The full Scouting Engine">
     <span class="pf-mark" aria-hidden="true"></span>
-    <p><b>This is the do-it-yourself version.</b> The full Scouting Engine runs inside Paperfinch and looks for founders who match your fund’s own rules, before any round.</p>
-    <a class="btn btn-ink" href="https://paperfinch.io/demo/?utm_source=startup-portfolios&amp;utm_medium=scout" target="_blank" rel="noopener">See it in the demo</a>
+    <p><b>Lite is one text file. Paperfinch is the whole engine.</b> It runs on your fund’s own servers, finds founders who match your rules before any round, and writes the note on them too.</p>
+    <button type="button" class="btn" data-lite aria-haspopup="dialog">Compare the two</button>
+    <a class="btn btn-ink" href="https://paperfinch.io/demo/?utm_source=startup-portfolios&amp;utm_medium=scout" target="_blank" rel="noopener">Try the demo</a>
   </aside>
 </main>
 
+<dialog class="pipe lite" id="lite" aria-labelledby="lite-title">
+  <button type="button" class="pipe-x" id="lite-close" aria-label="Close">✕</button>
+  <h2 id="lite-title">Lite is one text file. This is the whole engine.</h2>
+  <p class="pipe-sub">Same idea, different league.</p>
+  <div class="lite-scroll">
+  <table>
+    <thead><tr><td></td><th scope="col">Lite<small>this page</small></th><th scope="col"><span class="pf-mark" aria-hidden="true"></span>Paperfinch<small>Scouting Engine</small></th></tr></thead>
+    <tbody>
+      <tr><th scope="row">What it is</th><td>A file your ChatGPT or Claude reads</td><td>AI agents on your fund’s own servers</td></tr>
+      <tr><th scope="row">Knows your fund</th><td>What the web says about it</td><td>Your own rules and fund profile</td></tr>
+      <tr><th scope="row">Looks at</th><td>Open web pages: 35 signals, 19 regions</td><td>Job changes in your sectors, new company registrations, founders’ posts and hiring</td></tr>
+      <tr><th scope="row">Reads for you</th><td>What you paste</td><td>The exhibitor lists and newsletters you forward</td></tr>
+      <tr><th scope="row">You get</th><td>3 to 5 names in a chat</td><td>Founders in your inbox. Reply “push” and they are in your pipeline</td></tr>
+      <tr><th scope="row">And then</th><td>The homework is yours</td><td>It writes the analyst note and checks the founder</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="lite-acts">
+    <a class="btn btn-ink" href="https://paperfinch.io/demo/?utm_source=startup-portfolios&amp;utm_medium=scout&amp;utm_campaign=compare" target="_blank" rel="noopener">Try the full one in the demo</a>
+    <button type="button" class="btn btn-link" id="lite-stay">Stay with Lite, it’s free</button>
+  </div>
+</dialog>
+
 <footer class="wrap">
   <div class="made">
-    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b></a>
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">AI analysts for investment teams</span></a>
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>

@@ -67,8 +67,8 @@ window.Profile = (() => {
   const plainLinks = (t) => t.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
 
   // options: heading ("h1" on its own page), fit (thesis result), onOpen(id),
-  // onPass(c), onPipe(c), now.
-  function render(c, { heading = "h2", fit = null, onOpen, onPass, onPipe } = {}) {
+  // onPass(c), onPipe(c), until (a promise: what to wait for before loading more).
+  function render(c, { heading = "h2", fit = null, onOpen, onPass, onPipe, until = null } = {}) {
     const signals = N.signals(c);
     const former = N.formerNames(c);
     const found = { similar: [], investors: [] };
@@ -94,6 +94,7 @@ window.Profile = (() => {
       sheet.replaceChildren(h("div", { class: "note-head" }, h("b", {}, "Analyst note"), h("span", {}, "Written from this data by fixed rules, no AI"), copyBtn), sheetOf(text));
     };
     noteBtn.addEventListener("click", () => {
+      if (window.Tips) window.Tips.about({ startup: c.name });
       const open = sheet.hidden;
       if (open) drawNote();
       sheet.hidden = !open;
@@ -146,6 +147,7 @@ window.Profile = (() => {
 
     // The rest needs two more files; wait a moment so flicking through is free.
     setTimeout(async () => {
+      await until;
       if (!el.isConnected) return;
       const [ix, all] = await Promise.all([index().catch(() => null), funds().catch(() => [])]);
       if (!el.isConnected) return;

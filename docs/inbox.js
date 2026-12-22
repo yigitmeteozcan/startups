@@ -81,7 +81,7 @@ window.Inbox = (() => {
       if (byHand) marks.set("opened", c.id, true);
       const b = button(c);
       if (b) { b.setAttribute("aria-current", "true"); const dot = b.querySelector(".mail-dot"); if (byHand && dot) dot.remove(); }
-      pane.replaceChildren(window.Profile.render(c, { fit: hooks.fitOf(c), onPipe: hooks.onPipe, onPass: () => { if (narrow()) close(); }, onOpen: (id) => { const x = hooks.byId(id); if (x) { open(x, true); pane.scrollTop = 0; } return !!x; } }));
+      pane.replaceChildren(window.Profile.render(c, { until: hooks.until && hooks.until(), fit: hooks.fitOf(c), onPipe: hooks.onPipe, onPass: () => { if (narrow()) close(); }, onOpen: (id) => { const x = hooks.byId(id); if (x) { open(x, true); pane.scrollTop = 0; } return !!x; } }));
       pane.scrollTop = 0;
       if (byHand) root.classList.add("is-reading"); // on a phone the pane covers the list
       hooks.onOpen(c, byHand);
@@ -98,6 +98,8 @@ window.Inbox = (() => {
     // it is still there; after a pass, the next one opens.
     function show(newItems, label, wanted) {
       const at = items.indexOf(current);
+      // The same startup can come back as a new record, when the full list replaces the first one.
+      if (current && !newItems.includes(current)) current = newItems.find((c) => c.id === current.id) || current;
       const held = list.contains(document.activeElement) || pane.contains(document.activeElement);
       const top = list.scrollTop;
       const kept = items.length > 0 && Math.abs(newItems.length - items.length) <= 1;
@@ -158,6 +160,9 @@ window.Inbox = (() => {
     full.addEventListener("click", () => setFull(!root.classList.contains("is-full")));
     back.addEventListener("click", () => hooks.onBack());
 
-    return { show, close, get current() { return current; }, leave: () => { setFull(false); root.classList.remove("is-reading"); }, narrow };
+    // The next list starts at its first startup, whatever is open now.
+    const restart = () => { current = null; items = []; };
+
+    return { show, close, restart, get current() { return current; }, leave: () => { setFull(false); root.classList.remove("is-reading"); }, narrow };
   };
 })();

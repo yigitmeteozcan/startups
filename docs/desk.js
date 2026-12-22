@@ -71,6 +71,7 @@
   document.documentElement.classList.add("has-dock");
   const here = links.find((a) => a.hasAttribute("aria-current"));
   if (here) bar.querySelector(".mb-brand").append(h("span", { class: "mb-here", "aria-hidden": "true" }, here.textContent));
+  bar.querySelector(".mb-brand").after(h("a", { class: "mb-by", href: "https://paperfinch.io/?utm_source=startup-portfolios&utm_medium=menu", target: "_blank", rel: "noopener", title: "Paperfinch makes this site: AI analysts for investment teams" }, "by", h("span", { class: "pf-mark", "aria-hidden": "true" }), "Paperfinch"));
 
   // ── Menu bar: freshness and search ──────────────────────────────────────────
   const status = h("span", { class: "mb-status", hidden: true });

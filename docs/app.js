@@ -41,10 +41,12 @@
   const SELECTS = ["source", "country", "region", "industry", "status", "yearFrom", "yearTo", "sort"];
 
   let companies = [];
+  let partial = null;     // first.json, until the full list is here
   let ready = false; // the filters in the address have been read
   let view = "list";      // "inbox" | "list" | "globe"
   let thesis = "";        // fund thesis in its link form, see match.js
   let fits = null;        // company -> { fit, reasons } while a thesis is on
+  let showFit = false;
   let mine = "";          // "saved" | "passed": your own lists, see UI.marks
   let ids = null;         // Set of ids: a list someone shared as a link
   let openId = "";        // the startup open in the inbox
@@ -108,6 +110,7 @@
   }
 
   const uid = (c, i) => c.id || `${c.source}|${c.name}|${c.website || ""}|${i}`;
+  const keepForPage = (c) => { try { sessionStorage.setItem("startups:open", JSON.stringify(c)); } catch (_) { /* full or private: the page loads it */ } };
 
   // ── Load ────────────────────────────────────────────────────────────────────
   // Raw GitHub first (fresh within minutes of a data push), jsDelivr as backup.
@@ -127,38 +130,78 @@
     throw lastErr || new Error(`Could not load ${file}`);
   }
 
+  function take(list) {
+    companies = list;
+    haystacks = [];
+    companies.forEach((c, i) => { c.__uid = uid(c, i); });
+  }
+  // What a search looks through, written down at the first search.
+  const haystack = (i) => {
+    const c = companies[i];
+    return (haystacks[i] ??= [c.name, (c.formerNames || []).join(" "), c.description, (c.tags || []).join(" "), c.location, c.country, c.program,
+      (c.founders || []).map((f) => f && f.name).join(" ")].filter(Boolean).join("\n").toLowerCase());
+  };
+  // Lets the page answer a tap or a scroll between two pieces of work.
+  const breathe = () => new Promise((r) => { setTimeout(r); });
+
+  // The full list is 7 MB: ten seconds on a phone, and few people wait for
+  // that. first.json comes with the page and holds the first screen and a dozen
+  // startups for each "What do you back?" button. The full list takes over when
+  // it is here. Not for links that ask for something: they need all of it.
+  const ASKS = ["q", ...SELECTS, ...FLAGS, "place", "thesis", "list", "ids", "open", "page", "pipe"];
+  function plainAddress() {
+    const p = new URLSearchParams(location.search);
+    return !ASKS.some((k) => p.has(k)) && p.get("view") !== "globe";
+  }
+  function openFirst(first) {
+    partial = first;
+    take(first.companies);
+    renderStats(first);
+    boxCounts = first.boxes;
+    readUrl();
+    ready = true;
+    apply({ keepPage: true });
+    showView(view);
+  }
+  let arrived;
+  const everything = new Promise((resolve) => { arrived = resolve; });
+
   async function load() {
     try {
+      if (plainAddress()) {
+        // On its own, so the big download doesn't slow it down; but never waited for long.
+        const first = await Promise.race([fetch("first.json").then((r) => (r.ok ? r.json() : null)).catch(() => null), new Promise((r) => { setTimeout(r, 4000); })]);
+        if (first && Array.isArray(first.companies) && first.companies.length) openFirst(first);
+      }
       const [all, stats] = await Promise.all([getJson("all.json"), getJson("stats.json").catch(() => null)]);
       if (!Array.isArray(all)) throw new Error("Unexpected data format");
-      companies = all;
-      haystacks = companies.map((c) =>
-        [c.name, (c.formerNames || []).join(" "), c.description, (c.tags || []).join(" "), c.location, c.country, c.program,
-          (c.founders || []).map((f) => f && f.name).join(" ")]
-          .filter(Boolean).join("\n").toLowerCase()
-      );
-      companies.forEach((c, i) => { c.__uid = uid(c, i); });
+      const early = partial;
+      await breathe();
+      const order = StartupFind.freshest(all, stats && stats.generatedAt);
+      await breathe();
+      partial = null;
+      take(order);
       UI.provide("search.json", () => StartupFind.open(StartupFind.build(companies)));
       renderStats(stats);
-      buildFilters();
+      await buildFilters();
+      await breathe();
       boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit]].map(([k, f]) => [k, companies.filter(f).length]));
-      readUrl();
+      if (!early) readUrl(); // or what somebody chose in the meantime would be lost
       ready = true;
+      arrived();
       if (place || view === "globe") await ensureGeo().catch(() => {});
-      apply({ keepPage: true });
-      showView(view);
-      if (thesis) document.querySelector(".view-row").scrollIntoView({ block: "start" });
+      apply({ keepPage: true, same: Boolean(early) });
+      if (!early || view === "globe") showView(view);
+      if (thesis && !early) document.querySelector(".view-row").scrollIntoView({ block: "start" });
       // "Add to pipeline" on the thesis page lands here with ?pipe=1.
       if (new URLSearchParams(location.search).get("pipe") === "1") {
         writeUrl(false);
         if (filtered.length) $("btn-pipe").click();
       }
     } catch (err) {
-      const list = $("results");
-      list.replaceChildren(
-        h("div", { class: "loading" }, "Couldn't load the dataset.",
-          h("small", {}, `${err.message}. Check your connection and refresh the page.`))
-      );
+      const problem = `${err.message}. Check your connection and refresh the page.`;
+      if (partial) { UI.toast("Only the newest startups are here", `The full list didn’t load: ${problem}`); return; }
+      $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the dataset.", h("small", {}, problem)));
     }
   }
 
@@ -170,7 +213,7 @@
       stat(s?.unicorns ?? count((c) => c.isUnicorn), "unicorns"),
       stat(s?.exits ?? count((c) => c.isExit), "exits"),
       stat(s?.founders ?? companies.reduce((n, c) => n + (c.founders || []).length, 0), "founder profiles"),
-      stat(Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators"),
+      stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators"),
     );
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
     const asOf = Date.parse(s?.generatedAt || "") || Date.now();
@@ -192,12 +235,14 @@
     sel.append(frag);
   }
 
-  function buildFilters() {
+  async function buildFilters() {
     const byCount = (m) => [...m.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])));
     fillSelect("source", byCount(counts((c) => c.source)), sourceLabel);
     fillSelect("country", byCount(counts((c) => c.country)));
+    await breathe();
     fillSelect("region", byCount(counts((c) => c.region)));
     fillSelect("industry", byCount(counts((c) => c.tags)));
+    await breathe();
     const statuses = counts((c) => c.status);
     fillSelect("status", ["active", "acquired", "public", "inactive"].filter((v) => statuses.has(v)).map((v) => [v, statuses.get(v)]), (v) => STATUS_LABELS[v] || v);
     $("status-field").hidden = statuses.size === 0;
@@ -222,7 +267,7 @@
     return SELECTS.filter((id) => id !== "sort" && s[id]).length + FLAGS.filter((f) => s[f]).length + (place ? 1 : 0) + (mine ? 1 : 0);
   }
 
-  function apply({ keepPage = false } = {}) {
+  function apply({ keepPage = false, same = false } = {}) {
     if (!companies.length) return;
     const s = state();
     let hidden = 0;
@@ -232,10 +277,11 @@
     const brief = ThesisMatch.fromParam(thesis);
     const fit = thesis ? ThesisMatch.matcher(brief) : null;
     fits = fit ? new Map() : null;
+    showFit = Boolean(fit) && !onlyPicks(brief); // "AI" fits "AI": nothing to explain
     filtered = companies.filter((c, i) => {
       if (ids && !ids.has(c.id)) return false;
       if (mine && !UI.marks.has(mine, c.id)) return false;
-      if (terms.length && !terms.every((t) => haystacks[i].includes(t))) return false;
+      if (terms.length && !terms.every((t) => haystack(i).includes(t))) return false;
       if (s.source && c.source !== s.source) return false;
       if (s.country && c.country !== s.country) return false;
       if (s.region && c.region !== s.region) return false;
@@ -268,6 +314,7 @@
       return true;
     });
     passedHidden = hidden;
+    if (partial && !asked()) filtered = filtered.slice(0, PER_PAGE); // the others are there for the buttons
     $("ids-pill").hidden = !ids;
     if (ids) $("ids-text").textContent = `Shared list: ${plural(filtered.length, "startup", "startups")}`;
     $("ids-save").hidden = !ids || filtered.every((c) => UI.marks.has("saved", c.id));
@@ -277,7 +324,7 @@
     if (fit && !s.sort) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
     else if (flags.isNew && !s.sort) filtered.sort((a, b) => (a.newSince < b.newSince ? 1 : a.newSince > b.newSince ? -1 : 0));
     sortFiltered(s.sort);
-    $("thesis-pill").hidden = !thesis;
+    $("thesis-pill").hidden = !thesis || onlyPicks(brief);
     $("thesis-text").textContent = thesis ? `Thesis: ${ThesisMatch.describe(brief)}` : "";
     $("thesis-text").href = `thesis.html?${new URLSearchParams({ thesis })}`;
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
@@ -290,7 +337,8 @@
     const pt = place && geo ? geo.points.find((x) => x.key === place) : null;
     pill.hidden = !pt;
     pill.textContent = pt ? pt.place : "";
-    render();
+    drawPicks(brief);
+    render(same);
     if (view === "globe") updateGlobe();
   }
 
@@ -399,17 +447,27 @@
     return filtered.slice(start, start + PER_PAGE);
   }
 
-  const emptyText = () => (mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else.");
-  function render() {
+  const emptyText = () => (partial ? `Getting all ${partial.total.toLocaleString()} startups…` : mine === "saved" ? "Nothing saved yet. Open a startup and press Save." : mine === "passed" ? "Nothing here. Startups you pass on end up in this list." : "Try removing a filter or searching for something else.");
+  // While the full list is on its way, the totals come from first.json. Null: not known yet.
+  function total() {
+    if (!partial) return filtered.length;
+    if (!asked()) return partial.total;
+    const { themes } = ThesisMatch.fromParam(thesis);
+    const pick = thesis && !otherThanThesis() && onlyPicks(ThesisMatch.fromParam(thesis)) && themes.length === 1 && partial.picks.find((p) => p.id === themes[0]);
+    return pick ? pick.count : null;
+  }
+  function render(same) {
     const slice = pageSlice();
     const list = $("results");
     if (view === "inbox") showInbox();
     if (view !== "list") {
       list.replaceChildren();
+    } else if (same && slice.length && slice.map((c) => c.__uid).join() === [...list.querySelectorAll(".card")].map((el) => el.dataset.key).join()) {
+      // The full list has the same first page: leave what somebody is reading.
     } else if (slice.length) {
       list.replaceChildren(...window.Tips.between(["scout", "note", "sheet"], slice.map(card)));
     } else {
-      list.replaceChildren(h("div", { class: "loading" }, "No matches.", h("small", {}, emptyText())));
+      list.replaceChildren(h("div", { class: "loading" }, partial ? "One moment" : "No matches.", h("small", {}, emptyText())));
     }
     renderPager();
     syncPageCheckbox();
@@ -432,16 +490,17 @@
       boxes: () => {
         const on = FLAGS.filter((f) => flags[f]);
         return [
-          ...BOXES.filter(([id]) => !id || boxCounts[id]).map(([id, label]) => ({ id, label, count: id ? boxCounts[id] : companies.length, on: !mine && !ids && (id ? on.length === 1 && on[0] === id : !on.length) })),
+          ...BOXES.filter(([id]) => !id || boxCounts[id]).map(([id, label]) => ({ id, label, count: id ? boxCounts[id] : partial ? partial.total : companies.length, on: !mine && !ids && (id ? on.length === 1 && on[0] === id : !on.length) })),
           { id: "saved", label: "Saved", count: UI.marks.count("saved"), on: mine === "saved", group: "Yours" },
           { id: "passed", label: "Passed", count: UI.marks.count("passed"), on: mine === "passed", group: "Yours" },
         ];
       },
       onBox: setBox,
-      fitOf: (c) => fits && fits.get(c),
+      fitOf: (c) => showFit && fits.get(c),
       isNew,
       byId,
       emptyText,
+      until: () => (partial ? everything : null),
       onPipe: (c) => { selected.clear(); selected.add(c.__uid); updateToolbar(); $("btn-pipe").click(); $("pipe").addEventListener("close", () => { selected.clear(); updateToolbar(); }, { once: true }); },
       onOpen: (c, byHand) => {
         if (byHand || openId) openId = c ? c.id : "";
@@ -452,10 +511,11 @@
       },
       onBack: () => { if (pushed) history.back(); else inbox.close(); },
     });
-    const box = mine === "saved" ? "Saved" : mine === "passed" ? "Passed" : ids ? "Shared list" : thesis ? "Fits your thesis" : "Startups";
+    const box = mine === "saved" ? "Saved" : mine === "passed" ? "Passed" : ids ? "Shared list" : thesis && showFit ? "Fits your thesis" : "Startups";
     if (!openId && pushed) { pushed = false; inbox.close(); }
     $("inbox").hidden = false;
-    inbox.show(filtered, `${box} · ${filtered.length.toLocaleString()}`, openId && (!inbox.current || inbox.current.id !== openId) ? openId : "");
+    const n = total();
+    inbox.show(filtered, n === null ? box : `${box} · ${n.toLocaleString()}`, openId && (!inbox.current || inbox.current.id !== openId) ? openId : "");
   }
 
   // YC lists open roles at <company page>/jobs.
@@ -486,7 +546,8 @@
     cb.dataset.key = key;
 
 
-    const title = extLink(c.website, c.name || "(unnamed)") || h("span", {}, c.name || "(unnamed)");
+    // The name opens the startup here, with founders, rounds and startups like it.
+    const title = c.id ? h("a", { href: Profile.url(c.id) }, c.name || "(unnamed)") : extLink(c.website, c.name || "(unnamed)") || h("span", {}, c.name || "(unnamed)");
     const badges = [
       c.isUnicorn && h("span", { class: "badge b-uni" }, "Unicorn"),
       isNew(c) && h("span", { class: "badge b-new", title: `Just joined ${sourceLabel(c.source)}, listed since ${c.newSince}` }, "New"),
@@ -495,7 +556,7 @@
       c.isHiring && hiringBadge(c),
       c.topCompany && h("span", { class: "badge b-top", title: "On Y Combinator's list of top companies" }, "Top YC"),
       c.isBCorp && h("span", { class: "badge b-bcorp" }, "B Corp"),
-      fits && fits.get(c) && h("span", { class: `badge fit fit-${fits.get(c).fit}` }, { strong: "Strong fit", good: "Good fit", possible: "Possible fit" }[fits.get(c).fit]),
+      showFit && fits.get(c) && h("span", { class: `badge fit fit-${fits.get(c).fit}` }, { strong: "Strong fit", good: "Good fit", possible: "Possible fit" }[fits.get(c).fit]),
       c.listed === false && h("span", { class: "badge b-delisted", title: `No longer on the ${sourceLabel(c.source)} portfolio page${c.delistedAt ? ` (since ${c.delistedAt})` : ""}` }, "No longer listed"),
     ];
 
@@ -526,6 +587,7 @@
     const former = StartupNote.formerNames(c);
     const soc = c.social || {};
     const socialLinks = [
+      extLink(c.website, "Website", `${c.name}: website`),
       extLink(soc.linkedin, "LinkedIn", `${c.name} on LinkedIn`),
       extLink(soc.twitter, "X", `${c.name} on X (Twitter)`),
       extLink(soc.crunchbase, "Crunchbase", `${c.name} on Crunchbase`),
@@ -545,8 +607,8 @@
       lastRound(c) && roundChip(c),
       money(c.totalRaised) && h("span", { class: "chip", title: "Total raised, as reported by the source" }, `${money(c.totalRaised)} raised`),
       c.year && h("span", { class: "chip" }, String(c.year)),
-      c.program && c.program !== sourceLabel(c.source) && c.program !== SOURCE_SHORT[c.source] && h("span", { class: "chip" }, c.program),
-      (c.tags || []).slice(0, 3).map((t) => h("span", { class: "chip" }, t)),
+      c.program && c.program !== sourceLabel(c.source) && c.program !== SOURCE_SHORT[c.source] && h("span", { class: "chip wide" }, c.program),
+      (c.tags || []).slice(0, 3).map((t, i) => h("span", { class: i ? "chip wide" : "chip" }, t)),
       socialLinks.length > 0 && h("span", { class: "social" }, socialLinks),
     );
 
@@ -557,13 +619,19 @@
         c.id && h("div", { class: "card-acts" }, UI.saveButton(c, "link-btn"), UI.emailButton("Email", () => window.StartupNote.mail(c), "link-btn", { "aria-label": `Email ${c.name} to someone` }), h("a", { class: "link-btn", href: Profile.url(c.id), "aria-label": `${c.name}: full profile` }, "Profile →")),
         h("div", { class: "name" }, title, former.length > 0 && h("span", { class: "formerly" }, `formerly ${former.join(", ")}`), badges),
         c.description && h("div", { class: "desc" }, c.description),
-        fits && fits.get(c) && UI.fitReasons(fits.get(c).reasons),
+        showFit && fits.get(c) && UI.fitReasons(fits.get(c).reasons),
         founderLine,
         meta,
       ),
     );
   }
 
+  // The startup page draws what is already here instead of loading it again.
+  $("results").addEventListener("click", (e) => {
+    const a = e.target.closest(".card a[href^='startup.html']");
+    const c = a && companies.find((x) => x.__uid === a.closest(".card").dataset.key);
+    if (c) keepForPage(c);
+  });
   // One delegated listener for every card checkbox.
   $("results").addEventListener("change", (e) => {
     const cb = e.target.closest(".card .cb");
@@ -597,12 +665,16 @@
     const label = $("sel-label");
     if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString()), ` ${n === 1 ? "company" : "companies"} selected`);
     else label.textContent = "Select all on page";
-    $("count").textContent = `${plural(filtered.length, "company", "companies")} shown${passedHidden ? `, ${passedHidden.toLocaleString()} you passed on hidden` : ""}`;
+    const all = total();
+    $("count").textContent = all === null ? `Searching ${partial.total.toLocaleString()} companies…` : `${plural(all, "company", "companies")} shown${passedHidden ? `, ${passedHidden.toLocaleString()} you passed on hidden` : ""}`;
+    $("cb-all").disabled = Boolean(partial);
+    $("bar").classList.toggle("is-asked", asked() && $("found").hidden);
+    if (n > 0) showTools(true);
     $("btn-share").hidden = mine !== "saved" || !filtered.length;
     $("btn-share").disabled = filtered.length > SHARE_MAX;
     $("btn-mail").hidden = !(n > 0 || (mine === "saved" && filtered.length));
     $("btn-share").title = filtered.length > SHARE_MAX ? `A link holds up to ${SHARE_MAX} startups` : "Anyone with the link sees these startups";
-    const hasData = n > 0 || filtered.length > 0;
+    const hasData = !partial && (n > 0 || filtered.length > 0);
     $("btn-pipe").disabled = !hasData;
     $("btn-csv").disabled = !hasData;
     $("btn-xl").disabled = !hasData;
@@ -614,6 +686,49 @@
   }
 
   $("btn-clear").addEventListener("click", () => { selected.clear(); render(); });
+  // On a phone the downloads wait behind one button, so the startups come first.
+  function showTools(open) { $("bar").classList.toggle("tools-open", open); $("btn-tools").setAttribute("aria-expanded", String(open)); }
+  $("btn-tools").addEventListener("click", () => showTools(!$("bar").classList.contains("tools-open")));
+
+  // ── "What do you back?" ─────────────────────────────────────────────────────
+  // One tap instead of a form: a thesis with only sectors in it. The answer says
+  // how many there are and what can be done with them.
+  const PICKS = StartupFind.PICKS;
+  const PICK_IDS = new Set(PICKS.map(([id]) => id));
+  const onlyPicks = (t) => t.themes.length > 0 && t.themes.every((id) => PICK_IDS.has(id)) && ThesisMatch.toParam(t) === ThesisMatch.toParam({ themes: t.themes });
+  const otherThanThesis = () => Boolean(state().q) || activeFilterCount() > 0 || Boolean(ids);
+  const asked = () => Boolean(thesis) || otherThanThesis();
+  $("picks").append(...PICKS.map(([id, label]) => {
+    const b = h("button", { type: "button", class: "toggle", "aria-pressed": "false", dataset: { pick: id } }, label);
+    b.addEventListener("click", () => {
+      const t = ThesisMatch.fromParam(thesis);
+      const themes = t.themes.includes(id) ? t.themes.filter((x) => x !== id) : [...t.themes, id];
+      thesis = ThesisMatch.toParam({ ...t, themes });
+      ids = null;
+      openId = "";
+      if (inbox) inbox.restart();
+      apply();
+      writeUrl(true);
+    });
+    return b;
+  }), h("a", { class: "picks-more", href: "thesis.html" }, "Describe your fund →"));
+  const follow = window.Follow.button("thesis", () => thesis, "", "btn btn-sm");
+  const scout = h("a", { class: "found-scout", title: "Find startups that are in no accelerator yet, with your own ChatGPT or Claude" }, "Scout for new ones →");
+  const found = h("p", { role: "status" });
+  $("found").append(found, follow, scout);
+  function drawPicks(t) {
+    for (const b of $("picks").querySelectorAll("[data-pick]")) b.setAttribute("aria-pressed", String(t.themes.includes(b.dataset.pick)));
+    const on = onlyPicks(t);
+    $("found").hidden = !on;
+    const names = on ? t.themes.map((id) => PICKS.find(([x]) => x === id)[1]) : [];
+    const what = names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : names[0] || "";
+    if (window.Tips) window.Tips.about({ sector: what });
+    if (!on) return;
+    const n = total();
+    found.replaceChildren(h("b", {}, n === null ? what : `${n.toLocaleString()} ${what}`), n === null ? " startups, the most active first" : ` ${n === 1 ? "startup" : "startups"}, the most active first`);
+    follow.draw();
+    scout.href = `scout.html?${new URLSearchParams({ mode: "startups", for: `${what} startups that nobody has funded yet` })}`;
+  }
 
   // ── Export ────────────────────────────────────────────────────────────────────
   function exportData() {

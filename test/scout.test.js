@@ -55,3 +55,21 @@ test('the file keeps the promises the page makes about it', () => {
   assert.deepEqual(file.match(/<!--.*?-->/gs), ['<!-- PROFILE START -->', '<!-- PROFILE END -->']);
   assert.ok(fs.existsSync(path.join(docs, '.nojekyll')), 'the site serves scout.md as it is');
 });
+
+test('the numbers on the page are the numbers in the file', () => {
+  const page = fs.readFileSync(path.join(docs, 'scout.html'), 'utf8');
+  const part = (from, to) => file.slice(file.indexOf(from), file.indexOf(to, file.indexOf(from)));
+  const signals = [...part('## 10. Signals', '\n## 11.').matchAll(/\| Signal [^\n]*\n\|[-| :]+\n((?:\|[^\n]*\n)+)/g)].reduce((n, m) => n + m[1].trim().split('\n').length, 0);
+  const gates = part('## 4. Gates', '\n### When').match(/^\| \d+ \|/gm).length;
+  const regions = part('## 15. Region packs', '\n## 16.').match(/^### /gm).length - 1; // without "Any other place"
+  assert.equal(page.match(/(\d+) signals/g).every((x) => x === `${signals} signals`), true, `${signals} signals`);
+  assert.match(page, new RegExp(`>${gates} checks\\.`));
+  assert.match(page, new RegExp(`${regions} regions`));
+  assert.match(file, /- 30 names considered/);
+  assert.match(file, /- 5 kinds of source/);
+  assert.match(page, /at least 30 names from 5 kinds of source/);
+});
+
+test('the file says who made it', () => {
+  assert.match(file.split('## For the assistant')[0], /Lite version of the Scouting Engine, made by Paperfinch/);
+});

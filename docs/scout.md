@@ -15,7 +15,7 @@ If your assistant has a research or deep search mode, turn it on. More searching
 
 **Not sure about this file?** Ask your assistant to explain it first, without following it. It is plain text with no code in it, and it never sends a message for you.
 
-This is an early version. The newest copy is at https://yigitmeteozcan.github.io/startups/scout.html
+This is the Lite version of the Scouting Engine, made by Paperfinch (https://paperfinch.io). It is free. The newest copy is at https://yigitmeteozcan.github.io/startups/scout.html
 
 ---
 

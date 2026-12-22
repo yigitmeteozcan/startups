@@ -25,6 +25,7 @@
     ["startups", "Tools built by one person in Poland that companies already pay for"], ["founders", "Student builders in Nairobi"],
   ];
   const MAX = 1500;
+  const BACK = 20000; // ms: shorter than that, nobody has names yet
 
   // "Turkish" for a browser set to Turkish; nothing for English.
   function language(tag) {
@@ -104,6 +105,41 @@
       $("goal").focus();
       return true;
     }
+    // The search takes minutes in the other tab. What to do with the names is said
+    // here once somebody comes back, not before.
+    let left = 0;
+    function opened(name) {
+      left = Date.now();
+      const box = $("after");
+      box.hidden = false;
+      box.replaceChildren(h("b", {}, `Press send in ${name}. It searches for a few minutes.`), h("p", {}, "Come back here with the names: this page tells you what to do next."));
+    }
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden || !left || Date.now() - left < BACK) return;
+      left = 0;
+      const again = h("button", { type: "button", class: "btn btn-sm" }, "Check a name");
+      again.addEventListener("click", () => { state.mode = "check"; $("goal").value = ""; changed(); $("goal").focus(); });
+      $("after").replaceChildren(h("b", {}, "Got your names?"),
+        h("ul", {},
+          h("li", {}, "Type ", h("b", {}, "more"), " in the same chat for another round."),
+          h("li", {}, "Already in an accelerator? ", h("a", { href: "./" }, "Search 28,000+ portfolio startups"), "."),
+          h("li", {}, "Too few, or too well known? Say so in the chat: it changes where it looks.")),
+        h("div", { class: "sc-go" }, again, lite("See what the full engine adds")));
+    });
+
+    // Lite and the full engine, side by side.
+    const dialog = $("lite");
+    const show = () => { if (!dialog.open) dialog.showModal(); };
+    function lite(label) {
+      const b = h("button", { type: "button", class: "btn btn-sm", "aria-haspopup": "dialog", "data-lite": "" }, label);
+      return b;
+    }
+    document.addEventListener("click", (e) => {
+      if (e.target instanceof Element && e.target.closest("[data-lite]")) show();
+      else if (e.target === dialog) dialog.close(); // beside the box
+    });
+    for (const id of ["lite-close", "lite-stay"]) $(id).addEventListener("click", () => dialog.close());
+
     // The page loses the clipboard as soon as the new tab is in front, so this
     // has to happen in the click itself, with the file already here.
     function clip(name) {
@@ -112,7 +148,7 @@
       navigator.clipboard.writeText(file).then(() => say(true), () => say(false));
     }
     for (const [id, name] of [["chatgpt", "ChatGPT"], ["claude", "Claude"]]) {
-      $(`open-${id}`).addEventListener("click", (e) => { if (!missing(e)) clip(name); });
+      $(`open-${id}`).addEventListener("click", (e) => { if (!missing(e)) { clip(name); opened(name); } });
       $(`check-${id}`).addEventListener("click", () => clip(name));
     }
     const whole = async (button, make) => {

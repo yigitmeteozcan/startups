@@ -15,10 +15,12 @@
     const id = (new URLSearchParams(location.search).get("id") || "").slice(0, 160);
     const source = F.sourceOf(id);
     if (!source) { say("No startup with that link", "It may have been typed wrong. Search for its name instead."); return; }
-    let c;
+    // The list we come from leaves the startup here, so its page opens at once.
+    let c = null;
+    try { c = JSON.parse(sessionStorage.getItem("startups:open")); } catch (_) { /* private window or broken value */ }
+    if (!c || c.id !== id) c = null;
     try {
-      const all = await load(`by-source/${source}.json`);
-      c = all.find((x) => x.id === id);
+      c ||= (await load(`by-source/${source}.json`)).find((x) => x.id === id);
     } catch (err) {
       say("Couldn’t load the startup", `${err.message}. Check your connection and refresh the page.`);
       return;

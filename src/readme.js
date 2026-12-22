@@ -287,7 +287,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ` : ''}## 🧭 Scouting Engine: find them with your own AI
 
-The dataset has the startups that are already in a portfolio. To find the ones that are not, open the [Scouting Engine](${SITE}scout.html) (early version), write a fund's name or who you want to find, and press a button: your own ChatGPT or Claude opens with the message filled in, for **startups and for founders**.
+The dataset has the startups that are already in a portfolio. To find the ones that are not, open the [Scouting Engine](${SITE}scout.html) (the Lite version, one open text file), write a fund's name or who you want to find, and press a button: your own ChatGPT or Claude opens with the message filled in, for **startups and for founders**.
 
 <p align="center">
   <a href="${SITE}scout.html"><img src="docs/screenshot-scout.png" alt="Scouting Engine: a box for who you want to find, with buttons that open ChatGPT or Claude, how it works, and a button to ask your own AI what the file does" width="760"></a>

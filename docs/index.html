@@ -33,6 +33,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="alternate" type="application/atom+xml" title="New startups" href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml" />
 <link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="first.json" as="fetch" crossorigin />
 <link rel="stylesheet" href="style.css" />
 <script src="ui.js" defer></script>
 <script src="match.js" defer></script>
@@ -75,13 +76,12 @@
   <h1>Every startup from the world’s top <span class="u">accelerators.</span></h1>
   <div class="stats" id="stats" aria-label="Dataset totals"></div>
 
-  <div class="search-row">
+  <div class="search-row search-one">
     <label class="sr-only" for="q">Search companies</label>
-    <input type="search" id="q" placeholder="Search names, descriptions, founders, industries…" autocomplete="off" />
+    <input type="search" id="q" placeholder="Search names, founders, industries…" autocomplete="off" />
     <button type="button" class="btn filters-btn on-all" id="filters-btn" aria-expanded="false" aria-controls="filters">
       Filters <span class="pill" id="filters-count" hidden></span>
     </button>
-    <a class="btn thesis-btn" href="thesis.html" title="Describe what your fund backs and see which startups fit">Match my thesis</a>
   </div>
 
   <div class="filters fold-up" id="filters">
@@ -115,7 +115,7 @@
     <div class="field">
       <label for="sort">Sort</label>
       <select id="sort">
-        <option value="">Sort: default</option>
+        <option value="">Sort: fresh first</option>
         <option value="year-desc">Year: newest first</option>
         <option value="year-asc">Year: oldest first</option>
         <option value="name-asc">Name: A → Z</option>
@@ -134,10 +134,13 @@
       <button type="button" class="btn btn-link" id="reset">Reset filters</button>
     </div>
   </div>
+
+  <div class="picks" id="picks" role="group" aria-labelledby="picks-ask"><b id="picks-ask">What do you back?</b></div>
+  <div class="found" id="found" hidden></div>
 </header>
 
 <main class="wrap">
-  <div class="bar">
+  <div class="bar" id="bar">
   <div class="view-row">
     <div class="view-switch" role="group" aria-label="View">
       <button type="button" class="seg" id="view-inbox" aria-pressed="false">Inbox</button>
@@ -154,9 +157,10 @@
       <button type="button" id="ids-clear" aria-label="Leave this shared list">✕</button>
     </div>
     <button type="button" class="btn btn-sm" id="ids-save" hidden>Save all</button>
+    <button type="button" class="btn btn-sm btn-tools" id="btn-tools" aria-expanded="false" aria-controls="tools">Export</button>
   </div>
 
-  <div class="toolbar">
+  <div class="toolbar" id="tools">
     <div class="toolbar-left" id="list-tools">
       <input type="checkbox" class="cb" id="cb-all" />
       <label class="sel-label" id="sel-label" for="cb-all">Select all on page</label>
@@ -235,7 +239,7 @@
     <p>Free and open: <a href="https://github.com/yigitmeteozcan/startups">JSON, CSV and Excel API</a>, updated daily.</p>
   </div>
   <div class="made">
-    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b></a>
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b><span class="pf-what">AI analysts for investment teams</span></a>
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>

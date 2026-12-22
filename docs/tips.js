@@ -1,7 +1,9 @@
 "use strict";
 // Small cards about Paperfinch, the company that makes this site, shown when
 // they fit what somebody is doing: open an analyst note and it says how to get
-// a better one. The rules that keep them bearable are in one place, below.
+// a better one. Nobody sees one before the site has given them something: a
+// list for a sector, a startup, a search, a chat full of names. The rules that
+// keep them bearable are in one place, below.
 // What was shown is remembered in this browser only; nothing is sent anywhere.
 
 window.Tips = (() => {
@@ -20,9 +22,12 @@ window.Tips = (() => {
     { apart: 7 * DAY, perDay: 1, again: 30 * DAY, afterClose: 90 * DAY, between: 7 * DAY },
   ];
 
-  // on: what has to be clicked. stay: or how long (ms) a page has to be read.
+  const READ = 60000; // reading a page this long counts as having got something
+
+  // on: what has to be clicked, wait: how long (ms) after that. stay: or how long
+  // a page has to be read. press: a button of the page to press instead of a link.
   const TIPS = {
-    note: { title: "Want a better note than this one?", text: "This one only knows public data. Forward a founder’s pitch to Paperfinch and get a note written to your fund’s own rules.", on: "[data-tip=note]" },
+    note: { title: (c) => (c.startup ? `Want a better note on ${c.startup}?` : "Want a better note than this one?"), text: (c) => `This one only knows public data. Forward ${c.startup ? "their" : "a founder’s"} pitch to Paperfinch and get a note written to your fund’s own rules.`, on: "[data-tip=note]" },
     pipeline: { title: "Skip the copy and paste", text: "In Paperfinch you reply “push” to a note and the startup is in your pipeline. Messy sheet? Forward it, and it comes back clean.", on: "[data-tip=pipeline], #btn-pipe" },
     sheet: { title: "Where does this sheet go next?", text: "Forward a messy sheet to Paperfinch and it comes back clean. Reply “push” to a note and the startup is in your pipeline.", on: "#btn-csv, #btn-xl" },
     follow: { title: "And when one of them writes to you?", text: "Forward the pitch to Paperfinch. The analyst note comes back by email, written to your fund’s own rules.", on: ".follow-btn" },
@@ -31,7 +36,10 @@ window.Tips = (() => {
     founder: { title: "Check the founder in one click", text: "Paperfinch works on any page: select a name to see who it is, then run due diligence checks.", on: ".person-links a, .match-people a, .f-links a", page: "index.html startup.html thesis.html", stay: 60000 },
     scout: { title: "Find them before they raise", text: "Everyone can see the startups on this page. Paperfinch’s scout looks for founders who match your fund before any round.", on: "#go, #tries button, #btn-link", page: "thesis.html" },
     early: { title: "Want these found for you?", text: "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round.", on: ".proj .name a, .proj .event-act button" },
-    engine: { title: "Want this without the copy and paste?", text: "The full Scouting Engine runs inside Paperfinch and looks for founders who match your fund’s own rules, before any round.", on: "#open-chatgpt, #open-claude, #copy-all", page: "scout.html" },
+    engine: { title: "How were the names?", text: "That was Lite, one text file. The full Scouting Engine knows your fund’s own rules and sends founders to your inbox, before any round.", cta: "Compare the two", press: "[data-lite]", on: "#open-chatgpt, #open-claude, #copy-all", page: "scout.html" },
+    picked: { title: (c) => (c.sector ? `Every fund can see this ${c.sector} list` : "Every fund can see this list"), text: (c) => `Paperfinch’s scout looks for ${c.sector ? `${c.sector} ` : ""}founders who match your fund’s own rules, before any round and before any list.`, on: "[data-pick]", wait: 14000, page: "index.html" },
+    globe: { title: "Only back certain countries?", text: "Tell Paperfinch once. Its scout keeps to your fund’s regions, sectors and stages.", on: "#view-globe, #gp-show", wait: 20000, page: "index.html" },
+    shared: { title: "Sending this to a partner?", text: "Forward the founder’s pitch to Paperfinch and send the analyst note instead.", on: "#btn-share, .p-links button" },
     event: { title: "Too many startups at one event?", text: "Forward the exhibitor list to Paperfinch and it finds the ones worth meeting.", on: ".event .name a, .event-act button" },
     news: { title: "Read funding news with an analyst", text: "Select a founder’s name in an article and Paperfinch shows who it is, or writes a note on the startup.", on: ".round a, .wk-list a", page: "funding.html week.html", stay: 30000 },
     lp: { title: "Raising a fund yourself?", text: "Paperfinch’s LP agent finds and qualifies the investors who could back it.", on: ".fund a", page: "investors.html", stay: 30000 },
@@ -41,6 +49,26 @@ window.Tips = (() => {
     shortlist: { title: "Good shortlist. Who does the homework?", text: "Paperfinch writes the notes, checks the founders and keeps the pipeline up to date, on your own servers." },
     game: { title: "You say no like a VC", text: "Put it to the test: raise a $50M fund, read the pitches and back ten companies in VC Simulator.", cta: "Play the game", url: GAME },
   };
+
+  // One quiet line at the end of a page, above the footer.
+  const ENDS = {
+    "index.html": ["Every fund can see this list.", "Paperfinch’s scout finds founders who match your fund before they are on one."],
+    "startup.html": ["Got a pitch from a startup like this?", "Forward it to Paperfinch and get the analyst note, written to your fund’s own rules."],
+    "projects.html": ["Want these found for you?", "Paperfinch’s scout looks for founders who match your fund’s own rules, before any round."],
+    "thesis.html": ["This matches public data.", "Paperfinch works from your fund’s own rules, on the pitches in your inbox."],
+    "investors.html": ["Raising a fund yourself?", "Paperfinch’s LP agent finds and qualifies the investors who could back it."],
+    "funding.html": ["Read the news with an analyst.", "Select a founder’s name in an article and Paperfinch shows who it is."],
+    "events.html": ["A hundred exhibitors, one afternoon?", "Forward the list to Paperfinch and it finds the ones worth meeting."],
+    "trends.html": ["What would AI save your team?", "Paperfinch’s dashboard sets the analyst hours it saves against what the AI costs."],
+    "today.html": ["Too much to read?", "Forward a newsletter to Paperfinch and it answers with the rounds that fit your fund."],
+    "week.html": ["Too much to read?", "Forward a newsletter to Paperfinch and it answers with the rounds that fit your fund."],
+  };
+
+  // What the visitor is looking at: { startup, sector }. A card that names it is
+  // about them, one that doesn't is an ad.
+  const now = {};
+  const about = (x) => Object.assign(now, x);
+  const say = (v) => (typeof v === "function" ? v(now) : v);
 
   const here = location.pathname.split("/").pop() || "index.html";
   const fits = (t) => !t.page || t.page.split(" ").includes(here);
@@ -54,13 +82,16 @@ window.Tips = (() => {
     for (const k of ["seen", "closed"]) if (!state[k] || typeof state[k] !== "object") state[k] = {};
   }
   const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) { /* keeps for this page */ } };
+  // Seen before this rule existed: they know the site.
+  const got = () => Boolean(state.got) || Object.keys(state.seen).length > 0;
+  function give() { read(); if (!state.got) { state.got = Date.now(); keep(); } }
   const rules = () => RULES[Math.min(Number(state.less) || 0, RULES.length - 1)];
   function allowed(id) {
     read();
     const now = Date.now();
     const R = rules();
     const times = Object.values(state.seen).filter(Number);
-    return !state.off && !(now - state.seen[id] < R.again) && !(now - state.closed[id] < R.afterClose) &&
+    return !state.off && got() && !(now - state.seen[id] < R.again) && !(now - state.closed[id] < R.afterClose) &&
       times.every((t) => now - t >= R.apart) && times.filter((t) => now - t < DAY).length < R.perDay;
   }
 
@@ -71,9 +102,9 @@ window.Tips = (() => {
     const less = h("button", { type: "button", class: "nudge-less" }, "Show less");
     const el = h("aside", { class: `nudge ${cls}`, "aria-label": "From the makers of this site", dataset: { id } },
       h("div", { class: "nudge-from" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, "Paperfinch"), h("span", {}, "makes this site")), x,
-      h("b", { class: "nudge-title" }, t.title), h("p", {}, t.text),
-      h("div", { class: "nudge-acts" }, h("a", { class: "btn btn-sm btn-ink", href: link(id), target: "_blank", rel: "noopener" }, t.cta || "See it in the demo"), less));
-    el.querySelector("a").addEventListener("click", () => onClose(false));
+      h("b", { class: "nudge-title" }, say(t.title)), h("p", {}, say(t.text)),
+      h("div", { class: "nudge-acts" }, t.press ? h("button", { type: "button", class: "btn btn-sm btn-ink nudge-go" }, t.cta) : h("a", { class: "btn btn-sm btn-ink nudge-go", href: link(id), target: "_blank", rel: "noopener" }, t.cta || "See it in the demo"), less));
+    el.querySelector(".nudge-go").addEventListener("click", () => { onClose(false); if (t.press) document.querySelector(t.press).click(); });
     x.addEventListener("click", () => { read(); state.closed[id] = Date.now(); keep(); onClose(true); });
     less.addEventListener("click", () => {
       read();
@@ -113,14 +144,17 @@ window.Tips = (() => {
   document.addEventListener("click", (e) => {
     if (!(e.target instanceof Element) || e.target.closest(".nudge")) return;
     const id = Object.keys(TIPS).find((k) => TIPS[k].on && fits(TIPS[k]) && e.target.closest(TIPS[k].on));
-    if (id) soon(id);
+    if (!id) return;
+    give();
+    soon(id, TIPS[id].wait);
   }, true);
 
   const start = { saved: marks.count("saved"), passed: marks.count("passed") };
   let opened = 0;
   addEventListener("marks", (e) => {
+    give();
     if (e.detail !== "opened") opened = 0; // deciding, not only reading
-    else if (++opened === 5) soon("screen");
+    else if (++opened === 4) soon("screen");
     if (marks.count("saved") - start.saved >= 3) { start.saved = Infinity; soon("shortlist"); }
     if (marks.count("passed") - start.passed >= 5) { start.passed = Infinity; soon("game"); }
   });
@@ -129,22 +163,31 @@ window.Tips = (() => {
   const asked = new Set();
   document.addEventListener("change", (e) => {
     if (!(e.target instanceof Element) || !e.target.matches("#q") || !e.target.value.trim()) return;
+    give();
     if (asked.add(e.target.value.trim().toLowerCase()).size === 3) soon("search");
   });
 
-  for (const [id, t] of Object.entries(TIPS)) {
-    if (!t.stay || !fits(t)) continue;
-    let left = t.stay;
-    const tick = setInterval(() => { if (document.hidden) return; left -= 1000; if (left <= 0) { clearInterval(tick); soon(id, 0); } }, 1000);
+  // Only the time a page is in front counts.
+  function after(ms, run) {
+    let left = ms;
+    const tick = setInterval(() => { if (document.hidden) return; left -= 1000; if (left <= 0 && run()) clearInterval(tick); }, 1000);
+  }
+  read();
+  if (!got()) after(READ, () => { give(); return true; });
+  for (const [id, t] of Object.entries(TIPS)) if (t.stay && fits(t)) after(t.stay, () => { if (!got()) return false; soon(id, 0); return true; });
+
+  const end = ENDS[here], foot = document.querySelector("footer.wrap");
+  if (end && foot && got() && !(state.less >= 2)) {
+    foot.before(h("aside", { class: "wrap pf-end", "aria-label": "From the makers of this site" }, h("p", {}, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, end[0]), ` ${end[1]}`),
+      h("a", { href: `${DEMO}?${new URLSearchParams({ utm_source: "startup-portfolios", utm_medium: "end", utm_campaign: here.replace(".html", "") })}`, target: "_blank", rel: "noopener" }, "Try the demo →")));
   }
 
   // One card in the content of a page, or null when it isn't time for one. Of
   // several that fit, the one shown longest ago.
-  read();
   let inlineOk = !state.off && !(Date.now() - state.between < rules().between);
   function inline(ids) {
     read();
-    if (!inlineOk || state.off) return null;
+    if (!inlineOk || state.off || !got()) return null;
     const last = state.in && typeof state.in === "object" ? state.in : (state.in = {});
     const id = [].concat(ids).filter((x) => !(Date.now() - state.closed[x] < rules().afterClose)).sort((a, b) => (last[a] || 0) - (last[b] || 0))[0];
     if (!id) return null;
@@ -163,5 +206,5 @@ window.Tips = (() => {
   let calls = 0;
   const sometimes = (ids) => (calls++ % 4 === 1 ? inline(ids) : null);
 
-  return { inline, between, sometimes };
+  return { inline, between, sometimes, about };
 })();

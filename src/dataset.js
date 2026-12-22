@@ -16,6 +16,7 @@ const { applyYcPages, jobsAndNews, loadPages } = require('./sources/yc-pages');
 const { applyWebsites, loadWebsites } = require('./websites');
 const { writeTrends } = require('./trends');
 const { writeLeads } = require('./leads');
+const { writeFirstScreen } = require('./first-screen');
 const { xmlEscape } = require('./xml');
 
 // jsDelivr refuses to serve files larger than 20 MB, so all.json is written
@@ -486,6 +487,8 @@ function writeDataset(
   writeSearchIndex(base, companies);
   writeTrends(base, { companies, rounds: funding });
   writeLeads(base);
+  // Only for the dataset the site reads, not for one written elsewhere.
+  if (base === path.resolve(rootDir, 'data')) writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt);
 
   // Meta — the catalog of every endpoint (like yc-oss/api meta.json).
   const counts = {

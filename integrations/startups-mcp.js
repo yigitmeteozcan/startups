@@ -669,7 +669,9 @@ modules["find.js"] = (module, exports, load) => {
         }
         if (score) out.push({ row: r, score: score + (r.known ? 9 : 0) - Math.min(8, k.length / 8) });
       }
-      return out.sort((a, b) => b.score - a.score || (a.row.key < b.row.key ? -1 : 1)).slice(0, limit);
+      // The same company in two portfolios: where it went first comes first.
+      const by = (a, b) => (a.row.key === b.row.key ? (a.row.year || 9999) - (b.row.year || 9999) : a.row.key < b.row.key ? -1 : 1);
+      return out.sort((a, b) => b.score - a.score || by(a, b)).slice(0, limit);
     }
 
     // How rare each word and theme is: sharing "payroll" says more than "app".
@@ -712,12 +714,49 @@ modules["find.js"] = (module, exports, load) => {
     return { rows, find, similar, size: rows.length };
   }
 
+  // ── What somebody sees first ────────────────────────────────────────────────
+  // Not the famous ones from 2012: first the startups that just joined an
+  // accelerator or just raised, then the newest cohorts, one accelerator after
+  // the other so that no single one fills the screen. Closed, sold and delisted
+  // ones come last. Nothing is left out.
+  const FRESH = 90; // days
+  const OVER = new Set(["inactive", "acquired", "public"]);
+  function freshest(companies, asOf) {
+    const now = new Date(asOf || Date.now());
+    const cut = new Date(now - FRESH * 86400000).toISOString().slice(0, 10);
+    const young = now.getUTCFullYear() - 3;
+    const rows = companies.map((c) => {
+      const year = Number(c.year) || 0;
+      const over = c.listed === false || c.isExit || OVER.has(c.status);
+      const told = Boolean(c.description && c.website);
+      const round = (c.rounds || [])[0];
+      const since = over || !told ? "" : [c.newSince || "", round && year >= young ? round.date : ""].sort().pop();
+      return { c, since: since >= cut ? since : "", group: since >= cut ? 1e6 : (over ? -1e5 : 0) + year * 2 + (told ? 1 : 0), turn: 0 };
+    });
+    rows.sort((a, b) => b.group - a.group || (a.since < b.since ? 1 : a.since > b.since ? -1 : 0));
+    const turns = new Map();
+    for (const r of rows) {
+      const key = `${r.group}|${r.c.source}`;
+      r.turn = turns.get(key) || 0;
+      turns.set(key, r.turn + 1);
+    }
+    return rows.sort((a, b) => b.group - a.group || a.turn - b.turn).map((r) => r.c);
+  }
+
+  // "What do you back?": one tap instead of a form. Ids of match.js themes.
+  const PICKS = [["ai", "AI"], ["fintech", "Fintech"], ["health", "Health"], ["climate", "Climate"], ["devtools", "Developer tools"], ["robotics", "Robotics"], ["saas", "B2B software"], ["bio", "Biotech"], ["consumer", "Consumer"], ["defence", "Defence"]];
+  // The startups that fit, best first; equally good ones keep their order.
+  function fitting(companies, thesis, now) {
+    const fits = M.matcher(M.clean(thesis), { now });
+    return companies.map((c) => ({ c, r: fits(c) })).filter((x) => x.r).sort((a, b) => b.r.score - a.r.score).map((x) => x.c);
+  }
+
   // "yc-stripe" -> "yc", to know which file holds a startup.
   function sourceOf(id) {
     return Object.keys(M.ACCELERATOR_NAMES).filter((s) => String(id).startsWith(`${s}-`)).sort((a, b) => b.length - a.length)[0] || "";
   }
 
-  return { build, open, cut, words, sourceOf, FIELDS };
+  return { build, open, cut, words, sourceOf, freshest, fitting, PICKS, FIELDS };
 });
 };
 
