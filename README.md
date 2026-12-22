@@ -87,7 +87,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | Source | Companies | Status | Last live fetch |
 |---|---|---|---|
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | ✅ live | 2026-12-22 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ✅ live | 2026-12-22 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2026-12-22 |
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-22 |
 | [500 Global](https://500.co/portfolio) | 2,244 | ✅ live | 2026-12-22 |
 | [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-22 |
@@ -95,7 +95,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-22 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | ⚠️ cached | 2026-12-16 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-22 |
-| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ⚠️ cached | 2026-12-21 |
+| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ✅ live | 2026-12-22 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-22 |
 | [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-22 |
 
