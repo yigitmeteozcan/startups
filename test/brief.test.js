@@ -82,7 +82,8 @@ test('live bar: every kind of news takes its turn, and nothing else fills an emp
   const { items } = buildLive(input);
   const kinds = items.map((x) => x.type);
   for (const k of ['added', 'round', 'launch', 'project', 'raise', 'total', 'morning', 'card', 'mover', 'play']) assert.ok(kinds.includes(k), k);
-  assert.deepEqual(kinds.slice(0, 2), ['round', 'mover'], 'what happened comes first');
+  assert.equal(kinds[0], 'mover', 'what happened today comes first');
+  assert.ok(kinds.indexOf('round') < kinds.indexOf('raise'), 'what happened comes before what may happen');
   const texts = items.map((x) => x.text);
   assert.ok(texts.includes('Next Co from Spain may raise soon: 5 times the usual chance'));
   assert.ok(texts.includes('Proj, a winner of Some Hackathon 2026, is still building'));

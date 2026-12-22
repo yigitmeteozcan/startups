@@ -1,14 +1,14 @@
 "use strict";
 // Small cards about the full Paperfinch, shown when they fit what somebody is
-// doing on Lite: open an analyst note and it says how to get a better one. Nobody sees one before the site has given them something: a
-// list for a sector, a startup, a search, a chat full of names. The rules that
-// keep them bearable are in one place, below.
+// doing on Lite: open an analyst note and it says how to get a better one. The
+// first one comes after a few seconds of looking around or after a click that has
+// one of its own. The rules that keep them bearable are in one place, below.
 // What was shown is remembered in this browser only; nothing is sent anywhere.
 
 window.Tips = (() => {
   const { h, marks } = window.UI;
   const GAME = "https://games.paperfinch.io/";
-  const KEY = "startups:tips";
+  const KEY = "startups:cards"; // a new name starts everybody afresh
   const MIN = 60000, DAY = 86400000;
   // How often, from the start to three clicks on "Show less". apart: between two
   // cards. again: before the same one returns. between: between two cards that
@@ -20,7 +20,9 @@ window.Tips = (() => {
     { apart: 1 * DAY, perDay: 1, again: 14 * DAY, afterClose: 30 * DAY, between: 3 * DAY },
   ];
 
-  const READ = 40000; // reading a page this long counts as having got something
+  const READ = 12000; // on the first page: long enough to have seen what this is
+  const REST = 75000; // then one for every so much time in front of a page
+  const CALM = 7 * DAY; // "Show less" wears off, one step a week
   // Somebody who keeps clicking sees one after the third thing they do, then
   // after every fourth, also when no card belongs to exactly that click.
   const FIRST = 3, EVERY = 4;
@@ -115,7 +117,8 @@ window.Tips = (() => {
   // Seen before this rule existed: they know the site.
   const got = () => Boolean(state.got) || Object.keys(state.seen).length > 0;
   function give() { read(); if (!state.got) { state.got = Date.now(); keep(); } }
-  const rules = () => RULES[Math.min(Number(state.less) || 0, RULES.length - 1)];
+  const less = () => Math.max(0, Math.min(Number(state.less) || 0, RULES.length - 1) - Math.floor((Date.now() - (Number(state.lessAt) || Date.now())) / CALM));
+  const rules = () => RULES[less()];
   function allowed(id) {
     read();
     const now = Date.now();
@@ -129,17 +132,18 @@ window.Tips = (() => {
   function card(id, cls, onClose) {
     const t = TIPS[id];
     const x = h("button", { type: "button", class: "nudge-x", "aria-label": "Close" }, "×");
-    const less = h("button", { type: "button", class: "nudge-less" }, "Show less");
+    const fewer = h("button", { type: "button", class: "nudge-less" }, "Show less");
     const el = h("aside", { class: `nudge ${cls}`, "aria-label": "From the makers of this site", dataset: { id } },
       h("div", { class: "nudge-from" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, "Paperfinch"), h("span", {}, "the full one")), x,
       h("b", { class: "nudge-title" }, say(t.title)), h("p", {}, say(t.text)),
       h("div", { class: "nudge-acts" }, t.press ? h("button", { type: "button", class: "btn btn-sm btn-ink nudge-go" }, t.cta) : h("a", { class: "btn btn-sm btn-ink nudge-go", href: link(id), target: "_blank", rel: "noopener" }, t.cta || "See the full one"),
-        !t.press && !t.url && h("a", { class: "nudge-demo", href: window.Full.demo("tip", id), target: "_blank", rel: "noopener" }, "Demo"), less));
+        !t.press && !t.url && h("a", { class: "nudge-demo", href: window.Full.demo("tip", id), target: "_blank", rel: "noopener" }, "Demo"), fewer));
     el.querySelector(".nudge-go").addEventListener("click", () => { onClose(false); if (t.press) document.querySelector(t.press).click(); });
     x.addEventListener("click", () => { read(); state.closed[id] = Date.now(); keep(); onClose(true); });
-    less.addEventListener("click", () => {
+    fewer.addEventListener("click", () => {
       read();
-      state.less = Math.min((Number(state.less) || 0) + 1, RULES.length - 1);
+      state.less = Math.min(less() + 1, RULES.length - 1);
+      state.lessAt = Date.now();
       state.closed[id] = Date.now();
       keep();
       inlineOk = false;
@@ -166,6 +170,9 @@ window.Tips = (() => {
 
   // A moment after the click, once the page is in front and no window is open.
   // Clicking on doesn't put it off: the newest reason, at the earliest time.
+  const began = Date.now();
+  let touched = 0;
+  for (const on of ["pointerdown", "keydown"]) addEventListener(on, () => { touched = Date.now(); }, { capture: true, passive: true });
   let timer, due = Infinity;
   function soon(id, wait = 1600) {
     clearTimeout(timer);
@@ -223,11 +230,17 @@ window.Tips = (() => {
     const tick = setInterval(() => { if (document.hidden) return; left -= 1000; if (left <= 0 && run()) clearInterval(tick); }, 1000);
   }
   read();
-  if (!got()) after(READ, () => { give(); return true; });
+  if (!got()) after(READ, () => { give(); if (!Object.keys(state.seen).length) soon(here === "index.html" ? "lite" : (POOLS[here] || POOL)[0], 0); return true; });
+  setInterval(() => { // time in front of a page counts as well as clicks
+    if (document.hidden || !got() || less() || Date.now() - touched < 8000) return; // reading, not busy
+    const times = Object.values(state.seen).filter(Number);
+    const last = Math.max(began, ...times);
+    if (Date.now() - last >= REST && !open && due === Infinity) soon((POOLS[here] || POOL)[0], 0);
+  }, 5000);
   for (const [id, t] of Object.entries(TIPS)) if (t.stay && fits(t)) after(t.stay, () => { if (!got()) return false; soon(id, 0); return true; });
 
   const end = ENDS[here], foot = document.querySelector("footer.wrap");
-  if (end && foot && got() && !(state.less >= 2)) {
+  if (end && foot && got() && !(less() >= 2)) {
     foot.before(h("aside", { class: "wrap pf-end", "aria-label": "From the makers of this site" }, h("p", {}, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("b", {}, end[0]), ` ${end[1]}`),
       h("a", { href: window.Full.call("end", here.replace(".html", "")), target: "_blank", rel: "noopener" }, "See the full one →")));
   }
@@ -251,7 +264,7 @@ window.Tips = (() => {
     const el = nodes.length > nth + 2 && inline(ids);
     if (!el) return nodes;
     // A long page has room for a second one, about something else.
-    const two = nth + 12, other = !state.less && nodes.length > two + 2 && inline([].concat(ids).filter((x) => x !== el.dataset.id));
+    const two = nth + 12, other = !less() && nodes.length > two + 2 && inline([].concat(ids).filter((x) => x !== el.dataset.id));
     return other ? [...nodes.slice(0, nth), el, ...nodes.slice(nth, two), other, ...nodes.slice(two)] : [...nodes.slice(0, nth), el, ...nodes.slice(nth)];
   }
 

@@ -121,9 +121,12 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
   const total = recent.length ? [{ type: 'total', date: today, country: '', count: recent.length, text: `${recent.length} rounds in Europe, ${euros(sum)} raised in seven days`, url: 'week.html' }] : [];
   const morning = [{ type: 'morning', date: today, country: '', count: 1, text: 'Have your own ChatGPT read this to you every morning', url: 'today.html?morning=all' }];
 
-  // Take turns, so the bar doesn't read like one long list. What somebody did
-  // comes first; with nothing new there is no bar, whatever else there is to say.
-  const queues = [funded, moving, added.slice(0, 10), watch, launched, granted, upcoming, building];
+  // Take turns, so the bar doesn't read like one long list. What just happened
+  // comes first, the freshest kind leading; what may happen follows. With
+  // nothing new there is no bar, whatever else there is to say.
+  const newest = (q) => (q[0] ? q[0].date : '');
+  const happened = [moving, funded, added.slice(0, 10), granted, launched].sort((a, b) => (newest(a) < newest(b) ? 1 : newest(a) > newest(b) ? -1 : 0));
+  const queues = [...happened, watch, upcoming, building];
   const items = [];
   if (added.length || funded.length || upcoming.length) {
     while (items.length < MAX_ITEMS && queues.some((q) => q.length)) for (const q of queues) if (q.length) items.push(q.shift());
