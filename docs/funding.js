@@ -1,7 +1,7 @@
 "use strict";
 // Funding rounds page, two lists: every round in Europe (data/funding.json,
 // Tech.eu Funding Explorer, CC BY 4.0) and US startups that won a grant of the
-// National Science Foundation (data/grants.json). Companies in this dataset are
+// National Science Foundation or the National Institutes of Health (data/grants.json). Companies in this dataset are
 // linked to their profile.
 
 (() => {
@@ -24,8 +24,8 @@
       money: (n) => euros(n), sum: "disclosed", mid: "median round", find: "Search companies, investors, cities…", sourceTitle: (r) => `Tech.eu Funding Explorer${r.reportedBy ? `, reported by ${r.reportedBy}` : ""}`,
     },
     us: {
-      file: "grants.json", tab: "US startup grants", noun: ["grant", "grants"], place: (r) => r.state, placeName: ["State", "All states"], stages: ["SBIR Phase I", "SBIR Phase II", "STTR Phase I", "STTR Phase II"],
-      money: (n) => euros(n, "$"), sum: "granted", mid: "typical grant", find: "Search companies, technologies, cities…", sourceTitle: () => "The award at the National Science Foundation",
+      file: "grants.json", tab: "US startup grants", noun: ["grant", "grants"], place: (r) => r.state, placeName: ["State", "All states"], stages: ["SBIR Phase I", "SBIR Phase II", "STTR Phase I", "STTR Phase II", "SBIR Commercialization"],
+      money: (n) => euros(n, "$"), sum: "granted", mid: "typical grant", find: "Search companies, technologies, cities…", sourceTitle: (r) => `The award at the ${r.investors[0]}`,
     },
   };
   const loaded = {};

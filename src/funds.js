@@ -14,11 +14,11 @@ const MIN_ROUNDS = 3;
 // "existing shareholders", "undisclosed investors", "family offices"…: any
 // number of these adjectives followed by one of these nouns, and nothing else.
 const GENERIC = new RegExp(
-  '^(?:(?:an?|the|its|all|our|some|several|various|numerous|other|undisclosed|unnamed|unknown|existing|new|previous|current|prior|early|strategic|individual|institutional|international|local|global|foreign|european|german|french|british|swiss|private|professional|industry|company|industrial|leading|prominent|notable|public|corporate|experienced|high net worth|and|of|from) )*' +
-  '(?:investors?|shareholders?|backers?|angels?|angel investors?|business angels?|family offices?|vcs?|funds?|entrepreneurs?|founders?|employees|management(?: team)?|partners?|banks|individuals?|crowd|crowdfunding|private equity|friends(?: and family)?|grants?|others?|undisclosed|unknown|n a)$',
+  '^(?:(?:an?|the|its|all|our|some|several|various|numerous|other|undisclosed|unnamed|unknown|existing|new|previous|current|prior|former|historic|historical|additional|early|renowned|established|senior|retail|financial|group of|pool of|consortium of|network of|members of|investment|venture|startup|strategic|individual|institutional|international|local|global|foreign|european|german|french|british|swiss|private|professional|industry|company|industrial|leading|prominent|notable|public|corporate|experienced|high net worth|and|of|from) )*' +
+  '(?:investors?|shareholders?|owners?|backers?|supporters?|customers?|users|executives?|experts?|leaders|specialists?|veterans|insiders|team|syndicates?|consortium|capitalists?|financing|angels?|angel investors?|business ang(?:el|le)s?|angel syndicates?|family offices?|vcs?|funds?|entrepreneurs?|founders?|employees|management(?: team)?|partners?|banks|individuals?|crowd|crowdfunding|private equity|friends(?: and family)?|grants?|others?|undisclosed|unknown|n a)$',
 );
 // Real funds whose names happen to read like that.
-const NOT_GENERIC = new Set(['anothervc']);
+const NOT_GENERIC = new Set(['anothervc', 'europeaninvestmentfund']);
 // Short forms that appear next to the full name.
 const ALIAS = { eicfund: 'europeaninnovationcouncilfund', eic: 'europeaninnovationcouncil', eib: 'europeaninvestmentbank', ebrd: 'europeanbankforreconstructionanddevelopment', htgf: 'hightechgrunderfonds', a16z: 'andreessenhorowitz', zkb: 'zurcherkantonalbank' };
 

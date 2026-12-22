@@ -98,7 +98,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Rogers",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/claradotco",
       "twitter": "https://twitter.com/claradotco",
@@ -120,6 +126,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -289,7 +296,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Mohamed",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/smart-bricks",
       "twitter": "",
@@ -311,7 +324,8 @@
       "speedrun-smart-bricks"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-smart-bricks"
   },
   {
     "id": "techstars-zoftware",
@@ -1330,7 +1344,16 @@
       "date": "2026-11-20"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-15",
+        "stage": "Seed",
+        "amountEur": 2970989,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/0A3843A4-2514-4153-A2E1-154E972BB4B3"
+      }
+    ]
   },
   {
     "id": "yc-elevate-formerly-bloom",
@@ -2053,7 +2076,50 @@
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-01-24",
+        "stage": "Series D+",
+        "amountEur": 132696391,
+        "investors": [
+          "Alkeon Capital",
+          "Coatue Management",
+          "DST Global",
+          "Newion",
+          "OMERS Ventures",
+          "Redpoint Ventures",
+          "SmartFin"
+        ],
+        "url": "https://funding.tech.eu/deals/2865B200-1D99-4A65-A40F-B573A8AC5A75"
+      },
+      {
+        "date": "2021-04-21",
+        "stage": "Series C",
+        "amountEur": 53937433,
+        "investors": [
+          "DST Global",
+          "Redpoint eventures"
+        ],
+        "url": "https://funding.tech.eu/deals/11EE4D5C-89C1-4119-F7CF-08D91092C887"
+      },
+      {
+        "date": "2020-04-29",
+        "stage": "Series B",
+        "amountEur": 16250000,
+        "investors": [
+          "OMERS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F0B9A993-728A-4037-F7CE-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series A",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5C211D24-B308-459D-F7CD-08D91092C887"
+      }
+    ]
   },
   {
     "id": "antler-dhahaby",
@@ -3625,7 +3691,7 @@
     "id": "500-governata",
     "source": "500",
     "name": "Governata",
-    "description": "Governata برنامج لحوكمة وإدارة البيانات مصمم للمنشآت السعودية، يطبّق متطلبات NDMO وPDPL ومؤشر نضيء، ويوحّد أصول بياناتك باكتشاف وتصنيف تلقائي.",
+    "description": "Data governance software for Saudi organizations: applies the NDMO, PDPL and Nudee requirements and brings data assets together by discovering and classifying them automatically.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/39f411c3-15ed-479b-ba1d-0910c38058ec.png",
     "website": "https://governata.com",
     "location": "UNITED ARAB EMIRATES",
@@ -3675,6 +3741,7 @@
     },
     "country": "United Arab Emirates",
     "alsoIn": [],
+    "descriptionOriginal": "Governata برنامج لحوكمة وإدارة البيانات مصمم للمنشآت السعودية، يطبّق متطلبات NDMO وPDPL ومؤشر نضيء، ويوحّد أصول بياناتك باكتشاف وتصنيف تلقائي.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5654,7 +5721,7 @@
     "id": "500-safqah-holdings-limited",
     "source": "500",
     "name": "Safqah Holdings Limited",
-    "description": "نعيد تعريف سوق التطوير العقاري بتقنيات مالية وعقارية متطورة",
+    "description": "Rethinks the market for real estate development with financial and property technology.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/ba377b2c-03ff-481f-a059-2a85675eaa29.png",
     "website": "https://safqah.co",
     "location": "UNITED ARAB EMIRATES",
@@ -5689,6 +5756,7 @@
     },
     "country": "United Arab Emirates",
     "alsoIn": [],
+    "descriptionOriginal": "نعيد تعريف سوق التطوير العقاري بتقنيات مالية وعقارية متطورة",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7259,7 +7327,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathan Lau",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qashio/",
       "twitter": "",
@@ -7279,7 +7353,8 @@
       "500-qashio"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-qashio"
   },
   {
     "id": "plugandplay-dukkantek",
@@ -7340,7 +7415,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vaibhav Kashyap",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wellxai/",
       "twitter": "",
@@ -7358,7 +7439,8 @@
     ],
     "sameAs": [
       "500-wellxai"
-    ]
+    ],
+    "foundersFrom": "500-wellxai"
   },
   {
     "id": "plugandplay-jinglepay",
@@ -7382,7 +7464,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amir Fardghassemi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -7402,7 +7490,8 @@
       "500-jingle-pay"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-jingle-pay"
   },
   {
     "id": "plugandplay-appliedai",
@@ -7658,7 +7747,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nupur Mittal",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jon Santillan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrey Korchak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jon Edward Santillan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/weareocta",
       "twitter": "",
@@ -7678,7 +7788,8 @@
       "500-octa-weareocta-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-octa-weareocta-com"
   },
   {
     "id": "plugandplay-air-water-fzco",

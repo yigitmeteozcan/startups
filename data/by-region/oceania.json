@@ -894,7 +894,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amy Stevens",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/amystevensslice/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/slicetobuy/",
       "twitter": "",
@@ -912,7 +918,8 @@
     ],
     "sameAs": [
       "startmate-slice"
-    ]
+    ],
+    "foundersFrom": "startmate-slice"
   },
   {
     "id": "techstars-our-leg-up",

@@ -158,6 +158,7 @@ window.Profile = (() => {
           ? h("ul", { class: "people" }, team.people.map(founder))
           : h("p", { class: "p-note" }, `${team.people.length} names, without saying who founded it: ${team.people.map((f) => f.name).join(", ")}.`)),
         (c.rounds || []).length > 0 && section("Known rounds", extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0"), h("ul", { class: "wk-list" }, c.rounds.map(round))),
+        (c.milestones || []).length > 0 && section("On record", h("span", {}, "FDA, clinical studies, US grants"), h("ul", { class: "wk-list" }, c.milestones.map((x) => h("li", {}, h("div", {}, extLink(x.url, x.title) || x.title, h("small", {}, N.stepText(x))))))),
         window.Tips && window.Tips.sometimes(["note", "week", "founder", "mail", "pipeline"]),
         similar, investors,
         ask, M.investable(c) && beyond(c, team), more));

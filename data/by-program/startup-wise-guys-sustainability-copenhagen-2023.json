@@ -25,7 +25,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anantha Peramuna",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/anantha-peramuna-ph-d-b6426661/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1588163575/qvgwduhnyvflu3qyr2ar.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Hansol Bae",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/hansol-bae-a078aa90/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1586795344/ck0jscrrr2an8bp2sibt.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alex Ingrisano",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/agarciaingrisano/",
+        "twitter": "https://twitter.com/AlexIngrisano",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1587367213/rjt6psgcphopxsohf7p2.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/naturepreserve/",
       "twitter": "",
@@ -41,7 +61,8 @@
     ],
     "sameAs": [
       "sosv-nature-preserve"
-    ]
+    ],
+    "foundersFrom": "sosv-nature-preserve"
   },
   {
     "id": "startupwiseguys-bewo",

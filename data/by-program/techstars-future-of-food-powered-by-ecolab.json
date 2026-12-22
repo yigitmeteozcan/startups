@@ -109,7 +109,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon King",
+        "role": "COW-FOUNDER & CEO",
+        "linkedin": "https://www.linkedin.com/in/jonathanjking/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1584999520/iekn8eteafopuvl8yxkh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/milk-moovement",
       "twitter": "https://twitter.com/MilkMoovement",
@@ -131,7 +139,8 @@
       "cdl-milk-moovement"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-milk-moovement"
   },
   {
     "id": "techstars-traive",
@@ -544,7 +553,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Zelaya",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jessica Gonzalez",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/heavyconnect",
       "twitter": "https://twitter.com/HeavyConnected",
@@ -562,7 +582,8 @@
     ],
     "sameAs": [
       "500-heavyconnect"
-    ]
+    ],
+    "foundersFrom": "500-heavyconnect"
   },
   {
     "id": "techstars-otrafy",
@@ -1627,7 +1648,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@canomiks.com"
+    "contactEmail": "info@canomiks.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-06-12",
+        "title": "Genomics and AI technology to benchmark biological effects of active ingredients in dietary supplements, food, beverages and skincare to ensure safety and efficacy",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 998064,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335033"
+      }
+    ]
   },
   {
     "id": "techstars-applied-particle-technology",
@@ -2575,7 +2606,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sophia Xu",
+        "role": "Co-Founder & Chief Scientific Officer",
+        "linkedin": "https://linkedin.com/in/sophiaxu18",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1702914055/mhb91yjnmociqwzddmcr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Manu Pillai",
+        "role": "Founder & CEO",
+        "linkedin": "https://linkedin.com/in/manurpillai",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1702914010/cgqogjggvklwugdd5nd7.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Bill Koutny",
+        "role": "Principal Engineer",
+        "linkedin": "https://linkedin.com/in/william-koutny-535979b",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1702913962/axglxclyavufnnhfaigg.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/carbonbridge",
       "twitter": "",
@@ -2595,7 +2646,8 @@
       "sosv-carbon-bridge"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-carbon-bridge"
   },
   {
     "id": "techstars-borde",

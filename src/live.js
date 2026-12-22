@@ -109,9 +109,15 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
   const M = movers || {};
   const n = (x) => Number(x).toLocaleString('en-US');
   const turns = (...lists) => Array.from({ length: Math.max(0, ...lists.map((l) => l.length)) }, (_, i) => lists.map((l) => l[i]).filter(Boolean)).flat();
+  const health = (M.health || []).filter((x) => x.date > day(now.getTime() - 30 * 86400000)).slice(0, 5).map((x) => ({
+    type: 'health', date: x.date, country: x.country, count: 1,
+    text: line(x.kind === 'fda' ? `${x.company}’s ${x.title} is cleared by the FDA` : `${x.company} registered a clinical study: ${x.title}`, 110), url: `startup.html?id=${encodeURIComponent(x.id)}`,
+  }));
   const moving = turns(
     (M.stars || []).filter((x) => x.gain >= 50).slice(0, 4).map((x) => ({ id: x.id, text: `${x.company}’s “${x.repo.split('/')[1]}” got ${n(x.gain)} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} ${x.days === 1 ? 'day' : 'days'}`}`, at: 'stars' })),
     (M.talk || []).filter((x) => x.points >= 40).slice(0, 4).map((x) => ({ id: x.id, text: line(`${x.company} on Hacker News, ${n(x.points)} points: ${x.stories[0].title}`), at: 'talk' })),
+    (M.models || []).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company} is #${x.rank} on Hugging Face’s trending ${x.what}s with ${x.item.split('/')[1]}`), at: 'models' })),
+    (M.downloads || []).filter((x) => x.percent >= 20 && x.week >= 2000).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company}’s “${x.package}” is installed ${x.percent}% more this week on npm`), at: 'downloads' })),
     (M.hiring || []).filter((x) => x.roles >= 3).slice(0, 4).map((x) => ({ id: x.id, text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} started hiring: ${n(x.roles)} open jobs`, at: 'hiring' })),
   ).map((x) => ({ type: 'mover', date: today, country: '', count: 1, text: x.text, url: `startup.html?id=${encodeURIComponent(x.id)}` }));
   const five = game && game.days && game.days[today];
@@ -125,7 +131,7 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
   // comes first, the freshest kind leading; what may happen follows. With
   // nothing new there is no bar, whatever else there is to say.
   const newest = (q) => (q[0] ? q[0].date : '');
-  const happened = [moving, funded, added.slice(0, 10), granted, launched].sort((a, b) => (newest(a) < newest(b) ? 1 : newest(a) > newest(b) ? -1 : 0));
+  const happened = [moving, funded, added.slice(0, 10), granted, launched, health].sort((a, b) => (newest(a) < newest(b) ? 1 : newest(a) > newest(b) ? -1 : 0));
   const queues = [...happened, watch, upcoming, building];
   const items = [];
   if (added.length || funded.length || upcoming.length) {

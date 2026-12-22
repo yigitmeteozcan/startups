@@ -1182,7 +1182,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bahadir Ozdemir",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1200,7 +1206,8 @@
     "sameAs": [
       "plugandplay-airalo",
       "surge-airalo"
-    ]
+    ],
+    "foundersFrom": "surge-airalo"
   },
   {
     "id": "antler-airballoon",
@@ -4403,7 +4410,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-06-23",
+        "title": "Beyond SPE: Automated Nanoparticle Workflow with Photo-Elution for High-Throughput, Scalable PFAS Monitoring",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 306585,
+        "url": "https://reporter.nih.gov/project-details/11403707"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-07-29",
+        "title": "Bringing PFAS Monitoring Home: An Integrated Magnetic Nanoparticle and Lateral Flow Assay System",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 306789,
+        "url": "https://reporter.nih.gov/project-details/11253902"
+      }
+    ]
   },
   {
     "id": "antler-bite",
@@ -5249,7 +5274,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sam Rogers",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/samson-rogers/",
+        "bio": "CEO of Brumby. Spent half my life on a cattle farm, and the other half building robots.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9019d14f0cd67dacb9f12edba5539dbeb3470e9f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/105884860",
       "twitter": "",
@@ -5267,7 +5300,8 @@
       "yc-brumby"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-brumby"
   },
   {
     "id": "antler-brym",
@@ -5779,7 +5813,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrew Pedley",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/andrew-pedley-21b6421b9/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/carbonaught-pty-ltd/",
       "twitter": "",
@@ -5798,7 +5838,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "kallionlabs.com"
+    "websiteMovedTo": "kallionlabs.com",
+    "foundersFrom": "startmate-carbonaught"
   },
   {
     "id": "antler-carbonpilot-dba-valorize-systems",
@@ -7517,7 +7558,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Justin Gorriceta-Banusing",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcel Feldkamp",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Adriel Yong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "David Constantine Viray",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clouted",
       "twitter": "https://x.com/cloutedhq",
@@ -7537,7 +7599,8 @@
       "surge-clouted"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-clouted"
   },
   {
     "id": "antler-codedamn",
@@ -8418,7 +8481,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yasir Shirazi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shirazi/",
+        "bio": "CEO @ InstaKin.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e3a9312033f64b407e92e6cae3a6fbfb3b3bc64.jpg"
+      },
+      {
+        "name": "Zain Khan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/zainmk",
+        "bio": "Spent first half of my career in the banking/finance industry focusing on implementing payment technologies. In the last 10 years I have worked in 2 startups (not including Instakin) - one related to semi-conductors and the other related to a platform for social media marketing. I have also worked for Fortune 500 companies (Fiserv and LexisNexis) where I led teams to deliver next generation products related to core banking systems and AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9603a38948b8eb037ede06941011054a437895d7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/instakin",
       "twitter": "",
@@ -8436,7 +8514,8 @@
       "yc-instakin"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-instakin"
   },
   {
     "id": "antler-creem",
@@ -8853,7 +8932,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Furquan Kidwai",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/dawaaipk",
@@ -8869,7 +8954,8 @@
       "500-dawaai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-dawaai"
   },
   {
     "id": "antler-debtstream",
@@ -9072,7 +9158,50 @@
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-01-24",
+        "stage": "Series D+",
+        "amountEur": 132696391,
+        "investors": [
+          "Alkeon Capital",
+          "Coatue Management",
+          "DST Global",
+          "Newion",
+          "OMERS Ventures",
+          "Redpoint Ventures",
+          "SmartFin"
+        ],
+        "url": "https://funding.tech.eu/deals/2865B200-1D99-4A65-A40F-B573A8AC5A75"
+      },
+      {
+        "date": "2021-04-21",
+        "stage": "Series C",
+        "amountEur": 53937433,
+        "investors": [
+          "DST Global",
+          "Redpoint eventures"
+        ],
+        "url": "https://funding.tech.eu/deals/11EE4D5C-89C1-4119-F7CF-08D91092C887"
+      },
+      {
+        "date": "2020-04-29",
+        "stage": "Series B",
+        "amountEur": 16250000,
+        "investors": [
+          "OMERS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F0B9A993-728A-4037-F7CE-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series A",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5C211D24-B308-459D-F7CD-08D91092C887"
+      }
+    ]
   },
   {
     "id": "antler-deltawave",
@@ -11117,7 +11246,20 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-08-05",
+        "stage": "Seed",
+        "amountEur": 1250000,
+        "investors": [
+          "Alliance Venture",
+          "Angel Investors",
+          "Antler"
+        ],
+        "url": "https://funding.tech.eu/deals/81EA14FC-2099-4516-AE0A-B15D210CBE17"
+      }
+    ]
   },
   {
     "id": "antler-equip",
@@ -12198,7 +12340,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Samir Sen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/samir-sen-3a2b72123/",
+        "bio": "Stanford BS/MS in computer science. Prev. Apple. Building full self-driving for real estate and lending.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c3fc89488bc6aa07801580d2365a8837b7b4a291.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/flair-labs-1",
       "twitter": "",
@@ -12216,7 +12366,8 @@
       "yc-flair-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-flair-labs"
   },
   {
     "id": "antler-fleevo",
@@ -12782,7 +12933,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dylan Mc Donnell",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Timo Kugler",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -12801,7 +12963,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "foodini.co"
+    "websiteMovedTo": "foodini.co",
+    "foundersFrom": "founderinstitute-foodini"
   },
   {
     "id": "antler-forgettable",
@@ -14629,7 +14792,20 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-10-11",
+        "stage": "",
+        "amountEur": 455097,
+        "investors": [
+          "Aggregate Media",
+          "Angel Investors",
+          "Orkla Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/99A2A6EC-BB07-474B-9107-232122B756E5"
+      }
+    ]
   },
   {
     "id": "antler-gro-tech",
@@ -15087,7 +15263,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dakotah Rice",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/dakotahrice/",
+        "bio": "CEO @ Harper (W25) Building an AI-native commercial insurance brokerage. prev: Goldman, Carlyle, Coatue, Poolit. Brown '12, HBS dropout '21",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0b71e86ac9349e856eb1d62d5a2c82b3768590ec.jpg"
+      },
+      {
+        "name": "Tushar Nair",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/tushar-nair-100787144",
+        "bio": "CTO @ Harper (W25) prev: Goldman, Poolit. Building an AI native commercial insurance brokerage.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e6c9b5553bf3c892875084b67245a446139a7f11.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -15105,7 +15296,8 @@
       "yc-harper"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-harper"
   },
   {
     "id": "antler-harvesea",
@@ -16714,7 +16906,7 @@
     "id": "antler-iiba",
     "source": "antler",
     "name": "iiba",
-    "description": "iiba is a parenting review platform built on the foundation of the reputation economy and token economy / iibaは、評価経済×トークンエコノミーを基盤とした子育て系口コミ情報プラットフォームです",
+    "description": "iiba is a parenting review platform built on the foundation of the reputation economy and token economy",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2f05f995a66b87317227.jpg&w=1280&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://corporate.iiba.space/",
     "location": "Japan",
@@ -16744,6 +16936,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "iiba is a parenting review platform built on the foundation of the reputation economy and token economy / iibaは、評価経済×トークンエコノミーを基盤とした子育て系口コミ情報プラットフォームです",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -16998,7 +17191,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Urvin Soneta",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/urvin-soneta-b77925146/",
+        "twitter": "https://twitter.com/sonetaurvin?lang=en",
+        "bio": "hiring for engineering and product roles",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5929c18a96fa67552d76e91b2a67c268b35fcb4.jpg"
+      },
+      {
+        "name": "Suneel Matham",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/suneel-matham/",
+        "twitter": "https://twitter.com/suneel_matham",
+        "bio": "Alum of IIT Madras and Plaksha AI fellowship. Happy to talk about applications of deep learning and language models for retrieval.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f5a1dbd4f3b86572839894b4a8ec6090100c22e3.jpg"
+      },
+      {
+        "name": "Vaibhav Saxena",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vaib93/",
+        "bio": "Previously AI Researcher at Purdue University",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ba907a4373a3f7e576524c23ec9f129ae0444fad.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/infer-so",
       "twitter": "",
@@ -17016,7 +17233,8 @@
       "yc-infer"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-infer"
   },
   {
     "id": "antler-inflow",
@@ -17040,7 +17258,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Raghav M S",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Khanh Lê",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Khanh Le",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/joininflow",
       "twitter": "",
@@ -17058,7 +17292,8 @@
     "sameAs": [
       "500-inflow",
       "iterative-inflow"
-    ]
+    ],
+    "foundersFrom": "500-inflow"
   },
   {
     "id": "antler-infrared",
@@ -17534,7 +17769,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoeven D Khemlani",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/yoeven",
+        "twitter": "https://x.com/yoeven",
+        "bio": "8 years in edge computer vision research | 2nd time founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/48506dcf75872046a6d42638b3e2a07552e1a7ca.jpg"
+      },
+      {
+        "name": "Harsha Vardhan Khurdula",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/harsha-vardhan-khurdula-99b400183/",
+        "twitter": "https://x.com/khurdula",
+        "bio": "Building https://interfaze.ai",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9136e9e55a80d9ebea288f0e36dc19b8d9bd272f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/interfaze-ai",
       "twitter": "https://x.com/interfaze_ai",
@@ -17555,7 +17807,8 @@
       "yc-interfaze"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-interfaze"
   },
   {
     "id": "antler-interhuman",
@@ -19568,7 +19821,7 @@
     "id": "antler-kukulcan",
     "source": "antler",
     "name": "Kukulcan",
-    "description": "No waste, and no one left behind. | 誰も、何も捨てられない世界を目指す",
+    "description": "No waste, and no one left behind.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fea5963615840c9198389.png&w=1080&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://kukulcan.biz/",
     "location": "Japan",
@@ -19598,6 +19851,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "No waste, and no one left behind. | 誰も、何も捨てられない世界を目指す",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "kukulcan.co.jp"
@@ -20586,7 +20840,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Constantin Robertz",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jannis Dargel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shrey Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/golocad",
       "twitter": "",
@@ -20604,7 +20874,8 @@
       "surge-locad"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-locad"
   },
   {
     "id": "antler-localpasar",
@@ -22623,7 +22894,7 @@
     "id": "antler-modastera-inc",
     "source": "antler",
     "name": "ModAstera Inc.",
-    "description": "Software platform to annotate data and automate the development, deployment and sharing of Medical AI. データをアノテートし、医療AIを生成、デプロイ、そして共有するソフトウェアプラットフォーム。",
+    "description": "Software platform to annotate data and automate the development, deployment and sharing of Medical AI.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4e45859a7e7516f74046.png&w=1080&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.modastera.com/",
     "location": "Japan",
@@ -22653,6 +22924,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "Software platform to annotate data and automate the development, deployment and sharing of Medical AI. データをアノテートし、医療AIを生成、デプロイ、そして共有するソフトウェアプラットフォーム。",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -23213,7 +23485,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ardy Hasanuddin",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ardysatria/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1598278470/hhyne8empsk04dyqfd9f.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Siddharth Kumar",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://linkedin.com/in/siddharthkumar180679",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370460/c7lrtso6zxsrarfs4ntd.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/myrobinid/?viewAsMember=true",
       "twitter": "",
@@ -23231,7 +23517,8 @@
       "sosv-myrobin-id"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-myrobin-id"
   },
   {
     "id": "antler-mysa",
@@ -23534,7 +23821,7 @@
     "id": "antler-nearound",
     "source": "antler",
     "name": "Nearound",
-    "description": "비프랜차이즈 카페 대상 신규고객 유입 및 세일즈/프로모션 플랫폼",
+    "description": "Platform that brings new customers and promotions to independent cafés.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff6946ce87be5d1403bd3.png&w=1280&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://nearound.co/",
     "location": "South Korea",
@@ -23564,6 +23851,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "비프랜차이즈 카페 대상 신규고객 유입 및 세일즈/프로모션 플랫폼",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -23589,7 +23877,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abderrahmane Sairi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/thenebu",
       "twitter": "",
@@ -23607,7 +23901,8 @@
       "500-nebu"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-nebu"
   },
   {
     "id": "antler-necora",
@@ -26011,7 +26306,7 @@
     "id": "antler-our-precious",
     "source": "antler",
     "name": "Our Precious",
-    "description": "비대면 중고거래 대행 서비스",
+    "description": "Handles second-hand sales for people, without the two sides meeting.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F639111929fba3466d67d.png&w=828&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://ourprecious.site/",
     "location": "South Korea",
@@ -26041,6 +26336,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "비대면 중고거래 대행 서비스",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@ourprecious.site"
@@ -28473,7 +28769,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Manuel Schoenfeld",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/manuelschoenfeld/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/531b0795940688e8174a48d93505363d3df35afb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -28492,7 +28795,8 @@
       "yc-powerx"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-powerx"
   },
   {
     "id": "antler-praktiki",
@@ -28677,7 +28981,17 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-25",
+        "title": "Evaluation of Blood-Based Biomarkers and Remote Cognitive Assessment for Dementia Triage (SANDBOX)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07842029"
+      }
+    ]
   },
   {
     "id": "antler-prism-health",
@@ -30013,7 +30327,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@raylife.co"
+    "contactEmail": "info@raylife.co",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-06-17",
+        "title": "Development of Novel Optoelectronics Technology for Non-Invasive, Continuous Blood Glucose Monitoring",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 304898,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537536"
+      }
+    ]
   },
   {
     "id": "antler-reach",
@@ -30239,7 +30563,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stef Crum",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/spcrum/",
+        "twitter": "https://x.com/StefReditus",
+        "bio": "CEO Reditus Space - Space Systems Engineer Space Systems Engineering PhD, worked with NASA and Space Force on orbital operations and reentry. Founded Da Vinci Satellite, a satellite mission non-profit.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e5da8427c01c1ced92fb4375f6dbf2541ffdee78.jpg"
+      },
+      {
+        "name": "Will Sherman",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/willamasherman/",
+        "bio": "CTO Reditus Space - Georgia Tech PhD dropout",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6bb49f20a0b9d5d15773ae4b4ed4fb47472edf81.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/reditus-space",
       "twitter": "https://x.com/ReditusSpace",
@@ -30259,7 +30599,8 @@
       "cdl-reditus-space"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-reditus-space"
   },
   {
     "id": "antler-reebelo",
@@ -31497,6 +31838,7 @@
       "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-rubi-labs",
       "plugandplay-rubilabs"
     ],
     "websiteStatus": "ok",
@@ -31927,7 +32269,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joe Savidge",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/josephsavidge",
+        "bio": "Ex-Palantir pod lead , previous founder and IBanker (for my sins) Now working on augmenting everything post-sales with screen based agents",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0a0a8e4119ec002baded9c0cd6c8318b511cfcba.jpg"
+      },
+      {
+        "name": "Shav Vimalendiran",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/shavvimalendiran/",
+        "twitter": "https://x.com/Shavtge",
+        "bio": "CTO @ SAMMY Labs. Built an institutional trading platform from zero. Ex Quant dev @ algorithmic hedge fund. Published LLM alignment researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0742a8aa539e4ca9004a8f728e3ffb0dcc3410b9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sammylabs",
       "twitter": "",
@@ -31945,7 +32303,8 @@
       "yc-sammy-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sammy-labs"
   },
   {
     "id": "antler-sand-made",
@@ -33903,7 +34262,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andreas Edesberg",
+        "role": "Co-Founder, CEO",
+        "linkedin": "https://linkedin.com/in/edesberg",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/15e6bbc4-30a1-4432-8183-0902bca5f8c2/images/Andreas_Edesberg3-kopi_2.jpg"
+      },
+      {
+        "name": "Avi Latner",
+        "role": "Cofounder, CPO",
+        "linkedin": "https://linkedin.com/in/avilatner",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/157d3026-5169-4659-9659-e75e69118c23/images/avi-latner-sloyd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sloyd",
       "twitter": "https://x.com/sloydai",
@@ -33923,6 +34295,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@sloyd.ai",
+    "foundersFrom": "speedrun-sloyd",
     "rounds": [
       {
         "date": "2024-06-06",
@@ -36731,7 +37104,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Salar Shahini",
+        "role": "Cofounder & CEO",
+        "linkedin": "https://linkedin.com/in/salarshahini",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/ef4fb678-2d28-4fb5-90a3-df1d2983c881/images/1721880441269_1_6BIBplR.jpeg"
+      },
+      {
+        "name": "Mandi Zhou",
+        "role": "Co-Founder & CPO",
+        "linkedin": "https://linkedin.com/in/mandizhou",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/dc64e15f-6cde-4619-a16e-5d9f15e7070b/images/T02NNBSRMSM-U02N9P3VCH0-67d7d83edd2a-512.png"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sweatpals",
       "twitter": "",
@@ -36749,7 +37135,8 @@
       "speedrun-sweatpals"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "speedrun-sweatpals"
   },
   {
     "id": "antler-sylk",
@@ -36973,7 +37360,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-08-27",
+        "title": "NextGenSIT: An Off-the-Shelf and On-Demand Product for Biological Control of Aedes aegypti Mosquitoes",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 302537,
+        "url": "https://reporter.nih.gov/project-details/11254793"
+      }
+    ]
   },
   {
     "id": "antler-tactiq",
@@ -37595,7 +37992,7 @@
     "id": "antler-tempo",
     "source": "antler",
     "name": "Tempo",
-    "description": "Tempo enhances athletes' potential by providing end-to-end solutions, from social media management to sponsorship networks./ Tempoは世界中のスポーツイベントの視聴者ポテンシャルを解き放つ",
+    "description": "Tempo enhances athletes' potential by providing end-to-end solutions, from social media management to sponsorship networks.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc687cf26872ea05d88aa.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.tempojapan.com/",
     "location": "Japan",
@@ -37625,6 +38022,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "Tempo enhances athletes' potential by providing end-to-end solutions, from social media management to sponsorship networks./ Tempoは世界中のスポーツイベントの視聴者ポテンシャルを解き放つ",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39598,7 +39996,7 @@
     "id": "antler-uptou",
     "source": "antler",
     "name": "UpToU",
-    "description": "Boost well-being by focusing on beauty | 美容を通して幸福度を上げる",
+    "description": "Boost well-being by focusing on beauty",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff607649efe96b8b1d220.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://uptou.jp/",
     "location": "Japan",
@@ -39628,6 +40026,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "Boost well-being by focusing on beauty | 美容を通して幸福度を上げる",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -40541,7 +40940,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rajith Shaji",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rajiths/",
+        "twitter": "https://twitter.com/itzrajith",
+        "bio": "Founder & CEO of Volopay. Led product and growth teams at fintechs like MatchMove(biggest card issuance company in South East Asia), MoneySmart and BankBazaar (funded by Amazon). Rajesh and I met at MoneysSmart - the Credit Karma in Singapore where Rajith led product management and Rajesh was a tech lead, where they built Singapore’s first car insurance digital brokerage and the integration with all major insurance providers.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/731af189929e89c9bfd19f5e2551d788a1d67856.jpg"
+      },
+      {
+        "name": "Rajesh Raikwar",
+        "role": "Founder",
+        "linkedin": "https://in.linkedin.com/in/rajeshraikwar",
+        "bio": "A polyglot programmer and passionate about technologies, and above all, an entrepreneur at heart. For the better part of my career, I've been involved with Fintechs. I see a lot of potentials to improve and grow in the same. Currently focusing on solving the SME business expensing problem with the help of smart corporate cards.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/73f3a261866f7a9ab3d85269afd57389414c694c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/volopay",
       "twitter": "https://x.com/volopay",
@@ -40559,7 +40974,8 @@
       "yc-volopay"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-volopay"
   },
   {
     "id": "antler-voltaic-marine",
@@ -41516,7 +41932,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arun Sugumaran",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Taryn Mook",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Aleksandar Samra",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -41535,7 +41967,8 @@
     ],
     "sameAs": [
       "500-awst"
-    ]
+    ],
+    "foundersFrom": "500-awst"
   },
   {
     "id": "antler-worksense",
@@ -41923,7 +42356,7 @@
     "id": "antler-yap",
     "source": "antler",
     "name": "Yap",
-    "description": "We're a team of experts dedicated to helping pharmaceutical companies successfully enter and thrive in the Japanese market / 私たちは、海外製薬会社の日本市場参入を様々な形でサポートをするプロフェッショナル集団です。",
+    "description": "We're a team of experts dedicated to helping pharmaceutical companies successfully enter and thrive in the Japanese market",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4cbad25df70b21fb1b50.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.yap.co.jp/",
     "location": "Japan",
@@ -41953,6 +42386,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "We're a team of experts dedicated to helping pharmaceutical companies successfully enter and thrive in the Japanese market / 私たちは、海外製薬会社の日本市場参入を様々な形でサポートをするプロフェッショナル集団です。",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -42342,7 +42776,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoan Kamalski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/zenadmin-ai",
       "twitter": "",
@@ -42361,7 +42801,8 @@
       "500-zenadmin"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zenadmin"
   },
   {
     "id": "antler-zeph-technologies",

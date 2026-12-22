@@ -60,7 +60,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Melissa Bime",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/melissa-jane-bime-b833b5126/",
+        "bio": "Melissa Bime is the co-founder of Infiuss Health. She is a RN, and has got to experience first hand the challenges patients faced across diverse health care settings in Africa. After completing Nursing school, Melissa started INFIUSS, a startup that connects life science companies to patients for clinical research and clinical trials in Africa to help ensure that Africa’s Diverse population is included in global research studies and clinical trials.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a49c788d61b16c3d02e4caf1bbde91ae6c7fe5a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/infiuss",
       "twitter": "https://x.com/infiuss",
@@ -80,7 +88,8 @@
       "yc-infiuss-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-infiuss-health"
   },
   {
     "id": "plugandplay-waspito",

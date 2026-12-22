@@ -1,11 +1,12 @@
-// US startups that just won a grant -> data/grants.json: the awards of America's
-// Seed Fund at the National Science Foundation (SBIR and STTR, phase I about
-// $300,000, phase II about $1M). The money takes no shares.
-// European rounds are in funding.json.
+// US startups that just won a grant -> data/grants.json: America's Seed Fund
+// (SBIR and STTR, phase I about $300,000, phase II about $1M and more) at the
+// National Science Foundation and the National Institutes of Health. The money
+// takes no shares. European rounds are in funding.json.
 //
-// From the NSF Award Search API, public data of the US government. The records
-// also carry the email address and phone number of the person in charge; they
-// are not taken. A website is only added when the company's own domain has the
+// From the NSF Award Search API and NIH RePORTER, public data of the US
+// government. The records also name the people in charge, the NSF's with email
+// address and phone number; none of that is taken. The NIH pays year by year:
+// its sum is what the first year brought, and later years are not new grants. A website is only added when the company's own domain has the
 // company's name in it.
 
 const fs = require('fs');
@@ -14,9 +15,11 @@ const { fetchWithTimeout } = require('./http');
 const { collapseSpaces } = require('./normalize');
 const { toLines, readJson, indexPortfolio, nameKey, START } = require('./funding');
 const { nameOf } = require('./sources/eic');
+const { inMedicine } = require('./milestones');
 const M = require('../docs/match.js');
 
 const API = 'https://api.nsf.gov/services/v1/awards.json';
+const NIH = 'https://api.reporter.nih.gov/v2/projects/search';
 const FIELDS = 'id,title,awardeeName,awardeeCity,awardeeStateCode,awardeeCountryCode,date,estimatedTotalAmt,fundsObligatedAmt,abstractText,piEmail,pdPIName';
 const PER_PAGE = 100;
 const MAX_PAGES = 40;
@@ -99,25 +102,70 @@ async function readAll(keyword, dateStart, fetchFn) {
   return out;
 }
 
-async function updateGrants({ rootDir, companies = [], now = new Date(), fetchFn = fetchWithTimeout, log = console.log } = {}) {
+// ── National Institutes of Health ────────────────────────────────────────────
+
+const NIH_STAGES = { R41: 'STTR Phase I', UT1: 'STTR Phase I', R42: 'STTR Phase II', UT2: 'STTR Phase II', R43: 'SBIR Phase I', U43: 'SBIR Phase I', R44: 'SBIR Phase II', U44: 'SBIR Phase II', SB1: 'SBIR Commercialization' };
+const NIH_FIELDS = ['ApplId', 'Organization', 'AwardNoticeDate', 'AwardAmount', 'ProjectTitle', 'ActivityCode', 'AwardType', 'AbstractText'];
+const PAUSE = 1100; // they ask for one question a second at most
+
+const withHealth = (l) => (l.some((x) => /health|biotech/i.test(x)) ? l : ['Health & medtech', ...l].slice(0, 3));
+
+function parseNih(a) {
+  const org = a.organization || {};
+  const date = String(a.award_notice_date || '').slice(0, 10);
+  const stage = NIH_STAGES[a.activity_code];
+  if (!stage || !a.appl_id || !org.org_name || !a.project_title || !(a.award_amount > 0) || (org.org_country && org.org_country !== 'UNITED STATES') || !/^\d{4}-\d\d-\d\d$/.test(date) || date < START) return null;
+  const text = collapseSpaces(String(a.abstract_text || ''));
+  let summary = collapseSpaces(a.project_title).replace(/\.$/, '');
+  if (summary === summary.toUpperCase()) summary = summary.toLowerCase();
+  return {
+    id: `nih-${a.appl_id}`, date, company: company(org.org_name, text), summary: summary[0].toUpperCase() + summary.slice(1),
+    city: calm(String(org.org_city || '')), state: STATES[org.org_state] || '', country: 'United States',
+    sectors: withHealth(sectorsOf(summary, text)), stage, amountUsd: Math.round(a.award_amount), investors: ['National Institutes of Health'],
+    url: `https://reporter.nih.gov/project-details/${encodeURIComponent(a.appl_id)}`, source: 'NIH RePORTER',
+  };
+}
+
+async function readNih(from, to, fetchFn, pause = PAUSE) {
+  const out = [];
+  for (let offset = 0; offset < 14500; offset += 500) {
+    if (offset) await new Promise((r) => setTimeout(r, pause));
+    const criteria = { award_types: ['1', '2'], exclude_subprojects: true, activity_codes: Object.keys(NIH_STAGES), award_notice_date: { from_date: from, to_date: to } };
+    const res = await fetchFn(NIH, { method: 'POST', headers: { 'User-Agent': 'open-dataset-sync/1.0', 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ criteria, include_fields: NIH_FIELDS, offset, limit: 500, sort_field: 'award_notice_date', sort_order: 'desc' }) });
+    if (!res.ok) throw new Error(`HTTP ${res.status} from the NIH`);
+    const { results, meta } = await res.json();
+    if (!Array.isArray(results)) throw new Error('unexpected answer from the NIH');
+    out.push(...results);
+    if (results.length < 500 || out.length >= ((meta || {}).total || 0)) break;
+  }
+  return out;
+}
+
+async function updateGrants({ rootDir, companies = [], now = new Date(), fetchFn = fetchWithTimeout, pause = PAUSE, log = console.log } = {}) {
   const file = path.join(rootDir, 'data', 'grants.json');
   const before = readJson(file, []);
-  const from = before.length ? new Date(Date.parse(before[0].date) - AGAIN * 86400000).toISOString().slice(0, 10) : START;
+  const today = now.toISOString().slice(0, 10);
+  // Each list goes on from its own newest line, a little back.
+  const since = (source) => { const last = before.find((x) => x.source === source); return last ? new Date(Date.parse(last.date) - AGAIN * 86400000).toISOString().slice(0, 10) : START; };
+  const from = since('NSF Award Search');
   const start = `${from.slice(5, 7)}/${from.slice(8, 10)}/${from.slice(0, 4)}`;
-  const raw = (await Promise.all(['"SBIR Phase"', '"STTR Phase"'].map((k) => readAll(k, start, fetchFn)))).flat();
+  const [nsf, nih] = await Promise.all([
+    Promise.all(['"SBIR Phase"', '"STTR Phase"'].map((k) => readAll(k, start, fetchFn))).then((x) => x.flat().map(parseAward)),
+    readNih(since('NIH RePORTER'), today, fetchFn, pause).then((x) => x.map(parseNih)).catch((err) => { log(`::warning::NIH grants were not updated: ${err.message}`); return []; }),
+  ]);
   const rows = new Map(before.map((x) => [x.id, x]));
   let fresh = 0;
-  for (const a of raw) {
-    const x = parseAward(a);
-    if (!x || x.date > now.toISOString().slice(0, 10)) continue;
+  for (const x of [...nsf, ...nih]) {
+    if (!x || x.date > today) continue;
     if (!rows.has(x.id)) fresh++;
     rows.set(x.id, x);
   }
-  // A startup that is also in one of the portfolios: the same name in the US.
+  // A startup that is also in one of the portfolios: the same name in the US,
+  // and for a grant in medicine one that works in it.
   const { byName, byDomain } = indexPortfolio(companies);
   const all = [...rows.values()].map(({ portfolio, accelerators, ...x }) => {
     const ours = [...(byName.get(nameKey(x.company)) || [])].flatMap((d) => byDomain.get(d))
-      .filter((c) => c.country === 'United States' && nameKey(c.name) === nameKey(x.company) && c.listed !== false);
+      .filter((c) => c.country === 'United States' && nameKey(c.name) === nameKey(x.company) && c.listed !== false && (x.source !== 'NIH RePORTER' || inMedicine(c)));
     return ours.length ? { ...x, company: bare(ours[0].name), portfolio: ours.map((c) => c.id), accelerators: [...new Set(ours.map((c) => c.source))] } : x;
   }).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id < b.id ? 1 : -1));
   fs.writeFileSync(file, toLines(all));
@@ -125,4 +173,4 @@ async function updateGrants({ rootDir, companies = [], now = new Date(), fetchFn
   return all;
 }
 
-module.exports = { updateGrants, parseAward };
+module.exports = { updateGrants, parseAward, parseNih };

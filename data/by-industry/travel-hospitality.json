@@ -1825,7 +1825,17 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Tan",
+        "role": "Founder/CEO",
+        "linkedin": "http://www.linkedin.com/in/jas0ntan",
+        "twitter": "https://twitter.com/jasontan",
+        "bio": "I'm an engineer/entrepreneur with a passion for great products and amazing people. I love to learn, whether it be from books or people, and constantly challenge myself and others to be better. I thrive off positive energy and feed it right back. I believe there's opportunity everywhere you look -- the world is only as small as you make it.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e8d7ed82da200ef22e4b8d28f9e1443e20fc2980.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/getsift",
       "twitter": "https://x.com/GetSift",
@@ -1846,7 +1856,8 @@
       "yc-sift"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sift"
   },
   {
     "id": "plugandplay-deal-engine",
@@ -3125,7 +3136,7 @@
   {
     "id": "plugandplay-abc-family",
     "source": "plugandplay",
-    "name": "abc family株式会社",
+    "name": "abc family",
     "description": "abc family support of rehabilitation professionals such as physical therapists to perform the exercise instruction .",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.internets.today/",
@@ -3236,7 +3247,7 @@
   {
     "id": "plugandplay-boj",
     "source": "plugandplay",
-    "name": "BOJ株式会社",
+    "name": "BOJ",
     "description": "BOJ disseminates the local tradition and culture for foreigners to experience the real Japan via culture experience programs and tours.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/blqcjpvyqfgofg5uuv6f_sELZ4rz?Expires=1776780746&Signature=Cl9jzfyIFvDp6kDgx1QQgygU31AiiAgQBeVLMIgWuWmkW5W2f8K4lF8O~d81~EBpLNn2toimHRmQcmFr6FZKAjGJTnjRSoTeLbwGnTxW~fyF8n66skuMTsyFDdTWLm-bwBUE63JVqYBXOz2vT14q2V1PAa3H2--V~LImew4oDzd5HD-m4KEq3JXDrYHPEJepr8TkqoA3f-pFVDkN1YiNb0~5k1SxTs0xivY8xa05InX7ErHyw3a34th2JHtuxEFo57q6ARVyBG33hQ~Ck01~KlHHNp~qHqNlircxWvhOgzUFse-t46HrdCjJCTx8HvauCplhgAI0jg7JKayuJRRKdg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://bojinc.com/",
@@ -3273,7 +3284,7 @@
   {
     "id": "plugandplay-carstay",
     "source": "plugandplay",
-    "name": "Carstay株式会社",
+    "name": "Carstay",
     "description": "Carstay Comfortable Overnight in car or tentdo itCar tripWith guests who want to enjoy.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/2ff4627621174068a791_4f9M5MW?Expires=1776780790&Signature=c6Yl8E6QJToxJUvnpi~xOCeaT8U1Y66VCHaY5Pym7vIK316hHIjDCtgnaq3SoVxvrFG-dsvSF~qThVydwJ6Q2fQorZ3gnp2dKnJr-Zhzp8MxyiB4hLSgd2rQXAjlrgvEsbNi8G6dCY3dWU04h0an7tV04HDYrh6EiP8wSSZ8SYggtdzQ0FmhGsQjSufXyrolhEVom6xRaAUCENSdGQRWo5L0ZQjsY6eHW2RBy0rHh3wOi4jaWU4x8uprIk51MQwkAAq4Udt~e9F4GjgTyhwgJMhLZ7taTKL1je0Zqd7qXlin-omG5qbhTjA-lb1zbT8hsSmhPzIFq7xofI5qO9~0JQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://carstay.jp/",
@@ -3310,7 +3321,7 @@
   {
     "id": "plugandplay-ecbo",
     "source": "plugandplay",
-    "name": "ecbo株式会社",
+    "name": "ecbo",
     "description": "Ecbo cloak is a sharing service that connects persons who want to store luggage with shops with space to store luggage.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/tlgkon68py10e8smeojl_KiItL8B?Expires=1776780902&Signature=dsbGP3hfNOJCAI3vjsUBkae2n3Dt8Qbu9ssgqnjkXRMwiqWRznzuKxXWj6cIiGC3hF7AKjtbHvCaU6UZ6c5wWfjS3jPlg8e16Yr9X0svozJBMvWU4pGmoI5SFiZmPPgzqvlPTrZegVxF4G42KV36TphWJGmQXeH3-1vKhI-x-ugn4M93XvpL~mWakYlsL7SqvtjNcobbb9u4pp0~2Kw-GzoypPbdBkDSvzb5t2bhvAIHGSt5a7B1Z~piig-nfMM7XEEekP4N6lfUCI8qIHVh-jFe7x0eRMGa3VuNwpLzpSjXQfQ8WQk8FOZj4VKiuglgaRVIsN5-pS2EsvOfbP1mCQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://ecbo.io",
@@ -3384,7 +3395,7 @@
   {
     "id": "plugandplay-ovice",
     "source": "plugandplay",
-    "name": "oVice株式会社",
+    "name": "oVice",
     "description": "oVice is a virtual space based on voice chat that helps teams stay connected.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/s4u8dlx45tjvuewhwqc8_MDT3xxi?Expires=1776781309&Signature=FTYYfr1TJrxP6jtgUaHdaOYnW~-feQNhJK-58WT5EVW36Nent5UEwUQS7toYpWtU1vzAsOsI7pni8xwEDCdszLzYugBMtL67IDa6qxodObLMjRlHDftYIrEFGHcBbezi~w5OCuW8d7V9Y2rOS-uebcG64kC7Vv3Ksvco6JIcNNK9hhJm3uORxl086k5THVD2l4p09myCTvp4ZKEn5MYkO6gaGjFp~L1mTu5-t19G~nTLJTJl6adzRCBxrwzRTQqRQvrbaXdDTe1psNgOtr4qv9p0YdZ07i8FvCPxHgc-IbFzAqSe-8vn~fws0YDX-Wov4-QcM5VDTdnGisCpUABJNA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://ovice.in/",
@@ -3458,7 +3469,7 @@
   {
     "id": "plugandplay-sky-social",
     "source": "plugandplay",
-    "name": "SKY SOCIAL株式会社",
+    "name": "SKY SOCIAL",
     "description": "sky social is a software firm that develops applications and content, plans and shoots photos and videos, and offers advertising services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/iokucyn4xkwh4nuhsxv0_kvMd5QU?Expires=1776781483&Signature=BS78WazWIsc1nwrbY5Cm4h~NWaz~c5lVqchEb7AjJcvb6SoYCIaSRTgBP7kM0CA7jglk3NxymeFNniwb7XkPkJna33PIbodrSLkXYOSq11ib-v384ZLYdlIrPwy9qiJ3W4XZfEKVwLav0dmJ43Ud2QeLDV4GEhylVgM40x89LHei7fawXXavvNkoUkFK8nFAV0Aug1IZrcSZGaApZxXcL-eYwjY72ccfA8ARoUOJHF4ORb-yHAXcnwssYe1KnRl2Nmq-ZS31s~f6AkEAq3rTAdDYeF5weHHIlwhNd4eJHTrYRRRL3zFWcCf76MU5nnGwMyC7ER~dMuynk0L8WtWQGA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.sky-social.com/",
@@ -3606,7 +3617,7 @@
   {
     "id": "plugandplay-unknown-tsunagaru-co-jp",
     "source": "plugandplay",
-    "name": "ツナガル株式会社",
+    "name": "ツナガル",
     "description": "an assistant business for promotion planning and sales for foreign visitors to Japan",
     "logo": "https://cdn.playbook.vc/media/thumbnails/fhdptbn91suopmtktjlu_Z7l6uNw?Expires=1776782761&Signature=EKI3QmODKM5zY9-Uy6dVAwMhKvznux0-xRo-9hGQ7iLcIQmiWZA4QpDiyP0wsGpyrIq85fSTbiHTj-HZwF3btDycdpBeRuH5pM~xLNkuwYlCPHzJgwxEw1JV6jyNa1UHfHrSeBn2dLIJ-~RCVaaN5-H7A7Q25qkP8B6B2lw1HFRZv7i20cZs0bqdFQaMj1P1qSpW8RN0zRkaapfhubL7s8Nu2aFf23cXD2EMYA04abqdfoz8T410nN0MoNJiSJlCj3ynLRVihTvPv8WDoMlYbhhjIbh73i2WteOGjeXdpN7OJv5Gq4lvTeW2nUpPCY6YfNpPRNaQENdHexVMAYiEqA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.tsunagaru.co.jp/",
@@ -3643,7 +3654,7 @@
   {
     "id": "plugandplay-unknown-deeperjapan-com",
     "source": "plugandplay",
-    "name": "ディーパートラベル株式会社",
+    "name": "ディーパートラベル",
     "description": "Connecting curious travelers with authentic Japanese traditions.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/hfnrmua87xz3wy5uj61e_phQRfDX?Expires=1776782790&Signature=DZB-H-36a4dY40~wsHKD8J30Vg7-8IeeEpJrjFljUEDy25twuWvZ2BfuY9IumXbiyUIiaQsU6V~QxpU~ysGNgoSsaHADogpVHtRNAeC7sxuwZejvZDAJm~-onxYOdpR9aPq6gCWGaozagOlR7AQmK-A9kErvGBM0L9cl4pteTZ6TC0PmcmIJ8Qd9ok1tD~VECMtE97LoOOU0~ng0KREYjI39rvbPm8of9tp7sWzSiF9h6Wbtj~3BYo7Jlyc-IVngwVGZJTVA0ZRWPifdK9z7Nm8o-ez~afHuOLZlQTnxn8~VHnCQ4QEDpQZbATBcgcOrUXu3l2YQkXB-vSRdn-r6yg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://deeperjapan.com/",
@@ -3939,7 +3950,7 @@
   {
     "id": "plugandplay-eventhub",
     "source": "plugandplay",
-    "name": "株式会社EventHub",
+    "name": "EventHub",
     "description": "Event and webinar platform designed for business growth. Leading platform in Asia.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/pnmyaawvfjjjtnx9fmhd_nX7Fraa?Expires=1776784301&Signature=RoaGRH1b4TImjA8r87xtqD548UOL93NKhUmIO8PfuEWCwpaLMhoTpSp-VkT~L4VkCfpWGV8wUHFcTwiUOyBeLcoOjk8Lo96lxdEN2vB7jcxEw2-1LjjNZBgLt2z5YZvXAkpMDkx1P6v0sQWDPzzEVyoBN1DO8dOPrFeDwiontqH7ry8LLC186hrLk1BmhAJOjviJiI0GBxDkX1gvfEb6Ec6vaH9b~f7xk8tcq256WfikZ-TRpI5C3EsXObrzCnwrxcE-ff6TuFAGxrrtva556-Y4Qg8a~nJkyALdzZIM1Sz-I8sKjCnk21pXbfDCIOkSqO21l0ssZKCAy6Hp7zzGfw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://eventhub.jp/",
@@ -4272,7 +4283,7 @@
   {
     "id": "plugandplay-unknown-eure-jp",
     "source": "plugandplay",
-    "name": "株式会社エウレカ",
+    "name": "エウレカ",
     "description": "runs marriage hunting app, apps for couples",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rdbuhtttn908mgkkvaxk_gyKz2R7.png?Expires=1776786158&Signature=frDV9J-v5U6aclfrQd0Kuc4j2TMLlL7GeOw-1Lmxit1OzIhX5ZoUm3hfxMi~a-RDip9YbaDU5Pe7HXPOgPWwNHbLJ06SALEiTpa4B7EApOz93pM-11Wt-AFLyDZ~dhOVDq8JuUBm1D2wB-Mn-V1n0OP-gFHk-z4xKYBNDYy~tUxmpmnwltnBsBePukhOvW1PNf5sQgTOVFMwpX11iMyXfuGBqOt9DJXeHzXHyfP~qpfqZmh1WfaX03IuZuUZ4m40B2URQZfwgw324me2ewP0g8lplw3T7jflcGyspjvKOWx2YS~zUVj-94qMk8Y2RHv~NUnEWbn1hMLqtLwuM4ct8w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://eure.jp/",
@@ -4309,7 +4320,7 @@
   {
     "id": "plugandplay-unknown-opendoor-co-jp",
     "source": "plugandplay",
-    "name": "株式会社オープンドア",
+    "name": "オープンドア",
     "description": "OpenDoor specialises in the development of online systems for the internet and mobile phones.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/bd32ec60c09a3872485b_C2qxyl0?Expires=1776786306&Signature=C74M8ozfpjHat3KzudxmKBUQCpPSQDvlMR1Jfzp3GNmDhFv4-pDbQBxA1Jo0BfrCVo99CmJ120iuX5SKT9mHuSS1R70TTjB6WPVc3IJd5A9dTyvn0H4aPuLdxLBHfM6rP4HPffkQsqYedAX-t0nH9EWCwAfG7VqbfsUMd3KCfzfEYfOKuOdxFcXkC39tKUi19Dljz~44PjpsFbAGlH9~iePcfb3svFU6mPYwHjLceAwBoIdWCrawBld5FNc7fQg4xrD~U84J5GfCVpc1VD3e4N7f1pgfQk50WkvptG~oq5azdCEU0kLCCYUkp-LHbl6xm1PcoH-sAbTBYrD-bMP-Og__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.opendoor.co.jp/",
@@ -4494,7 +4505,7 @@
   {
     "id": "plugandplay-unknown-concur-co-jp",
     "source": "plugandplay",
-    "name": "株式会社コンカー",
+    "name": "コンカー",
     "description": "SAP Concur takes companies of all sizes and stages beyond automation to a completely connected spend management solution.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vyztju17v0qwyasisgww_iHMBYTn?Expires=1776786770&Signature=RIrAgsr1sKzLuRoolIcIPa7DOEWKOj4xIXJ6eqRT5IQAVGtcrXDHZJgvtGWyypZZsp1BRg8dFHSBvexDk7BPbk0KNSi98~I0vx3~LlBcr7yVmCqDOJVPdqVtY-N~k8zlla3N0saN2yjC8-RkNKRb9IwS8PrZuRlKeZytAACqmqodu8IEyAwrNB9L6L5B~nYX81nFYKwinXnna5tkUN3-1HBC8SESyewg-TREWIoICcHngRmO~yAtu0NOe2BaVBL2pGMbCT08-0nz7V4uTU6QJKUo4Bfmf~kCMULHGllJZH7N3Dt8K8TqYXTFZ8ZAHLj0onYqOmH6Bffjr~SvVu0BaA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.concur.co.jp/",
@@ -4531,7 +4542,7 @@
   {
     "id": "plugandplay-unknown-spacekey-co-jp",
     "source": "plugandplay",
-    "name": "株式会社スペースキー",
+    "name": "スペースキー",
     "description": "A freer outdoors, for everyone!",
     "logo": "https://cdn.playbook.vc/media/thumbnails/b9saxf49wean1kj9pvq9_xJyPFC7?Expires=1776787107&Signature=MCNOmhhb9GPtBchkWlZAf64wuguhEbfLRRS9trRwht6i4qKTYesxbuPK55C-bJ5k92p2kG3BZ7xGfEkkPCJ0w5jCLF1fPCQFbdP0ojZcwYdFFQVe2GJMMSdw9x6g10G5EQEvsu53sFz2NfO7VB3Sgvg6Um2IqEdvsoU-ImxBWbr5fQ6lCEfZd0WcUOYLD7FlJTaQjblmTGfoDo~Bn0YySq6uxiaAS4NJa8RyN7P3usTHKrZKWFki1wwca~K2byURitT9v3ay64odjOeo~e59xQ6yogtA0dT~twJzUkCIUa668DI6CiC7OVcCBEsBppzXyD8qF6Mdo9V6zcs3S~2GfQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.spacekey.co.jp/",
@@ -4605,7 +4616,7 @@
   {
     "id": "plugandplay-unknown-sotoasobi-net",
     "source": "plugandplay",
-    "name": "株式会社そとあそび",
+    "name": "そとあそび",
     "description": "sotoasobi is an online platform that enables children and their families to book leisure activities.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/zb1tlxyr07symykd1qxk_AHsLzdY.png?Expires=1776787244&Signature=JIBwi9pZM9hDhd7kiq-BC3vWZZhh6T0eYA6YFYTmd4qiD~hLPlwoAbDfd3kVSVEFz5tPOoBqq3kSsfLbT7HXPpixNgpoYcEuIhWepqZ6BoJIGoGdsomzwyllqNWfi4ag4DNiSCMaccO18ph5M~pNPirvMeJG42AwHksIEy1DKyk8AE2frIRTMXSrsrL3aEaLO4cgTiwAGyVqz9uxpikFFF1w0tNmsRuoNmBsvMDpXCI1qSRkmLwzrmeXBCDR5EgFgXbie4cQSEvD62nlKdAgkmLHeNiyMcPZc5Fm9OdHoxUhd9rJvbgtBwpc2uNTSIMg4OgMDZuLRBg3LUbdebTAYw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://sotoasobi.net/",

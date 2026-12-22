@@ -54,7 +54,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Luis Olave",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/luis-olave",
+        "bio": "CEO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
+      },
+      {
+        "name": "Pedro Fernández",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
+        "bio": "CTO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alturio",
       "twitter": "",
@@ -72,7 +87,8 @@
       "yc-altur"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-altur"
   },
   {
     "id": "platanus-blar",
@@ -350,7 +366,7 @@
     "id": "platanus-morfy",
     "source": "platanus",
     "name": "Morfy",
-    "description": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
+    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
     "logo": "",
     "website": "https://morfy.app/",
     "sourceUrl": "https://platan.us/startups/morfy",
@@ -378,6 +394,7 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida."
   }
 ]

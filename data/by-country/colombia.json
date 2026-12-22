@@ -441,7 +441,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Diego Rodríguez",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/firmus-sas",
       "twitter": "https://twitter.com/linxe17",
@@ -460,7 +466,8 @@
       "founderinstitute-linxe"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-linxe"
   },
   {
     "id": "techstars-two-to-tango",
@@ -3691,7 +3698,28 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Simon Borrero",
+        "role": "Founder/CEO",
+        "linkedin": "https://co.linkedin.com/in/simonborrero",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7ce14cc0ff3ad1d967559b3c6189ffe21202e321.jpg"
+      },
+      {
+        "name": "Sebastian Mejia",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sebastianmejia",
+        "twitter": "https://twitter.com/mejiasebas",
+        "bio": "Rappi founder. Rappi is the category leader in e-commerce + delivery across Latin America. Rappi has played an essential role in the transformation of the tech ecosystem in the region. Builder at heart and investor in +100 companies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b9484114348a2dd4b3914e3917a5943b5dcf47da.jpg"
+      },
+      {
+        "name": "Felipe Villamarin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/felipe-villamarin-85518161",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cb2124cc19bb3a7dc4925afde6479be38bf16afc.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/rappi",
       "twitter": "https://x.com/rappicolombia",
@@ -3710,7 +3738,8 @@
     ],
     "sameAs": [
       "yc-rappi"
-    ]
+    ],
+    "foundersFrom": "yc-rappi"
   },
   {
     "id": "plugandplay-castia",
@@ -3734,7 +3763,32 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mauricio Peñaranda",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/mauricio-peñaranda-9606401b/",
+        "bio": "Mauricio graduated from Industrial Engineering in Colombia and started his career as a management consultant. After that, he did his MBA at Columbia Business School and return to work in Colombia with McKinsey & Company. After that, he joined the early team at Clever Leaves, a medical cannabis start-up in Colombia which went public to NASDAQ by the end of 2020. At that point, confirming entrepreneurship was his passion, he decided to co-found Castia, where he works currently as CEO.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b22a70559b0927a55ef0aae995e5c150351924b.jpg",
+        "active": false
+      },
+      {
+        "name": "Nicolas Penaranda",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nicolaspenaranda/",
+        "bio": "I have been buying and selling apartments as side-business for the past 15 years. Started my career with +5 years of management consulting experience in the banking and insurance sector. In 2016 decided to quit my job and co-founded an ag-tech startup to improve productivity and efficiency for small farmers in Colombia, failed after 18 months. Then co-founded a consumer business to sell healthy snacks in Colombia and sold part of it to a FMCG player in Colombia during COVID.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d2ba2c5a70f14e7cab3cadfc6a451982c58e2a7f.jpg",
+        "active": false
+      },
+      {
+        "name": "Eduardo Restrepo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eduardo-restrepo-pombo-7634bb26/",
+        "bio": "Industrial Engineer, MBA (ESCP Europe). More than 13 years of experience in corporate finance including 6 years as CFO.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/29d2a9daffe938f5fc5b157c910cedb52d527713.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/castiacol",
       "twitter": "",
@@ -3752,7 +3806,8 @@
     ],
     "sameAs": [
       "yc-castia"
-    ]
+    ],
+    "foundersFrom": "yc-castia"
   },
   {
     "id": "plugandplay-akua",
@@ -4086,7 +4141,7 @@
     "id": "parallel18-backstartup",
     "source": "parallel18",
     "name": "Backstartup",
-    "description": "",
+    "description": "Developer of accounting and legal automation platform designed to aid in the management of business activities. The company's platform offers the processing of documents and generating financial statements while liquidating national and municipal taxes in time and also provides legal advice and monthly payroll calculation of employees, enabling businesses to focus on the core activities of the company while maintaining productivity.",
     "logo": "",
     "website": "https://www.backstartup.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4103,7 +4158,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Diego Penuela",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Cristian Villamizar",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Adriana Villamizar",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Juana Barco",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -4122,13 +4198,14 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "numbi.ai"
+    "websiteMovedTo": "numbi.ai",
+    "foundersFrom": "500-backstartup"
   },
   {
     "id": "parallel18-hometuls",
     "source": "parallel18",
     "name": "Hometuls",
-    "description": "",
+    "description": "The one stop shop to source and finance construction materials in Latin America.",
     "logo": "",
     "website": "https://hometuls.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4167,7 +4244,7 @@
     "id": "parallel18-wihom",
     "source": "parallel18",
     "name": "Wihom",
-    "description": "",
+    "description": "Financial operations automation platform for reconciliation, commission calculations, using no-code set up.",
     "logo": "",
     "website": "https://wihom.com.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4187,7 +4264,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joan Rodriguez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Carlos Cuellar",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Cristobal Sosa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wihom/",
       "twitter": "",
@@ -4205,7 +4298,8 @@
       "500-konvex-wihom"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-konvex-wihom"
   },
   {
     "id": "startupwiseguys-evie-ex-healthphy",
@@ -4252,7 +4346,7 @@
     "id": "platanus-trutix",
     "source": "platanus",
     "name": "Trutix",
-    "description": "Trutix le permite a compradores y vendedores comerciar entradas para eventos, de forma segura, en el mercado secundario. Verificamos las entradas de los vendedores para que los compradores puedan comprarlas con 100% de garantía.",
+    "description": "Lets people buy and sell event tickets safely on the secondary market: it verifies the sellers’ tickets, so buyers have a full guarantee.",
     "logo": "",
     "website": "https://trutix.io",
     "sourceUrl": "https://platan.us/startups/trutix",
@@ -4280,7 +4374,8 @@
       "country": "Colombia"
     },
     "country": "Colombia",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Trutix le permite a compradores y vendedores comerciar entradas para eventos, de forma segura, en el mercado secundario. Verificamos las entradas de los vendedores para que los compradores puedan comprarlas con 100% de garantía."
   },
   {
     "id": "platanus-nodek",
@@ -4320,7 +4415,7 @@
     "id": "platanus-vivvidero",
     "source": "platanus",
     "name": "Vivvidero",
-    "description": "Ofrecemos una solución end to end que conecta productos y servicios para remodelar la vivienda en un plazo fijo y con un precio inamovible",
+    "description": "Remodels homes from start to finish, by a fixed date and at a fixed price.",
     "logo": "",
     "website": "https://www.vivvidero.com",
     "sourceUrl": "https://platan.us/startups/vivvidero",
@@ -4348,7 +4443,8 @@
       "country": "Colombia"
     },
     "country": "Colombia",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Ofrecemos una solución end to end que conecta productos y servicios para remodelar la vivienda en un plazo fijo y con un precio inamovible"
   },
   {
     "id": "platanus-plenti",

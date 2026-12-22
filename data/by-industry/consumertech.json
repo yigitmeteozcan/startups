@@ -263,7 +263,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bahadir Ozdemir",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -281,7 +287,8 @@
     "sameAs": [
       "plugandplay-airalo",
       "surge-airalo"
-    ]
+    ],
+    "foundersFrom": "surge-airalo"
   },
   {
     "id": "antler-airballoon",
@@ -1349,7 +1356,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Justin Gorriceta-Banusing",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcel Feldkamp",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Adriel Yong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "David Constantine Viray",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clouted",
       "twitter": "https://x.com/cloutedhq",
@@ -1369,7 +1397,8 @@
       "surge-clouted"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-clouted"
   },
   {
     "id": "antler-codedamn",
@@ -1632,7 +1661,50 @@
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-01-24",
+        "stage": "Series D+",
+        "amountEur": 132696391,
+        "investors": [
+          "Alkeon Capital",
+          "Coatue Management",
+          "DST Global",
+          "Newion",
+          "OMERS Ventures",
+          "Redpoint Ventures",
+          "SmartFin"
+        ],
+        "url": "https://funding.tech.eu/deals/2865B200-1D99-4A65-A40F-B573A8AC5A75"
+      },
+      {
+        "date": "2021-04-21",
+        "stage": "Series C",
+        "amountEur": 53937433,
+        "investors": [
+          "DST Global",
+          "Redpoint eventures"
+        ],
+        "url": "https://funding.tech.eu/deals/11EE4D5C-89C1-4119-F7CF-08D91092C887"
+      },
+      {
+        "date": "2020-04-29",
+        "stage": "Series B",
+        "amountEur": 16250000,
+        "investors": [
+          "OMERS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F0B9A993-728A-4037-F7CE-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series A",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5C211D24-B308-459D-F7CD-08D91092C887"
+      }
+    ]
   },
   {
     "id": "antler-demo-day",
@@ -2192,7 +2264,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dylan Mc Donnell",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Timo Kugler",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2211,7 +2294,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "foodini.co"
+    "websiteMovedTo": "foodini.co",
+    "foundersFrom": "founderinstitute-foodini"
   },
   {
     "id": "antler-freshcon",
@@ -2470,7 +2554,20 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-10-11",
+        "stage": "",
+        "amountEur": 455097,
+        "investors": [
+          "Aggregate Media",
+          "Angel Investors",
+          "Orkla Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/99A2A6EC-BB07-474B-9107-232122B756E5"
+      }
+    ]
   },
   {
     "id": "antler-gro-tech",
@@ -2881,7 +2978,7 @@
     "id": "antler-iiba",
     "source": "antler",
     "name": "iiba",
-    "description": "iiba is a parenting review platform built on the foundation of the reputation economy and token economy / iibaは、評価経済×トークンエコノミーを基盤とした子育て系口コミ情報プラットフォームです",
+    "description": "iiba is a parenting review platform built on the foundation of the reputation economy and token economy",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F2f05f995a66b87317227.jpg&w=1280&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://corporate.iiba.space/",
     "location": "Japan",
@@ -2911,6 +3008,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "iiba is a parenting review platform built on the foundation of the reputation economy and token economy / iibaは、評価経済×トークンエコノミーを基盤とした子育て系口コミ情報プラットフォームです",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4087,7 +4185,7 @@
     "id": "antler-our-precious",
     "source": "antler",
     "name": "Our Precious",
-    "description": "비대면 중고거래 대행 서비스",
+    "description": "Handles second-hand sales for people, without the two sides meeting.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F639111929fba3466d67d.png&w=828&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://ourprecious.site/",
     "location": "South Korea",
@@ -4117,6 +4215,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "비대면 중고거래 대행 서비스",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@ourprecious.site"
@@ -5336,7 +5435,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andreas Edesberg",
+        "role": "Co-Founder, CEO",
+        "linkedin": "https://linkedin.com/in/edesberg",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/15e6bbc4-30a1-4432-8183-0902bca5f8c2/images/Andreas_Edesberg3-kopi_2.jpg"
+      },
+      {
+        "name": "Avi Latner",
+        "role": "Cofounder, CPO",
+        "linkedin": "https://linkedin.com/in/avilatner",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/157d3026-5169-4659-9659-e75e69118c23/images/avi-latner-sloyd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sloyd",
       "twitter": "https://x.com/sloydai",
@@ -5356,6 +5468,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@sloyd.ai",
+    "foundersFrom": "speedrun-sloyd",
     "rounds": [
       {
         "date": "2024-06-06",
@@ -5973,7 +6086,7 @@
     "id": "antler-tempo",
     "source": "antler",
     "name": "Tempo",
-    "description": "Tempo enhances athletes' potential by providing end-to-end solutions, from social media management to sponsorship networks./ Tempoは世界中のスポーツイベントの視聴者ポテンシャルを解き放つ",
+    "description": "Tempo enhances athletes' potential by providing end-to-end solutions, from social media management to sponsorship networks.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Fc687cf26872ea05d88aa.png&w=640&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.tempojapan.com/",
     "location": "Japan",
@@ -6003,6 +6116,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "Tempo enhances athletes' potential by providing end-to-end solutions, from social media management to sponsorship networks./ Tempoは世界中のスポーツイベントの視聴者ポテンシャルを解き放つ",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

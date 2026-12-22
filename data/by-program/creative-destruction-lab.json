@@ -182,7 +182,25 @@
       "techstars-aperture-bio"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-02-24",
+        "title": "Cyclic Immunofluorescent Imaging in Live Cells",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 404994,
+        "url": "https://reporter.nih.gov/project-details/11069776"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-05-15",
+        "title": "Rapid, Single Cell Proteomic Profiling for Biomarker Development in Precision Oncology",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 339990,
+        "url": "https://reporter.nih.gov/project-details/10911716"
+      }
+    ]
   },
   {
     "id": "cdl-aperture-space",
@@ -618,7 +636,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-04-18",
+        "title": "First-in-human Trial of STC-1010, an Immunotherapy, in Patients With Unresectable Locally Advanced or Metastatic Colorectal Cancer",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06934538"
+      }
+    ]
   },
   {
     "id": "cdl-build-beyond",
@@ -1329,7 +1357,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alejandro Sempe",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/abuffosempe/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846116/ttcnjovw2djkqr0v8b74.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Juan Fernandez",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/juanpablo-jpf",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846106/vbsghl6l0y5knu4ztesl.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/giraffe-bio/",
       "twitter": "",
@@ -1345,7 +1387,8 @@
     ],
     "sameAs": [
       "sosv-giraffe-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-giraffe-bio"
   },
   {
     "id": "cdl-great-west-life",
@@ -2163,7 +2206,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David White",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/david-white-modulari-t/",
+        "bio": "David is the CEO and cofounder of Modulari-T. His expertise spans multiple areas and he is driven by a passion for pushing the boundaries of technology. During his PhD he discovered how protein receptors form complex structures that allow them to alter cells’ behavior. He then took this knowledge and the novel technology that was developed to build Modulari-T. When he’s not thinking up a new way to engineer cells he can be spotted biking or running up a mountain.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/02ce0c5af1e07f18b7b09b99212309d6f1df723e.jpg"
+      },
+      {
+        "name": "Stephanie Mok",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/stephmok/",
+        "bio": "Co-founder and COO at Modulari-T. PhD in chemical engineering. Technical background in synthetic biology, advanced 3D cell culture systems, and biomaterials in the context of the cellular cancer microenvironment. Fascinated by the innovations cell-based therapies, food products, and the scale up of their manufacturing. Gave the unconference talk \"Lessons learned and mistakes made growing the world's hottest peppers\".",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e84b9438e87a1adf29d92d2525871a030ab8753.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/modulari-t-bio",
       "twitter": "",
@@ -2181,7 +2239,8 @@
       "yc-modulari-t"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-modulari-t"
   },
   {
     "id": "cdl-myogene-bio",
@@ -2481,7 +2540,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Will Cao",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/willcao/",
+        "twitter": "https://twitter.com/cao_will",
+        "bio": "Will Cao is the co-founder and CEO of Pando Bioscience. During her Ph.D., Will changed her major from engineering machines to engineering bacteria (yes, making genetic modifications to bacteria, so they can produce things that they can't before). She has published first-author papers in Cell and Nature Biotechnology. In her spare time, she is a personal trainer and a kayak and scuba diving enthusiast.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b9b092e4e1e2e653227fafd945625cb3359daf1d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/pando-bioscience",
       "twitter": "",
@@ -2500,7 +2568,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@pando.bio"
+    "contactEmail": "founders@pando.bio",
+    "foundersFrom": "yc-pando-bioscience"
   },
   {
     "id": "cdl-pilot-pmr",
@@ -2699,7 +2768,52 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nate Hamet",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nathanhamet/",
+        "twitter": "https://twitter.com/NateHamet",
+        "bio": "I'm one of the co-founders and CEO of Quindar. I've worked in the space industry for almost a decade doing electrical, software, and mission design for Lockheed Martin, OneWeb, and Orbital Effects. At OneWeb I helped architect the TT&C ground system that operates the second largest satellite constellation today. I went to undergrad and grad school at the University of Michigan studying aerospace and meteorology. In my free time I love to cook, travel, and participate in sports.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5b9e8878237275fdc89545d82a051228d2940b55.jpg"
+      },
+      {
+        "name": "Sunny Bhagavathula",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sandilya-sunny-bhagavathula-13780b47/",
+        "twitter": "https://twitter.com/sunny_in_space",
+        "bio": "I am an astrodynamicist with experience flying telecommunication and Earth-observation satellites. After grad school at Michigan, I helped architect and build two high-fidelity flight dynamics systems with an emphasis on space sustainability. I am excited about lowering the barrier to orbit and providing tools for satellite owners to be responsible users of space through Quindar. Outside of work, I love to spend time playing and watching sports, rock climbing, cycling, and hiking.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2e5353a917b85a01793b5949f7af76b9a5eea523.jpg"
+      },
+      {
+        "name": "David Lawrence",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/david-lawrence-58663691/",
+        "bio": "Dave Lawrence studied Aerospace Engineering at Texas A&M and since then has helped design and operate satellite systems at several companies, including Boeing, Iridium, and OneWeb. He has led in-orbit commissioning and systems integration campaigns for communications and earth observations satellites. He'll bring this experience to Quindar to build a satellite operations platform that enables access to space!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3f1dce5b72f83d9ff9c068e616032bcf08e50923.jpg"
+      },
+      {
+        "name": "Zach Meza",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/zach-meza-25a832262/",
+        "bio": "I am a software engineer with a B.S. in Computer Science from Stanford University with a concentration in Artificial Intelligence. Since graduating in 2016 I've worked on two satellite missions to develop the programs' mission operations software from the ground up; the software I've written to is still in use to operate the satellites and orchestrate the ground systems. At Quindar I serve as Head of Software alongside my five fellow cofounders, with whom I have worked for the last six years.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/496f0180b0b044316bff00f7ead1f64625265df5.jpg"
+      },
+      {
+        "name": "Shaishav Parekh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shaishavparekh",
+        "bio": "A software engineer with a B.S. in Computer Engineering from Virginia Tech, Shai has worked as a consultant for Red Hat and gained industry experience in Finance, Insurance, O&G and Retail industries. He helped design the OneWeb satellite operations software and went on the build the scheduling software for another Earth Observation satellite operator. Outside of work he enjoys playing tennis, watching F1 and hiking.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1f86cda1424a89db61bfd2f9b8528a51baeaa8f2.jpg"
+      },
+      {
+        "name": "Matt Regan",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/matthew-regan-a0a45238",
+        "bio": "I'm an aerospace engineer by study and a software engineer by trade. Since entering the workforce I've worked at a myriad of satellite and space missions from defense satellites to mega-consteallation for global internet. I am particularly excited about participating in the latest space revolution and working towards lowering the barrier of space for all interested parties. Outside of work, I'll usually spend time with friends, playing soccer, or watching any Michigan game. Go Blue!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c716b4c3a4aaaad46ed0e5ad8a66ebc88b131469.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/quindarspace",
       "twitter": "https://x.com/QuindarSpace",
@@ -2718,7 +2832,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@quindar.space"
+    "contactEmail": "info@quindar.space",
+    "foundersFrom": "yc-quindar"
   },
   {
     "id": "cdl-radical-aero",
@@ -2743,7 +2858,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "James Thomas",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/james0thomas/",
+        "bio": "Co-Founder & CEO at Radical (W23) - Radical makes high altitude solar-powered aircraft. Our aircraft are able to fly continuously in the stratosphere without landing. They provide an inexpensive, zero-emissions way to connect and observe earth like never before. Prior to this I worked at Amazon Prime Air for six years (doing aerodynamics and aircraft design for delivery drones).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0b7c185c49f67aa098d46078a656757ddd68860c.jpg"
+      },
+      {
+        "name": "Cyriel Notteboom",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/cyriel-notteboom/",
+        "bio": "Co-Founder & CTO at Radical (W23) - Radical makes high altitude solar-powered aircraft. Our aircraft are able to fly continuously in the stratosphere without landing. They provide an inexpensive, zero-emissions way to connect and observe earth like never before. Prior to this I worked at Amazon Prime Air for six years (mechanical design, structural analysis and optimization of delivery drones).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/52ba6749c239ca49f3b800e92c8ca7c455d74f72.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/radicalaero",
       "twitter": "https://x.com/radicalaero",
@@ -2762,7 +2892,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@radicalaero.com"
+    "contactEmail": "info@radicalaero.com",
+    "foundersFrom": "yc-radical"
   },
   {
     "id": "cdl-rbc",
@@ -2893,7 +3024,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stef Crum",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/spcrum/",
+        "twitter": "https://x.com/StefReditus",
+        "bio": "CEO Reditus Space - Space Systems Engineer Space Systems Engineering PhD, worked with NASA and Space Force on orbital operations and reentry. Founded Da Vinci Satellite, a satellite mission non-profit.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e5da8427c01c1ced92fb4375f6dbf2541ffdee78.jpg"
+      },
+      {
+        "name": "Will Sherman",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/willamasherman/",
+        "bio": "CTO Reditus Space - Georgia Tech PhD dropout",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6bb49f20a0b9d5d15773ae4b4ed4fb47472edf81.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/reditus-space",
       "twitter": "https://x.com/ReditusSpace",
@@ -2913,7 +3060,8 @@
       "antler-reditus-space"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-reditus-space"
   },
   {
     "id": "cdl-remephy-technologies",
@@ -2955,7 +3103,7 @@
     "id": "cdl-rigetti",
     "source": "cdl",
     "name": "Rigetti",
-    "description": "",
+    "description": "Quantum coherent supercomputing.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/12/Rigetti.png",
     "website": "https://www.rigetti.com/",
     "sourceUrl": "https://creativedestructionlab.com/companies/rigetti/",
@@ -2972,7 +3120,17 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chad Rigetti",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/chad-rigetti-9891562",
+        "twitter": "https://twitter.com/ChadRigetti",
+        "bio": "I build quantum computers. Founder of Rigetti Computing (YC S14, NASDAQ: RGTI). ex-IBM. Yale Ph.D.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9e4ac4daf1a3a94aea2e758ffff39833656fd3bf.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2989,7 +3147,8 @@
     ],
     "sameAs": [
       "yc-rigetti-computing"
-    ]
+    ],
+    "foundersFrom": "yc-rigetti-computing"
   },
   {
     "id": "cdl-sachi-bio",

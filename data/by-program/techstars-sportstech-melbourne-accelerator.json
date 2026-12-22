@@ -219,7 +219,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dirk Schlenzig",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mark Schlenzig",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/5226239",
       "twitter": "https://twitter.com/myfavoritoapp",
@@ -237,7 +248,8 @@
     ],
     "sameAs": [
       "500-myfavorito"
-    ]
+    ],
+    "foundersFrom": "500-myfavorito"
   },
   {
     "id": "techstars-stready",

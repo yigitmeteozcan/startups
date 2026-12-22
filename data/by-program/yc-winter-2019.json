@@ -401,7 +401,16 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@trexorobotics.com"
+    "contactEmail": "hello@trexorobotics.com",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-09-02",
+        "title": "Trexo Theo",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254198"
+      }
+    ]
   },
   {
     "id": "yc-allo",
@@ -5328,7 +5337,72 @@
       "date": "2026-07-16"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-11-12",
+        "title": "Bunkerhill NCCT Carotid",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261206"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-06",
+        "title": "Bunkerhill Contrast CAC",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260166"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-06",
+        "title": "Bunkerhill Contrast AVC",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260167"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-03",
+        "title": "Bunkerhill MAC",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250662"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-09-19",
+        "title": "Bunkerhill ECG-EF",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250649"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-01",
+        "title": "Bunkerhill Abdominal Aortic Quantification (AAQ)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243779"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-04-08",
+        "title": "BunkerHill BMD",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242295"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-01-27",
+        "title": "Bunkerhill AVC",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243229"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-09-27",
+        "title": "CAC (gated) Algorithm",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240369"
+      }
+    ]
   },
   {
     "id": "yc-handle",
@@ -5687,7 +5761,17 @@
     "founded": 2015,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@intacttherapeutics.com"
+    "contactEmail": "contact@intacttherapeutics.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-08",
+        "title": "A thermogel-based drug delivery platform for the upper gastrointestinal bleeding treatment",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 999783,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2307164"
+      }
+    ]
   },
   {
     "id": "yc-landed-gotlanded-com",
@@ -7623,7 +7707,41 @@
     "founded": 2017,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@xgenomes.com"
+    "contactEmail": "hello@xgenomes.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-09",
+        "title": "Achieving ultra-high-density, ultra-high-precision single molecule localization microscopy with whole-video deep learning architectures",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 349280,
+        "url": "https://reporter.nih.gov/project-details/11185009"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-26",
+        "title": "A novel ctDNA analysis solution for the next-generation of liquid biopsy assays",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 399816,
+        "url": "https://reporter.nih.gov/project-details/11254540"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-05-21",
+        "title": "Sequencing of epigenetic modifications across the genome by single-molecule detection of oligonucleotide binding kinetics",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 397599,
+        "url": "https://reporter.nih.gov/project-details/11185004"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-25",
+        "title": "Super-resolution single-molecule sequencing by observing the dynamic hybridization of a repertoire of oligonucleotides to DNA targets",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 384418,
+        "url": "https://reporter.nih.gov/project-details/11008187"
+      }
+    ]
   },
   {
     "id": "yc-ampup",
@@ -11195,7 +11313,25 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "yourchoicetx.com",
-    "contactEmail": "info@yourchoicetx.com"
+    "contactEmail": "info@yourchoicetx.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-17",
+        "title": "Tablet development and relative bioavailability study in men for ongoing clinical development of YCT-529 as an oral non-hormonal male contraceptive",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 994056,
+        "url": "https://reporter.nih.gov/project-details/11403572"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-08-07",
+        "title": "Open Label, Dose Escalation, Repeat Dose Study Evaluating YCT-529 in Healthy Males",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06542237"
+      }
+    ]
   },
   {
     "id": "yc-memfault",

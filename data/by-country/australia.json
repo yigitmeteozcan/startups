@@ -4484,7 +4484,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sam Rogers",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/samson-rogers/",
+        "bio": "CEO of Brumby. Spent half my life on a cattle farm, and the other half building robots.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9019d14f0cd67dacb9f12edba5539dbeb3470e9f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/105884860",
       "twitter": "",
@@ -4502,7 +4510,8 @@
       "yc-brumby"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-brumby"
   },
   {
     "id": "antler-butter",
@@ -4600,7 +4609,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrew Pedley",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/andrew-pedley-21b6421b9/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/carbonaught-pty-ltd/",
       "twitter": "",
@@ -4619,7 +4634,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "kallionlabs.com"
+    "websiteMovedTo": "kallionlabs.com",
+    "foundersFrom": "startmate-carbonaught"
   },
   {
     "id": "antler-carevo",
@@ -5419,7 +5435,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dylan Mc Donnell",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Timo Kugler",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -5438,7 +5465,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "foodini.co"
+    "websiteMovedTo": "foodini.co",
+    "foundersFrom": "founderinstitute-foodini"
   },
   {
     "id": "antler-frontcover",
@@ -8972,7 +9000,16 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-26",
+        "title": "JAZBI Resorbable Bone Void Filler",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252797"
+      }
+    ]
   },
   {
     "id": "plugandplay-agarea",
@@ -9093,7 +9130,7 @@
   {
     "id": "plugandplay-sazae-japan",
     "source": "plugandplay",
-    "name": "株式会社Sazae Japan",
+    "name": "Sazae Japan",
     "description": "A boutique team of IT consultants, business strategists, UI/UX designers and developers.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/tgooie08tnl1dfyyal5p_zoR9vZI?Expires=1776785331&Signature=hLFapdRxvZs2Z6MaLiZealPca0cGSYOotoT3HHI9u-23BUBfIEwbLHuq-AUmIjCow1PjSSDJ0wkEZC00E3R5WSjcf-CmmwBhj1NHs39JAjbtQ-Y3ngfGUshfBIoqxwUhjZkE4NS1c2UQJ5T9WnhH7cB3C-2vTZ9B3sOOHxwFNzeLg20AxJXniLElQf8JDzsATQ5Rp8mk3bK4D8bpG1gEQ6Kk6QrpTYKZMSwQZDRZpu~J2V0I6JOovoDAe8O4AxejBUr9UoguoI71sj4vmvEdaOGst8vFTmBM4dIYLYvHZ7vb0XMsNpoMoAdGq4F4AaaBktMi09uDoXm~DX0y0bTfoA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://sazae.com.au/ja/home-jp/",
@@ -12111,7 +12148,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jalaluddin Shaik",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -12128,7 +12171,8 @@
     ],
     "sameAs": [
       "founderinstitute-gameface"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-gameface"
   },
   {
     "id": "startmate-capacity-hq",
@@ -12361,7 +12405,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Harrison Crowe-Maxwell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/harrison-crowe-maxwell/"
+      },
+      {
+        "name": "Thien Long Tran",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/thien-long-tran/"
+      },
+      {
+        "name": "Shyeon Delnawaz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shyeon-delnawaz/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/puralink/",
       "twitter": "",
@@ -12377,6 +12437,7 @@
     ],
     "sameAs": [
       "startmate-puralink"
-    ]
+    ],
+    "foundersFrom": "startmate-puralink"
   }
 ]

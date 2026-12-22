@@ -1017,7 +1017,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sam Rogers",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/samson-rogers/",
+        "bio": "CEO of Brumby. Spent half my life on a cattle farm, and the other half building robots.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9019d14f0cd67dacb9f12edba5539dbeb3470e9f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/105884860",
       "twitter": "",
@@ -1035,7 +1043,8 @@
       "yc-brumby"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-brumby"
   },
   {
     "id": "antler-cautio",
@@ -1437,7 +1446,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Constantin Robertz",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jannis Dargel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shrey Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/golocad",
       "twitter": "",
@@ -1455,7 +1480,8 @@
       "surge-locad"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-locad"
   },
   {
     "id": "antler-logice",
@@ -4641,7 +4667,7 @@
     "id": "jstartup-tier-iv",
     "source": "jstartup",
     "name": "Tier IV",
-    "description": "ティアフォーは、「創造と破壊」をミッションに掲げるディープテック企業です。世界初のオープンソースの自動運転OS「Autoware」の開発を主導し、様々な組織、個人が自動運転技術の発展に貢献できるエコシステムの構築を目指しています。これを「自動運転技術の民主化」と位置づけ、世界中の人々が新しい時間と空間を享受できる社会を実現します。具体的には、自動運転システムの開発、サブスクリプションモデルによる自動運転EVの提供、自動運転EVを用いた無人物流・旅客サービス等に関するビジネスを手掛けています。",
+    "description": "Leads the development of Autoware, the first open-source software for self-driving, and works with it on autonomous electric vehicles by subscription and driverless transport of goods and people.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_134.png",
     "website": "https://tier4.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/132-tier4.html",
@@ -4674,6 +4700,7 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "descriptionOriginal": "ティアフォーは、「創造と破壊」をミッションに掲げるディープテック企業です。世界初のオープンソースの自動運転OS「Autoware」の開発を主導し、様々な組織、個人が自動運転技術の発展に貢献できるエコシステムの構築を目指しています。これを「自動運転技術の民主化」と位置づけ、世界中の人々が新しい時間と空間を享受できる社会を実現します。具体的には、自動運転システムの開発、サブスクリプションモデルによる自動運転EVの提供、自動運転EVを用いた無人物流・旅客サービス等に関するビジネスを手掛けています。",
     "sameAs": [
       "plugandplay-tier-iv"
     ]
@@ -4682,7 +4709,7 @@
     "id": "jstartup-terramotors",
     "source": "jstartup",
     "name": "terramotors",
-    "description": "",
+    "description": "Terra Motors is an electric car manufacturing company that utilizes IoT and digitally connecting EV mobility.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_140.png",
     "website": "https://terramotors.co.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/136-terra.html",
@@ -5869,6 +5896,16 @@
           "EIC Accelerator"
         ],
         "url": "https://funding.tech.eu/deals/DD999E19-5AF7-44CA-9B25-DFC1EB90AEDB"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-26",
+        "title": "Early Artificial Lateral Prosthesis",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06705985"
       }
     ]
   },
@@ -7808,7 +7845,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Carde",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pilotchris/",
+        "bio": "Experience at Google, Mercedes-Benz, E.ON Energy, and at the UC Davis Hybrid Electric Vehicle Center. Experienced product and engineering leader and executive. I love dogs. And airplanes.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0a4634fd40e1014143c3b516f5d67af15ceb4b9c.jpg"
+      },
+      {
+        "name": "Robert Lasowski",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/dr-robert-lasowski-0b60077b/",
+        "bio": "From the very beginning of my career in 2005, I have been in charge to deliver end-to-end innovations around connected, shared and electric mobility. Being responsible for designing mobility concepts, assessing latest technology trends, and creating long-term go-to-market strategies within the smart mobility eco-system got me excited to start an own venture. And here I am - really happy to be part of HeyCharge’s journey!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7cb5c103ca7a366091b733fb5f2ad469eb2af880.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/heycharge",
       "twitter": "",
@@ -7838,6 +7890,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-heycharge",
     "rounds": [
       {
         "date": "2026-02-18",

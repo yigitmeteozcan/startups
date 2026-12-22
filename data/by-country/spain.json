@@ -3471,6 +3471,15 @@
         "url": "https://funding.tech.eu/deals/042B4D44-5DF0-483E-BE5A-08D91092C887"
       }
     ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-03-18",
+        "title": "QP-Prostate® CAD",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242683"
+      }
+    ],
     "raiseSoon": {
       "months": 6,
       "chance": 10,
@@ -4349,7 +4358,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Avinash Sukhwai",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/avinash-sukhwani",
+        "twitter": "https://twitter.com/avinashsukhwani?lang=en",
+        "bio": "Co-founder at Payflow 📱ex-Rocket Internet and ex-BCG 👨‍💻University of Cambridge, MIT and Imperial College London 👨‍🎓 Madrid-based 🇪🇸 I like startups! 🚀",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7c4e5393b32b04b3e8399dfa2ec0d6581c2be4a2.jpg"
+      },
+      {
+        "name": "Benoit Menardo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/benoitmenardo/",
+        "twitter": "https://twitter.com/BMenardo",
+        "bio": "Co-founder at Payflow 🚀 ex-Bain, ex-Rocket Internet 🎓 INSEAD MBA, MIT, Mines Paristech 🌎 Lived in 5 continents and learned 8 languages",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/84cbb012d0aff57b869e1b4053deb27ec2c174f8.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/payflow-es",
       "twitter": "https://x.com/payflow_es",
@@ -4370,6 +4396,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-payflow-payflow-es",
     "rounds": [
       {
         "date": "2025-10-15",
@@ -4681,7 +4708,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Victor Gardrinier",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/victor-gardrinier/",
+        "twitter": "https://twitter.com/GrdrVictor",
+        "bio": "Co-founded @SolarMente, 0 to $10M ARR, raised $5M equity from YC, Leonardo di Caprio, Soma & more + $50M debt Next: RL env. + decision traces (I also love memory/context stuff)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/62879769a68077e09027143e08dafbdf82904357.jpg",
+        "active": false
+      },
+      {
+        "name": "Wouter Draijer",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/wouterdraijer",
+        "bio": "Co-founder of SolarMente. Founder of BrutusBoot. Expansion @ Nerdalize, YES!Delft. Lecturer at ESADE MBA. Scaled SolarMente from 0 to $10M ARR; raised $5M in equity and $50M in debt. Angel investor. I also like old motorcycles.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/95e593d436086fd96443dae9cb66ad4dd11f9fd1.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/solarmente",
       "twitter": "",
@@ -4700,6 +4745,7 @@
     "sameAs": [
       "yc-solarmente"
     ],
+    "foundersFrom": "yc-solarmente",
     "rounds": [
       {
         "date": "2024-03-12",
@@ -5808,7 +5854,7 @@
     "id": "plugandplay-yplasma-actuators-inc",
     "source": "plugandplay",
     "name": "Yplasma Actuators Inc.",
-    "description": "プラズマによる空気イオン化で気流を生む、ファンレス・超静音の次世代冷却ソリューション",
+    "description": "Fanless, silent cooling that moves air by ionizing it with plasma.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Logo-Yplasma.png?Expires=1780275275&Signature=UbYhyHRvJrWfv~mSgcnd3FCxLpepK3Z5pBQ35G-clCB03vVRlUw~yoMYwo3i9zrMkS7KBqBhe1QZwdHLqilzMpHuaI4kaO6wVZmdz-0LXuYBwCj57GxdBl8AnKLWN8NLlwGFOUivAg6xQg~mIlR--6iaB-Dq38bIwTqLMttJXosetuIU6OZhqZtsPnJyyJQbfU7v-GhAzCMRU-4c2674gWSD37OFRU69xokKUBEEcqepnQUOfow4fMOe5blnM8rd3D3PBn7UInZyJYLq9AyUcIKSQpWMrNn9SWdGgA~S3Ol5D7jLbUlW1D9HMhnivgJ6lDsihKF7teoLIYrq1AnoSw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.yplasma.tech/",
     "location": "Spain",
@@ -5841,7 +5887,8 @@
     "country": "Spain",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "descriptionOriginal": "プラズマによる空気イオン化で気流を生む、ファンレス・超静音の次世代冷却ソリューション"
   },
   {
     "id": "plugandplay-yplasma",
@@ -6016,7 +6063,7 @@
     "id": "plugandplay-delfos-energy",
     "source": "plugandplay",
     "name": "Delfos Energy",
-    "description": "デジタルツインと予測モデルにより、再エネ発電所の発電損失と故障予兆を検知し、運用判断まで支援する。",
+    "description": "Detects losses and early signs of failure in renewable power plants with digital twins and predictive models, and supports decisions in operation.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Delfos_Logo.jpg?Expires=1796176007&Signature=b89bkIfJnlyeiZf4QbSK4HR3MRyHfPS4BTnyR9TYIvj~~9c~XgJtc7D1lSqlXR4fDkbHDdCgMZoWkGOzALjkLrQCLC7k0HyWbKUJqVUBWPyotmVTjcssd-PqA4C3hGiWKioVpOmTIltz9SQw8wqimMQNHt3916AenHeCVA00W4jWOFl4eIy2VaKARjt5CyWVVa4LdtBUaSQzG7Eu1J8LIQbJ078JciamykoFackxDgF8bFnAtwlsT0Im4cCW9w1gQkLeMEi3ZAO52liEupDJIO9jW72aLaccfs4ADWNT~cl9Aj6PTJVZuERRg04PnUaznJDyArNDX2T7F7U02tGjhg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.delfos.energy/",
     "location": "Spain",
@@ -6049,6 +6096,7 @@
     "firstSeen": "2026-12-04",
     "country": "Spain",
     "alsoIn": [],
+    "descriptionOriginal": "デジタルツインと予測モデルにより、再エネ発電所の発電損失と故障予兆を検知し、運用判断まで支援する。",
     "rounds": [
       {
         "date": "2026-03-12",
@@ -6207,6 +6255,16 @@
         "amountEur": 300000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/1D8DB888-5819-48D0-A38B-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-09",
+        "title": "Validation Study of a New Digital Diagnostic and Treatment Test Based on Interactive Video Games for Alzheimer's Disease",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT06963879"
       }
     ]
   },
@@ -6780,7 +6838,7 @@
     "id": "parallel18-entrenar-me",
     "source": "parallel18",
     "name": "Entrenar.me",
-    "description": "",
+    "description": "Entrenarme helps people find the perfect coach in any sport",
     "logo": "",
     "website": "https://Entrenar.me",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -7927,7 +7985,49 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-21",
+        "title": "Observational Cross-reactivity Study for Colorectal Cancer Diagnosis",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06889844"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-21",
+        "title": "Development and Validation of a Blood Test for Early Diagnosis of Colorectal Cancer",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06889883"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-12-17",
+        "title": "Validation of a Molecular Signature for Early Detection of Colorectal Cancer",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06738511"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-25",
+        "title": "Evaluation of PreveCol's Efficiency As a Second Line Method for the Early Colorectal Cancer Detection",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06703632"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-20",
+        "title": "Exploring Participant Preference for Screening Methods and Experience Into Colorectal Cancer Screening Programme",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06696534"
+      }
+    ]
   },
   {
     "id": "eic-sequentia-biotech",
@@ -7981,7 +8081,7 @@
     "id": "eic-spika-tech",
     "source": "eic",
     "name": "Spika Tech",
-    "description": "Visualización de Biopotenciales Para Equipos Cardiológicos",
+    "description": "Shows biopotentials for cardiology equipment.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/190123244",
@@ -8023,7 +8123,8 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Visualización de Biopotenciales Para Equipos Cardiológicos"
   },
   {
     "id": "eic-wooptix",
@@ -8167,7 +8268,57 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-02",
+        "title": "Post-market Study to Evaluate Willem AI Platform Arrhythmia Detection From Implantable Cardiac Monitor ECGs in a Multicenter, Real-world Setting",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07971028"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-03-18",
+        "title": "Multicenter Study for the Validation of Willem AI: Aortic StenoSis Early Diagnosis With AI-electrocardiogram Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07479992"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-12",
+        "title": "Registry Study for the Evaluation of High-risk Cardiac Patients by WILLEM AI-based ECG Platform",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07333547"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-08-08",
+        "title": "Determining Efficacy of an Artificial Intelligence-based System for Heart Failure Detection Through Interpretation of Electrocardiograms (DECISION)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07113223"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-18",
+        "title": "Multicenter Study for the Validation of an AI-based ECG Platform for Early Cardiac Amyloidosis Diagnosis",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06978660"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-23",
+        "title": "Artificial Intelligence Scalable Solution for ST Myocardial Infarction",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06939738"
+      }
+    ]
   },
   {
     "id": "eic-multiverse-computing",
@@ -8555,7 +8706,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-03-08",
+        "title": "Study of ATX-01 in Participants With DM1",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06300307"
+      }
+    ]
   },
   {
     "id": "eic-gate2brain",
@@ -8694,7 +8855,16 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-06-27",
+        "title": "BraiN20® (BraiN20)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253301"
+      }
+    ]
   },
   {
     "id": "eic-methinks-software",
@@ -8742,7 +8912,31 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-08-20",
+        "title": "Methinks CTA Stroke",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251590"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-06-16",
+        "title": "Methinks NCCT Stroke",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250685"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-01-22",
+        "title": "Study on the Performance of a Machine Learning Algorithm Recognizing and Triaging Large Vessel Occlusions Using Non-contrast CT Scans",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06216457"
+      }
+    ]
   },
   {
     "id": "eic-tucuvi-care",
@@ -8982,7 +9176,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-13",
+        "title": "Safety and Preterm Birth Predictive Capacity of Cervisense TPTL in Pregnant Women With Symptoms of Threatened Preterm Labor",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06968364"
+      }
+    ]
   },
   {
     "id": "eic-inbrain-neuroelectronics",
@@ -9176,7 +9380,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-05-29",
+        "title": "Medicsen Smartpatch: Safety & Performance (SOUNDD)",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07615959"
+      }
+    ]
   },
   {
     "id": "eic-mimark",
@@ -9271,7 +9485,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-11",
+        "title": "Treatment With Full-spectrum Cannabis Extract of Refractory Epilepsy Associated With Tuberous Sclerosis Complex (TSC)",
+        "step": "Phase 3",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07403266"
+      }
+    ]
   },
   {
     "id": "eic-nimble-diagnostics",
@@ -9318,7 +9542,25 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-24",
+        "title": "Evaluation of WAEVE® Pre-Measurement Feature for Detection of Implanted Coronary Stents in Patients Undergoing Elective PCI",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07957508"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-13",
+        "title": "Early Clinical Feasibility Study of the NIMBLE System Alpha Prototype for Diagnosing Intracoronary Stent-Related Complications: Evaluation of Safety and Performance",
+        "step": "Phase 1 and Phase 2",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06968858"
+      }
+    ]
   },
   {
     "id": "eic-peptomyc",
@@ -10136,7 +10378,33 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-17",
+        "title": "Safety, Tolerability, and Preliminary Effectiveness of CTH120 in Fragile X Syndrome",
+        "step": "Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07654114"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-04",
+        "title": "Neural Biomarkers in Fragile X Syndrome",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06957054"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-07-01",
+        "title": "CTH120 First-in-Human Study: Single and Multiple Ascending Doses and Potential Food Interaction",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06480968"
+      }
+    ]
   },
   {
     "id": "eic-premium-fertility",
@@ -10490,7 +10758,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-29",
+        "title": "Clinical Trial of OMTX705 in Combination With Gemcitabine/Nab-Paclitaxel and Tislelizumab in Patients With Advanced/Metastatic Pancreatic Adenocarcinoma",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07377045"
+      }
+    ]
   },
   {
     "id": "eic-universal-smart-cooling",
@@ -12064,7 +12342,24 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-26",
+        "title": "Adjustable Carbon Fiber Sternal Plates for Sternotomy Closure",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07366203"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-02-16",
+        "title": "Cranial LOOP, Cranial LOOP L and Cranial LOOP XL Cranial Bone Fixation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240137"
+      }
+    ]
   },
   {
     "id": "eic-protein-alternatives",
@@ -14428,7 +14723,16 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-08-22",
+        "title": "INSULCLOCK® v2.0 PRO",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241803"
+      }
+    ]
   },
   {
     "id": "eic-algaenergy",
@@ -16704,6 +17008,15 @@
         "url": "https://funding.tech.eu/deals/042B4D44-5DF0-483E-BE5A-08D91092C887"
       }
     ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-03-18",
+        "title": "QP-Prostate® CAD",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242683"
+      }
+    ],
     "raiseSoon": {
       "months": 6,
       "chance": 10,
@@ -17537,7 +17850,41 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-08",
+        "title": "Safety, Usability, and Effectiveness of a Gait Exoskeleton for Children and Adolescents With Neurodevelopmental Disorders.",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07159360"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Safety and Usability of the EXPLORER Exoskeleton in Adults With Neuromuscular Diseases",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894160"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-13",
+        "title": "Safety and Usability of the ATLAS 2030 Exoskeleton in Pediatric Patients With Spinal Cord Injury",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06772077"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-09",
+        "title": "Efficacy and Usability of the EXPLORER Exoskeleton in Children With Neurodevelopmental Disorders in Natural Environments",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06765070"
+      }
+    ]
   },
   {
     "id": "eic-avs-added-value-solutions",
@@ -20068,7 +20415,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-21",
+        "title": "AblaView® Unipolar PFA OCR-guided Feasibility Study - First in Man",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06700226"
+      }
+    ]
   },
   {
     "id": "eic-innovation-safety",

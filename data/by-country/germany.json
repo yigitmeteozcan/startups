@@ -14141,7 +14141,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adrian Kilian",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/adrian-kilian",
+        "twitter": "https://x.com/thegadak",
+        "bio": "building AI agents for orthopedic planning. ex-dentist and voice actor. we are building a world where every orthopedic surgery is patient-specific and simulated.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/460ecfe0ae63b8503c57e832308834d23fa3f029.jpg"
+      },
+      {
+        "name": "Jorge Padilla Perez",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/jorge-padilla-perez/",
+        "twitter": "https://x.com/padilla_peres",
+        "bio": "Research in AI, XR, and robotics in medicine — now building the foundations of AI for autonomous orthopedic surgeries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bc60aaa459c844ed4e11d41956573c4359cb03bb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mangomedical",
       "twitter": "",
@@ -14162,7 +14179,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "mangomedical.com"
+    "websiteMovedTo": "mangomedical.com",
+    "foundersFrom": "yc-mango-medical"
   },
   {
     "id": "plugandplay-miss-moneypenny-technologies-gmbh",
@@ -19718,7 +19736,7 @@
     "id": "plugandplay-greenpow-greenpow-io",
     "source": "plugandplay",
     "name": "GreenPow",
-    "description": "従来のクラウド管理と異なり、炭素強度に基づくルーティングで排出量とコストを最適化",
+    "description": "Routes cloud workloads by carbon intensity, to cut both emissions and cost.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/065622dcd3f5-logo_greenpow.png?Expires=1780280879&Signature=SFQ7cxZ7bJTOeZePOfG6ykSKv8GnYBxWKU1KEunsWMYbkZkZkj6o215XDf-6KgihUvenldtxfopTx50SRJWnu6Tamshsz5RtxI0jsZIJI6d8KKeZ0dUOOCgrkh1sHPwhTk0tNDcTb-Dzusonz3hQeSf2a1ZHYrIFkUueb-p4FyCysxv1WSbmZlDD5XDo2Pzmvjq--mC3ueaPV4ImDXzal-1o4shMIOLvsoww8EsSxryMQ~5Qaz3M7JWW6mAodjX13zu8kygBsT~mikx0axKF4AaC3a~-oLi7itpx3YG9v3cGMjWMTvw6zz304mQDVFFFHWnHiWLUH153LN8EtjZBTw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.greenpow.io",
     "location": "Germany",
@@ -19750,6 +19768,7 @@
     },
     "country": "Germany",
     "alsoIn": [],
+    "descriptionOriginal": "従来のクラウド管理と異なり、炭素強度に基づくルーティングで排出量とコストを最適化",
     "sameAs": [
       "plugandplay-greenpow-greenpow-io-2"
     ]
@@ -19839,7 +19858,7 @@
     "id": "plugandplay-altilium-clean-technology-altilium-tech-2",
     "source": "plugandplay",
     "name": "Altilium Clean Technology",
-    "description": "EV廃バッテリーからリチウム等の重要鉱物を回収し、低炭素な電池材料へ再生",
+    "description": "Recovers lithium and other critical minerals from used EV batteries and turns them into low-carbon battery materials.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/28dbccf60690-altilium_RGB_H_pos_copy.png?Expires=1796176002&Signature=aLvl8x81KkEcaLu8OptEh8~kS6aATCXt~WZIO8JlFPYc8vo4vS5dvkoceRpIFhq5tROnSRBdUUjJOhU6i3NR5rJxOi51vA30g~g14AeTpVfulBw387PB1lnuG1pLxmTMLoz1sOssLnA7QQI-v4CcEc~A~9yORYG2qNUdcHDNQgU-pRT0ALe5lzJdzmF~hcXphz9hmX28l23Io12038PbNsS18RYs5fml-ifRWIlCtSN4Tn7IN5WsIclQvYw99rR5AkclBE2b~eJKiXHGrOK-S09oWmFBY7ooNdQlRqGYS6cj3lznycYwLrpxxz8QoR4OCzbev~bZPn1avuGIt6U6OA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://altilium.tech/",
     "location": "Germany",
@@ -19872,6 +19891,7 @@
     "firstSeen": "2026-12-04",
     "country": "Germany",
     "alsoIn": [],
+    "descriptionOriginal": "EV廃バッテリーからリチウム等の重要鉱物を回収し、低炭素な電池材料へ再生",
     "sameAs": [
       "plugandplay-altilium-clean-technology-altilium-tech"
     ]
@@ -19921,7 +19941,7 @@
     "id": "plugandplay-megacool-technologies-megacool-technologies-com-2",
     "source": "plugandplay",
     "name": "MegaCool Technologies",
-    "description": "AIデータセンター向けに、独自アルゴリズムを用いた超高性能な液冷システムを開発",
+    "description": "Ultra-high-performance liquid cooling for AI data centers, based on its own algorithms.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c9921056bba3-MCT_Logo_Black_Clearspace.png?Expires=1796176021&Signature=oWU6dtpSLYisvDPFRZHRjRJJWGO-hJCBnO9oHSMZiNU08Yk0dVKJV6zYKe7PdZvBrr8RyBJgcLUg5JnjB85zfUV7smbbxqkSXx31M2jNIuzl1HDR-kZN4~nGJv1MpCneQN0pui6XaJxNeeokPik8YE4oM4eNXTsvJNFszUpwG0H690rYHf785-78U8v9uDKhtsAVlck9J2w-z2XTWj7hCfjHqg9NHlwOVuNGTrGLEyrrtDklRKWoX2wx2-bpL7cA2Robn1NbV6DF28ggHZ0dhCxg7cbSKqWnfJw5X9sl3uWJg9~DgtP3Q~NLxuUS9ObXyxEh91~aV6ppsSYXLO8bqQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.megacool-technologies.com/",
     "location": "Germany",
@@ -19954,6 +19974,7 @@
     "firstSeen": "2026-12-04",
     "country": "Germany",
     "alsoIn": [],
+    "descriptionOriginal": "AIデータセンター向けに、独自アルゴリズムを用いた超高性能な液冷システムを開発",
     "sameAs": [
       "plugandplay-megacool-technologies-megacool-technologies-com"
     ]
@@ -21130,7 +21151,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Clemens Tepel",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://linkedin.com/in/cltepel",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370497/t8yidfs8uqdgxzqpesqc.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Pedro Silva",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370403/y4mbpy2bpjjdeswavozp.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/deepspin",
       "twitter": "",
@@ -21147,6 +21182,7 @@
     "sameAs": [
       "sosv-deepspin"
     ],
+    "foundersFrom": "sosv-deepspin",
     "rounds": [
       {
         "date": "2020-06-30",
@@ -22161,6 +22197,24 @@
           "Private investor"
         ],
         "url": "https://funding.tech.eu/deals/E6025B43-4664-491A-9955-6596E7E79917"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-06",
+        "title": "Hypothermic Kidney Machine Perfusion With Omnisol",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07920926"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-28",
+        "title": "Hypothermic Machine Perfusion With Omnisol of Deceased Donor Kidneys Prior to Transplantation",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07792317"
       }
     ]
   },
@@ -24149,7 +24203,17 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-07-23",
+        "title": "Study on the Treatment of Dental Implants Using the AmbiJet System for Peri-implantitis and Peri-implant Mucositis",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07722715"
+      }
+    ]
   },
   {
     "id": "eic-dermagnostix",
@@ -24978,7 +25042,25 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-23",
+        "title": "Clinical Study to Estimate Bone Mineral Density With the POROUS Ultrasound Device",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07187518"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-08-22",
+        "title": "Clinical Study to Predict the Risk of Bone Fractures With the POROUS Ultrasound Device",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06567054"
+      }
+    ]
   },
   {
     "id": "eic-precisis",
@@ -25694,7 +25776,16 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-03-06",
+        "title": "EmeryGlide (EG18008901)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253262"
+      }
+    ]
   },
   {
     "id": "eic-tripleye",
@@ -27664,7 +27755,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Grossmann",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/patrickgrossmannbioinformatics/",
+        "bio": "My hearts are entrepreneurship & science, originally trained as bioinformatician at the Harvard Medical School and ETH Zurich amongst other schools. I earned a PhD and MBA, and highly enjoy opportunities to improve the world with science-based products. I co-founded Invitris to radically simplify drug development to stop antibiotic-resistance, which has the potential to become the dominating health-economic challenge in this century.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fd393675a42df3ca1abac5c1131e3248a325274.jpg"
+      },
+      {
+        "name": "Kilian Vogele",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kilian-vogele-21a321183/",
+        "bio": "Kilian, the CTO and co-founder of Invitris, is responsible for driving innovation and development within the company. With a PhD in synthetic biology from TUM and a track record of 5 patents, his expertise has been instrumental in creating Invitris' groundbreaking technology.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4cb832abbb78ced414d19e28f010a711ebeb3ece.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/invitris",
       "twitter": "",
@@ -27694,7 +27800,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@invitris.com"
+    "contactEmail": "contact@invitris.com",
+    "foundersFrom": "yc-invitris"
   },
   {
     "id": "eic-semron",
@@ -28308,7 +28415,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Carde",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pilotchris/",
+        "bio": "Experience at Google, Mercedes-Benz, E.ON Energy, and at the UC Davis Hybrid Electric Vehicle Center. Experienced product and engineering leader and executive. I love dogs. And airplanes.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0a4634fd40e1014143c3b516f5d67af15ceb4b9c.jpg"
+      },
+      {
+        "name": "Robert Lasowski",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/dr-robert-lasowski-0b60077b/",
+        "bio": "From the very beginning of my career in 2005, I have been in charge to deliver end-to-end innovations around connected, shared and electric mobility. Being responsible for designing mobility concepts, assessing latest technology trends, and creating long-term go-to-market strategies within the smart mobility eco-system got me excited to start an own venture. And here I am - really happy to be part of HeyCharge’s journey!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7cb5c103ca7a366091b733fb5f2ad469eb2af880.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/heycharge",
       "twitter": "",
@@ -28338,6 +28460,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-heycharge",
     "rounds": [
       {
         "date": "2026-02-18",
@@ -32115,7 +32238,33 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-14",
+        "title": "The TRICURE US IDE Pivotal Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07528326"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-03",
+        "title": "The TRICURE EU Pivotal Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06581471"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-07-18",
+        "title": "The TRICURE EFS Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06506942"
+      }
+    ]
   },
   {
     "id": "eic-gfh",
@@ -33683,7 +33832,16 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-04-26",
+        "title": "TME Temporary Myocardial Electrode",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232261"
+      }
+    ]
   },
   {
     "id": "eic-toposens",

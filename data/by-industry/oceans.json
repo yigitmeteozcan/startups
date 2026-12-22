@@ -772,7 +772,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tom Loefler",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tom-loefler/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hullbot/?originalSubdomain=au",
       "twitter": "",
@@ -788,7 +794,8 @@
     ],
     "sameAs": [
       "startmate-hullbot"
-    ]
+    ],
+    "foundersFrom": "startmate-hullbot"
   },
   {
     "id": "cdl-hydromea",
@@ -993,7 +1000,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jamal Zeinalov",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/jazei/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603586736/tq3e83ry3utirh3isvyr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Nisha Sarveswaran",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/nisha-s-4676997/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603378021/e6gostlugg4xebetkwoc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kraken-sense-ltd/",
       "twitter": "https://twitter.com/krakensense",
@@ -1009,7 +1030,8 @@
     ],
     "sameAs": [
       "sosv-krakensense"
-    ]
+    ],
+    "foundersFrom": "sosv-krakensense"
   },
   {
     "id": "cdl-lillianah-technologies-inc",
@@ -1034,7 +1056,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Slotnick",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-slotnick-a2948333/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689272187/ktlcnlq171qqzwnfiiqu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Michael Beman",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lillianah-technologies/",
       "twitter": "",
@@ -1050,7 +1085,8 @@
     ],
     "sameAs": [
       "sosv-lillianah-technologies"
-    ]
+    ],
+    "foundersFrom": "sosv-lillianah-technologies"
   },
   {
     "id": "cdl-marble-aerospace-limited",
@@ -1219,7 +1255,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexander Dungate",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexander-dungate/",
+        "bio": "Solving vision @ OnDeck. BSc in CS + biology, National Geographic Explorer.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2cb92fb1e2f11f9bd040c8681d3875328c486091.jpg"
+      },
+      {
+        "name": "Sepand Dyanatkar",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/sepandd",
+        "twitter": "https://x.com/SepandD",
+        "bio": "Solving vision. Masters @ Cambridge in multi-agent RL. Research in swarm robotics for space, and built software at Amazon and the European Space Agency.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9b396c35a4599135d95d8b377d1bace2b0ca3453.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ondeckai",
       "twitter": "https://x.com/OnDeckAI",
@@ -1237,7 +1289,8 @@
       "yc-ondeck-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-ondeck-ai"
   },
   {
     "id": "cdl-open-ocean-robotics",

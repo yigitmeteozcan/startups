@@ -3550,7 +3550,7 @@
     "id": "parallel18-outsite",
     "source": "parallel18",
     "name": "Outsite",
-    "description": "",
+    "description": "Provider of co-working and co-living spaces intended to offer locations to explore and work remotely. The company's spaces are spread across various locations with Wi-Fi and open workspace, enabling entrepreneurs, developers, designers, and artists to be productive while having fun and connecting with a community of inspiring people.",
     "logo": "",
     "website": "https://www.outsite.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -3570,7 +3570,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emmanuel Guisset",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/outsite",
       "twitter": "https://x.com/outsiteco",
@@ -3588,7 +3594,8 @@
       "500-outsite"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-outsite"
   },
   {
     "id": "parallel18-paralian-llc",
@@ -3840,7 +3847,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lauren Sullivan",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/lozsul/",
+        "bio": "Founder and Product leader with 15 years of tech and marketplace experience. Co-founder + CEO of Flightfox (YC S12). Co-founder of Float Health (YC W22).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/75a67e7878e0fb6f8e7cac5ecc0f80501fe23ba3.jpg",
+        "active": false
+      },
+      {
+        "name": "Todd Sullivan",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/todsul/",
+        "twitter": "https://x.com/todsul",
+        "bio": "CEO and co-founder of Humoniq, building voice AI agents for airlines and travel agencies. Previously co-founded and built Flightfox (YC S12) to over $20m in annual sales. Before that, I was a software engineer at DoD (AU) and Raytheon.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/303e984c9fa8bf6e11a3e6b1d93a3555983636fe.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3858,7 +3882,8 @@
     "sameAs": [
       "yc-flightfox",
       "500-flightfox"
-    ]
+    ],
+    "foundersFrom": "yc-flightfox"
   },
   {
     "id": "startmate-matilda-migration",

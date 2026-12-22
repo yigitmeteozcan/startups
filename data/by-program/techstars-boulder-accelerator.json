@@ -100,7 +100,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Isaac Saldana",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jose Lopez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim Jenkins",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendgrid",
       "twitter": "https://twitter.com/Twilio",
@@ -121,7 +137,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "twilio.com"
+    "websiteMovedTo": "twilio.com",
+    "foundersFrom": "500-sendgrid"
   },
   {
     "id": "techstars-veho",
@@ -724,7 +741,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Devon Tivona",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lianne Haug",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Felsenthal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/panaapp",
       "twitter": "https://twitter.com/HelloPana",
@@ -742,7 +775,8 @@
     ],
     "sameAs": [
       "500-pana"
-    ]
+    ],
+    "foundersFrom": "500-pana"
   },
   {
     "id": "techstars-flexpoint",
@@ -885,7 +919,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bart Ciak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joseph Alfano",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Talbot",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Samantha Holloway",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2286254",
       "twitter": "https://twitter.com/gospotcheck",
@@ -905,7 +960,8 @@
       "500-gospotcheck"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-gospotcheck"
   },
   {
     "id": "techstars-altscore",
@@ -1202,7 +1258,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Cliff Shaw",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Richard K. Miller",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/mocavo-com",
       "twitter": "https://twitter.com/mocavo",
@@ -1220,7 +1287,8 @@
     ],
     "sameAs": [
       "500-mocavo"
-    ]
+    ],
+    "foundersFrom": "500-mocavo"
   },
   {
     "id": "techstars-rescripted",
@@ -2473,7 +2541,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Rothstein",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/marothstein",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea57d822aab0ddf8cdf46ce0aded1745d7de95f6.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/finalisrael",
       "twitter": "https://twitter.com/final",
@@ -2493,7 +2568,8 @@
       "yc-final"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-final"
   },
   {
     "id": "techstars-sitter",
@@ -2750,7 +2826,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Micah Baldwin",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/graphicly",
       "twitter": "https://twitter.com/graphicly",
@@ -2768,7 +2850,8 @@
     ],
     "sameAs": [
       "500-graphicly"
-    ]
+    ],
+    "foundersFrom": "500-graphicly"
   },
   {
     "id": "techstars-verbalizeit",
@@ -3214,7 +3297,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vanessa Clark",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Brandon Seifert",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "William Kowalski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/atomosspace",
       "twitter": "https://twitter.com/AtomosSpace",
@@ -3234,7 +3333,8 @@
     "sameAs": [
       "founderinstitute-atomos-space",
       "cdl-atomos-nuclear-and-space-corporation"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-atomos-space"
   },
   {
     "id": "techstars-orderly-health",
@@ -3260,7 +3360,23 @@
     "isUnicorn": false,
     "isBCorp": true,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kevin Krauth",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nathan Cohen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "James Dickhoner",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/orderlyhealth",
       "twitter": "https://twitter.com/orderlyhealth",
@@ -3281,7 +3397,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@orderlyhealth.com"
+    "contactEmail": "info@orderlyhealth.com",
+    "foundersFrom": "500-orderly-health"
   },
   {
     "id": "techstars-roximity",
@@ -4029,7 +4146,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrea Baba",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alexander Mayor Espinoza",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alexander Mayor",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/fitco-inc.",
       "twitter": "https://twitter.com/fitco_latam",
@@ -4050,7 +4183,8 @@
       "parallel18-fitco"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-fitco"
   },
   {
     "id": "techstars-everlater",

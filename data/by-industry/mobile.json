@@ -99,7 +99,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Isaac Saldana",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jose Lopez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim Jenkins",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendgrid",
       "twitter": "https://twitter.com/Twilio",
@@ -120,7 +136,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "twilio.com"
+    "websiteMovedTo": "twilio.com",
+    "foundersFrom": "500-sendgrid"
   },
   {
     "id": "techstars-self",
@@ -349,7 +366,29 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John S. Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/doshkim",
+        "twitter": "https://twitter.com/doshkim",
+        "bio": "Co-Founder & CEO of Sendbird (YC W16). Building Delight.ai — the best-in-class AI agent platform for customer service. Sendbird is the world's #1 conversation platform with 300M+ MAU. Founded Paprika Lab (social gaming, acquired). Korea’s all-time #1 Unreal Tournament champion. CS Engineer who likes brain, deep tech, & complexity. • Personal website: https://positivetenacity.com • IG: https://www.instagram.com/dosh",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0e508df889128ae9786cd3b0a4e150883ba76bf0.jpg"
+      },
+      {
+        "name": "Brandon Jeon",
+        "role": "Founder/Head of Trust and Safety",
+        "linkedin": "https://www.linkedin.com/in/brandonjeon/",
+        "bio": "Co-founder & Head of Developer Experience and Quality Engineering at Sendbird, the conversations platform for mobile apps.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d5e900e3abed428e8a44069f51fa639916c0a1.jpg"
+      },
+      {
+        "name": "Harry Kim",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ysharrykim",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab91cfbca9709fa61a59c225289eb7577de882b7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendbird",
       "twitter": "https://twitter.com/sendbird",
@@ -370,7 +409,8 @@
       "yc-sendbird"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sendbird"
   },
   {
     "id": "techstars-kadence",
@@ -451,7 +491,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-04",
+        "title": "ArteraAI Breast",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254115"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-31",
+        "title": "ArteraAI Prostate",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN240068"
+      }
+    ]
   },
   {
     "id": "techstars-mantl",
@@ -561,7 +617,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Charlie Buffin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Peltier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Levine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim King",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/communitydotcom",
       "twitter": "https://twitter.com/community",
@@ -581,7 +658,8 @@
       "500-digits"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-digits"
   },
   {
     "id": "techstars-beam-health",
@@ -954,7 +1032,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Soner Sensoy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Bilgin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Selin Ezer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Seyhmus Ölker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Emre Fadıllıoğlu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/app-samurai",
       "twitter": "https://twitter.com/AppSamurai",
@@ -974,7 +1078,8 @@
       "500-appsamurai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-appsamurai"
   },
   {
     "id": "techstars-brandfolder",
@@ -1938,7 +2043,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon King",
+        "role": "COW-FOUNDER & CEO",
+        "linkedin": "https://www.linkedin.com/in/jonathanjking/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1584999520/iekn8eteafopuvl8yxkh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/milk-moovement",
       "twitter": "https://twitter.com/MilkMoovement",
@@ -1960,7 +2073,8 @@
       "cdl-milk-moovement"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-milk-moovement"
   },
   {
     "id": "techstars-splash",
@@ -2830,7 +2944,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gözde Büyükacaroğlu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Miray Tayfun",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Radman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/vivooapp",
       "twitter": "https://twitter.com/VivooApp",
@@ -2852,7 +2982,8 @@
       "itucekirdek-vivoo"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-vivoo"
   },
   {
     "id": "techstars-memrise",
@@ -3091,7 +3222,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Devon Tivona",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lianne Haug",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Felsenthal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/panaapp",
       "twitter": "https://twitter.com/HelloPana",
@@ -3109,7 +3256,8 @@
     ],
     "sameAs": [
       "500-pana"
-    ]
+    ],
+    "foundersFrom": "500-pana"
   },
   {
     "id": "techstars-evertrue",
@@ -3950,7 +4098,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bart Ciak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joseph Alfano",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Talbot",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Samantha Holloway",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2286254",
       "twitter": "https://twitter.com/gospotcheck",
@@ -3970,7 +4139,8 @@
       "500-gospotcheck"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-gospotcheck"
   },
   {
     "id": "techstars-safely",
@@ -8295,7 +8465,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Young",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sworkit",
       "twitter": "https://twitter.com/sworkit",
@@ -8315,7 +8491,8 @@
       "founderinstitute-blackchain-ops-llc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-blackchain-ops-llc"
   },
   {
     "id": "techstars-polymorph",
@@ -8420,7 +8597,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Zelaya",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jessica Gonzalez",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/heavyconnect",
       "twitter": "https://twitter.com/HeavyConnected",
@@ -8438,7 +8626,8 @@
     ],
     "sameAs": [
       "500-heavyconnect"
-    ]
+    ],
+    "foundersFrom": "500-heavyconnect"
   },
   {
     "id": "techstars-zzish",
@@ -10167,7 +10356,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoav Oren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zooghq",
       "twitter": "https://twitter.com/zooghq",
@@ -10186,7 +10381,8 @@
       "500-zoog-a-i"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zoog-a-i"
   },
   {
     "id": "techstars-bybe",
@@ -10387,7 +10583,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kelley Cambry",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Emile Cambry Jr.",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/blue-studios-io",
       "twitter": "https://twitter.com/bluestudiosusa",
@@ -10407,7 +10614,8 @@
       "500-blue-studios-io-bluestudios"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-blue-studios-io-bluestudios"
   },
   {
     "id": "techstars-maxrewards",
@@ -12018,7 +12226,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Sullivan",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/danielsullivan0",
+        "twitter": "https://twitter.com/danielmsullivan",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1512193092/mpabq9iq7u0neknpwijn.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/crowdly",
       "twitter": "https://twitter.com/crowdly",
@@ -12038,7 +12254,8 @@
       "sosv-crowdly"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-crowdly"
   },
   {
     "id": "techstars-psycapps",
@@ -12540,7 +12757,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Rothstein",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/marothstein",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea57d822aab0ddf8cdf46ce0aded1745d7de95f6.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/finalisrael",
       "twitter": "https://twitter.com/final",
@@ -12560,7 +12784,8 @@
       "yc-final"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-final"
   },
   {
     "id": "techstars-vidrovr",
@@ -13599,7 +13824,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dirk Schlenzig",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mark Schlenzig",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/5226239",
       "twitter": "https://twitter.com/myfavoritoapp",
@@ -13617,7 +13853,8 @@
     ],
     "sameAs": [
       "500-myfavorito"
-    ]
+    ],
+    "foundersFrom": "500-myfavorito"
   },
   {
     "id": "techstars-pika-insights",
@@ -14249,7 +14486,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aye Moah",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alex Moore",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mike Chin",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/baydin",
       "twitter": "https://twitter.com/baydin",
@@ -14269,7 +14522,8 @@
       "500-boomerang"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-boomerang"
   },
   {
     "id": "techstars-epinium",
@@ -15551,7 +15805,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vincent Loncke",
+        "role": "",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973304/bj8zol7vxnlrks7px2d3.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/kenyi-technologies",
       "twitter": "",
@@ -15572,7 +15834,8 @@
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
   },
   {
     "id": "techstars-stepout",
@@ -17104,7 +17367,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Shaibu",
+        "role": "Co-Founder & VP",
+        "linkedin": "https://linkedin.com/in/john-atumeyi-shaibu",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370392/dkhb1erkxqkqegihz7j5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Onyeka Akumah",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://linkedin.com/in/onyekaakumah",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370507/vm0hbn1jrlgegtqug9zw.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Enagwolor Johnny",
+        "role": "Co-Founder & President",
+        "linkedin": "https://linkedin.com/in/johnny-enagwolor-99b83766",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370377/ggnvlyp5exiizxmxn3fa.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Afolabi Oluseyi",
+        "role": "Co-Founder & VP",
+        "linkedin": "https://linkedin.com/in/oluseyi-afolabi-26645146",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370326/vusv47rioxf92fp7jn0d.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/plentywaka",
       "twitter": "https://twitter.com/PlentywakaNG",
@@ -17124,7 +17413,8 @@
       "sosv-treepz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-treepz"
   },
   {
     "id": "techstars-roll-scooters",
@@ -17781,7 +18071,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Simmons",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sandra Smith",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/immersive-systems-inc",
       "twitter": "https://twitter.com/ImmerseOS",
@@ -17801,7 +18102,8 @@
       "era-immersive-systems"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-immersive-systems"
   },
   {
     "id": "techstars-groovy-antoid",
@@ -19084,7 +19386,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrea Baba",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alexander Mayor Espinoza",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alexander Mayor",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/fitco-inc.",
       "twitter": "https://twitter.com/fitco_latam",
@@ -19105,7 +19423,8 @@
       "parallel18-fitco"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-fitco"
   },
   {
     "id": "techstars-corra-health",
@@ -19686,6 +20005,40 @@
           "Peter Chernyshov"
         ],
         "url": "https://funding.tech.eu/deals/94B035DE-F2D7-4028-8429-D2D265A6B085"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-27",
+        "title": "Personalized Weight-Bearing With Smart Crutch Tips After Surgery for Tibial Plateau Fractures",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07897149"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-08-22",
+        "title": "Smart Crutch Tips for Guided Weight-Bearing in Patients Recovering From Extra-Articular Distal Tibia Fractures",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07138066"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-08-21",
+        "title": "Smart Crutch Tips for Guided Weight-Bearing in Patients Recovering From Extra-Articular Proximal Tibia Fractures",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07134257"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-07-30",
+        "title": "Smart Crutch Tips for Guided Weight-Bearing in Patients Recovering From Tibial Shaft Fractures",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07092579"
       }
     ]
   },
@@ -25752,7 +26105,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-04",
+        "title": "Real-Time Artificial Intelligence (AI) Bidirectional American Sign Language (ASL) Communication System",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1499999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2524698"
+      }
+    ]
   },
   {
     "id": "techstars-sensegrass",
@@ -25778,7 +26141,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lalit Gautam",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rahul Gundala",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/13419436",
       "twitter": "https://twitter.com/Sensegrass1",
@@ -25800,7 +26174,8 @@
       "startupwiseguys-sensegrass"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-sensegrass"
   },
   {
     "id": "techstars-rivetapp",
@@ -28274,7 +28649,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "James Meier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jim Rand",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John Gauch",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/synervoz-communications-inc.",
       "twitter": "https://twitter.com/synervoz",
@@ -28296,7 +28687,8 @@
       "cdl-synervoz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-synervoz"
   },
   {
     "id": "techstars-uxtesting",
@@ -29740,7 +30132,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ralph Shao",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/ralphshao",
+        "twitter": "https://twitter.com/ralphshao",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1542146747/acrtvbhcqmjbv5yqc556.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Dave Bisceglia",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/davebisceglia",
+        "twitter": "https://twitter.com/tapdave",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056809/szcnfd9dkiwrjshtheie.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/the-tap-lab",
       "twitter": "https://twitter.com/thetaplab",
@@ -29758,7 +30165,8 @@
     ],
     "sameAs": [
       "sosv-the-tap-lab"
-    ]
+    ],
+    "foundersFrom": "sosv-the-tap-lab"
   },
   {
     "id": "techstars-tapglue",
@@ -30962,7 +31370,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Fitton",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/oneforty",
       "twitter": "https://twitter.com/oneforty",
@@ -30980,7 +31394,8 @@
     ],
     "sameAs": [
       "500-oneforty"
-    ]
+    ],
+    "foundersFrom": "500-oneforty"
   },
   {
     "id": "techstars-fetchnotes",

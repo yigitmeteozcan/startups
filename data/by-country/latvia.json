@@ -457,7 +457,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mihails Scepanskis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Raimonds Vilums",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vadim Nareyko",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vadims Geza",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cenos",
       "twitter": "",
@@ -476,7 +497,21 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@cenos-platform.com"
+    "contactEmail": "info@cenos-platform.com",
+    "foundersFrom": "500-cenos",
+    "rounds": [
+      {
+        "date": "2022-02-01",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Capitalia",
+          "Startup Wise Guys",
+          "Uldis Sipols"
+        ],
+        "url": "https://funding.tech.eu/deals/68F40FB4-FB1E-4EBE-92D9-95C89EE27C2B"
+      }
+    ]
   },
   {
     "id": "startupwiseguys-zeew",
@@ -504,7 +539,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Ghaith",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -525,6 +566,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",

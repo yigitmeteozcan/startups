@@ -2922,6 +2922,56 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/91048A65-B215-4C37-D538-08D91092C887"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-14",
+        "title": "The Effects of PeptiStrong and Whey on Muscle Function In Older Adults",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07528469"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "The Effects of MediDrink Platinum+ and Fava Bean Protein Hydrolysate on Fitness in an Aged Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07322653"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "Effects of PeptiSleep on Sleep Quality in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07258433"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Effects of Lentil Protein Hydrolysate on Blood Pressure Control, Vascular Function and Exercise Performance",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894875"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-03",
+        "title": "A Study to Determine the Safety and Tolerability of a Range of Doses of PeptiControl in Pre-diabetic Individuals",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06440213"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-20",
+        "title": "Effects of PeptiSleep in Healthy Males and Females With Mild to Moderate Sleep Impairment",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06267586"
+      }
     ]
   },
   {
@@ -2959,7 +3009,17 @@
       "country": "Ireland"
     },
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-05",
+        "title": "Measurement of Ocular Microtremor With the iTremor Device in a Diverse US Cohort",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07858214"
+      }
+    ]
   },
   {
     "id": "sosv-lios",
@@ -4269,7 +4329,12 @@
       "country": ""
     },
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-equal-1-laboratories-ireland"
+    ],
     "rounds": [
       {
         "date": "2026-01-15",
@@ -4484,6 +4549,32 @@
           "techstart NI"
         ],
         "url": "https://funding.tech.eu/deals/C3ED5A6C-8DED-493A-EC88-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-02",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Anxiety in Adolescents",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06956105"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-02",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Improving Sleep in Visually Impaired Patients",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06956118"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-24",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Major Depressive Disorder (MDD)",
+        "step": "Study",
+        "status": "withdrawn",
+        "url": "https://clinicaltrials.gov/study/NCT06470035"
       }
     ],
     "raiseSoon": {
@@ -4703,7 +4794,7 @@
     "name": "Equal 1 Laboratories Ireland",
     "description": "Equal1 leverages commercially available semiconductor technology to deliver quantum-enhanced machine learning solutions that empower businesses to overcome data-intensive AI challenges today.",
     "logo": "",
-    "website": "",
+    "website": "https://www.equal1.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190105118",
     "location": "Dublin, Ireland",
     "region": "",
@@ -4743,7 +4834,38 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-equal1"
+    ],
+    "rounds": [
+      {
+        "date": "2026-01-15",
+        "stage": "",
+        "amountEur": 51617343,
+        "investors": [
+          "Atlantic Bridge",
+          "Elkstone",
+          "Enterprise Ireland",
+          "Ireland Strategic Investment Fund (ISIF)",
+          "Matterwave Ventures",
+          "the European Innovation Council Fund (EICF)",
+          "TNO Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/946379C1-AE1A-4D95-BD37-806003091FA0"
+      },
+      {
+        "date": "2025-02-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "TNO"
+        ],
+        "url": "https://funding.tech.eu/deals/D9DCE05A-F4D6-46AE-84A6-C801D8396360"
+      }
+    ]
   },
   {
     "id": "eic-invera-medical",
@@ -4791,7 +4913,16 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-03-12",
+        "title": "InVera Infusion Device",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250794"
+      }
+    ]
   },
   {
     "id": "eic-selio-medical",
@@ -4836,7 +4967,23 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-11-03",
+        "title": "Pre-B Seal Lung Biopsy Plug System (Model FG0004)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263664"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-04-08",
+        "title": "Pre-B Seal Lung Biopsy Plug System - 15cm Model (FG0001); Pre-B Seal Lung Biopsy Plug System - 16cm Model (FG0002); Pre-B Seal Lung Biopsy Plug System - 20cm Model (FG0003)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243722"
+      }
+    ]
   },
   {
     "id": "eic-ovagen-group",
@@ -4935,7 +5082,17 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-06-21",
+        "title": "Thumb Hemi-Arthroplasty With Natural Kinematics; a Prospective Multicenter Study to Confirm the Safety and Efficacy of the InDx Implant",
+        "step": "Study",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT06467760"
+      }
+    ]
   },
   {
     "id": "eic-peregrine-technologies-holdings",
@@ -5057,7 +5214,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kevin Kelleher",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/kevin-kelleher-23ba9930",
+        "twitter": "https://twitter.com/Ostoform",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1679592435/hs6oa4u3wqrfd10rajv3.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/ostoform-ltd",
       "twitter": "",
@@ -5092,6 +5257,7 @@
     "sameAs": [
       "sosv-ostoform"
     ],
+    "foundersFrom": "sosv-ostoform",
     "rounds": [
       {
         "date": "2021-10-26",
@@ -5438,7 +5604,17 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-07-09",
+        "title": "FastWire REvascularisation of Extremities, (For LOWer Limbs) - FREEFLOW",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06492733"
+      }
+    ]
   },
   {
     "id": "eic-aurigen-medical",
@@ -5770,7 +5946,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrew Callanan",
+        "role": "CFO",
+        "linkedin": "https://linkedin.com/in/andrewcallanan",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786968991/oacvqrhsziefwgpyaj6z.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Martin Quinn",
+        "role": "CMO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/martin-quinn-2b096223/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1554305481/d2dwxcab859wdhzd9zdu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Lucy O’Keeffe",
+        "role": "CEO & Co-founder",
+        "linkedin": "https://www.linkedin.com/in/lucy-o-keeffe-9337ba62/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1554280380/sokgttaxtjbogqta5dic.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/12649514",
       "twitter": "https://twitter.com/CroiValve",
@@ -5805,6 +6001,7 @@
     "sameAs": [
       "sosv-croivalve"
     ],
+    "foundersFrom": "sosv-croivalve",
     "rounds": [
       {
         "date": "2022-02-07",
@@ -6672,6 +6869,56 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/91048A65-B215-4C37-D538-08D91092C887"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-14",
+        "title": "The Effects of PeptiStrong and Whey on Muscle Function In Older Adults",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07528469"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "The Effects of MediDrink Platinum+ and Fava Bean Protein Hydrolysate on Fitness in an Aged Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07322653"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "Effects of PeptiSleep on Sleep Quality in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07258433"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Effects of Lentil Protein Hydrolysate on Blood Pressure Control, Vascular Function and Exercise Performance",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894875"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-03",
+        "title": "A Study to Determine the Safety and Tolerability of a Range of Doses of PeptiControl in Pre-diabetic Individuals",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06440213"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-20",
+        "title": "Effects of PeptiSleep in Healthy Males and Females With Mild to Moderate Sleep Impairment",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06267586"
+      }
     ]
   },
   {
@@ -7364,7 +7611,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Diarmuid Cahalane",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/diarmuid-cahalane-95725213",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056143/oxftnj5kkz2uq6expfh2.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Charles Garvey",
+        "role": "Chairman",
+        "linkedin": "https://linkedin.com/in/charlesgarvey",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056140/gn4crzy31uvdvw1u5wu7.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Robin Tuytten",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://ie.linkedin.com/in/robintuytten",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056139/g8webqqkfuu0f2vsxror.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Paul Hands",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/paulwhands",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056141/sgok1goweshq89m6yrky.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/metabolomic-diagnostics-ltd",
       "twitter": "https://twitter.com/metdx",
@@ -7391,7 +7664,8 @@
     ],
     "sameAs": [
       "sosv-metabolomic-diagnostics"
-    ]
+    ],
+    "foundersFrom": "sosv-metabolomic-diagnostics"
   },
   {
     "id": "eic-signum-surgical",
@@ -7438,7 +7712,16 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-07-01",
+        "title": "BioHealx Anal Fistula Device",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN240007"
+      }
+    ]
   },
   {
     "id": "eic-perfuze",
@@ -7483,7 +7766,65 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-11-05",
+        "title": "NeuroSheath",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261449"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-08-12",
+        "title": "Millipede System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262399"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-07-09",
+        "title": "Millipede88 Access Catheter",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253901"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-16",
+        "title": "Millipede System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253590"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-08-29",
+        "title": "Millipede70 Aspiration Catheter; Perfuze Aspiration Tube Set",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252392"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-26",
+        "title": "Millipede 070 Aspiration Catheter; Perfuze Aspiration Tube Set",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250012"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-10-17",
+        "title": "Zipline Access Catheter",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240711"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-09-20",
+        "title": "Millipede 088 Access Catheter; Millipede 070 Aspiration Catheter; Perfuze Aspiration Tube Set",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242504"
+      }
+    ]
   },
   {
     "id": "eic-beats-medical",
@@ -7625,7 +7966,17 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-01-17",
+        "title": "Remote Temperature and Visual Monitoring To Help Manage Diabetic Foot Ulcers",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06782386"
+      }
+    ]
   },
   {
     "id": "eic-votechnik",
@@ -7999,7 +8350,16 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-10-23",
+        "title": "PerQseal Introducers",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252309"
+      }
+    ]
   },
   {
     "id": "eic-proverum-medical",
@@ -8044,7 +8404,25 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-07-02",
+        "title": "ProVIDE Studies Post Exit Analysis",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07680543"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-01",
+        "title": "ProVIDE II Bridging Study",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06236802"
+      }
+    ]
   },
   {
     "id": "eic-rockfield-medical-devices",
@@ -8416,7 +8794,70 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-07-24",
+        "title": "VERAFEYE Imaging Catheter (VF-VIC-002)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261849"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-07-07",
+        "title": "A Multicenter Feasibility Study With the VERAFEYE Imaging and Guidance System as Anatomical Navigation System",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07686328"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-06-15",
+        "title": "VERAFEYE Imaging and Guidance System (VF-VIS-002)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260885"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-09",
+        "title": "Feasibility Study on the VERAFEYE Imaging and Navigation System for Guided Catheter Ablation Procedures",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07271238"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-10-07",
+        "title": "Anatomical Navigation for Guided Electrophysiology in AFL and AFib",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07210151"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-26",
+        "title": "Catheter Ablation Using a Novel Navigation and Imaging System",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06895187"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-24",
+        "title": "VERAFEYE System VERAFEYE Imaging Catheter & VERAFEYE Imaging System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242893"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-03-05",
+        "title": "Registry on Luma Vision's VERAFEYE System (ENLIgHT)",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06293430"
+      }
+    ]
   },
   {
     "id": "eic-novus-diagnostics",

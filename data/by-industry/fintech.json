@@ -1290,7 +1290,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon Frisby",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mat Ellis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "J.R. Storment",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/cloudability",
       "twitter": "https://twitter.com/apptio",
@@ -1311,7 +1327,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ibm.com"
+    "websiteMovedTo": "ibm.com",
+    "foundersFrom": "500-cloudability"
   },
   {
     "id": "techstars-and-global",
@@ -2371,7 +2388,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chandini Jain",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shubh Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/auquan",
       "twitter": "https://twitter.com/tradewithauquan",
@@ -2391,6 +2419,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -3725,7 +3754,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bart Ciak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joseph Alfano",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Talbot",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Samantha Holloway",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2286254",
       "twitter": "https://twitter.com/gospotcheck",
@@ -3745,7 +3795,8 @@
       "500-gospotcheck"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-gospotcheck"
   },
   {
     "id": "techstars-altscore",
@@ -3978,7 +4029,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abe Han",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/abehan",
+        "bio": "Software engineer with design training – deep product expertise, with much experience in hiring and managing technical teams. Former engineering lead at HoneyBook, and previously founded Works.io.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d63d90705b7dbadbea1d126bf76fcc36cbb9199.jpg"
+      },
+      {
+        "name": "Shadiah Sigala",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shadiah/",
+        "bio": "I'm a serial entrepreneur. Recently sold Kinside (S18) to UrbanSitter (marketplace). Before that, I cofounder HoneyBook (Unicorn). I broke ground in my first generation Mexican-American family by receiving degrees from Harvard (Master's in Public Policy) and Pomona College (BA in Latin American Studies). I currently live in San Francisco with my family.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3ba723f58d8e5a7e3c71ef624560c76f91495674.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/kinside",
       "twitter": "https://twitter.com/GetKinside",
@@ -3996,7 +4062,8 @@
     ],
     "sameAs": [
       "yc-kinside"
-    ]
+    ],
+    "foundersFrom": "yc-kinside"
   },
   {
     "id": "techstars-sendfriend",
@@ -4297,7 +4364,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anders Lillevik",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/getfocalpoint",
       "twitter": "https://twitter.com/focalpointps",
@@ -4317,7 +4390,8 @@
       "founderinstitute-focal-point"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-focal-point"
   },
   {
     "id": "techstars-virgo",
@@ -5702,7 +5776,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathan Helm",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kira Yugay",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lissy Hu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vivek Garipalli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jessica Hohman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/careport-health",
       "twitter": "https://twitter.com/careporthealth",
@@ -5722,7 +5822,8 @@
       "500-careport-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-careport-health"
   },
   {
     "id": "techstars-valid-it",
@@ -6491,7 +6592,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anthony Venus",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eugene Vyborov",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saul Frank",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/yaypay-inc",
       "twitter": "https://twitter.com/goyaypay",
@@ -6512,7 +6629,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "quadient.com"
+    "websiteMovedTo": "quadient.com",
+    "foundersFrom": "500-yaypay"
   },
   {
     "id": "techstars-quantive",
@@ -7035,7 +7153,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Saroop Bharwani",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/saroopbharwani",
+        "twitter": "https://twitter.com/saroopbharwani",
+        "bio": "Saroop Bharwani, a tech entrepreneur and AI thought leader, is the co-founder of Senso.ai, a company that delivers generative AI solutions to enterprises preparing to compete in the Age of AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e7287a47046236ce1fdee1b8ae39fcfce7f149e.jpg"
+      },
+      {
+        "name": "Thomas Nelson",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/thomas-nelson-35137b155",
+        "bio": "Innovative tech leader and AI enthusiast, Thomas is passionate about harnessing technology to enhance business intelligence and productivity. His diverse background in computer science and neuroscience, coupled with hands-on experience in startups and tech development, drives his success at Senso.ai.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a0eaab55b00e376b9a5d688725920a4e39646918.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/senso.ai",
       "twitter": "https://twitter.com/gosenso",
@@ -7055,7 +7189,8 @@
       "yc-senso"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-senso"
   },
   {
     "id": "techstars-flytedesk",
@@ -7120,7 +7255,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Rogers",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/claradotco",
       "twitter": "https://twitter.com/claradotco",
@@ -7142,6 +7283,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -9270,7 +9412,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoav Oren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zooghq",
       "twitter": "https://twitter.com/zooghq",
@@ -9289,7 +9437,8 @@
       "500-zoog-a-i"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zoog-a-i"
   },
   {
     "id": "techstars-valyuu",
@@ -9410,7 +9559,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kelley Cambry",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Emile Cambry Jr.",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/blue-studios-io",
       "twitter": "https://twitter.com/bluestudiosusa",
@@ -9430,7 +9590,8 @@
       "500-blue-studios-io-bluestudios"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-blue-studios-io-bluestudios"
   },
   {
     "id": "techstars-eql-finance",
@@ -10576,7 +10737,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Sullivan",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/danielsullivan0",
+        "twitter": "https://twitter.com/danielmsullivan",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1512193092/mpabq9iq7u0neknpwijn.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/crowdly",
       "twitter": "https://twitter.com/crowdly",
@@ -10596,7 +10765,8 @@
       "sosv-crowdly"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-crowdly"
   },
   {
     "id": "techstars-etiq-ai",
@@ -10892,7 +11062,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Rothstein",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/marothstein",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea57d822aab0ddf8cdf46ce0aded1745d7de95f6.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/finalisrael",
       "twitter": "https://twitter.com/final",
@@ -10912,7 +11089,8 @@
       "yc-final"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-final"
   },
   {
     "id": "techstars-sidetour",
@@ -11485,7 +11663,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Micah Baldwin",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/graphicly",
       "twitter": "https://twitter.com/graphicly",
@@ -11503,7 +11687,8 @@
     ],
     "sameAs": [
       "500-graphicly"
-    ]
+    ],
+    "foundersFrom": "500-graphicly"
   },
   {
     "id": "techstars-flywire",
@@ -11738,7 +11923,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dirk Schlenzig",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mark Schlenzig",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/5226239",
       "twitter": "https://twitter.com/myfavoritoapp",
@@ -11756,7 +11952,8 @@
     ],
     "sameAs": [
       "500-myfavorito"
-    ]
+    ],
+    "foundersFrom": "500-myfavorito"
   },
   {
     "id": "techstars-pika-insights",
@@ -17085,7 +17282,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Mohamed",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/smart-bricks",
       "twitter": "",
@@ -17107,7 +17310,8 @@
       "speedrun-smart-bricks"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-smart-bricks"
   },
   {
     "id": "techstars-personifi",
@@ -17376,7 +17580,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amy Stevens",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/amystevensslice/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/slicetobuy/",
       "twitter": "",
@@ -17394,7 +17604,8 @@
     ],
     "sameAs": [
       "startmate-slice"
-    ]
+    ],
+    "foundersFrom": "startmate-slice"
   },
   {
     "id": "techstars-our-leg-up",
@@ -26094,7 +26305,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Diego Rodríguez",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/firmus-sas",
       "twitter": "https://twitter.com/linxe17",
@@ -26113,7 +26330,8 @@
       "founderinstitute-linxe"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-linxe"
   },
   {
     "id": "techstars-fintros",
@@ -29051,7 +29269,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Fion Lee Madan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "David Van Bruwaene",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/fairlyai",
       "twitter": "https://twitter.com/fairlyai",
@@ -29071,7 +29300,8 @@
       "founderinstitute-asenion"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-asenion"
   },
   {
     "id": "techstars-dodocs",
@@ -31538,7 +31768,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Fitton",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/oneforty",
       "twitter": "https://twitter.com/oneforty",
@@ -31556,7 +31792,8 @@
     ],
     "sameAs": [
       "500-oneforty"
-    ]
+    ],
+    "foundersFrom": "500-oneforty"
   },
   {
     "id": "techstars-kiri",
@@ -31812,7 +32049,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Erica Douglass",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Parnell Springmeyer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/marketvibe",
       "twitter": "https://twitter.com/WhooshTraffic",
@@ -31830,7 +32078,8 @@
     ],
     "sameAs": [
       "500-market-vibe"
-    ]
+    ],
+    "foundersFrom": "500-market-vibe"
   },
   {
     "id": "techstars-purple",
@@ -51905,7 +52154,46 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "openRoles": 1
+    "openRoles": 1,
+    "rounds": [
+      {
+        "date": "2022-04-21",
+        "stage": "Series B",
+        "amountEur": 32148434,
+        "investors": [
+          "byFounders",
+          "Creandum",
+          "Kinnevik",
+          "Mundi Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/AC7FE10E-F2D9-4D9B-B4C6-AE76EF282F19"
+      },
+      {
+        "date": "2021-01-20",
+        "stage": "Series A",
+        "amountEur": 6594131,
+        "investors": [
+          "Creandum"
+        ],
+        "url": "https://funding.tech.eu/deals/DE397800-9E0B-40CA-FBDD-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/02D5E3E0-12CE-4021-FBDC-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "The Nordic Web"
+        ],
+        "url": "https://funding.tech.eu/deals/15773CEF-A89A-4D3E-FBDB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-aspire",
@@ -56918,7 +57206,25 @@
       "date": "2022-04-04"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-06-25",
+        "stage": "Seed",
+        "amountEur": 5857741,
+        "investors": [
+          "Carlos Gonzalez-Cadenas",
+          "Frank Strauss",
+          "Joel Yarbrough",
+          "LocalGlobe",
+          "Matt Robinson",
+          "Picus Capital",
+          "Raptor Group",
+          "Social Leverage"
+        ],
+        "url": "https://funding.tech.eu/deals/9664AE3C-29ED-4E4F-B3D7-42B4E40E39E4"
+      }
+    ]
   },
   {
     "id": "yc-facio",
@@ -72071,7 +72377,16 @@
       "date": "2026-11-20"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-15",
+        "stage": "Seed",
+        "amountEur": 2970989,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/0A3843A4-2514-4153-A2E1-154E972BB4B3"
+      }
+    ]
   },
   {
     "id": "yc-hudson-labs-formerly-bedrock-ai",
@@ -102627,7 +102942,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yasir Shirazi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shirazi/",
+        "bio": "CEO @ InstaKin.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e3a9312033f64b407e92e6cae3a6fbfb3b3bc64.jpg"
+      },
+      {
+        "name": "Zain Khan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/zainmk",
+        "bio": "Spent first half of my career in the banking/finance industry focusing on implementing payment technologies. In the last 10 years I have worked in 2 startups (not including Instakin) - one related to semi-conductors and the other related to a platform for social media marketing. I have also worked for Fortune 500 companies (Fiserv and LexisNexis) where I led teams to deliver next generation products related to core banking systems and AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9603a38948b8eb037ede06941011054a437895d7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/instakin",
       "twitter": "",
@@ -102645,7 +102975,8 @@
       "yc-instakin"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-instakin"
   },
   {
     "id": "antler-creem",
@@ -103704,7 +104035,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dakotah Rice",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/dakotahrice/",
+        "bio": "CEO @ Harper (W25) Building an AI-native commercial insurance brokerage. prev: Goldman, Carlyle, Coatue, Poolit. Brown '12, HBS dropout '21",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0b71e86ac9349e856eb1d62d5a2c82b3768590ec.jpg"
+      },
+      {
+        "name": "Tushar Nair",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/tushar-nair-100787144",
+        "bio": "CTO @ Harper (W25) prev: Goldman, Poolit. Building an AI native commercial insurance brokerage.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e6c9b5553bf3c892875084b67245a446139a7f11.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -103722,7 +104068,8 @@
       "yc-harper"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-harper"
   },
   {
     "id": "antler-hazana",
@@ -104009,7 +104356,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Urvin Soneta",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/urvin-soneta-b77925146/",
+        "twitter": "https://twitter.com/sonetaurvin?lang=en",
+        "bio": "hiring for engineering and product roles",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5929c18a96fa67552d76e91b2a67c268b35fcb4.jpg"
+      },
+      {
+        "name": "Suneel Matham",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/suneel-matham/",
+        "twitter": "https://twitter.com/suneel_matham",
+        "bio": "Alum of IIT Madras and Plaksha AI fellowship. Happy to talk about applications of deep learning and language models for retrieval.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f5a1dbd4f3b86572839894b4a8ec6090100c22e3.jpg"
+      },
+      {
+        "name": "Vaibhav Saxena",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vaib93/",
+        "bio": "Previously AI Researcher at Purdue University",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ba907a4373a3f7e576524c23ec9f129ae0444fad.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/infer-so",
       "twitter": "",
@@ -104027,7 +104398,8 @@
       "yc-infer"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-infer"
   },
   {
     "id": "antler-inka-insurance",
@@ -105827,6 +106199,7 @@
       "plugandplay"
     ],
     "sameAs": [
+      "plugandplay-rubi-labs",
       "plugandplay-rubilabs"
     ],
     "websiteStatus": "ok",
@@ -107300,7 +107673,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Arun Sugumaran",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Taryn Mook",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Aleksandar Samra",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -107319,7 +107708,8 @@
     ],
     "sameAs": [
       "500-awst"
-    ]
+    ],
+    "foundersFrom": "500-awst"
   },
   {
     "id": "antler-xp-card-technologies-ltd",
@@ -118408,7 +118798,30 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pranjal Daga",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/pranjaldaga",
+        "twitter": "https://twitter.com/pranjaldaga1",
+        "bio": "Currently, Cofounder of Accend. Previously, I led Product for AI initiatives, particularly in Risk at Brex. Before that, I dropped out of my PhD in AI/ML at Purdue University to help set up Cisco Innovation Labs where I grew the team from 1 to 35 in 4 years.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5fbaed00548bb20d13e534a6e7c326bc083bbc4d.jpg"
+      },
+      {
+        "name": "Yutong Pei",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/yutong-pei-81006842",
+        "bio": "Yutong Pei was most recently the Engineering Manager on the Fraud Risk team at Brex where he built the Disputes service, worked on fraud controls by managing engineers and data scientists. Previously, he has led Fraud Engineering and Security for IoTeX, Uber and Amazon.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f223f8a49349d20972ce7cb0c3c3d7b58a55eda0.jpg"
+      },
+      {
+        "name": "Joseph Zhou",
+        "role": "Founder",
+        "linkedin": "",
+        "bio": "I'm one of the Co-Founders of Accend. Previously, I served as the CFO of a mobile gaming startup with a 50M ARR. I established the company’s operation in Europe and scaled the team from 0 to 80 members.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ae93e421d85c56c052a060a85eb805cb79834c5a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/withaccend",
       "twitter": "https://x.com/withaccend",
@@ -118429,7 +118842,8 @@
       "yc-accend"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-accend"
   },
   {
     "id": "plugandplay-scribe",
@@ -118570,7 +118984,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dionne Gumbs",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -118590,7 +119010,8 @@
       "era-geneqty"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-geneqty"
   },
   {
     "id": "plugandplay-kaoshi",
@@ -119389,7 +119810,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chun Jiang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chunonline/",
+        "twitter": "https://twitter.com/chunonline",
+        "bio": "Chun is the co-founder and CEO of Monterey AI. Previously led products and design at companies like Unfolded (acquired by Foursquare), Scale AI, and Uber. Chun graduated from Cornell in 2018, and has been obsessed with building the most ambitious and delightful Data and AI products in productivity, developer tooling, and autonomous vehicles.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bec3819b8324d423230b63bdaaacce47c747e341.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/monterey-ai",
       "twitter": "https://x.com/montereyai",
@@ -119410,7 +119840,8 @@
       "yc-monterey-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-monterey-ai"
   },
   {
     "id": "plugandplay-cadence-cash",
@@ -119551,7 +119982,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Derek Webster",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cardflight/",
       "twitter": "",
@@ -119572,7 +120009,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "home.swipesimple.com"
+    "websiteMovedTo": "home.swipesimple.com",
+    "foundersFrom": "era-swipesimple-fka-cardflight"
   },
   {
     "id": "plugandplay-zenplace-zenplace-com",
@@ -119639,7 +120077,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Mittal",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexandermittal/",
+        "twitter": "https://twitter.com/mittal",
+        "bio": "Startup founder. Startup investor. Co-Founder & CEO, FundersClub. Managing Director, FCVC.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e855b28ca8b6c2a7c5cbb6c92a42f75bee7b51c.jpg"
+      },
+      {
+        "name": "Boris Silver",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/in/borismsilver/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d10f8351ba2dca8478013421fe1dd38da8121a23.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/fundersclub",
@@ -119660,7 +120113,8 @@
       "yc-fundersclub"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-fundersclub"
   },
   {
     "id": "plugandplay-netki",
@@ -119723,7 +120177,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Reinsch",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Tiplady",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Trevor Branon",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -119741,7 +120211,8 @@
     ],
     "sameAs": [
       "500-qwil"
-    ]
+    ],
+    "foundersFrom": "500-qwil"
   },
   {
     "id": "plugandplay-quisk",
@@ -119960,7 +120431,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeff Tagliabue",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ralph Mack",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Adam Katz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sightly",
       "twitter": "https://x.com/SightlyHQ",
@@ -119980,7 +120467,8 @@
       "500-sightly"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-sightly"
   },
   {
     "id": "plugandplay-trader-mob",
@@ -120043,7 +120531,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nick Tommarello",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/nicktommarello/",
+        "twitter": "https://twitter.com/nicktommarello",
+        "bio": "CEO, Wefunder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/118a57822eded3616dd8fee2e320221b15352851.jpg"
+      },
+      {
+        "name": "Greg Belote",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/gregbelote/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cc0cbe0f72ab3ffa1f376ec385e4b0df6c73cb0d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wefunder",
       "twitter": "https://x.com/wefunder",
@@ -120062,7 +120565,8 @@
     ],
     "sameAs": [
       "yc-wefunder"
-    ]
+    ],
+    "foundersFrom": "yc-wefunder"
   },
   {
     "id": "plugandplay-sparkle-cs",
@@ -120140,7 +120644,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-04-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "PRYTEK"
+        ],
+        "url": "https://funding.tech.eu/deals/3F7B7B23-2612-4D76-F78F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-credit-sesame",
@@ -120240,7 +120755,21 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adeleke Adekoya",
+        "role": "Founder",
+        "linkedin": "https://ng.linkedin.com/in/adeleke-adekoya-68ab7626",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/05222820a71e224e1246e5d5ba6c0914e7cc5cb5.jpg"
+      },
+      {
+        "name": "Olugbenga GB Agboola",
+        "role": "Founder",
+        "linkedin": "https://ng.linkedin.com/in/gbengagb",
+        "twitter": "https://twitter.com/techprod_arch",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9480783b30aa070eab62947899f964932bb92be1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/flutterwave",
       "twitter": "https://x.com/theflutterwave",
@@ -120259,7 +120788,8 @@
     ],
     "sameAs": [
       "yc-flutterwave"
-    ]
+    ],
+    "foundersFrom": "yc-flutterwave"
   },
   {
     "id": "plugandplay-eversnap",
@@ -120631,7 +121161,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Felix Rodriguez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Edwin Mejia",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Glennys Rodriguez",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -120651,7 +121197,8 @@
       "500-back-office"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-back-office"
   },
   {
     "id": "plugandplay-pryon",
@@ -121231,7 +121778,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "George Melika",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/gmelika",
+        "twitter": "https://twitter.com/gmelika",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a740e9b7f3bd9d97523fab068e409002f61e3b84.jpg"
+      },
+      {
+        "name": "Akbar Thobhani",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/akbart",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/82cf50c150c453728bb8188dc02033557a19f62f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/sfox",
@@ -121250,7 +121811,8 @@
     ],
     "sameAs": [
       "yc-sfox"
-    ]
+    ],
+    "foundersFrom": "yc-sfox"
   },
   {
     "id": "plugandplay-token",
@@ -121428,7 +121990,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aliona Sarycheva",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrzej Baraniak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yinon Ravid",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Colby Blitz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/albertapp",
@@ -121448,7 +122031,8 @@
       "500-albert"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-albert"
   },
   {
     "id": "plugandplay-vymo",
@@ -121939,7 +122523,44 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rogerio Correa",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rogério-corrêa-26789131",
+        "bio": "Responsible for operations at Pluggy, making my best to use the knowledge that I've acquired working 10 years in Business Consulting and more 3 years in Digital Transformation Consulting to build and deliver the best product for the Brazilian Market",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7936c4184004107c578a64bb2b5953fdda5cfa5f.jpg"
+      },
+      {
+        "name": "Victor Braga",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/victor-urano-braga-75434521/",
+        "bio": "Used to work in banking and M&A consultancy, but left the corporate world to create new ways of making the world a better place! I am working with my great co-founders at Pluggy to make Open Banking in Brazil as disruptive as Brazilians need.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/442fdc6a810767cbc31f814a873124fc73abff51.jpg"
+      },
+      {
+        "name": "Bruno Loiola",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/brunoloiola/",
+        "bio": "Co-founder @Pluggy.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1915a009bef56ab8458ee4b6cfecab171d53bb8c.jpg"
+      },
+      {
+        "name": "Federico Miras",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/fmiras",
+        "twitter": "https://twitter.com/fefomiras",
+        "bio": "Federico Mirás (or \"Fefo\") is an Argentinian tech entrepreneur, investor and programmer. He is the Co-Founder, Head of Product, and CEO of Pluggy. Fefo wrote his first lines of code at the age of 12 and created his first software company at the age of 19. Strong leadership and company culture skills, he loves crypto & video games.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f41247a5ee027fc6f4dbf74d1902997eaeb44cd.jpg"
+      },
+      {
+        "name": "Gabriel Pan Gantes",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/gabrielpangantes",
+        "bio": "Argentinian Tech-Founder and Developer, leading the product and development of Pluggy´s solution, building developer-driven innovation with the latest technologies. Analytical, organized & practical, focus on shipping solutions as faster as possible.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3bcefc1b38043ba97f090786f4723f50b031b7df.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/pluggyai",
       "twitter": "https://x.com/pluggyai",
@@ -121959,7 +122580,8 @@
       "yc-pluggy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-pluggy"
   },
   {
     "id": "plugandplay-newretirement",
@@ -122666,7 +123288,20 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-02-23",
+        "stage": "Series A",
+        "amountEur": 9890382,
+        "investors": [
+          "Blumberg Capital",
+          "LionBird",
+          "Team8"
+        ],
+        "url": "https://funding.tech.eu/deals/EA44DF5D-8376-44A7-F891-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-albo",
@@ -123402,7 +124037,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "waleed Elroby",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fawaterak",
       "twitter": "",
@@ -123422,7 +124063,8 @@
       "500-easypay"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-easypay"
   },
   {
     "id": "plugandplay-tuum",
@@ -123516,7 +124158,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Avinash Sukhwai",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/avinash-sukhwani",
+        "twitter": "https://twitter.com/avinashsukhwani?lang=en",
+        "bio": "Co-founder at Payflow 📱ex-Rocket Internet and ex-BCG 👨‍💻University of Cambridge, MIT and Imperial College London 👨‍🎓 Madrid-based 🇪🇸 I like startups! 🚀",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7c4e5393b32b04b3e8399dfa2ec0d6581c2be4a2.jpg"
+      },
+      {
+        "name": "Benoit Menardo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/benoitmenardo/",
+        "twitter": "https://twitter.com/BMenardo",
+        "bio": "Co-founder at Payflow 🚀 ex-Bain, ex-Rocket Internet 🎓 INSEAD MBA, MIT, Mines Paristech 🌎 Lived in 5 continents and learned 8 languages",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/84cbb012d0aff57b869e1b4053deb27ec2c174f8.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/payflow-es",
       "twitter": "https://x.com/payflow_es",
@@ -123537,6 +124196,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-payflow-payflow-es",
     "rounds": [
       {
         "date": "2025-10-15",
@@ -123980,7 +124640,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Cristóbal Griffero",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/griffero/",
+        "twitter": "https://twitter.com/cgriffero",
+        "bio": "CS Engineer from Chile 🇨🇱.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d273dc88c27c075cc3da2e20bac71e16dc77294.jpg"
+      },
+      {
+        "name": "Lukas Zorich",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/lezorich/",
+        "bio": "Software engineer from Chile. In one of my previous startups, I spent a lot of time manually verifying bank transfer payments. Frustrated by the fact that we couldn't write a program that could simply tell me how much money I have in my bank account, we decided to build a banking API ourselves.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3728155e68dc2103d279add8e8ec66f71209a7af.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fintoc",
       "twitter": "https://x.com/usefintoc",
@@ -124003,7 +124679,8 @@
       "platanus-fintoc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-fintoc"
   },
   {
     "id": "plugandplay-tenurex",
@@ -124509,7 +125186,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maik Taro Wehmeyer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maik-taro-wehmeyer-ba9a338b/",
+        "bio": "Industrial Engineer (Harvard University, École Polytechnique, Karlsruhe Institute of Technology) that loves building tech",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/75a0aa263a00903f67f8e9bcb135bb42e1619f2c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/taktile1",
       "twitter": "",
@@ -124530,6 +125215,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-taktile",
     "rounds": [
       {
         "date": "2026-06-25",
@@ -124693,7 +125379,32 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mauricio Peñaranda",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/mauricio-peñaranda-9606401b/",
+        "bio": "Mauricio graduated from Industrial Engineering in Colombia and started his career as a management consultant. After that, he did his MBA at Columbia Business School and return to work in Colombia with McKinsey & Company. After that, he joined the early team at Clever Leaves, a medical cannabis start-up in Colombia which went public to NASDAQ by the end of 2020. At that point, confirming entrepreneurship was his passion, he decided to co-found Castia, where he works currently as CEO.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b22a70559b0927a55ef0aae995e5c150351924b.jpg",
+        "active": false
+      },
+      {
+        "name": "Nicolas Penaranda",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nicolaspenaranda/",
+        "bio": "I have been buying and selling apartments as side-business for the past 15 years. Started my career with +5 years of management consulting experience in the banking and insurance sector. In 2016 decided to quit my job and co-founded an ag-tech startup to improve productivity and efficiency for small farmers in Colombia, failed after 18 months. Then co-founded a consumer business to sell healthy snacks in Colombia and sold part of it to a FMCG player in Colombia during COVID.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d2ba2c5a70f14e7cab3cadfc6a451982c58e2a7f.jpg",
+        "active": false
+      },
+      {
+        "name": "Eduardo Restrepo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eduardo-restrepo-pombo-7634bb26/",
+        "bio": "Industrial Engineer, MBA (ESCP Europe). More than 13 years of experience in corporate finance including 6 years as CFO.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/29d2a9daffe938f5fc5b157c910cedb52d527713.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/castiacol",
       "twitter": "",
@@ -124711,7 +125422,8 @@
     ],
     "sameAs": [
       "yc-castia"
-    ]
+    ],
+    "foundersFrom": "yc-castia"
   },
   {
     "id": "plugandplay-coral-owncoral-com",
@@ -124930,7 +125642,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Van Tran",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Geoffrey See",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sean Ang",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -124948,7 +125676,8 @@
     ],
     "sameAs": [
       "500-poko"
-    ]
+    ],
+    "foundersFrom": "500-poko"
   },
   {
     "id": "plugandplay-velotax",
@@ -125406,7 +126135,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathan Lau",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qashio/",
       "twitter": "",
@@ -125426,7 +126161,8 @@
       "500-qashio"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-qashio"
   },
   {
     "id": "plugandplay-sibill",
@@ -125820,7 +126556,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomer Biger",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tomer-biger-194a9ba3/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dafa446f5e533ac0a73e406dd0a028ea2466bbf5.jpg",
+        "active": false
+      },
+      {
+        "name": "Moran Mishan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/moran-mishan-9389b640/",
+        "bio": "\"Those who say it can't be done are usually interrupted by others doing it.\" -James Baldwin An experienced software engineer, with strong motivation and capabilities for getting the job done quickly and efficiently. #Coding#Surfing#Kids#Family#Hacking#Beer#sea#Gym#tech",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d14cd3925cf31115ddd72e52a82fed7284b7a13c.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/noble-team",
       "twitter": "https://x.com/BeNobleHQ",
@@ -125838,7 +126590,8 @@
     ],
     "sameAs": [
       "yc-noble"
-    ]
+    ],
+    "foundersFrom": "yc-noble"
   },
   {
     "id": "plugandplay-kennek-solutions-ltd",
@@ -126192,7 +126945,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maxwell Obi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maxwellobi/",
+        "bio": "Maxwell is a 2x founder and experienced FinTech entrepreneur. Before Waza, he served as the Global Head of Business at Sendwave (W12) - which got acquired by Worldremit for $500M. While there he navigated partnerships and regulatory relationships in Africa, Asia and Latin America. Prior to that, he was the Co-founder of Amplify, a Nigeria-based FinTech which got acquired by Carbon in 2019. Maxwell has a background in Software Engineering and holds a Degree in Computer Science.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/342a2e097c7b1964a103fb53c687c34aa034a359.jpg"
+      },
+      {
+        "name": "Emmanuel Igbodudu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/emmanuel-igbodudu/",
+        "bio": "Emmanuel is a software engineer with strong experience building financial technology products. Betore Waza, he was a senior engineer at Revolut in London helping to build the vaults product. Prior to Revolut he had held leading roles at Fairmoney, Carbon and TeamApt (now Moneypoint)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/71db6c7173c23fa3d2216cc194de918b449a277d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wazahq",
       "twitter": "https://x.com/waza_hq",
@@ -126213,7 +126981,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@waza.co"
+    "contactEmail": "hello@waza.co",
+    "foundersFrom": "yc-waza"
   },
   {
     "id": "plugandplay-prosper-global-technologies",
@@ -126741,7 +127510,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Afolabi Abimbola",
+        "role": "Founder & CEO",
+        "linkedin": "https://linkedin.com/in/afolabi-abimbola-134b5437",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1660591446/p7aou0rf2ogxcearnuax.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Samuel Orji",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/samuel-orji-931519b4/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1660591485/oltk3dyc48f93iverkac.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kredibank/",
       "twitter": "https://x.com/thekredibankng",
@@ -126761,7 +127544,8 @@
       "sosv-kredibank"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-kredibank"
   },
   {
     "id": "plugandplay-paypal",
@@ -126901,7 +127685,30 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yahya Mokhtarzada",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/yahyamokhtarzada",
+        "bio": "Founder of Truebill, Acquired by Rocket Companies for $1.3b",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/621b18d72fa34f49634d2bf15358f3c5aba30880.jpg"
+      },
+      {
+        "name": "Haroon Mokhtarzada",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/haroonmokhtarzada/",
+        "twitter": "https://www.twitter.com/haroon",
+        "bio": "Serial Entrepreneur / Angel Investor. Founder/CEO Webs (Sold to Vistaprint for $117M). Founder/CEO of Truebill (Sold to Rocket Companies for $1.3B) Angel investments: Relativity Space, Boom, Instacart, Sweetgreen, Rappi, PlutoTV, more.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f9040e05727c6b4570066aafc642804532a5e7d2.jpg"
+      },
+      {
+        "name": "Idris Mokhtarzada",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/idrismokhtarzada",
+        "twitter": "https://twitter.com/idris",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5ac6cf73b9809f3d2a0db4e442de369dfe5317da.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/rocketmoney",
       "twitter": "https://x.com/rocketmoneyapp",
@@ -126922,7 +127729,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "rocketmoney.com"
+    "websiteMovedTo": "rocketmoney.com",
+    "foundersFrom": "yc-truebill"
   },
   {
     "id": "plugandplay-yoii-fuel-yoii-jp",
@@ -128369,7 +129177,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lukas Haffer",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/lukashaffer",
+        "bio": "Lukas is the CEO & Co-founder of Cascading AI. He previously served as Chief of Staff for the European Market at Avaloq (a globally leading provider of core banking software with $4 Trillion in Assets managed on the platform. Lukas holds an MBA from Stanford University, where he graduated as an Arjay-Miller Scholar (top 10%).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a855142800aa28353a0259b59092eec00fa218b.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cascading-ai",
       "twitter": "",
@@ -128389,7 +129205,8 @@
       "yc-casca"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-casca"
   },
   {
     "id": "plugandplay-eisen",
@@ -129183,7 +130000,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rhim Shah",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/rhim-shah",
+        "bio": "Formerly led the FinCrime product team at Revolut Business and multiple product teams at Jobandtalent. Prior to that an APM intern at Google. Studied Engineering at the University of Oxford.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/560201fdbc53ae709c42ebe943c4888d076e5e7a.jpg"
+      },
+      {
+        "name": "Oli Wales",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/oliverfwales",
+        "bio": "Formerly lead product engineer at Opvia (YC S20), before that a full-stack engineer at Iventis, Chimnie and The Trade Desk. Studied Computer Science at the University of Cambridge.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/58517dc8081e6d7ecd4040bf285d2d77cd205ed1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/arva-ai",
       "twitter": "https://x.com/arva_ai",
@@ -129205,7 +130037,8 @@
       "plugandplay-arva-ai-arva-ai-2"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-arva-ai"
   },
   {
     "id": "plugandplay-flx-networks",
@@ -129971,7 +130804,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tugce Bulut",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/tugcebulut/",
+        "twitter": "https://x.com/TugceBulut",
+        "bio": "Tugce is the co-founder of Eloquent AI and a serial entrepreneur. Previously, she founded Streetbees, scaling it into a 200-person global AI company with $80M in VC funding and multi-million dollar enterprise deals with Fortune 500 clients. She began her career as a strategy consultant, advising tech companies on GTM strategy. A Cambridge-trained economist and published author, she’s received numerous awards including Deloitte Fast 50, WEF Tech Pioneer and EY Entrepreneur of the Year (London).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/472ac8cdc4e8557c2a32010f2fb911fed721275b.jpg"
+      },
+      {
+        "name": "Aldo Lipani",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/aldo-lipani",
+        "twitter": "https://x.com/aldolipani",
+        "bio": "Aldo is the Co-founder at Eloquent AI, and a Professor of Machine Learning at UCL. His research focuses on LLMs, simulation-based evaluation, and cost-effective training methods like instruction modeling. He holds a PhD from TU Wien and has worked with NIST, Microsoft Research, NII Tokyo, and Nvidia. Aldo has also advised startups and enterprises on building reliable, real-world AI systems.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/379b7e46deb8f744c6b7f6d42a45fa6e608b27d4.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/eloquentai",
       "twitter": "https://x.com/EloqAI",
@@ -129991,7 +130841,8 @@
       "yc-eloquent-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-eloquent-ai"
   },
   {
     "id": "plugandplay-qash",
@@ -130419,8 +131270,8 @@
   {
     "id": "plugandplay-wed",
     "source": "plugandplay",
-    "name": "WED株式会社",
-    "description": "【あたりまえを超える】 アプリ登録ユーザーから取得した消費・生活情報を活用して、 企業の様々なマーケティング課題を解決するサービスを提供します。",
+    "name": "WED",
+    "description": "Uses purchase and lifestyle data from the users of its app to solve the marketing problems of companies.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/WEDlogo-1200x1200_P6dds9x.png?Expires=1776776095&Signature=PR8i9byVpSluQAZm-C2F~VrB7TbDes34dmxNbBy85cQ3ZcMyf9E6IS6ahySDNUrbQmmgSKGvB7ggqM8lzRSed0mtFtPFBtnXu17NH5EXvGqyDaSUyge5mawuisHMx9E-1tGl~9VFzft6HUP9~iXWbLP6fhq80CUcdVgXposHZ2DmqYMWyNzGZnKqbcShnadQ1-KXrMxBKxHac-lrygwiQ3Cf8mxjr3xbHv3BWlRbuIKpjGvY2bje830IGTFXzwe~wqBXTBtbyBsO97TVvFIFqjCm-O89WjUb~V7Yve0Pomqdzin82gBPE4Pap1nko6C7FyDCnCsIuNZ4L3Qp~o~7AQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.wed.company",
     "location": "Japan",
@@ -130451,7 +131302,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "【あたりまえを超える】 アプリ登録ユーザーから取得した消費・生活情報を活用して、 企業の様々なマーケティング課題を解決するサービスを提供します。"
   },
   {
     "id": "plugandplay-apparray-inc",
@@ -130974,8 +131826,8 @@
   {
     "id": "plugandplay-unknown-rease-co-jp",
     "source": "plugandplay",
-    "name": "リース株式会社",
-    "description": "不動産賃貸領域において、家賃債務保証サービス（入居者が賃貸住宅の契約をする際、入居者の家賃滞納リスクを保証するサービス）のDXを通じて、主にフリーランスや個人事業主等の「支払能力はあるのに社会的信用が無い」とみなされる信用弱者が、”入居審査で落とされ賃貸住宅を借りられない”という与信ペインの解消に取り組むCredit Tech Startupです。『smeta』という与信アプリ、および『smeta保証』という家賃債務保証サービスを提供しています。具体的なDXとしては、独自の与信ロジックに基づく審査アルゴリズムの開発と、家賃保証業務のデジタル化です。",
+    "name": "リース",
+    "description": "Digital rent guarantees for freelancers and the self-employed, who can pay but fail tenant screening.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rease_logo_y9hqwaV.png?Expires=1776776797&Signature=cA03by6QTeiXL28~l1eBMh-3J4YF2-hQCCitrTgng8KJxv-lf~DBinEMUH5eryYNxTL9dIkLQoh5pI~5~jSn-BAquFdjeyukwpb-4nZuI0kPnjbdg8ZRkocaF7m1Ou-xDpuuG8079j1ifoxamMye0fFHhaNb1AZlKaaPMhxV9jimp8QiaRZz1RelMUQHyL1RY11h1lp1~aPEnKp7d9E6xaN1N6hkA~PmNMJo8-Ny2vN3~7WUfj0E0LVFMiNj5zGdBloLpg4TLRJBiWXz40exVT81zKQYzBeLTgu-5WdR7NEeExpiNBbAHTgyMw3B8WC3xoL7O2~S7Mdrp43M1FELvw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.rease.co.jp",
     "location": "Japan",
@@ -131006,7 +131858,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "不動産賃貸領域において、家賃債務保証サービス（入居者が賃貸住宅の契約をする際、入居者の家賃滞納リスクを保証するサービス）のDXを通じて、主にフリーランスや個人事業主等の「支払能力はあるのに社会的信用が無い」とみなされる信用弱者が、”入居審査で落とされ賃貸住宅を借りられない”という与信ペインの解消に取り組むCredit Tech Startupです。『smeta』という与信アプリ、および『smeta保証』という家賃債務保証サービスを提供しています。具体的なDXとしては、独自の与信ロジックに基づく審査アルゴリズムの開発と、家賃保証業務のデジタル化です。"
   },
   {
     "id": "plugandplay-cuicin",
@@ -131196,8 +132049,8 @@
   {
     "id": "plugandplay-unknown-company-warashibe-market",
     "source": "plugandplay",
-    "name": "株式会社和らしべ",
-    "description": "ブロックチェーン関連プロダクトの開発・運用",
+    "name": "和らしべ",
+    "description": "Builds and runs blockchain products.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/warashibe%E3%83%AD%E3%82%B3.png?Expires=1776777144&Signature=fgQEa3gPyeI7WVDVoW9QZn3mnICsTM2nlS~urbDo9BbfIxjgF1eCb7DfWi1XX1wNCCmaHKSTS98uF~sv4pBIOuxXJ3cfSkLh4Esjaq2-tDUEZuV-Byp7UxQU6ula9xTTJWJnTbesYnOULueDZHYAeaLCHY3h7QddDXSTkS4BYSWXyoDqobD~N~Un0Gqv~AxoPBe-B4xXj1u3IjdLYCHtjDrQ1qMWrrwJ3bQHNJlbkYpCeI52Wdzn9nqPfJ6OMfB3vjlRfGGwPMif94cqs6F5gaKXsGLf6lYKb~rEGwh6q9t6uv3CvMBx30gZf7YWj9lm5l-rxtydXua0AfcBZO8AWw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://company.warashibe.market/",
     "location": "Japan",
@@ -131228,13 +132081,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "ブロックチェーン関連プロダクトの開発・運用"
   },
   {
     "id": "plugandplay-ctia",
     "source": "plugandplay",
     "name": "CTIA",
-    "description": "CTIAはビジネスのデジタル変革（DX）を推進しています。従来の業務改善はもとより、ペーパーレス、電子化を促すための最適なソリューションを提供するためにあらゆる産業分野・領域で利用可能なDXソリューションの構築に取り組んでいます。TaaSはその取り組みを支えるシステムです。 またTaaSの特徴である「情報共有と確固たる記録」は、デジタル社会にいまだかつてないイノベーションを与えると考えます。",
+    "description": "Digital transformation for every industry: better processes, less paper, and the systems to support them.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Logo_CTIA.png?Expires=1776777183&Signature=kCcTIhSi756nkNxJE~vp38QrbPfCo04so5NxmOXNV3mglheGk75-CJ4x4EqGMrc0DlOQzugmvV1w0l~DR00KBxRKkACOVqCKHg-JYeTP-gSGswEWM7FP7aBGdQ-tPxh~8q1jUKm4A6QFfJ7XSZCcCZXSVdjpXwSH39MWjz4~KagCkcj2YruxQTH~EPPw6FO-XBiclM76edqIOEm5EkjHdEUnSLwQH~nFRkYs6rHr-XOk1kY~XKrFF06dpPA3fF6xzWvl7aroZtvawRC~f-fcbIfpEv9QQbqEnUHYqcBbC1UWOufm27U4d0XV80vlPMeS0meQb7oD1bPK2Qx9i5mFbw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.ctia.ltd",
     "location": "Japan",
@@ -131265,7 +132119,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "CTIAはビジネスのデジタル変革（DX）を推進しています。従来の業務改善はもとより、ペーパーレス、電子化を促すための最適なソリューションを提供するためにあらゆる産業分野・領域で利用可能なDXソリューションの構築に取り組んでいます。TaaSはその取り組みを支えるシステムです。 またTaaSの特徴である「情報共有と確固たる記録」は、デジタル社会にいまだかつてないイノベーションを与えると考えます。"
   },
   {
     "id": "plugandplay-wallbank-inc",
@@ -131345,7 +132200,7 @@
     "id": "plugandplay-pid-corp",
     "source": "plugandplay",
     "name": "pid-corp",
-    "description": "PiDは、不動産と人との関係をスマートにする会社です。",
+    "description": "Makes the relationship between people and real estate smarter.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/PiD%E3%83%AD%E3%82%B4.png?Expires=1776777251&Signature=aKKDWQI9JcjJUE2hOiOQ~RkwttrOz8K6lSDR98fGRcWbiHcsHIFrgZyTfnZc0r8fMONvZ4VYPz78Z-cnSWt~~sCGtkOJzTn6BnM53oRUtorcQyBmRnJBPMyFiXUWWDyUumXHalU6v6cLPrzW6y1OaMqSXbnYdhqn6-cKuzb9tA6TL-BU4jtrXYjwitVXcPnljGiERtRycog2uMrqYj7drEkUmsYaHOb5qIfFdVuxiv7URug6Z8o15-3wFkJwhqWYjpPE50XDrWJWrvEKSOJcDBkeGIJBbE8HzlZHwl7iIvnXQ6gYt5iDVwQlZTl0FvI1cBPRgnb1g0QPe4xzXGQz4Q__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.pid-corp.jp",
     "location": "Japan",
@@ -131376,7 +132231,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "PiDは、不動産と人との関係をスマートにする会社です。"
   },
   {
     "id": "plugandplay-authlete",
@@ -131400,7 +132256,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Adnan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hideki Ikeda",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takahiko Kawasaki",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Iku Mohamed",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/authlete",
       "twitter": "https://x.com/authlete",
@@ -131420,7 +132297,8 @@
       "500-authlete"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-authlete"
   },
   {
     "id": "plugandplay-crezit-inc-crezit-jp-2",
@@ -131670,7 +132548,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daisuke Kambara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Akihide Higo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Azusa Kikuchi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -131692,13 +132586,14 @@
       "jstartup-trustdock-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-trustdock"
   },
   {
     "id": "plugandplay-c",
     "source": "plugandplay",
     "name": "C向けセールアンドリースバックサービス「カシャリ」の開発・運営",
-    "description": "C向けセールアンドリースバックサービス「カシャリ」の開発・運営",
+    "description": "Cashari, a sale and leaseback service for consumers.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/logo_black_F6obPFR.png?Expires=1776777697&Signature=naEz5-YKp3FynkClpY0k2a7oFbtB7xP7j-ghrcIaO~cIx2eeBCVXrkoFsaB0cVAG~1kozdT-FgFTAEh5SUGfiBBRTQXOyn~L1JSAXMdOvzI1MxG3TzsdxSZMmCB1w3nZ9LCZSB0VRdUTotWVd8~Nep02hf6MRFtTAg-zt-DjhhxiyVxQgl5o0qz3Xxx~YBeIYW5fO1pLKC51sTFQwVBGYcMNYd~0t5dH3I99z8lqFZofLry9ZtWS4YPlNT63F-b-9uPZK8pumSWUi9zjSbSg~LF-705Y2p6bz6zpelOESIejuimlrQSx96OELJ~sNk7f5bEdeXJEX-MHzzy9vaLpZQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.garagebank.co.jp",
     "location": "Japan",
@@ -131729,7 +132624,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "C向けセールアンドリースバックサービス「カシャリ」の開発・運営"
   },
   {
     "id": "plugandplay-communitio",
@@ -132411,7 +133307,7 @@
     "id": "plugandplay-24karat-co-ltd",
     "source": "plugandplay",
     "name": "24karat Co. Ltd.",
-    "description": "WEB3 Marketing Platform to realize a completely new community brand collaboration experience / 全く新しいコミュニティ・ブランドコラボ体験を実現するWeb3マーケティングプラットフォーム",
+    "description": "WEB3 Marketing Platform to realize a completely new community brand collaboration experience",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ynlji6gongpbflqcwdub_S33Tg64?Expires=1776779328&Signature=VM1yUvEYQFqZD6om0FoEVt2wMQwsi4~noygNNPUQ8wDzzlXfXyslRjcISmnNB4eSLP3MSZvR9PjKbX8o9Avc8DiJp76IfYyTnjzCKpLULZhRDZJWSxGPKPvbFkpiu-wA0f9shmGda5cpOhr5T1vE1pNvNeZWH2Cxr6ZBYiMEPBQ9y4a~uqC2JOzJQxJBIGsdOu8xzVNP1RQ9pJ3yDMtdyNPT6guU26WydMwPqfBFLOdTOYul97XkwLTldo22voJQEz8GCaoFsIThQhBefBrAlOrs5DNVQzPS8qEpJSXMryQ61lmPNTNeuZxM5G3n09d8vTwMp5oLjUb8HL5-uvJWhA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.24karat.io/",
     "location": "Japan",
@@ -132442,13 +133338,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "WEB3 Marketing Platform to realize a completely new community brand collaboration experience / 全く新しいコミュニティ・ブランドコラボ体験を実現するWeb3マーケティングプラットフォーム"
   },
   {
     "id": "plugandplay-another-works-inc",
     "source": "plugandplay",
     "name": "Another works, Inc",
-    "description": "Japan's first contract fee for free with free of charge, a double -working matching platform that connects the company and the local government / 日本初 成約手数料無料で複業したい人と企業自治体を繋ぐ複業マッチングプラットフォーム「複業クラウド」",
+    "description": "Japan's first contract fee for free with free of charge, a double -working matching platform that connects the company and the local government / 日本初",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ovkxsezi1pfc4w4tnjpw_VkXGPJL?Expires=1776779334&Signature=Qw7hSkYgV7Wtebsrro5uiAmtjNQlVMBlQ2asc4K3DnvGpNUBcQGZ~7knEb3jnGhcGqvYVSVkCPX2wfW23CNADXQLSm~YYhblnz-m149vG0hr-ufFAEZCj7WIwYtTiH~OYrx14m56e0cFIGtP8kbtOOPG3gLlTeh7idaQVev73OLUzTvXjaY5mF3yDFtDRepVeSCCQKPf26fzk75tlwUuQ9I13IE5zEEJw9jLST9uVNwNTn-MZlaHK0Vmao566BxZVe2XoIGll58r1DlS~y5BsMaIU1gsd33nMecP57iajmSSTEYfONatFgMfGn4khx5n6lSRSgc7cKVxAq3NzcYplA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://anotherworks.co.jp/",
     "location": "Japan",
@@ -132479,13 +133376,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Japan's first contract fee for free with free of charge, a double -working matching platform that connects the company and the local government / 日本初 成約手数料無料で複業したい人と企業自治体を繋ぐ複業マッチングプラットフォーム「複業クラウド」"
   },
   {
     "id": "plugandplay-h-i-f-co-ltd",
     "source": "plugandplay",
     "name": "H.I.F. Co.,Ltd.",
-    "description": "Development of AI Contributor Corporation Judging Technology and provision of financial solutions using the same technology / AI与信審査技術の開発並びに同技術を用いた金融ソリューションの提供",
+    "description": "Development of AI Contributor Corporation Judging Technology and provision of financial solutions using the same technology",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.hifcorp.co.jp/",
     "location": "Japan",
@@ -132516,13 +133414,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development of AI Contributor Corporation Judging Technology and provision of financial solutions using the same technology / AI与信審査技術の開発並びに同技術を用いた金融ソリューションの提供"
   },
   {
     "id": "plugandplay-laspy-corp",
     "source": "plugandplay",
     "name": "Laspy corp.",
-    "description": "Developing the disaster prevention stockpiling joint platform \"Anshin Stock\" / 防災備蓄共同保有プラットフォーム「あんしんストック」を展開",
+    "description": "Developing the disaster prevention stockpiling joint platform \"Anshin Stock\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/xeypcuvuzh9njz4sofbw_I4yshFY?Expires=1776779495&Signature=jNGJGKJjL9lROYz5HbcQqKFQoSRwUcBZL7D-b5QPiDphI0RyAcIMtVsdv-0PnTLy6uFvXCr5G4dsjDP6KkWI-D2w~~JFiiyP1tCh2kfXDKvIZYSChYuGxf97SjlwQG04ZHlbVbKGXVWryd-2XA5UMhcuPRblTFwPOGjC3NRmMzYBQ1fEECShzug9i1RCvDTUrx5j-URLfORqhF4Y6jvNVGX6hhuLt-7quWlDtOHsSX3s9QTm4V-0rCq4nbTAkob3bj~ApjZMQu1IN9FeED3PNLq2hKSTNhyXZtUdvtn0Zg1unwR96XCT8UYjYxtb7JxUdn8sIXEmTZSePdxTMnSolA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://laspy.net/",
     "location": "Japan",
@@ -132553,13 +133452,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developing the disaster prevention stockpiling joint platform \"Anshin Stock\" / 防災備蓄共同保有プラットフォーム「あんしんストック」を展開"
   },
   {
     "id": "plugandplay-white-inc",
     "source": "plugandplay",
     "name": "WHITE Inc.",
-    "description": "Providing an online learning service \"MENTER\" specializing in digital human resource development / デジタル人材育成に特化したオンライン学習サービス「MENTER（メンター）」を提供",
+    "description": "Providing an online learning service \"MENTER\" specializing in digital human resource development",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://menter.jp/",
     "location": "Japan",
@@ -132590,13 +133490,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing an online learning service \"MENTER\" specializing in digital human resource development / デジタル人材育成に特化したオンライン学習サービス「MENTER（メンター）」を提供"
   },
   {
     "id": "plugandplay-meme-co-ltd",
     "source": "plugandplay",
     "name": "MEME Co.,LTD",
-    "description": "Providing financial education services for children \"MANIMO\" / 子ども向け金融教育サービス「manimo」を提供",
+    "description": "Providing financial education services for children \"MANIMO\"",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.memetech.co.jp/",
     "location": "Japan",
@@ -132627,13 +133528,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing financial education services for children \"MANIMO\" / 子ども向け金融教育サービス「manimo」を提供"
   },
   {
     "id": "plugandplay-sustineri-inc",
     "source": "plugandplay",
     "name": "Sustineri Inc.",
-    "description": "Developed a web service to support corporate sustainable transformations and decalbonation / 企業のサステナブルトランスフォーメーションと脱炭素化を支援するためのウェブサービスを開発",
+    "description": "Developed a web service to support corporate sustainable transformations and decalbonation",
     "logo": "https://cdn.playbook.vc/media/thumbnails/oetp1dkbq4xh7migzqvr_e9isR1z?Expires=1776779518&Signature=Y9Dnaq6p1V2U0kp4wPqrf9zyRuZnGfbGIRwPnp3So-Q5Y25d5BkkTGhmv9O5~JahsAXC44orPb6KUfW2evKKEyLM3DMGd7B-pS-1eAZf2iL4~BrbZZQvEqJ~9YYYlBMH8eL1337V~R28N-C5sKL53aZnzYXUkz91iNcT3KaAxDXSquVbFyB58l3ZxnbzyLEioKIQgTY8MTlrFMmFrNRGUb5mzdOJmDFIhqsDpSqgdz7M3R5K9PH-sxW~W9iL4bnK6rog3RAM2eqJSqJ~-AR4RZjLDLBXIfd5SKE0yHt8PXwL60lA2RWHpKdOQa1Az8SIxUYUiw1HFoKFIQ8OFmn6kA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://sustineri.co.jp/",
     "location": "Japan",
@@ -132664,13 +133566,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developed a web service to support corporate sustainable transformations and decalbonation / 企業のサステナブルトランスフォーメーションと脱炭素化を支援するためのウェブサービスを開発"
   },
   {
     "id": "plugandplay-baseconnect-inc",
     "source": "plugandplay",
     "name": "Baseconnect Inc.",
-    "description": "Providing a cloud -based corporate information database \"MUSUBU\" that supports corporate sales / 法人営業を支援するクラウド型企業情報データベース「Musubu」を提供",
+    "description": "Providing a cloud -based corporate information database \"MUSUBU\" that supports corporate sales",
     "logo": "https://cdn.playbook.vc/media/thumbnails/yl0mehisznqqwyfwzb9i_RTJmPkY?Expires=1776779530&Signature=LUKu-Vvpv~QPIZCZQDIbpabH64WMNCdnsHRIoPYVn--mNE0EL4YuhCcuFhCKWPIycUWJJXrfruxUwqd3a8Kcf5EnT35bQuoWOwqfERUjceuxvu7ZNZyQM2d30MOpUTyz9LvStjwQ0~fB3NPNoFeWtt7BPn4QziYFB-8CuKyzNawZXRdOL~0sQ3rwC-OS5Czkj3TsoAuSKpVQqXghb2u9JWVDjGoyIzYNTEoZMIUtGLx7Vwy1BJKhxfq88qmo7ZfJy9tshuTZEcRK9fWAAfUrTwzZcQzkj23NPdRoIz9pmduAG0RvsV1Ekjx9DYLrNlLzfIabT2v08CbKAYgQVcqiEw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://company.baseconnect.in/",
     "location": "Japan",
@@ -132701,13 +133604,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing a cloud -based corporate information database \"MUSUBU\" that supports corporate sales / 法人営業を支援するクラウド型企業情報データベース「Musubu」を提供"
   },
   {
     "id": "plugandplay-tokium-inc",
     "source": "plugandplay",
     "name": "TOKIUM Inc.",
-    "description": "Providing expenditure management (household account book, expense settlement, invoice) service / 支出管理（家計簿・経費精算・請求書）サービスを提供",
+    "description": "Providing expenditure management (household account book, expense settlement, invoice) service",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ggbdqlbj0pgitfq55aif_Ic6bvCN?Expires=1776779535&Signature=T4oPDqBUJ1Alm2LKLlmPUnyP2ur4jGmCNdkUdFk17RkmO5hSqjBymt9UEBdMFTEPhs8ds~~ZxPV8fZQLWQnHzAzg3MynW58qaV0rwpISrmh95hWk8CanBDK2SFP5h9gmAODJ6RtOvWtX61rSxXcRrWXuwf0gGD2wbdmvcjOZFoOjwawq229b-4cUfUZzP4Uc~1sHyY-88hoQG0E8BDaKtwZWhDYaNk2bl78qGTbA52KOdGuCADzawQxUMGw6nxreBhXmCvEn-bPoaflA5WtK4vATOEVX1lS4VYuW8aHHoMohS5~IP5fJgO5JtIhp6yakhZWI8nc3QsSUzodgv6Kwsg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.keihi.com/company/",
     "location": "Japan",
@@ -132738,13 +133642,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing expenditure management (household account book, expense settlement, invoice) service / 支出管理（家計簿・経費精算・請求書）サービスを提供"
   },
   {
     "id": "plugandplay-kaeru-inc",
     "source": "plugandplay",
     "name": "KAERU, inc.",
-    "description": "Providing a payment service that can be used with confidence even for those who are worried about the decline in cognitive power / 認知力の低下に不安がある方でも安心して使える決済サービスを提供",
+    "description": "Providing a payment service that can be used with confidence even for those who are worried about the decline in cognitive power",
     "logo": "https://cdn.playbook.vc/media/thumbnails/a0ggncaldpjmexdxorxh_nWO8oCI?Expires=1776779541&Signature=pLwhmGwYlHXkYMMdNul-VQS8g6aEHQmdLAuDh9juq4YOqV3x0bbapha5pXvAg8wnCkCEolefV3MyAxl7f9kBHIun7HIF9FRcRsUxIHQ8zpjv0EE0jD8NcNKkX2x49i8NjvE8ezaoeeNHkr5XRBzQsSgA-twD6x2iQi6MOMv06xpaRlzEBoqf-4DTQf~jouGIQphSN9W8hKutInsxMj502ZxLkakuKwPTF-Q5e7STVKtwVsjWsMTXWR5FlO0dbpQM47UCQhC32HzCDWyv4mjKlBDuaNibdtAHAbWRVj99kyYRQwGqfprEk4LXcu44Wj9nOLlMacEAPAhLWJYNjJmpng__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://kaeru-inc.co.jp/",
     "location": "Japan",
@@ -132775,13 +133680,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing a payment service that can be used with confidence even for those who are worried about the decline in cognitive power / 認知力の低下に不安がある方でも安心して使える決済サービスを提供"
   },
   {
     "id": "plugandplay-minoru-inc",
     "source": "plugandplay",
     "name": "Minoru Inc.",
-    "description": "Providing a new house acquisition mechanism called \"home with growing rent\" / 「家賃が実る家」という新しい住宅取得の仕組を提供",
+    "description": "Providing a new house acquisition mechanism called \"home with growing rent\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/88f2ee05342aae851d0c_HKcVKm1?Expires=1776779546&Signature=iDiUF22xAlQudogyO-1UhvaXeXF~SFQUwlJSWXF7E3zyKVDKw8Pahs4j1zTNVpVzopdyqcpr6T1jAAvzjUb40bJmMBC7Bd~nXnw3SANSyzdd1wrcHGcLn~x6MhawT0st8~UbnsjosilYc2cn9CHk1Tv8itk~zHFXr0wQ07OYHCpsEgVyVb5VAPckIXwQ5uDkFYrZeURvMNbrGjQlqD9l-psy4nQJQu-dQQe7l32ujwTwyLLAkpSmsaa6mUc74x~a3thgVJfnlgZmveV4o~iOhR3x8aomEoJd0l8oyFqxXVMEch3~AvnO5MgNK0Rn2nlfItmjmJLRrpcCX5aYwvuqnA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://minoru-inc.jp/",
     "location": "Japan",
@@ -132812,13 +133718,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing a new house acquisition mechanism called \"home with growing rent\" / 「家賃が実る家」という新しい住宅取得の仕組を提供"
   },
   {
     "id": "plugandplay-mirasenses-co-ltd",
     "source": "plugandplay",
     "name": "MIRASENSES Co.,Ltd.",
-    "description": "Supporting the verses from manuscript production to calibration and review by AI and machine learning / 原稿制作から校正・校閲までの⼯程をAI・機械学習によってサポート",
+    "description": "Supporting the verses from manuscript production to calibration and review by AI and machine learning",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.ai-editor.jp/",
     "location": "Japan",
@@ -132849,7 +133756,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Supporting the verses from manuscript production to calibration and review by AI and machine learning / 原稿制作から校正・校閲までの⼯程をAI・機械学習によってサポート"
   },
   {
     "id": "plugandplay-profinanss-inc",
@@ -132892,7 +133800,7 @@
     "id": "plugandplay-invest-design-co-ltd",
     "source": "plugandplay",
     "name": "Invest Design Co.,Ltd",
-    "description": "Providing early payment service \"LAG LESS\" for corporations / 法人向けの早期支払いサービス「Lag Less」を提供",
+    "description": "Providing early payment service \"LAG LESS\" for corporations",
     "logo": "https://cdn.playbook.vc/media/thumbnails/4d339bba6e65bd45a83b_q0ChjXF?Expires=1776779563&Signature=Og9H1Hslgkb5fm~itxa6MNa2VD5aJ8w~3y6apOptOv6T3P~c5dxyYNx4wzQDpkZnmyVmvH8N9E21bKioOXvIPstT9h3SqADFDu6OvgXBZscrjLAch3v3W1VSCSwnjPJWE9beBhlC2u21~PCbA8W6gZOsd-cgiiPHjpph-mzs4Ij-SjBb7VKKm8HIfsiZcFbxezyPXNKsdgc21JfV59MdW1TZIenhD~CkA8yLoDienRE4zj0aRzJZUnLu60VqQx5fzF01gsv5osL4nSMtFujp~hEk66bqj~kCTWlcgNdtYGybQ2xi4VfFnaJZQD6rFL3ZsrzxxqhU6tWZL8amFu1v~Q__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.invest-d.com/",
     "location": "Japan",
@@ -132923,13 +133831,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing early payment service \"LAG LESS\" for corporations / 法人向けの早期支払いサービス「Lag Less」を提供"
   },
   {
     "id": "plugandplay-nehan-inc",
     "source": "plugandplay",
     "name": "nehan,Inc.",
-    "description": "Analysis tool \"Nehan\" developed by data scientists / データサイエンティストが開発した分析ツール「nehan」",
+    "description": "Analysis tool \"Nehan\" developed by data scientists",
     "logo": "https://cdn.playbook.vc/media/thumbnails/cztixlhgag4vseu4ihsu_l5bkiYG?Expires=1776779570&Signature=LxlPuYesLWXx2Y1YRh2cfZtu60gESuOF0zgbE1evYJZszEJm6mKClkBbTkcodspu-2IZYq5IvOAVb-BN~5cfcX4kC6CKpZxbnjAhRp6zp1M3M0liItcD1YU5AgOFzLMpopxN~YJh7WqOcmmi7ZQF-kie1JGyNjokXxhJMddA7sGyGAMR5ZhHRoqz9idDgF4SVwZGM-kUzJzM~jPAfI7Pk5GRzaCy8GLNnlX7XZNIZd~lYQU4rgbzFVGuducCkQ~kJdVcwa-MpAsHrUwQkSSWxvp36JlYKzkmezgopuXMOwPLZ2zjkvVY6YhZP0cKgTBjD6uRyO2uHk1BvjfafTbo~A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://nehan.io/",
     "location": "Japan",
@@ -132960,13 +133869,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Analysis tool \"Nehan\" developed by data scientists / データサイエンティストが開発した分析ツール「nehan」"
   },
   {
     "id": "plugandplay-nota-inc",
     "source": "plugandplay",
     "name": "Nota, Inc.",
-    "description": "Providing the FAQ creation system \"Helpfeel\" specialized in search / 検索に特化したFAQ作成システム「Helpfeel」の提供",
+    "description": "Providing the FAQ creation system \"Helpfeel\" specialized in search",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://notainc.com/ja/home",
     "location": "Japan",
@@ -132997,13 +133907,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing the FAQ creation system \"Helpfeel\" specialized in search / 検索に特化したFAQ作成システム「Helpfeel」の提供"
   },
   {
     "id": "plugandplay-zenkigen-inc",
     "source": "plugandplay",
     "name": "ZENKIGEN Inc.",
-    "description": "Web interview/video interview platform that enhances corporate recruitment skills / 企業の採用力を強化するWEB面接/動画面接プラットフォーム",
+    "description": "Web interview/video interview platform that enhances corporate recruitment skills",
     "logo": "https://cdn.playbook.vc/media/thumbnails/9650b3734b7beae69684_3UIHzvB?Expires=1776779581&Signature=ovcOUoDG1BvV5hmx1OC-WuJXkY6jMdw4AnCgRZkV8On4ChVA9MqixOxSADNEYHjdC3Td4GWVSxLPKacuuklWijsfDUphyJNXb0fwYKM1yJJt8EKDzQV0F5h0AnkYZY6cs0F0O958PStPMk5YMPrLUq025-muyfv1xCZT1UV7RZHL98sDxN0e05OoY3qC3iTpO39-A-Mj0Yj0~aU4wFCibSezfBvKHncjL8X4Fi4vVGsnstNcFFOSTCs3Uy-Fkn-KsoOE7L~Q8b2IqAWUgK9Dv88as49br9aoo9X2oDoEGq5mC7c3crsII2Jor1e01JdJ9CoyXZDoXl7X44un~jXF-A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://zenkigen.co.jp/",
     "location": "Japan",
@@ -133034,13 +133945,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Web interview/video interview platform that enhances corporate recruitment skills / 企業の採用力を強化するWEB面接/動画面接プラットフォーム"
   },
   {
     "id": "plugandplay-gva-tech",
     "source": "plugandplay",
     "name": "GVA TECH",
-    "description": "Development/provision of Legaltech Service \"AI-Con Series (Registration Material Creation, Draft Creation, Contract Review)\" / リーガルテック サービス「AI-CONシリーズ（登記資料作成、ドラフト作成、契約書レビュー）」の開発/提供",
+    "description": "Development/provision of Legaltech Service \"AI-Con Series (Registration Material Creation, Draft Creation, Contract Review)\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/so6a2y6glcafcbcmxcv5_XV7QaQm?Expires=1776779586&Signature=W1GLyIhKaa26VHcgYUwCd67ANlQhHoTVOVHw1fwBIhIQwfHIvJFGabJmKpAGZkiLEMSKIqT112ZfmRZXnJ5HvoO2Hr2PlWivgNbX2uX5D0JJy0ztoiXQWIb1lhvI6tdY1XvhcQuto0-AoU-Deri-4ilvzpfv1FbzSC864YP-Z98UHuJGBF7iBoqjZQvyxm2CbIJYKy9Sh~~0Av6VZVsUN~IVzvK2uP7HU2MgLH33o8fUEEGcwsg~cZWO94bQHI-iPn~242M5sNAfdhw1r5z~BsfzXYInc1ITqsjb9cLKrTfEhS0qy5UiSgj81~S3kWKyBe-NFOHMcsHcDywE-8CH4g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://gvatech.co.jp/",
     "location": "Japan",
@@ -133071,13 +133983,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development/provision of Legaltech Service \"AI-Con Series (Registration Material Creation, Draft Creation, Contract Review)\" / リーガルテック サービス「AI-CONシリーズ（登記資料作成、ドラフト作成、契約書レビュー）」の開発/提供"
   },
   {
     "id": "plugandplay-loglass",
     "source": "plugandplay",
     "name": "Loglass",
-    "description": "Development of the next -generation business management cloud \"Loglass\" / 次世代型経営管理クラウド「Loglass」の開発",
+    "description": "Development of the next -generation business management cloud \"Loglass\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/30b2316edc1d521d886f_F2E0kZD?Expires=1776779591&Signature=KRI9RXbjJXuvQB4Gb4WoycvR2x5pUWjsvB0wvMRMK1vkLCgbw654iHFR0CuxYr4xAgJPJiPY2Pp7UnaOZ97h3mJrHPxK4V4sGFVkyP5RTKaz78mYyxVx79RcS53Rztr1ajtO7ICkyWM0cSohc1k~QGkMBJwxp3yKHfZMszQZhvD4ZCWVlioTcCC3PqgBDTQ0dFLWx15XW2ygosHogc7t1xM6V~R1xcdl~f-rgS70pz53iMLfFxADFyWwHVeEM-cqBLV4tbCCg66BTO8wW7AOvykSTPL0VcoUHpRigXhe9OYO-vuOCTB68yWiimJ4lZ4ANFGAlhOod8IyTvAaDdqNXg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://loglass.jp/",
     "location": "Japan",
@@ -133108,13 +134021,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development of the next -generation business management cloud \"Loglass\" / 次世代型経営管理クラウド「Loglass」の開発"
   },
   {
     "id": "plugandplay-singular-perturbations",
     "source": "plugandplay",
     "name": "Singular Perturbations",
-    "description": "Providing a crime prediction system based on its own algorithm including the world's highest precision method / 世界最高精度の予測手法を含む独自のアルゴリズムに基づき、犯罪予測システムを提供",
+    "description": "Providing a crime prediction system based on its own algorithm including the world's highest precision method",
     "logo": "https://cdn.playbook.vc/media/thumbnails/b04d14d092c7f13d8630_K7WtBRy?Expires=1776779598&Signature=Qb~UgoGtWTli7vafc2FR6uM1hIdMLFXKzXbkqKhxX9fh8m1oC1suBVIHn2j-A0RUq3grA2VJO0oD9Fn05xTo3ULF5PyK8E-bnekThex23P07L7A-kDvAEgKWHc5eRgDVnTQeRPcsW0~2RM20EJsJ3UMcOkugOI3Tedg6h8Qk~FN~0C5~cEs2dOQYv4ELEXdZ973O6vDKgGl3h5jB3Tj7-eDbwhK4~KmX8fuIk~PX8uzd-aHisXVEGH8NTLjkf7Y0Ctu7D8XbAOiPtUp0A3n7IKS5A5s01rioAK7I7UFGHNjxsznC2hB9rem1t1fEjVT~L7B8HgaJSoZDcP0LT9zNug__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.singularps.com",
     "location": "Japan",
@@ -133145,13 +134059,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing a crime prediction system based on its own algorithm including the world's highest precision method / 世界最高精度の予測手法を含む独自のアルゴリズムに基づき、犯罪予測システムを提供"
   },
   {
     "id": "plugandplay-yamato-inc",
     "source": "plugandplay",
     "name": "Yamato.Inc",
-    "description": "Advanced the credit risk and asset management of financial services using artificial intelligence / 人工知能を用いて金融サービスの信用リスク・資産運用業務を高度化",
+    "description": "Advanced the credit risk and asset management of financial services using artificial intelligence",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://financial-ai.jp/",
     "location": "Japan",
@@ -133182,13 +134097,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Advanced the credit risk and asset management of financial services using artificial intelligence / 人工知能を用いて金融サービスの信用リスク・資産運用業務を高度化"
   },
   {
     "id": "plugandplay-attivita",
     "source": "plugandplay",
     "name": "ATTIVITA",
-    "description": "Corporation (business person) uses lawyers' knowledge to achieve efficient legal correspondence / 企業（ビジネスパーソン）が弁護士の知見を活用し、効率的なリーガル対応を実現するナレッジコミュニティ",
+    "description": "Corporation (business person) uses lawyers' knowledge to achieve efficient legal correspondence",
     "logo": "https://cdn.playbook.vc/media/thumbnails/nhqlesiownkhd3wme2nm_TycHMEC?Expires=1776779609&Signature=R52hJwebgpF0y0b~nW6nFgBGAHat6Cs4-F0E2z4nhj3fNQianMRgYaHYOei-fm6iqRaK57dF0hmphHII85ZOZgcjl1pHG8iyFAV0OsJhlPNdX9Tv3imxM23-fmQ9W-1ui32jqrdjGQw~PMtL-swWd9VCexg1Jb~1bmSXKJHC~~1kaHsjoq1PeXjPGWzrzWgAv2kJYDLsEl11PzSyyM8-vqzxtAm94a5Z9BL4h8HatDHshvj0poRV8sy67b-ql~pyRFaBWatbYFF5xDwrqu0yHblRJaPFIPNRa1i3pDh-jkrzCI56R3yvH9EFy9pvkX9Tqn25UJQwobSKr02tMrUzzw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://attivita.co.jp/",
     "location": "Japan",
@@ -133219,13 +134135,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Corporation (business person) uses lawyers' knowledge to achieve efficient legal correspondence / 企業（ビジネスパーソン）が弁護士の知見を活用し、効率的なリーガル対応を実現するナレッジコミュニティ"
   },
   {
     "id": "plugandplay-alivecast-inc",
     "source": "plugandplay",
     "name": "AliveCast Inc.",
-    "description": "Realize cashless at low cost with the payment and order service \"EX Order\" that does not require hardware / ハードウェアを不要とする決済・注文サービス「EX Order」で低コストでキャッシュレス化を実現",
+    "description": "Realize cashless at low cost with the payment and order service \"EX Order\" that does not require hardware",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vq5hufscdgd4gizoejwz_6PxF0ms.jpg?Expires=1776779621&Signature=jRz-e35-fZvu7Xks0cmbaZlBOJCXzKMCR6Q~IeBdm4VDh491bGCKEQJZdtGRxmZFm~EYeD6T~8JIG2Qp3Onqy1fJd2UEOJK7RWi0b7hj-PvFaOfXrQ8IEJGTkcPrtu2nfD9Urt2v6Vzx04~yEU-r2eTwM6zHEDA-~Zj1WRMezNdReM1jeDylrxmJKdcrmpEEw45A4kFS4e7zHMPWOisxN3OsTeOcARM5ldCikI9hrvRku9fGLYx~FV-xdC3d6t7p4-dSsbf2ODdy5XqGF3xLMxt8ixiI5KjJ9olF~bQKrB4DG2P3VIHMMRfWT~fPrU2OFfgLtph699HUpVGRjE-7GA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.alivecast.co.jp/",
     "location": "Japan",
@@ -133256,13 +134173,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Realize cashless at low cost with the payment and order service \"EX Order\" that does not require hardware / ハードウェアを不要とする決済・注文サービス「EX Order」で低コストでキャッシュレス化を実現"
   },
   {
     "id": "plugandplay-crowd-cast-ltd",
     "source": "plugandplay",
     "name": "Crowd Cast, Ltd.",
-    "description": "Realization of expenses and improving accounting operations with corporate prepaid cards with no credibility examination and credit function / 与信審査不要、クレジット機能を搭載した法人プリペイドカードで、経費の透明化と経理業務の効率向上を実現",
+    "description": "Realization of expenses and improving accounting operations with corporate prepaid cards with no credibility examination and credit function",
     "logo": "https://cdn.playbook.vc/media/thumbnails/tfiqctsn3vfytm5vlys8_cKjOl1l?Expires=1776779626&Signature=FvtHqNQ2BO4BaF3NzeuNfNWEyxtwa0yc2TfF4sZ-wCo9iN9nxq-cZEtz5iUmTmFphxUj3s7BOqDeYmHyVOe46I9Ne~KkVwrzH82peZXJu4uHMdQwoXQdPb5JU74CHNng1aYpzykY67i-7PlpFzI99HYscBxL5uAubdsl1uQCmY8qqixz5138ubat3NnImpIKJO0de2GCUgPR0p6cN2FhnsP~orfYnBQKXstj55ip8FcXHcgU1g7lyIacB5gDTXEvSVPGN34ucmo5QoD3FJBRDnqpB0fYto6PF8gd1bov2DtxW94okFih9yaZPiy2AQe~1ELHL71Bd~Dit-PBne4IlQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://crowdcast.jp/",
     "location": "Japan",
@@ -133293,13 +134211,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Realization of expenses and improving accounting operations with corporate prepaid cards with no credibility examination and credit function / 与信審査不要、クレジット機能を搭載した法人プリペイドカードで、経費の透明化と経理業務の効率向上を実現"
   },
   {
     "id": "plugandplay-real-world-games",
     "source": "plugandplay",
     "name": "Real World Games",
-    "description": "Local revitalization solutions by \"unique map engine\" and \"location information platform x token economy\" / 「独自の地図エンジン」と「位置情報プラットフォーム× トークンエコノミー」による地方創生ソリューション",
+    "description": "Local revitalization solutions by \"unique map engine\" and \"location information platform x token economy\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/pulg0izamosaahnj2row_wg34Frr?Expires=1776779631&Signature=MaBM44zANzwyAG7OuQ9OWr~FBSW4HO40DVfo6WX8KZhQDJAwxxsPKMAoSYwsfpEEIMfqX6Gwr7DnYNyswlfck31adEhzMfhmaYtlFir~VfIwfneOAZRYtvbcQmjTaOWwioosZoUfPaJtGgSloU-o~6QodxfG25m1PyB8R24rtXIB7WevKMcX64dZXLzO2N1sTjKXCbGU3cCywer9lk7znVLHNbgl3x6sgcR9m2YSbRNbagZbxHA9YMWarqvLIhA2uGyCzPYRYPTH5MCsBF3YaD3xax-lohQKAZ6dK8aCiPQFhCIElZW6gAJ7pMHyLR5jWY9NhpRaOpcxRJCRhUl-yg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://realworldgames.co.jp/",
     "location": "Japan",
@@ -133330,13 +134249,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Local revitalization solutions by \"unique map engine\" and \"location information platform x token economy\" / 「独自の地図エンジン」と「位置情報プラットフォーム× トークンエコノミー」による地方創生ソリューション"
   },
   {
     "id": "plugandplay-restar-inc",
     "source": "plugandplay",
     "name": "RESTAR Inc.",
-    "description": "Providing a one -stop solution to the online real estate platform \"Remitis\" real estate investment business / オンライン不動産プラットフォーム「REMITIS」不動産投資事業へのワンストップソリューションを提供",
+    "description": "Providing a one -stop solution to the online real estate platform \"Remitis\" real estate investment business",
     "logo": "https://cdn.playbook.vc/media/thumbnails/cd40262681bf62765abd_u83N8l8?Expires=1776779637&Signature=oez1SC~L6kwthnp0cr96GeBq9MEO--x8JkQ~L5iMp8Qqg0c~T8ciE0baFO2bAlelCtfvQ6JIGSP-7dxH8Vv-0TiFwMBUcld4hBt~eirc9cI5Xjknx83RUdwjskbkqyHSWeKxGVJx-~6y-8FA1mp~Bg~-oCrTN33d-f3tB48fPWG-Y56vvaqVIjnB1UMqh4eLs3DlGh3I0-iQqd6LqgwUt8MV~bvoCJVbSf5Wmq3TGXDdVtd-gB7FPh9OgjuaQRZqph8zx7EDvjMWrNLP00Wd5EotsB1ElS2SxYbarWLkeuy~y68MINI1r2P3dBZw0NI7PPDyizcpjGCDpwPUoOlgXQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.restar-inc.com/",
     "location": "Japan",
@@ -133367,13 +134287,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing a one -stop solution to the online real estate platform \"Remitis\" real estate investment business / オンライン不動産プラットフォーム「REMITIS」不動産投資事業へのワンストップソリューションを提供"
   },
   {
     "id": "plugandplay-smartplus-ltd",
     "source": "plugandplay",
     "name": "Smartplus Ltd.",
-    "description": "Securities Business Platform (BROKERAGE AS ASERIVICE) for business companies to enter the securities business / 事業会社が証券事業に参入するための証券ビジネスプラットフォーム（Brokerage as a Serivice)",
+    "description": "Securities Business Platform (BROKERAGE AS ASERIVICE) for business companies to enter the securities business",
     "logo": "https://cdn.playbook.vc/media/thumbnails/yxxutww77r8cnje1zqg4_R2KAiBf?Expires=1776779643&Signature=i0F9qv~MCozLe29kHAZDtZwW~BEmYWP2fmusHK7GZBfBdXbtj6-k1cmsTUDZXVEwwZHT9OgQj5LvQgqzJehnWELNA6Y6JniEOBJyFsX6Jc5ZJnPAdO1V7UEbAnW5U2jDi65ekvbe52PyvSGEseXfd7znGPoUBaEAFWYiCmesCvjw0mYfwdjq4-hhTvJida6dF8mgOOKZAlND2MOyD5r65B3Ij97iZ9rmA4lSKEPvH1x3xvwjqDXaIntHy2c3VVOMk33HmnhN75h80CKPBB7-1WQNtXemzIPTVet7A6ax56S081di1L6BSuuyV8lE5mKYkIwTp2diqJJcGMFABkLN5A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://smartplus-sec.com",
     "location": "Japan",
@@ -133404,13 +134325,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Securities Business Platform (BROKERAGE AS ASERIVICE) for business companies to enter the securities business / 事業会社が証券事業に参入するための証券ビジネスプラットフォーム（Brokerage as a Serivice)"
   },
   {
     "id": "plugandplay-souco-inc",
     "source": "plugandplay",
     "name": "souco Inc.",
-    "description": "One -stop search, reservation, contract, and settlement on the matching platform between empty warehouses and shipper / 空き倉庫と荷主のマッチングプラットフォームで検索・予約・契約・決済をワンストップ一元管理",
+    "description": "One -stop search, reservation, contract, and settlement on the matching platform between empty warehouses and shipper",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rv5jlfr7hmluz5yb2pzh_eTJQHX4?Expires=1776779649&Signature=gfE0IkFw-xer8JP8EeS3n7rUO6rd81Syn6EEAroVg2QHWElkMgszAP8798hJohkWmEUrEwy-BAXiJhfcI0fkktVCvr5mFvMR2kxFJ0P3uARS9r-t3~HolmvkTz2c51TAcNx8n8ZmHh6cMD-qCgxdbuTetHYt3Eqn-XoMEI90b21DWmNJPk0nTU0NJck5D0yiAoXOLhTydTEaceAuUJHbZ3VHVzBdHhHC8fD67taxPUKefguDk5cK3A4uTPpx0FNzdkNdpad46FEuPQBaN7aB8ANTf1cpgPNm0HYmeoq-7lD6sqNCcEDNXKDypzv8SnOLHIrcuJYbsIUEjy6Fk~CBQw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://corporate.souco.space/",
     "location": "Japan",
@@ -133441,13 +134363,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "One -stop search, reservation, contract, and settlement on the matching platform between empty warehouses and shipper / 空き倉庫と荷主のマッチングプラットフォームで検索・予約・契約・決済をワンストップ一元管理"
   },
   {
     "id": "plugandplay-standage-inc",
     "source": "plugandplay",
     "name": "STANDAGE Inc.",
-    "description": "Trade settlement service by using blockchain. Build a next -generation trade infrastructure for SME and startups / ブロックチェーンの活用による貿易決算サービス。SME やスタートアップのための次世代貿易インフラを構築",
+    "description": "Trade settlement service by using blockchain. Build a next -generation trade infrastructure for SME and startups",
     "logo": "https://cdn.playbook.vc/media/thumbnails/1b42b1ac141860601165_2F4lMgS?Expires=1776779654&Signature=aPV7yqBvrllB-ELybGA4M4leRJIr~1ZN~6hpTNkdiBBa3nYMGxmH1ZOTTpReb8eN8NqsroB0cWrjvQJ~ISUpkVhiBP9NWskYaID~YVrKK7odJNy6gtNC~vjfwCnGybCgi9JiA6blEwQ7ovkiWUgH4sIkTNwa57bE0xjcUhUOkRW5HRqlsRlI2vbWWTgerBZ5rqSAZy4SBKzWfrteOBY6SMRRenv89R3CzlwDIxLuaQtFhUiJtQybCvrW6RCnY4NtbLOgOV0Lb6fEeicVY4DyLBBoYEVwI-XuR7dlaQhpLR0Lps1UV5zaN~D1JLE7Rwm798NlZFwcwGSFBB41E2waVA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://standage.co.jp/",
     "location": "Japan",
@@ -133478,13 +134401,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Trade settlement service by using blockchain. Build a next -generation trade infrastructure for SME and startups / ブロックチェーンの活用による貿易決算サービス。SME やスタートアップのための次世代貿易インフラを構築"
   },
   {
     "id": "plugandplay-gaia",
     "source": "plugandplay",
     "name": "Gaia",
-    "description": "Development of system trade that applies machine learning. Development and operation of the Foro -Marde Platform / 機械学習を応用したシステムトレードの開発。フォロートレードプラットフォームの開発・運用",
+    "description": "Development of system trade that applies machine learning. Development and operation of the Foro -Marde Platform",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c5f962d96b276735c55d_XuVT6sP?Expires=1776779666&Signature=fIL6XUt7E9m0cmW9E8RQtkNUjM6TUrNNt2zLV31-Rs9A4JX7Zr0C-Mdmfp8x1O49TjpuOYps8bZIP9tnZgeXMVvu97Q6dL9YLyJOzfF429T3GwaUYoARnBiEbPnUr4JGUdtkpp7QyCb-n3yTqwweE1snNZdBQnQvSidWhO~mbmBti2WkjnNpIxajlN6nCkYqdiEdmyShm9mxDDjS61BUuBM5qyUcJl7E4mcy~IivfHUwCbyNdts5CN4RHvNsNrOdmHg7vHQ2aWMqqnjNq~C7cih4n31ZvHtYJXNo5knhJfzMIVZ7noDkHWJTP6Uz5a92mJCe7uDlXJx7seOjIYVVMw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://gaia-eve.co.jp/",
     "location": "Japan",
@@ -133515,13 +134439,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development of system trade that applies machine learning. Development and operation of the Foro -Marde Platform / 機械学習を応用したシステムトレードの開発。フォロートレードプラットフォームの開発・運用"
   },
   {
     "id": "plugandplay-ginkan-inc",
     "source": "plugandplay",
     "name": "GINKAN, Inc.",
-    "description": "Eat to Earn model token economy type gourmet SNS \"Synchro Life\" / Eat to Earnモデルのトークンエコノミー型グルメSNS「シンクロライフ」を運営",
+    "description": "Eat to Earn model token economy type gourmet SNS \"Synchro Life\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/y0l6yp35t1vtjzyb1zyd_e1kyFVZ?Expires=1776779671&Signature=JTNHGVvwd1QwXmZDJolo9ZxvhD9y2HePgeu2cJAJwG1wRtM76X~hY4tD6~EkyfPhZ3y7TYmEF9iuu-G8xgfk9--swLT7fUUExLuNqLGgqqJ~ldOa2ir2C6vHzyHpS8NKyc29QOrH3TV677RMt2QXydHAzpk5xb1pbGHIc56J6yP5RbH0MZ~rcbQLSb~4IiE7-kEgkURkcMu-WjFyYvKM6FrYlFmSdQLErULXAyCOS9BYOOYnggcV93k99w-~J0EzraOIRw38XMkq1t~2ixz7NfWEXeA5CEvi3q3yIEUPLJdA0~OTX1Srdys6~mbVrUEftEojCSjzgje0NC2JQe3sHQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://ginkan.jp",
     "location": "Japan",
@@ -133552,13 +134477,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Eat to Earn model token economy type gourmet SNS \"Synchro Life\" / Eat to Earnモデルのトークンエコノミー型グルメSNS「シンクロライフ」を運営"
   },
   {
     "id": "plugandplay-mint-inc",
     "source": "plugandplay",
     "name": "mint Inc.",
-    "description": "Services that anyone can easily issue their own tokens and automatically attach tokens according to purchasing or share / 誰でも簡単に独自トークンを発行し、購買やシェアなどに応じて自動でトークンを付与できるサービス",
+    "description": "Services that anyone can easily issue their own tokens and automatically attach tokens according to purchasing or share",
     "logo": "https://cdn.playbook.vc/media/thumbnails/nkzwdeqgodkpq8virctr_Vldzcbr?Expires=1776779677&Signature=fSuRanVANwMwcDREh0G0jhQVUT15HXWr2XeHfG-U0LhCJEfYc9PIe23hO7Ynr9tFtrnXnjD2nm5l0qxyi70oeF6d5ZOFkvKUWTvW-MEImN1LeTeKPCk1xk8Tq6yhnw5UVSElG-amNs2z4PDirRZEIFZp9ika5Zxs9G40cFr2O9hDyJcFa4Swa~7IwpyenXxZLwZu1J845qwqSIB7HaG-7OY04-oPG~M3k77oU0cIqZwu-QMPUXKjHCNq322eZCbF1gPpJwbLWbcZc7jk68ItU7xxUgmRrn1EvNwzDHh1wqBxD-8HGhN6LfGUbmwoANb-hugsQN~rS7heSkauZo~z9g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://themint.jp",
     "location": "Japan",
@@ -133589,13 +134515,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Services that anyone can easily issue their own tokens and automatically attach tokens according to purchasing or share / 誰でも簡単に独自トークンを発行し、購買やシェアなどに応じて自動でトークンを付与できるサービス"
   },
   {
     "id": "plugandplay-a-n-lab-joint-stock-company",
     "source": "plugandplay",
     "name": "A.N.Lab Joint Stock Company",
-    "description": "Providing solutions for automation and efficiency of operations with image AI / 画像AIで業務の自動化・効率化のソリューションを提供",
+    "description": "Providing solutions for automation and efficiency of operations with image AI",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c75wi21tbfj3civ1vbvj_m3GUTKU?Expires=1776779883&Signature=QPX42dPNrYnBrg3RIumHUOspm00E58fpEURUXarKXkvtCZ55QNLoBGd6emAsl~pmrtL66-kb0Im5vEivth~aDVfDam7T1~sGeGnEjBds5xcyOD13bLBswa2QkoTxqOiCfvLe-Y1SEE98mwqpyZEGtr0AsnJjAUKI~BYzLS7k7WnKBn5B0aRMjGYIOdXnoX473DTXGyhK~Kl34t0HF~65drdbYPUX-RjqybpyX-BIPUpXAxIpixgGvcxsjby38sOJ0~sidKUm7fHubGblZhF3LR73U3xFzamYakM0vRwWRCr7d1POAL9nuA7c-Wdv4Iw0qQZMbEh-nCobqNGw5BS85g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://picmatch.anlab.jp/",
     "location": "Japan",
@@ -133626,7 +134553,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing solutions for automation and efficiency of operations with image AI / 画像AIで業務の自動化・効率化のソリューションを提供"
   },
   {
     "id": "plugandplay-3platz",
@@ -133779,7 +134707,7 @@
   {
     "id": "plugandplay-hijojo-partners",
     "source": "plugandplay",
-    "name": "HiJoJo Partners株式会社",
+    "name": "HiJoJo Partners",
     "description": "Distribution of unicorn target funds",
     "logo": "https://cdn.playbook.vc/media/thumbnails/sq5y3jrsezulhyksjomf_0vUx7P8?Expires=1776781039&Signature=JzIU4e3aZp1lhZx9ISjgZhfdzY4iyfoZ~DIEVo3x~hIZZEuFxNsQgR~Ew9BUNGThm4-re~zWs~S8mOUCYbEusLtQz8cql-KWxSR8M4KQIKZz9A-wXMSCr4ood4YL5vohuVnmb382cZpeH9cXVv-vixojzfmsOoETjlmtjGmKH9TioSABC5NXb6bLdSs5ck7RJWJjV4rqbcncaOrBM0w35L5YGrFqVvXu-53aIli3OoRr0M0YjwPsHmUwboJKwEfq59frJXHVsATnkx5AXGudb8Yuvs-DQ1bBBtEdpVvHrYovSR5856cnVENrOptJzWGg7Un7PA9sDeJlBxlzmvhkMQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.hijojo-partners.com/",
@@ -133816,7 +134744,7 @@
   {
     "id": "plugandplay-iyell",
     "source": "plugandplay",
-    "name": "iYell株式会社",
+    "name": "iYell",
     "description": "iYell Mortgage Platform consists of three pillars, Media that can be used for marketing, Technology to make the procedure more efficient.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/hfbxb8cwjsfpxoth0po1_T4B0dSw?Expires=1776781109&Signature=JHqrtDGHEuDzxzJ476xwN125kWjw8wrYeIxWFPMLMzF8GRI-V~56xl3z0izUA7mMmV-18tbniy9FK8QgeLXNwv5LfYPKAon2IR1LQA0Yb2NYAeRe3ddypIe5Ay1xhknF0HP103nYUyFv3GpRgRtz8jxfSUgFe7Kw6aguUmIZv~N~Z8ulQTAuTwUUdIke3I8s~il1nGwgJJUPUG2SuDNhKGC8vm~c-CJpcKTKwttiSLIL3zdSSVnFImlRUl26Z8ia5c24hg2HvErETSiazZu0qJHQdYtpgQislWJ75HfgOYHtEHbLzCsbJPocZ2ZrTxMP-lCntuY2Ogr62MxNfqf6aA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://iyell.co.jp/",
@@ -133927,7 +134855,7 @@
   {
     "id": "plugandplay-ncino",
     "source": "plugandplay",
-    "name": "nCino株式会社",
+    "name": "nCino",
     "description": "nCino that offers an integrated platform for cloud-based banking operations.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/fkf0s550x6yqxm1eiau8_7W1ytgC?Expires=1776781229&Signature=GgzlHzA~01zEJ31LtshxFSZK0s73c3E0SLeTWkZG-VhDC7FeDcRySwTDO0Xt0FuhQ~5yzCXWjbEHo7UOVXyEoKWMcmCZ~jhQFs0oGfetftss7ppaXB4gbegSwXkeVKCSkFFzHqJlsoNK5dQvYtI0Qnlt9WiL0wpnP9P7Qc1bD0tNxMe12yz-C1QPbX3yL0ug~CVfPrgj7BPbaj1Apc~i1DGGjETxurZqzd3ch-cRkD3J957oc25l~QTA7Jf6ROT5AHHrxjRa1ruKS46PSKIH4j4Uf90juCsuc7sDCdbjLBziIcvKPd6YOCEG6mzkD3GkcNSV4Jpo5fnLQH13nHhjww__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.ncino.co.jp/",
@@ -134260,7 +135188,7 @@
   {
     "id": "plugandplay-xid",
     "source": "plugandplay",
-    "name": "xID株式会社",
+    "name": "xID",
     "description": "xID develops digital identity card applications, electronic contracts and electronic signature services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/njt52g6dygciwz1iizwc_MLCWbzK?Expires=1776781757&Signature=SnbsgW8HbF9hQ6z8ZOIuLtZtMGkGWP1I2jB9IWCIvSoRdkK-IPYu1tWJXSZhWPhUVlYsIeOQxdJ0F1JD4XsATWUMvJpZGBorEMlwlqrNV~SRzBomsB0LcKDfsNBEW1jMjC-DYpAH50rmnuPHl-dDDBljkjQcY1gHeJDTdzJrOyEcRTVm19trVUWG6AP2hNHkGY42MYEnnhKczqh5zYNvGt8uzkhqroBXcBdl9Z0OLMA94LuPujryJTl8G3KLT~EAiaBFuevs5MqS0peMKIZHUmFnsL7TWvZWw~NiDt-aIY~BzH7zHkfh6hj2hK4E58LYmKUkrn9I9W0~j5vEx6Ms~A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://xid.inc",
@@ -134630,7 +135558,7 @@
   {
     "id": "plugandplay-unknown-integralkk-com",
     "source": "plugandplay",
-    "name": "インテグラル株式会社",
+    "name": "インテグラル",
     "description": "Integral Corporation based on our strong conviction that a relationship of deep trust between capitalists and management",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vtii8nrkphromyknp6jg_aoP9oso.png?Expires=1776782088&Signature=ONXlLAKHPyVi~M1Q2yMkgi~kY-YqBXLznEiM0BTE9HvDrdE5Z7pUu6KB0wT6bsYTOAAqCH27Mkyd4o57Ul0FmyCL7CGEebwcDqQKsaJ13UxKFP-hHCKj8D4PHsCFX4fceZbat7XxPk5LUFnRPPNXq46Z30xqCGeGZAmHRjb0RkmG5ILUEA-jO9q6ae24NB~4lO3LOiUx0CdaAtQQOq6Yp05Hro75VQiT0wv2JlcdLymRlTpF-251mnLnok9avj0Wcwwe8vTl4ci-4bE-aeD-O2siOWaIbCuJwW3Dqs1e3pTQUloCBxzBG8WuotWgKUuAAl37S65Q94pF4P~gchWXMw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.integralkk.com/",
@@ -134889,7 +135817,7 @@
   {
     "id": "plugandplay-unknown-commons30-jp",
     "source": "plugandplay",
-    "name": "コモンズ投信株式会社",
+    "name": "コモンズ投信",
     "description": "Commons investment trust specializes in investment management business and sales.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/da2ovmmhxjjqvci6ed8u_uw47gMH?Expires=1776782473&Signature=TPE6jZK88nBs9qg0h0tZ-lGACUtdHPhQfUh5Yn9mjuCxO~~66HSedPfJ1zPPPmq0PJ5FTJEvYOdZu9HehUsmuFIdmAoA-jacEAxS6iY4254ldPPT-noiIDKXVSbb7gDxey6w0T8UuC66jetlaC8fXTv-33jbSL2MmHivuWFhEh0NOKfO1LM5-GKBvBjOJ8oRKNHCheOx9ZGs8AowoZC8eOu6Kk9uwxiZJBjWMRGmcOplleKoX~MQKcd61MPIHwYpisvmDiA91kvfyfFq8IZVyKrKga3JP-b09WRiI6Q8S7NFKPv4hAlWZ6jYxg9mmh0FofcUqIWNwqlhDIjvi7auag__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.commons30.jp/",
@@ -135111,7 +136039,7 @@
   {
     "id": "plugandplay-unknown-nudge-works",
     "source": "plugandplay",
-    "name": "ナッジ株式会社",
+    "name": "ナッジ",
     "description": "Provider of financial planning platform designed to create a financial institution with new values and behaviors from scratch.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/yzq3htv7c86cv27jcgui_W5bbCoI?Expires=1776782903&Signature=GPdyWnNXsFeXJGgtrpjUcbzX61tw6YrMaFlh5T3KxRFVyyf9-lJPur0EjfhY5EBXeu40EXGtaeFL7sIKbFnL1wU6-armEfJbH1RyEJYMgXjRhLBJtiuhG3EtbSWFzwKHxda1hmjvSCCyg0yUkspI~BXjbjxzuY7aWDrapCvUOEusx53bu~gJ86DPFNmLjGlHOZ9CV5M~pZN-YFWLQ-1QYvBAPSaJaA8DZyn4ku7~X8Z56SCIM~f3auPw2DfajmEHcg5UNdx7sTx-bpzAJhxI2MGOh5PUqHK-D0v7Cgni3cEBucJEgeiqwU7hp9e2ax6Eb2-zp9lGNwF83Qn4XE~3zQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://nudge.works/",
@@ -135222,7 +136150,7 @@
   {
     "id": "plugandplay-unknown-forstartups-com",
     "source": "plugandplay",
-    "name": "フォースタートアップス株式会社",
+    "name": "フォースタートアップス",
     "description": "for Startups primarily engages in supporting Japanese startups.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/qdu6ob0izzywaymutr8e_JCn0VJ4?Expires=1776783082&Signature=aRLCq73VLpctGfAqXrAsiSTFZLUfd3xqPpibhXeNhPchsqIq9D2Kbbf-81eYjwRct2mqnDvizP765cE3k5mdaiZdnJTfy5Q~tNTbsryXfFnPyCvfFyk9OtUfNSSUZ~Bbjk0~Bv2EVr20Sp7J1DVq1dcpPJCVnoafCWWtWy1IeHk2-fGLhp8sHtJgLoCc~fJKw-fhRoS~B90VZxzjEp5Zh~3~UYAMiyJiWIFff1Vr3bnv1h70bErSN1dceFgFYYE5URpRC8h4IBQzE~e54-YKFCEO6cBTNLLuXJANnAavyzC9cue-WYCkqRjpE2nGVPM4cZb3JIE~5xs-hpQmOUfhxA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://forstartups.com/",
@@ -135518,7 +136446,7 @@
   {
     "id": "plugandplay-bitflyer",
     "source": "plugandplay",
-    "name": "株式会社bitFlyer",
+    "name": "bitFlyer",
     "description": "bitFlyer (https://bitflyer.jp) is a Bitcoin exchange and marketplace.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/xiawmwq9sr7nxy2tzsgx_toFXV5Q?Expires=1776784043&Signature=OVGUrsWuiTTpIjLuY3tZZnMtmCm35FPRWGm-MXE8KW041z0WKCCx4Kf-88~CxzlayCJxqRYLdNKjn-zYQGHV8HIY7QDUdUgty8Ry0wFeN~7eNhp1NlA4NlAxQKKzNWRulaGEc27~s2xPBEXzwucjircSVQa68HVaMf08aEdMm1YkmDUTiKyTsJk8TGvHBrSpdMzrdjH1Pmz7Mm1FDHhlthExjV78cQmUQ8iho04xOvEer8jL~pgGTPuYkyLDjhKXi-8Axh5MnggOwCks9zq19a9GwTr8wAeOTjgqLsYz9DOkc46cczpmI0cICjCr7Ml3rrDSI1oSPRSZRSbYT7qVSQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://bitflyer.jp/",
@@ -136059,7 +136987,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yusuke Yusuke Sasaki",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuki Yuki Yabuuchi",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Russell Cummer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/paidy",
       "twitter": "https://x.com/paidyjp",
@@ -136079,7 +137023,8 @@
       "500-exco"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-exco"
   },
   {
     "id": "plugandplay-pring",
@@ -136903,7 +137848,7 @@
   {
     "id": "plugandplay-unknown-netstars-co-jp",
     "source": "plugandplay",
-    "name": "株式会社ネットスターズ",
+    "name": "ネットスターズ",
     "description": "NETSTARS the purpose of delivering services combining Japanese technologies with Chinese technologies through the internet to the world.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/2aee392798c680a6b2ee_e48NF5Y?Expires=1776787665&Signature=gZHgH8NzJzoqiLoAg244awjktB8d2ByO27julcwqPw5lAe8Zeg8oXYHJzGsgoVjmEabZJt3L0AKkwly971xP6eTHG8NRfJQktIV2Txl1XJLv~onFi4MUESZ-KmG16U-gmt2plZd3DgfKiNZgTIQfBkxYa66vZpRo4eBHng0PQqb3oqxhJZC2axwQbNzBPCwXasqgm1~kckFbJmHQavusQxgti0-TogZWPIKZ0tVbzNOXZbHetg0nBLTvGBwP4EqzHFe7bMnAM8esqII9nL8fQoJFjew~~i3XDZzodNrl3ZZ29JO9J6K6Gssu1PWWLNhfx~AdiG-FVkDU5GIVFob-IQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.netstars.co.jp/",
@@ -137162,7 +138107,7 @@
   {
     "id": "plugandplay-unknown-paild-io",
     "source": "plugandplay",
-    "name": "株式会社ペイルド",
+    "name": "ペイルド",
     "description": "paild is a software company that provides cloud-based issuance and management service for corporate cards.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/evu2rjqraml8k2w3cmcf_EQuF5ZK?Expires=1776788163&Signature=B3ggk8XohdG2phL-F3ZZYVlUUk7W4xqN1rVjakrfuxeP0ijb9bwX-CUl1Z6WH7MWfY9J5S-YovPxsJle6hq103N-Z201jwKg9gI0Xw44XrBOgLsNsoOzMecqR0nJOkZkLn7hf8rUrUoA3DWo7zbh-4nDICRW8Yvoq6N~-qwftonJ01Dx4GrSEL-6c3-alfNpQwNo6SdlXe-Pv8lu9C72ckOdOqzXyYlXwL8Bt6JaEc~iqohoASaRvOquA2hjU07A~ua5VSJElahFLGWohDRx1kizfCXZJSn9Q1et~7l2p2sdqWrY-oS1hWgdv5sTWKxApFvxkeqzuqrRrp1vHYTfvw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.paild.io/",
@@ -137574,7 +138519,7 @@
   {
     "id": "plugandplay-unknown-kochi-bank-co-jp",
     "source": "plugandplay",
-    "name": "株式会社高知銀行",
+    "name": "高知銀行",
     "description": "Bank of Kochi contributes to the development of the region and the improvement of living with unlimited enthusiasm.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vccvctbusadc8huctn6d_STq30p7?Expires=1776789086&Signature=JZ7jx0VuGvc4xBbHe6xFlxx7HgL1cYuUBntiGY8YKYCRbXWT08Dg1bGqNmIhMKTcTvTBTjBwoJsEDWEgAUGYMzxTXBFTjwOdaT9OX5D64WzZ~8zQ0tfauywvGVotD4JmHPb8k8kunBBXyyncvfjwrxVGnHFer-lnvR8bRCUpbYsy~fzoRsiUtEX9iZJx1WDn401R-y-Dto6mKeCrdZqp8r1LH24iDfUzLPUgwvhd7Mi-CViNtyBLjVzzffl83toUlrmlJOvjS543QxKQLi~2Tje2XeRCD81ufvtRUe0dcjWaq1-9A1HIZe-xabrUZDfIr-VBBkRPG72ZXzU9hBu1IA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.kochi-bank.co.jp/",
@@ -139536,7 +140481,7 @@
     "id": "plugandplay-crezit-inc-crezit-jp-3",
     "source": "plugandplay",
     "name": "Crezit, Inc.",
-    "description": "審査結果に応じた与信枠を提供し、借り入れすることが可能となるモバイルクレジットサービス「CREZIT」の開発・提供",
+    "description": "CREZIT, a mobile credit service that lends within a limit set by its own assessment.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/cvdp1yzh54oeufzc1qlv?Expires=1722943084&Signature=OPaVHPLdCADrVNv7ta05E2Lx5nnf6di0jpqy7sxq2GpuXCJpOMlE0rQIq0pR0t8bp~oedDD3ey32VxfuU2rtQXwEX7ppTlbQrAdw-rXp5sa~hOlXczMifoz44mep0aSLzRFp9mUhcAQToloDDfOy-hnpC7QuYQJM5MGxQIgUuKnOLjtRoHbQyKiGPKPY5j-Me~6cmeoz~gtWEgCJaorZ0U7pVenTQ29gzD9Vg4zbThw0hGGJqxVIjvlsioKY8A5~FKjmLuTKKi3cZ04uqafY1XVACNTTN824D8ajzYo54E7w-8-mwiDZjw03fuGJ7fbJiXpdAOff2XZhfPEZh3tEwg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.crezit.jp",
     "location": "Japan",
@@ -139568,6 +140513,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "審査結果に応じた与信枠を提供し、借り入れすることが可能となるモバイルクレジットサービス「CREZIT」の開発・提供",
     "sameAs": [
       "plugandplay-crezit-inc-crezit-jp",
       "plugandplay-crezit-inc-crezit-jp-2"
@@ -139576,8 +140522,8 @@
   {
     "id": "plugandplay-luca-luca-inc",
     "source": "plugandplay",
-    "name": "LUCAジャパン株式会社",
-    "description": "オルタナティブ投資プロセスをワンストップで完結できるデジタルプラットフォーム「LUCA（ルカ）」の提供",
+    "name": "LUCAジャパン",
+    "description": "LUCA, a digital platform that handles the whole process of alternative investments.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/12_LUCA.png?Expires=1777548171&Signature=Vy22pGvSndF1XXxi98tcv9yufM3qHK3-rfVRyZvUJbQ2T9Snh84nN-~KnoqLdVQkmUHLTp8XyG~Tt7iEGLq2X3dwMyXYnJYEJIPEoqAdF2aMT536FZ~vdzej45XMXDuBN5fzlwLAQmsA1R3PZFcCyUQXB1QvnB4cAtIxN~rtL0HETJLJ~4~3ERUlD5pAvRuRdVogeR4Li5z6xKh2StvEPYP792JRg8ulymxGCpai5Fgk4DNWdzuEIfMez5eBFXBuTXjoqumTN2FvUEpVP6~D13LGwluUgwvgak~SOwo55NZ2xz-qN2Cf9vQwR0BSiKtVWfcif6g~tnld2bpPWE8IHQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.luca.inc/",
     "location": "Japan",
@@ -139608,13 +140554,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "オルタナティブ投資プロセスをワンストップで完結できるデジタルプラットフォーム「LUCA（ルカ）」の提供"
   },
   {
     "id": "plugandplay-yoii-inc",
     "source": "plugandplay",
     "name": "Yoii Inc.",
-    "description": "将来発生する収益からいま必要な成長資金を調達できるレベニュー・ベースド・ファイナンス（RBF）を提供",
+    "description": "Revenue-based financing: growth capital now, paid back from future revenue.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/13_Yoii.png?Expires=1777548877&Signature=ismVKB0svzAh2HMeZTmSFiWYOeGjHfe4FMDzxkpAUrpa5O6oZf~4eogovD-CPekply1DD4~3WA8dFm1kfvAfzXmlaN7vJBEVhusB0eHBQwCPYOjCvEA0rYXEUtB7jSgfwYWInmzXJWGxwADw21rA81hCtlGcqugq0Vozzj-9sXivD4XYvG0RYdcwpkNBdMu~dnszOe3D08NC5FIzT5FXs1w3~Bm2Q5MuBYtOncrs3f8K1rk6Hzy8IzHne805yzWqT9oypBLUdG7ef6r5adko8wSLj2LT79gF8JoyfcRZa0X9Ct0QDXpoZUIMWtebPx0jABnS~1Km2TAdR62kBeI8qA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://yoii.jp",
     "location": "Japan",
@@ -139646,6 +140593,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "将来発生する収益からいま必要な成長資金を調達できるレベニュー・ベースド・ファイナンス（RBF）を提供",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -139653,7 +140601,7 @@
     "id": "plugandplay-tokenz-tokenz-one-2",
     "source": "plugandplay",
     "name": "tokenz",
-    "description": "スマホアプリを中心とした、アプリ課金の新たな決済プラットフォーム・マーケットプレイスを提供",
+    "description": "Payment platform and marketplace for purchases in smartphone apps.",
     "logo": "https://cdn.playbook.vc/media/tokenz_lockup_ink_MkfUhFE.png?Expires=1796232952&Signature=WGiwVMJw8p589zo4mGIjKj6WFJ7GZ6Fo4DX-rf-fjc2v6wT~OUmCqou2~nORCs3cTHtB-sCBhW0cku-vQKnwv3-k2RtCVzIqMmvWKKblnyJuHD6h8qDFiI5XmhmS4W08-uljbntTtUZQ6GG8FXFF4noaVkHQOBzJvklpClcyT4E~~5XEUpx9bd86jtGbuRwiH299AA~tzY8Sn6XqmoCVB8oar-urB2mrMv4o8~dWKcQs-l5l45CSn4b8kIfsAmqElAHQg8TFXgCXDuFTlVwcUa525MqdQn9G~CGrUd~0gRl~JK8-AbgRPWt2UHZdyJz5r6IAQoT2dE-vTQSH3~puEQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://tokenz.one",
     "location": "Japan",
@@ -139686,6 +140634,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "スマホアプリを中心とした、アプリ課金の新たな決済プラットフォーム・マーケットプレイスを提供",
     "sameAs": [
       "plugandplay-tokenz-tokenz-one"
     ],
@@ -140184,7 +141133,7 @@
     "id": "plugandplay-partner-success",
     "source": "plugandplay",
     "name": "Partner Success",
-    "description": "代理店連携管理クラウドサービス「PartnerSuccess(パートナーサクセス)」の提供",
+    "description": "PartnerSuccess, a cloud service for managing sales partners.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/logo_editColor_device_vertical.png?Expires=1778041661&Signature=YbVJMWMZjU-IzQ1RCqgNg0GbgZhuX53-vHxQkrdLa-IlnQuzsIjVkbQ6osxJXn9a2ksGme~WQIEACMMoO1hzRIwrJvfzDewcIXVdLuBHQs8k5k2v6RBZj3tvSesq559eowdF0HsFFibPrD~wvMLkNBFjLuJdGGwUfp2dKBzoxO1AKsGNKUmQNIhbw~g0dFlE2F2q4~3F0HmThVmAquSkrBW-cKsx~j-~JDnVK9m4Yrl57GZaLqq6ZuZzijk2V9iHCwmuaLtWIzUIH1qGXTNtmYoz1oU7zYDRJmZMEfjqRiWHoxJGNEpeHTxSc1w~QNeGqJwr~SVFUnwBIaDNXHcbiw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "",
     "location": "Japan",
@@ -140215,7 +141164,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "代理店連携管理クラウドサービス「PartnerSuccess(パートナーサクセス)」の提供"
   },
   {
     "id": "plugandplay-innovaccer",
@@ -140374,7 +141324,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rhim Shah",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/rhim-shah",
+        "bio": "Formerly led the FinCrime product team at Revolut Business and multiple product teams at Jobandtalent. Prior to that an APM intern at Google. Studied Engineering at the University of Oxford.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/560201fdbc53ae709c42ebe943c4888d076e5e7a.jpg"
+      },
+      {
+        "name": "Oli Wales",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/oliverfwales",
+        "bio": "Formerly lead product engineer at Opvia (YC S20), before that a full-stack engineer at Iventis, Chimnie and The Trade Desk. Studied Computer Science at the University of Cambridge.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/58517dc8081e6d7ecd4040bf285d2d77cd205ed1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/arva-ai",
       "twitter": "https://x.com/arva_ai",
@@ -140396,7 +141361,8 @@
       "plugandplay-arva-ai-arva-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-arva-ai"
   },
   {
     "id": "plugandplay-astride-us",
@@ -140928,8 +141894,8 @@
   {
     "id": "plugandplay-neurogica",
     "source": "plugandplay",
-    "name": "株式会社ニューロジカ (Neurogica)",
-    "description": "時系列予測に特化した分析基盤で、不完全なデータからも設備故障や需要変化などを予測し、予兆検知を支援",
+    "name": "ニューロジカ (Neurogica)",
+    "description": "Forecasts failures and demand from incomplete data, on a platform made for time series.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/eb25d8454da0-IMG_0824.png?Expires=1796198967&Signature=S5w45bbB9hJP-wv6OXGraYRBe2QlA2LHPhwhAZxy96A3XGdUNCQx25ek38vy824eU9ej2MePstgR6~z0-2kowIa~u0tFT3yECXbY44yO1afeKm1rI3eJIKui2dON~tPQw3Syk1YMkW-QVVZZzmCBWGl3Y4sZ78-FoNcOp4~6~~MQm90iPNyt~d0m~PaPHkZzNBb4r2uineqoHC6FkGpurWUzcuQlfiLRYohzqiMjTiYCCiMoCtaZ~Oa90H71HTVQ2PWpcG5JOrfDRKIVO4zFYoxEFGibmI7Jh7kBdJibt~f-wGe~1l9xNpDS7YfdhmYmxyUdGmdKcimJJ5tbPvqZZg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://neurogica.com",
     "location": "Japan",
@@ -140961,7 +141927,8 @@
     },
     "firstSeen": "2026-12-04",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "時系列予測に特化した分析基盤で、不完全なデータからも設備故障や需要変化などを予測し、予兆検知を支援"
   },
   {
     "id": "sosv-zoth",
@@ -145190,7 +146157,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Nalbant",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ahmet Özcan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazım Ozyılmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Berhan Kongel",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -145207,6 +146195,7 @@
     "sameAs": [
       "500-arf"
     ],
+    "foundersFrom": "500-arf",
     "rounds": [
       {
         "date": "2022-10-26",
@@ -146937,7 +147926,7 @@
     "id": "parallel18-skyblue-analytics",
     "source": "parallel18",
     "name": "Skyblue Analytics",
-    "description": "",
+    "description": "For financial companies without the investment infrastructure and data analytics, we offer a customized white label solution.",
     "logo": "",
     "website": "https://www.skyblueanalytics.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -147052,7 +148041,7 @@
     "id": "parallel18-wallbit",
     "source": "parallel18",
     "name": "Wallbit",
-    "description": "",
+    "description": "Neobank for global remote workers",
     "logo": "",
     "website": "https://wallbit.io/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -147071,7 +148060,40 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rodrigo Vidal",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/rodrigovidal05",
+        "twitter": "https://twitter.com/rodrividal_",
+        "bio": "CEO @ Wallbit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/647ac9c6fb6e9a98473e24c1bd0c54a1d10b13de.jpg"
+      },
+      {
+        "name": "Tomas Bruzza",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tomasbruzza/",
+        "twitter": "https://twitter.com/tomasbruzza",
+        "bio": "Head of Product @ Wallbit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0602cf95549e2e2310fec7b236877649a7d726c0.jpg"
+      },
+      {
+        "name": "Braian Fritz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/braian-nicolas-fritz-887966144/",
+        "twitter": "https://twitter.com/braian_fritz",
+        "bio": "Software Architect @ Wallbit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/95b5d6bf741d1208ba0e7e8da2952c9b64be85d9.jpg"
+      },
+      {
+        "name": "Martin Gira",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/martintg",
+        "twitter": "https://twitter.com/martin_tito_99",
+        "bio": "CTO @ Wallbit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/acd37c71a62471c69176bfbf3f8c683b19afc504.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wallbit",
       "twitter": "https://x.com/wallbit_app",
@@ -147089,7 +148111,8 @@
       "yc-wallbit"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-wallbit"
   },
   {
     "id": "parallel18-wealth2b",
@@ -148262,7 +149285,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lasse Kalkar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lassekalkar/",
+        "bio": "I'm Lasse - I love to build companies. Before LiveFlow, I was Head of Growth, Nordics at Revolut where I led Growth and Market Launches in the Nordics. I also worked at Nova Founders Capital where we built an executive conference and last, I built a micro-investing app that allowed you to round up your spare change and invest it in crypto (Acorns for crypto), but that failed :)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8c832f716b980b7c77d35845db720073fa3a84c.jpg"
+      },
+      {
+        "name": "Anita Koimur",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anitakoimur/",
+        "bio": "Anita is the COO at LiveFlow. Before starting the venture, Anita was in charge of Business Development at Revolut Rewards. She consolidated the position of Rewards as a data-driven customer acquisition platform for partners and a customer engagement solution for Revolut. Anita led the product rollout to thirteen markets across EMEA, the United States, and APAC.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8dd2f6041df2c591610dd8576cbd24b78aa7f79.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/liveflow",
       "twitter": "https://x.com/LiveFlow_com",
@@ -148281,7 +149319,8 @@
       "yc-liveflow"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-liveflow"
   },
   {
     "id": "seedcamp-loc-tax",
@@ -148470,7 +149509,21 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-02-14",
+        "stage": "Series A",
+        "amountEur": 17674090,
+        "investors": [
+          "Atomico",
+          "Clocktower Technology Ventures",
+          "Kindred Capital",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/DFE59D13-4EA2-47AF-8B72-3F132EA67F27"
+      }
+    ]
   },
   {
     "id": "seedcamp-sense-street",
@@ -149239,7 +150292,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Steven Hunter",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Huss EL-Sheikh",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -149256,6 +150320,7 @@
     "sameAs": [
       "500-9fin"
     ],
+    "foundersFrom": "500-9fin",
     "rounds": [
       {
         "date": "2026-03-31",
@@ -153540,7 +154605,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hasan Hasanov",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Zeynal Karimzada",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/epointaz/",
       "twitter": "",
@@ -153558,7 +154634,8 @@
       "500-epoint"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-epoint"
   },
   {
     "id": "startupwiseguys-montonio",

@@ -201,7 +201,60 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-27",
+        "stage": "Series B",
+        "amountEur": 10329689,
+        "investors": [
+          "Altos Ventures",
+          "Spring Lake Equity Partners",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3A50B8E5-F1FA-4823-8B8C-DD6B1374ED5C"
+      },
+      {
+        "date": "2016-04-01",
+        "stage": "Series A",
+        "amountEur": 5533597,
+        "investors": [
+          "Altos Ventures",
+          "Data Collective",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3D77BC72-C906-4A46-A5A9-08D91092C887"
+      },
+      {
+        "date": "2015-03-01",
+        "stage": "Seed",
+        "amountEur": 889680,
+        "investors": [
+          "Galvanize Ventures",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/8BAE73BC-CE58-44FD-A5A8-08D91092C887"
+      },
+      {
+        "date": "2013-08-01",
+        "stage": "Seed",
+        "amountEur": 150659,
+        "investors": [
+          "Right Side Capital Management",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/EC3DEC3F-5657-4C30-A5A7-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Debt",
+        "amountEur": null,
+        "investors": [
+          "Right Side Capital Management"
+        ],
+        "url": "https://funding.tech.eu/deals/6068D4F6-7447-485E-A5A6-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-lawnstarter",
@@ -3813,7 +3866,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Erica Douglass",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Parnell Springmeyer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/marketvibe",
       "twitter": "https://twitter.com/WhooshTraffic",
@@ -3831,7 +3895,8 @@
     ],
     "sameAs": [
       "500-market-vibe"
-    ]
+    ],
+    "foundersFrom": "500-market-vibe"
   },
   {
     "id": "techstars-smart-host",

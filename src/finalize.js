@@ -10,6 +10,8 @@
 //   + sameAs   ids of the other records of the same company
 //   + acquirer    who bought it, when the name says so ("Swifty (acq. by Revolut)")
 //   + teamNotes   lines of a team text that are not a person ("3 patents")
+//   + descriptionOriginal   what the source wrote, where we put it in English
+//   + foundersFrom   id of the startup's other record that lists its founders
 // Optional detail fields (status, teamSize, teamSizeRange, totalRaised, stage,
 // topCompany, nonprofit, formerNames) are
 // dropped when empty / false so they only appear where a source provides them.
@@ -19,6 +21,7 @@ const { deriveCountry } = require('./data/countries');
 const { isKnownUnicorn, domainOf } = require('./data/unicorns');
 const { cleanText, cleanWebsite, readFounder, splitPeople, readName } = require('./clean');
 const { SHARED_HOSTS } = require('./shared-hosts');
+const { correct } = require('./corrections');
 const M = require('../docs/match.js');
 
 // Slug used for slice file names (by-industry/fintech.json, ...). Must stay
@@ -177,7 +180,8 @@ function repairCompany(c) {
   const out = { ...c };
   // "Relive -", "Samaria Inc Ltd,": leftovers of a longer line. The slug, and so
   // the id, stays the same. "Warmly," is really called that.
-  out.name = collapseSpaces(cleanText(c.name)).replace(/\s+[-–]$/, '').replace(/\b(Inc|Ltd|LLC|Co|Corp)(\.?),$/i, '$1$2');
+  out.name = collapseSpaces(cleanText(c.name)).replace(/\s+[-–]$/, '').replace(/\b(Inc|Ltd|LLC|Co|Corp)(\.?),$/i, '$1$2')
+    .replace(/^(?:株式会社|合同会社|有限会社)\s*(?=\S)|(?<=\S)\s*(?:株式会社|合同会社|有限会社)$/g, '');
   out.description = cleanText(c.description);
   // The portfolio's name stays as it is ("Quo (fka OpenPhone)"), and the id with
   // it; what it says is also put in the field where people look for it.
@@ -388,6 +392,8 @@ function splitGluedTags(companies) {
 function shareFacts(companies) {
   const byDomain = new Map();
   for (const c of companies) {
+    // Lent by another record earlier; it is asked again.
+    if (c.foundersFrom) { c.founders = []; delete c.foundersFrom; }
     if (!(c.alsoIn || []).length) continue;
     const d = domainOf(c.website);
     if (!byDomain.has(d)) byDomain.set(d, []);
@@ -398,6 +404,8 @@ function shareFacts(companies) {
     if (list.some((c) => list.some((o) => o !== c && o.source === c.source && o.name !== c.name))) continue;
     const exit = list.find((c) => c.isExit && c.status) || list.find((c) => c.isExit);
     const place = list.find((c) => c.country);
+    const said = list.filter((c) => c.description).sort((a, b) => b.description.length - a.description.length)[0];
+    const team = list.filter((c) => (c.founders || []).length).sort((a, b) => b.founders.length - a.founders.length)[0];
     for (const c of list) {
       if (exit && !c.isExit && !c.status) {
         c.isExit = true;
@@ -405,6 +413,9 @@ function shareFacts(companies) {
         if (exit.acquirer) c.acquirer = exit.acquirer;
       }
       if (place && !c.country) c.country = place.country;
+      if (said && !c.description) c.description = said.description;
+      // Y Combinator's own pages are read for founders, so its records wait for them.
+      if (team && !(c.founders || []).length && c.source !== 'yc') { c.founders = team.founders.map((f) => ({ ...f })); c.foundersFrom = team.id; }
       for (const other of list) {
         for (const [k, v] of Object.entries(other.social || {})) if (v && !(c.social || {})[k]) c.social = { ...c.social, [k]: v };
       }
@@ -430,7 +441,7 @@ function finalizeCompanies(companies) {
     country: deriveCountry(c) || countryOfSite(c.website),
     isUnicorn: !!c.isUnicorn || isKnownUnicorn(c.website),
   }));
-  out = assignIds(out);
+  out = correct(assignIds(out));
   return shareFacts(assignAlsoIn(borrowSites(out)));
 }
 

@@ -875,7 +875,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Marissa Flores",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/marissa-cuevas-flores-6a86bba3",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1636585130/arvw8zxpamvv43etkmom.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Fanny Villiers",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/fanny-villiers/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1612825980/e85vrmuenexrq7hrg3vy.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Paola Constantino",
+        "role": "CSO",
+        "linkedin": "https://linkedin.com/in/maddy-taylor-207a0b1b1",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370530/jwg5qhbmhc0yw0awyukx.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/40664387",
       "twitter": "https://twitter.com/microterra11",
@@ -893,7 +913,8 @@
     ],
     "sameAs": [
       "sosv-microterra"
-    ]
+    ],
+    "foundersFrom": "sosv-microterra"
   },
   {
     "id": "techstars-matchaful",
@@ -1461,7 +1482,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dirk Schlenzig",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mark Schlenzig",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/5226239",
       "twitter": "https://twitter.com/myfavoritoapp",
@@ -1479,7 +1511,8 @@
     ],
     "sameAs": [
       "500-myfavorito"
-    ]
+    ],
+    "foundersFrom": "500-myfavorito"
   },
   {
     "id": "techstars-wisk-solutions",
@@ -2140,7 +2173,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-29",
+        "title": "Tactile-enabled Robotic Quality Control Cell",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 304917,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2526616"
+      }
+    ]
   },
   {
     "id": "techstars-qi-aerista",
@@ -5069,7 +5112,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pratish Gawand",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/pratishgawand",
+        "twitter": "https://twitter.com/pratishgawand",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1513056705/maklhs9floqpykwo0xhy.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Radhakrishnan Mahadevan",
+        "role": "CTO & Co-Founder",
+        "linkedin": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370371/qbbtlfannftdctjs456o.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jonas Mueller",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/jonas-mueller-ab3309116",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522906501/nsmdny6nztqv5asedhl9.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/ardra-inc",
       "twitter": "",
@@ -5085,7 +5149,8 @@
     ],
     "sameAs": [
       "sosv-ardra-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-ardra-bio"
   },
   {
     "id": "cdl-ascribe-bioscience",
@@ -5190,7 +5255,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Brendan Collins",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370428/qcdasopgyedam421pxdo.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Mariano Alvarez",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/MFAlvarez7",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1615501402/mukagqgwy8jzrpbsfdgo.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/avalo-inc/",
       "twitter": "",
@@ -5206,7 +5285,8 @@
     ],
     "sameAs": [
       "sosv-avalo-ai"
-    ]
+    ],
+    "foundersFrom": "sosv-avalo-ai"
   },
   {
     "id": "cdl-biofect-innovations",
@@ -5845,7 +5925,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tinia Pina",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/tiniapina",
+        "twitter": "https://twitter.com/viarenuble",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1595943023/va8blu1amykcfufkbfvz.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/re-nuble",
       "twitter": "https://twitter.com/re_nuble",
@@ -5861,7 +5949,8 @@
     ],
     "sameAs": [
       "sosv-re-nuble"
-    ]
+    ],
+    "foundersFrom": "sosv-re-nuble"
   },
   {
     "id": "cdl-revo-bio-chem-ltd",
@@ -5961,7 +6050,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohammad Farahani",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://sg.linkedin.com/company/seppure",
       "twitter": "",
@@ -5982,7 +6077,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@seppure.com"
+    "contactEmail": "info@seppure.com",
+    "foundersFrom": "500-seppure"
   },
   {
     "id": "cdl-sylvarum",
@@ -6511,7 +6607,7 @@
     "id": "parallel18-cultimar-technologies",
     "source": "parallel18",
     "name": "Cultimar Technologies",
-    "description": "",
+    "description": "Cultimar Technologies (Cultimar) has developed the first commercially viable process for cultivating the American red snapper, enabling the scalable commercial production of this highly valued tropical finfish. The market for red snapper in the Americas struggles with inconsistent catch rates and stringent government regulations, forcing a near complete reliance (>90%) on importation to meet demand.",
     "logo": "",
     "website": "https://cultimartechnologies.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -7669,7 +7765,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anantha Peramuna",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/anantha-peramuna-ph-d-b6426661/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1588163575/qvgwduhnyvflu3qyr2ar.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Hansol Bae",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/hansol-bae-a078aa90/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1586795344/ck0jscrrr2an8bp2sibt.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alex Ingrisano",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/agarciaingrisano/",
+        "twitter": "https://twitter.com/AlexIngrisano",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1587367213/rjt6psgcphopxsohf7p2.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/naturepreserve/",
       "twitter": "",
@@ -7685,7 +7801,8 @@
     ],
     "sameAs": [
       "sosv-nature-preserve"
-    ]
+    ],
+    "foundersFrom": "sosv-nature-preserve"
   },
   {
     "id": "startupwiseguys-freshsens",
@@ -11164,6 +11281,56 @@
         "amountEur": 100000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/91048A65-B215-4C37-D538-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-14",
+        "title": "The Effects of PeptiStrong and Whey on Muscle Function In Older Adults",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07528469"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "The Effects of MediDrink Platinum+ and Fava Bean Protein Hydrolysate on Fitness in an Aged Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07322653"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "Effects of PeptiSleep on Sleep Quality in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07258433"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Effects of Lentil Protein Hydrolysate on Blood Pressure Control, Vascular Function and Exercise Performance",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894875"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-03",
+        "title": "A Study to Determine the Safety and Tolerability of a Range of Doses of PeptiControl in Pre-diabetic Individuals",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06440213"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-20",
+        "title": "Effects of PeptiSleep in Healthy Males and Females With Mild to Moderate Sleep Impairment",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06267586"
       }
     ]
   },

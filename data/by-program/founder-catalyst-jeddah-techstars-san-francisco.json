@@ -19,7 +19,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dominique Harrison-Bentzen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/dominiquehb/"
+      },
+      {
+        "name": "William Stone",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/williamstonerei/"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/agentlunar",
       "twitter": "",
@@ -37,6 +48,7 @@
     ],
     "sameAs": [
       "startmate-luniate"
-    ]
+    ],
+    "foundersFrom": "startmate-luniate"
   }
 ]

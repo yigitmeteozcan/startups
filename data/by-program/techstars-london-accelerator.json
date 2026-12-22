@@ -23,7 +23,29 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John S. Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/doshkim",
+        "twitter": "https://twitter.com/doshkim",
+        "bio": "Co-Founder & CEO of Sendbird (YC W16). Building Delight.ai — the best-in-class AI agent platform for customer service. Sendbird is the world's #1 conversation platform with 300M+ MAU. Founded Paprika Lab (social gaming, acquired). Korea’s all-time #1 Unreal Tournament champion. CS Engineer who likes brain, deep tech, & complexity. • Personal website: https://positivetenacity.com • IG: https://www.instagram.com/dosh",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0e508df889128ae9786cd3b0a4e150883ba76bf0.jpg"
+      },
+      {
+        "name": "Brandon Jeon",
+        "role": "Founder/Head of Trust and Safety",
+        "linkedin": "https://www.linkedin.com/in/brandonjeon/",
+        "bio": "Co-founder & Head of Developer Experience and Quality Engineering at Sendbird, the conversations platform for mobile apps.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d5e900e3abed428e8a44069f51fa639916c0a1.jpg"
+      },
+      {
+        "name": "Harry Kim",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ysharrykim",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab91cfbca9709fa61a59c225289eb7577de882b7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendbird",
       "twitter": "https://twitter.com/sendbird",
@@ -44,7 +66,8 @@
       "yc-sendbird"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sendbird"
   },
   {
     "id": "techstars-lifebit-biotech",
@@ -438,7 +461,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chandini Jain",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shubh Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/auquan",
       "twitter": "https://twitter.com/tradewithauquan",
@@ -458,6 +492,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -1258,7 +1293,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Evans",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Will Eastcott",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/playcanvas",
       "twitter": "https://twitter.com/playcanvas",
@@ -1278,6 +1324,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -3048,7 +3095,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "team@neurotype.uk"
+    "contactEmail": "team@neurotype.uk",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-11",
+        "title": "Brain Training for Substance Use Disorders",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06870110"
+      }
+    ]
   },
   {
     "id": "techstars-shoppermotion",

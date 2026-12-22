@@ -876,7 +876,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hilary Taylor",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Audrey Wooding",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sean Lamont",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wattsupev",
       "twitter": "",
@@ -896,7 +912,8 @@
       "era-wattsup"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-wattsup"
   },
   {
     "id": "techstars-promex",
@@ -5119,7 +5136,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Mohamed",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/smart-bricks",
       "twitter": "",
@@ -5141,7 +5164,8 @@
       "speedrun-smart-bricks"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-smart-bricks"
   },
   {
     "id": "techstars-nee-ai",
@@ -5457,7 +5481,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amy Stevens",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/amystevensslice/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/slicetobuy/",
       "twitter": "",
@@ -5475,7 +5505,8 @@
     ],
     "sameAs": [
       "startmate-slice"
-    ]
+    ],
+    "foundersFrom": "startmate-slice"
   },
   {
     "id": "techstars-sedso-ai",
@@ -7216,7 +7247,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Osahon Ojeaga",
+        "role": "Co-Founder & CEO",
+        "linkedin": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689094567/ibr6glzrmsetsi5tfpdq.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Suna Lumeh",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/sunalu21",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1614032613/if47uyj5jkp7xqsw0hco.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/aja-labs",
       "twitter": "https://twitter.com/ajalabs_co",
@@ -7237,7 +7282,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "nouriehair.com"
+    "websiteMovedTo": "nouriehair.com",
+    "foundersFrom": "sosv-aja-labs"
   },
   {
     "id": "techstars-valio",
@@ -10066,7 +10112,17 @@
     "founded": 2024,
     "partner": "Jared Friedman",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-03-28",
+        "title": "DelineateQSP: Accelerating Quantitative Systems Pharmacology Model Building and Repurposing",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 314363,
+        "url": "https://reporter.nih.gov/project-details/11069100"
+      }
+    ]
   },
   {
     "id": "yc-onlook",
@@ -51008,7 +51064,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sam Rogers",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/samson-rogers/",
+        "bio": "CEO of Brumby. Spent half my life on a cattle farm, and the other half building robots.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9019d14f0cd67dacb9f12edba5539dbeb3470e9f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/105884860",
       "twitter": "",
@@ -51026,7 +51090,8 @@
       "yc-brumby"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-brumby"
   },
   {
     "id": "antler-brym",
@@ -52920,7 +52985,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Urvin Soneta",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/urvin-soneta-b77925146/",
+        "twitter": "https://twitter.com/sonetaurvin?lang=en",
+        "bio": "hiring for engineering and product roles",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5929c18a96fa67552d76e91b2a67c268b35fcb4.jpg"
+      },
+      {
+        "name": "Suneel Matham",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/suneel-matham/",
+        "twitter": "https://twitter.com/suneel_matham",
+        "bio": "Alum of IIT Madras and Plaksha AI fellowship. Happy to talk about applications of deep learning and language models for retrieval.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f5a1dbd4f3b86572839894b4a8ec6090100c22e3.jpg"
+      },
+      {
+        "name": "Vaibhav Saxena",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vaib93/",
+        "bio": "Previously AI Researcher at Purdue University",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ba907a4373a3f7e576524c23ec9f129ae0444fad.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/infer-so",
       "twitter": "",
@@ -52938,7 +53027,8 @@
       "yc-infer"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-infer"
   },
   {
     "id": "antler-inreality",
@@ -53995,7 +54085,7 @@
     "id": "antler-modastera-inc",
     "source": "antler",
     "name": "ModAstera Inc.",
-    "description": "Software platform to annotate data and automate the development, deployment and sharing of Medical AI. データをアノテートし、医療AIを生成、デプロイ、そして共有するソフトウェアプラットフォーム。",
+    "description": "Software platform to annotate data and automate the development, deployment and sharing of Medical AI.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F4e45859a7e7516f74046.png&w=1080&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://www.modastera.com/",
     "location": "Japan",
@@ -54025,6 +54115,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "Software platform to annotate data and automate the development, deployment and sharing of Medical AI. データをアノテートし、医療AIを生成、デプロイ、そして共有するソフトウェアプラットフォーム。",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -55717,7 +55808,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@raylife.co"
+    "contactEmail": "info@raylife.co",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-06-17",
+        "title": "Development of Novel Optoelectronics Technology for Non-Invasive, Continuous Blood Glucose Monitoring",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 304898,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537536"
+      }
+    ]
   },
   {
     "id": "antler-redacto",
@@ -59991,7 +60092,7 @@
     "id": "500-governata",
     "source": "500",
     "name": "Governata",
-    "description": "Governata برنامج لحوكمة وإدارة البيانات مصمم للمنشآت السعودية، يطبّق متطلبات NDMO وPDPL ومؤشر نضيء، ويوحّد أصول بياناتك باكتشاف وتصنيف تلقائي.",
+    "description": "Data governance software for Saudi organizations: applies the NDMO, PDPL and Nudee requirements and brings data assets together by discovering and classifying them automatically.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/39f411c3-15ed-479b-ba1d-0910c38058ec.png",
     "website": "https://governata.com",
     "location": "UNITED ARAB EMIRATES",
@@ -60041,6 +60142,7 @@
     },
     "country": "United Arab Emirates",
     "alsoIn": [],
+    "descriptionOriginal": "Governata برنامج لحوكمة وإدارة البيانات مصمم للمنشآت السعودية، يطبّق متطلبات NDMO وPDPL ومؤشر نضيء، ويوحّد أصول بياناتك باكتشاف وتصنيف تلقائي.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -61677,7 +61779,7 @@
     "id": "500-safqah-holdings-limited",
     "source": "500",
     "name": "Safqah Holdings Limited",
-    "description": "نعيد تعريف سوق التطوير العقاري بتقنيات مالية وعقارية متطورة",
+    "description": "Rethinks the market for real estate development with financial and property technology.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/ba377b2c-03ff-481f-a059-2a85675eaa29.png",
     "website": "https://safqah.co",
     "location": "UNITED ARAB EMIRATES",
@@ -61712,6 +61814,7 @@
     },
     "country": "United Arab Emirates",
     "alsoIn": [],
+    "descriptionOriginal": "نعيد تعريف سوق التطوير العقاري بتقنيات مالية وعقارية متطورة",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -68388,7 +68491,25 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-13",
+        "title": "Brain Stimulation Paired With Structured Language Learning in Adults",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07762118"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-13",
+        "title": "Brain Stimulation Paired With Structured Reading Instruction in Children With Dyslexia",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07762365"
+      }
+    ]
   },
   {
     "id": "sosv-bosonic",
@@ -68795,6 +68916,24 @@
     ],
     "sameAs": [
       "cdl-juno-propulsion-inc"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-27",
+        "title": "Rotating Detonation Combustion Satellite Thruster Using Novel, Non-toxic Propellants",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1206649,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605066"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-10",
+        "title": "Rotating Detonation Combustion Satellite Thruster Using Novel, Non-toxic Propellants",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274969,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2415516"
+      }
     ]
   },
   {
@@ -68873,7 +69012,25 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-05-12",
+        "title": "Safety of MOON101 for the Treatment of Peanut Allergy",
+        "step": "Phase 1",
+        "status": "suspended",
+        "url": "https://clinicaltrials.gov/study/NCT07580898"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-05-06",
+        "title": "Scale-up manufacturing of microneedle stamp for peanut allergen immunotherapy",
+        "step": "SBIR Commercialization, NIH",
+        "amountUsd": 996384,
+        "url": "https://reporter.nih.gov/project-details/10921145"
+      }
+    ]
   },
   {
     "id": "sosv-iorgan-bio",
@@ -68995,6 +69152,16 @@
     ],
     "sameAs": [
       "cdl-primary-bioscience"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-07",
+        "title": "Development of an Ultra-Low Concentration Amino Acid Sensor for Use in Protein Sequencing",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2451102"
+      }
     ]
   },
   {
@@ -69033,7 +69200,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-04",
+        "title": "Real-World Use of an iPad-Based Light Therapy App, With Optional Biomarker Collection",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07744711"
+      }
+    ]
   },
   {
     "id": "sosv-klona-biotech",
@@ -75433,7 +75610,17 @@
       "plugandplay-adept-materials"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-10",
+        "title": "Moisture Control Paint and Primer System for Bathroom Mold Prevention",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1244177,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507620"
+      }
+    ]
   },
   {
     "id": "cdl-agate-sensors",
@@ -76064,7 +76251,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ben Kellman",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-kellman-97ab9392/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1769728049/qbiumueuev1k7wrwrcna.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/augment-biologics/",
       "twitter": "",
@@ -76080,7 +76275,8 @@
     ],
     "sameAs": [
       "sosv-augment-biologics"
-    ]
+    ],
+    "foundersFrom": "sosv-augment-biologics"
   },
   {
     "id": "cdl-axias-ai",
@@ -76252,7 +76448,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Johan Kers",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/johankers",
+        "bio": "Johan is co-founder and Chief Executive Officer of Birch Biosciences. He has spent the last 15 years programming bacteria and genetic circuits to produce novel therapeutic proteins and other natural products at leading companies including Absci and Ginkgo Bioworks. Johan is especially interested in solving major sustainability problems using biotechnology. He holds a PhD from Cornell University and completed a postdoctoral fellowship at Stanford University School of Medicine.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/77c9dbc7ddcfc0cea9d901a92e53475050f42ea4.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/birch-biosciences-llc",
       "twitter": "https://x.com/BirchBiosci",
@@ -76270,7 +76474,18 @@
       "yc-birch-biosciences"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-birch-biosciences",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-05",
+        "title": "Enzymes for Accelerated Plastic Recycling",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1199999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2414859"
+      }
+    ]
   },
   {
     "id": "cdl-bloomsco",
@@ -77423,7 +77638,23 @@
       "plugandplay-deep-breathe"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-10-23",
+        "title": "BlineSlide",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261679"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-06",
+        "title": "BlineSlide",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252007"
+      }
+    ]
   },
   {
     "id": "cdl-diffraqtion",
@@ -77987,7 +78218,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Ocana Santero",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/gabriel-ocana-santero-85b41819a",
+        "twitter": "https://x.com/OcanaSantero",
+        "bio": "Neuroscientist with a background in biochemistry and research on gene therapy, pancreatic cancer, and muscle physiology at institutions in Boston, Vienna, and Stockholm. Earned MSc in Neuroscience and PhD in Pharmacology at Oxford Uni, focusing on neurodevelopment and the effects of SSRI anti-depressants on early patterns of neural activity. Used neuroAI models at the Gatsby Unit (UCL) to study serotonin’s role in cognition. Currently developing gene therapies for neurological conditions.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b483f6b8a4938fa65104b5d508ef58c0f2961242.jpg"
+      },
+      {
+        "name": "Marko Tvrdic",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/marko-tvrdic/",
+        "twitter": "https://twitter.com/markotvrdic",
+        "bio": "Co-founder at Exin Therapeutics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e3d25553908165653f0f9a67c3c697b2db73ec48.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/exin-therapeutics",
       "twitter": "https://x.com/ExinTx",
@@ -78005,7 +78253,8 @@
       "yc-exin-therapeutics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-exin-therapeutics"
   },
   {
     "id": "cdl-expost-technology",
@@ -78490,7 +78739,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alejandro Sempe",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/abuffosempe/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846116/ttcnjovw2djkqr0v8b74.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Juan Fernandez",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/juanpablo-jpf",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846106/vbsghl6l0y5knu4ztesl.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/giraffe-bio/",
       "twitter": "",
@@ -78506,7 +78769,8 @@
     ],
     "sameAs": [
       "sosv-giraffe-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-giraffe-bio"
   },
   {
     "id": "cdl-groundedai",
@@ -79243,7 +79507,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Slotnick",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-slotnick-a2948333/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689272187/ktlcnlq171qqzwnfiiqu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Michael Beman",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lillianah-technologies/",
       "twitter": "",
@@ -79259,7 +79536,8 @@
     ],
     "sameAs": [
       "sosv-lillianah-technologies"
-    ]
+    ],
+    "foundersFrom": "sosv-lillianah-technologies"
   },
   {
     "id": "cdl-lind-ai",
@@ -80226,7 +80504,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-21",
+        "title": "Feasibility Study of the evStim System for Vagus Nerve Stimulation",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT08005647"
+      }
+    ]
   },
   {
     "id": "cdl-neurobus-neurobus-ai",
@@ -80509,7 +80797,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amit Patel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Purri",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/octozi/about/",
       "twitter": "",
@@ -80525,7 +80824,8 @@
     ],
     "sameAs": [
       "era-octozi"
-    ]
+    ],
+    "foundersFrom": "era-octozi"
   },
   {
     "id": "cdl-oncobiotix-inc",
@@ -81541,7 +81841,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stef Crum",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/spcrum/",
+        "twitter": "https://x.com/StefReditus",
+        "bio": "CEO Reditus Space - Space Systems Engineer Space Systems Engineering PhD, worked with NASA and Space Force on orbital operations and reentry. Founded Da Vinci Satellite, a satellite mission non-profit.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e5da8427c01c1ced92fb4375f6dbf2541ffdee78.jpg"
+      },
+      {
+        "name": "Will Sherman",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/willamasherman/",
+        "bio": "CTO Reditus Space - Georgia Tech PhD dropout",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6bb49f20a0b9d5d15773ae4b4ed4fb47472edf81.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/reditus-space",
       "twitter": "https://x.com/ReditusSpace",
@@ -81561,7 +81877,8 @@
       "antler-reditus-space"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-reditus-space"
   },
   {
     "id": "cdl-remephy-technologies",
@@ -87920,7 +88237,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-02-27",
+        "title": "Door-Through-Door Companion Rideshare Technology for Individuals With Alzheimer's Disease and Related Dementias (AD/ADRD)",
+        "step": "Phase 1",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06850870"
+      }
+    ]
   },
   {
     "id": "iterative-pallo",
@@ -90454,7 +90781,33 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-17",
+        "title": "Safety, Tolerability, and Preliminary Effectiveness of CTH120 in Fragile X Syndrome",
+        "step": "Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07654114"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-04",
+        "title": "Neural Biomarkers in Fragile X Syndrome",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06957054"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-07-01",
+        "title": "CTH120 First-in-Human Study: Single and Multiple Ascending Doses and Potential Food Interaction",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06480968"
+      }
+    ]
   },
   {
     "id": "eic-star-tric",
@@ -91789,7 +92142,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Grossmann",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/patrickgrossmannbioinformatics/",
+        "bio": "My hearts are entrepreneurship & science, originally trained as bioinformatician at the Harvard Medical School and ETH Zurich amongst other schools. I earned a PhD and MBA, and highly enjoy opportunities to improve the world with science-based products. I co-founded Invitris to radically simplify drug development to stop antibiotic-resistance, which has the potential to become the dominating health-economic challenge in this century.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fd393675a42df3ca1abac5c1131e3248a325274.jpg"
+      },
+      {
+        "name": "Kilian Vogele",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kilian-vogele-21a321183/",
+        "bio": "Kilian, the CTO and co-founder of Invitris, is responsible for driving innovation and development within the company. With a PhD in synthetic biology from TUM and a track record of 5 patents, his expertise has been instrumental in creating Invitris' groundbreaking technology.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4cb832abbb78ced414d19e28f010a711ebeb3ece.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/invitris",
       "twitter": "",
@@ -91819,7 +92187,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@invitris.com"
+    "contactEmail": "contact@invitris.com",
+    "foundersFrom": "yc-invitris"
   },
   {
     "id": "eic-nextkidney",
@@ -92011,7 +92380,17 @@
       }
     ],
     "country": "Lithuania",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-07",
+        "title": "Phase 1B/2 Clinical Trial Assessing the Safety, Tolerability and Preliminary Efficacy of the Intravenous Administration of Allogeneic Placental Mesenchymal Cells for the Preemptive Treatment of Patients At Risk for Acute Kidney Injury Following Cardiac Surgery",
+        "step": "Phase 1 and Phase 2",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06678399"
+      }
+    ]
   },
   {
     "id": "eic-airforestry",
@@ -94001,7 +94380,17 @@
       }
     ],
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-29",
+        "title": "Study of CT-01 as Monotherapy and Combination Therapy in Subjects With Intermediate or Advanced Hepatocellular Carcinoma",
+        "step": "Phase 1",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06994572"
+      }
+    ]
   },
   {
     "id": "eic-photosynthetic",
@@ -94209,7 +94598,17 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-03-09",
+        "title": "TGD001 Treatment in Thrombotic Microangiopathies",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07459114"
+      }
+    ]
   },
   {
     "id": "eic-oncomatryx-biopharma",
@@ -94256,7 +94655,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-29",
+        "title": "Clinical Trial of OMTX705 in Combination With Gemcitabine/Nab-Paclitaxel and Tislelizumab in Patients With Advanced/Metastatic Pancreatic Adenocarcinoma",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07377045"
+      }
+    ]
   },
   {
     "id": "eic-space-cargo-unlimited",

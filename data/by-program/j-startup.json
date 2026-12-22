@@ -235,7 +235,7 @@
     "id": "jstartup-aillis-inc",
     "source": "jstartup",
     "name": "Aillis Inc.",
-    "description": "",
+    "description": "Aillis specializes in the development of testing methods for Influenza using artificial intelligence technology.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_004.png",
     "website": "https://aillis.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/003-aillis.html",
@@ -276,7 +276,7 @@
     "id": "jstartup-i-plug",
     "source": "jstartup",
     "name": "i-plug",
-    "description": "",
+    "description": "i-plug provides a mechanism to expand the human resources who will bear the future & realizes personal growth and corporate development.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_005.png",
     "website": "http://i-plug.co.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/005-iplug.html",
@@ -1425,7 +1425,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kazuo Ishigame",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Naomi Kurahara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Noriyuki Okada",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1445,7 +1461,8 @@
       "plugandplay-infostellar"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-infostellar"
   },
   {
     "id": "jstartup-ugo-inc",
@@ -1653,7 +1670,7 @@
     "id": "jstartup-ai-silk-corp",
     "source": "jstartup",
     "name": "AI SILK CORP.",
-    "description": "",
+    "description": "AI Silk are innovative conductive fibers produced with a dyeing technique.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_036.jpg",
     "website": "http://www.ai-silk.com/english/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/038-aisilk.html",
@@ -2703,7 +2720,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yutaka Nakao",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Satoshi Ebihara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Nakagawa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shingo Ito",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/kakehashiPR",
@@ -2723,7 +2761,8 @@
       "plugandplay-kakehashi"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-kakehashi"
   },
   {
     "id": "jstartup-kabuk-style-inc",
@@ -2826,7 +2865,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sho Nakanose",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tatsuro Koyama",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/gitai",
       "twitter": "https://x.com/GITAI_HQ",
@@ -2844,7 +2894,8 @@
       "500-gitai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-gitai"
   },
   {
     "id": "jstartup-commune-inc",
@@ -3330,7 +3381,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kazuma Hanyu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daichi Ishii",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A1%E3%83%BC",
       "twitter": "",
@@ -3350,13 +3412,14 @@
       "plugandplay-graffer"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-graffer"
   },
   {
     "id": "jstartup-groove-x",
     "source": "jstartup",
     "name": "GROOVE X",
-    "description": "",
+    "description": "GROOVE X is designing and developing a next-generation household robot that truly touches people's hearts and inspires real affection.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_070.png",
     "website": "https://groove-x.com/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/070-groovex.html",
@@ -3756,6 +3819,16 @@
     ],
     "sameAs": [
       "plugandplay-coretissue-bioengineering-inc"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-08-19",
+        "title": "Obtain Safety and Effectiveness of CT-ACL001, a Regenerative Ligament Using Biological Tissue, in ACLR",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07129694"
+      }
     ]
   },
   {
@@ -3966,7 +4039,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tetsuya Sawanobori",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3986,7 +4065,8 @@
       "plugandplay-connected-robotics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-connected-robotics"
   },
   {
     "id": "jstartup-cyberdyne-inc",
@@ -4027,6 +4107,15 @@
     ],
     "sameAs": [
       "plugandplay-cyberdyne"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-07",
+        "title": "Medical HAL Lower Limb Type (HAL-ML)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233695"
+      }
     ]
   },
   {
@@ -4135,7 +4224,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yuta Tamaru",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "David Ha",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "AI Fujiki",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sakana-ai",
       "twitter": "https://x.com/SakanaAILabs",
@@ -4155,7 +4260,8 @@
       "plugandplay-sakana-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-sakana-ai-kabushiki-kaisha"
   },
   {
     "id": "jstartup-sakanotochu-ltd",
@@ -4707,6 +4813,16 @@
     ],
     "sameAs": [
       "plugandplay-sonire-therapeutics"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-06-24",
+        "title": "Feasibility Study of Suizenji, in Patients With Unresectable Pancreatic Ductal Adenocarcinoma (SUNRISE-II)",
+        "step": "Early phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07033689"
+      }
     ]
   },
   {
@@ -4996,7 +5112,7 @@
     "id": "jstartup-gra",
     "source": "jstartup",
     "name": "GRA",
-    "description": "",
+    "description": "GRA is a Production and sales and export of agricultural products company.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_105.png",
     "website": "http://www.gra-inc.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/093-gra.html",
@@ -5094,7 +5210,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomohiro Takano",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kensuke Numakura",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takamasa Kudo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuta Matsuda",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/genomelink",
       "twitter": "https://x.com/genomelink",
@@ -5118,7 +5255,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genomelink.io"
+    "contactEmail": "info@genomelink.io",
+    "foundersFrom": "500-awakens"
   },
   {
     "id": "jstartup-skydisc",
@@ -5663,7 +5801,7 @@
     "id": "jstartup-smarthr-inc",
     "source": "jstartup",
     "name": "SmartHR,Inc.",
-    "description": "",
+    "description": "Developer of a cloud human resources software designed to help automate social insurance and employment insurance procedures. The company's software lets users fill out an online form and then generate digital versions of pension, employment insurance, and other related documents that can be submitted to appropriate offices at the click of a button, enabling businesses to manage and streamline their human resources processes.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_122.jpg",
     "website": "https://smarthr.co.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/115-smarthr.html",
@@ -5682,7 +5820,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shoji Miyata",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuji Mori",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuichi Yokomizo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kensuke Naito",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yota Kojima",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/smarthr_jp",
@@ -5702,7 +5866,8 @@
       "plugandplay-smarthr"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-kufu"
   },
   {
     "id": "jstartup-smartdrive-inc",
@@ -6209,7 +6374,7 @@
     "id": "jstartup-tier-iv",
     "source": "jstartup",
     "name": "Tier IV",
-    "description": "ティアフォーは、「創造と破壊」をミッションに掲げるディープテック企業です。世界初のオープンソースの自動運転OS「Autoware」の開発を主導し、様々な組織、個人が自動運転技術の発展に貢献できるエコシステムの構築を目指しています。これを「自動運転技術の民主化」と位置づけ、世界中の人々が新しい時間と空間を享受できる社会を実現します。具体的には、自動運転システムの開発、サブスクリプションモデルによる自動運転EVの提供、自動運転EVを用いた無人物流・旅客サービス等に関するビジネスを手掛けています。",
+    "description": "Leads the development of Autoware, the first open-source software for self-driving, and works with it on autonomous electric vehicles by subscription and driverless transport of goods and people.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_134.png",
     "website": "https://tier4.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/132-tier4.html",
@@ -6242,6 +6407,7 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "descriptionOriginal": "ティアフォーは、「創造と破壊」をミッションに掲げるディープテック企業です。世界初のオープンソースの自動運転OS「Autoware」の開発を主導し、様々な組織、個人が自動運転技術の発展に貢献できるエコシステムの構築を目指しています。これを「自動運転技術の民主化」と位置づけ、世界中の人々が新しい時間と空間を享受できる社会を実現します。具体的には、自動運転システムの開発、サブスクリプションモデルによる自動運転EVの提供、自動運転EVを用いた無人物流・旅客サービス等に関するビジネスを手掛けています。",
     "sameAs": [
       "plugandplay-tier-iv"
     ]
@@ -6450,7 +6616,7 @@
     "id": "jstartup-terramotors",
     "source": "jstartup",
     "name": "terramotors",
-    "description": "",
+    "description": "Terra Motors is an electric car manufacturing company that utilizes IoT and digitally connecting EV mobility.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_140.png",
     "website": "https://terramotors.co.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/136-terra.html",
@@ -6587,7 +6753,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daisuke Kambara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Akihide Higo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Azusa Kikuchi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -6607,7 +6789,8 @@
       "plugandplay-trustdock"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-trustdock"
   },
   {
     "id": "jstartup-triple-w-japan-inc",
@@ -6806,7 +6989,7 @@
     "id": "jstartup-pksha-technology-inc",
     "source": "jstartup",
     "name": "PKSHA Technology Inc.",
-    "description": "",
+    "description": "PKSHA Technology is an information technology company that provides data analytics solutions for its clients.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_150.jpg",
     "website": "https://pkshatech.com/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/146-pksha.html",
@@ -7775,7 +7958,7 @@
     "id": "jstartup-photo-electron-soul-inc",
     "source": "jstartup",
     "name": "Photo electron Soul Inc.",
-    "description": "",
+    "description": "Photo electron Soul is to innovate the world of \"seeing\" and \"creating\" through the development of photocathode electron beam technology.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_173.jpg",
     "website": "http://photoelectronsoul.com/en/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/171-photoelectronsoul.html",
@@ -8042,13 +8225,31 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-07-07",
+        "title": "A Study of Theranostic Pair PD-32766D/T in Participants With Carbonic Anhydrase IX Positive Clear Cell Renal Cell Carcinoma",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07688187"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-04-09",
+        "title": "PA-001 Ph.1 Study in Healthy and Elderly Subjects",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07518771"
+      }
+    ]
   },
   {
     "id": "jstartup-homura-heavy-industries-corporation",
     "source": "jstartup",
     "name": "Homura Heavy Industries Corporation.",
-    "description": "PeptiDream is a biopharmaceutical company that employs its proprietary Peptide Discovery Platform System (PDPS) Technology, a revolutionary next-generation hit finding platform for new drugs. PeptiDream can identify hit candidates against almost any drug target rapidly, allowing for faster planning and decision making as to druggability.",
+    "description": "",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_180.png",
     "website": "https://www.hmrc.co.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/182-homura.html",
@@ -8270,7 +8471,7 @@
     "id": "jstartup-holoeyes",
     "source": "jstartup",
     "name": "Holoeyes",
-    "description": "",
+    "description": "Holoeyes provides 3D library of cases and surgical procedures for doctors and medical students based on Virtual Reality technology .",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_186.png",
     "website": "https://holoeyes.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/186-holoeyes.html",
@@ -8902,6 +9103,16 @@
     ],
     "sameAs": [
       "plugandplay-metagen-therapeutics"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-03",
+        "title": "Safety, Dosage, and Microbiome Engraftment Study of MGT-006 for Ulcerative Colitis (ROOT Study)",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07913347"
+      }
     ]
   },
   {
@@ -8985,6 +9196,16 @@
     ],
     "sameAs": [
       "plugandplay-metcela"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-20",
+        "title": "Long-term Safety Study Following to JRM-001 Treatment in Pediatric Patients With Congenital Heart Disease",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07884318"
+      }
     ]
   },
   {
@@ -9611,7 +9832,7 @@
     "id": "jstartup-rapyuta-robotics",
     "source": "jstartup",
     "name": "Rapyuta Robotics",
-    "description": "Raksul aims to change the world by reinventing traditional industry structures with the power of the Internet.",
+    "description": "Rapyuta Robotics, cloud-connected low-cost multi-robot systems for security and inspection.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_219.png",
     "website": "https://www.rapyuta-robotics.com/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/218-rapyuta.html",
@@ -9724,6 +9945,16 @@
     ],
     "sameAs": [
       "plugandplay-rege-nephro"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-03-04",
+        "title": "Study of Tamibarotene in Patients With ADPKD",
+        "step": "Phase 2",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06289998"
+      }
     ]
   },
   {
@@ -10445,7 +10676,7 @@
     "id": "jstartup-wota-corp",
     "source": "jstartup",
     "name": "WOTA CORP.",
-    "description": "We are a water deep-tech company. We have acquired patents for certain parts of the desalination plant, downsized it, and are developing low-energy devices that can be powered by solar energy or household power supply. Furthermore, we are building a platform by converting these small decentralized devices to IoT, aiming to build a smart water grid society around the world.",
+    "description": "WOTA makes enormous efforts and responsibilities for human life.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_240.png",
     "website": "https://wota.co.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/033-wota.html",

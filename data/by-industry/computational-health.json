@@ -238,7 +238,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Meyer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/danmeyer/",
+        "twitter": "https://twitter.com/_danmeyer",
+        "bio": "Daniel Meyer is the CEO of CellChorus, the leader in providing dynamic single-cell functional analysis to the life sciences industry. Dan was the Chief Operating Officer and a board member of Genospace until its acquisition by HCA Healthcare (NYSE:HCA). He was a member of the venture capital investment teams at Arboretum Ventures and PJC.vc. Dan holds a B.A. in mathematics and economics from Middlebury College and an M.B.A. from the Tuck School of Business at Dartmouth.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5ef7eb92417f631ec599fb13d1969f305bdc2265.jpg"
+      },
+      {
+        "name": "Navin Varadarajan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/navin-varadarajan-95207814",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/58efe6425a789bb9ede6fcb583e26de340019008.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cellchorus",
       "twitter": "https://x.com/CellChorus",
@@ -256,7 +271,42 @@
       "yc-cellchorus"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-cellchorus",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-14",
+        "title": "Dynamic single-cell analysis instrument commercial readiness (CRP)",
+        "step": "SBIR Commercialization, NIH",
+        "amountUsd": 998873,
+        "url": "https://reporter.nih.gov/project-details/11316644"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-21",
+        "title": "Functional signatures of post-infusion CAR T cells for early indication of patient response",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 399625,
+        "url": "https://reporter.nih.gov/project-details/11186616"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-08-08",
+        "title": "LF-TIMING: Large-scale label-free profiling of cell-cell interactions",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 349171,
+        "url": "https://reporter.nih.gov/project-details/11008612"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-04-30",
+        "title": "Integrated assays of single-cell dynamics and molecular phenotype for cell therapy manufacturing",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 350000,
+        "url": "https://reporter.nih.gov/project-details/10922484"
+      }
+    ]
   },
   {
     "id": "cdl-cellens",
@@ -281,7 +331,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Igor Sokolov",
+        "role": "Co-founder",
+        "linkedin": "https://linkedin.com/in/igor-sokolov-b615919",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370529/av1void9narcsepuhl4b.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jean Pham",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/phuongjeanpham",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370528/pbyynn4amybh8aqybw1t.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Tanuj Sapra",
+        "role": "Co-Founder & CSO",
+        "linkedin": "https://www.linkedin.com/in/tanujsapra/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370530/jefall0x3wu4nui9xfff.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cellens-inc/",
       "twitter": "",
@@ -297,7 +367,8 @@
     ],
     "sameAs": [
       "sosv-cellens-inc"
-    ]
+    ],
+    "foundersFrom": "sosv-cellens-inc"
   },
   {
     "id": "cdl-cubtale",
@@ -509,7 +580,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Ocana Santero",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/gabriel-ocana-santero-85b41819a",
+        "twitter": "https://x.com/OcanaSantero",
+        "bio": "Neuroscientist with a background in biochemistry and research on gene therapy, pancreatic cancer, and muscle physiology at institutions in Boston, Vienna, and Stockholm. Earned MSc in Neuroscience and PhD in Pharmacology at Oxford Uni, focusing on neurodevelopment and the effects of SSRI anti-depressants on early patterns of neural activity. Used neuroAI models at the Gatsby Unit (UCL) to study serotonin’s role in cognition. Currently developing gene therapies for neurological conditions.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b483f6b8a4938fa65104b5d508ef58c0f2961242.jpg"
+      },
+      {
+        "name": "Marko Tvrdic",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/marko-tvrdic/",
+        "twitter": "https://twitter.com/markotvrdic",
+        "bio": "Co-founder at Exin Therapeutics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e3d25553908165653f0f9a67c3c697b2db73ec48.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/exin-therapeutics",
       "twitter": "https://x.com/ExinTx",
@@ -527,7 +615,8 @@
       "yc-exin-therapeutics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-exin-therapeutics"
   },
   {
     "id": "cdl-generable",
@@ -1019,7 +1108,17 @@
       "plugandplay-remmie-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-24",
+        "title": "Remmie.ai a deep learning diagnostic engine for ear-nose throat disease",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1499051,
+        "url": "https://reporter.nih.gov/project-details/10921632"
+      }
+    ]
   },
   {
     "id": "cdl-scispot-io",
@@ -1193,7 +1292,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Federation",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/afederation/",
+        "twitter": "https://twitter.com/afederation",
+        "bio": "I'm the co-founder of Talus Bio. Prior to Talus, I trained with Jay Bradner at Harvard in medicinal chemistry, drug screening, and drug development for gene regulators. After that, I moved to Seattle to continue my training in epigenomics and proteomics, and these were all combined to develop the Talus gene regulator platform.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5a8582d7e711e1ff2cc1556582a9b48e5e802997.jpg"
+      },
+      {
+        "name": "Lindsay Pino",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lindsaykpino/",
+        "twitter": "https://twitter.com/lkpino",
+        "bio": "I'm Talus Bio's CTO, where my focus is on developing techniques for quantitative proteomics and in particular the challenges associated with scaling-up quantitative proteomics experiments. I’ve trained at the Broad Institute, the University of Washington, and most recently the University of Pennsylvania.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1fd3365fa08bc96503fa616f9d45bf1af4e48fe4.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/talus-bio",
       "twitter": "https://x.com/talusbio",
@@ -1213,7 +1329,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@talus.bio"
+    "contactEmail": "hello@talus.bio",
+    "foundersFrom": "yc-talus-bio"
   },
   {
     "id": "cdl-tend-health",
@@ -1356,8 +1473,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-07-17",
+        "title": "Virasight",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251952"
+      }
+    ]
   },
   {
     "id": "cdl-wayfinder-biosciences",
@@ -1382,7 +1508,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Sparkman-Yager",
+        "role": "CTO",
+        "linkedin": "https://linkedin.com/in/david-sparkman-yager-8556767b",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1639437734/mnsqlyim5cdkthi5cdv5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jason Fontana",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/jason-fontana/",
+        "twitter": "https://twitter.com/jasonfontana_",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1642797997/euscmwcppvjkzdfeoaui.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wayfinder-biosciences",
       "twitter": "",
@@ -1398,6 +1538,7 @@
     ],
     "sameAs": [
       "sosv-wayfinder-biosciences"
-    ]
+    ],
+    "foundersFrom": "sosv-wayfinder-biosciences"
   }
 ]

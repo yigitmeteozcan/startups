@@ -1050,7 +1050,12 @@
       "country": ""
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-iaroca"
+    ],
     "rounds": [
       {
         "date": "2024-12-02",
@@ -1082,6 +1087,32 @@
           "European Commission"
         ],
         "url": "https://funding.tech.eu/deals/06954346-1C65-4756-9CB5-4F40322DC0EF"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-17",
+        "title": "SAVE-CATH Hemodynamic Validation Study",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT08000941"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-26",
+        "title": "Non-Invasive Hemodynamic Monitoring in Hospitalized Heart Failure",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07671742"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-06-08",
+        "title": "A Multi-site, Prospective, Non-interventional, Observational Data Collection Study in Patients Undergoing a Right Heart Catheterization",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07010562"
       }
     ]
   },
@@ -1553,7 +1584,17 @@
       "plugandplay-adept-materials"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-10",
+        "title": "Moisture Control Paint and Primer System for Bathroom Mold Prevention",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1244177,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507620"
+      }
+    ]
   },
   {
     "id": "cdl-adeptmind-ai",
@@ -3300,7 +3341,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-08",
+        "title": "A Study of Zunveyl on Safety, Tolerability, Neuropsychiatric Symptoms, and Caregiver Distress in Alzheimer's Disease (RESOLVE)",
+        "step": "Phase 4",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07633470"
+      }
+    ]
   },
   {
     "id": "cdl-alphaguard",
@@ -3481,7 +3532,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Myra Arshad",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/myra4/",
+        "twitter": "https://twitter.com/thealttex",
+        "bio": "Hey, I'm Myra - Co-founder and CEO of ALT TEX. Coming from a family background in textile manufacturing, I'm disrupting the $2.5 trillion fashion industry with better and more sustainable materials. Prior to ALT TEX, I held corporate roles in sales and marketing at Fortune 500 companies, before founding fluidic – a direct to consumer lifestyle brand. Prior to fluidic, I built FarmBox, a Hult Prize backed, AI micro-farming technology that enabled food sustainability in refugee camps.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a7545ee525a8ce037e02092f3887cf6713e3ead5.jpg"
+      },
+      {
+        "name": "Avneet Ghotra",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/avneet-ghotra-51284728/",
+        "bio": "Hi, I'm Avneet - Co-founder and CTO of ALT TEX. I left medical school to build ALT TEX. With education and research background in biochemistry & environmental science, I lead the R&D behind ALT TEX’s food waste to fabric mission. Prior to medical school & ALT TEX, I founded Approaching Zero, a non-profit dedicated to reducing plastic pollution through production of reusable cotton produce bags. Continuing that vision, I am now building a global solution for fashion's polyester pollution.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0b966fc74e0d1cba5fdf62f691cfb77b4d977a4a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alt-tex",
       "twitter": "https://x.com/thealttex",
@@ -3499,7 +3566,8 @@
       "yc-alt-tex"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-alt-tex"
   },
   {
     "id": "cdl-altay-therapeutics",
@@ -3524,7 +3592,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Ozes",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ali-ozes-9694621b/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1105af78f970befcd33feac20c237259355ec65d.jpg"
+      },
+      {
+        "name": "Osman Ozes",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/osman-nidai-ozes-ph-d-aa365b45/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/53505b379e81a9317bb391b5b16029909f0265a0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/69914567",
       "twitter": "",
@@ -3543,7 +3624,18 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@altaytherapeutics.com"
+    "contactEmail": "info@altaytherapeutics.com",
+    "foundersFrom": "yc-altay-therapeutics",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-10",
+        "title": "The development of a STAT3 inhibitor for lung scleroderma",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 299999,
+        "url": "https://reporter.nih.gov/project-details/10922280"
+      }
+    ]
   },
   {
     "id": "cdl-alteva",
@@ -3618,7 +3710,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Samson Bowen-Bronet",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/samson-bowen-bronet",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1702385675/ngdjfimmc93teexqfejz.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/altiro-energy/",
       "twitter": "",
@@ -3634,7 +3734,8 @@
     ],
     "sameAs": [
       "sosv-altiro-energy"
-    ]
+    ],
+    "foundersFrom": "sosv-altiro-energy"
   },
   {
     "id": "cdl-altis-labs",
@@ -4060,7 +4161,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anu Parvatiyar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anuparvatiyar/",
+        "twitter": "https://twitter.com/anu_par",
+        "bio": "Cofounder & CEO at Ananya Health. I’m a medical device engineer turned public health technologist. I love building products that expand access to healthcare in emerging markets — from better data tools to improve childhood vaccination rates in Nigeria, to medical devices that allow nurses and midwives to deliver the same high-quality standard of medicine as specialized Ob/Gyns.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1f9cf88c2c21e36cf9c5b6e34830aa95922dc7d7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ananya-health",
       "twitter": "",
@@ -4078,7 +4188,18 @@
       "yc-ananya-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-ananya-health",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-23",
+        "title": "Portable, low-cost cryotherapy system that does not require consumable cryogen gas for the treatment of cervical precancerous lesions",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1172978,
+        "url": "https://reporter.nih.gov/project-details/11008761"
+      }
+    ]
   },
   {
     "id": "cdl-angel-city-bio",
@@ -4290,7 +4411,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oriana Papin-Zoghbi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/orianazh/",
+        "twitter": "https://twitter.com/orianazh/",
+        "bio": "CEO & Co-Founder AOA Dx Inc. Passionate about Women's Health.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/183d711521ab377ea1c7f07690be8ddb18d2a47f.jpg"
+      },
+      {
+        "name": "Alex Fisher",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/alexanderjfisher/",
+        "bio": "Chief Operating Officer & Co-Founder of AOA Dx. Passion about improving women's health.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b7615143270cf5248ff11eb559dae53f66f701dd.jpg"
+      },
+      {
+        "name": "Anna Jeter",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anna-milik-jeter-88036329/",
+        "twitter": "https://twitter.com/anna_mj1",
+        "bio": "Chief Business Officer & Co-Founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c73025c81ec05af5c8f5be78c2fad4072892e205.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/aoadx",
       "twitter": "https://x.com/AOA_Dx",
@@ -4309,7 +4454,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@aoadx.com"
+    "contactEmail": "info@aoadx.com",
+    "foundersFrom": "yc-aoa-dx"
   },
   {
     "id": "cdl-aperture-bio",
@@ -4352,7 +4498,25 @@
       "techstars-aperture-bio"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-02-24",
+        "title": "Cyclic Immunofluorescent Imaging in Live Cells",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 404994,
+        "url": "https://reporter.nih.gov/project-details/11069776"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-05-15",
+        "title": "Rapid, Single Cell Proteomic Profiling for Biomarker Development in Precision Oncology",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 339990,
+        "url": "https://reporter.nih.gov/project-details/10911716"
+      }
+    ]
   },
   {
     "id": "cdl-aperture-space",
@@ -4799,7 +4963,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nelson Smith",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nelson-smith/"
+      },
+      {
+        "name": "William Jeremijenko",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/billy-jeremijenko-a31399183/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/aquilaspace/",
       "twitter": "",
@@ -4815,7 +4990,8 @@
     ],
     "sameAs": [
       "startmate-aquila"
-    ]
+    ],
+    "foundersFrom": "startmate-aquila"
   },
   {
     "id": "cdl-arbling",
@@ -5146,7 +5322,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pratish Gawand",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/pratishgawand",
+        "twitter": "https://twitter.com/pratishgawand",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1513056705/maklhs9floqpykwo0xhy.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Radhakrishnan Mahadevan",
+        "role": "CTO & Co-Founder",
+        "linkedin": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370371/qbbtlfannftdctjs456o.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jonas Mueller",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/jonas-mueller-ab3309116",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522906501/nsmdny6nztqv5asedhl9.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/ardra-inc",
       "twitter": "",
@@ -5162,7 +5359,8 @@
     ],
     "sameAs": [
       "sosv-ardra-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-ardra-bio"
   },
   {
     "id": "cdl-areto-labs",
@@ -5223,7 +5421,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Nalbant",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ahmet Özcan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazım Ozyılmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Berhan Kongel",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -5240,6 +5459,7 @@
     "sameAs": [
       "500-arf"
     ],
+    "foundersFrom": "500-arf",
     "rounds": [
       {
         "date": "2022-10-26",
@@ -5616,7 +5836,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Karthik Ramakrishnan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/karthikramki/",
+        "twitter": "https://twitter.com/_kramki",
+        "bio": "Karthik is the President and Chief Business Officer for Armilla AI. He previously led go-to-market teams at Element AI as VP. He led the AI solutions and strategy for financial institutions and regulators globally. Previously he co-founded Blu Trumpet (CTO) and Gallop Labs (CEO). At Deloitte, he helped set up the global product factory and AI offerings. He has authored and published one of the widely cited whitepapers on Fairness evaluation of AI models and AI Enterprise strategy.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a9f1f5d2faa4374576b3170953480a0a19f8de0f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/armilla-ai",
       "twitter": "",
@@ -5634,7 +5863,8 @@
       "yc-armilla-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-armilla-ai"
   },
   {
     "id": "cdl-arolytics",
@@ -5797,7 +6027,26 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Perry Everett",
+        "role": "Founder/Business Development",
+        "linkedin": "https://www.linkedin.com/in/perry-everett-77402176",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/911fca6f1d1b227df440a86c10d289bc95a434cc.jpg"
+      },
+      {
+        "name": "Benjamin Rasera",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-rasera-814b8547?trk=nav_responsive_tab_profile",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/87c532543c6d04ff745714b6761bd4bd04537f8d.jpg"
+      },
+      {
+        "name": "Graham Thomas",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/graham-thomas-25b6328a",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a3f902e20721c6178138ba9521aa766ebebade5d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/Arylla_Inc",
@@ -5813,7 +6062,8 @@
     ],
     "sameAs": [
       "yc-arylla"
-    ]
+    ],
+    "foundersFrom": "yc-arylla"
   },
   {
     "id": "cdl-asclepios-tech",
@@ -5957,8 +6207,25 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-01",
+        "title": "Ancora-SB",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260314"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-07-04",
+        "title": "Balloon Overtube Access Device for Improved Interventional Endoscopy in the Upper GI",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1024810,
+        "url": "https://reporter.nih.gov/project-details/10919076"
+      }
+    ]
   },
   {
     "id": "cdl-asteroid-mining-corporation",
@@ -6371,7 +6638,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vanessa Clark",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Brandon Seifert",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "William Kowalski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/atomosspace",
       "twitter": "https://twitter.com/AtomosSpace",
@@ -6390,7 +6673,8 @@
     "sameAs": [
       "techstars-atomos-space",
       "founderinstitute-atomos-space"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-atomos-space"
   },
   {
     "id": "cdl-atomwise",
@@ -6659,7 +6943,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ben Kellman",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-kellman-97ab9392/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1769728049/qbiumueuev1k7wrwrcna.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/augment-biologics/",
       "twitter": "",
@@ -6675,7 +6967,8 @@
     ],
     "sameAs": [
       "sosv-augment-biologics"
-    ]
+    ],
+    "foundersFrom": "sosv-augment-biologics"
   },
   {
     "id": "cdl-augment-health-inc",
@@ -7031,7 +7324,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Brendan Collins",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370428/qcdasopgyedam421pxdo.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Mariano Alvarez",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/MFAlvarez7",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1615501402/mukagqgwy8jzrpbsfdgo.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/avalo-inc/",
       "twitter": "",
@@ -7047,7 +7354,8 @@
     ],
     "sameAs": [
       "sosv-avalo-ai"
-    ]
+    ],
+    "foundersFrom": "sosv-avalo-ai"
   },
   {
     "id": "cdl-avayl",
@@ -7219,7 +7527,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shak Lakhani",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/shaklakhani",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f019d04e2b2cdd8b16195cca4cf7d12e9c2cbaf0.jpg"
+      },
+      {
+        "name": "Keean Sarani",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/imkeean",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0d85fa265d59bd3388eee431ba95fdf436817a5d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -7235,7 +7556,8 @@
     ],
     "sameAs": [
       "yc-avro-life-science"
-    ]
+    ],
+    "foundersFrom": "yc-avro-life-science"
   },
   {
     "id": "cdl-awake-labs",
@@ -7571,7 +7893,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-27",
+        "title": "Research Into the Safety of a New Agent (AXN-2128) in Healthy Adult Participants",
+        "step": "Phase 1",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07961330"
+      }
+    ]
   },
   {
     "id": "cdl-axtion-independence-mobility-inc",
@@ -7738,7 +8070,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Natasha Kostenuk",
+        "role": "CEO & Founder",
+        "linkedin": "https://www.linkedin.com/in/natasha-kostenuk-p-eng-45713216/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1691699527/fqmmcjlqtlptdis8hymv.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Brandy Kinkead",
+        "role": "CTO",
+        "linkedin": "https://linkedin.com/in/brandy-kinkead-phd-07674973",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1691699603/wxxr5pcffmsnfiflwyoe.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ayrton-energy/",
       "twitter": "",
@@ -7754,7 +8100,8 @@
     ],
     "sameAs": [
       "sosv-ayrton-energy"
-    ]
+    ],
+    "foundersFrom": "sosv-ayrton-energy"
   },
   {
     "id": "cdl-babbly",
@@ -7851,7 +8198,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Seungwan Kim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Willy Halim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eric Januar",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/baniql/?viewAsMember=true",
       "twitter": "https://x.com/baniql",
@@ -7869,7 +8232,8 @@
       "500-baniql"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-baniql"
   },
   {
     "id": "cdl-barrelwise",
@@ -8034,7 +8398,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrew Batey",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Morgan Hayduk",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pouria Assadipour",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Arpan Deol",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/beatdapp",
       "twitter": "https://x.com/beatdapp",
@@ -8052,7 +8437,8 @@
       "500-beatdapp"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-beatdapp"
   },
   {
     "id": "cdl-beaver-health",
@@ -8221,7 +8607,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Elvis Wianda",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Liran Belenzon",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/benchsci",
       "twitter": "https://x.com/benchsci",
@@ -8239,7 +8636,8 @@
       "500-benchsci"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-benchsci"
   },
   {
     "id": "cdl-bereda-training-inc",
@@ -9144,7 +9542,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Johan Kers",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/johankers",
+        "bio": "Johan is co-founder and Chief Executive Officer of Birch Biosciences. He has spent the last 15 years programming bacteria and genetic circuits to produce novel therapeutic proteins and other natural products at leading companies including Absci and Ginkgo Bioworks. Johan is especially interested in solving major sustainability problems using biotechnology. He holds a PhD from Cornell University and completed a postdoctoral fellowship at Stanford University School of Medicine.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/77c9dbc7ddcfc0cea9d901a92e53475050f42ea4.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/birch-biosciences-llc",
       "twitter": "https://x.com/BirchBiosci",
@@ -9162,7 +9568,18 @@
       "yc-birch-biosciences"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-birch-biosciences",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-05",
+        "title": "Enzymes for Accelerated Plastic Recycling",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1199999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2414859"
+      }
+    ]
   },
   {
     "id": "cdl-birdseyeview-technologies",
@@ -9368,7 +9785,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amel Abid",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/blassa/",
       "twitter": "",
@@ -9386,7 +9809,8 @@
       "500-blassa-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-blassa-inc"
   },
   {
     "id": "cdl-blaze-energy-technologies-corporation",
@@ -9488,7 +9912,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adit Patel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pateladit/",
+        "bio": "Adit Patel is a cofounder & CEO at Blockscope. After building multiple projects in the Web3 space, it was abundantly clear to us that interacting with on-chain data is an unnecessarily complex process. We are building out a Web3 Data Platform that enables all types of individuals, developers, portfolio managers, institutions or even crypto newcomers to capture, analyze and understand any on-chain data! Easy to use crypto tools for all.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/956bfcb705a303bf213dcde3e1f3c9875f360566.jpg"
+      },
+      {
+        "name": "Maharshi Patel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maharshipatel1997/",
+        "bio": "Maharshi is a software engineer at Blockscope.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/39edf8f6b180217d682fe9dfe1037b61f1cb12e2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -9506,7 +9945,8 @@
       "yc-blockscope"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-blockscope"
   },
   {
     "id": "cdl-blockseat",
@@ -10222,7 +10662,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gary Epper",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dakota Younger",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Bill Mackay",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/goboon/",
       "twitter": "https://x.com/Go_Boon",
@@ -10240,7 +10696,8 @@
       "500-boon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-boon"
   },
   {
     "id": "cdl-borealis-wind",
@@ -10762,7 +11219,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-04-18",
+        "title": "First-in-human Trial of STC-1010, an Immunotherapy, in Patients With Unresectable Locally Advanced or Metastatic Colorectal Cancer",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06934538"
+      }
+    ]
   },
   {
     "id": "cdl-bridge-genomics",
@@ -12508,7 +12975,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Walton",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/mpatrickwalton",
+        "twitter": "https://twitter.com/mpatrickwalton",
+        "bio": "Co-founder, CEO, and project engineer at Care Weather. As project engineer, he funded, architected, licensed, and operates the company's five satellites on orbit. He has an M.S. and B.S in electrical and mechanical engineering from BYU. As an undergrad, he started BYU's nationally-recognized rocketry club and won $1M from NASA to lead a team of 20 in launching BYU’s first two satellites.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6b962ec93a7e9abecbabe4a774212b4ea13e09c6.jpg"
+      },
+      {
+        "name": "Alex Laraway",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alex-laraway-8ba461169/",
+        "bio": "Alex is a full-stack aerospace engineer. He single-handedly designed and built multiple record-breaking satellites that are on orbit now. Alex got his B.S. in manufacturing from BYU. His space experience goes back to age 10 machining high-altitude rockets on a lathe in his garage and flying them at Mach 4 to the edge of space.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ed7677fc465451b242ff816051231980ca11208a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/careweather",
       "twitter": "https://x.com/CareWeather",
@@ -12527,7 +13010,8 @@
       "yc-care-weather"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-care-weather"
   },
   {
     "id": "cdl-careteam-technologies",
@@ -12596,8 +13080,32 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-07-28",
+        "title": "CaRi-Heart",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250042"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-23",
+        "title": "Study of Management Alterations Resulting From CaRi-Heart® Technology in Patients Undergoing Coronary Computed Tomography Angiography (CCTA) for the Evaluation of Coronary Artery Disease: A United States Based Multi-Centre Study (SMART-CCTA-1)",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06986733"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-20",
+        "title": "CaRi-Plaque",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242240"
+      }
+    ]
   },
   {
     "id": "cdl-cascade-ai",
@@ -12779,7 +13287,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Marco Lobba",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/marco-lobba/",
+        "bio": "CEO and Co-Founder at Catena Biosciences. Marco completed his Ph.D. at UC Berkeley jointly between the labs of Matt Francis and Jennifer Doudna. When not starting a company or doing science Marco likes to backpack, rock climb, kayak, and just about any activity that involves not being inside.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b808d2c6d6a3082cdd7a058cf31eca372b76e4b.jpg"
+      },
+      {
+        "name": "Matthew Francis",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/matthew-francis-b5018a146?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BheGjvsiEQVaZjFM4Oe07YA%3D%3D",
+        "avatar": "https:///avatars/thumb/missing.png"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/catena-biosciences",
       "twitter": "",
@@ -12798,7 +13320,18 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "catenabio.com"
+    "websiteMovedTo": "catenabio.com",
+    "foundersFrom": "yc-catena-biosciences",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-17",
+        "title": "Advancing Site-Selective Multi-Payload HER2-Targeted Conjugates to Overcome Resistance and Boost Survival in Breast and Gastric Cancers",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1072102,
+        "url": "https://reporter.nih.gov/project-details/11408201"
+      }
+    ]
   },
   {
     "id": "cdl-caura",
@@ -12965,7 +13498,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Meyer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/danmeyer/",
+        "twitter": "https://twitter.com/_danmeyer",
+        "bio": "Daniel Meyer is the CEO of CellChorus, the leader in providing dynamic single-cell functional analysis to the life sciences industry. Dan was the Chief Operating Officer and a board member of Genospace until its acquisition by HCA Healthcare (NYSE:HCA). He was a member of the venture capital investment teams at Arboretum Ventures and PJC.vc. Dan holds a B.A. in mathematics and economics from Middlebury College and an M.B.A. from the Tuck School of Business at Dartmouth.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5ef7eb92417f631ec599fb13d1969f305bdc2265.jpg"
+      },
+      {
+        "name": "Navin Varadarajan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/navin-varadarajan-95207814",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/58efe6425a789bb9ede6fcb583e26de340019008.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cellchorus",
       "twitter": "https://x.com/CellChorus",
@@ -12983,7 +13531,42 @@
       "yc-cellchorus"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-cellchorus",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-14",
+        "title": "Dynamic single-cell analysis instrument commercial readiness (CRP)",
+        "step": "SBIR Commercialization, NIH",
+        "amountUsd": 998873,
+        "url": "https://reporter.nih.gov/project-details/11316644"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-21",
+        "title": "Functional signatures of post-infusion CAR T cells for early indication of patient response",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 399625,
+        "url": "https://reporter.nih.gov/project-details/11186616"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-08-08",
+        "title": "LF-TIMING: Large-scale label-free profiling of cell-cell interactions",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 349171,
+        "url": "https://reporter.nih.gov/project-details/11008612"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-04-30",
+        "title": "Integrated assays of single-cell dynamics and molecular phenotype for cell therapy manufacturing",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 350000,
+        "url": "https://reporter.nih.gov/project-details/10922484"
+      }
+    ]
   },
   {
     "id": "cdl-cellens",
@@ -13008,7 +13591,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Igor Sokolov",
+        "role": "Co-founder",
+        "linkedin": "https://linkedin.com/in/igor-sokolov-b615919",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370529/av1void9narcsepuhl4b.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jean Pham",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/phuongjeanpham",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370528/pbyynn4amybh8aqybw1t.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Tanuj Sapra",
+        "role": "Co-Founder & CSO",
+        "linkedin": "https://www.linkedin.com/in/tanujsapra/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370530/jefall0x3wu4nui9xfff.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cellens-inc/",
       "twitter": "",
@@ -13024,7 +13627,8 @@
     ],
     "sameAs": [
       "sosv-cellens-inc"
-    ]
+    ],
+    "foundersFrom": "sosv-cellens-inc"
   },
   {
     "id": "cdl-cellfe",
@@ -13568,7 +14172,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Natasha Dhayagude",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/natashadhayagude",
+        "twitter": "https://twitter.com/nattydhy",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522993055/vklgo8s5gdxtgvy8u69o.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "David Brown",
+        "role": "COO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/david-brownm",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1519277826/cswkughwzamjtebe4drg.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/chinova-bioworks",
       "twitter": "https://twitter.com/chinovab",
@@ -13584,7 +14203,8 @@
     ],
     "sameAs": [
       "sosv-chinova-bioworks"
-    ]
+    ],
+    "foundersFrom": "sosv-chinova-bioworks"
   },
   {
     "id": "cdl-chisel",
@@ -14967,7 +15587,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexander von Boetticher",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alexvboe/",
+        "bio": "Co-founder at Cogram, previously research in theoretical physics (magnetic confinement fusion, plasma turbulence) at Oxford.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f672397c2b479358af8c061c654436a504f58d2.jpg"
+      },
+      {
+        "name": "Ricardo Wölker",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rwolker/",
+        "bio": "-",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ebc9498e52a503a58f116b5092ee8b08d93211a4.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cogramai",
       "twitter": "",
@@ -14986,7 +15621,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hi@cogram.com"
+    "contactEmail": "hi@cogram.com",
+    "foundersFrom": "yc-cogram"
   },
   {
     "id": "cdl-cogwear-llc",
@@ -15115,7 +15751,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeremy Andrews",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeremyandrewsmun",
+        "bio": "Mechanical engineer from Newfoundland and Labrador, Canada. Identified a need for better collaboration tools for mechanical engineers while working at Tesla, designing components for the Model 3 battery pack. Co-founded CoLab Software in 2017 to develop a modern, collaborative design review solution.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a046078cfe76e0856d8c6b1a178f2420e11ca61c.jpg"
+      },
+      {
+        "name": "Adam Keating",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/adammichaelkeating/",
+        "twitter": "https://twitter.com/adamkeatingnl",
+        "bio": "Mechanical Engineer building collaboration software to give other mechanical engineers and their teams the tools they need for efficient agile hardware development. Previously worked on one the world's first hyperloop vehicles, a patent-pending electric propulsion system for large-scale aircraft, the world's first biology-guided radiotherapy system and several multi-billion dollar energy projects.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/194c25fb6c4a4337f3c89b38091bcf7ba3618a48.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/colabsoftware",
       "twitter": "https://x.com/colab_software",
@@ -15133,7 +15785,8 @@
       "yc-colab"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-colab"
   },
   {
     "id": "cdl-coloursmith",
@@ -15378,12 +16031,21 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "startx"
     ],
     "sameAs": [
       "startx-concha-labs"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-15",
+        "title": "Concha Sol Hearing Aids (CL-1001)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233747"
+      }
     ]
   },
   {
@@ -15669,7 +16331,16 @@
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-08-20",
+        "title": "Valence InVent Xtend (CVG-4101-VXA)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253807"
+      }
+    ]
   },
   {
     "id": "cdl-cooper-pet-care",
@@ -15896,7 +16567,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Akwasi Apori",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/akwasi-apori-465b5211/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aead751f8c7e0367eb128f8f71a16b8255cc7f2f.jpg",
+        "active": false
+      },
+      {
+        "name": "Kursad Araz",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/kursadaraz",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/67065f7e4c3f0fc03e853b3aa16cfb48bb290473.jpg",
+        "active": false
+      },
+      {
+        "name": "Samuel Tia",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/samtia/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de81784e531e00400bebab8b65511031d0328690.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/8775625",
       "twitter": "",
@@ -15912,7 +16605,8 @@
     ],
     "sameAs": [
       "yc-correlia-biosystems"
-    ]
+    ],
+    "foundersFrom": "yc-correlia-biosystems"
   },
   {
     "id": "cdl-corren-medical",
@@ -16009,7 +16703,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tyler Melton",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tylermelton/",
+        "bio": "Medical Device | Biomedical Engineering | Business Strategy",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8d9aeadededb3b420c4a23a5af90f867b48ef24f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/corveus-medical",
       "twitter": "",
@@ -16027,7 +16729,8 @@
       "yc-corveus-medical"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-corveus-medical"
   },
   {
     "id": "cdl-cosm-medical",
@@ -16063,7 +16766,16 @@
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-06",
+        "title": "Gynethotics Pessary",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231786"
+      }
+    ]
   },
   {
     "id": "cdl-covalent",
@@ -17424,8 +18136,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-14",
+        "title": "SpermAlign Sperm Separation Device",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232980"
+      }
+    ]
   },
   {
     "id": "cdl-d-wave-the-quantum-computing-company",
@@ -17999,7 +18720,23 @@
       "plugandplay-deep-breathe"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-10-23",
+        "title": "BlineSlide",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261679"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-06",
+        "title": "BlineSlide",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252007"
+      }
+    ]
   },
   {
     "id": "cdl-deepcure",
@@ -18182,7 +18919,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Clemens Tepel",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://linkedin.com/in/cltepel",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370497/t8yidfs8uqdgxzqpesqc.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Pedro Silva",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370403/y4mbpy2bpjjdeswavozp.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/deepspin",
       "twitter": "",
@@ -18199,6 +18950,7 @@
     "sameAs": [
       "sosv-deepspin"
     ],
+    "foundersFrom": "sosv-deepspin",
     "rounds": [
       {
         "date": "2020-06-30",
@@ -18455,7 +19207,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Woytek Bartkowski",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/woytek-bartkowski-05835a10/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570652301/vyzxvccdczu3hihqbvks.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Mickey Pentecost",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/biofuturist/",
+        "twitter": "https://twitter.com/biofuturist",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570575623/mkr652o1vceaitatrhns.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/19064452/",
       "twitter": "https://twitter.com/diadembio",
@@ -18471,7 +19237,8 @@
     ],
     "sameAs": [
       "sosv-diadem-biotherapeutics"
-    ]
+    ],
+    "foundersFrom": "sosv-diadem-biotherapeutics"
   },
   {
     "id": "cdl-diag-nose-io",
@@ -19338,7 +20105,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohammed Al-arnawoot",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/mohammed-al-arnawoot-6a102a66",
+        "bio": "Founder and CEO of DraftaidHe studied Mechatronics engineering at University of Waterloo with a focus on manufacturing systems. Before DraftAid, Mohammed worked as a Director of Engineering at Dozr, a Series B construction tech company. Where he wore many hats building a rockstar engineering team to deliver a new category of product. Before that he was a VP of eng. at Emagin (acquired by Innovyze), where he lead product solution development.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6247127378655c8621e18a32e6f6f8b7fbef2766.jpg"
+      },
+      {
+        "name": "Abdullah Elqabbany",
+        "role": "Founder/CPO",
+        "linkedin": "https://linkedin.com/in/abdullah-elqabbany-8160551a8",
+        "bio": "Abdullah is an electromechanical engineer with years of experience in design and manufacturing. In his last role Abdullah led manufacturing process automation where he worked to bridge the gap between design and manufacturing. Prior to that, he worked as a drafter where he made thousands of CAD drawings shaping Toronto’s skyline. DraftAid is the culmination of years of experiences solving the biggest challenges facing teams trying to go from design to manufacturing as efficiently as possible.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/614a2af2b5de0ecb967e2380328587e7589ba936.jpg"
+      },
+      {
+        "name": "Tahsin Rahman",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/muhammed-tahsin-rahman",
+        "bio": "Cofounder and CTO of Draftaid, Tahsin has a PhD from the University of Toronto in Electrical and Computer Engineering. He has pioneered algorithms and machine learning techniques at the intersection of geometry, wireless communications, and quantum computing. Previously, he led a team of engineers and researchers in developing cyber security AI/ML systems for the Canadian Department of National Defence. Rewind 10 years and you would see him orchestrating instrumentation systems in Oil and Gas.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1eeb12f305ad162c2f4ffd7d8e0c120896b8fa2b.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/draftaid",
       "twitter": "",
@@ -19356,7 +20145,8 @@
       "yc-draftaid"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-draftaid"
   },
   {
     "id": "cdl-dreamfold",
@@ -20690,7 +21480,17 @@
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-24",
+        "title": "Safety of a Contraceptive Copper Vaginal Ring",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07666997"
+      }
+    ]
   },
   {
     "id": "cdl-elorahq",
@@ -21768,8 +22568,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-27",
+        "title": "Evala Nerve Stimulator (EPNR002)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253536"
+      }
+    ]
   },
   {
     "id": "cdl-epistemic-ai",
@@ -21911,7 +22720,12 @@
       "country": ""
     },
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-equal-1-laboratories-ireland"
+    ],
     "rounds": [
       {
         "date": "2026-01-15",
@@ -22434,7 +23248,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Ocana Santero",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/gabriel-ocana-santero-85b41819a",
+        "twitter": "https://x.com/OcanaSantero",
+        "bio": "Neuroscientist with a background in biochemistry and research on gene therapy, pancreatic cancer, and muscle physiology at institutions in Boston, Vienna, and Stockholm. Earned MSc in Neuroscience and PhD in Pharmacology at Oxford Uni, focusing on neurodevelopment and the effects of SSRI anti-depressants on early patterns of neural activity. Used neuroAI models at the Gatsby Unit (UCL) to study serotonin’s role in cognition. Currently developing gene therapies for neurological conditions.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b483f6b8a4938fa65104b5d508ef58c0f2961242.jpg"
+      },
+      {
+        "name": "Marko Tvrdic",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/marko-tvrdic/",
+        "twitter": "https://twitter.com/markotvrdic",
+        "bio": "Co-founder at Exin Therapeutics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e3d25553908165653f0f9a67c3c697b2db73ec48.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/exin-therapeutics",
       "twitter": "https://x.com/ExinTx",
@@ -22452,7 +23283,8 @@
       "yc-exin-therapeutics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-exin-therapeutics"
   },
   {
     "id": "cdl-exogene",
@@ -22554,7 +23386,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kushal Byatnal",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kushal-byatnal-92a33085/",
+        "twitter": "https://twitter.com/kushalbyatnal",
+        "bio": "2x technical founder interested in making it easy to build internal tools. Previously, I worked as an early engineer at Brex and then cofounded Stir, a creator fintech company that grew to hundreds of millions in payment volume.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ffbc77035467f2a55670b375c631a97cd63d9abd.jpg"
+      },
+      {
+        "name": "Eli Badgio",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eli-badgio/",
+        "twitter": "https://twitter.com/ebadgio_",
+        "bio": "Co-founder @ Extend",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e76a78dbd63d57a5bf1aa189fc87146d3990faa.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/extend-app",
       "twitter": "https://x.com/extendHQ",
@@ -22572,7 +23421,8 @@
       "yc-extend"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-extend"
   },
   {
     "id": "cdl-extrasense-technologies",
@@ -22905,7 +23755,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Robert Gross",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saoud Khalifah",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -22921,7 +23782,8 @@
     ],
     "sameAs": [
       "500-fakespot"
-    ]
+    ],
+    "foundersFrom": "500-fakespot"
   },
   {
     "id": "cdl-falcondale",
@@ -23309,7 +24171,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ivan Tsarynny",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ivantsarynny/",
+        "twitter": "https://twitter.com/Ivan_tsarynny",
+        "bio": "Ivan is the CEO and Co-Founder of Feroot Security. An Intelligent and automated security testing and run-time protection of the client-side of web applications. It provides an early warning, detection and management of data assets and risks. Feroot Security was awarded a number the NextAI Top Venture Award by NextCanada, 2019 Comet TOP 5 Cybersecurity Startups in Canada by Ingram Micro and Microsoft.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/caa3c3b12a14548bb40a0e88544ce625ddd4c950.jpg"
+      },
+      {
+        "name": "Vitaliy Lim",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/vitaliylim",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b326d05d029e522a52dd9fdc9e1fa648d9c81ca2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/feroot",
       "twitter": "https://x.com/FerootSecurity",
@@ -23327,7 +24204,8 @@
       "yc-feroot-security"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-feroot-security"
   },
   {
     "id": "cdl-fex-energy",
@@ -23872,7 +24750,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Elie Daher",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vikrant Tomar",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fluentai",
       "twitter": "https://x.com/FluentAI",
@@ -23890,7 +24779,8 @@
       "500-fluent-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-fluent-ai"
   },
   {
     "id": "cdl-fluid-biomed",
@@ -23949,7 +24839,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Okasha",
+        "role": "Lead Scientist",
+        "linkedin": "https://linkedin.com/in/mohamed-okasha-35b9037b",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550259767/crvmvxkf1htaskztcdsk.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Abdallah El-Falou",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/aelfalou/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550259668/m8dzyfpozsr919zfauu7.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Youssef Helwa",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/youssef-helwa",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550259798/uz9lmcfl0dkhrtxmaovp.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Amr Abdelgawad",
+        "role": "COO",
+        "linkedin": "https://linkedin.com/in/amr-abdelgawad-951a3943",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550259701/oyhki2v2fberysiuvsiu.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nerv-inc-/",
       "twitter": "https://twitter.com/NERvTech",
@@ -23968,7 +24884,8 @@
     ],
     "sameAs": [
       "sosv-fluidai"
-    ]
+    ],
+    "foundersFrom": "sosv-fluidai"
   },
   {
     "id": "cdl-fluoretiq",
@@ -25051,7 +25968,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nick Sherstyuk",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f679ec398ee130b566d1cfe3432d1b9c06e8e37.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/gbatteriesenergy",
       "twitter": "https://x.com/GBatteries",
@@ -25071,7 +25995,8 @@
       "plugandplay-gbatteries"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-gbatteries"
   },
   {
     "id": "cdl-geckomatics",
@@ -25166,7 +26091,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Luna Yu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/luna-yu-611a6197/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/05e8f1d6725982c938511f6cc84896b7179fa544.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/genecis-envirotech-inc.",
       "twitter": "https://x.com/gbioindustries",
@@ -25185,7 +26117,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genecis.co"
+    "contactEmail": "info@genecis.co",
+    "foundersFrom": "yc-genecis-bio"
   },
   {
     "id": "cdl-geneial",
@@ -25750,7 +26683,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alejandro Sempe",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/abuffosempe/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846116/ttcnjovw2djkqr0v8b74.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Juan Fernandez",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/juanpablo-jpf",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846106/vbsghl6l0y5knu4ztesl.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/giraffe-bio/",
       "twitter": "",
@@ -25766,7 +26713,8 @@
     ],
     "sameAs": [
       "sosv-giraffe-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-giraffe-bio"
   },
   {
     "id": "cdl-gisens-biotech",
@@ -25807,6 +26755,16 @@
     ],
     "sameAs": [
       "techstars-gisens-biotech"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-20",
+        "title": "Non-invasive Testing for End-Stage Chronic Kidney Disease",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07777523"
+      }
     ]
   },
   {
@@ -27810,7 +28768,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-12",
+        "title": "A Prospective Analysis To Assess The Potential Use Of ECGio In Clinical Practice",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07405866"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-29",
+        "title": "Analysis of ECGio to Predict Coronary Stenosis Against a Mixed Reference Standard",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07375810"
+      }
+    ]
   },
   {
     "id": "cdl-heartex",
@@ -28016,7 +28992,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andre Bertram",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/andrebertram/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f172ca83143b836783e6980539790b8fd965bbab.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/helpwear",
       "twitter": "",
@@ -28035,7 +29018,18 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@helpwear.ca"
+    "contactEmail": "info@helpwear.ca",
+    "foundersFrom": "yc-helpwear",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-03",
+        "title": "Conventional Lead Opposed to Novel ECG (CLONE)",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07624435"
+      }
+    ]
   },
   {
     "id": "cdl-heuritech",
@@ -28695,7 +29689,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tom Loefler",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tom-loefler/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hullbot/?originalSubdomain=au",
       "twitter": "",
@@ -28711,7 +29711,8 @@
     ],
     "sameAs": [
       "startmate-hullbot"
-    ]
+    ],
+    "foundersFrom": "startmate-hullbot"
   },
   {
     "id": "cdl-human-in-motion-robotics",
@@ -28772,7 +29773,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Peter Weijmarshausen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/peterweijmarshausen/",
+        "twitter": "https://twitter.com/weijmarshausen",
+        "bio": "Building a highly efficient platform to make artificial viruses as cancer therapeutics. Serial entrepreneur. Founder and former CEO of Shapeways. Have built and led software and product teams for 3 companies. Love to code, grow plants, brew beer, cook Asian food, and more. BSc Applied Physics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c80fa760237fa6db66fe68f64c6135a99b966673.jpg"
+      },
+      {
+        "name": "Chad Moles",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chadmoles/",
+        "twitter": "https://twitter.com/cmmoles",
+        "bio": "Building a platform to engineer viruses as precision cancer therapies. Previous: Biotech, Columbia & Public Health, Tulane. Interested in sailing and pickleball.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4adc2ffc4bdd9136d03226e9eb686eb151c3bcc9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/humanegenomics",
       "twitter": "",
@@ -28791,7 +29809,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@humanegenomics.com"
+    "contactEmail": "info@humanegenomics.com",
+    "foundersFrom": "yc-humane-genomics"
   },
   {
     "id": "cdl-humanfirst",
@@ -28888,7 +29907,26 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrew Gardner",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/andrew-gardner-0b3548a0/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b5281d1753865450eb3e144162670252bc8e066c.jpg"
+      },
+      {
+        "name": "Prem Kumar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/premskumar/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/41f577d952ef00c13c3a97eb1bce15390effaf17.jpg"
+      },
+      {
+        "name": "Bryan Leptich",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bryanleptich/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5c95b83a575443a7c2fbf8b1fdc509ff514204bf.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/humanlyhr",
       "twitter": "",
@@ -28906,7 +29944,8 @@
       "yc-humanly"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-humanly"
   },
   {
     "id": "cdl-humon",
@@ -29119,7 +30158,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rachel Bartholomew",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/rachelmbartholomew/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1756141476/yoeg5c2qhnodzdcpj9tc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hyivy-health/",
       "twitter": "",
@@ -29135,7 +30182,8 @@
     ],
     "sameAs": [
       "sosv-hyivy-health"
-    ]
+    ],
+    "foundersFrom": "sosv-hyivy-health"
   },
   {
     "id": "cdl-hyke-technologies",
@@ -29230,7 +30278,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Thomas Laporte",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/thomaslaporte/",
+        "bio": "Co-founder & CBO at HyLight | My goal is to reduce greenhouse gas emissions. I do that by supporting utilities in taking care of their critical infrastructure (power lines, pipelines, railways etc) and helping them in detecting defects and risks before outages. Thanks to HyLight, our clients replace an old, not adapted solution (helicopter and human based inspections) with a high carbon footprint by our offer (HyLighter based inspection) with zero carbon footprint and no risks for human crews.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/baa91f6567508aa8dbb57a8367c6b92040bcc085.jpg"
+      },
+      {
+        "name": "Martin Bocken",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/martin-bocken/",
+        "bio": "Co-founder & CEO of @HyLight. I'm a doer at heart, my engineering background helped me to launch several entrepreneurial projects. I devote my energy to creating and designing the innovations that will enable us to live in a low-carbon world tomorrow.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fc2a3eb98268019633e365686398888f46b8dfc4.jpg"
+      },
+      {
+        "name": "Josef Rokusek",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/josef-rokusek/",
+        "bio": "Co-founder & CTO of @HyLight. With a boundless passion for innovation and a commitment to sustainable solutions, I've dedicated my life to making a difference in the world. My journey began with a solid foundation in mechanical engineering and sustainable energy. This background provided me with the tools to turn my creative ideas into real-world innovations. My mission? Lead the change in reshaping society's approach to technology, making it environmentally friendly.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/555fb088667941d22fbe137c580424eb0139aedf.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hylightaero",
       "twitter": "",
@@ -29249,6 +30319,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-hylight",
     "rounds": [
       {
         "date": "2026-10-12",
@@ -29461,6 +30532,15 @@
           "ZEISS Ventures"
         ],
         "url": "https://funding.tech.eu/deals/F5261206-DBF7-4B7B-977C-1FC6BC1D3759"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-24",
+        "title": "HyperSnap Surgical System (HSS)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250268"
       }
     ]
   },
@@ -30720,7 +31800,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yvonne Berg",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John van Pol",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ingu",
       "twitter": "",
@@ -30739,7 +31830,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@ingu.com"
+    "contactEmail": "info@ingu.com",
+    "foundersFrom": "500-ingu"
   },
   {
     "id": "cdl-inia-biosciences",
@@ -30906,7 +31998,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Gamblen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt MacGillivray",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "James Wu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/innerspace",
       "twitter": "",
@@ -30924,7 +32032,8 @@
       "500-innerspace"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-innerspace"
   },
   {
     "id": "cdl-innkia",
@@ -31055,7 +32164,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Austin Walker",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rhonevc/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/31b4d58b82219670165b408b74f92a140dcffea3.jpg",
+        "active": false
+      },
+      {
+        "name": "Al Chin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/pub/albert-k-chin-m-d/16/2b8/371",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/667097ee274655249325e0e4987088069fc575e6.jpg",
+        "active": false
+      },
+      {
+        "name": "Tom Kramer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/pub/tom-kramer/7/a2a/582",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/daf03b4921759652a4872296408d0736376b84b8.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -31073,7 +32204,8 @@
     "sameAs": [
       "yc-innovein",
       "startx-innovein"
-    ]
+    ],
+    "foundersFrom": "yc-innovein"
   },
   {
     "id": "cdl-innovere",
@@ -31244,7 +32376,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Harvey Tian",
+        "role": "CEO & Co-founder",
+        "linkedin": "https://www.linkedin.com/in/harveytian/",
+        "twitter": "https://twitter.com/HarveyCTian",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1643227156/tjgfm5hnlbvlmxten51o.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Adam Bisogni",
+        "role": "CSO & Co-founder",
+        "linkedin": "https://linkedin.com/in/adam-bisogni-0b02231a3",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370516/fs9nbzwmp4agnhzeuivr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Harold Craighead",
+        "role": "Advisor",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370396/tfs9iga8rnxqt4o4nkck.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/insobio/",
       "twitter": "https://twitter.com/InsoBiosciences",
@@ -31260,7 +32413,8 @@
     ],
     "sameAs": [
       "sosv-inso-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-inso-bio"
   },
   {
     "id": "cdl-inspacepropulsion-technologies",
@@ -32642,7 +33796,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-04-11",
+        "title": "Transcranial Photobiomodulation for Reducing Autism Symptoms in Children - Open Label Study (TPBMASDOL)",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06359080"
+      }
+    ]
   },
   {
     "id": "cdl-jenesys-ai",
@@ -32811,7 +33975,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ariana Martinez",
+        "role": "Co-founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ari-martinez-ph-d-a36205a6/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973661/xcla7vf7atabnnicaa9d.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/juno-propulsion/",
       "twitter": "",
@@ -32827,6 +33999,25 @@
     ],
     "sameAs": [
       "sosv-juno-propulsion"
+    ],
+    "foundersFrom": "sosv-juno-propulsion",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-27",
+        "title": "Rotating Detonation Combustion Satellite Thruster Using Novel, Non-toxic Propellants",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1206649,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605066"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-10",
+        "title": "Rotating Detonation Combustion Satellite Thruster Using Novel, Non-toxic Propellants",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274969,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2415516"
+      }
     ]
   },
   {
@@ -32897,7 +34088,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-09",
+        "title": "To studyJUV-161 Administered to Healthy Volunteers Undergoing Unilateral Lower Limb Immobilization (ULLI)",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07397468"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-09",
+        "title": "First-In-Human Study to Evaluate Single and Multiple Ascending Doses of JUV-161 in Healthy Adult Volunteers",
+        "step": "Phase 1",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06918925"
+      }
+    ]
   },
   {
     "id": "cdl-ka-imaging",
@@ -34116,7 +35325,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jamal Zeinalov",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/jazei/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603586736/tq3e83ry3utirh3isvyr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Nisha Sarveswaran",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/nisha-s-4676997/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603378021/e6gostlugg4xebetkwoc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kraken-sense-ltd/",
       "twitter": "https://twitter.com/krakensense",
@@ -34132,7 +35355,8 @@
     ],
     "sameAs": [
       "sosv-krakensense"
-    ]
+    ],
+    "foundersFrom": "sosv-krakensense"
   },
   {
     "id": "cdl-krosslinker",
@@ -34157,7 +35381,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gayathri Natarajan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mahesh Nathan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Elmira Soghrati",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/krosslinker",
       "twitter": "",
@@ -34175,7 +35415,8 @@
       "500-krosslinker"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-krosslinker"
   },
   {
     "id": "cdl-krucial",
@@ -34431,7 +35672,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Dooley",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/mike-dooley",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370366/jj8gdkucl3fyaiuhspju.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Nikolai Romanov",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/nikolai-romanov-8852871",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370534/e081lpoh5fbnelqskprx.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/labradorsystems",
       "twitter": "",
@@ -34447,7 +35702,8 @@
     ],
     "sameAs": [
       "sosv-labrador-systems"
-    ]
+    ],
+    "foundersFrom": "sosv-labrador-systems"
   },
   {
     "id": "cdl-labscubed",
@@ -34709,7 +35965,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Reza Khorasaninejad",
+        "role": "CEO & Founder",
+        "linkedin": "https://www.linkedin.com/in/reza-khorasaninejad-52ab2329/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1646435828/oihvobd6jdeqa1vt15se.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/leadoptik",
       "twitter": "",
@@ -34725,6 +35989,31 @@
     ],
     "sameAs": [
       "sosv-leadoptik"
+    ],
+    "foundersFrom": "sosv-leadoptik",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-08",
+        "title": "Optical Precision Targeting for Informed Cancer biopsy (OPTIC)",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1477882,
+        "url": "https://reporter.nih.gov/project-details/11405793"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-12-19",
+        "title": "LIA-1 Catheter (542-1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251402"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-12-19",
+        "title": "LIA Console (542-7)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251730"
+      }
     ]
   },
   {
@@ -35081,7 +36370,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ryan Fobel",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ryan-fobel/",
+        "twitter": "https://twitter.com/ryanfobel",
+        "avatar": "https://res.cloudinary.com/hlsr7ls49/image/upload/v1603376576/gi0ozri0nz5s0jxbhziz.jpg"
+      },
+      {
+        "name": "Keith Pardee",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/keith-pardee-bb46783",
+        "avatar": "https://res.cloudinary.com/hlsr7ls49/image/upload/v1603376469/oo45c12gochzylmxfbkm.jpg"
+      },
+      {
+        "name": "Aidan Tinafar",
+        "role": "Co-Founder and CEO",
+        "linkedin": "https://www.linkedin.com/in/aidan-tinafar",
+        "twitter": "https://twitter.com/Tinafar",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1588975925/jcejvmmuhpvntnee4crs.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/liberumbio",
       "twitter": "https://twitter.com/LiberumBio",
@@ -35097,7 +36407,8 @@
     ],
     "sameAs": [
       "sosv-liberum-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-liberum-bio"
   },
   {
     "id": "cdl-lifebooster-inc",
@@ -35336,7 +36647,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Slotnick",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-slotnick-a2948333/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689272187/ktlcnlq171qqzwnfiiqu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Michael Beman",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lillianah-technologies/",
       "twitter": "",
@@ -35352,7 +36676,8 @@
     ],
     "sameAs": [
       "sosv-lillianah-technologies"
-    ]
+    ],
+    "foundersFrom": "sosv-lillianah-technologies"
   },
   {
     "id": "cdl-limax-biosciences",
@@ -35602,7 +36927,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ashok Patel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Douglas Lusted",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vlad Pisanov",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -35618,7 +36959,8 @@
     ],
     "sameAs": [
       "500-linkett"
-    ]
+    ],
+    "foundersFrom": "500-linkett"
   },
   {
     "id": "cdl-linq-photonics",
@@ -36053,7 +37395,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vincent-Charles Hodder",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Gabriel Sirois",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/locallogic",
       "twitter": "https://x.com/local_logic",
@@ -36071,7 +37424,8 @@
       "500-local-logic"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-local-logic"
   },
   {
     "id": "cdl-locarius",
@@ -36559,6 +37913,15 @@
           "Macmillan Cancer Support"
         ],
         "url": "https://funding.tech.eu/deals/8DC93C2D-450F-4263-9DCA-8C2B884D4EFB"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-08-10",
+        "title": "Prostate Core",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253794"
       }
     ]
   },
@@ -37060,7 +38423,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "LUMENS-1 Canada Early Feasibility Study Clinical Investigation Plan",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07259018"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-07",
+        "title": "Lumens-1 eu efs cip",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06761365"
+      }
+    ]
   },
   {
     "id": "cdl-lux-aerobot",
@@ -37225,7 +38606,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jen-Yu Huang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jenyuhuang/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1620406999/ssptrzl2f8hmd0kgbpy7.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Michelle Lee",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/michelle-lee-0269a79b/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370362/jousp02rfnfvtjm5yvgn.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lypid",
       "twitter": "https://twitter.com/LypidFood",
@@ -37241,7 +38636,8 @@
     ],
     "sameAs": [
       "sosv-lypid"
-    ]
+    ],
+    "foundersFrom": "sosv-lypid"
   },
   {
     "id": "cdl-m1neral",
@@ -38156,7 +39552,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hasitha Alwis",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/hasitha-de-alwis/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1780670564/kscaxh8esaevlnwzqvy5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Kevin Eriksen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/kevin-eriksen/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1780681508/sipi5bratmvssm1yo57x.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Rajan Manocha",
+        "role": "Director of Sales and Finance",
+        "linkedin": "https://www.linkedin.com/in/rajanmanocha/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1780681712/u9eqalo4y8ahseip0iha.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Michael Williamson",
+        "role": "Director of Materials Innovation",
+        "linkedin": "https://www.linkedin.com/in/michael-james-williamson/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1745942141/ghat00i1ofg4wb3jgx2y.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/materia-bioworks",
       "twitter": "",
@@ -38172,7 +39594,8 @@
     ],
     "sameAs": [
       "sosv-materia-bioworks"
-    ]
+    ],
+    "foundersFrom": "sosv-materia-bioworks"
   },
   {
     "id": "cdl-material-difference",
@@ -38818,7 +40241,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tamas Gorbe",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tamasgorbe/",
+        "twitter": "https://twitter.com/tamas_gorbe",
+        "bio": "TechBio startup founder with hands-on operational and finance experience. Working at the intersection of chemistry, biology, and computer science. Passionate about investing and value creation in the Life Science ecosystem. Outside of work, I enjoy several different sports activities, such as scuba diving, surfing, MTB, wakeboarding, and have 10 years of triathlon experience.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6de8a246cdb3e568733a6b19a862edd034871b7b.jpg"
+      },
+      {
+        "name": "Hans Melo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/hansmelo/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de9ac4bf8cc70fd0a0ebcbb9440426322b4cebd1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/menten-ai",
       "twitter": "https://x.com/menten_ai",
@@ -38838,7 +40276,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@menten.ai"
+    "contactEmail": "info@menten.ai",
+    "foundersFrom": "yc-menten-ai"
   },
   {
     "id": "cdl-meomics-precision-medicine",
@@ -38935,7 +40374,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mriganka Pattnaik",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Raina Goyal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/merklescience",
       "twitter": "https://x.com/MerkleScience",
@@ -38954,7 +40404,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@merklescience.com"
+    "contactEmail": "contact@merklescience.com",
+    "foundersFrom": "500-merkle-science"
   },
   {
     "id": "cdl-mesentech",
@@ -39552,7 +41003,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon King",
+        "role": "COW-FOUNDER & CEO",
+        "linkedin": "https://www.linkedin.com/in/jonathanjking/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1584999520/iekn8eteafopuvl8yxkh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/milk-moovement",
       "twitter": "https://twitter.com/MilkMoovement",
@@ -39572,7 +41031,8 @@
       "sosv-milk-moovement"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-milk-moovement"
   },
   {
     "id": "cdl-milvus-advanced",
@@ -40426,7 +41886,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eden Full Goh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/edenfull/",
+        "twitter": "https://twitter.com/edenfull",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c0e14c5eadcb1ecb05748dd82db8e88042412700.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/team-mobot",
       "twitter": "https://x.com/teammobot",
@@ -40444,7 +41912,8 @@
       "yc-mobot"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-mobot"
   },
   {
     "id": "cdl-modality-ai",
@@ -40613,7 +42082,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David White",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/david-white-modulari-t/",
+        "bio": "David is the CEO and cofounder of Modulari-T. His expertise spans multiple areas and he is driven by a passion for pushing the boundaries of technology. During his PhD he discovered how protein receptors form complex structures that allow them to alter cells’ behavior. He then took this knowledge and the novel technology that was developed to build Modulari-T. When he’s not thinking up a new way to engineer cells he can be spotted biking or running up a mountain.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/02ce0c5af1e07f18b7b09b99212309d6f1df723e.jpg"
+      },
+      {
+        "name": "Stephanie Mok",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/stephmok/",
+        "bio": "Co-founder and COO at Modulari-T. PhD in chemical engineering. Technical background in synthetic biology, advanced 3D cell culture systems, and biomaterials in the context of the cellular cancer microenvironment. Fascinated by the innovations cell-based therapies, food products, and the scale up of their manufacturing. Gave the unconference talk \"Lessons learned and mistakes made growing the world's hottest peppers\".",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e84b9438e87a1adf29d92d2525871a030ab8753.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/modulari-t-bio",
       "twitter": "",
@@ -40631,7 +42115,8 @@
       "yc-modulari-t"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-modulari-t"
   },
   {
     "id": "cdl-modulo-bio",
@@ -40921,7 +42406,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ken Kruger",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/paywithmoon/",
       "twitter": "",
@@ -40937,7 +42428,8 @@
     ],
     "sameAs": [
       "era-moon"
-    ]
+    ],
+    "foundersFrom": "era-moon"
   },
   {
     "id": "cdl-moonrise-medical",
@@ -41813,7 +43305,25 @@
       "plugandplay-nanochon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-21",
+        "title": "Nanochon Chondrograft First in Human (FIH) Early Feasibility Study (EFS) - Panama",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07542184"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-11-25",
+        "title": "Nanochon Chondrograft First in Human (FIH) Early Feasibility Study (EFS) - Canada",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07249489"
+      }
+    ]
   },
   {
     "id": "cdl-nanofiber-quantum-technologies",
@@ -42141,7 +43651,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-07",
+        "title": "Clinical Utility of ClarityDX Prostate",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT06678828"
+      }
+    ]
   },
   {
     "id": "cdl-nanotess",
@@ -42347,7 +43867,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Roy Stillwell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/roy-stillwell-12448916/",
+        "twitter": "https://twitter.com/stillwell_roy",
+        "bio": "Roy Stillwell is the co-founder, CEO and chief engineer of NearWave, which he co-founded with Professor Thomas O'Sullivan in 2020. He has a PhD in electrical engineering, with a focus in biophotonics research. Originally from Colorado, Roy is a father, husband, technologist, gamer, boarder, and loves to build.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fa6d624bf89f9bd5f64732bdf206bc741ce339ef.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nearwave",
       "twitter": "https://x.com/NearWave",
@@ -42365,7 +43894,8 @@
       "yc-nearwave"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-nearwave"
   },
   {
     "id": "cdl-nectar",
@@ -42974,7 +44504,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-03-01",
+        "title": "Non-invasive Trigeminal and Vagus Nerve Stimulation for Stroke Subjects With Chronic Upper Extremity Deficits",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06288217"
+      }
+    ]
   },
   {
     "id": "cdl-neuraura",
@@ -43116,7 +44656,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-21",
+        "title": "Feasibility Study of the evStim System for Vagus Nerve Stimulation",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT08005647"
+      }
+    ]
   },
   {
     "id": "cdl-neurobus-neurobus-ai",
@@ -43213,7 +44763,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shama Rahman",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/shama-rahman-4a6ba713/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1516223748/f2fgyfkjz36mzup6c6sc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/11520638/",
       "twitter": "https://twitter.com/neurocreate",
@@ -43230,6 +44788,7 @@
     "sameAs": [
       "sosv-neurocreate"
     ],
+    "foundersFrom": "sosv-neurocreate",
     "rounds": [
       {
         "date": "2022-03-15",
@@ -43312,7 +44871,33 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-01",
+        "title": "A Retrospective Study to Validate BioEP as an Assessment Aid for Seizure Susceptibility",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06669364"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-08-09",
+        "title": "OASIS: RetrOspective Analysis on EEGs for Identifying Seizure Susceptibility in paediatrIcs Using biomarkerS",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06546410"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-04-09",
+        "title": "A Study to Assess utiLity of BIoEP as an Early Prognostic Indicator for Predicting Anti-Seizure Medication (ASM) Efficacy",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06354868"
+      }
+    ]
   },
   {
     "id": "cdl-neuronova",
@@ -44221,7 +45806,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stephen Lake",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/slake",
+        "bio": "formerly founder of thalmic/North (YC W13). Now founder of Jetson.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e3a269779efe99b86fce93f1c9b4099aed008b2.jpg"
+      },
+      {
+        "name": "Matthew Bailey",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b389f55d12bd4582b7127688a3d1f6454f7ae6c.jpg"
+      },
+      {
+        "name": "Aaron Grant",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/60c76a98d8a01b14aa27285cfb46d26f946dc17d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -44238,7 +45843,8 @@
     ],
     "sameAs": [
       "yc-north"
-    ]
+    ],
+    "foundersFrom": "yc-north"
   },
   {
     "id": "cdl-north-vector-dynamics",
@@ -44634,7 +46240,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-27",
+        "title": "Testing Settings of NovaResp's cMAP® Software During Home PAP Therapy",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07898254"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-03-20",
+        "title": "The Adherence of Proactive Sleep Apnea Therapy",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06319482"
+      }
+    ]
   },
   {
     "id": "cdl-novasonix-healthcare-inc",
@@ -44806,7 +46430,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeanny Yao",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/jeanny-yao-29385728",
+        "twitter": "https://twitter.com/jeannyyao",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1648146513/jqar4kbbqp8evbizkyf4.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Miranda Wang",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/mirandaywwang",
+        "twitter": "https://twitter.com/biocellection",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522906696/lqosaft7jtu4nvrohxsc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/biocellection-inc-",
       "twitter": "https://twitter.com/biocellection",
@@ -44824,7 +46463,8 @@
     "sameAs": [
       "sosv-novoloop-fka-biocellection",
       "startx-novoloop"
-    ]
+    ],
+    "foundersFrom": "sosv-novoloop-fka-biocellection"
   },
   {
     "id": "cdl-noze",
@@ -45684,7 +47324,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amit Patel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Purri",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/octozi/about/",
       "twitter": "",
@@ -45700,7 +47351,8 @@
     ],
     "sameAs": [
       "era-octozi"
-    ]
+    ],
+    "foundersFrom": "era-octozi"
   },
   {
     "id": "cdl-odaia-intelligence",
@@ -46310,7 +47962,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexander Dungate",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexander-dungate/",
+        "bio": "Solving vision @ OnDeck. BSc in CS + biology, National Geographic Explorer.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2cb92fb1e2f11f9bd040c8681d3875328c486091.jpg"
+      },
+      {
+        "name": "Sepand Dyanatkar",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/sepandd",
+        "twitter": "https://x.com/SepandD",
+        "bio": "Solving vision. Masters @ Cambridge in multi-agent RL. Research in swarm robotics for space, and built software at Amazon and the European Space Agency.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9b396c35a4599135d95d8b377d1bace2b0ca3453.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ondeckai",
       "twitter": "https://x.com/OnDeckAI",
@@ -46328,7 +47996,8 @@
       "yc-ondeck-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-ondeck-ai"
   },
   {
     "id": "cdl-onecup-ai",
@@ -47035,7 +48704,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patricia Bubner",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/patriciabubner/",
+        "bio": "Patricia Bubner, PhD, is the CEO and founder of Orbillion Bio, a food tech startup pioneering scalable bioprocesses for cultivated meat. With a PhD in Biotechnology, she has led Orbillion from inception to acquisition and has raised over $15M. Her career spans biopharma (Boehringer Ingelheim), battery tech (Sila Nanotechnologies), and global entrepreneurship, fostering strategic partnerships across industries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/419e2c0427e91e91f0d22d9a41dc31cdc173b1c8.jpg"
+      },
+      {
+        "name": "Patricia Bubner, Phd",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/patriciabubner/",
+        "bio": "Patricia Bubner, PhD, is the CEO and founder of Orbillion Bio, a food tech startup pioneering scalable bioprocesses for cultivated meat. With a PhD in Biotechnology, she has led Orbillion from inception to acquisition and has raised over $15M. Her career spans biopharma (Boehringer Ingelheim), battery tech (Sila Nanotechnologies), and global entrepreneurship, fostering strategic partnerships across industries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/419e2c0427e91e91f0d22d9a41dc31cdc173b1c8.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/orbillion",
       "twitter": "https://x.com/Orbillion1",
@@ -47052,7 +48736,8 @@
     ],
     "sameAs": [
       "yc-orbillion-bio"
-    ]
+    ],
+    "foundersFrom": "yc-orbillion-bio"
   },
   {
     "id": "cdl-orbital-eos",
@@ -47379,7 +49064,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Beth Hoffman",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/bethhoffman",
+        "twitter": "https://twitter.com/bethjhoffman",
+        "bio": "At Origami Therapeutics, Dr. Hoffman is creating a new approach to drug discovery for neurodegenerative diseases. Prior to Origami, she was a Research & Development executive at Vertex Pharmaceuticals, Amgen and Eli Lilly. She has made major contributions to >30 clinical programs in neurology, pain and psychiatry and to four marketed drugs for Cystic Fibrosis. Dr. Hoffman received her A.B. in Molecular Biology from Wellesley College and a Ph.D. in Cell Biology from the Johns Hopkins University.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/82206865aa982f08bafdfe15f5e34d1f0a68e02b.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/origami-therapeutics",
       "twitter": "https://x.com/origamitx",
@@ -47395,6 +49089,17 @@
     ],
     "sameAs": [
       "yc-origami-therapeutics-inc"
+    ],
+    "foundersFrom": "yc-origami-therapeutics-inc",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-08-13",
+        "title": "Uncovering the molecular target(s) of ORI-113, a potential brain-penetrant small molecule therapeutic for Huntington's disease",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 499988,
+        "url": "https://reporter.nih.gov/project-details/11255026"
+      }
     ]
   },
   {
@@ -47975,8 +49680,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-12-06",
+        "title": "CDM Insights",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240680"
+      }
+    ]
   },
   {
     "id": "cdl-oxford-earth-observation",
@@ -48616,7 +50330,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Will Cao",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/willcao/",
+        "twitter": "https://twitter.com/cao_will",
+        "bio": "Will Cao is the co-founder and CEO of Pando Bioscience. During her Ph.D., Will changed her major from engineering machines to engineering bacteria (yes, making genetic modifications to bacteria, so they can produce things that they can't before). She has published first-author papers in Cell and Nature Biotechnology. In her spare time, she is a personal trainer and a kayak and scuba diving enthusiast.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b9b092e4e1e2e653227fafd945625cb3359daf1d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/pando-bioscience",
       "twitter": "",
@@ -48635,7 +50358,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@pando.bio"
+    "contactEmail": "founders@pando.bio",
+    "foundersFrom": "yc-pando-bioscience"
   },
   {
     "id": "cdl-pani-energy",
@@ -49024,7 +50748,35 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Neil Chudleigh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/neilchudleigh",
+        "twitter": "https://twitter.com/neilsuperduper",
+        "bio": "Founder of superwhisper (https://superwhisper.com) Co-founder of PartnerStack",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8bc8018914419560d451fb19396eb8510e5007a.jpg"
+      },
+      {
+        "name": "Bryn Jones",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/pub/bryn-jones/44/a1/619/",
+        "twitter": "https://twitter.com/bryncdn",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4c622522d08c98b107e0585d44f8b71df66eb7c5.jpg"
+      },
+      {
+        "name": "Jonathan Mendes",
+        "role": "Founder/Designer",
+        "linkedin": "https://ca.linkedin.com/in/jonathanmendes",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e18f1866ea47265385a56ca854ca33ebe2e0cc27.jpg"
+      },
+      {
+        "name": "Luke Swanek",
+        "role": "Founder",
+        "linkedin": "http://ca.linkedin.com/in/lswanek/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6edb868d196c826726819b2b0d6c200d24a8c214.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/partnerstack",
       "twitter": "https://x.com/partnerstack",
@@ -49044,7 +50796,8 @@
       "yc-partnerstack"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-partnerstack"
   },
   {
     "id": "cdl-pascal-technologies-as",
@@ -49473,8 +51226,25 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-08-01",
+        "title": "MycoMEIA Aspergillus Assay",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243496"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-07-23",
+        "title": "A Point of Care Urine Test to Aid Diagnosis of Aspergillosis",
+        "step": "SBIR Commercialization, NIH",
+        "amountUsd": 999316,
+        "url": "https://reporter.nih.gov/project-details/11181930"
+      }
+    ]
   },
   {
     "id": "cdl-pempem",
@@ -49535,7 +51305,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tahseen Shabab",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hassan Khan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/penfieldai",
       "twitter": "",
@@ -49553,7 +51334,8 @@
       "500-penfield-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-penfield-ai"
   },
   {
     "id": "cdl-per-vices",
@@ -49576,7 +51358,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Victor Wollesen",
+        "role": "Founder",
+        "linkedin": "",
+        "bio": "You can reach me at: victor.w@pervices.com",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5ffe37bacbd897cd31e6eb4769a5f8e8158c6a78.jpg"
+      },
+      {
+        "name": "Brandon Malatest",
+        "role": "Founder/COO",
+        "linkedin": "",
+        "avatar": "https:///avatars/thumb/missing.png"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -49595,7 +51391,8 @@
       "yc-per-vices"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-per-vices"
   },
   {
     "id": "cdl-percs",
@@ -50121,7 +51918,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Harry Conor Lucas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sudharshan Raman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Harry Lucas",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/phasio/",
       "twitter": "",
@@ -50137,7 +51950,8 @@
     ],
     "sameAs": [
       "500-phasio"
-    ]
+    ],
+    "foundersFrom": "500-phasio"
   },
   {
     "id": "cdl-phenomic",
@@ -50587,7 +52401,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jim Robeson",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jimrobeson/",
+        "bio": "Jim Robeson is the Co-founder and CEO of PiinPoint, a location analytics solution that helps retailers identify and predict the financial performance of future store locations. Since its launch in 2014, more than 250,000 locations have been analyzed using PiinPoint’s services.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d778d4d0678bb0624b00a87f9165e935e1372885.jpg"
+      },
+      {
+        "name": "Adam Saunders",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/adamrsaunders/",
+        "bio": "Adam Saunders is the Co-founder and CTO of PiinPoint, a location analytics solution that helps businesses with Commercial Real Estate portfolios identify opportunities and predict the financial performance of future locations. Since its launch in 2014, millions of locations have been analyzed using PiinPoint’s services.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85e318506adfa1863607f427d2b9bdb3a7275bf1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/piinpoint",
       "twitter": "",
@@ -50607,7 +52436,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@piinpoint.com"
+    "contactEmail": "info@piinpoint.com",
+    "foundersFrom": "yc-piinpoint"
   },
   {
     "id": "cdl-pills-with-wheels",
@@ -52098,7 +53928,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ken Sills",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sasha Kucharczyk",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Peter Bassa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/preteckt",
       "twitter": "",
@@ -52116,7 +53962,8 @@
       "500-preteckt"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-preteckt"
   },
   {
     "id": "cdl-prewitt-ridge",
@@ -52229,6 +54076,16 @@
     ],
     "sameAs": [
       "sosv-primary-bioscience"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-07",
+        "title": "Development of an Ultra-Low Concentration Amino Acid Sensor for Use in Protein Sequencing",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2451102"
+      }
     ]
   },
   {
@@ -52747,7 +54604,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-24",
+        "title": "PQ203 in Advanced Malignant Tumors Including Triple Negative Breast Cancer",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07190469"
+      }
+    ]
   },
   {
     "id": "cdl-proteotype-diagnostics",
@@ -52880,7 +54747,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Esma Dervisevic",
+        "role": "Senior Development Scientist",
+        "linkedin": "https://www.linkedin.com/in/esmadervisevicbiosensors/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370450/pnzptw4uaiounh4ohn0u.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Sahan Ranamukha",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/sahanranamukha/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1643740044/vwosa3zdkm524nxttzy2.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Francis Steiner",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/francissteiner/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370452/xjmdelvxd7encvoqednu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Victor Cadarso",
+        "role": "CSO and Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/victorcadarso/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370435/ho6mv3kcamb8fhaxj0pc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/protonintelligence",
       "twitter": "",
@@ -52902,7 +54795,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "protonintelligence.com",
-    "contactEmail": "info@protonintel.com"
+    "contactEmail": "info@protonintel.com",
+    "foundersFrom": "sosv-protonintel"
   },
   {
     "id": "cdl-protosure",
@@ -53222,7 +55116,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-01-12",
+        "title": "Imaging of Vitreous Opacities in a Canadian Population",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06204848"
+      }
+    ]
   },
   {
     "id": "cdl-pulsenics",
@@ -53245,7 +55149,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Essam Elsahwi",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/essamelsahwi/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602728003/lotav3uktpdw5xba4cok.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Benjamin Maxwell",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/ben-maxwell-aquova/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602727984/uezltsuxxl7cdbbi0fxy.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Mariam Awara",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/mariamawara/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602728019/kiqoa38suhongs88wskf.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/pulsenics",
       "twitter": "",
@@ -53261,7 +55185,8 @@
     ],
     "sameAs": [
       "sosv-pulsenics"
-    ]
+    ],
+    "foundersFrom": "sosv-pulsenics"
   },
   {
     "id": "cdl-push",
@@ -53428,7 +55353,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chor Chee Hoe",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qarbotech/",
       "twitter": "",
@@ -53446,7 +55377,8 @@
       "500-qarbotech"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-qarbotech"
   },
   {
     "id": "cdl-qassurance",
@@ -54678,7 +56610,52 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nate Hamet",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nathanhamet/",
+        "twitter": "https://twitter.com/NateHamet",
+        "bio": "I'm one of the co-founders and CEO of Quindar. I've worked in the space industry for almost a decade doing electrical, software, and mission design for Lockheed Martin, OneWeb, and Orbital Effects. At OneWeb I helped architect the TT&C ground system that operates the second largest satellite constellation today. I went to undergrad and grad school at the University of Michigan studying aerospace and meteorology. In my free time I love to cook, travel, and participate in sports.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5b9e8878237275fdc89545d82a051228d2940b55.jpg"
+      },
+      {
+        "name": "Sunny Bhagavathula",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sandilya-sunny-bhagavathula-13780b47/",
+        "twitter": "https://twitter.com/sunny_in_space",
+        "bio": "I am an astrodynamicist with experience flying telecommunication and Earth-observation satellites. After grad school at Michigan, I helped architect and build two high-fidelity flight dynamics systems with an emphasis on space sustainability. I am excited about lowering the barrier to orbit and providing tools for satellite owners to be responsible users of space through Quindar. Outside of work, I love to spend time playing and watching sports, rock climbing, cycling, and hiking.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2e5353a917b85a01793b5949f7af76b9a5eea523.jpg"
+      },
+      {
+        "name": "David Lawrence",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/david-lawrence-58663691/",
+        "bio": "Dave Lawrence studied Aerospace Engineering at Texas A&M and since then has helped design and operate satellite systems at several companies, including Boeing, Iridium, and OneWeb. He has led in-orbit commissioning and systems integration campaigns for communications and earth observations satellites. He'll bring this experience to Quindar to build a satellite operations platform that enables access to space!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3f1dce5b72f83d9ff9c068e616032bcf08e50923.jpg"
+      },
+      {
+        "name": "Zach Meza",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/zach-meza-25a832262/",
+        "bio": "I am a software engineer with a B.S. in Computer Science from Stanford University with a concentration in Artificial Intelligence. Since graduating in 2016 I've worked on two satellite missions to develop the programs' mission operations software from the ground up; the software I've written to is still in use to operate the satellites and orchestrate the ground systems. At Quindar I serve as Head of Software alongside my five fellow cofounders, with whom I have worked for the last six years.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/496f0180b0b044316bff00f7ead1f64625265df5.jpg"
+      },
+      {
+        "name": "Shaishav Parekh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shaishavparekh",
+        "bio": "A software engineer with a B.S. in Computer Engineering from Virginia Tech, Shai has worked as a consultant for Red Hat and gained industry experience in Finance, Insurance, O&G and Retail industries. He helped design the OneWeb satellite operations software and went on the build the scheduling software for another Earth Observation satellite operator. Outside of work he enjoys playing tennis, watching F1 and hiking.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1f86cda1424a89db61bfd2f9b8528a51baeaa8f2.jpg"
+      },
+      {
+        "name": "Matt Regan",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/matthew-regan-a0a45238",
+        "bio": "I'm an aerospace engineer by study and a software engineer by trade. Since entering the workforce I've worked at a myriad of satellite and space missions from defense satellites to mega-consteallation for global internet. I am particularly excited about participating in the latest space revolution and working towards lowering the barrier of space for all interested parties. Outside of work, I'll usually spend time with friends, playing soccer, or watching any Michigan game. Go Blue!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c716b4c3a4aaaad46ed0e5ad8a66ebc88b131469.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/quindarspace",
       "twitter": "https://x.com/QuindarSpace",
@@ -54697,7 +56674,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@quindar.space"
+    "contactEmail": "info@quindar.space",
+    "foundersFrom": "yc-quindar"
   },
   {
     "id": "cdl-qumis",
@@ -54975,7 +56953,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Qasim Akhtar",
+        "role": "Business Development Officer",
+        "linkedin": "https://www.linkedin.com/in/qasimakhtar/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570612951/l1eszxbxd87mn47tl334.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Chris Bullock",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/christopher-bullock-27a36670/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1580123919/y8c6yxbqn3bpqt4bxcc5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Richard Fu",
+        "role": "Medical Director & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/richard-fu-14a79375/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370429/f0dvlyneesme3k9yyev9.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qvbio",
       "twitter": "https://twitter.com/QVBio",
@@ -54992,6 +56990,7 @@
     "sameAs": [
       "sosv-qv-bioelectronics"
     ],
+    "foundersFrom": "sosv-qv-bioelectronics",
     "rounds": [
       {
         "date": "2026-01-22",
@@ -55131,7 +57130,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "James Thomas",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/james0thomas/",
+        "bio": "Co-Founder & CEO at Radical (W23) - Radical makes high altitude solar-powered aircraft. Our aircraft are able to fly continuously in the stratosphere without landing. They provide an inexpensive, zero-emissions way to connect and observe earth like never before. Prior to this I worked at Amazon Prime Air for six years (doing aerodynamics and aircraft design for delivery drones).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0b7c185c49f67aa098d46078a656757ddd68860c.jpg"
+      },
+      {
+        "name": "Cyriel Notteboom",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/cyriel-notteboom/",
+        "bio": "Co-Founder & CTO at Radical (W23) - Radical makes high altitude solar-powered aircraft. Our aircraft are able to fly continuously in the stratosphere without landing. They provide an inexpensive, zero-emissions way to connect and observe earth like never before. Prior to this I worked at Amazon Prime Air for six years (mechanical design, structural analysis and optimization of delivery drones).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/52ba6749c239ca49f3b800e92c8ca7c455d74f72.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/radicalaero",
       "twitter": "https://x.com/radicalaero",
@@ -55150,7 +57164,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@radicalaero.com"
+    "contactEmail": "info@radicalaero.com",
+    "foundersFrom": "yc-radical"
   },
   {
     "id": "cdl-radio-wires-inc",
@@ -55571,7 +57586,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tinia Pina",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/tiniapina",
+        "twitter": "https://twitter.com/viarenuble",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1595943023/va8blu1amykcfufkbfvz.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/re-nuble",
       "twitter": "https://twitter.com/re_nuble",
@@ -55587,7 +57610,8 @@
     ],
     "sameAs": [
       "sosv-re-nuble"
-    ]
+    ],
+    "foundersFrom": "sosv-re-nuble"
   },
   {
     "id": "cdl-reach-orthopaedics-inc",
@@ -56017,7 +58041,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stef Crum",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/spcrum/",
+        "twitter": "https://x.com/StefReditus",
+        "bio": "CEO Reditus Space - Space Systems Engineer Space Systems Engineering PhD, worked with NASA and Space Force on orbital operations and reentry. Founded Da Vinci Satellite, a satellite mission non-profit.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e5da8427c01c1ced92fb4375f6dbf2541ffdee78.jpg"
+      },
+      {
+        "name": "Will Sherman",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/willamasherman/",
+        "bio": "CTO Reditus Space - Georgia Tech PhD dropout",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6bb49f20a0b9d5d15773ae4b4ed4fb47472edf81.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/reditus-space",
       "twitter": "https://x.com/ReditusSpace",
@@ -56037,7 +58077,8 @@
       "antler-reditus-space"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-reditus-space"
   },
   {
     "id": "cdl-redock",
@@ -56374,7 +58415,17 @@
       "plugandplay-remmie-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-24",
+        "title": "Remmie.ai a deep learning diagnostic engine for ear-nose throat disease",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1499051,
+        "url": "https://reporter.nih.gov/project-details/10921632"
+      }
+    ]
   },
   {
     "id": "cdl-remora-fishing-traceability",
@@ -57091,7 +59142,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Peter Francis",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/peterfrancis19/",
+        "bio": "Background in Mechatronics Engineering (undergrad) and surgical robotics (graduate-level). Engineer #2 at a medical robotics startup in the Bay area and worked on a CSA lunar rover.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2103b72c4e0a41062e302cd0e0fa4d507a87828c.jpg"
+      },
+      {
+        "name": "Matthew Kang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/matthew-kang/",
+        "bio": "I build stuff: MedTech, ML/CV, robots",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/afd54366ab433fb30f2e03f6af7e9f1e4b558365.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/revolve-surgical",
       "twitter": "",
@@ -57109,7 +59175,17 @@
       "yc-revolve-surgical"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-revolve-surgical",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-10-03",
+        "title": "Revolve Surgical System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243968"
+      }
+    ]
   },
   {
     "id": "cdl-rewatt-power",
@@ -57260,7 +59336,7 @@
     "id": "cdl-rigetti",
     "source": "cdl",
     "name": "Rigetti",
-    "description": "",
+    "description": "Quantum coherent supercomputing.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/12/Rigetti.png",
     "website": "https://www.rigetti.com/",
     "sourceUrl": "https://creativedestructionlab.com/companies/rigetti/",
@@ -57277,7 +59353,17 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chad Rigetti",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/chad-rigetti-9891562",
+        "twitter": "https://twitter.com/ChadRigetti",
+        "bio": "I build quantum computers. Founder of Rigetti Computing (YC S14, NASDAQ: RGTI). ex-IBM. Yale Ph.D.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9e4ac4daf1a3a94aea2e758ffff39833656fd3bf.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -57294,7 +59380,8 @@
     ],
     "sameAs": [
       "yc-rigetti-computing"
-    ]
+    ],
+    "foundersFrom": "yc-rigetti-computing"
   },
   {
     "id": "cdl-rigid-robotics-inc",
@@ -57355,7 +59442,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sebastian Jimenez Bienen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Oscar Martinez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Castellanos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lukasz Niepolski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/rilla-co/",
       "twitter": "",
@@ -57371,7 +59479,8 @@
     ],
     "sameAs": [
       "era-rilla-fka-rillavoice"
-    ]
+    ],
+    "foundersFrom": "era-rilla-fka-rillavoice"
   },
   {
     "id": "cdl-ring-rescue-inc",
@@ -58061,7 +60170,25 @@
       "plugandplay-rushnu"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-07-24",
+        "title": "System for High Efficiency Continuous Single-step Carbon Capture and Mineralization",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1250000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2538147"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-09",
+        "title": "System for High Efficiency Continuous Single-step Carbon Capture and Mineralization",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2423576"
+      }
+    ]
   },
   {
     "id": "cdl-saccade-analytics",
@@ -58463,7 +60590,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Akshay Chalana",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/akshaychalana",
+        "twitter": "https://twitter.com/ac2zoom",
+        "bio": "Co-Founder, CEO - Saphira AI - Automating Safety+Systems Engineering: ex-Citadel (real-time trading workflow configuration), Apple (pb-scale dataset management for Siri and Vision Pro), Tesla (made sure batteries didn't explode in the heat of the sun), Meta (PyTorch/ONNX), Hyperloop (blew up and crashed pods)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/04ff32552fea0828ae6a9941bab65428a909eddc.jpg"
+      },
+      {
+        "name": "Oscar Avatare",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/oavatare",
+        "bio": "Saphira AI (S24) Formerly at Amazon and Twitter. Passionate about helping the next generation of innovative hardware companies build safe and compliant products faster. Per aspera ad astra.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9090e195ceea72a74d097cd17d7e29e029b90341.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/saphira-ai",
       "twitter": "https://x.com/saphira_ai",
@@ -58482,7 +60625,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@saphira.ai"
+    "contactEmail": "contact@saphira.ai",
+    "foundersFrom": "yc-saphira-ai"
   },
   {
     "id": "cdl-satsearch",
@@ -59373,7 +61517,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohammad Farahani",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://sg.linkedin.com/company/seppure",
       "twitter": "",
@@ -59394,7 +61544,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@seppure.com"
+    "contactEmail": "info@seppure.com",
+    "foundersFrom": "500-seppure"
   },
   {
     "id": "cdl-seqera-labs",
@@ -59780,7 +61931,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Edouard Harris",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/edouard-harris/",
+        "twitter": "https://twitter.com/neutronsNeurons",
+        "bio": "Cofounder of SharpestMinds (W18).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/865250418aceb960a2e2eb549e5697632b25d977.jpg",
+        "active": false
+      },
+      {
+        "name": "Jeremie Harris",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeremieharris",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9f5efc5e618b86cc2080d57734931321f73d0c.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sharpestminds",
       "twitter": "https://x.com/sharpestmindsai",
@@ -59797,7 +61965,8 @@
     ],
     "sameAs": [
       "yc-sharpestminds"
-    ]
+    ],
+    "foundersFrom": "yc-sharpestminds"
   },
   {
     "id": "cdl-sheertex",
@@ -59926,7 +62095,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ling Ka Yi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ka-yi-ling-phd-66291576/",
+        "twitter": "https://twitter.com/drkyling",
+        "bio": "Dr. Ling Ka Yi, Founder of Sustainable Kalture, is a seasoned developmental and stem cell biologist with over a decade of expertise in stem cell research and five years of management experience. A recipient of A*STAR’s National Science Scholarship, Ka Yi earned her Bachelor’s and PhD degrees from the University of Wisconsin-Madison, collaborating with experts like James Thomson, Davor Solter, and Barbara Knowles. Driven by a passion for merging biotech research with a love for food, Ka Yi co-fou",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ca2a8191cf258cb9a124ea5aae75af74121232f0.jpg",
+        "active": false
+      },
+      {
+        "name": "Sandhya Sriram",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sandhyasriram/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/677fceada8ccdde4c74166e24249857ae20dafab.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shiokmeats",
       "twitter": "https://x.com/shiokmeats",
@@ -59945,7 +62131,8 @@
       "yc-shiok-meats"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-shiok-meats"
   },
   {
     "id": "cdl-shipreality-inc",
@@ -60352,7 +62539,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-25",
+        "title": "Precuneus Mapping With Sinaptistim® (an Investigational TMS-EEG System) in Mild to Moderate AD Patients",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07841808"
+      }
+    ]
   },
   {
     "id": "cdl-sinbad",
@@ -61414,8 +63611,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-26",
+        "title": "Velacur One (LI-1100)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251728"
+      }
+    ]
   },
   {
     "id": "cdl-sonura",
@@ -61862,7 +64068,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sohrab Haghighat",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sohrabhaghighat/",
+        "bio": "Sohrab is a 2x YC founder, currently running Hestus, Inc (S24). Prior to that, Sohrab was founder and CEO of SpaceRyde (W19), a space transportation company, and ran the company for 6 years before selling the IP. Before starting SpaceRyde, Sohrab was an early employee of Cruise and ran Planning and Controls Teams. Sohrab holds a PhD in Aerospace Engineering, has published 13 patents and 23 technical papers.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/313bc40c9476e7147d5e842b8bae9ad2b330cad9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spaceryde",
       "twitter": "https://x.com/Space_Ryde",
@@ -61878,7 +64092,8 @@
     ],
     "sameAs": [
       "yc-spaceryde"
-    ]
+    ],
+    "foundersFrom": "yc-spaceryde"
   },
   {
     "id": "cdl-sparc-evolution",
@@ -62407,7 +64622,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Frydrych",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/martin-frydrych/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603376548/eqxa5ttngicu4hzar8ie.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alex Greenhalgh",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/alexjgreenhalgh/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602145898/fayjvavqo9tnu8cshe6t.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spintex/",
       "twitter": "https://twitter.com/spintexltd",
@@ -62423,7 +64652,8 @@
     ],
     "sameAs": [
       "sosv-spintex"
-    ]
+    ],
+    "foundersFrom": "sosv-spintex"
   },
   {
     "id": "cdl-splice-n-connect-inc",
@@ -62548,7 +64778,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ethan Sutin",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ethan-sutin-ba598b6",
+        "twitter": "https://twitter.com/EthanSutin",
+        "bio": "Cofounder Squad (acquired by Twitter) Cofounder Bee (aquired by Amazon)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a3d24c4433a52df601088a33a6eb7bd6736e362f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/squad",
@@ -62565,7 +64804,8 @@
     ],
     "sameAs": [
       "yc-squad"
-    ]
+    ],
+    "foundersFrom": "yc-squad"
   },
   {
     "id": "cdl-sri-capital",
@@ -63034,7 +65274,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-06",
+        "title": "Phase 1/2 Study of Intravenous Injection of STX-003 in Advanced Solid Tumors as Monotherapy or in Combination With Pembrolizumab",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07751042"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-08",
+        "title": "Phase 1/2 Study of Intratumoral Injection of STX-001 in Advanced Solid Tumors as Monotherapy or in Combination With Pembrolizumab",
+        "step": "Phase 1 and Phase 2",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06249048"
+      }
+    ]
   },
   {
     "id": "cdl-stratotegic-inc",
@@ -63510,7 +65768,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tulika Raj",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/tulika-raj-3a14141/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370461/ytatfm8afkusbw8awmfn.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Saeid Panah",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/saeid-masudy-panah/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370407/olgudcdgb9brin2tfkg7.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sungreenh2",
       "twitter": "",
@@ -63526,7 +65798,8 @@
     ],
     "sameAs": [
       "sosv-sungreenh2"
-    ]
+    ],
+    "foundersFrom": "sosv-sungreenh2"
   },
   {
     "id": "cdl-sureel",
@@ -64057,7 +66330,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "James Meier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jim Rand",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John Gauch",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/synervoz-communications-inc.",
       "twitter": "https://twitter.com/synervoz",
@@ -64077,7 +66366,8 @@
       "500-synervoz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-synervoz"
   },
   {
     "id": "cdl-synex-medical",
@@ -64699,7 +66989,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Federation",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/afederation/",
+        "twitter": "https://twitter.com/afederation",
+        "bio": "I'm the co-founder of Talus Bio. Prior to Talus, I trained with Jay Bradner at Harvard in medicinal chemistry, drug screening, and drug development for gene regulators. After that, I moved to Seattle to continue my training in epigenomics and proteomics, and these were all combined to develop the Talus gene regulator platform.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5a8582d7e711e1ff2cc1556582a9b48e5e802997.jpg"
+      },
+      {
+        "name": "Lindsay Pino",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lindsaykpino/",
+        "twitter": "https://twitter.com/lkpino",
+        "bio": "I'm Talus Bio's CTO, where my focus is on developing techniques for quantitative proteomics and in particular the challenges associated with scaling-up quantitative proteomics experiments. I’ve trained at the Broad Institute, the University of Washington, and most recently the University of Pennsylvania.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1fd3365fa08bc96503fa616f9d45bf1af4e48fe4.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/talus-bio",
       "twitter": "https://x.com/talusbio",
@@ -64719,7 +67026,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@talus.bio"
+    "contactEmail": "hello@talus.bio",
+    "foundersFrom": "yc-talus-bio"
   },
   {
     "id": "cdl-talyn-air",
@@ -64744,7 +67052,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jamie Gull",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jamie-gull/",
+        "twitter": "https://twitter.com/jamiegull",
+        "bio": "Jamie graduated from Stanford University with bachelor's and master's degree in Aerospace Engineering. He then joined Scaled Composites as an aircraft design engineer Jamie then moved to SpaceX where he was the responsible engineer on the aft thermal shield of the Falcon 9 rocket that enabled the first hypersonic reentry of an orbital rocket and reuse of the first stage. He now runs Wave Function Ventures, investing in early stage hardware.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f5f0d888e28ab071586ae788e521a52bb3ddef3.jpg"
+      },
+      {
+        "name": "Evan Mucasey",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/evan-mucasey-878655108/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f653bb3243708ec83a35230d8eb92a0bd2621ff.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/talyn-air",
       "twitter": "https://x.com/TalynAir",
@@ -64763,7 +67086,8 @@
       "yc-talyn-air"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-talyn-air"
   },
   {
     "id": "cdl-tamarin-health",
@@ -65042,7 +67366,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rehman Merali",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rehmanmerali",
+        "bio": "PhD in Robotics. Passionate about helping in the developing world.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4ad7a984f90c67a3699643c55f38b27dbe2026a0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/myteabot",
       "twitter": "https://x.com/myteabot",
@@ -65060,7 +67392,8 @@
       "yc-teabot"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-teabot"
   },
   {
     "id": "cdl-team-mobot",
@@ -66545,7 +68878,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Hsieh",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/laurajhsieh/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689347184/spogkjudgld8gmcdlojd.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tippingpoint-biosciences",
       "twitter": "",
@@ -66561,7 +68902,8 @@
     ],
     "sameAs": [
       "sosv-tippingpoint-biosciences"
-    ]
+    ],
+    "foundersFrom": "sosv-tippingpoint-biosciences"
   },
   {
     "id": "cdl-tissueform",
@@ -66602,6 +68944,16 @@
     ],
     "sameAs": [
       "plugandplay-tissueform"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-15",
+        "title": "NatruGel: Next-Generation and Granular Tissue Bioinks for 3D Bioprinting",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274822,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2423489"
+      }
     ]
   },
   {
@@ -67015,7 +69367,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sasha Milshteyn",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/amilshteyn/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1708640831/pbrxdmmojtqp4fsez6mb.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alexandra Shiluk",
+        "role": "Co-founder and COO",
+        "linkedin": "https://www.linkedin.com/in/alexandra-shiluk/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1716993713/nau80sqai6wij8lfuau7.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/transition-metal-solutions/",
       "twitter": "",
@@ -67031,7 +69397,8 @@
     ],
     "sameAs": [
       "sosv-transition"
-    ]
+    ],
+    "foundersFrom": "sosv-transition"
   },
   {
     "id": "cdl-traqc",
@@ -67171,7 +69538,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Ballasiotes",
+        "role": "Co-Founder & CMO",
+        "linkedin": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1702392376/fhjgwtjrz7mz5svanu3y.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Andy Sappey",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://linkedin.com/in/andrew-sappey-379786192",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1702392392/d1lhcay80umwvsxfxqxi.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/trellisense-inc/",
       "twitter": "",
@@ -67192,7 +69573,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@trellisense.com"
+    "contactEmail": "info@trellisense.com",
+    "foundersFrom": "sosv-trellisense"
   },
   {
     "id": "cdl-tressl",
@@ -67251,7 +69633,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Manmeet Maggu",
+        "role": "Founder/CEO",
+        "linkedin": "https://ca.linkedin.com/in/manmeetmaggu",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72496a76abbf9f5c7e2a09fadcc7ee961fff0094.jpg"
+      },
+      {
+        "name": "Rahul Udasi",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/rahul-udasi-7a7b6222",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0d94a00980f0255ded29fa999d5e9202e69a6579.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/22576006",
       "twitter": "https://twitter.com/trexorobotics",
@@ -67272,7 +69667,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@trexorobotics.com"
+    "contactEmail": "hello@trexorobotics.com",
+    "foundersFrom": "yc-trexo-robotics",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-09-02",
+        "title": "Trexo Theo",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254198"
+      }
+    ]
   },
   {
     "id": "cdl-triage",
@@ -67521,7 +69926,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Winter",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/amichaelwinter",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/d0f2b59c-5b7f-42e7-8410-1b56f8243731/images/1621187308698.jpeg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -67537,7 +69949,8 @@
     ],
     "sameAs": [
       "speedrun-trophi-ai"
-    ]
+    ],
+    "foundersFrom": "speedrun-trophi-ai"
   },
   {
     "id": "cdl-true-angle-medical-technologies",
@@ -67715,7 +70128,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-01-13",
+        "title": "Dose Escalation and Expansion Study Evaluating ODC-IL2 in Adult Patients With Advanced or Metastatic Solid Tumors",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06770764"
+      }
+    ]
   },
   {
     "id": "cdl-tubular-sciences-ltd",
@@ -67894,7 +70317,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tim Keane",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/timjkeanejr",
+        "bio": "Tim Keane is a co-founder & CEO of TYBR Health. He has expertise in regenerative medicine and biomaterials and over 30 publications to support the science behind TYBR's technology. Prior to co-founding TYBR, Tim completed a Biodesign Fellowship at Texas Medical Center. He has a PhD in bioengineering from the University of Pittsburgh and completed post-doctoral fellowships at Imperial College London.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3acd5df96699ada6ba435dea5e9a212e6b4fbe06.jpg"
+      },
+      {
+        "name": "Alex Smith",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/palexsmith/",
+        "bio": "Alex is a cofounder and TYBR’s CTO. He has a BS and MEng in Biomedical Engineering from Texas A&M University and a PhD in Mechanical Engineering from University of Houston. He has nearly a decade of experience in medical device development for dialysis access, vaginal dilators, and ventricular assist pump design. At TYBR, he prototypes the delivery system for ECM spray, plans studies, and manages manufacturability & cost control of the delivery device.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/48d909f471625089b950c1ce229144209c405c6c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tybr-health",
       "twitter": "",
@@ -67914,7 +70352,17 @@
       "plugandplay-tybr-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-tybr-health",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-06",
+        "title": "TYBR Collagen Gel",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250109"
+      }
+    ]
   },
   {
     "id": "cdl-tzoa",
@@ -68450,7 +70898,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Reid",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/-jackreid-/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1626085208/ugj9o3apd0tomvhjd0re.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Adam Glen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/dradamglen/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1617720359/da4egugs5xksteh7kiuh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/unicorn-biotechnologies/",
       "twitter": "",
@@ -68466,7 +70928,8 @@
     ],
     "sameAs": [
       "sosv-unicorn-biotechnologies"
-    ]
+    ],
+    "foundersFrom": "sosv-unicorn-biotechnologies"
   },
   {
     "id": "cdl-unified-to",
@@ -68622,7 +71085,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-02",
+        "title": "Rett REVOLUTION Trial: An Exploratory Evaluation of the Safety and Efficacy of Vorinostat in Rett Syndrome",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07150013"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-09-02",
+        "title": "An Exploratory Evaluation of the Safety and Efficacy of Vorinostat in Pitt Hopkins Syndrome",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07150026"
+      }
+    ]
   },
   {
     "id": "cdl-unsist",
@@ -68965,7 +71446,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nouman Ahmad",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/noumanzahmad",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/29b4f4096f8cb09ebf894932abadfe86e352cde5.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/10389765",
       "twitter": "https://x.com/Validere",
@@ -68982,7 +71470,8 @@
     ],
     "sameAs": [
       "yc-validere"
-    ]
+    ],
+    "foundersFrom": "yc-validere"
   },
   {
     "id": "cdl-valqari",
@@ -69602,7 +72091,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-12-24",
+        "title": "ViewMind Atlas Cognition",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06746844"
+      }
+    ]
   },
   {
     "id": "cdl-virasoft",
@@ -69637,8 +72136,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-07-17",
+        "title": "Virasight",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251952"
+      }
+    ]
   },
   {
     "id": "cdl-viridico2-ltd",
@@ -69977,6 +72485,24 @@
           "Private investor"
         ],
         "url": "https://funding.tech.eu/deals/E6025B43-4664-491A-9955-6596E7E79917"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-06",
+        "title": "Hypothermic Kidney Machine Perfusion With Omnisol",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07920926"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-28",
+        "title": "Hypothermic Machine Perfusion With Omnisol of Deceased Donor Kidneys Prior to Transplantation",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07792317"
       }
     ]
   },
@@ -71575,7 +74101,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Sparkman-Yager",
+        "role": "CTO",
+        "linkedin": "https://linkedin.com/in/david-sparkman-yager-8556767b",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1639437734/mnsqlyim5cdkthi5cdv5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jason Fontana",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/jason-fontana/",
+        "twitter": "https://twitter.com/jasonfontana_",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1642797997/euscmwcppvjkzdfeoaui.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wayfinder-biosciences",
       "twitter": "",
@@ -71591,7 +74131,8 @@
     ],
     "sameAs": [
       "sosv-wayfinder-biosciences"
-    ]
+    ],
+    "foundersFrom": "sosv-wayfinder-biosciences"
   },
   {
     "id": "cdl-weav3d",
@@ -71915,8 +74456,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-07-01",
+        "title": "EasyWhip Family",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261021"
+      }
+    ]
   },
   {
     "id": "cdl-winterlight-labs",
@@ -72297,7 +74847,40 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chris Robson",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/christopherrjrobson/",
+        "twitter": "https://twitter.com/spacemanchris1",
+        "bio": "Captains the [space] ship. MSc in orbital design and analysis, former AlbertaSat Project Manager, an expert in all things mechanical.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/21fea6838b74cf75c6d2aba5ad8ac1ec93ea92ed.jpg"
+      },
+      {
+        "name": "Kurtis Broda",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kurtisbroda/",
+        "twitter": "https://twitter.com/kurtis_broda?lang=en",
+        "bio": "Space nerd. Passionate about building tech to help mitigate climate change. Outside of work, I am hiking and bicycling my way through life with my partner.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4e3f08326922e07e932387d90ea65dff55bd1df8.jpg"
+      },
+      {
+        "name": "Kristen Cote",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kristencote/",
+        "twitter": "https://twitter.com/astrokristen",
+        "bio": "Kristen specializes in optical imaging technology and laser-based sensing & instrumentation.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fd227a036bbf033f5c49037b76bd71c28358a351.jpg"
+      },
+      {
+        "name": "Callie Lissinna",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/callielissinna/",
+        "twitter": "https://twitter.com/calissinna",
+        "bio": "Callie led in-orbit operations for the first made-in-Alberta satellite (launched 2017), accumulating over 100 hours of experience commanding the spacecraft in real time. She was Project Manager of the Ex-Alta 2 satellite mission at the University of Alberta for nearly 3 years, where she reported to the Canadian Space Agency and secured over $100k in grant funding for the mission as a student. She holds a BSc. Mechanical Engineering, Mathematics Minor.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/988b21e0d0533555a53fa3bed4f4ac469e042fb5.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wyvern-space",
       "twitter": "https://x.com/WyvernSpace",
@@ -72315,7 +74898,8 @@
       "yc-wyvern"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-wyvern"
   },
   {
     "id": "cdl-xampla",
@@ -72508,7 +75092,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-07-22",
+        "title": "xDot Access Management System Pivotal Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07719244"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-03-11",
+        "title": "xDot Access Management System Early Feasibility Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07464353"
+      }
+    ]
   },
   {
     "id": "cdl-xflow-energy-company",

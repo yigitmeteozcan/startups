@@ -1,10 +1,13 @@
-// Who is moving right now -> data/movers.json, three lists of startups in this
+// Who is moving right now -> data/movers.json, lists of startups in this
 // dataset, counted again several times a day:
 //
-//   stars   their code on GitHub: new stars in the last week
-//   talk    stories about them on Hacker News in the last week, by points
-//   hiring  they began to look for people in the last two weeks, by the day
-//           their accelerator's page first said so
+//   stars      their code on GitHub: new stars in the last week
+//   talk       stories about them on Hacker News in the last week, by points
+//   hiring     they began to look for people in the last two weeks, by the day
+//              their accelerator's page first said so
+//   downloads  their packages on npm, this week against the last (src/adoption.js)
+//   models     what of theirs trends on Hugging Face (src/adoption.js)
+//   health     cleared by the FDA, or a new clinical study (src/milestones.js)
 //
 // GitHub tells how many stars a repository has, not how many are new, so the
 // first count of every day is kept for a week in data/_state/movers.json. A
@@ -17,6 +20,8 @@ const { fetchWithTimeout } = require('./http');
 const { readJson } = require('./funding');
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
+const { updateDownloads, readModels } = require('./adoption');
+const { healthRows } = require('./milestones');
 const { once } = require('../docs/find.js');
 
 const GITHUB = 'https://api.github.com/search/repositories';
@@ -195,31 +200,42 @@ async function updateMovers({ rootDir, companies, now = Date.now(), fetchFn = fe
   const file = path.join(rootDir, 'data', 'movers.json');
   const stateFile = path.join(rootDir, 'data', '_state', 'movers.json');
   const before = readJson(file, {});
+  const today = day(now);
   const state = { stars: {}, hiring: {}, ...readJson(stateFile, {}) };
   const listed = companies.filter((c) => c.listed !== false);
   const owners = githubNames(listed);
   // One that doesn't answer keeps its last list; the others go on.
-  const [repos, talk] = await Promise.all([
-    readStars([...owners.keys()], { fetchFn, token, wait }).catch((err) => { log(`::warning::GitHub stars were not updated: ${err.message}`); return null; }),
-    readTalk(websites(listed), { fetchFn, now }).catch((err) => { log(`::warning::Hacker News stories were not updated: ${err.message}`); return null; }),
+  const sites = websites(listed);
+  const starred = Object.entries(state.stars).sort((a, b) => b[1].at(-1)[1] - a[1].at(-1)[1]).map(([name]) => name);
+  const quiet = (what) => (err) => { log(`::warning::${what} were not updated: ${err.message}`); return null; };
+  const [repos, talk, npm, models] = await Promise.all([
+    readStars([...owners.keys()], { fetchFn, token, wait }).catch(quiet('GitHub stars')),
+    readTalk(sites, { fetchFn, now }).catch(quiet('Hacker News stories')),
+    before.downloadsOn === today ? null : updateDownloads({ rootDir, owners, repos: starred, facts, most: MOST, now, fetchFn, ...(wait ? {} : { pause: 0 }) }).catch(quiet('npm downloads')), // npm counts once a day
+    readModels({ owners, sites, facts, most: MOST, fetchFn }).catch(quiet('Hugging Face models')),
   ]);
   const hiring = keepHiring(listed, state.hiring, now);
   const stars = repos ? keepStars(repos, state.stars, now) : state.stars;
   const data = {
     updatedAt: new Date(now).toISOString(),
     days: { stars: STARS_DAYS, talk: TALK_DAYS, hiring: HIRING_DAYS },
-    watched: { repositories: Object.keys(stars).length, startups: owners.size, hiring: Object.keys(hiring).length },
+    watched: { repositories: Object.keys(stars).length, startups: owners.size, hiring: Object.keys(hiring).length, packages: npm ? npm.watched : (before.watched || {}).packages || 0 },
     stars: repos ? starRows(repos, stars, owners, now) : before.stars || [],
     talk: talk || before.talk || [],
     hiring: hiringRows(listed, hiring, now),
+    downloadsOn: npm ? today : before.downloadsOn || '',
+    downloads: npm ? npm.rows : before.downloads || [],
+    models: models || before.models || [],
+    health: healthRows(readJson(path.join(rootDir, 'data', 'milestones.json'), []), listed, facts, now),
   };
-  const lists = ['stars', 'talk', 'hiring'].map((k) => `${JSON.stringify(k)}: [\n${data[k].map((x) => JSON.stringify(x)).join(',\n')}\n]`);
-  const { stars: _a, talk: _b, hiring: _c, ...head } = data;
+  const LISTS = ['stars', 'talk', 'hiring', 'downloads', 'models', 'health'];
+  const lists = LISTS.map((k) => `${JSON.stringify(k)}: [\n${data[k].map((x) => JSON.stringify(x)).join(',\n')}\n]`);
+  const head = Object.fromEntries(Object.entries(data).filter(([k]) => !LISTS.includes(k)));
   fs.writeFileSync(file, `{\n${Object.entries(head).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')},\n${lists.join(',\n')}\n}\n`);
   fs.mkdirSync(path.dirname(stateFile), { recursive: true });
   fs.writeFileSync(stateFile, `{"stars":${toState(stars)},\n"hiring":${toState(hiring)}}\n`);
-  log(`   Movers: ${data.stars.length} on GitHub (${data.watched.repositories} repositories watched), ${data.talk.length} on Hacker News, ${data.hiring.length} started hiring.`);
+  log(`   Movers: ${data.stars.length} on GitHub (${data.watched.repositories} repositories watched), ${data.talk.length} on Hacker News, ${data.hiring.length} started hiring, ${data.downloads.length} on npm, ${data.models.length} on Hugging Face, ${data.health.length} in medicine.`);
   return data;
 }
 
-module.exports = { updateMovers, questions, starRows, keepStars, hiringRows, keepHiring, githubNames };
+module.exports = { updateMovers, facts, websites, questions, starRows, keepStars, hiringRows, keepHiring, githubNames };

@@ -101,7 +101,7 @@
     ["Every morning: your ChatGPT or Claude reads you the news", "today.html?morning=all", "every morning daily automation automate schedule task agent chatgpt gpt claude ai brief news digest email"],
     ["Your saved startups", "./?list=saved", "saved shortlist list starred favourites mine"],
     ["New startups this month", "./?isNew=1", "new latest recent added month"],
-    ["Movers: GitHub stars, Hacker News, started hiring", "movers.html", "movers moving trending hot github stars hacker news hiring jobs momentum growth signals traction"],
+    ["Movers: stars, downloads, Hacker News, FDA, hiring", "movers.html", "movers moving trending hot github stars npm downloads hugging face models hacker news hiring jobs fda clearance clinical trials momentum growth signals traction"],
     ["Would you have backed it? Five startups a day", "play.html", "play game quiz daily five backed pass unicorn guess streak fun"],
     ["Raise radar: who raises next", "raise.html", "raise radar next round soon fundraising predict likely"],
     ["Just out of an accelerator, no round yet", "raise.html?tab=new", "demo day batch graduates new cohort yc raising now"],

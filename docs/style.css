@@ -351,7 +351,13 @@ body:has(.quiz:not([hidden])) { --ask: 51px; }
 .mv-none { margin: 0; padding: 14px 16px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--quiet); }
 .mv-more { margin: 8px 16px 10px; }
 .view-row > .mv-tools { margin-left: auto; }
-@media (max-width: 1000px) { .mv { grid-template-columns: minmax(0, 1fr); } }
+.mv-board { scroll-margin-top: 90px; }
+.mv-jump { display: none; }
+@media (max-width: 1000px) {
+  .mv { grid-template-columns: minmax(0, 1fr); }
+  .mv-jump { display: flex; gap: 6px; margin: 0 0 12px; overflow-x: auto; scrollbar-width: none; }
+  .mv-jump .chip { flex: none; padding: 8px 12px; text-decoration: none; }
+}
 
 /* ── Would you have backed it? ──────────────────────────────────────────── */
 .pl { max-width: 720px; margin: 6px auto 0; }
@@ -1036,6 +1042,7 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 .facts dd { font-size: 14px; overflow-wrap: anywhere; }
 .p-sec-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 7px; border-bottom: 1px solid var(--line2); }
 .p-sec-head h3 { font-size: 16px; font-weight: 600; letter-spacing: -0.02em; }
+.p-sec-head > span { font-size: 12.5px; color: var(--quiet); text-align: right; }
 .p-sec-head a { font-size: 12.5px; color: var(--accent-ink); white-space: nowrap; }
 .p-note { font-size: 13px; color: var(--label); margin-top: 8px; }
 .p-full { color: var(--accent-ink); font-size: 14px; }

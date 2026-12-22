@@ -587,7 +587,7 @@
     "id": "startx-aifi",
     "source": "startx",
     "name": "AiFi",
-    "description": "",
+    "description": "AiFi is building the world's most advanced checkout-free solution at scale.",
     "logo": "https://startx.com/system/companies/logos/000/000/486/medium/AiFi_Logo.jpeg?1659730228",
     "website": "http://www.aifi.com",
     "sourceUrl": "https://startx.com/companies",
@@ -662,7 +662,7 @@
     "id": "startx-alariss-global",
     "source": "startx",
     "name": "Alariss Global",
-    "description": "",
+    "description": "Alariss Global has developed an AI-based online talent marketplace for global expansion that connects international high-tech companies interested in U.S. expansion with top local sales, business development, and general management employees in the United States. The venture’s platform eliminates the difficulty for small- and medium-sized businesses (SMBs) to connect with top talent in a particular sector by providing accessibility to U.S. employees, and enables clients to go-to-market in the U.S. as fast as one week.",
     "logo": "https://startx.com/system/companies/logos/000/001/183/medium/Alariss%28AI%29.jpg?1673508118",
     "website": "https://www.alariss.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -735,7 +735,7 @@
     "id": "startx-alchemy",
     "source": "startx",
     "name": "Alchemy",
-    "description": "",
+    "description": "Nanotechnology-enabled coatings for automotive and defence sectors",
     "logo": "https://startx.com/system/companies/logos/000/000/312/medium/Alchemy-WorkInTech.png?1598382823",
     "website": "https://www.alchemynano.com",
     "sourceUrl": "https://startx.com/companies",
@@ -752,7 +752,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Khanjan Desai",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/khanjandesai/",
+        "bio": "CEO & Founder of Alchemy. 2013 Nanotechnology Engineering graduate from the University of Waterloo. 2020 Forbes 30 Under 30 - Manufacturing & Industry. Previously at Harvard Med doing cryopreservation and microfluidics research, and at Facebook doing growth analytics and internet marketing.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4424152809dd734383d6a9a64c5c341f46573699.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alchemynano",
       "twitter": "",
@@ -770,7 +778,8 @@
       "yc-alchemy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-alchemy"
   },
   {
     "id": "startx-alertive-healthcare",
@@ -912,7 +921,7 @@
     "id": "startx-alixia",
     "source": "startx",
     "name": "Alixia",
-    "description": "",
+    "description": "Targeting the Tumor Ecosystem to address cancer drug resistance.",
     "logo": "https://startx.com/system/companies/logos/000/000/916/medium/Logo-04.png?1696973271",
     "website": "http://www.alixia.com",
     "sourceUrl": "https://startx.com/companies",
@@ -931,7 +940,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Olof Mollstedt",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/olof-mollstedt-95b4a1/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/56244742a9432a1e8ccb215b0bd26d98230bea8e.jpg"
+      },
+      {
+        "name": "Helen Chen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/helen-y-chen-7951641/",
+        "bio": "Cancer & aging researcher | entrepreneur| mentor |",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dcfd0dfa105260c79bd854eac50dc82cda36da04.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alixia-therapeutics",
       "twitter": "",
@@ -950,7 +973,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@alixia.com"
+    "contactEmail": "info@alixia.com",
+    "foundersFrom": "yc-alixia"
   },
   {
     "id": "startx-all-labs",
@@ -1007,7 +1031,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shikhar Shrestha",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/shikharshrestha",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8bdadb754a12475d36800d17aecd97ea76c73801.jpg"
+      },
+      {
+        "name": "Vikesh Khanna",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vikesh-khanna-27184722",
+        "twitter": "https://twitter.com/vikeshkhanna",
+        "bio": "I am passionate about AI and the transformative influence it'll have on our lives. I founded Ambient AI in 2017 to bring AI to enterprise physical security; with a mission to prevent security incidents. As the CTO and co-founder of Ambient, I am responsible for everything engineering, product and technology at the company. Before founding Ambient, I was building software at Dropbox and Microsoft.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/389c92d81697addb8545b57a51107996183c5fc2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ambient-ai",
       "twitter": "https://x.com/ambientai",
@@ -1027,7 +1066,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "sales@ambient.ai"
+    "contactEmail": "sales@ambient.ai",
+    "foundersFrom": "yc-ambient-ai"
   },
   {
     "id": "startx-amigocloud",
@@ -1169,7 +1209,7 @@
     "id": "startx-andromeda-surgical-inc",
     "source": "startx",
     "name": "Andromeda Surgical, Inc.",
-    "description": "",
+    "description": "Autonomous surgical robots",
     "logo": "https://startx.com/system/companies/logos/000/001/304/medium/logo_Andromeda_Surgical_final_2.png?1705004083",
     "website": "http://andromedasurgical.com",
     "sourceUrl": "https://startx.com/companies",
@@ -1186,7 +1226,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nick Damiano",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/nickdamiano",
+        "twitter": "https://x.com/nickdamian0",
+        "bio": "First YC medtech founder and only 2x YC medtech founder; Co-founder & CEO @ Andromeda Surgical S23; Founder & CEO @ Zenflow W15 - treated > 300 patients so far, Class 3 FDA approval, raised > $100M; Co-founder & CTO @ Avail MedSystems (f.k.a. Nurep, acq. by Mendaera) - launched in 1000 hospitals, raised $120M; Venture Partner @ Pioneer Fund; Stanford Biodesign Innovation Fellow & Stanford MS/BS; Generalist/SW engineer; Dad to two daughters; Semicolon enthusiast;",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d66722f33e37245caa7dd8f7da2e5ab43158e9a5.jpg"
+      },
+      {
+        "name": "Kartik Tiwari",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/profile/public-profile-settings?trk=prof-edit-edit-public_profile",
+        "bio": "Background in robotics 3x technical founder, 2x YC founder Led the team at Starsky Robotics to become the first in the world to have a driverless truck on a public road",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a6e5d0daa20f47f66ea411a42df32eb0df8fac6a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/andromeda-surgical",
       "twitter": "https://x.com/andromedasurg",
@@ -1204,7 +1260,26 @@
       "yc-andromeda-surgical"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-andromeda-surgical",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-03",
+        "title": "A Study of the Beacon Platform for Holmium Laser Enucleation of the Prostate (HoLEP)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07741656"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-10-31",
+        "title": "A Prospective, Multicenter, Open-label Study of the Beacon Platform for Holmium Laser Enucleation of the Prostate (HoLEP)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06668142"
+      }
+    ]
   },
   {
     "id": "startx-angaza-design",
@@ -1416,7 +1491,7 @@
     "id": "startx-apportable",
     "source": "startx",
     "name": "Apportable",
-    "description": "",
+    "description": "iOS porting",
     "logo": "",
     "website": "http://www.apportable.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -1458,7 +1533,7 @@
     "id": "startx-apptimize",
     "source": "startx",
     "name": "Apptimize",
-    "description": "",
+    "description": "Apptimize lets mobile teams innovate faster to create an amazing user…",
     "logo": "https://startx.com/system/companies/logos/000/000/440/medium/apptimize.png?1548978096",
     "website": "https://www.apptimize.com",
     "sourceUrl": "https://startx.com/companies",
@@ -1475,7 +1550,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nancy Hua",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/nancyhua/",
+        "twitter": "http://twitter.com/huanancy",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/166b15ca48480d4cd751151e041fbcb8bef77f1c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/apptimize-inc",
       "twitter": "https://x.com/apptimizeAB",
@@ -1492,7 +1575,8 @@
     ],
     "sameAs": [
       "yc-apptimize"
-    ]
+    ],
+    "foundersFrom": "yc-apptimize"
   },
   {
     "id": "startx-apstem-therapeutics-inc",
@@ -2175,8 +2259,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-02-08",
+        "title": "eQUANT System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231536"
+      }
+    ]
   },
   {
     "id": "startx-avela",
@@ -2286,7 +2379,7 @@
     "id": "startx-awair",
     "source": "startx",
     "name": "Awair",
-    "description": "",
+    "description": "Awair is the smart indoor air monitor that learns your wellness needs and provides solutions to a healthier environment.",
     "logo": "https://startx.com/system/companies/logos/000/000/555/medium/Awair_logo.png?1548978121",
     "website": "https://getawair.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -3317,7 +3410,7 @@
     "id": "startx-bluecrew",
     "source": "startx",
     "name": "BlueCrew",
-    "description": "",
+    "description": "Bluecrew is a web based staffing agency.",
     "logo": "https://startx.com/system/companies/logos/000/000/430/medium/Bluecrew.PNG?1548978094",
     "website": "http://www.bluecrewjobs.com",
     "sourceUrl": "https://startx.com/companies",
@@ -3334,7 +3427,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gino Rooney",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/profile/view?id=105157101&authType=NAME_SEARCH&authToken=mGeh&locale=en_US&srchid=1438108271427503471278&srchindex=1&srchtotal=1&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A1438108271427503471278%2CVSRPtargetId%3A105157101%2CVSRPcmpt%3Aprimary%2CVSRPnm%3A",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ae5a3b855adaf60c277946607dd48d1e79f02751.jpg"
+      },
+      {
+        "name": "Cooper Newby",
+        "role": "Founder/CPO",
+        "linkedin": "https://www.linkedin.com/profile/view?id=40659328",
+        "twitter": "https://x.com/cooper_newby",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c96ef27ee9cf99fe9f5265e7b67e4d9a8293cdce.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3351,7 +3458,8 @@
     ],
     "sameAs": [
       "yc-bluecrew"
-    ]
+    ],
+    "foundersFrom": "yc-bluecrew"
   },
   {
     "id": "startx-bluelightai",
@@ -3425,7 +3533,7 @@
     "id": "startx-bodygram-inc",
     "source": "startx",
     "name": "Bodygram, Inc.",
-    "description": "",
+    "description": "Developer of a body measurement platform designed to analyze the whole body using artificial intelligence (AI) technology. The company's platform predicts a person's body shape and size under their clothing using photos taken by a user against any background, enabling users with not only size recommendations but also detailed fit information to understand exactly how a garment will fit and why it was recommended.",
     "logo": "https://startx.com/system/companies/logos/000/000/438/medium/bodygram_logo.png?1582768651",
     "website": "https://www.bodygram.com",
     "sourceUrl": "https://startx.com/companies",
@@ -3442,7 +3550,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jin Koh",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3462,7 +3576,8 @@
       "plugandplay-bodygram-japan-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-original"
   },
   {
     "id": "startx-bolt",
@@ -3570,7 +3685,7 @@
     "id": "startx-boosted-boards",
     "source": "startx",
     "name": "Boosted Boards",
-    "description": "",
+    "description": "Simple, fun, and fast electric vehicles.",
     "logo": "",
     "website": "https://www.boostedboards.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -3587,7 +3702,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Tran",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/matthew-tran-12159a18/",
+        "twitter": "https://twitter.com/aerotran",
+        "bio": "Co-founder Skip scooters, W18 Co-founder Boosted boards, S12",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7ec451e71428da0dd9b89c72f910fa8ceb447e17.jpg",
+        "active": false
+      },
+      {
+        "name": "John Ulmen",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/john-ulmen-464b8456/",
+        "bio": "Founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bdc84f5a2f89f7bf62f1cb9ebe9e536291a2e119.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -3604,7 +3737,8 @@
     ],
     "sameAs": [
       "yc-boosted"
-    ]
+    ],
+    "foundersFrom": "yc-boosted"
   },
   {
     "id": "startx-booster",
@@ -3678,7 +3812,7 @@
     "id": "startx-brainkey",
     "source": "startx",
     "name": "BrainKey",
-    "description": "",
+    "description": "Brain Longevity",
     "logo": "https://startx.com/system/companies/logos/000/001/256/medium/Logo_dark_%281%29.png?1702148926",
     "website": "https://www.brainkey.ai/",
     "sourceUrl": "https://startx.com/companies",
@@ -3695,7 +3829,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Owen Phillips, PhD",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/owenrobertphillips/",
+        "bio": "Stanford-trained entrepreneur and neuroscientist. https://owenphillips.com/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4883905975aaf5b2009bec28947cd09431f3a8cd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/brainkeyai",
       "twitter": "https://x.com/BrainkeyAI",
@@ -3713,7 +3855,8 @@
       "yc-brainkey"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-brainkey"
   },
   {
     "id": "startx-branch-metrics",
@@ -4845,7 +4988,7 @@
     "id": "startx-citrine-informatics",
     "source": "startx",
     "name": "Citrine Informatics",
-    "description": "",
+    "description": "Data Platform and AI Accelerating Materials and Product Development - Materials Data in Action.",
     "logo": "https://startx.com/system/companies/logos/000/000/326/medium/Citrine.png?1548978053",
     "website": "http://www.citrine.io/#citrineinformatics",
     "sourceUrl": "https://startx.com/companies",
@@ -5126,7 +5269,7 @@
     "id": "startx-clix",
     "source": "startx",
     "name": "Clix",
-    "description": "",
+    "description": "Developer-first push notification tool that makes it easy to send, track, and manage mobile push.",
     "logo": "https://startx.com/system/companies/logos/000/001/477/medium/clix_logo_black.png?1747960288",
     "website": "https://clix.so/",
     "sourceUrl": "https://startx.com/companies",
@@ -5509,7 +5652,7 @@
     "id": "startx-concha-labs",
     "source": "startx",
     "name": "Concha Labs",
-    "description": "",
+    "description": "Concha Labs is creating a personalized solution for the 50M Americans and 1B people worldwide that suffer from hearing loss. Its proprietary software technology enables users to try, buy, and tune hearing aids in real-time, improving access and user satisfaction while eliminating the need for repeat tuning appointments with audiologists.",
     "logo": "https://startx.com/system/companies/logos/000/000/878/medium/conchalabs_logo_May2019.png?1670258097",
     "website": "https://www.conchalabs.com",
     "sourceUrl": "https://startx.com/companies",
@@ -5536,12 +5679,21 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "cdl"
     ],
     "sameAs": [
       "cdl-concha-labs"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-15",
+        "title": "Concha Sol Hearing Aids (CL-1001)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233747"
+      }
     ]
   },
   {
@@ -6062,7 +6214,7 @@
     "id": "startx-crossing-minds",
     "source": "startx",
     "name": "Crossing Minds",
-    "description": "",
+    "description": "Crossing Minds has developed an entertainment recommendation platform designed to provide personalized recommendations without putting consumer’s privacy at risk. The company’s platform uses advanced deep learning to understand human behaviour through comprehensive taste analytics combined with technologies such as collaborative filtering, large data, and data analysis, which enables users to get personalized push service recommendations.",
     "logo": "https://startx.com/system/companies/logos/000/000/598/medium/logo-XM-final.jpg?1670257904",
     "website": "https://crossingminds.com",
     "sourceUrl": "https://startx.com/companies",
@@ -6137,7 +6289,7 @@
     "id": "startx-ctgt",
     "source": "startx",
     "name": "CTGT",
-    "description": "",
+    "description": "Applied interpretability lab for AI that has to follow rules",
     "logo": "https://startx.com/system/companies/logos/000/001/460/medium/CTGT_Logo_FullColor.png?1736761703",
     "website": "http://ctgt.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -6154,7 +6306,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Cyril Gorlla",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/cyrilgorlla",
+        "twitter": "https://twitter.com/cyrilgorlla",
+        "bio": "Cyril left his research at Stanford/UCSD to found CTGT. His work on efficient and interpretable AI was presented at AI conference ICLR while he held the Endowed Chair's Fellowship at the University of California San Diego. He is a Nordson Leadership Scholar and Ivory Bridges Fellow.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/43228029e306121385b2987128f3cb1f01f03dc1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ctgt",
       "twitter": "https://x.com/CTGTInc",
@@ -6172,7 +6333,8 @@
       "yc-ctgt"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-ctgt"
   },
   {
     "id": "startx-curbside",
@@ -6386,7 +6548,7 @@
     "id": "startx-dagworks-inc",
     "source": "startx",
     "name": "DAGWorks Inc.",
-    "description": "",
+    "description": "Open source tools & services for reliable AI Agents & AI Applications",
     "logo": "https://startx.com/system/companies/logos/000/001/230/medium/logo_portrait.png?1692250864",
     "website": "https://www.dagworks.io/",
     "sourceUrl": "https://startx.com/companies",
@@ -6403,7 +6565,26 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stefan Krawczyk",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/skrawczyk/",
+        "twitter": "https://twitter.com/stefkrawczyk",
+        "bio": "A hands-on leader and Silicon Valley veteran, Stefan has spent the last 15 years working on data and machine learning systems at companies like Stitch Fix, Idibon, Nextdoor, and LinkedIn. Before DAGWorks Inc., Stefan led the Model Lifecycle team at Stitch Fix, where its mission was to streamline the model productionization process for over 100+ data scientists. That's when he co-created https://github.com/dagworks-inc/hamilton, which he's excited to continue driving today with DAGWorks Inc.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4846a217a87b816cef9b43c93ac9fb4bf3cdcdf6.jpg",
+        "active": false
+      },
+      {
+        "name": "Elijah ben Izzy",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/elijahbenizzy",
+        "twitter": "https://twitter.com/elijahbenizzy",
+        "bio": "Elijah has spent his career building tools for Data Scientists, Quantitative-minded engineers, and AI researchers. Prior to founding DAGWorks, Inc., Elijah built out Stitch Fix's machine learning platform, which was used and loved by over 100 data scientists. A core component of this was Hamilton (https://github.com/dagworks-inc/hamilton), an open-source framework for managing dataflows that DAGWorks's is now driving forward.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/376e0e11a4f37bad6d7e27c6baa103a0376f6dc0.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dagworks-inc",
       "twitter": "https://x.com/dagworks",
@@ -6423,7 +6604,8 @@
       "yc-dagworks-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-dagworks-inc"
   },
   {
     "id": "startx-daric",
@@ -6531,7 +6713,7 @@
     "id": "startx-datatron",
     "source": "startx",
     "name": "Datatron",
-    "description": "",
+    "description": "Datatron provides a single model governance (management) platform for all of your ML, AI, and Data Science models in production.",
     "logo": "https://startx.com/system/companies/logos/000/000/453/medium/datatron.PNG?1548978100",
     "website": "http://www.datatron.com",
     "sourceUrl": "https://startx.com/companies",
@@ -6727,7 +6909,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Liza Velarde",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lizavelarde/",
+        "twitter": "https://twitter.com/liza_velarde21",
+        "bio": "Co-Founder and acting CEO at Delee Corp. Velarde has been responsible for the development and execution of the company's strategic plans. Velarde's outstanding work has been highly regarded by international institutions such as Cartier Women's Initiative Awards and WeXchange (from the Inter-American Development Bank). She also lead and supervised the development of the Zen FluidicsTM scientific line, a group of products that enables researchers to develop their own microfluidic applications.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3fc7f37e65c672c0830a8b4317008838a8ddebde.jpg"
+      },
+      {
+        "name": "Alejandro Abarca-Blanco",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/alejandroabarca",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5cb50dbc32e479e507c7d69201bd6b7bf5c9ed56.jpg"
+      },
+      {
+        "name": "Juan Felipe Yee De León",
+        "role": "Founder",
+        "linkedin": "https://mx.linkedin.com/in/juan-felipe-yee-55107a5b",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85a63ebcc27be009e3e88f32a8a52c7ade4a94e9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/35691474",
       "twitter": "https://x.com/deleecorp",
@@ -6745,7 +6948,8 @@
       "yc-delee"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-delee"
   },
   {
     "id": "startx-deliberate-ai",
@@ -6957,7 +7161,7 @@
     "id": "startx-digital-grid-co-ltd",
     "source": "startx",
     "name": "Digital Grid Co., Ltd.",
-    "description": "",
+    "description": "WASSHA Inc. applies the \"Mobile Money\" technology in Africa to spread electricity to the unelectrified areas. \"WASSHA\" means \"ignite\" in Swahili.We aim to improve the lives of people in Africa by enabling a lifestyle with access to reliable electricity and power. WASSHA believes that access to electricity is a key accelerator to other advancements in the medical, educational, industrial and agricultural fields.",
     "logo": "https://startx.com/system/companies/logos/000/000/501/medium/digital_grid.png?1548978110",
     "website": "http://wassha.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -7098,7 +7302,7 @@
     "id": "startx-dorian-therapeutics",
     "source": "startx",
     "name": "Dorian Therapeutics",
-    "description": "",
+    "description": "New therapeutics to rejuvenate tissue and treat age-related diseases",
     "logo": "https://startx.com/system/companies/logos/000/000/732/medium/Dorian_logo_MBC.jpeg?1558063845",
     "website": "http://www.doriantherapeutics.com",
     "sourceUrl": "https://startx.com/companies",
@@ -7117,7 +7321,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maddalena Adorno",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/adornomaddalena",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3397ba70f7ec0a6795de85051d1da29ba833e0c7.jpg"
+      },
+      {
+        "name": "Benedetta di Robilant",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/benedetta-di-robilant-a196ba15/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da0498b09a6d009d4d9e0dfe14223c21bb2b17ba.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/doriantx",
       "twitter": "",
@@ -7134,7 +7351,8 @@
     ],
     "sameAs": [
       "yc-dorian-therapeutics"
-    ]
+    ],
+    "foundersFrom": "yc-dorian-therapeutics"
   },
   {
     "id": "startx-downpat",
@@ -7208,7 +7426,7 @@
     "id": "startx-drip-capital",
     "source": "startx",
     "name": "Drip Capital",
-    "description": "",
+    "description": "Digital trade finance and B2B commerce company",
     "logo": "https://startx.com/system/companies/logos/000/000/468/medium/dripcapital.PNG?1548978103",
     "website": "http://www.dripcapital.com",
     "sourceUrl": "https://startx.com/companies",
@@ -7225,7 +7443,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pushkar Mukewar",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/pub/pushkar-mukewar/1/695/31",
+        "bio": "Pushkar Mukewar is the Founder & CEO of Drip, a digital trade finance and commerce platform he started in 2016 with the mission of making global trade simple and accessible for small businesses. Drip builds modern, AI-native infrastructure that streamlines credit assessment and automates end-to-end trade workflows for exporters and importers worldwide. Under Pushkar’s leadership, Drip has facilitated over $8 billion in cross-border trade, serving 11,000+ sellers and buyers across 60+ countries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6fe92829a1a36b9d75930aa5a9ea97cd39d4f9e0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dripcapital",
       "twitter": "https://x.com/DripCapital_Inc",
@@ -7242,7 +7468,8 @@
     ],
     "sameAs": [
       "yc-drip-capital"
-    ]
+    ],
+    "foundersFrom": "yc-drip-capital"
   },
   {
     "id": "startx-dryft",
@@ -7753,14 +7980,23 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-01-23",
+        "title": "Elitone for Men",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253285"
+      }
+    ]
   },
   {
     "id": "startx-elsa",
     "source": "startx",
     "name": "ELSA",
-    "description": "",
+    "description": "Pronunciation training and accent reduction using speech recognition",
     "logo": "https://startx.com/system/companies/logos/000/000/415/medium/Elsa.PNG?1548978092",
     "website": "http://www.elsanow.io",
     "sourceUrl": "https://startx.com/companies",
@@ -7777,7 +8013,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Xavier Anguera",
+        "role": "CTO, CSO & Co-Founder",
+        "linkedin": "https://pt.linkedin.com/in/xanguera",
+        "twitter": "https://twitter.com/xanguera",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522907174/siatsbozata4t1epwh5a.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Vu Van",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/hongvuvan142",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520141857/y5o1dca8dbm9socrpjrm.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Tia Gao",
+        "role": "CPO",
+        "linkedin": "https://www.linkedin.com/in/tiagao/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522907172/eurau3gvmhy0avokofaf.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/elsa-corp",
       "twitter": "https://twitter.com/elsa_speak",
@@ -7793,7 +8050,8 @@
     ],
     "sameAs": [
       "sosv-elsa"
-    ]
+    ],
+    "foundersFrom": "sosv-elsa"
   },
   {
     "id": "startx-embracefamily-health",
@@ -7833,7 +8091,7 @@
     "id": "startx-embroker",
     "source": "startx",
     "name": "Embroker",
-    "description": "",
+    "description": "Developer of a digital insurance policy management platform designed to make insurance work better for businesses of all types and sizes. The company's platform offers custom-built insurance policies that are underwritten instantly with real-time claims tracking, enabling businesses to find the right insurance policies as per their requirements.",
     "logo": "https://startx.com/system/companies/logos/000/000/431/medium/Embroker-logo.jpg?1560718675",
     "website": "https://www.embroker.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -7850,7 +8108,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Miller",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yotam Shacham",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/embroker",
       "twitter": "https://x.com/embroker",
@@ -7869,7 +8138,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "partnerships@embroker.com"
+    "contactEmail": "partnerships@embroker.com",
+    "foundersFrom": "500-embroker"
   },
   {
     "id": "startx-emme",
@@ -8807,7 +9077,7 @@
     "id": "startx-filtricine-inc",
     "source": "startx",
     "name": "Filtricine, Inc.",
-    "description": "",
+    "description": "Developing a drug-free cancer therapy based on nutrient deprivation",
     "logo": "https://startx.com/system/companies/logos/000/000/945/medium/Filtricine_Logo_300dpi.png?1670258253",
     "website": "https://www.filtricine.com",
     "sourceUrl": "https://startx.com/companies",
@@ -8824,7 +9094,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Grace Yang",
+        "role": "COO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/gracexiaoluyang/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1531763996/irr9uev4yz39ugsogrjk.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jimmy Wang",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/xin-wang-15a1411b/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1541489076/qavgsmtkac6nj7p159fh.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Xiyan Li",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/xiyan-li-67816521/",
+        "twitter": "https://twitter.com/xiyanli1",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1531496346/wypjbdaxds6wfrqxqv5b.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/filtricine/",
       "twitter": "https://twitter.com/filtricine",
@@ -8840,7 +9130,8 @@
     ],
     "sameAs": [
       "sosv-filtricine"
-    ]
+    ],
+    "foundersFrom": "sosv-filtricine"
   },
   {
     "id": "startx-findigs-inc",
@@ -9016,7 +9307,7 @@
     "id": "startx-fleak-tech-inc",
     "source": "startx",
     "name": "Fleak Tech Inc.",
-    "description": "",
+    "description": "Universal translator for enterprise security logs",
     "logo": "https://startx.com/system/companies/logos/000/001/336/medium/Screenshot_2024-03-07_at_11.54.53%E2%80%AFAM.png?1712368371",
     "website": "https://fleak.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -9808,7 +10099,7 @@
     "id": "startx-game-closure",
     "source": "startx",
     "name": "Game Closure",
-    "description": "",
+    "description": "Provider of a mobile application intended to offer a HTML5 game development platform. The company's mobile application helps game studios to develop and publish games across the iOS and Android ecosystems, enabling users to play games on various devices.",
     "logo": "",
     "website": "http://www.gameclosure.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -9825,7 +10116,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Hunt",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Carter",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Fairfield",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Justin Waldron",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -9841,7 +10153,8 @@
     ],
     "sameAs": [
       "500-weeby"
-    ]
+    ],
+    "foundersFrom": "500-weeby"
   },
   {
     "id": "startx-gametime",
@@ -9881,7 +10194,7 @@
     "id": "startx-garten-formerly-oh-my-green",
     "source": "startx",
     "name": "garten (formerly Oh My Green)",
-    "description": "",
+    "description": "Creating workplace wellbeing.",
     "logo": "https://startx.com/system/companies/logos/000/000/307/medium/47482CE7-B190-44A5-8BE8-AC826528FA6F.png?1596414166",
     "website": "http://www.garten.co/",
     "sourceUrl": "https://startx.com/companies",
@@ -9898,7 +10211,17 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Heinrich",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/mheinrich",
+        "twitter": "https://twitter.com/mheinrich",
+        "bio": "Michael is building the largest AI Layer 1 to make AI a public good. Prev. founder & CEO of garten, a Ycombinator Top (S16, YCG F19) and Stanford StartX company. Michael started in technical product management and software engineering at SAP and Microsoft, then worked at Bain and Bridgwater Associates before becoming an entrepreneur. Educated at Stanford (Threshold Venture Fellow, OnTrack Innovation Scholar), Harvard, UC Berkeley (summa cum Laude, Phi Beta Kappa, Americorps Bonner Leader).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7117130749069674e86dabfabc3e1359dcf353be.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/garten",
       "twitter": "https://x.com/getgarten",
@@ -9920,7 +10243,8 @@
       "yc-garten"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-garten"
   },
   {
     "id": "startx-gather",
@@ -10100,7 +10424,7 @@
     "id": "startx-genapsys",
     "source": "startx",
     "name": "GenapSys",
-    "description": "",
+    "description": "GenapSys has developed a novel DNA sequencing technology and detection system for applied genomic testing and medical sequencing.",
     "logo": "",
     "website": "https://www.genapsys.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -10209,7 +10533,7 @@
     "id": "startx-genomelink",
     "source": "startx",
     "name": "Genomelink",
-    "description": "",
+    "description": "Genomelink is a personal DNA cloud where people upload/store DNA data to access more insights, products, and medical research. genomics business development at M3, Inc.; a founding member of the Japanese version of 23andMe; lead bioinformatician and software engineer at a joint-venture between Illumina and Sony. Also, Carlos Bustamante from Stanford University joined as a board observer and head of science advisory, who is a legendary population genetics professor at Stanford University. The company graduated from Berkeley SkyDeck and StartX.",
     "logo": "https://startx.com/system/companies/logos/000/000/934/medium/GL_LOGO_B2C_Basic_4x_StartX.png?1670258245",
     "website": "https://genomelink.io/",
     "sourceUrl": "https://startx.com/companies",
@@ -10226,7 +10550,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomohiro Takano",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kensuke Numakura",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takamasa Kudo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuta Matsuda",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/genomelink",
       "twitter": "https://x.com/genomelink",
@@ -10250,7 +10595,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genomelink.io"
+    "contactEmail": "info@genomelink.io",
+    "foundersFrom": "500-awakens"
   },
   {
     "id": "startx-genus-artificial-intelligence",
@@ -11488,7 +11834,7 @@
     "id": "startx-heart-this",
     "source": "startx",
     "name": "Heart This",
-    "description": "",
+    "description": "Provider of an online shopping platform. The company provides users with an online platform to purchase goods and accessories of various brands, with home delivery.",
     "logo": "https://startx.com/system/companies/logos/000/000/288/medium/heartthis_symbol_cmyk.jpg?1548978038",
     "website": "https://www.heartthis.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -11505,7 +11851,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrew Gadson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jennifer Gee",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lance Tokuda",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -11521,7 +11883,8 @@
     ],
     "sameAs": [
       "500-heartthis"
-    ]
+    ],
+    "foundersFrom": "500-heartthis"
   },
   {
     "id": "startx-heartvista-inc",
@@ -11595,7 +11958,7 @@
     "id": "startx-hepatx-corporation",
     "source": "startx",
     "name": "Hepatx Corporation",
-    "description": "",
+    "description": "Replacing organ transplant with an infusion",
     "logo": "https://startx.com/system/companies/logos/000/000/478/medium/hepatx.png?1548978105",
     "website": "http://hepatx.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -11612,7 +11975,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Schuur",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/eschuur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1db9c67dab9139fa54637464b54637cf5e1b4ea5.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hepatx-corporation",
       "twitter": "https://x.com/hepatx",
@@ -11630,13 +12000,24 @@
       "yc-hepatx"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-hepatx",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-05-13",
+        "title": "Development of a proteomic assay for monitoring transplanted cells and tissues",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 175964,
+        "url": "https://reporter.nih.gov/project-details/11066174"
+      }
+    ]
   },
   {
     "id": "startx-hingeto-company",
     "source": "startx",
     "name": "Hingeto Company",
-    "description": "",
+    "description": "A B2B marketplace that connects inventory to online stores",
     "logo": "https://startx.com/system/companies/logos/000/000/491/medium/hingeto.png?1548978107",
     "website": "https://www.hingeto.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -11653,7 +12034,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Leandrew Robinson",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/leandrew-robinson-b679079",
+        "bio": "An entrepreneur whose businesses generated a collective $500 million in ecommerce sales. After selling his last start-up Hingeto, a dropship platform he joined shipping software company, Auctane as an executive. Hingeto raised $2.8M in venture funding and powered dropship functionality for 20,000 online stores. Prior to Hingeto, Leandrew was second in command at a $130M per year e-tailer Karmaloop.com.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/882e813f7732828c89aa9f82a8e800750111a2dd.jpg"
+      },
+      {
+        "name": "Akintunde Ismail Maiyegun",
+        "role": "Founder/CTO",
+        "linkedin": "http://www.linkedin.com/in/maiyegun",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4be5c929fe898122c542ec471678548e28a459a6.jpg"
+      },
+      {
+        "name": "Yaw Owusu-Barimah",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/yawza",
+        "twitter": "https://twitter.com/yawza",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7cb90f1ab2b647743f149968e84b3d4f917b6acf.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -11670,7 +12072,8 @@
     ],
     "sameAs": [
       "yc-hingeto"
-    ]
+    ],
+    "foundersFrom": "yc-hingeto"
   },
   {
     "id": "startx-hinlab-inc",
@@ -11848,7 +12251,7 @@
     "id": "startx-humandx",
     "source": "startx",
     "name": "HumanDx",
-    "description": "",
+    "description": "The Human Diagnosis Project.",
     "logo": "",
     "website": "https://www.humandx.org/",
     "sourceUrl": "https://startx.com/companies",
@@ -11867,7 +12270,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jay Komarneni",
+        "role": "Founder/CEO",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aa8cf47dc7946feccac70f36fb31e769c6698bc4.jpg"
+      },
+      {
+        "name": "Irving Lin",
+        "role": "Founder/Team Member",
+        "linkedin": "https://www.linkedin.com/in/irvinglin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/45a31c22b09026f796896efae5b37e3df9f15843.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -11884,7 +12300,8 @@
     ],
     "sameAs": [
       "yc-human-dx"
-    ]
+    ],
+    "foundersFrom": "yc-human-dx"
   },
   {
     "id": "startx-hyalos-therapeutics",
@@ -11926,7 +12343,7 @@
     "id": "startx-hypahub-inc",
     "source": "startx",
     "name": "HypaHub, Inc.",
-    "description": "",
+    "description": "A Cloud-Based Bioinformatics and AI Platform",
     "logo": "https://startx.com/system/companies/logos/000/000/877/medium/HypaHub_Logo_v2.png?1670258039",
     "website": "https://www.hypahub.com",
     "sourceUrl": "https://startx.com/companies",
@@ -11943,7 +12360,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hugo Lam",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/hugoyklam/",
+        "bio": "Hugo has over 20 years of experience in software, bioinformatics, and genomics, including time at Roche (SW: ROG), Bina (acquired by Roche), Personalis (NASDAQ: PSNL), 23andMe (NASDAQ: ME), and PCCW (SEHK: 8). Prior to founding HypaHub, Hugo was Senior Director and Head of Bioinformatics at Roche. He is an alumnus of HKUST, Imperial College London, Yale University, Stanford Medical School, and Cambridge Judge Business School. He has published in over 40 publications with over 35,000 citations.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8d42c0b0e5510887d6e9e137d6850ba1c07141ba.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hypahub",
       "twitter": "",
@@ -11962,7 +12387,8 @@
       "yc-hypahub"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-hypahub"
   },
   {
     "id": "startx-hyperink",
@@ -12036,7 +12462,7 @@
     "id": "startx-hyperplane-ai",
     "source": "startx",
     "name": "Hyperplane AI",
-    "description": "",
+    "description": "Hyperplane builds the brain for financial institutions. Our data platform uses first-party data for hyper-personalization and machine intelligence through specialized foundational models.",
     "logo": "https://startx.com/system/companies/logos/000/001/173/medium/Hyperplane_logo-06.png?1706800242",
     "website": "http://hyperplane.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -12316,7 +12742,7 @@
     "id": "startx-imprimed",
     "source": "startx",
     "name": "ImpriMed",
-    "description": "",
+    "description": "Precision medicine for pet cancer care",
     "logo": "https://startx.com/system/companies/logos/000/000/839/medium/imprimed_final-square-optimized-01.png?1677713121",
     "website": "https://www.imprimedicine.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -12388,8 +12814,39 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-11-07",
+        "title": "Fibresolve (with PCCP)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252041"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-07-23",
+        "title": "A fully automated tool for more accurate malignancy assessment in pulmonary nodules from chest CT",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 399112,
+        "url": "https://reporter.nih.gov/project-details/11179505"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-01-10",
+        "title": "ScreenDx",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241891"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-01-12",
+        "title": "Fibresolve",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN220040"
+      }
+    ]
   },
   {
     "id": "startx-index-software",
@@ -12497,7 +12954,7 @@
     "id": "startx-industrial-microbes",
     "source": "startx",
     "name": "Industrial Microbes",
-    "description": "",
+    "description": "We design and build microbes to make chemicals greener at lower cost.",
     "logo": "https://startx.com/system/companies/logos/000/000/742/medium/iMicrobes_-_Logo_Large.png?1670257965",
     "website": "http://www.imicrobes.com",
     "sourceUrl": "https://startx.com/companies",
@@ -12514,7 +12971,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Derek Greenfield",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/profile/view?id=9841556",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d0243e6ab45804f50149e0ce1b22551b3e5e3ce4.jpg"
+      },
+      {
+        "name": "Liz Clarke",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/elizabethclarke",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d373eb34c120fab20dbdb4fcccace1703b200037.jpg"
+      },
+      {
+        "name": "Noah Helman",
+        "role": "Founder/CSO",
+        "linkedin": "http://www.linkedin.com/pub/noah-helman/3/744/565/",
+        "twitter": "https://twitter.com/NoahHelman",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/831a3ea213eca288a13d79b4313f819b7a4290a9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/industrial-microbes",
       "twitter": "https://x.com/iMicrobesInc",
@@ -12530,7 +13007,8 @@
     ],
     "sameAs": [
       "yc-industrial-microbes"
-    ]
+    ],
+    "foundersFrom": "yc-industrial-microbes"
   },
   {
     "id": "startx-infinigene",
@@ -12706,7 +13184,7 @@
     "id": "startx-innovein",
     "source": "startx",
     "name": "Innovein",
-    "description": "",
+    "description": "Innovein: over 10% of the US suffers from bad valves in the veins of legs, with no option for replacement; Innovein, a Y Combinator backed healthcare company, addresses this unmet need with a minimally invasive valve for the veins. The founding team of three in aggregate has invented and brought over 15 healthcare device inventions to market, with prior product sales exceeding $3B, and celebrating acquisitions >$25B.",
     "logo": "https://startx.com/system/companies/logos/000/000/463/medium/innovein.PNG?1548978102",
     "website": "http://www.InnoVeinMedical.com",
     "sourceUrl": "https://startx.com/companies",
@@ -12723,7 +13201,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Austin Walker",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rhonevc/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/31b4d58b82219670165b408b74f92a140dcffea3.jpg",
+        "active": false
+      },
+      {
+        "name": "Al Chin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/pub/albert-k-chin-m-d/16/2b8/371",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/667097ee274655249325e0e4987088069fc575e6.jpg",
+        "active": false
+      },
+      {
+        "name": "Tom Kramer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/pub/tom-kramer/7/a2a/582",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/daf03b4921759652a4872296408d0736376b84b8.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -12741,7 +13241,8 @@
     "sameAs": [
       "yc-innovein",
       "cdl-innovein"
-    ]
+    ],
+    "foundersFrom": "yc-innovein"
   },
   {
     "id": "startx-insense",
@@ -13089,7 +13590,7 @@
     "id": "startx-joinedapp",
     "source": "startx",
     "name": "JoinedApp",
-    "description": "",
+    "description": "Leader in conversational commerce: sell on text, voice, and touch channels.",
     "logo": "https://startx.com/system/companies/logos/000/000/477/medium/joinedapp_logotype_darktext_4x.png?1561162304",
     "website": "http://www.joinedapp.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -13572,7 +14073,7 @@
     "id": "startx-kintsugi-ai",
     "source": "startx",
     "name": "Kintsugi AI",
-    "description": "",
+    "description": "Kintsugi is an AI-based tax assistant platform that provides nexus tracking, reporting, filing, and integration services.",
     "logo": "https://startx.com/system/companies/logos/000/001/297/medium/PO67772657-front-cu.png?1704354545",
     "website": "https://trykintsugi.com",
     "sourceUrl": "https://startx.com/companies",
@@ -13715,7 +14216,7 @@
     "id": "startx-known-medicine",
     "source": "startx",
     "name": "Known Medicine",
-    "description": "",
+    "description": "Combining 3D cell culture & AI to translate drugs to clinical success",
     "logo": "https://startx.com/system/companies/logos/000/001/063/medium/Known_Medicine_-_Full_color_logo.png?1670258579",
     "website": "http://knownmed.com",
     "sourceUrl": "https://startx.com/companies",
@@ -13757,7 +14258,7 @@
     "id": "startx-knowtex",
     "source": "startx",
     "name": "Knowtex",
-    "description": "",
+    "description": "Making doctors 2x more efficient with AI note-taking & charge capture",
     "logo": "https://startx.com/system/companies/logos/000/001/195/medium/updated_logo_July2023.png?1689096326",
     "website": "http://www.knowtex.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -13774,7 +14275,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Caroline Zhang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/czhang21/",
+        "twitter": "https://twitter.com/CarolineCZhang",
+        "bio": "Caroline is the CEO of Knowtex. Before Knowtex, she worked in biomedical research at the Salk Institute of Biological Studies, investment banking at Morgan Stanley, and AI research and policy initiatives at Schmidt Futures. Caroline graduated from Stanford University with her master’s degree in Computer Science (concentration in AI), and an undergraduate degree in Economics with a minor in International Relations.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/981a6e703d45c638420b3c584b3a1669a072ff96.jpg"
+      },
+      {
+        "name": "Jocelyn Kang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jocelynkang/",
+        "bio": "Jocelyn is the CTO of Knowtex. Before Knowtex, she worked at several startups in a variety of positions ranging from product manager to product designer to software engineer. She was a founding member of the product team at Learn to Win and has worked on AI/ML teams. Jocelyn graduated Phi Beta Kappa and Summa Cum Laude from Stanford University while pursuing an interdisciplinary degree in CS + Linguistics/Psychology, and a minor in Philosophy.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a02f8d0613fb26a711269f429a755a08d7024edb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/knowtexai",
       "twitter": "https://x.com/knowtexai",
@@ -13792,7 +14309,8 @@
       "yc-knowtex"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-knowtex"
   },
   {
     "id": "startx-koality",
@@ -13866,7 +14384,7 @@
     "id": "startx-kodif",
     "source": "startx",
     "name": "KODIF",
-    "description": "",
+    "description": "Kodif is a low-code customer support automation platform for scalable CX automations.",
     "logo": "https://startx.com/system/companies/logos/000/001/101/medium/kodif_logo_with_tagline.png?1748553074",
     "website": "http://kodif.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -14220,7 +14738,7 @@
     "id": "startx-leo-ar",
     "source": "startx",
     "name": "Leo AR",
-    "description": "",
+    "description": "Developer of an augmented reality application designed for video creation with augmented reality characters. The company's software offers unique and creative AR objects that can be embedded in videos and then shared on various social media platforms, enabling users to express themselves and bring life to the environment around them.",
     "logo": "https://startx.com/system/companies/logos/000/000/703/medium/leo-logo.png?1670257889",
     "website": "https://www.leoapp.com",
     "sourceUrl": "https://startx.com/companies",
@@ -14237,7 +14755,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dana Lober",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sahin Boydas",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -14255,7 +14784,8 @@
       "500-mojilala"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-mojilala"
   },
   {
     "id": "startx-let-s-maybe",
@@ -14431,7 +14961,7 @@
     "id": "startx-liberio",
     "source": "startx",
     "name": "Liberio",
-    "description": "",
+    "description": "Liberio provides Natural Language Processing (NLP) based personalized search as a service to businesses to reduce R&D cost and to improve sales and conversion.",
     "logo": "https://startx.com/system/companies/logos/000/000/808/medium/liberio.png?1595373188",
     "website": "https://www.liberio.io/",
     "sourceUrl": "https://startx.com/companies",
@@ -14470,7 +15000,7 @@
     "id": "startx-lief-therapeutics",
     "source": "startx",
     "name": "Lief Therapeutics",
-    "description": "",
+    "description": "Wearable that helps you combat stress",
     "logo": "https://startx.com/system/companies/logos/000/001/008/medium/Logo_PNG_3x.png?1670258324",
     "website": "https://getlief.com",
     "sourceUrl": "https://startx.com/companies",
@@ -14489,7 +15019,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rohan Dixit",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/pub/rohan-dixit/33/3a8/545",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1510983351/ham4anlkaxgxzwjxznbn.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Nathanael Wolfe",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1491975501/xjaveltlbxjlonz9ii6x.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Billy Frese",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/billyfrese",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1491975499/klgi1fqa9anyjdh950nm.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lief-therapeutics",
       "twitter": "https://twitter.com/getlief",
@@ -14505,13 +15055,14 @@
     ],
     "sameAs": [
       "sosv-lief-therapeutics"
-    ]
+    ],
+    "foundersFrom": "sosv-lief-therapeutics"
   },
   {
     "id": "startx-life-360",
     "source": "startx",
     "name": "Life 360",
-    "description": "",
+    "description": "Provider of a location and communication smartphone application intended to keep millions of families and close friends connected. The company's location and communication application addresses the immediate concerns of parents and rapidly redefining the safety and security landscape, enabling users to see where family members are on a private map, get help in an emergency and group chat.",
     "logo": "https://startx.com/system/companies/logos/000/000/289/medium/life360_logotagline_gradient_cmyk.jpg?1548978038",
     "website": "https://www.life360.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -14528,7 +15079,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Haro",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Chris Hulls",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -14546,13 +15108,14 @@
     "sameAs": [
       "500-lready",
       "plugandplay-life360"
-    ]
+    ],
+    "foundersFrom": "500-lready"
   },
   {
     "id": "startx-lifo-inc",
     "source": "startx",
     "name": "Lifo Inc.",
-    "description": "",
+    "description": "Lifo builds commerce platform to empower social media creators",
     "logo": "https://startx.com/system/companies/logos/000/001/021/medium/LifoIcon.png?1670258357",
     "website": "https://www.lifo.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -14897,7 +15460,7 @@
     "id": "startx-logomix-inc",
     "source": "startx",
     "name": "Logomix Inc.",
-    "description": "",
+    "description": "Logomix is a synthetic biology company, reshaping the landscape of human genome engineering. Its Geno-Writing™ platform enables precise engineering of Mb-scale genomic sequences within human cells, and thus facilitates the development of super-functionalized cells for the fields of cell therapy, regenerative medicine and any future cell-based therapies.",
     "logo": "https://startx.com/system/companies/logos/000/001/127/medium/220206_Final_logo_Logomix_2.png?1692344345",
     "website": "https://logomix.bio/",
     "sourceUrl": "https://startx.com/companies",
@@ -15146,7 +15709,7 @@
     "id": "startx-lucira-health",
     "source": "startx",
     "name": "Lucira Health",
-    "description": "",
+    "description": "Next generation infectious disease test kits",
     "logo": "https://startx.com/system/companies/logos/000/000/324/medium/Lucira_Health_Logo.png?1635368001",
     "website": "http://www.lucirahealth.com",
     "sourceUrl": "https://startx.com/companies",
@@ -15165,7 +15728,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Debkishore Mitra",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/debkishoremitra",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f7dd5d25bfd086d4fdf1d75520f770bc6636402c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lucira-health",
       "twitter": "",
@@ -15182,7 +15752,8 @@
     ],
     "sameAs": [
       "yc-lucira-health"
-    ]
+    ],
+    "foundersFrom": "yc-lucira-health"
   },
   {
     "id": "startx-lucky-day",
@@ -15634,7 +16205,7 @@
     "id": "startx-maestro",
     "source": "startx",
     "name": "Maestro",
-    "description": "",
+    "description": "Operator of a white-label platform intended to help enterprise live streamers own, engage, and monetize audiences. The company's live and on-demand video streaming platform provides interactive video channels with two-way communication for personalized experiences, enabling content creators and brand sponsors to engage and monetize audiences at a large scale.",
     "logo": "https://startx.com/system/companies/logos/000/000/775/medium/maestro.jpg?1558551318",
     "website": "https://maestro.io",
     "sourceUrl": "https://startx.com/companies",
@@ -15651,7 +16222,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ari Evans",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -15669,7 +16246,8 @@
       "500-maestro"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-maestro"
   },
   {
     "id": "startx-magic-lifescience",
@@ -15845,7 +16423,7 @@
     "id": "startx-mall-iq-inc",
     "source": "startx",
     "name": "Mall IQ, Inc.",
-    "description": "",
+    "description": "Developer of an indoor location-based engagement and analytics platform designed to provide actionable insights. The company's platform contains features like indoor location tracking, detailed analytics, effortless fast setup, and behavior-based campaign, enabling banks, credit unions, fintech, loyalty platforms, and retailers to digitize real-time purchase intent in the physical world.",
     "logo": "https://startx.com/system/companies/logos/000/000/902/medium/Mall_IQ_New_Logo_2x_%281%29.png?1670258251",
     "website": "http://www.malliq.com",
     "sourceUrl": "https://startx.com/companies",
@@ -15862,7 +16440,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Batu Sat",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ferit Akgul",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mall-iq-inc",
       "twitter": "https://x.com/mall_iq",
@@ -15881,13 +16470,14 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@malliq.com"
+    "contactEmail": "info@malliq.com",
+    "foundersFrom": "500-mall-iq"
   },
   {
     "id": "startx-mani-me",
     "source": "startx",
     "name": "Mani.Me",
-    "description": "",
+    "description": "Designer nails made for you, delivered to your door.",
     "logo": "https://startx.com/system/companies/logos/000/000/713/medium/logo_png_black.png?1670257903",
     "website": "https://www.manime.co",
     "sourceUrl": "https://startx.com/companies",
@@ -16115,7 +16705,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Chiu",
+        "role": "Founder/CEO",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f2ecc48fe64442f89b95922797979c4eb93ab16.jpg",
+        "active": false
+      },
+      {
+        "name": "Yuhao Ding",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/yuhaoding",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/87c3b8beb4ac60cc57cfd4f54cf7c9cfd96678ac.jpg",
+        "active": false
+      },
+      {
+        "name": "Stephen Oakley",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bf176cf712b740356c2f44f5670b9778090962b5.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/medigram-inc-",
       "twitter": "",
@@ -16134,7 +16746,8 @@
       "yc-medigram"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-medigram"
   },
   {
     "id": "startx-medivox-health",
@@ -16482,7 +17095,7 @@
     "id": "startx-miicare",
     "source": "startx",
     "name": "MiiCare",
-    "description": "",
+    "description": "The OS of preventative care powered by Monica, the gen-AI wellness coach, who empowers older adults to self-care at home.",
     "logo": "https://startx.com/system/companies/logos/000/001/307/medium/miicare_logo_cropped.png?1744237783",
     "website": "https://www.miicare.com",
     "sourceUrl": "https://startx.com/companies",
@@ -16832,7 +17445,7 @@
     "id": "startx-modulus-discovery-inc",
     "source": "startx",
     "name": "Modulus Discovery, Inc.",
-    "description": "",
+    "description": "We are a technology-driven drug discovery firm with offices in Tokyo and Boston. We are pursuing its proprietary portfolio of small-molecule discovery programs and collaborations through integration of its unique core biology insights, cutting-edge discovery platform utilizing supercomputers, and scalable networked operations. We are focused on the efficient delivery of breakthrough medicines for patients and their families with unmet medical needs in areas including oncology, chronic inflammation / immune disorders, and rare genetic conditions.",
     "logo": "https://startx.com/system/companies/logos/000/001/042/medium/Alivexis_Logo.png?1751565939",
     "website": "http://www.alivexis.com",
     "sourceUrl": "https://startx.com/companies",
@@ -17115,7 +17728,7 @@
     "id": "startx-motion-math",
     "source": "startx",
     "name": "Motion Math",
-    "description": "",
+    "description": "Developer of engaging educational games designed to help children find delight in intellectual challenge. The company's games use an innovative learning model that playfully teaches the conceptual foundations of math with interactive visuals and provides access to over 900 levels of adaptive content on the web or via iPad applications, enabling students to master the most challenging K-6 standards.",
     "logo": "",
     "website": "http://motionmathgames.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -17132,7 +17745,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Adauto",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacob Klein",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -17148,7 +17772,8 @@
     ],
     "sameAs": [
       "500-motion-math"
-    ]
+    ],
+    "foundersFrom": "500-motion-math"
   },
   {
     "id": "startx-motiv",
@@ -17462,7 +18087,7 @@
     "id": "startx-naluri",
     "source": "startx",
     "name": "Naluri",
-    "description": "",
+    "description": "Developer of a digital therapeutics platform designed to connect employees or policy-holders with health psychologists. The company's platform combines behavioral science, data science, and digital design, as well as offers coaching to lose weight and helps organizations predict, prevent, and manage the leading cardiometabolic and mental health conditions, enabling users to achieve and sustain health outcomes such as better stress management, and reduction in blood pressure or blood sugar levels.",
     "logo": "https://startx.com/system/companies/logos/000/000/717/medium/Naluri_with_TM.JPG?1670257905",
     "website": "https://www.naluri.life",
     "sourceUrl": "https://startx.com/companies",
@@ -17479,7 +18104,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Azran Osman-Rani",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeremy Ting",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hariyati Majid",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Aidan Saheran",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alycia Tan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/naluri",
       "twitter": "https://x.com/naluri_life",
@@ -17498,7 +18149,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@naluri.life"
+    "contactEmail": "hello@naluri.life",
+    "foundersFrom": "500-naluri"
   },
   {
     "id": "startx-namecoach-inc",
@@ -17746,7 +18398,7 @@
     "id": "startx-nebia",
     "source": "startx",
     "name": "Nebia",
-    "description": "",
+    "description": "Nebia is a breakthrough shower system, based on a premium experience,…",
     "logo": "https://startx.com/system/companies/logos/000/000/435/medium/Nebia-Logo-ColorDrk.png?1548978095",
     "website": "https://www.nebia.com",
     "sourceUrl": "https://startx.com/companies",
@@ -17763,7 +18415,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Philip Winter",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/pub/philip-winter/2a/9ba/a17",
+        "twitter": "https://x.com/philipwinter_",
+        "bio": "Co-founded Nebia in 2013 (S15). Designed water atomizing showers that provided a steam shower experience, with a powerful spray, while saving over 50% of the water/energy used by traditional showers. Pre-sold over $10m on Kickstarter through six campaigns. Sold the company in 2022 to Brondell.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f6f24879148f2e6c9fb78aaa0cc50ebdc6d398c.jpg"
+      },
+      {
+        "name": "Carlos Gomez Andonaegui",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/hp/?dnr=LIJCAe4nQLmiNdcXL4i7hHdWALa1rFfX",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4fa8044dc093f3cc447f44b513515ef8e2952091.jpg"
+      },
+      {
+        "name": "Gabriel Parisi-Amon",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/profile/view?id=51776883&trk=hp-identity-name",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9cdae9c85184c57b0f43106c63e572a6a6709a07.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nebia",
       "twitter": "https://x.com/nebia",
@@ -17783,7 +18456,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "brondell.com"
+    "websiteMovedTo": "brondell.com",
+    "foundersFrom": "yc-nebia"
   },
   {
     "id": "startx-neighborly",
@@ -17823,7 +18497,7 @@
     "id": "startx-nephrogen",
     "source": "startx",
     "name": "Nephrogen",
-    "description": "",
+    "description": "Nephrogen is a biotech company developing curative gene therapies for kidney and pancreatic diseases.",
     "logo": "https://startx.com/system/companies/logos/000/000/664/medium/nephrogen.png?1591921740",
     "website": "http://www.nephrogenbiotech.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -18050,6 +18724,32 @@
           "techstart NI"
         ],
         "url": "https://funding.tech.eu/deals/C3ED5A6C-8DED-493A-EC88-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-02",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Anxiety in Adolescents",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06956105"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-02",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Improving Sleep in Visually Impaired Patients",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06956118"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-24",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Major Depressive Disorder (MDD)",
+        "step": "Study",
+        "status": "withdrawn",
+        "url": "https://clinicaltrials.gov/study/NCT06470035"
       }
     ],
     "raiseSoon": {
@@ -18338,7 +19038,7 @@
     "id": "startx-novoloop",
     "source": "startx",
     "name": "Novoloop",
-    "description": "",
+    "description": "Novoloop was founded in 2015 to deliver next-generation materials made from plastic waste through its patented low-carbon upcycling technology ATOD. By transforming hard-to-recycle plastic waste into virgin-quality materials, Novoloop offers superior sustainability and performance (46 percent reduction in CO2 and ~30 percent reduction in energy compared to virgin plastics) at competitive pricing. With its first product, Oistre, Novoloop provides sustainable and customizable thermoplastic polyurethane solutions for the footwear, sporting goods, and automotive sectors.",
     "logo": "https://startx.com/system/companies/logos/000/000/803/medium/Novoloop-Logo-Blue.png?1619221512",
     "website": "http://www.novoloop.com",
     "sourceUrl": "https://startx.com/companies",
@@ -18355,7 +19055,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeanny Yao",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/jeanny-yao-29385728",
+        "twitter": "https://twitter.com/jeannyyao",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1648146513/jqar4kbbqp8evbizkyf4.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Miranda Wang",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/mirandaywwang",
+        "twitter": "https://twitter.com/biocellection",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522906696/lqosaft7jtu4nvrohxsc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/biocellection-inc-",
       "twitter": "https://twitter.com/biocellection",
@@ -18373,7 +19088,8 @@
     "sameAs": [
       "sosv-novoloop-fka-biocellection",
       "cdl-novoloop"
-    ]
+    ],
+    "foundersFrom": "sosv-novoloop-fka-biocellection"
   },
   {
     "id": "startx-novonate",
@@ -18413,7 +19129,7 @@
     "id": "startx-nscribe-technologies-inc",
     "source": "startx",
     "name": "nScribe Technologies, Inc.",
-    "description": "",
+    "description": "nScribe has built an AI-enabled natural language generation (NLG) platform to create human-sounding text for emails, letters, business forms, and documents. Its first product, PoliScribe, helps elected officials respond to constituent mail. Congress alone receives more than 25 million letters each year, and the need for PoliScribe extends to state and local legislatures as well as government agencies",
     "logo": "https://startx.com/system/companies/logos/000/000/929/medium/nScribe_Technologies_Logo_%28Blue_on_Transparent%29_5_%28Amiri%29.png?1670258224",
     "website": "https://nscribe.tech",
     "sourceUrl": "https://startx.com/companies",
@@ -18861,14 +19577,30 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-06-05",
+        "title": "EyeBOX SNAP",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254086"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-04-04",
+        "title": "EyeBOX EBX-4.1",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242116"
+      }
+    ]
   },
   {
     "id": "startx-odoc",
     "source": "startx",
     "name": "oDoc",
-    "description": "",
+    "description": "oDoc is an app that connects you with doctors for video, audio and chat consultations.",
     "logo": "https://startx.com/system/companies/logos/000/000/683/medium/oDoc-Black-Logo-1032X282-01.png?1588385397",
     "website": "https://www.odoc.life",
     "sourceUrl": "https://startx.com/companies",
@@ -19149,7 +19881,7 @@
     "id": "startx-oloid-ai",
     "source": "startx",
     "name": "Oloid.ai",
-    "description": "",
+    "description": "Contactless Single-sign-on for the desk less worker, enabling the touch less workplace for the new normal.",
     "logo": "https://startx.com/system/companies/logos/000/000/691/medium/Picture1.png?1670257869",
     "website": "https://www.oloid.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -19259,7 +19991,7 @@
     "id": "startx-ondaka",
     "source": "startx",
     "name": "Ondaka",
-    "description": "",
+    "description": "Ondaka visualizes and provides insights into industrial sites and equipment for the oil and gas industry with its AI platform, saving them millions annually by reducing trips to site.",
     "logo": "https://startx.com/system/companies/logos/000/000/708/medium/Ondaka_logos_Ondaka_Light-bg-portrait.png?1670257986",
     "website": "https://ondaka.com",
     "sourceUrl": "https://startx.com/companies",
@@ -19404,7 +20136,7 @@
     "id": "startx-optery-inc",
     "source": "startx",
     "name": "Optery, Inc.",
-    "description": "",
+    "description": "Opt out software that removes your private info from the internet",
     "logo": "https://startx.com/system/companies/logos/000/001/080/medium/Optery-Logo-1000x500.png?1670258596",
     "website": "https://www.optery.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -19421,7 +20153,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lawrence Gentilello",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/gentilello",
+        "twitter": "https://twitter.com/gentilello",
+        "bio": "As CEO and Founder, Lawrence grew Optery to $20M+ ARR, 1M+ users, and profitability prior to its acquisition by Surfshark. Lawrence also co-founded the remote collaboration company Screenleap and launched the first online facebook at Stanford in 1999. Lawrence is an alumnus of Stanford (BA), Duke (MBA), and Y Combinator (Optery (W22) and Screenleap (W12)).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d03c2c80fdbd7e671f17b1f557a9f3900d66ab5c.jpg"
+      },
+      {
+        "name": "Chen Atlas",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/atlaschen",
+        "bio": "Chen is CTO and Founder at Optery. Prior to founding Optery, Chen was tech lead and architect for 50+ engineers at Runa HR. Prior to Runa HR he was Co-Founder and CTO of As You Stay, and Cleanly, the on-demand laundry service. Chen was recruited out of high school by the Israel Defense Forces (Mamram) to build logistics platforms and is an expert in building large scale complex systems with high availability. Chen is an alumnus of Bar-Ilan University (BA) and Y Combinator (Cleanly, W15).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e9eb8ccd2121e0b1121cbbbfa690198b0abc57e7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/optery",
       "twitter": "https://x.com/Optery",
@@ -19440,7 +20188,8 @@
       "yc-optery"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-optery"
   },
   {
     "id": "startx-opus-12",
@@ -20642,7 +21391,7 @@
     "id": "startx-pixelapse",
     "source": "startx",
     "name": "Pixelapse",
-    "description": "",
+    "description": "Github for designers. We automatically keep track of revisions of…",
     "logo": "",
     "website": "https://www.pixelapse.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -20659,7 +21408,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Min Ming Lo",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/lominming",
+        "twitter": "https://twitter.com/lominming",
+        "bio": "YC alum, acquired by Dropbox · Engineer · Designer · Product",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/acb166dd4379437126aae4c98e808c69ed5e3cc3.jpg",
+        "active": false
+      },
+      {
+        "name": "Shravan Reddy",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shrredd",
+        "twitter": "https://twitter.com/ShravanGReddy",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9d6f65f7897b49a00babd68abc8000b3a809b488.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -20677,7 +21443,8 @@
       "yc-pixelapse"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-pixelapse"
   },
   {
     "id": "startx-pixerity",
@@ -21267,7 +22034,7 @@
     "id": "startx-predictionio",
     "source": "startx",
     "name": "PredictionIO",
-    "description": "",
+    "description": "Developer of an open-source, machine-learning server. The company offers a machine learning platform for software developers and data engineers to create predictive features, such as personalization, recommendation and content discovery.",
     "logo": "https://startx.com/system/companies/logos/000/000/309/medium/predictionio-banner_%281%29.png?1548978042",
     "website": "http://prediction.io",
     "sourceUrl": "https://startx.com/companies",
@@ -21284,7 +22051,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Donald Szeto",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kenneth Chan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Thomas Stone",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Simon Chan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -21300,7 +22088,8 @@
     ],
     "sameAs": [
       "500-predictionio"
-    ]
+    ],
+    "foundersFrom": "500-predictionio"
   },
   {
     "id": "startx-predictive-edge",
@@ -21403,8 +22192,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-01-17",
+        "title": "Prenuvo Body Composition",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242825"
+      }
+    ]
   },
   {
     "id": "startx-prescient",
@@ -21480,7 +22278,7 @@
     "id": "startx-probiusdx",
     "source": "startx",
     "name": "ProbiusDx",
-    "description": "",
+    "description": "ProbiusDx has developed an analytical platform that brings the unique integration of multiscale biological information to identify small and large molecules. This multiscale phenotyping can be performed in the background matrix directly, without sample preparation and in limited sample volumes to enable broad-spectrum and efficient longitudinal studies for preclinical therapeutic discovery and validation.",
     "logo": "https://startx.com/system/companies/logos/000/000/661/medium/probius.png?1584538396",
     "website": "https://www.probiusdx.com",
     "sourceUrl": "https://startx.com/companies",
@@ -21691,7 +22489,7 @@
     "id": "startx-protocol-labs",
     "source": "startx",
     "name": "Protocol Labs",
-    "description": "",
+    "description": "Protocol Labs makes internet protocols: IPFS, Filecoin, and more.",
     "logo": "https://startx.com/system/companies/logos/000/000/795/medium/protocol-labs-logo-horizontal-alt-black.png?1560714726",
     "website": "https://protocol.ai/",
     "sourceUrl": "https://startx.com/companies",
@@ -21708,7 +22506,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Juan Benet",
+        "role": "Founder/CEO, Engineer",
+        "linkedin": "https://www.linkedin.com/in/jbenetcs/",
+        "twitter": "https://twitter.com/juanbenet",
+        "bio": "Juan founded Protocol Labs, IPFS, and Filecoin.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c360c31bbcb98cbaeb1c0a7e1d8e6ade3a72d8a4.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/protocollabs",
       "twitter": "https://x.com/protocollabs",
@@ -21728,7 +22535,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "pl.xyz"
+    "websiteMovedTo": "pl.xyz",
+    "foundersFrom": "yc-protocol-labs"
   },
   {
     "id": "startx-protogon-research",
@@ -21802,7 +22610,7 @@
     "id": "startx-proven",
     "source": "startx",
     "name": "Proven",
-    "description": "",
+    "description": "PROVEN is using AI, data and personalization to disrupt CPG",
     "logo": "https://startx.com/system/companies/logos/000/000/739/medium/mmexport1556243523260.jpg?1670257963",
     "website": "http://www.provenskincare.com",
     "sourceUrl": "https://startx.com/companies",
@@ -21819,7 +22627,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amy Yuan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/amy-zaoshi-yuan-b482707/",
+        "bio": "Trained in large-scale computational physics. Co-founded and scaled an AI-powered personalization company to $150M+ in total revenue. Still building, looking for the next hard problem in AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e134db74dc214f94ca8c1bdbc51502b2d52dffc8.jpg"
+      },
+      {
+        "name": "Ming Zhao",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/mingszhao/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f92b64ea6a9f06417e1454239935d0470b2a91f6.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -21837,7 +22659,8 @@
       "yc-proven-group"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-proven-group"
   },
   {
     "id": "startx-pullflow-inc",
@@ -21904,8 +22727,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-12",
+        "title": "PuraCath Firefly Needleless Connector IT (9005)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251375"
+      }
+    ]
   },
   {
     "id": "startx-pure-harvest-smart-farms",
@@ -22083,7 +22915,7 @@
     "id": "startx-quantumcyte-inc",
     "source": "startx",
     "name": "Quantumcyte, Inc",
-    "description": "",
+    "description": "Answers from every biopsy",
     "logo": "https://startx.com/system/companies/logos/000/000/710/medium/Logo_for_Bio.JPG?1749402757",
     "website": "https://quantumcyte.com",
     "sourceUrl": "https://startx.com/companies",
@@ -22102,7 +22934,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bidhan Chaudhuri",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/bidhan-chaudhuri-a68b002/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1505281447/fl1tqliome5fc7xmgxcr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "John Butler",
+        "role": "President, CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/john-butler-8744923",
+        "twitter": "https://twitter.com/Quantumcyte",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1557526921/rr4tdwmypxfssijgqpbi.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/quantumcyte-inc./",
       "twitter": "https://twitter.com/Quantumcyte",
@@ -22118,7 +22964,8 @@
     ],
     "sameAs": [
       "sosv-quantumcyte"
-    ]
+    ],
+    "foundersFrom": "sosv-quantumcyte"
   },
   {
     "id": "startx-quickie",
@@ -22432,7 +23279,7 @@
     "id": "startx-ramani",
     "source": "startx",
     "name": "Ramani",
-    "description": "",
+    "description": "We're building financial infrastructure for Africa's supply chains",
     "logo": "https://startx.com/system/companies/logos/000/001/105/medium/Ramani_New_Logo.png?1670258640",
     "website": "https://ramani.io",
     "sourceUrl": "https://startx.com/companies",
@@ -22449,7 +23296,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Iain Usiri",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/iain-usiri-78271673/",
+        "twitter": "https://twitter.com/iusiri",
+        "bio": "Hi there! I'm Iain (said \"ian\"), a W20 YC founder :) I’m deeply passionate about building teams and products that substantively improve people’s lives and today this means empowering distributors to effectively monitor and operate their teams. I like to get to know new people and be helpful where I can. Please feel free to shoot me a message! Iain",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7f07bf0b09b563ed26a2452f8411d04ec65c389e.jpg"
+      },
+      {
+        "name": "Calvin Usiri",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/calvin-usiri-b86701a7/",
+        "bio": "Calvin is a passionate entrepreneur with a love for technology. He has experience building enterprise software at Capgemini North America. He has a double major in Economics and Computer science from Trinity university.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c46fc5e78174686986ae43867e81b83ebc59ee1f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -22465,7 +23328,8 @@
     ],
     "sameAs": [
       "yc-ramani"
-    ]
+    ],
+    "foundersFrom": "yc-ramani"
   },
   {
     "id": "startx-rapidads-inc-dba-it-srapid",
@@ -22569,7 +23433,33 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-22",
+        "title": "Dual System Study: Transvaginal Fetal Pulse Oximetry Measurement Systems",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07296419"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-05-09",
+        "title": "Trans-Abdominal Fetal Pulse Oximetry - EFS-IDE",
+        "step": "Early phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06405984"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-01-23",
+        "title": "DAISY Uterine Drain Device Evaluation",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06219538"
+      }
+    ]
   },
   {
     "id": "startx-readyly",
@@ -22713,7 +23603,7 @@
     "id": "startx-rejuvenation-technologies",
     "source": "startx",
     "name": "Rejuvenation Technologies",
-    "description": "",
+    "description": "mRNA therapeutics to extend healthspan entering clinical trials",
     "logo": "https://startx.com/system/companies/logos/000/000/616/medium/RTI_2205.jpg?1675725017",
     "website": "http://rejuvenationtech.com",
     "sourceUrl": "https://startx.com/companies",
@@ -22732,7 +23622,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Glenn Markov",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/glennmarkov/",
+        "bio": "Stanford PhD Genetics (2018)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a56bc931d6209b5b6271761fac6314f084d0bdbe.jpg"
+      },
+      {
+        "name": "John Ramunas",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/johnramunas",
+        "bio": "John Ramunas, PhD, invented TERT mRNA telomere extension at Stanford in Helen Blau's lab — reversing a decade of telomere shortening in one treatment. 50+ granted patents across 7 families through 2046. Preclinical efficacy in 4 organ systems. FDA INTERACT cleared. Khosla Ventures seed. YC S18. Raising $10M seed extension ($2M wired) for 3 clinical trials — Phase I readout Q3 2027. Subject #1 in first human trial.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/78c9daa6b85e2b4ccd29f05dd92ac1f3dfb0f9b2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -22750,7 +23655,34 @@
       "yc-rejuvenation-technologies-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-rejuvenation-technologies-inc",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-07-01",
+        "title": "Advancing a telomere extension biologic to treat alcohol-associated liver damage to IND",
+        "step": "SBIR Commercialization, NIH",
+        "amountUsd": 2063303,
+        "url": "https://reporter.nih.gov/project-details/11409838"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-04",
+        "title": "Clinically-useful vehicles for in vivo delivery of mRNA to stem and progenitor cells",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 324998,
+        "url": "https://reporter.nih.gov/project-details/10830538"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-07-26",
+        "title": "Advanced tools for translation of intravenously-infused RNA LNP therapeutics to the clinic",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1084194,
+        "url": "https://reporter.nih.gov/project-details/11008472"
+      }
+    ]
   },
   {
     "id": "startx-relayto-content-experience-platform",
@@ -22790,7 +23722,7 @@
     "id": "startx-relimetrics",
     "source": "startx",
     "name": "Relimetrics",
-    "description": "",
+    "description": "Relimetrics delivers ReliVision—the industry’s first self-install, full-stack, hardware-agnostic AI platform for digitizing quality and NDT, empowering manufacturers to achieve higher quality, faster compliance, and scalable automation without cloud or coding dependencies.",
     "logo": "https://startx.com/system/companies/logos/000/000/617/medium/Copy_of_RELIMETRICS_LOGO_FOR_PLUG_AND_PLAY.png?1548978153",
     "website": "http://www.relimetrics.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -22936,7 +23868,7 @@
     "id": "startx-renovorx",
     "source": "startx",
     "name": "RenovoRx",
-    "description": "",
+    "description": "RenovoRx is developing innovative solutions for targeted delivery of fluids to selected sites in the peripheral vascular system.",
     "logo": "https://startx.com/system/companies/logos/000/000/416/medium/RenovoRx.PNG?1548978092",
     "website": "http://www.renovorx.com",
     "sourceUrl": "https://startx.com/companies",
@@ -22971,7 +23903,17 @@
       "plugandplay-renovorx"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-02-03",
+        "title": "PumaRx Registry Trial",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06805461"
+      }
+    ]
   },
   {
     "id": "startx-rentmethod",
@@ -23665,7 +24607,7 @@
     "id": "startx-safebeat-rx-inc",
     "source": "startx",
     "name": "SafeBeat Rx Inc.",
-    "description": "",
+    "description": "First ECG AI to go beyond diagnostics and recommend treatment",
     "logo": "https://startx.com/system/companies/logos/000/001/169/medium/Safebeat_Rx_logo_%281%29.png?1660008166",
     "website": "http://www.safebeat.com",
     "sourceUrl": "https://startx.com/companies",
@@ -23684,7 +24626,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rachita Navara",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rachita-navara-md-3b49551b8/",
+        "bio": "Dr. Navara is an EP cardiologist and bioengineer internationally recognized for her contributions to heart rhythm research and medical innovation. While caring for patients in the hospital, she identified the need to expand access to patients starting heart drugs. To solve this problem, she assembled a multi-disciplinary team including heart rhythm physicians, data scientists, AI engineers, clinical trialists, and regulatory experts. Her passion is to use engineering to transform heart health.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1fbe360667725c7d96cd35e947d193aae2bce1c0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/safebeatrx",
       "twitter": "https://x.com/SafeBeat",
@@ -23702,7 +24652,33 @@
       "yc-safebeat"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-safebeat",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-06",
+        "title": "SafeBeat Rx App",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251218"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-17",
+        "title": "A novel, smartwatch-enabled, automated mobile heart rhythm analysis technology to start antiarrhythmic medications safely at home",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 295153,
+        "url": "https://reporter.nih.gov/project-details/10921676"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-07-19",
+        "title": "Novel, automated mobile heart rhythm analysis technology to start antiarrhythmic medications safely at home",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 994131,
+        "url": "https://reporter.nih.gov/project-details/10815458"
+      }
+    ]
   },
   {
     "id": "startx-sage-haven",
@@ -24252,7 +25228,7 @@
     "id": "startx-segmed",
     "source": "startx",
     "name": "Segmed",
-    "description": "",
+    "description": "Real-World Data for Health Innovation",
     "logo": "https://startx.com/system/companies/logos/000/000/932/medium/IMG_2032.jpeg?1705317249",
     "website": "https://www.segmed.ai/",
     "sourceUrl": "https://startx.com/companies",
@@ -24269,7 +25245,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Willemink",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/martin-willemink/",
+        "twitter": "https://twitter.com/MWillemink",
+        "bio": "Co-founder and CEO at Segmed, Inc.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e779a893f5773d146d793db7e2aac6cb4750c820.jpg"
+      },
+      {
+        "name": "Jie Wu",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/jie-wu-467600b3",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e60e420fd9cc339a56445f86a83f572bf3a9001b.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/segmed-ai",
       "twitter": "https://x.com/Segmed_ai",
@@ -24288,7 +25279,8 @@
       "yc-segmed"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-segmed"
   },
   {
     "id": "startx-sense-ly",
@@ -24602,7 +25594,7 @@
     "id": "startx-shapertools",
     "source": "startx",
     "name": "ShaperTools",
-    "description": "",
+    "description": "Human-involved robotics company",
     "logo": "https://startx.com/system/companies/logos/000/000/521/medium/ShaperBlack.png?1548978113",
     "website": "https://shapertools.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -24619,7 +25611,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alec Rivers",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/alecrrivers",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1592586029/u1zjzhvtpvzsgfggaibn.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Ilan Moyer",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ilan-moyer-31903291/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1563200769/ewtjyhrjaxpepsebcdop.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/shapertools",
       "twitter": "https://twitter.com/shapertools",
@@ -24635,7 +25641,8 @@
     ],
     "sameAs": [
       "sosv-shaper"
-    ]
+    ],
+    "foundersFrom": "sosv-shaper"
   },
   {
     "id": "startx-sharp-machine-inc",
@@ -24709,7 +25716,7 @@
     "id": "startx-shimmer",
     "source": "startx",
     "name": "Shimmer",
-    "description": "",
+    "description": "1:1 ADHD coaching, 5-10X More affordable than alternatives",
     "logo": "https://startx.com/system/companies/logos/000/001/184/medium/NewLogo_2022.png?1673386284",
     "website": "https://shimmer.care",
     "sourceUrl": "https://startx.com/companies",
@@ -24726,7 +25733,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Christal Wang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/wangchristal/",
+        "bio": "Co-Founder/CEO @ Shimmer | Forbes 30 Under 30 | Ex: Consultant @ Bain, International Launch + Growth @ Drop",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5b69fe403fc1421559637858fce6a55cd1a2310d.jpg"
+      },
+      {
+        "name": "Vikram Sreedhar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vikramsreedhar/",
+        "twitter": "https://twitter.com/vikramsreedhar",
+        "bio": "Stanford Alumni c/o 2018 Co-Founder/CTO @ Shimmer Co-Founder @ M.A.D. Together, 501(c)(3)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/176bb5b24144307382cf1bbe75703e2caa3174bc.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shimmer-care",
       "twitter": "https://x.com/shimmer_care",
@@ -24744,7 +25767,8 @@
       "yc-shimmer"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-shimmer"
   },
   {
     "id": "startx-shiroi-energy",
@@ -25164,7 +26188,7 @@
     "id": "startx-slang-ai",
     "source": "startx",
     "name": "Slang.ai",
-    "description": "",
+    "description": "Replacing outdated modes of user interaction with easy-to-use, intelligent, and voice-enabled virtual assistants built for industry-specific use cases.",
     "logo": "https://startx.com/system/companies/logos/000/001/014/medium/gablex_logo_black-01.png?1670258337",
     "website": "https://slang.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -25581,7 +26605,7 @@
     "id": "startx-sourcegraph",
     "source": "startx",
     "name": "Sourcegraph",
-    "description": "",
+    "description": "Sourcegraph accelerates how software gets built, helping developers search, understand, and write code in complex codebases with AI.",
     "logo": "https://startx.com/system/companies/logos/000/000/429/medium/Sourcegraph.PNG?1548978094",
     "website": "https://www.sourcegraph.com",
     "sourceUrl": "https://startx.com/companies",
@@ -25622,7 +26646,7 @@
     "id": "startx-spect",
     "source": "startx",
     "name": "Spect",
-    "description": "",
+    "description": "Value-based retinal screening in primary care to prevent blindness.",
     "logo": "https://startx.com/system/companies/logos/000/000/706/medium/Spect-v.png?1670257893",
     "website": "https://www.getspect.com",
     "sourceUrl": "https://startx.com/companies",
@@ -25641,7 +26665,32 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ankur Gupta",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/regenMD",
+        "twitter": "http://twitter.com/regenmd",
+        "bio": "After undergrad and a Master's at Stanford University, where I completed the Biodesign program, I started my career in healthcare venture capital. Afterward, I went to medical school at UT Southwestern in Texas and did my residency training in Ophthalmology at the National Eye Institute (NIH), University of Chicago, Geisinger, and Stanford Medicine. I’ve mentored several and started three companies, including Spect.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/74bb2120f6caf335746a26828d48308e9a97b1a8.jpg",
+        "active": false
+      },
+      {
+        "name": "Ted Leng",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/theodoreleng/",
+        "bio": "Co-founder of Spect (YC S17) and Placid0 (acquired by Waldo), Professor of Ophthalmology at Stanford, Medical Informatics Director at Stanford Health Care, Director of clinical trials for Stanford Ophthalmology. Currently working on cell therapies and oculomics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ff6731da75388c4fd7ab88f8ad28315bef7371ac.jpg",
+        "active": false
+      },
+      {
+        "name": "Rishab Gargeya",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rishab-gargeya-a617b3132/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bc504d98c4b78d12fe5b3b37ec5ca759e2454376.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -25657,7 +26706,8 @@
     ],
     "sameAs": [
       "yc-spect"
-    ]
+    ],
+    "foundersFrom": "yc-spect"
   },
   {
     "id": "startx-speechify",
@@ -26334,8 +27384,60 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-15",
+        "title": "SubtleHD-CT (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254120"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-14",
+        "title": "SubtleHD-PET (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254013"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-12",
+        "title": "SubtleHD (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243250"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-08-21",
+        "title": "AiMIFY (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240290"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-07-11",
+        "title": "SubtleSYNTH (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241329"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-04-29",
+        "title": "SubtleREFORMAT (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233699"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-01-25",
+        "title": "MR Image Synthesis With Low Gadobutrol Dose and AI",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06224543"
+      }
+    ]
   },
   {
     "id": "startx-summertechnologies",
@@ -26545,7 +27647,7 @@
     "id": "startx-swiftly",
     "source": "startx",
     "name": "Swiftly",
-    "description": "",
+    "description": "Swiftly is changing transportation, mobility, and cities through better data.",
     "logo": "https://startx.com/system/companies/logos/000/000/347/medium/Swiftly_Logo_Name_Horizontal_Grey.png?1548978062",
     "website": "http://goswift.ly/",
     "sourceUrl": "https://startx.com/companies",
@@ -26758,7 +27860,7 @@
     "id": "startx-synova-life-sciences-inc",
     "source": "startx",
     "name": "Synova Life Sciences, Inc.",
-    "description": "",
+    "description": "Synova Life Sciences is a hardware company that is developing an automated device that extracts stem cells from fat tissue. It is a cell therapy platform for use in point-of-care regenerative medicine, tissue engineering, and clean meat production. Synova’s patented process uses modified shockwaves applied to a sterile container to reduce a three to four hour process to three minutes, resulting in 50 percent more cells that are healthier than cells obtained from traditional processes.",
     "logo": "https://startx.com/system/companies/logos/000/000/714/medium/SYNOVA-R-layers-Metropolis-large-primary_Large.jpeg?1680809430",
     "website": "https://www.synovalife.com",
     "sourceUrl": "https://startx.com/companies",
@@ -26935,7 +28037,7 @@
     "id": "startx-tag-bio",
     "source": "startx",
     "name": "Tag.bio",
-    "description": "",
+    "description": "Tag.bio sells Software-as-a-Service (SaaS) to interactively analyze healthcare and life sciences data. The company’s proprietary platform— which includes a data mesh architecture, extensible analytical pipelines, and a collaborative, interactive interface—connects disparate sources of data together to enable medical experts, IT organizations, and data scientists to analyze their own data.",
     "logo": "https://startx.com/system/companies/logos/000/000/727/medium/tagbio.png?1670257912",
     "website": "https://tag.bio/",
     "sourceUrl": "https://startx.com/companies",
@@ -27112,7 +28214,7 @@
     "id": "startx-tappity-inc",
     "source": "startx",
     "name": "Tappity, Inc.",
-    "description": "",
+    "description": "World's largest library of interactive lessons for kids",
     "logo": "https://startx.com/system/companies/logos/000/000/697/medium/49500028_749148188785372_7498357388022382592_n.png?1548978180",
     "website": "https://www.tappityapp.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -27129,7 +28231,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chad Swenson",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chadwick-swenson-3b20636b/",
+        "bio": "Cofounder of Tappity.app",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85e91b84a41b7f237568aef972db3403a3c31157.jpg"
+      },
+      {
+        "name": "Lawrence Tran",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lawrencetran/",
+        "bio": "Hawaii --> California",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/32ad88ee6ca6cbcbf838e1cea5f766ade4d7f72e.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tappity",
       "twitter": "https://x.com/tappityapp",
@@ -27147,13 +28264,14 @@
       "yc-tappity"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-tappity"
   },
   {
     "id": "startx-taro",
     "source": "startx",
     "name": "Taro",
-    "description": "",
+    "description": "Help high-growth tech companies hire strong engineers",
     "logo": "https://startx.com/system/companies/logos/000/001/194/medium/1_TARO_favicon.png?1673331604",
     "website": "https://www.jointaro.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -27170,7 +28288,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rahul Pandey",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rpandey1234/",
+        "twitter": "https://twitter.com/rpandey1234",
+        "bio": "Founder of Taro (joinTaro.com) to enable better careers for engineers. Taught mobile dev at Stanford, ran a YT channel with 120K subscribers, and taught courses on Taro, LI Learning, and Codepath. I previously worked at Meta + Pinterest, and I spend most of my free time playing pickleball.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5c35826c7e784f88099e8cb4948cf93231c4abeb.jpg"
+      },
+      {
+        "name": "Alex Chiou",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alexander-chiou/",
+        "twitter": "https://twitter.com/AlexChiou",
+        "bio": "Founder of Taro (joinTaro.com), which provides engineers with bite-sized actionable advice from top tech talent. Content is organized by company, level, and problem area. I love to build: I've published ~30 apps with 3 million installs combined in my free time. In high school, I built a YT channel with 50M+ video views. My cofounder Rahul and I organically built a community of 17K+ people called \"Tech Career Growth\", which inspired Taro. Prior, I was a TL at Robinhood, Meta, and Course Hero.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c008b4de02e11ebbd9322634414fd98e5cb3cc4e.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/jointaro",
       "twitter": "https://x.com/join_taro",
@@ -27188,7 +28323,8 @@
     ],
     "sameAs": [
       "yc-taro"
-    ]
+    ],
+    "foundersFrom": "yc-taro"
   },
   {
     "id": "startx-tawkify",
@@ -27364,7 +28500,7 @@
     "id": "startx-techmate",
     "source": "startx",
     "name": "Techmate",
-    "description": "",
+    "description": "Techmate is a platform that provides businesses with on-demand technical support. Focusing on remote and satellite offices, we match customers with IT experts based on office location, appointment time, and job scope. With Techmate, businesses get a vetted, highly-qualified technician on-site in two hours – at half the industry rate.",
     "logo": "https://startx.com/system/companies/logos/000/000/796/medium/Primary_Wordmark.png?1580790053",
     "website": "https://www.techmate.com",
     "sourceUrl": "https://startx.com/companies",
@@ -27381,7 +28517,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Colin Barceloux",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/cbarceloux",
+        "bio": "Colin is currently the CEO of Lively Root, a rapidly growing online home and gardening eCommerce platform. Previously Colin founded Axius, a venture-backed startup creating a platform for device management and cybersecurity in Smart Homes that went through StartX. Colin also founded Techmate (YC S16), an on-demand service for in-home tech support, and BookRenter.com, the very first textbook rental service and pioneered the entire multi-billion dollar industry.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2d11a113aca0e6b67469307326560f918df88d5d.jpg",
+        "active": false
+      },
+      {
+        "name": "Scott Hasbrouck",
+        "role": "Founder/CTO (YC S16)",
+        "linkedin": "https://www.linkedin.com/in/scotthasbrouck",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/527f73733189b9424122bb6b94dbf1b098b724d6.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/techmates",
       "twitter": "https://x.com/techmateteam",
@@ -27402,7 +28554,8 @@
       "yc-techmate",
       "500-techmate",
       "era-techmate"
-    ]
+    ],
+    "foundersFrom": "yc-techmate"
   },
   {
     "id": "startx-teleon-health-inc",
@@ -27784,7 +28937,7 @@
     "id": "startx-tinfoil-security",
     "source": "startx",
     "name": "Tinfoil Security",
-    "description": "",
+    "description": "Developer of website and application programming interface (API) security software designed to make website and mobile security accessible to the world. The company's web application scanner checks website vulnerabilities using automated scan checks and tracks external hackers picking through each access point on the website, enabling developers to identify how to fix vulnerable areas before they get hacked.",
     "logo": "https://startx.com/system/companies/logos/000/000/427/medium/Tinfoil_Security.PNG?1548978094",
     "website": "https://www.tinfoilsecurity.com",
     "sourceUrl": "https://startx.com/companies",
@@ -27801,7 +28954,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ainsley Braun",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Borohovski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -27817,7 +28981,8 @@
     ],
     "sameAs": [
       "500-tinfoil-security"
-    ]
+    ],
+    "foundersFrom": "500-tinfoil-security"
   },
   {
     "id": "startx-tipster",
@@ -28199,7 +29364,7 @@
     "id": "startx-travelstride",
     "source": "startx",
     "name": "Travelstride",
-    "description": "",
+    "description": "Travel Stride connects travelers with their perfect expert-planned trip. Stride is the #1 US marketplace for tour, cruise, and adventure packages.",
     "logo": "https://startx.com/system/companies/logos/000/000/752/medium/Stride_logo_%281%29.png?1670257969",
     "website": "https://www.travelstride.com",
     "sourceUrl": "https://startx.com/companies",
@@ -28784,7 +29949,7 @@
     "id": "startx-upbeat",
     "source": "startx",
     "name": "Upbeat",
-    "description": "",
+    "description": "Upbeat: Building the next generation of Public Relations (PR)",
     "logo": "https://startx.com/system/companies/logos/000/000/148/medium/UpbeatLogoSquare_1x.png?1548977992",
     "website": "https://www.upbeatpr.com",
     "sourceUrl": "https://startx.com/companies",
@@ -28801,7 +29966,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Tran",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/davetran",
+        "twitter": "https://www.x.com/dtran320",
+        "bio": "Co-founder, Flow Club— come co-work with me: https://in.flow.club/h/david-t?inviteCode=David958 Previously: wrote the first lines of code for Alchemy, and co-founded Crowdbooster/Upbeat (YC S2010)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/343b1bc74bac7db3a374a36d03872d79f6b74cc3.jpg",
+        "active": false
+      },
+      {
+        "name": "Mark Linsey",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/mark-linsey-a38b773/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/772e18125f561d060c23e72bc46cf612283b60b7.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -28819,7 +30001,8 @@
       "yc-upbeat"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-upbeat"
   },
   {
     "id": "startx-urban-mobility-tech-co-ltd-umt",
@@ -29821,7 +31004,7 @@
     "id": "startx-worklife",
     "source": "startx",
     "name": "WorkLife",
-    "description": "",
+    "description": "Provider of a Web application to conduct meetings. The company provides a virtual meeting platform that lets co-workers collaborate in real time on things like documents, notes, agendas, and tasks.",
     "logo": "https://startx.com/system/companies/logos/000/000/391/medium/Worklife_Logo.png?1548978086",
     "website": "https://www.worklife.com",
     "sourceUrl": "https://startx.com/companies",
@@ -29838,7 +31021,30 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dave Kashen",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/davekashen",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8f4c24c754396622d889d9a23129236885ff8a6.jpg",
+        "active": false
+      },
+      {
+        "name": "Val Agostino",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/in/valagostino",
+        "bio": "Co-founder and CEO of Monarch Money. Formerly Co-founder of Worklife (YC W15, acq by Cisco), CEO of Britely (acq by Groupon), product at Mint.com (acq by Intuit ), and GM Ebags (acq by Samonsite).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/26bef2b3a3cbda9fac5fefbd7a6a11872e0e9ad7.jpg",
+        "active": false
+      },
+      {
+        "name": "Dave Bryand",
+        "role": "Founder/Technical",
+        "linkedin": "https://www.linkedin.com/in/davebryand",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/46f53dd2e2c113730f59e33e87dbbb44393eda19.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -29857,7 +31063,8 @@
     "sameAs": [
       "yc-worklife",
       "500-worklife"
-    ]
+    ],
+    "foundersFrom": "yc-worklife"
   },
   {
     "id": "startx-workr",
@@ -29999,7 +31206,7 @@
     "id": "startx-xplorobot",
     "source": "startx",
     "name": "Xplorobot",
-    "description": "",
+    "description": "EPA-approved, powered by AI and computer vision, Xplorobot is the most cost-effective, labor-efficient methane detection solution—streamlining inspections, optimizing emissions reporting, and ensuring compliance.",
     "logo": "https://startx.com/system/companies/logos/000/001/424/medium/Xplorobot_-_Logo_Blue.png?1734278522",
     "website": "https://www.xplorobot.com",
     "sourceUrl": "https://startx.com/companies",
@@ -30402,7 +31609,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shreya Mehta",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/pub/shreya-mehta/5/57/49a",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/672fe3205896fd9d313d3295ab075cda0e30dc28.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/torix-medical",
       "twitter": "https://x.com/zenflowinc",
@@ -30420,7 +31634,33 @@
       "yc-zenflow"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-zenflow",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-01",
+        "title": "Prospective Post Market Clinical Trial for the Zenflow Spring System - A Minimally Invasive Treatment for LUTS Associated With BPH.",
+        "step": "Phase 4",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07797348"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-04-20",
+        "title": "Prospective Post Market Clinical Registry for the Zenflow Spring System - A Minimally Invasive Treatment for LUTS Associated With BPH Spring System Registry",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07538622"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-09-23",
+        "title": "Zenflow Spring Scope",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251140"
+      }
+    ]
   },
   {
     "id": "startx-zensara-inc",
@@ -30732,7 +31972,7 @@
     "id": "startx-zymochem",
     "source": "startx",
     "name": "ZymoChem",
-    "description": "",
+    "description": "Sustainable Materials using patented Carbon-Conserving (C2) microbes",
     "logo": "https://startx.com/system/companies/logos/000/000/825/medium/ZymoChem_Logo_2024.jpg?1706375576",
     "website": "http://www.zymochem.com",
     "sourceUrl": "https://startx.com/companies",
@@ -30749,7 +31989,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon Kuchenreuther",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/jonkuchenreuther",
+        "twitter": "https://twitter.com/JKuchenreuther",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1722901270/pbvyca1ey9w97p5lluuj.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Harshal Chokhawala",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/harshal-chokhawala-714a291b",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1722637082/kbe0shjhftnufqfoweuy.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/zymochem/",
       "twitter": "https://twitter.com/ZymoChem",
@@ -30765,6 +32020,7 @@
     ],
     "sameAs": [
       "sosv-zymochem"
-    ]
+    ],
+    "foundersFrom": "sosv-zymochem"
   }
 ]

@@ -388,7 +388,29 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-03-05",
+        "stage": "Series B",
+        "amountEur": 31800000,
+        "investors": [
+          "Felicis Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DC6A33D2-0F60-4FC5-FC83-08D91092C887"
+      },
+      {
+        "date": "2017-09-29",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Arthur Ventures",
+          "Galvanize",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/D2CB93C1-D3DF-45B7-FC82-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-testlio",
@@ -429,7 +451,60 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-27",
+        "stage": "Series B",
+        "amountEur": 10329689,
+        "investors": [
+          "Altos Ventures",
+          "Spring Lake Equity Partners",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3A50B8E5-F1FA-4823-8B8C-DD6B1374ED5C"
+      },
+      {
+        "date": "2016-04-01",
+        "stage": "Series A",
+        "amountEur": 5533597,
+        "investors": [
+          "Altos Ventures",
+          "Data Collective",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3D77BC72-C906-4A46-A5A9-08D91092C887"
+      },
+      {
+        "date": "2015-03-01",
+        "stage": "Seed",
+        "amountEur": 889680,
+        "investors": [
+          "Galvanize Ventures",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/8BAE73BC-CE58-44FD-A5A8-08D91092C887"
+      },
+      {
+        "date": "2013-08-01",
+        "stage": "Seed",
+        "amountEur": 150659,
+        "investors": [
+          "Right Side Capital Management",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/EC3DEC3F-5657-4C30-A5A7-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Debt",
+        "amountEur": null,
+        "investors": [
+          "Right Side Capital Management"
+        ],
+        "url": "https://funding.tech.eu/deals/6068D4F6-7447-485E-A5A6-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-appsheet",
@@ -493,7 +568,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon Frisby",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mat Ellis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "J.R. Storment",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/cloudability",
       "twitter": "https://twitter.com/apptio",
@@ -514,7 +605,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ibm.com"
+    "websiteMovedTo": "ibm.com",
+    "foundersFrom": "500-cloudability"
   },
   {
     "id": "techstars-lisnr",
@@ -4247,7 +4339,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jackie Peters",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/blind-insight",
       "twitter": "https://x.com/getblindinsight",
@@ -4267,7 +4365,8 @@
       "500-blindinsight"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-blindinsight"
   },
   {
     "id": "techstars-minersai",

@@ -2146,7 +2146,7 @@
     "name": "Lingvist Technologies",
     "description": "Lingvist - the next generation language-learning software",
     "logo": "",
-    "website": "",
+    "website": "https://lingvist.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/666367",
     "location": "Tallinn, Estonia",
     "region": "",
@@ -2163,10 +2163,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/lingvist",
+      "twitter": "https://twitter.com/lingvist",
+      "facebook": "https://facebook.com/TheLingvist",
+      "crunchbase": "https://crunchbase.com/organization/lingvist"
     },
     "extra": {
       "city": "Tallinn",
@@ -2183,7 +2183,66 @@
       }
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-lingvist"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-27",
+        "stage": "",
+        "amountEur": 5100000,
+        "investors": [
+          "Metaplanet Holdings",
+          "Rockaway Capital",
+          "Rubio Impact Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BF55819E-7AC4-4011-8BEC-927DC13AEF7A"
+      },
+      {
+        "date": "2015-11-01",
+        "stage": "Series A",
+        "amountEur": 7261505,
+        "investors": [
+          "Inventure",
+          "Jaan Tallinn",
+          "Rakuten",
+          "SmartCap"
+        ],
+        "url": "https://funding.tech.eu/deals/85AE7BDE-D1F1-4E24-A143-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Seed",
+        "amountEur": 942849,
+        "investors": [
+          "Inventure",
+          "Jaan Tallinn",
+          "SmartCap"
+        ],
+        "url": "https://funding.tech.eu/deals/92C2E03A-B114-461D-A142-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Seed",
+        "amountEur": 535168,
+        "investors": [
+          "Jaan Tallinn"
+        ],
+        "url": "https://funding.tech.eu/deals/1A309F53-B7B2-4D10-A141-08D91092C887"
+      },
+      {
+        "date": "2013-04-01",
+        "stage": "Seed",
+        "amountEur": 101523,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/4E13B1FF-6149-42F8-A140-08D91092C887"
+      }
+    ]
   },
   {
     "id": "eic-sphingotec",
@@ -3668,7 +3727,25 @@
       }
     ],
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-19",
+        "title": "Digital Care Programs for Mental Health",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07183085"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-09-18",
+        "title": "Digital Physical Activity Program",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07179796"
+      }
+    ]
   },
   {
     "id": "eic-skymark-packaging-international",
@@ -5571,7 +5648,37 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-05-23",
+        "title": "MagnetOs MIS",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243474"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-06-27",
+        "title": "MagnetOs Easypack Putty",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241212"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-04-01",
+        "title": "MagnetOs Putty",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240442"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-01-19",
+        "title": "MagnetOs Granules",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232347"
+      }
+    ]
   },
   {
     "id": "eic-amoneta-diagnostics",
@@ -5618,7 +5725,25 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-29",
+        "title": "A Biomarker-chip Assay in Preserved Red Blood Cells for the Diagnosis of Alzheimer's Disease",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07307872"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-19",
+        "title": "Exploratory Clinical Study and Validation of Blood Biomarkers for Alzheimer's Disease",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07294586"
+      }
+    ]
   },
   {
     "id": "eic-agrofield",
@@ -5947,7 +6072,33 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-04",
+        "title": "Observational Registry Evaluating the Clinical Impact of the Blood-Based Biomarker Test for Early-Stage Pancreatic Ductal Adenocarcinoma",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07805681"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-27",
+        "title": "Clinical Validation of Immunovia Next-Generation Blood Biomarker Test to Detect Early-Stage Pancreatic Cancer",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06947382"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-27",
+        "title": "Clinical Validation of a Blood Biomarker Test to Detect Early-Stage Pancreatic Cancer (VERIFI)",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06947395"
+      }
+    ]
   },
   {
     "id": "eic-eu-edge",
@@ -7757,7 +7908,25 @@
       }
     ],
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-17",
+        "title": "Gait Rehabilitation in Stroke Patients Using Functional Electrical Stimulation and Visual Feedback",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07537530"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-15",
+        "title": "Neurofeedback Rehabilitation With FES and VR for PD",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06690931"
+      }
+    ]
   },
   {
     "id": "eic-space-structures",
@@ -9086,7 +9255,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-10-30",
+        "title": "A Multicenter Prospective Observational Study to Derive and Verify the Performance of a Host-response Based Diagnostic Tool for Early Detection of Severe Infections.",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06665542"
+      }
+    ]
   },
   {
     "id": "eic-heliovis",
@@ -13697,7 +13876,62 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-27",
+        "title": "Liver Imaging and Validation of Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07962929"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-24",
+        "title": "Global Reference Ranges - Mexico",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07664982"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-09",
+        "title": "LiverMultiScan (v6.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253413"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-09-10",
+        "title": "Global Reference Ranges - Singapore",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07166471"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-08-01",
+        "title": "Haemdall: Developing a Quantitative MRI Biomarker of Infratentorial Superficial Siderosis of the Central Nervous System",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07098650"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-10-02",
+        "title": "VitruvianScan (v1.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241925"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-03-13",
+        "title": "MRCP+ version 2 (MRCP+ v2)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233930"
+      }
+    ]
   },
   {
     "id": "eic-kks",
@@ -14348,7 +14582,16 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-09-04",
+        "title": "Mobile Laser Unit (1001-N2); Thermoguide Workstation (1100-N1); Laser Applicator (4012-N5, 4017-N2, 4017-N4); MR Introducer (4013-N6)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251298"
+      }
+    ]
   },
   {
     "id": "eic-polarsol",
@@ -15985,7 +16228,16 @@
       }
     ],
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-10-25",
+        "title": "LYNX Photocoagulator",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242397"
+      }
+    ]
   },
   {
     "id": "eic-efos-informacijske-resitve",
@@ -18225,6 +18477,56 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/91048A65-B215-4C37-D538-08D91092C887"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-14",
+        "title": "The Effects of PeptiStrong and Whey on Muscle Function In Older Adults",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07528469"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "The Effects of MediDrink Platinum+ and Fava Bean Protein Hydrolysate on Fitness in an Aged Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07322653"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "Effects of PeptiSleep on Sleep Quality in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07258433"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Effects of Lentil Protein Hydrolysate on Blood Pressure Control, Vascular Function and Exercise Performance",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894875"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-03",
+        "title": "A Study to Determine the Safety and Tolerability of a Range of Doses of PeptiControl in Pre-diabetic Individuals",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06440213"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-20",
+        "title": "Effects of PeptiSleep in Healthy Males and Females With Mild to Moderate Sleep Impairment",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06267586"
+      }
     ]
   },
   {
@@ -18270,7 +18572,16 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-08-22",
+        "title": "INSULCLOCK® v2.0 PRO",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241803"
+      }
+    ]
   },
   {
     "id": "eic-nelson-garden",
@@ -18688,7 +18999,33 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-11-26",
+        "title": "Pharmacokinetic Comparison of Vonafexor Acid and Its Lysine Salt and Evaluation of Potential Drug-Drug Interactions",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07251153"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-23",
+        "title": "Vonafexor in Patients With Impaired Renal Function and Suspected MASH (Metabolic Dysfunction-associated Steatohepatitis)",
+        "step": "Phase 2",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT06939816"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-05-22",
+        "title": "Vonafexor ALPort Syndrome Efficacy & Safety TRIAl-1 (ALPESTRIA-1)",
+        "step": "Phase 2",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06425055"
+      }
+    ]
   },
   {
     "id": "eic-goopti-inteligentne-transportne-resitve",
@@ -25763,7 +26100,17 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-03-04",
+        "title": "Pre-Study of Wild Type Enterotoxigenic E. Coli (ETEC) Strain for Verification of a Planned Challenge Dose",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06290089"
+      }
+    ]
   },
   {
     "id": "eic-cogne-macchine-tessili",
@@ -26498,6 +26845,15 @@
         "amountEur": 550000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/042B4D44-5DF0-483E-BE5A-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-03-18",
+        "title": "QP-Prostate® CAD",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242683"
       }
     ],
     "raiseSoon": {
@@ -29391,7 +29747,17 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-06-17",
+        "title": "ACHIEVE2 - Safety and Preliminary Efficacy of Intravenous TCB008 in Patients With Relapse or Refractory Acute Myeloid Leukemia (AML) or Myelodysplastic Syndrome (MDS)/AML",
+        "step": "Phase 1",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06463327"
+      }
+    ]
   },
   {
     "id": "eic-genomic-expression",
@@ -30888,7 +31254,41 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-08",
+        "title": "Safety, Usability, and Effectiveness of a Gait Exoskeleton for Children and Adolescents With Neurodevelopmental Disorders.",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07159360"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Safety and Usability of the EXPLORER Exoskeleton in Adults With Neuromuscular Diseases",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894160"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-13",
+        "title": "Safety and Usability of the ATLAS 2030 Exoskeleton in Pediatric Patients With Spinal Cord Injury",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06772077"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-09",
+        "title": "Efficacy and Usability of the EXPLORER Exoskeleton in Children With Neurodevelopmental Disorders in Natural Environments",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06765070"
+      }
+    ]
   },
   {
     "id": "eic-avs-added-value-solutions",
@@ -32488,7 +32888,17 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-07-25",
+        "title": "A Multicentre Observational Study to Assess Long-term Outcome of Participants in the EXCELLENT Clinical Trial",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06521047"
+      }
+    ]
   },
   {
     "id": "eic-leaf-space",
@@ -32958,7 +33368,24 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-17",
+        "title": "MyoSleeve Compression Device for Lymphedema",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07999173"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-12-23",
+        "title": "SACS PRO",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243177"
+      }
+    ]
   },
   {
     "id": "eic-buybay",
@@ -33658,7 +34085,17 @@
       }
     ],
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-04",
+        "title": "The BRIGHT Study (Device Name: HALO System)",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07745998"
+      }
+    ]
   },
   {
     "id": "eic-natural-machines-iberia",
@@ -35156,7 +35593,25 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-09",
+        "title": "Valvosoft Outcomes Registry for Real-World Evidence",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07520591"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-10-21",
+        "title": "POC for the Treatment of Subjects With Moderate AS Using Valvosoft® Non-Invasive Ultrasound Therapy",
+        "step": "Study",
+        "status": "withdrawn",
+        "url": "https://clinicaltrials.gov/study/NCT06650839"
+      }
+    ]
   },
   {
     "id": "eic-avanzare-innovacion-tecnologica",
@@ -35394,7 +35849,17 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-06-11",
+        "title": "KHENERFIN Study: A Trial to Evaluate the Efficacy and Safety of Sonlicromanol in Primary Mitochondrial Diseases",
+        "step": "Phase 3",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06451757"
+      }
+    ]
   },
   {
     "id": "eic-retyre",
@@ -36516,7 +36981,24 @@
       }
     ],
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-06-05",
+        "title": "EU Post-Market Registry to Collect Real-World Clinical Data on the Use of the Histolog Scanner.",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07006090"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-08-19",
+        "title": "Histolog® Scanner (Hardware 2.4, Software 3.3)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241275"
+      }
+    ]
   },
   {
     "id": "eic-donkervoort-automobielen",
@@ -36588,7 +37070,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lander Degreve",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/lander-degr%C3%A8ve/",
+        "bio": "Co-Founder & CEO at Spott. Previously worked at Bain building an AI job match tool and built a GenAI consulting-case interviewer as a side project. Background in Financial Statistics with internship in IB at JPMorgan and Master's degree at Bocconi.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db9217de51f42f1302f54fe35ad3d737c34bac93.jpg"
+      },
+      {
+        "name": "Manu Vanderveeren",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/manuvanderveeren/",
+        "bio": "Co-Founder & COO at Spott. Previously worked at McKinsey on Strategy, Tech DD and HR projects. Background in Finance with internships in IB & PE at Morgan Stanley and CVC. Master's degree in Financial Analysis at LBS",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b653a50317da1d95d95fdb820ed02c07764a2651.jpg"
+      },
+      {
+        "name": "Samuel Smeys",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/samuelsmeys/",
+        "bio": "Co-Founder & CTO at Spott. Previously worked at BCG, building Data & ML pipelines for Recruitment Agencies in the UK, USA, EU with a wide range of industry, experience & staffing type specializations. Background in Mathematical Statistics, Machine Learning & AI. Backend, DevOps & Infra enthusiast. Master's degree in Statistics at LSE.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/966e397c46b42f03d2d4ab5edad7d8c25df0da2d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spottai",
       "twitter": "",
@@ -36618,6 +37122,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-spott",
     "rounds": [
       {
         "date": "2026-09-22",
@@ -37239,7 +37744,16 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-02",
+        "title": "HemoScreen Hematology Analyzer",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240636"
+      }
+    ]
   },
   {
     "id": "eic-inuheat",
@@ -39158,7 +39672,17 @@
       }
     ],
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-12-20",
+        "title": "Phase III Study With an Autologous Dermo-epidermal Skin Substitute for the Treatment of Burns in Adults and Adolescents",
+        "step": "Phase 3",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06745557"
+      }
+    ]
   },
   {
     "id": "eic-noonee",
@@ -39440,7 +39964,33 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-07",
+        "title": "Bladder EpiCheck Product Development Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07514143"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-02-10",
+        "title": "Bladder EpiCheck European Haematuria Study",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06818136"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-07",
+        "title": "Lung EpiCheck Biomarkers Development Study",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06245876"
+      }
+    ]
   },
   {
     "id": "eic-sulapac",
@@ -40069,7 +40619,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Diarmuid Cahalane",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/diarmuid-cahalane-95725213",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056143/oxftnj5kkz2uq6expfh2.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Charles Garvey",
+        "role": "Chairman",
+        "linkedin": "https://linkedin.com/in/charlesgarvey",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056140/gn4crzy31uvdvw1u5wu7.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Robin Tuytten",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://ie.linkedin.com/in/robintuytten",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056139/g8webqqkfuu0f2vsxror.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Paul Hands",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/paulwhands",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056141/sgok1goweshq89m6yrky.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/metabolomic-diagnostics-ltd",
       "twitter": "https://twitter.com/metdx",
@@ -40096,7 +40672,8 @@
     ],
     "sameAs": [
       "sosv-metabolomic-diagnostics"
-    ]
+    ],
+    "foundersFrom": "sosv-metabolomic-diagnostics"
   },
   {
     "id": "eic-das-nano",
@@ -40327,7 +40904,33 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-14",
+        "title": "The TRICURE US IDE Pivotal Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07528326"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-03",
+        "title": "The TRICURE EU Pivotal Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06581471"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-07-18",
+        "title": "The TRICURE EFS Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06506942"
+      }
+    ]
   },
   {
     "id": "eic-pixpolar",
@@ -40885,7 +41488,17 @@
       }
     ],
     "country": "Poland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-14",
+        "title": "Treatment of Presymptomatic (Stage 1) Type 1 Diabetes Pediatric Patients With Treg Cell Preparations and Anti-CD20 Antibody",
+        "step": "Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06688331"
+      }
+    ]
   },
   {
     "id": "eic-saperatec",
@@ -41448,7 +42061,16 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-07-01",
+        "title": "BioHealx Anal Fistula Device",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN240007"
+      }
+    ]
   },
   {
     "id": "eic-rope-robotics",
@@ -42648,7 +43270,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Naim Kosayyer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/naim-kosayyer-66b5988a/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/491e78caeebc4f893e4e38635305edebb9d67996.jpg"
+      },
+      {
+        "name": "Nour Lake",
+        "role": "Founder/COO",
+        "linkedin": "https://linkedin.com/in/nourlake",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/882101375c8ba477eded7ba32f0c43e70c917e87.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/anasen",
       "twitter": "https://x.com/AnasenData",
@@ -42677,7 +43312,8 @@
       "yc-anasen"
     ],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-anasen"
   },
   {
     "id": "eic-dhp-technology",
@@ -42908,7 +43544,33 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-02",
+        "title": "Follow-Up to a Phase 2 Trial To Evaluate Short-Course DM-101PX in Birch Pollen Allergy",
+        "step": "Phase 2",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07970716"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-10-27",
+        "title": "Safety, Tolerability And Pharmacodynamics of DM-101PX in Birch Pollen Allergy",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07898800"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-11-28",
+        "title": "Study of DM-101PX in Adults With Birch Pollen Allergy",
+        "step": "Phase 2",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07254871"
+      }
+    ]
   },
   {
     "id": "eic-olfactomics",
@@ -43947,7 +44609,31 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-10-07",
+        "title": "deepLive (OSP12 + DMS)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252851"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-07-09",
+        "title": "deepLive",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240610"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-22",
+        "title": "Evaluation of the Efficiency and Economic Impact of LC-OCT (Line-field Confocal Optical Coherence Tomography) for the Diagnosis and Management of Basal Cell Carcinomas",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06271603"
+      }
+    ]
   },
   {
     "id": "eic-okinlab",
@@ -45225,7 +45911,17 @@
       }
     ],
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-05-16",
+        "title": "Effects of Ginseng on Stress, Emotional and Cognitive Processing",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06414486"
+      }
+    ]
   },
   {
     "id": "eic-hokodo",
@@ -45554,7 +46250,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-21",
+        "title": "AblaView® Unipolar PFA OCR-guided Feasibility Study - First in Man",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06700226"
+      }
+    ]
   },
   {
     "id": "eic-innovation-safety",
@@ -45648,7 +46354,30 @@
       }
     ],
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-06-22",
+        "title": "CMN Capillary Function with Oncology Virtual Expert",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260316"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-18",
+        "title": "CMN Capillary Function with Virtual Expert for MRI, CT and CBCT",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253831"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-12-06",
+        "title": "Cercare Medical Neurosuite (CMN) Capillary Function with Virtual Expert",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241989"
+      }
+    ]
   },
   {
     "id": "eic-leydenjar-technologies",
@@ -47528,7 +48257,65 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-11-05",
+        "title": "NeuroSheath",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261449"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-08-12",
+        "title": "Millipede System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262399"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-07-09",
+        "title": "Millipede88 Access Catheter",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253901"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-16",
+        "title": "Millipede System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253590"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-08-29",
+        "title": "Millipede70 Aspiration Catheter; Perfuze Aspiration Tube Set",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252392"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-26",
+        "title": "Millipede 070 Aspiration Catheter; Perfuze Aspiration Tube Set",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250012"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-10-17",
+        "title": "Zipline Access Catheter",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240711"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-09-20",
+        "title": "Millipede 088 Access Catheter; Millipede 070 Aspiration Catheter; Perfuze Aspiration Tube Set",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242504"
+      }
+    ]
   },
   {
     "id": "eic-nomoko",
@@ -48040,7 +48827,41 @@
       }
     ],
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-03-13",
+        "title": "P-wave Duration and Local Potential as Predictors of AF Recurrence Following Pulmonary Vein Isolation",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07471308"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-30",
+        "title": "Measuring Local Potentials in PFA. MULTI PFA (EU)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07379697"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-10",
+        "title": "Repeatable Evaluation of Functional Intra-procedural Signals for Effect in Pulsed Field Ablation REFINE-PFA",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07275151"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-14",
+        "title": "Local Potential Measurement In PFA: A Pilot Study",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06877156"
+      }
+    ]
   },
   {
     "id": "eic-plantics",
@@ -48884,7 +49705,17 @@
       }
     ],
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-01-17",
+        "title": "Remote Temperature and Visual Monitoring To Help Manage Diabetic Foot Ulcers",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06782386"
+      }
+    ]
   },
   {
     "id": "eic-nuada",
@@ -48909,7 +49740,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Fernando Nogueira",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/fernando-nogueira-bbb1441",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nuada-lda/about/",
       "twitter": "",
@@ -48936,7 +49774,8 @@
     ],
     "sameAs": [
       "sosv-nuada"
-    ]
+    ],
+    "foundersFrom": "sosv-nuada"
   },
   {
     "id": "eic-tarsier-pharma",
@@ -51098,7 +51937,16 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-12-23",
+        "title": "GlassBone Granules",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242782"
+      }
+    ]
   },
   {
     "id": "eic-ecoat",
@@ -52188,7 +53036,30 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-12-23",
+        "title": "ART-Plan+ (v3.1.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253091"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-25",
+        "title": "ART-Plan+ (v.3.0.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242822"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-04-22",
+        "title": "ART-Plan (v.2.2.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K234068"
+      }
+    ]
   },
   {
     "id": "eic-repack",
@@ -53795,7 +54666,17 @@
       }
     ],
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-04",
+        "title": "SENECA - Smart Therapies for Chronic Pain",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07628179"
+      }
+    ]
   },
   {
     "id": "eic-illusive-networks",

@@ -255,7 +255,45 @@
       "yc-algolia"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-29",
+        "stage": "Series D+",
+        "amountEur": 126337067,
+        "investors": [
+          "Accel",
+          "DAG Ventures",
+          "Fidelity Management & Research Company LLC",
+          "Glynn Capital Management",
+          "Lone Pine Capital",
+          "Owl Rock",
+          "Salesforce Ventures",
+          "STEADFAST Capital Ventures",
+          "Twilio",
+          "World Innovation Lab (WiL)"
+        ],
+        "url": "https://funding.tech.eu/deals/E22025B9-9CF6-4869-BDED-C5083303CEAB"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 101019377,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8ED796EF-B1CB-4ABD-DEAD-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": 47249710,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8503E955-C013-4940-DEAC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-ali-tech",
@@ -7535,7 +7573,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vincent Loncke",
+        "role": "",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973304/bj8zol7vxnlrks7px2d3.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kenyi-technologies/",
       "twitter": "",
@@ -7554,7 +7600,8 @@
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
   },
   {
     "id": "sosv-kenyi-technologies-kenyitech-com-2",
@@ -7801,6 +7848,16 @@
     ],
     "sameAs": [
       "cdl-primary-bioscience"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-07",
+        "title": "Development of an Ultra-Low Concentration Amino Acid Sensor for Use in Protein Sequencing",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2451102"
+      }
     ]
   },
   {
@@ -8116,7 +8173,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-05",
+        "title": "Registration of Below-Canopy, Above-Canopy, and Satellite Sensor Streams for Forest Inventories",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1000000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2423614"
+      }
+    ]
   },
   {
     "id": "sosv-portable-diagnostic-systems",
@@ -9035,6 +9102,16 @@
         "amountEur": 300000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/1D8DB888-5819-48D0-A38B-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-09",
+        "title": "Validation Study of a New Digital Diagnostic and Treatment Test Based on Interactive Video Games for Alzheimer's Disease",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT06963879"
       }
     ]
   },

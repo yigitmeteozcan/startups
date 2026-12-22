@@ -2150,7 +2150,45 @@
       "date": "2021-07-28"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-29",
+        "stage": "Series D+",
+        "amountEur": 126337067,
+        "investors": [
+          "Accel",
+          "DAG Ventures",
+          "Fidelity Management & Research Company LLC",
+          "Glynn Capital Management",
+          "Lone Pine Capital",
+          "Owl Rock",
+          "Salesforce Ventures",
+          "STEADFAST Capital Ventures",
+          "Twilio",
+          "World Innovation Lab (WiL)"
+        ],
+        "url": "https://funding.tech.eu/deals/E22025B9-9CF6-4869-BDED-C5083303CEAB"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 101019377,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8ED796EF-B1CB-4ABD-DEAD-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": 47249710,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8503E955-C013-4940-DEAC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-checkr",
@@ -3414,7 +3452,25 @@
       "title": "Biotech begins human trials with drug discovered using AI",
       "url": "https://www.ft.com/content/0006ae3f-7064-4aa6-98cd-8912f544acc5",
       "date": "2022-10-31"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-02-29",
+        "title": "A Study of VRG50635 in Healthy Volunteers",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06286475"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-01-22",
+        "title": "A Study of VRG50635 in Participants With Amyotrophic Lateral Sclerosis (ALS)",
+        "step": "Phase 1",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT06215755"
+      }
+    ]
   },
   {
     "id": "yc-drip-capital",
@@ -3994,7 +4050,17 @@
       "title": "Eight Sleep raises $50M at $1.5B valuation",
       "url": "https://techcrunch.com/2026/03/04/eight-sleep-raises-50m-at-1-5b-valuation/",
       "date": "2026-03-04"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-30",
+        "title": "The Impact of Overnight Active Temperature Regulation on the Gut Microbiome, Inflammation, and Circadian Rhythm.",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07848594"
+      }
+    ]
   },
   {
     "id": "yc-human-interest",
@@ -4316,7 +4382,25 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
-    "openRoles": 3
+    "openRoles": 3,
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-01",
+        "title": "ATUSA Ultrasound Diagnostic Imaging for Breast Lesions Evaluation (AUDIBLE) - iSono Health",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07505797"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-06",
+        "title": "ATUSA: World's First Wearable and Automated 3D Breast Ultrasound System with AI",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1043109,
+        "url": "https://reporter.nih.gov/project-details/10922543"
+      }
+    ]
   },
   {
     "id": "yc-tovala",
@@ -5402,7 +5486,17 @@
       "date": "2025-11-05"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-12",
+        "title": "The ADVANCE (Assay Development and Validation for Pre-Natal and Obstetric Conditions) Study is the Largest U.S.-Based Prospective Study Demonstrating a Circulating Fetal Cell (CFC) Based Approach to Non-invasive Fetal Risk Assessment",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07643896"
+      }
+    ]
   },
   {
     "id": "yc-vetcove",
@@ -6246,7 +6340,16 @@
       "title": "Commure: The AI Operating System for Healthcare",
       "url": "https://www.youtube.com/watch?v=p9qa1IO0Jsw",
       "date": "2025-10-29"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-06",
+        "title": "Athelas Home",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243348"
+      }
+    ]
   },
   {
     "id": "yc-scale-ai",
@@ -6374,7 +6477,55 @@
       "title": "How A.I-Powered Employee Coaching Technologies Can Help You Combat the Great Resignation | Inc.com",
       "url": "https://www.inc.com/oleg-rogynskyy/how-ai-powered-employee-coaching-technologies-can-help-you-combat-great-resignation.html",
       "date": "2022-03-15"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2021-08-12",
+        "stage": "",
+        "amountEur": 85186132,
+        "investors": [
+          "Akkadian Ventures",
+          "ICONIQ Capital",
+          "Lightspeed Venture Partners",
+          "Mubadala Investment Co."
+        ],
+        "url": "https://funding.tech.eu/deals/3B2E6C32-F023-4393-94C0-7B082C0E4ED3"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series C",
+        "amountEur": 53404539,
+        "investors": [
+          "ICONIQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A2B37AFB-0899-4B5D-DB26-08D91092C887"
+      },
+      {
+        "date": "2018-10-23",
+        "stage": "Series B",
+        "amountEur": 26136958,
+        "investors": [
+          "Andreessen Horowitz"
+        ],
+        "url": "https://funding.tech.eu/deals/E822C433-B30E-4310-8416-99400B895F7E"
+      },
+      {
+        "date": "2017-06-01",
+        "stage": "Series A",
+        "amountEur": 6238303,
+        "investors": [
+          "FIDIASZ"
+        ],
+        "url": "https://funding.tech.eu/deals/B6DD78F2-E36A-436E-DB25-08D91092C887"
+      },
+      {
+        "date": "2016-08-24",
+        "stage": "Seed",
+        "amountEur": 2662407,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B1214828-1D58-4F8D-905D-871EDD1E6748"
+      }
+    ]
   },
   {
     "id": "yc-classdojo",
@@ -6767,7 +6918,17 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@mdalgorithms.com"
+    "contactEmail": "contact@mdalgorithms.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-19",
+        "title": "AI-Personalized Skincare Regimen for Facial Photoaging in Women",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07879833"
+      }
+    ]
   },
   {
     "id": "yc-ledger-investing",
@@ -7279,7 +7440,28 @@
       "date": "2023-07-20"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-09-16",
+        "stage": "",
+        "amountEur": 2550370,
+        "investors": [
+          "CABRA VC",
+          "S16",
+          "Starta Capital",
+          "TMT Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/0C88BD79-4405-4B1C-B297-D3FE5AC80E8D"
+      },
+      {
+        "date": "2016-11-01",
+        "stage": "Seed",
+        "amountEur": 91000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/77E6A097-7088-4F83-BD1C-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-alemhealth",
@@ -9953,7 +10135,46 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
-    "openRoles": 1
+    "openRoles": 1,
+    "rounds": [
+      {
+        "date": "2022-04-21",
+        "stage": "Series B",
+        "amountEur": 32148434,
+        "investors": [
+          "byFounders",
+          "Creandum",
+          "Kinnevik",
+          "Mundi Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/AC7FE10E-F2D9-4D9B-B4C6-AE76EF282F19"
+      },
+      {
+        "date": "2021-01-20",
+        "stage": "Series A",
+        "amountEur": 6594131,
+        "investors": [
+          "Creandum"
+        ],
+        "url": "https://funding.tech.eu/deals/DE397800-9E0B-40CA-FBDD-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/02D5E3E0-12CE-4021-FBDC-08D91092C887"
+      },
+      {
+        "date": "2018-01-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "The Nordic Web"
+        ],
+        "url": "https://funding.tech.eu/deals/15773CEF-A89A-4D3E-FBDB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-aspire",
@@ -11018,7 +11239,25 @@
     "openRoles": 1,
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "duoseq.com"
+    "websiteMovedTo": "duoseq.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-09",
+        "title": "Validation of Duoseq as a Genomic Swiss Army Knife for the Diagnosis of Lymphomas",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1022841,
+        "url": "https://reporter.nih.gov/project-details/11316167"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-12-30",
+        "title": "Clinical validation of Duoseq, a Swiss army knife genomic approach to diagnosis of blood cancers",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 300682,
+        "url": "https://reporter.nih.gov/project-details/11066761"
+      }
+    ]
   },
   {
     "id": "yc-inscribe",
@@ -11285,7 +11524,30 @@
       "date": "2022-09-22"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-09-23",
+        "stage": "Series B",
+        "amountEur": 32437047,
+        "investors": [
+          "Bold Capital Partners",
+          "FMZ Ventures",
+          "Freestyle VC",
+          "Industry Ventures",
+          "J.P. Morgan",
+          "Leksell Social Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/32E418F0-6137-4B72-A93C-81BFD306889C"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/BB58F3B6-91F6-401D-D0A3-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-duffel",
@@ -13549,7 +13811,72 @@
       "date": "2026-07-16"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-11-12",
+        "title": "Bunkerhill NCCT Carotid",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261206"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-06",
+        "title": "Bunkerhill Contrast CAC",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260166"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-06",
+        "title": "Bunkerhill Contrast AVC",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260167"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-03",
+        "title": "Bunkerhill MAC",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250662"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-09-19",
+        "title": "Bunkerhill ECG-EF",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250649"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-01",
+        "title": "Bunkerhill Abdominal Aortic Quantification (AAQ)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243779"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-04-08",
+        "title": "BunkerHill BMD",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242295"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-01-27",
+        "title": "Bunkerhill AVC",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243229"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-09-27",
+        "title": "CAC (gated) Algorithm",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240369"
+      }
+    ]
   },
   {
     "id": "yc-handle",
@@ -20538,7 +20865,41 @@
       "title": "Kingdom Supercultures raises $25m to expand Non GMO suite of microbes to unlock new flavors, textures, and functionalities in food & beverage",
       "url": "https://www.foodnavigator-usa.com/Article/2021/10/05/Kingdom-Supercultures-raises-25m-to-expand-Non-GMO-suite-of-microbes-to-unlock-new-flavors-textures-and-functionalities-in-food-beverage",
       "date": "2021-10-05"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-21",
+        "title": "A Fifth Proof-of-Concept Study to Evaluate the Efficacy of NOBO, a Novel Postbiotic, in Controlling Axillary Odor in Healthy Adults",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07884760"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-09-28",
+        "title": "A Fourth Proof-of-Concept Study to Evaluate the Efficacy of NOBO, a Novel Postbiotic, in Controlling Axillary Odor in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07844902"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-07-24",
+        "title": "A Third Proof-of-Concept Study to Evaluate the Efficacy of NOBO, a Novel Postbiotic, in Controlling Axillary Odor in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07726238"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-04-23",
+        "title": "A Proof-of-Concept Study to Evaluate the Efficacy of NOBO, a Novel Postbiotic, in Controlling Axillary Odor in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07547761"
+      }
+    ]
   },
   {
     "id": "yc-flint-withflint-com",
@@ -21330,7 +21691,25 @@
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@venavitals.com"
+    "contactEmail": "info@venavitals.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-22",
+        "title": "Continuous Non-Invasive Blood Pressure during Sleep as a Cardiovascular Biomarker",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 306872,
+        "url": "https://reporter.nih.gov/project-details/11186475"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-20",
+        "title": "Non-invasive and Continuous Blood Pressure Monitoring",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06887465"
+      }
+    ]
   },
   {
     "id": "yc-mobius-materials",
@@ -28209,7 +28588,17 @@
     ],
     "openRoles": 5,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-17",
+        "title": "Reducing PFAS Exposure Through In-situ Microbial Remediation of PFAS Impacted Matrixes",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 188466,
+        "url": "https://reporter.nih.gov/project-details/11183409"
+      }
+    ]
   },
   {
     "id": "yc-rivia-ai",
@@ -28915,7 +29304,32 @@
     ],
     "openRoles": 3,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-06",
+        "title": "SafeBeat Rx App",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251218"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-17",
+        "title": "A novel, smartwatch-enabled, automated mobile heart rhythm analysis technology to start antiarrhythmic medications safely at home",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 295153,
+        "url": "https://reporter.nih.gov/project-details/10921676"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-07-19",
+        "title": "Novel, automated mobile heart rhythm analysis technology to start antiarrhythmic medications safely at home",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 994131,
+        "url": "https://reporter.nih.gov/project-details/10815458"
+      }
+    ]
   },
   {
     "id": "yc-kodex",
@@ -29360,7 +29774,22 @@
       "date": "2021-08-24"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-08-26",
+        "stage": "Seed",
+        "amountEur": 3399337,
+        "investors": [
+          "Angel Investors",
+          "FlashPoint VC",
+          "Phystech Ventures",
+          "PTV",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/9FF287BB-6716-4339-866F-A05311BCB686"
+      }
+    ]
   },
   {
     "id": "yc-sigmaos",
@@ -33280,7 +33709,17 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "astroforge.com",
-    "contactEmail": "hello@astroforge.com"
+    "contactEmail": "hello@astroforge.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-02-29",
+        "title": "Electromagnetic-ablative PGM Refining for In-situ Asteroid Mining",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2327078"
+      }
+    ]
   },
   {
     "id": "yc-redbird",
@@ -34017,7 +34456,33 @@
       "date": "2025-01-15"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-19",
+        "title": "CARDIAC CASCADE: Cardiomyopathy and Arrhythmia Risk Dissemination through Innovative Family Sharing",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 301161,
+        "url": "https://reporter.nih.gov/project-details/11183408"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-10-23",
+        "title": "Closing the GAPS: Guideline Adherence, Prevention and Surveillance in Hereditary Cancer",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06654466"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-19",
+        "title": "Closing the GAPS: Guideline Adherence, Prevention and Surveillance in Hereditary Cancer",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 291643,
+        "url": "https://reporter.nih.gov/project-details/11008729"
+      }
+    ]
   },
   {
     "id": "yc-axross-pte-ltd",
@@ -51273,7 +51738,25 @@
     ],
     "openRoles": 5,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-03",
+        "title": "A Study of the Beacon Platform for Holmium Laser Enucleation of the Prostate (HoLEP)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07741656"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-10-31",
+        "title": "A Prospective, Multicenter, Open-label Study of the Beacon Platform for Holmium Laser Enucleation of the Prostate (HoLEP)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06668142"
+      }
+    ]
   },
   {
     "id": "yc-silimate",

@@ -112,7 +112,12 @@
       "country": "Estonia"
     },
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-lingvist-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1510,7 +1515,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Ghaith",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1533,6 +1544,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",
@@ -1861,7 +1873,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Nalbant",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ahmet Özcan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazım Ozyılmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Berhan Kongel",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1878,6 +1911,7 @@
     "sameAs": [
       "500-arf"
     ],
+    "foundersFrom": "500-arf",
     "rounds": [
       {
         "date": "2022-10-26",
@@ -2142,7 +2176,7 @@
     "id": "parallel18-wisboo",
     "source": "parallel18",
     "name": "Wisboo",
-    "description": "",
+    "description": "Wisboo is an education portal that enables educations and small- and mid-sized businesses develop self-branded portals for social learning.",
     "logo": "",
     "website": "https://www.wisboo.com/es",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -6198,7 +6232,7 @@
     "name": "Lingvist Technologies",
     "description": "Lingvist - the next generation language-learning software",
     "logo": "",
-    "website": "",
+    "website": "https://lingvist.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/666367",
     "location": "Tallinn, Estonia",
     "region": "",
@@ -6215,10 +6249,10 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/lingvist",
+      "twitter": "https://twitter.com/lingvist",
+      "facebook": "https://facebook.com/TheLingvist",
+      "crunchbase": "https://crunchbase.com/organization/lingvist"
     },
     "extra": {
       "city": "Tallinn",
@@ -6235,7 +6269,66 @@
       }
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-lingvist"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-27",
+        "stage": "",
+        "amountEur": 5100000,
+        "investors": [
+          "Metaplanet Holdings",
+          "Rockaway Capital",
+          "Rubio Impact Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BF55819E-7AC4-4011-8BEC-927DC13AEF7A"
+      },
+      {
+        "date": "2015-11-01",
+        "stage": "Series A",
+        "amountEur": 7261505,
+        "investors": [
+          "Inventure",
+          "Jaan Tallinn",
+          "Rakuten",
+          "SmartCap"
+        ],
+        "url": "https://funding.tech.eu/deals/85AE7BDE-D1F1-4E24-A143-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Seed",
+        "amountEur": 942849,
+        "investors": [
+          "Inventure",
+          "Jaan Tallinn",
+          "SmartCap"
+        ],
+        "url": "https://funding.tech.eu/deals/92C2E03A-B114-461D-A142-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Seed",
+        "amountEur": 535168,
+        "investors": [
+          "Jaan Tallinn"
+        ],
+        "url": "https://funding.tech.eu/deals/1A309F53-B7B2-4D10-A141-08D91092C887"
+      },
+      {
+        "date": "2013-04-01",
+        "stage": "Seed",
+        "amountEur": 101523,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/4E13B1FF-6149-42F8-A140-08D91092C887"
+      }
+    ]
   },
   {
     "id": "eic-osauhing-anf-development",

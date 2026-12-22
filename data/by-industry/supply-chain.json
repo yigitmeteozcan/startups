@@ -8136,7 +8136,39 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-03-17",
+        "stage": "Series A",
+        "amountEur": 45244774,
+        "investors": [
+          "Angel Investors",
+          "Dreamers VC",
+          "Shaun Neff"
+        ],
+        "url": "https://funding.tech.eu/deals/EFC7BCD5-699D-424E-9065-35A6EB79DCE1"
+      },
+      {
+        "date": "2021-09-09",
+        "stage": "Series A",
+        "amountEur": 38013178,
+        "investors": [
+          "Dreamers VC",
+          "H&M Group",
+          "Index Ventures",
+          "Virgin Group"
+        ],
+        "url": "https://funding.tech.eu/deals/352734EB-B2A9-42ED-8121-1E07F6071401"
+      },
+      {
+        "date": "2021-09-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5490FBE9-941C-462D-9DBE-9A67BF71E8AA"
+      }
+    ]
   },
   {
     "id": "500-quickshipper",
@@ -9939,7 +9971,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Walter Pintor",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/walter-pintor/",
+        "bio": "Walter is the CTO and co-founder of Query Vary, a startup specializing in prompt design, testing, and refinement tools, with a focus on reliability, latency reduction, and cost optimization. Prior to this, he founded Syncware, a warehouse optimization software tool. He similarly worked automating complex systems and products during his time at the largest research institute in Singapore. His background is in aerospace engineering and mechatronics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4d671c1d6eee0d94b8e6a4eb95a9505c81c1c11b.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/96061039",
       "twitter": "https://x.com/queryvary",
@@ -9957,7 +9997,8 @@
     ],
     "sameAs": [
       "yc-query-vary"
-    ]
+    ],
+    "foundersFrom": "yc-query-vary"
   },
   {
     "id": "plugandplay-ship-angel",
@@ -10480,7 +10521,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Hobbs",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/dan-hobbs-258998ab/",
+        "bio": "Hey there! My name is Dan, it's nice to meet you! I am the co founder and CEO of Protex AI. We provide proactive AI vision for workplace safety. I love to network and meet new people so get in touch for a virtual coffee to talk about all things start up!",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1be3991be0a1923916e762c14bf45e47e9058696.jpg"
+      },
+      {
+        "name": "Ciarán O'Mara",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ciaranomara/",
+        "twitter": "https://twitter.com/ciaran_omara",
+        "bio": "Connecting the dots. Will look back later. ✌",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8285946530f94045c9a1f3bdc69f9b9a1717a4c9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/protex-ai",
       "twitter": "",
@@ -10502,6 +10559,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@protex.ai",
+    "foundersFrom": "yc-protex-ai",
     "rounds": [
       {
         "date": "2022-08-30",
@@ -10541,7 +10599,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ian Rust",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ian-rust-85a41b43/",
+        "bio": "Cruise Founding Engineer MIT MechE 2010/2012",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/480a08efacd3c870b450ac9ed8e62084f6c4a6ca.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -10561,7 +10627,8 @@
       "yc-revoy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-revoy"
   },
   {
     "id": "plugandplay-sparta-science",
@@ -10700,7 +10767,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Aly",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Masroor Malik",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Amir Razelan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/seeloz-inc-",
       "twitter": "",
@@ -10718,7 +10801,8 @@
     ],
     "sameAs": [
       "500-seeloz"
-    ]
+    ],
+    "foundersFrom": "500-seeloz"
   },
   {
     "id": "plugandplay-fellow-robots",
@@ -10779,7 +10863,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mostafa ElBatsh",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/profile/view?id=AAIAAAYzAiMB4uZ_1SS_seu7jrnGN58CzCmpJHM&trk=nav_responsive_tab_profile_pic",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1241f2f832a704cdb5903de97e4f6e0b618cae1a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -10799,7 +10890,8 @@
       "yc-lynks"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-lynks"
   },
   {
     "id": "plugandplay-lumenora",
@@ -11176,7 +11268,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adit Gupta",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/guptaadit/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1610071607/fjndsvbc5fkgsk7qgiiu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Tom Falzani",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/tom-falzani/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1610072040/za2mzurcbeluagollmtd.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lula-delivery/",
       "twitter": "https://twitter.com/lula_delivery",
@@ -11197,7 +11303,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "lulacommerce.com"
+    "websiteMovedTo": "lulacommerce.com",
+    "foundersFrom": "sosv-lula-inc"
   },
   {
     "id": "plugandplay-omnix-ia-corp",
@@ -11958,7 +12065,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Behrens Wu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Diez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Simon Kreuz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shippo",
       "twitter": "https://x.com/shippo",
@@ -11978,7 +12101,8 @@
       "500-popout"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-popout"
   },
   {
     "id": "plugandplay-ship2myid",
@@ -12113,7 +12237,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Ghaith",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -12136,6 +12266,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",
@@ -12406,7 +12537,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Devon Copley",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Prasad Balasubramanian",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Stefan Hesse",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/avatour",
       "twitter": "https://x.com/avatour360",
@@ -12427,7 +12574,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "avatour.com"
+    "websiteMovedTo": "avatour.com",
+    "foundersFrom": "500-avatour-imeve"
   },
   {
     "id": "plugandplay-turbodega",
@@ -12801,7 +12949,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hendrik Roosna",
+        "role": "Founder",
+        "linkedin": "https://ee.linkedin.com/in/hroosna",
+        "bio": "Founder of Upgraded and Fairown Finance (www.fairown.com). Demystifying subscription economy.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72bb51f173c4418e411577a71d0f8155fa7208ba.jpg",
+        "active": false
+      },
+      {
+        "name": "JR Rahn",
+        "role": "Founder",
+        "linkedin": "https://sg.linkedin.com/in/jamonr",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bdeec9bd1aae9b0498b7b0a9b3f91ffa2d9e262b.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/upgraded-technologies",
       "twitter": "https://x.com/upgraded_tech",
@@ -12821,7 +12985,8 @@
       "yc-upgraded"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-upgraded"
   },
   {
     "id": "plugandplay-cloudfret",
@@ -13426,7 +13591,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mansour Alhmaid",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -13446,7 +13617,8 @@
       "500-equiptal"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-equiptal"
   },
   {
     "id": "plugandplay-sabipay-dba-pastel-africa",
@@ -15109,7 +15281,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Akle Carranza",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/daniel-akle",
+        "twitter": "https://twitter.com/DAKCAR",
+        "bio": "CEO at Trebu - CEO at Roxels - Mexico GM at Branch - Stanford MBA",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e9c59fda214964627dfb449c2a032cb1401cc241.jpg"
+      },
+      {
+        "name": "Antonio Longoria",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antoniolongoria/",
+        "bio": "CTO at Roxels & trebu Mechanical Engineer by training Self-taught full-stack developer Co-founder of Skysset",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3df50c8b42fb0bb493d433868bca018a64bdafe7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/trebu-ai",
       "twitter": "",
@@ -15129,7 +15317,8 @@
       "yc-trebu"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-trebu"
   },
   {
     "id": "plugandplay-unbound-potential",
@@ -15378,7 +15567,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kazuo Ishigame",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Naomi Kurahara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Noriyuki Okada",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -15400,7 +15605,8 @@
       "jstartup-infostellar"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-infostellar"
   },
   {
     "id": "plugandplay-hacobu",
@@ -15638,7 +15844,7 @@
     "id": "plugandplay-grip-inc",
     "source": "plugandplay",
     "name": "GRIP Inc.",
-    "description": "クレーンゲームを使った遊べるコマースサービス",
+    "description": "Shopping as a game: a store you play through online claw machines.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/%E3%83%AD%E3%82%B4.png?Expires=1776776683&Signature=iTdxbTzfBcbEnL1SQOI8LfQkk-PF~8rOCwnx2r9NEe7Yqz8bLZHYpptI2Ac~WyAaHGEUGgw7CSm4jT~W5u94ZwzYOryaLRGmVg1EfRdHZiKF2U9iRIybHzjr3SiPJnxBR6WeMoHdI-Fvjj~CD7pJ3LeZiEelj-9GfoDICTN33yGYFBQKHmF3U-5iBsICkwREIppcyMlVZ1Do~DZKnBAcDrMNlYIokzsy4vkxHgE1i9xnmuzzJ~fZsVszu8fZaM30wPqcv~y-pmE8SoiAkfD8yyTne~dkdo6WscRx31ch4BRKaRytGZ6O7mkKMLXeFPyl-UEfQ3SHF9IyU4oP9RdCww__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.grip-inc.co",
     "location": "Japan",
@@ -15669,7 +15875,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "クレーンゲームを使った遊べるコマースサービス"
   },
   {
     "id": "plugandplay-atta-inc",
@@ -16032,7 +16239,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Wayland Zhuo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shungo Arai",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hajime Hajime Hirose",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alphaus",
       "twitter": "https://x.com/alphauscloud",
@@ -16052,7 +16275,8 @@
       "500-alphaus"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-alphaus"
   },
   {
     "id": "plugandplay-cellid-inc",
@@ -16137,7 +16361,7 @@
     "id": "plugandplay-sceneryscent",
     "source": "plugandplay",
     "name": "SceneryScent",
-    "description": "夢と感動の「記憶」を作る香り空間演出。",
+    "description": "Scents for spaces that make moments memorable.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/SceneryScent%E3%83%AD%E3%82%B4%E5%B1%B1%E7%B7%A8.png?Expires=1776777709&Signature=ai3qHOAsvMi4l-5b-JVT15EZ-zjFxnzVa9fPbrPUvNdDKgdKTl2f7V4NUjvBkndelWfXjs61r7g4yPCFlMhsAsqUiVTM9-RrTwV~2gLBH76ICnQfEbPOzrOcyrgobmiGbxcm0p8Ltht3OpToh0Ysak1d64XIGLW~auSTXJa2s~sL2FQZIhWaI7FuQdUicRfCo5czcCqfNN0fD3ZEGVpEIMR7jMJ~1CNAwyJzjG-bBOHmYcdrhOYqr2IGPJDVgymHF9rKcX564wznNAyRItgHnHI9hmAXYucMYkiPQyCN-PLLqCxq3aDFdcVT0krMnYq6EyROGgRyP3dJLtBq5-XHfw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.sceneryscent.com",
     "location": "Japan",
@@ -16168,7 +16392,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "夢と感動の「記憶」を作る香り空間演出。"
   },
   {
     "id": "plugandplay-goyoh-inc",
@@ -16929,7 +17154,7 @@
     "id": "plugandplay-hmcomm-inc",
     "source": "plugandplay",
     "name": "Hmcomm Inc.",
-    "description": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning / 音声や環境音などの音をディープラーニングを用いて可視化するプラットフォームソリューションを提供",
+    "description": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning",
     "logo": "https://cdn.playbook.vc/media/thumbnails/8ea45a123cbdc7349753_ZUx1WW6?Expires=1776779389&Signature=mTA4oOfhUEw9NqqgfyPOMMeNnk2kndZxoQkovXcnq7EhRlepC0jNekIcJEO3KNDNlV~9IEzcxsgjUKOBfKdRwp3rZpjyDfO7j-Sd6IB0~X8O2aUejjqhangB-jbBQUUO~sCaEekWXKrFD~BnwAtYy0uRe59B7JpdCXs-TzMF~23tBmhqR01BBM69WnVa5SRFmZ3GfORbDf2k5L4vyPCLlk6nzXQYH9K2TLy-qMkyF45ZUCJkub-3fUj48miYIhHirvPdHIyh22P9FMS8wR86WeWD-fhK2icR5ldO6sodpaiSg6~5e3vzeJRYlo2AqTvQLyfXDmGd3a0nmYeb-vsMww__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://hmcom.co.jp/",
     "location": "Japan",
@@ -16960,13 +17185,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning / 音声や環境音などの音をディープラーニングを用いて可視化するプラットフォームソリューションを提供"
   },
   {
     "id": "plugandplay-code-meee-inc",
     "source": "plugandplay",
     "name": "CODE Meee Inc.",
-    "description": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser / 各ユーザーにパーソナライズされたアロマを自宅へ届け、IoT型ディフューザーを通じて香り体験を提供する",
+    "description": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser",
     "logo": "https://cdn.playbook.vc/media/thumbnails/fpoe3z5o8oxsuhkrkmsl_OrDQoVD?Expires=1776779456&Signature=hOSim3i14ZtXaLb7uA-a5pyCj5ekMEqn5Ju6IdB3~O3TTLMmrpuWtQYTcyJCbf2ck-6qZkcnZ3659Mm8J8fxjjaefGu9a~2GEyaUZ46IeGr9trh5MbbnX3bRSdjmqBI-Z82vxNY7D2UpnZSxsqwqnhpjPrScS-Ws6XX03mew6-IKIwpDPHuAWoGLrWKmvtP60tPB0k7xSKoC2iiA2Kpjn~cO8L4B6k3BFzVokU3xFg1XjtciayRKkSKQ~nNaKHjt48q0WBTn0yaPh3eLo7iE9mVo9KGLCF6~tVATe9oWrM4GPDLCKdGj-n0m92AivcwVZ~4EVYwaGF7IPaxnpQ~UMQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.codemeee.com/",
     "location": "Japan",
@@ -16997,13 +17223,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser / 各ユーザーにパーソナライズされたアロマを自宅へ届け、IoT型ディフューザーを通じて香り体験を提供する"
   },
   {
     "id": "plugandplay-tailor-works-inc",
     "source": "plugandplay",
     "name": "Tailor Works Inc.",
-    "description": "Supporting industrial activity and ecosystem creation through mutual assistance communities by providing community apps and supporting accompaniment / コミュニティアプリの提供と伴走支援で、共助型コミュニティを通じた産業活性・エコシステム作りをサポート",
+    "description": "Supporting industrial activity and ecosystem creation through mutual assistance communities by providing community apps and supporting accompaniment",
     "logo": "https://cdn.playbook.vc/media/thumbnails/uqfvco8ijq48u6vu7ne5_PmIP1aC?Expires=1776779524&Signature=TvCWeddJdukX12KCIGb~mylcnFbmh7of97bzPsLqdZLPzCvFOvQNkqXMTFlDd7E58Rh~NqQfX~DbcS4rFn-7LMexZOJpw5RtVXcd3FK~42tFeRnafff96PHLHkjb5-2gXcTEz4-GfHVFXUgtYf-so3K1-zcQZj~8JIhnKC72K1ykgc1r~d~rSwk43oI6bVM20D7Mx95~Qgm6CX-L7g2a8dLTYOBnn-BE7drLUp0b-le1VsYoIGjbzDi~rd~0uXKq63lNszcxP5mdiFGgn41jaOC5FQf4-8rH2xombNusYSUT5dh~tglg~fMhg~M-uE3Km8rBbTpvREMar9AslBx0dA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://corp.tailorworks.com/",
     "location": "Japan",
@@ -17034,13 +17261,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Supporting industrial activity and ecosystem creation through mutual assistance communities by providing community apps and supporting accompaniment / コミュニティアプリの提供と伴走支援で、共助型コミュニティを通じた産業活性・エコシステム作りをサポート"
   },
   {
     "id": "plugandplay-sensing",
     "source": "plugandplay",
     "name": "SENSING",
-    "description": "Developed a camera (due to complexion recognition) non -contact vital sensing, emotional analysis algorithm / カメラ（顔色素認識による）非接触バイタルセンシング、感情分析アルゴリズムを開発",
+    "description": "Developed a camera (due to complexion recognition) non -contact vital sensing, emotional analysis algorithm",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://sensing-art.com",
     "location": "Japan",
@@ -17071,13 +17299,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developed a camera (due to complexion recognition) non -contact vital sensing, emotional analysis algorithm / カメラ（顔色素認識による）非接触バイタルセンシング、感情分析アルゴリズムを開発"
   },
   {
     "id": "plugandplay-spark-neuro-japan",
     "source": "plugandplay",
     "name": "SPARK Neuro Japan",
-    "description": "A service that uses biological data such as brain waves to visualize viewers' reactions to content with \"attention\" and \"emotional ups and downs\" / 脳波などの生体データを用いて、コンテンツへの視聴者の反応を「注目度」と「感情の起伏」で可視化するサービス",
+    "description": "A service that uses biological data such as brain waves to visualize viewers' reactions to content with \"attention\" and \"emotional ups and downs\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/lfjmfgbmbinsjmgvww2i_H639C1K?Expires=1776779981&Signature=ocPe5bQxBiWvq4gyyLVQ5slx1ix5aX9o~X3zK8N7OoWtycW9ohEx2ueRN6gaAVsN6VGrFpJYPVzhcZY35xWG3TKDleQBlu7xDa9XxA0v68QvMtiptmkYF4j~5djxraa8PbZzVa6yFtCbkQWc~8Z-sZGuAFmFHK5aCQU7~P671mR1LBCi6QyTINCSQ0h~GQ38LTfJ8NVR-z-t00Yz8GwxsOQpXP4DfgsW8Wsd7leRtbpGoaMNwkliVt7eQdjxtCLE-OarUMBp8bmeNzf7Mw0PJk~99PXxRpmG0LGvQ8AKXwVKg5~PhDLpEZe0sRDSymeMqtHOZQL~E0QuZJ5rYNlmuQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://sparkneuro.jp",
     "location": "Japan",
@@ -17108,13 +17337,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "A service that uses biological data such as brain waves to visualize viewers' reactions to content with \"attention\" and \"emotional ups and downs\" / 脳波などの生体データを用いて、コンテンツへの視聴者の反応を「注目度」と「感情の起伏」で可視化するサービス"
   },
   {
     "id": "plugandplay-x-locations-inc",
     "source": "plugandplay",
     "name": "X-Locations Inc.",
-    "description": "Location information Big data is high -speed analysis and provides services that can be used for marketing and business strategy planning / 位置情報ビックデータを高速解析し、マーケティング・事業戦略立案に活用可能なサービスを開発・提供",
+    "description": "Location information Big data is high -speed analysis and provides services that can be used for marketing and business strategy planning",
     "logo": "https://cdn.playbook.vc/media/thumbnails/84f065090e311646b958_H4G8dEy?Expires=1776780025&Signature=c3mKN7eHDiuqQop1H~RcTw8AOG88icWObQqU4sRbKJJ8rFzs1jfsQFuf5NKEurroVB0lLdQcgQpAv7kSIbVDBHRNpjx6p-gtV33E48djD3l56mxcnlyVkwXNeXT1LeQ9FrLlyhWA36SeN3ZUjI3MnYrL7vnD5ax3wFCurGo92xXprg6cvG1LHHOvB0MIQvOkssALMHAn~yRo6-FebZKN3TqZ3kxPMRljwVUv~GHjOJ75eVVxgSF7iySAy13uUJOgaOnTlIAAn8CrKcNCrrhAqvPhN7OEB0fi41Xu4DAsySoMcuxg40YBa414PK2dO5PQQgB2QNrvMIdmesWAvq96NQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.x-locations.com/",
     "location": "Japan",
@@ -17145,13 +17375,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Location information Big data is high -speed analysis and provides services that can be used for marketing and business strategy planning / 位置情報ビックデータを高速解析し、マーケティング・事業戦略立案に活用可能なサービスを開発・提供"
   },
   {
     "id": "plugandplay-pixie-dust-technologies-inc",
     "source": "plugandplay",
     "name": "Pixie Dust Technologies, Inc.",
-    "description": "Research and development of various products to form the optimal relationship between computers and humans or things / 計算機とヒトあるいはモノの最適な関係性を形作るための各種プロダクトを研究・開発",
+    "description": "Research and development of various products to form the optimal relationship between computers and humans or things",
     "logo": "https://cdn.playbook.vc/media/thumbnails/jsujiqus6ioyc4dpwwks_P6CVhhj?Expires=1776780053&Signature=fjbnRjepxXF2RNptfbOxtV-5iLi5Fah70C~b2X1ulmXknPd3rMGA8wInicNxMl~pIfX09ZnMCuRTj2D5wzSuFeYsVRTHk01Uf3gTHVZxQvqBR-IsMFjj~Wi2uj0l-egZNKoCBXcnarMOxK7cPzwEXSotsO2IRF-1ZlcPIgPf4WBe7G4J43t2hw9OEQBgJwlmW7Lw6GCeX-CF0h8GFRR5MtRLnIci4aqpxaNgye7x-szEt52cz8Jc1Z7-BvyL-~klvrJFkWvr3JQa1pZozWjPkJdr66GK8w6nqKrzDdBVz51zUFXNp8xJMz2s4dKOMFh3d9TpLWBePsS6vcVhmgzrPg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://pixiedusttech.com/",
     "location": "Japan",
@@ -17185,6 +17416,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "Research and development of various products to form the optimal relationship between computers and humans or things / 計算機とヒトあるいはモノの最適な関係性を形作るための各種プロダクトを研究・開発",
     "sameAs": [
       "jstartup-pixie-dust-technologies-inc"
     ]
@@ -17193,7 +17425,7 @@
     "id": "plugandplay-apto-inc",
     "source": "plugandplay",
     "name": "APTO, Inc.",
-    "description": "Providing HARBEST, which can quickly and high quality data creation work that becomes a bottleneck in AI development / AI開発でボトルネックになるデータ作成作業を素早く低コスト・高品質に実施できるharBestを提供",
+    "description": "Providing HARBEST, which can quickly and high quality data creation work that becomes a bottleneck in AI development",
     "logo": "https://cdn.playbook.vc/media/thumbnails/hftoga3hcnv5yvobywtw_7aFsPrA?Expires=1776780184&Signature=S3Cv5U3TJGorjmp-ltZa1kt6hy37HzjY4dkLVqMElVx0btmPbzSCpPvdfb1hw-svP3g~jH-8XGhE56uMaY2b-VWoBdXk5UOljAL9080WfeWZCUh7qrQKnJES5LKgMr319u0nKl5ZBjBEPG7HVdOJa0SYaxg3oU83mIdDjZSRZb4ISnXNqUeOuoJQhEUfJ-WFSfEM1uZ1602xYE3cfTGeL2mRDJVVLm~hgrexLRgUFtCKu1LskDNWCKCFLrEffIgn8a3ngoxuK8y9L2ZXzdqWDba~055TuInFzoj~HqEQazT5zEDVNfu8wCIGGljhtUkclDdWmxbwErBBLa4~o1ERUA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://apto.co.jp/",
     "location": "Japan",
@@ -17224,13 +17456,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing HARBEST, which can quickly and high quality data creation work that becomes a bottleneck in AI development / AI開発でボトルネックになるデータ作成作業を素早く低コスト・高品質に実施できるharBestを提供"
   },
   {
     "id": "plugandplay-serendious-inc",
     "source": "plugandplay",
     "name": "Serendious, Inc.",
-    "description": "Providing the artist creator and the exhibition and sales matching service \"Serendious\" / アーティスト・クリエイターと展示販売スペースのマッチングサービス「SERENDIOUS（セレンディアス）」を提供",
+    "description": "Providing the artist creator and the exhibition and sales matching service \"Serendious\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ha6hg2cjbldaomx4skbc_3qIbFzs?Expires=1776780245&Signature=jCPvtnf~GXGd4xv9enn5NO88j~z8H651c01JOBdnpq0Ui-iGo6HJVqN07yhV-s2yLXa8~gITCSJLGkRtIygWyTIbFxjtxwCLmjApPonHh5j-fMDYKuvjECvXs-jZ7q6GMssflO0RQAmV5vBfHzwVWewnt4beAWoPu36zFg6SO~7uQ0~H7gC17NKbIgvwDCTs2HZt5piOM~lTB5FhQhEdIRrKa8j5FMTFo18LfzbXVc9ZWbNzyf8nVZyzhehwWNcwukUyY1WANfSAXvXZDig5gQ5oben93Cfd4BtSeumgB22paJsTTDgY6iVNuakJ~lFwyHI5eL1cBVxc5tCX0zuI8w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.serendious.com/",
     "location": "Japan",
@@ -17261,13 +17494,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing the artist creator and the exhibition and sales matching service \"Serendious\" / アーティスト・クリエイターと展示販売スペースのマッチングサービス「SERENDIOUS（セレンディアス）」を提供"
   },
   {
     "id": "plugandplay-astroflash-inc",
     "source": "plugandplay",
     "name": "ASTROFLASH Inc.",
-    "description": "Manufacture, operation, and development of artificial satellites that can be controlled at the individual level / 個人レベルでコントロール可能な人工衛星の製造・運用・開発",
+    "description": "Manufacture, operation, and development of artificial satellites that can be controlled at the individual level",
     "logo": "https://cdn.playbook.vc/media/thumbnails/11dc62112c37f27b52af_yC99jd8?Expires=1776780251&Signature=eLmu1vNh0bzrNjM1TlVlB2SHoWFWjbep5P8eSl7fZlduMdPLEBTDiltl0IhC56jWPwD2md6kBf4dGp8PUSx77RGqnynrkq~BUa1D-opQxZJnVKLiGgKy-m3E4xbBMZVkIpAIQOceJuAmsJSpIB0VDI09ob8WR-E-Hy0rftxtThGKciXCVtXw2e5u~Ip7A9CmmDJBM8CEAA4gqT3MhtAzqYNaBWpUbILRgqGxnIymYgLo~39AEHu7705ueMNJ6JRhY-uADjDsgAqVlSoSxoYE2Nxhe~brmPFdYAs6af2DCyHkz0sFrzziHgNwdcdURewjvFY3FSQZxsSDAo7Ic1PlCA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.astroflash.co.jp/",
     "location": "Japan",
@@ -17298,7 +17532,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Manufacture, operation, and development of artificial satellites that can be controlled at the individual level / 個人レベルでコントロール可能な人工衛星の製造・運用・開発"
   },
   {
     "id": "plugandplay-cbcloud",
@@ -17710,7 +17945,7 @@
   {
     "id": "plugandplay-unknown-mono-revo-co-jp",
     "source": "plugandplay",
-    "name": "ものレボ株式会社",
+    "name": "ものレボ",
     "description": "mono-revo provide various services that support the improvement of productivity through the automation and IT.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/fa9b183fe5035788470f_xiTM86s?Expires=1776783338&Signature=hif5vMvaxTDcWtl3J7G~5ES8ZU2PF0BhZ68uP~upsdl79fHGosoAea~edAvpU7DniaZpiT1V54eqXCoRgAFvbz1o5mLZzpsfRNjb5CcNc7nrwdpnstQq6pBRLtqU9nqUcM~q~JFKXLcmY8pf8kjszCJ1QfI2eKCosZa9-8uI7TAxKC3XN8LSpA4sC~pXnBbZ3LBMiZvvP8mnrEu-9587BLYSckrZ8gxV0zsA2sIQhbhH7j1U5~FqmelZDgdVk2b9VYwKUhPszhwasFax40W9gddYhuRJzQEYIKH8XKcgc1YiKna7Y5SIV24Rh-dYUQF7W68OJ09WNB7wwRHupkJZVw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.mono-revo.co.jp/",
@@ -18011,7 +18246,7 @@
   {
     "id": "plugandplay-unknown-e-logit-com",
     "source": "plugandplay",
-    "name": "株式会社イー・ロジット",
+    "name": "イー・ロジット",
     "description": "No1 fulfillment service company for eCommerce companies in Japan, based on excellent logistics services",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ep1dleojyofqlyf7etxm_8mc7Dir.jpg?Expires=1776785938&Signature=KTocFpqnce0vVKX8bOGhccateii2t60AK5ct50WTTV2B0UGZ5eA1SfmjT5qlbFS-klmeXxCUstHJZVtt9fh4jCcxVUiagFFXzCe4cWMViXRWDeR-p40wa4rAmi9RvwfhZss6uiGUJevG4fD1O6mJsipR2rfpPgNRuY781iDehrggiRRiN0amKk7GrPmBsV3qNVSQTmIpp4zBn~taitZZQAJl5SmDWOAUK8rV9buS5v7DwBp~cPZlWdH81VD~wfhdaxLvGNhOK~iNqgVryKUlQkkT~119yHv2bbxvW9LIOw~CLAbzGBK3TMZQRVTNLb5ct9cpfNifSy45aJb2EnRMXw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.e-logit.com/",
@@ -18627,7 +18862,7 @@
     "id": "plugandplay-field-ai-inc",
     "source": "plugandplay",
     "name": "Field AI, Inc.",
-    "description": "デジタルツインと予測モデルにより、再エネ発電所の発電損失と故障予兆を検知し、運用判断まで支援する。",
+    "description": "",
     "logo": "https://cdn.playbook.vc/media/thumbnails/FieldAI.jpg?Expires=1796176013&Signature=UTk9rbOXGSP3nEPziYNhK7VG2AiDcOWCu8rx41m5o2zY2SGewlxcEaNe20rVB9jetptTpROyr4cannuy3RhdzPQ79dz~sN4WSQ1bzg3wNNhldZ2HRNEYj43s6zYReL8BWEgQeFUQkE2zGbAW3GlHLeHZXnS3GaS~rPdBMQCOMfBR0WyHLNvtErFeyhIFGsvz~wdwc1wpbSrQ1uAqssrF697OpuZiFm7SFJUdms~teV0V9~Vw6YIdtsONUwRI4ORcstc4RjjJK-jovi2Nq94HYd8Rn5G8505FLE9WTCJ5CKF~ZzLczfkxuIyHo-Sj89NSn38B6us3fj0m~pewOOVeVg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://fieldai.com/",
     "location": "United States",
@@ -18977,7 +19212,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amel Abid",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/blassa/",
       "twitter": "",
@@ -18995,7 +19236,8 @@
       "500-blassa-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-blassa-inc"
   },
   {
     "id": "cdl-bluenode",
@@ -19315,7 +19557,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kushal Byatnal",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kushal-byatnal-92a33085/",
+        "twitter": "https://twitter.com/kushalbyatnal",
+        "bio": "2x technical founder interested in making it easy to build internal tools. Previously, I worked as an early engineer at Brex and then cofounded Stir, a creator fintech company that grew to hundreds of millions in payment volume.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ffbc77035467f2a55670b375c631a97cd63d9abd.jpg"
+      },
+      {
+        "name": "Eli Badgio",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eli-badgio/",
+        "twitter": "https://twitter.com/ebadgio_",
+        "bio": "Co-founder @ Extend",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e76a78dbd63d57a5bf1aa189fc87146d3990faa.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/extend-app",
       "twitter": "https://x.com/extendHQ",
@@ -19333,7 +19592,8 @@
       "yc-extend"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-extend"
   },
   {
     "id": "cdl-femtum",
@@ -20028,7 +20288,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon King",
+        "role": "COW-FOUNDER & CEO",
+        "linkedin": "https://www.linkedin.com/in/jonathanjking/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1584999520/iekn8eteafopuvl8yxkh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/milk-moovement",
       "twitter": "https://twitter.com/MilkMoovement",
@@ -20048,7 +20316,8 @@
       "sosv-milk-moovement"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-milk-moovement"
   },
   {
     "id": "cdl-monoceros",
@@ -21078,7 +21347,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jamie Gull",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jamie-gull/",
+        "twitter": "https://twitter.com/jamiegull",
+        "bio": "Jamie graduated from Stanford University with bachelor's and master's degree in Aerospace Engineering. He then joined Scaled Composites as an aircraft design engineer Jamie then moved to SpaceX where he was the responsible engineer on the aft thermal shield of the Falcon 9 rocket that enabled the first hypersonic reentry of an orbital rocket and reuse of the first stage. He now runs Wave Function Ventures, investing in early stage hardware.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f5f0d888e28ab071586ae788e521a52bb3ddef3.jpg"
+      },
+      {
+        "name": "Evan Mucasey",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/evan-mucasey-878655108/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f653bb3243708ec83a35230d8eb92a0bd2621ff.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/talyn-air",
       "twitter": "https://x.com/TalynAir",
@@ -21097,7 +21381,8 @@
       "yc-talyn-air"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-talyn-air"
   },
   {
     "id": "cdl-tariff-sense",
@@ -21792,7 +22077,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anantha Peramuna",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/anantha-peramuna-ph-d-b6426661/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1588163575/qvgwduhnyvflu3qyr2ar.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Hansol Bae",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/hansol-bae-a078aa90/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1586795344/ck0jscrrr2an8bp2sibt.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alex Ingrisano",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/agarciaingrisano/",
+        "twitter": "https://twitter.com/AlexIngrisano",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1587367213/rjt6psgcphopxsohf7p2.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/naturepreserve/",
       "twitter": "",
@@ -21808,7 +22113,8 @@
     ],
     "sameAs": [
       "sosv-nature-preserve"
-    ]
+    ],
+    "foundersFrom": "sosv-nature-preserve"
   },
   {
     "id": "startupwiseguys-neolink",

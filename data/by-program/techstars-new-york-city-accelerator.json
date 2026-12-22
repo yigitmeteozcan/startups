@@ -529,7 +529,29 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-03-05",
+        "stage": "Series B",
+        "amountEur": 31800000,
+        "investors": [
+          "Felicis Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DC6A33D2-0F60-4FC5-FC83-08D91092C887"
+      },
+      {
+        "date": "2017-09-29",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Arthur Ventures",
+          "Galvanize",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/D2CB93C1-D3DF-45B7-FC82-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-plated",
@@ -2231,7 +2253,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Duffy",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2906237",
       "twitter": "https://twitter.com/pathgather",
@@ -2249,7 +2277,8 @@
     ],
     "sameAs": [
       "founderinstitute-pathgather"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-pathgather"
   },
   {
     "id": "techstars-geopipe",
@@ -3418,7 +3447,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Paley",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dave Goldberg",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joe Coleman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Flanagan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shane Snow",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pearl Collings",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/contently",
       "twitter": "https://twitter.com/contently",
@@ -3438,7 +3498,8 @@
       "500-contently"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-contently"
   },
   {
     "id": "techstars-lua",
@@ -3772,7 +3833,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Sosa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/1387947",
       "twitter": "https://twitter.com/immersivelabs",
@@ -3792,7 +3859,8 @@
       "500-wiji"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-wiji"
   },
   {
     "id": "techstars-vectis-ai",
@@ -5030,7 +5098,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Mohamed",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/smart-bricks",
       "twitter": "",
@@ -5052,7 +5126,8 @@
       "speedrun-smart-bricks"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-smart-bricks"
   },
   {
     "id": "techstars-nee-ai",

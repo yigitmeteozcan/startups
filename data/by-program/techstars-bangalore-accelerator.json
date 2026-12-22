@@ -362,7 +362,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vijay Anand Bhagavatula",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vijay-anand-bhagavatula-09b4863/",
+        "bio": "20+ yrs in I-Banking, Strategy/ M&A and P&L roles. Incubated new ventures with ~$300Mn investments. Sloan Fellow from London Business School.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c04129101de78fd0f868f243be036f006f7a874f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/odwen",
       "twitter": "https://twitter.com/odwen6",
@@ -382,7 +390,8 @@
       "yc-odwen"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-odwen"
   },
   {
     "id": "techstars-lightwing",

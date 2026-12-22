@@ -1,0 +1,53 @@
+// What we put right on the records of the portfolios, after their own clean-up.
+//
+//   data/corrections.json    single facts that are wrong at the source, each with
+//                            the reason. A correction only replaces the text it
+//                            was made for: when the source repairs its page, the
+//                            source counts again.
+//   data/translations.json   descriptions a source has only in another language,
+//                            the original text -> English. What the source wrote
+//                            stays on the record as `descriptionOriginal`.
+
+const CORRECTIONS = require('./data/corrections.json');
+const TRANSLATIONS = new Map(Object.entries(require('./data/translations.json')).map(([k, v]) => [flat(k), v]));
+
+function flat(s) { return String(s || '').replace(/\s+/g, ' ').trim(); }
+
+const OTHER = /[\u3000-\u30ff\u3400-\u9fff\uac00-\ud7af\uff00-\uffef\u0400-\u04ff\u0600-\u06ff\u0e00-\u0e7f]/g;
+const share = (s) => (s.match(OTHER) || []).length / Math.max(1, s.replace(/\s/g, '').length);
+const isEnglish = (s) => s.length > 14 && /\s/.test(s) && share(s) < 0.05 && !/[\u3040-\u30ff\u3400-\u9fff]{2}/.test(s);
+
+// "Tidal power with a pendulum / 振り子を使った…": the English half.
+function englishHalf(text) {
+  let left = '', right = '';
+  for (const m of text.matchAll(/\s*[/|]\s*|\s+(?=[\u3000-\u30ff\u3400-\u9fff])/g)) {
+    const a = text.slice(0, m.index).trim(), b = text.slice(m.index + m[0].length).trim();
+    if (isEnglish(a) && share(b) > 0.35) left = a;
+    else if (!left && !right && isEnglish(b) && share(a) > 0.35) right = b;
+  }
+  if (!left && !right) { // one sentence after the other, without a mark between
+    const at = text.slice(0, text.search(/[\u3040-\u30ff\u3400-\u9fff]/)).match(/^.*[.!?](?=\s)/);
+    if (at && isEnglish(at[0]) && share(text.slice(at[0].length)) > 0.35) left = at[0];
+  }
+  return (left || right).replace(/(\w) -(\w)/g, '$1-$2');
+}
+
+function toEnglish(description) {
+  const text = flat(description);
+  if (!text) return '';
+  return TRANSLATIONS.get(text) || (share(text) > 0.1 ? englishHalf(text) : '');
+}
+
+const byId = new Map();
+for (const x of CORRECTIONS) { if (!byId.has(x.id)) byId.set(x.id, []); byId.get(x.id).push(x); }
+
+function correct(companies) {
+  for (const c of companies) {
+    for (const x of byId.get(c.id) || []) if (x.was ? flat(c[x.field]).startsWith(x.was) : !c[x.field]) c[x.field] = x.now;
+    const english = toEnglish(c.description);
+    if (english) { c.descriptionOriginal = c.description; c.description = english; }
+  }
+  return companies;
+}
+
+module.exports = { correct, toEnglish, englishHalf, CORRECTIONS };

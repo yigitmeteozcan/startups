@@ -762,7 +762,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chandini Jain",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shubh Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/auquan",
       "twitter": "https://twitter.com/tradewithauquan",
@@ -782,6 +793,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -2435,7 +2447,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Evans",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Will Eastcott",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/playcanvas",
       "twitter": "https://twitter.com/playcanvas",
@@ -2455,6 +2478,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -6057,7 +6081,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "team@neurotype.uk"
+    "contactEmail": "team@neurotype.uk",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-11",
+        "title": "Brain Training for Substance Use Disorders",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06870110"
+      }
+    ]
   },
   {
     "id": "techstars-audit-xprt",
@@ -9667,7 +9701,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yaseer Sheriff",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/yaseer-sheriff-14752b18/",
+        "bio": "My co-founders and I ran a software consultancy together, which evolved to focus on RPA. Axiom is a spin-out of that software consultancy and our previous RPA expertise. My background before that was engineering, computer science, automated theorem proving and computational biology (the latter two are surprisingly related). https://yaseersheriff.github.io/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/362950285846090d30c22bbfce09e31dad4f5c84.jpg"
+      },
+      {
+        "name": "Simon Williams",
+        "role": "Founder",
+        "linkedin": "https://uk.linkedin.com/in/simon-williams-20653618",
+        "bio": "I studied Psychology at university but then switched to programming afterwards when I saw that you could get paid for making things on the computer. This makes me a technical person who is also intersted in people and their many odd ways. Founded and ran a moderately successul software engineering and web design consultancy for about 8 years. My co-founders and I founded Axiom after transitioning from that business. I have a big passion for game design theory and making games, too.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2f111a66f0e84075045624fe82f139557b5984ff.jpg"
+      },
+      {
+        "name": "Alex Barlow",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alex-barlow-9b489330/",
+        "twitter": "https://twitter.com/BarlovianAlex",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/633b9ebd183c1f33e40cb8615b2ade85c5876cd0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/axiom-ai",
       "twitter": "https://twitter.com/AxiomRPA",
@@ -9686,7 +9742,8 @@
       "yc-axiom-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-axiom-ai"
   },
   {
     "id": "techstars-cashew-fintech",
@@ -10558,7 +10615,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adam Baker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kim di Centa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/dealpad-io",
       "twitter": "",
@@ -10575,7 +10643,8 @@
     ],
     "sameAs": [
       "500-dealpad"
-    ]
+    ],
+    "foundersFrom": "500-dealpad"
   },
   {
     "id": "techstars-topset-learning",
@@ -34291,7 +34360,17 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-25",
+        "title": "Evaluation of Blood-Based Biomarkers and Remote Cognitive Assessment for Dementia Triage (SANDBOX)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07842029"
+      }
+    ]
   },
   {
     "id": "antler-qeeper",
@@ -34525,7 +34604,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joe Savidge",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/josephsavidge",
+        "bio": "Ex-Palantir pod lead , previous founder and IBanker (for my sins) Now working on augmenting everything post-sales with screen based agents",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0a0a8e4119ec002baded9c0cd6c8318b511cfcba.jpg"
+      },
+      {
+        "name": "Shav Vimalendiran",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/shavvimalendiran/",
+        "twitter": "https://x.com/Shavtge",
+        "bio": "CTO @ SAMMY Labs. Built an institutional trading platform from zero. Ex Quant dev @ algorithmic hedge fund. Published LLM alignment researcher.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0742a8aa539e4ca9004a8f728e3ffb0dcc3410b9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sammylabs",
       "twitter": "",
@@ -34543,7 +34638,8 @@
       "yc-sammy-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sammy-labs"
   },
   {
     "id": "antler-scribe",
@@ -38472,7 +38568,21 @@
       "parallel18-uxcam"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-17",
+        "stage": "Seed",
+        "amountEur": 4418522,
+        "investors": [
+          "Adjacent",
+          "Headline",
+          "Martin Bohringer",
+          "Tobias Balling"
+        ],
+        "url": "https://funding.tech.eu/deals/514F191B-23F6-442F-A4F6-17469022FC5D"
+      }
+    ]
   },
   {
     "id": "500-vennre",
@@ -39765,7 +39875,17 @@
       "investor": "Lakestar"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-05-17",
+        "title": "A Research Study to Explore the Impact of GP Support Via Text Messages to Patients With Asthma and/or COPD",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06419400"
+      }
+    ]
   },
   {
     "id": "ef-nivoda",
@@ -42160,7 +42280,25 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-19",
+        "title": "Detecting Type 2 Diabetes From Voice",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07421921"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-06-24",
+        "title": "Detecting Fatigue From Voice in Generalised Myasthenia Gravis",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07033559"
+      }
+    ]
   },
   {
     "id": "ef-r-grid",
@@ -44454,7 +44592,17 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-10",
+        "title": "Exploring and Validating Biomarkers in Menstrual Blood",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07638085"
+      }
+    ]
   },
   {
     "id": "ef-asteroid",
@@ -46940,7 +47088,17 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-10-22",
+        "title": "Determining the Validity of ThinkSono Guidance for Ultrasound Image Acquisition and Remote Detection",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06652568"
+      }
+    ]
   },
   {
     "id": "ef-moonsift",
@@ -51895,7 +52053,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Gibbs",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Chris Edson",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/besecondnature/",
       "twitter": "",
@@ -51917,6 +52086,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@secondnature.io",
+    "foundersFrom": "500-second-nature",
     "rounds": [
       {
         "date": "2020-02-19",
@@ -53512,7 +53682,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Harry Smith",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/smith-harry/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1604048891/zjnvzwzwlbtbq6nrmirv.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jack Cornes",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/jackcornes/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602728078/u8tztdfmufviygn8tr9l.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hausbots",
       "twitter": "",
@@ -53533,7 +53717,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@hausbots.com"
+    "contactEmail": "info@hausbots.com",
+    "foundersFrom": "sosv-hausbots"
   },
   {
     "id": "plugandplay-satoshipay",
@@ -56726,7 +56911,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Rogers",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/claradotco",
       "twitter": "https://twitter.com/claradotco",
@@ -56749,6 +56940,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -58798,7 +58990,7 @@
     "id": "plugandplay-floatsync-ltd",
     "source": "plugandplay",
     "name": "FloatSync Ltd",
-    "description": "独自の機械式構造と特殊な化学処理液を組み合わせ、オンサイトでの高純度プラスチックリサイクルを実現する",
+    "description": "Recycles plastics to high purity on site, with its own machine design and a special liquid.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c35394b67002-Floatsync_22_colour_qVUbhBl.png?Expires=1780280863&Signature=dQmPAa14p1H8oiEZuhzGV8dnDPoLEvj7K--Tdi4Qcdpxbtvau~lMuBAkb33igfMMoVMpDGmHw7zhanB7LLgGtOqnvL6srozUH1V8SX65UWNX~9TKFO6bD7hgPN0T7l~V5mrPYsLajw3cjICoJVXVyNsYHsEm791qKIQ9tGsGOVUvb~5HJv-xYbphMgi4r1yEekcrYp0Xmm71a8cnK20KQzSEwTliIklOmDo2mGRCvWfT7rwAjI3e0UFSlQCmd3FECq5FY7Z54d-5nlnWpEFOdyFWa~DrzoxafX~RJciZuT8mVs4Hb5WR8BQG5KwzkAEp-dphYlfS2pkKdER42EdgHQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://floatsync.org",
     "location": "United Kingdom",
@@ -58830,6 +59022,7 @@
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "descriptionOriginal": "独自の機械式構造と特殊な化学処理液を組み合わせ、オンサイトでの高純度プラスチックリサイクルを実現する",
     "sameAs": [
       "plugandplay-floatsync"
     ]
@@ -63846,6 +64039,51 @@
     ]
   },
   {
+    "id": "cdl-cytoswim",
+    "source": "cdl",
+    "name": "CytoSwim",
+    "description": "CytoSwim produces sperm selection consumable devices (SpermAlign) that allow IVF providers to quickly and effectively select the very best sperm cells to improve IVF outcomes. SpermAlign selects cells with up to 10x less DNA damage, which has been correlated with lower IVF miscarriage rates. The proprietary microstructure within the single-use, six-centimetre diameter, polymer disk gently selects the healthiest sperm cells without applying any external forces or energy, which can damage fragile cells.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/CytoSwim-Logo.png",
+    "website": "https://www.cytoswim.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/cytoswim/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2021,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-14",
+        "title": "SpermAlign Sperm Separation Device",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232980"
+      }
+    ]
+  },
+  {
     "id": "cdl-digilab",
     "source": "cdl",
     "name": "digiLab",
@@ -64227,6 +64465,15 @@
         ],
         "url": "https://funding.tech.eu/deals/F5261206-DBF7-4B7B-977C-1FC6BC1D3759"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-24",
+        "title": "HyperSnap Surgical System (HSS)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250268"
+      }
     ]
   },
   {
@@ -64361,6 +64608,15 @@
           "Macmillan Cancer Support"
         ],
         "url": "https://funding.tech.eu/deals/8DC93C2D-450F-4263-9DCA-8C2B884D4EFB"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-08-10",
+        "title": "Prostate Core",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253794"
       }
     ]
   },
@@ -64762,7 +65018,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shama Rahman",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/shama-rahman-4a6ba713/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1516223748/f2fgyfkjz36mzup6c6sc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/11520638/",
       "twitter": "https://twitter.com/neurocreate",
@@ -64779,6 +65043,7 @@
     "sameAs": [
       "sosv-neurocreate"
     ],
+    "foundersFrom": "sosv-neurocreate",
     "rounds": [
       {
         "date": "2022-03-15",
@@ -65131,6 +65396,51 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "id": "cdl-oxford-brain-diagnostics",
+    "source": "cdl",
+    "name": "Oxford Brain Diagnostics",
+    "description": "Oxford Brain Diagnostics is a medical imaging company that analyzes brain MRIs to measure the progression of brain-related diseases such as Alzheimer’s.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2020/06/Oxford_Brian_Diagnostics.png",
+    "website": "https://oxfordbraindiagnostics.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/oxford-brain-diagnostics/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2019,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-12-06",
+        "title": "CDM Insights",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240680"
+      }
+    ]
+  },
+  {
     "id": "cdl-oxford-heartbeat",
     "source": "cdl",
     "name": "Oxford Heartbeat",
@@ -65404,7 +65714,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Qasim Akhtar",
+        "role": "Business Development Officer",
+        "linkedin": "https://www.linkedin.com/in/qasimakhtar/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570612951/l1eszxbxd87mn47tl334.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Chris Bullock",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/christopher-bullock-27a36670/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1580123919/y8c6yxbqn3bpqt4bxcc5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Richard Fu",
+        "role": "Medical Director & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/richard-fu-14a79375/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370429/f0dvlyneesme3k9yyev9.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qvbio",
       "twitter": "https://twitter.com/QVBio",
@@ -65421,6 +65751,7 @@
     "sameAs": [
       "sosv-qv-bioelectronics"
     ],
+    "foundersFrom": "sosv-qv-bioelectronics",
     "rounds": [
       {
         "date": "2026-01-22",
@@ -65873,7 +66204,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Frydrych",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/martin-frydrych/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603376548/eqxa5ttngicu4hzar8ie.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alex Greenhalgh",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/alexjgreenhalgh/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602145898/fayjvavqo9tnu8cshe6t.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spintex/",
       "twitter": "https://twitter.com/spintexltd",
@@ -65889,7 +66234,8 @@
     ],
     "sameAs": [
       "sosv-spintex"
-    ]
+    ],
+    "foundersFrom": "sosv-spintex"
   },
   {
     "id": "cdl-stepsize",
@@ -66168,7 +66514,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Reid",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/-jackreid-/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1626085208/ugj9o3apd0tomvhjd0re.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Adam Glen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/dradamglen/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1617720359/da4egugs5xksteh7kiuh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/unicorn-biotechnologies/",
       "twitter": "",
@@ -66184,7 +66544,8 @@
     ],
     "sameAs": [
       "sosv-unicorn-biotechnologies"
-    ]
+    ],
+    "foundersFrom": "sosv-unicorn-biotechnologies"
   },
   {
     "id": "cdl-viridico2-ltd",
@@ -66398,7 +66759,7 @@
     "id": "startx-miicare",
     "source": "startx",
     "name": "MiiCare",
-    "description": "",
+    "description": "The OS of preventative care powered by Monica, the gen-AI wellness coach, who empowers older adults to self-care at home.",
     "logo": "https://startx.com/system/companies/logos/000/001/307/medium/miicare_logo_cropped.png?1744237783",
     "website": "https://www.miicare.com",
     "sourceUrl": "https://startx.com/companies",
@@ -66440,7 +66801,7 @@
     "id": "parallel18-syrona",
     "source": "parallel18",
     "name": "Syrona",
-    "description": "",
+    "description": "Employee benefit for reproductive and hormone health",
     "logo": "",
     "website": "https://syronahealth.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -66460,7 +66821,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anya Roy",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anya-roy-673b0532/",
+        "bio": "Anya is the Co-founder of Syrona Health. She is passionate about the intersection of science & technology, previously being featured on Forbes, Sifted, FT etc. She has experience in Venture Capital and in Genomics, having worked at Goldman Sachs and Illumina. She studied Bioscience at Cambridge University (Christ's College).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1c9618f8a3d771098343b87fd45c6298f5b85119.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/syronahealth",
       "twitter": "https://x.com/SyronaHealth",
@@ -66478,13 +66847,14 @@
       "yc-syrona-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-syrona-health"
   },
   {
     "id": "parallel18-uxcam",
     "source": "parallel18",
     "name": "UXCam",
-    "description": "",
+    "description": "Developer of a user interface experience optimization tool designed to set up and maintain pipelines to gather comprehensive usage data from applications. The company's tool works in the background without any performance penalty and helps to record and analyze user experiences while understanding the problems and bugs in their applications, enabling businesses to understand how users use the product and understand where they get frustrated.",
     "logo": "",
     "website": "https://www.uxcam.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -66504,7 +66874,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kishan Gupta",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Richard Groves",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ux-cam",
       "twitter": "",
@@ -66522,7 +66903,22 @@
       "500-uxcam"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-uxcam",
+    "rounds": [
+      {
+        "date": "2021-11-17",
+        "stage": "Seed",
+        "amountEur": 4418522,
+        "investors": [
+          "Adjacent",
+          "Headline",
+          "Martin Bohringer",
+          "Tobias Balling"
+        ],
+        "url": "https://funding.tech.eu/deals/514F191B-23F6-442F-A4F6-17469022FC5D"
+      }
+    ]
   },
   {
     "id": "era-digital-iron",
@@ -66972,7 +67368,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ciaran Gillen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Salina Brown",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/digital-iron/",
       "twitter": "",
@@ -66989,6 +67396,7 @@
     "sameAs": [
       "era-digital-iron"
     ],
+    "foundersFrom": "era-digital-iron",
     "rounds": [
       {
         "date": "2024-07-08",
@@ -67214,7 +67622,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adil Bouhdadi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/adilbouhdadi/",
+        "bio": "Over his career, Adil has worked within the retail industry across leading luxury fashion companies in Paris, New York, and London. In 2020, he co-founded Autone to help retail & consumer goods businesses scale their performances by accurately understanding, planning and forecasting their sales & operation flows. In his free time, Adil enjoys exploring Italy on the weekend, visiting family in Marrakech, or traveling around Europe.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1130727e88f0ac1ac7f61fa3aacc37cb04a55d06.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hello-autone",
       "twitter": "",
@@ -67234,6 +67650,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-autone",
     "rounds": [
       {
         "date": "2024-10-16",
@@ -67677,7 +68094,32 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nicolas Hourcard",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nicolas-hourcard-cfa-b7349b37/",
+        "twitter": "https://twitter.com/nicolas_hrd",
+        "bio": "Co-founder/CEO at QuestDB.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bc590513f179446e8d515ed72c65325fc50acdb4.jpg"
+      },
+      {
+        "name": "Tancrede Collard",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tancrede-collard-35228926/",
+        "twitter": "https://twitter.com/TancThe",
+        "bio": "Co-founder and head of product at QuestDB. Before that, I was running algorithmic trading desks at banks and cryptocurrency firms.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/32e87775d59972e2b1ae146ed36ca880338b2cb6.jpg",
+        "active": false
+      },
+      {
+        "name": "Vlad Ilyushchenko",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ilyushchenko/",
+        "bio": "Founder, CTO, QuestDB 1997 - 2019 Software Engineer, Electronic Trading",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1582960340135f206839659b3f73cc4c6dbfcc58.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/27032022",
       "twitter": "https://x.com/questdb",
@@ -67696,7 +68138,8 @@
       "yc-questdb"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-questdb"
   },
   {
     "id": "seedcamp-supercede",
@@ -68493,7 +68936,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Steven Hunter",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Huss EL-Sheikh",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -68510,6 +68964,7 @@
     "sameAs": [
       "500-9fin"
     ],
+    "foundersFrom": "500-9fin",
     "rounds": [
       {
         "date": "2026-03-31",
@@ -68734,7 +69189,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matthew Matthew Hann",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eliot Brooks",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hamish Grierson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Livesey",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Christiana McPherson",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/thriva.co",
       "twitter": "https://x.com/thrivahealth",
@@ -68754,6 +69235,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@thriva.co",
+    "foundersFrom": "500-thriva",
     "rounds": [
       {
         "date": "2020-05-25",
@@ -68884,7 +69366,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ben Gateley",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Carrington Smith",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rob O'Donovan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/charliehr",
       "twitter": "https://x.com/JoinCharlie",
@@ -68902,7 +69400,8 @@
       "500-charlie"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-charlie"
   },
   {
     "id": "seedcamp-ai-build",
@@ -69144,7 +69643,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rayhan Rafiq Omar",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sebastien Powell",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Colby Short",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Peter Thum-Bonanno",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -69161,6 +69681,7 @@
     "sameAs": [
       "500-getagent"
     ],
+    "foundersFrom": "500-getagent",
     "rounds": [
       {
         "date": "2019-01-01",
@@ -69568,7 +70089,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rohan Silva",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Watson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tushar Agarwal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hubblehq",
       "twitter": "",
@@ -69586,7 +70123,8 @@
       "500-hubble"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-hubble"
   },
   {
     "id": "seedcamp-elliptic",
@@ -69733,7 +70271,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alari Koppelmaa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kris Hiiemaa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kristian Hiiemaa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kristjan Randma",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/erply",
       "twitter": "https://x.com/erply",
@@ -69751,7 +70310,8 @@
       "500-erply"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-erply"
   },
   {
     "id": "startmate-evidentful",
@@ -73562,7 +74122,62 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-27",
+        "title": "Liver Imaging and Validation of Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07962929"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-24",
+        "title": "Global Reference Ranges - Mexico",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07664982"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-09",
+        "title": "LiverMultiScan (v6.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253413"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-09-10",
+        "title": "Global Reference Ranges - Singapore",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07166471"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-08-01",
+        "title": "Haemdall: Developing a Quantitative MRI Biomarker of Infratentorial Superficial Siderosis of the Central Nervous System",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07098650"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-10-02",
+        "title": "VitruvianScan (v1.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241925"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-03-13",
+        "title": "MRCP+ version 2 (MRCP+ v2)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233930"
+      }
+    ]
   },
   {
     "id": "eic-pragmatic-semiconductor",
@@ -74846,7 +75461,17 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-06-17",
+        "title": "ACHIEVE2 - Safety and Preliminary Efficacy of Intravenous TCB008 in Patients With Relapse or Refractory Acute Myeloid Leukemia (AML) or Myelodysplastic Syndrome (MDS)/AML",
+        "step": "Phase 1",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06463327"
+      }
+    ]
   },
   {
     "id": "eic-tube-tech-international",

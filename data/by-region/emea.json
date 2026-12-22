@@ -568,6 +568,15 @@
         "url": "https://funding.tech.eu/deals/042B4D44-5DF0-483E-BE5A-08D91092C887"
       }
     ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-03-18",
+        "title": "QP-Prostate® CAD",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242683"
+      }
+    ],
     "raiseSoon": {
       "months": 6,
       "chance": 10,
@@ -1369,7 +1378,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adrian Kilian",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/adrian-kilian",
+        "twitter": "https://x.com/thegadak",
+        "bio": "building AI agents for orthopedic planning. ex-dentist and voice actor. we are building a world where every orthopedic surgery is patient-specific and simulated.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/460ecfe0ae63b8503c57e832308834d23fa3f029.jpg"
+      },
+      {
+        "name": "Jorge Padilla Perez",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/jorge-padilla-perez/",
+        "twitter": "https://x.com/padilla_peres",
+        "bio": "Research in AI, XR, and robotics in medicine — now building the foundations of AI for autonomous orthopedic surgeries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bc60aaa459c844ed4e11d41956573c4359cb03bb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mangomedical",
       "twitter": "",
@@ -1390,7 +1416,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "mangomedical.com"
+    "websiteMovedTo": "mangomedical.com",
+    "foundersFrom": "yc-mango-medical"
   },
   {
     "id": "plugandplay-zypl-ai",
@@ -3483,7 +3510,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Gibbs",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Chris Edson",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/besecondnature/",
       "twitter": "",
@@ -3505,6 +3543,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@secondnature.io",
+    "foundersFrom": "500-second-nature",
     "rounds": [
       {
         "date": "2020-02-19",
@@ -4544,7 +4583,32 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maxime Agostini",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maximeago/",
+        "twitter": "https://twitter.com/maximeago?lang=en",
+        "bio": "Maxime Agostini is Sarus cofounder and CEO. He previously cofounded AlephD a ML startup solving publishers monetization challenges. As CEO, he grew the business internationally and led the company up to a successful exit to Verizon Media in 2016. Maxime graduated from Ecole Polytechnique in computer science and physics. He interned at Google and Stanford physics lab.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fa46756d809ae8d17163de13b53cfbecd89efb9.jpg"
+      },
+      {
+        "name": "Nicolas Grislain",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nicolas-grislain/",
+        "twitter": "https://twitter.com/ngrislain",
+        "bio": "Nicolas Grislain is Chief Science Officer at Sarus Technologies. He graduated from École Normale Supérieure de Lyon in Mathematics and Computer Science. Nicolas started his career in economics and finance modeling at the French Treasury and then at Société Générale. He co-founded a first company: AlephD, in 2012, where he was also leading Research and Development. AlephD got acquired by Yahoo in 2016. In 2020 he co-founded Sarus Technologies with the same founding team as AlephD.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db6f560e93e6e0fac031fb035d42806c32f5408b.jpg"
+      },
+      {
+        "name": "Vincent Lepage",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vincent-lepage-064ab41/",
+        "twitter": "https://twitter.com/vincentLep",
+        "bio": "repeat entrepreneur (Sarus is my third startup), former CTO & co-founder Alephd (ML & big data for online advertising, sell-side). Former CPO Owkin (AI for medical research) Love to make things work.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/13bc2f72f65e3df96cc91f1be8cebb51544255ea.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sarus-technologies",
       "twitter": "https://x.com/sarus_tech",
@@ -4566,6 +4630,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sarus",
     "rounds": [
       {
         "date": "2020-04-22",
@@ -5000,7 +5065,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Melissa Bime",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/melissa-jane-bime-b833b5126/",
+        "bio": "Melissa Bime is the co-founder of Infiuss Health. She is a RN, and has got to experience first hand the challenges patients faced across diverse health care settings in Africa. After completing Nursing school, Melissa started INFIUSS, a startup that connects life science companies to patients for clinical research and clinical trials in Africa to help ensure that Africa’s Diverse population is included in global research studies and clinical trials.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a49c788d61b16c3d02e4caf1bbde91ae6c7fe5a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/infiuss",
       "twitter": "https://x.com/infiuss",
@@ -5020,7 +5093,8 @@
       "yc-infiuss-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-infiuss-health"
   },
   {
     "id": "plugandplay-de-novo-dairy",
@@ -5632,6 +5706,29 @@
           "Rives Croissance"
         ],
         "url": "https://funding.tech.eu/deals/0D0F98BA-80EC-4AC0-AB25-A50D9FE85DAE"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-03-30",
+        "title": "Avatar Medical Vision",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253950"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-20",
+        "title": "brAIn Shoulder Positioning",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252665"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-20",
+        "title": "brAIn Shoulder Positioning",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243292"
       }
     ]
   },
@@ -10028,7 +10125,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Ghaith",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -10051,6 +10154,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",
@@ -10470,7 +10574,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Harry Smith",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/smith-harry/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1604048891/zjnvzwzwlbtbq6nrmirv.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Jack Cornes",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/jackcornes/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602728078/u8tztdfmufviygn8tr9l.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hausbots",
       "twitter": "",
@@ -10491,7 +10609,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@hausbots.com"
+    "contactEmail": "info@hausbots.com",
+    "foundersFrom": "sosv-hausbots"
   },
   {
     "id": "plugandplay-brickbro",
@@ -11788,7 +11907,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "waleed Elroby",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fawaterak",
       "twitter": "",
@@ -11808,7 +11933,8 @@
       "500-easypay"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-easypay"
   },
   {
     "id": "plugandplay-sylvera",
@@ -12088,7 +12214,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Agbor Ashumanyi Ako",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/agbor-ashu-068a10111/",
+        "twitter": "https://twitter.com/AAgbor10",
+        "bio": "Medical Doctor with passion for public health and proposing new solutions to improve access to care. Previously consultant for Gates Foundation via Gavi, UNFPA, the World Bank and Plan International.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/872c0a4527122bd14bf1eafa7a0c8919ac8c7d56.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/myHealthlane",
@@ -12106,7 +12241,8 @@
     ],
     "sameAs": [
       "yc-healthlane"
-    ]
+    ],
+    "foundersFrom": "yc-healthlane"
   },
   {
     "id": "plugandplay-payflow",
@@ -12130,7 +12266,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Avinash Sukhwai",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/avinash-sukhwani",
+        "twitter": "https://twitter.com/avinashsukhwani?lang=en",
+        "bio": "Co-founder at Payflow 📱ex-Rocket Internet and ex-BCG 👨‍💻University of Cambridge, MIT and Imperial College London 👨‍🎓 Madrid-based 🇪🇸 I like startups! 🚀",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7c4e5393b32b04b3e8399dfa2ec0d6581c2be4a2.jpg"
+      },
+      {
+        "name": "Benoit Menardo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/benoitmenardo/",
+        "twitter": "https://twitter.com/BMenardo",
+        "bio": "Co-founder at Payflow 🚀 ex-Bain, ex-Rocket Internet 🎓 INSEAD MBA, MIT, Mines Paristech 🌎 Lived in 5 continents and learned 8 languages",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/84cbb012d0aff57b869e1b4053deb27ec2c174f8.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/payflow-es",
       "twitter": "https://x.com/payflow_es",
@@ -12151,6 +12304,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-payflow-payflow-es",
     "rounds": [
       {
         "date": "2025-10-15",
@@ -12847,7 +13001,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dimeji Sofowora",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/dimeji-sofowora-65a20a3b/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a95155cfcd4eb4a553ae60ac26c7f5f7dca3e668.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/11053562",
       "twitter": "https://x.com/HeliumHealth",
@@ -12867,7 +13028,8 @@
       "yc-helium-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-helium-health"
   },
   {
     "id": "plugandplay-arbolus",
@@ -15472,7 +15634,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Victor Gardrinier",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/victor-gardrinier/",
+        "twitter": "https://twitter.com/GrdrVictor",
+        "bio": "Co-founded @SolarMente, 0 to $10M ARR, raised $5M equity from YC, Leonardo di Caprio, Soma & more + $50M debt Next: RL env. + decision traces (I also love memory/context stuff)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/62879769a68077e09027143e08dafbdf82904357.jpg",
+        "active": false
+      },
+      {
+        "name": "Wouter Draijer",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/wouterdraijer",
+        "bio": "Co-founder of SolarMente. Founder of BrutusBoot. Expansion @ Nerdalize, YES!Delft. Lecturer at ESADE MBA. Scaled SolarMente from 0 to $10M ARR; raised $5M in equity and $50M in debt. Angel investor. I also like old motorcycles.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/95e593d436086fd96443dae9cb66ad4dd11f9fd1.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/solarmente",
       "twitter": "",
@@ -15491,6 +15671,7 @@
     "sameAs": [
       "yc-solarmente"
     ],
+    "foundersFrom": "yc-solarmente",
     "rounds": [
       {
         "date": "2024-03-12",
@@ -15525,7 +15706,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Wassim Merheby",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jamil Zablah",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/verofax-limited",
       "twitter": "https://x.com/verofaxltd",
@@ -15545,7 +15737,8 @@
       "500-verofax"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-verofax"
   },
   {
     "id": "plugandplay-bumpa",
@@ -16545,7 +16738,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathan Lau",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qashio/",
       "twitter": "",
@@ -16565,7 +16764,8 @@
       "500-qashio"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-qashio"
   },
   {
     "id": "plugandplay-jobop",
@@ -17239,7 +17439,30 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Antonis Mitropoulos",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antonis-mitropoulos/",
+        "bio": "Antonis is a Co-Founder at HOMLI. Prior to HOMLI, he focused on launching and scaling tech ventures through his work at McKinsey's New York Office, and SoFi's strategy team. He holds an MBA from MIT, and a Master's in Computer Engineering from the National Technical University of Athens.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b6dadb0d310fcaab8d21255b139ccc41db04bbe6.jpg"
+      },
+      {
+        "name": "Tim Ioannidis",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tim-ioannidis/",
+        "twitter": "https://twitter.com/tim_gr",
+        "bio": "Tim is a Co-Founder at HOMLI. Prior to HOMLI, he spent almost a decade working in the fields of finance, machine learning and software development. He was the Co-Founder of a successful software consulting agency and has additionally experience working in quantitative finance with tenures at Morgan Stanley and Ellington Management Group. At HOMLI, he's leading our technology team. He holds a PhD and an MBA from MIT as well as a Master's from the National Technical University of Athens.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/273bcc3ddbb7519d1e8e4c2cf76cda52dd8d55e0.jpg"
+      },
+      {
+        "name": "Nikos Legbelos",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nlegbelos/",
+        "bio": "Nikos is a Co-Founder at HOMLI. Prior to HOMLI, he worked at McKinsey & Company as an Engagement Manager, at Amazon as an Operations Manager in one of the largest fulfillment centers in the US, and at a US engineering firm advising nuclear power plants on safety topics. He holds an MBA from the MIT Sloan School of Management, an MEng in Structural Engineering from MIT, and an MSc in Civil Engineering from the Aristotle University of Thessaloniki.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aa3a1a99b8a0503e65990a45cbe4d4b170791dbe.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/homli",
       "twitter": "",
@@ -17257,7 +17480,8 @@
     ],
     "sameAs": [
       "yc-homli"
-    ]
+    ],
+    "foundersFrom": "yc-homli"
   },
   {
     "id": "plugandplay-vespia",
@@ -17395,7 +17619,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vaibhav Kashyap",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wellxai/",
       "twitter": "",
@@ -17413,7 +17643,8 @@
     ],
     "sameAs": [
       "500-wellxai"
-    ]
+    ],
+    "foundersFrom": "500-wellxai"
   },
   {
     "id": "plugandplay-digified",
@@ -17554,7 +17785,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amir Fardghassemi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -17574,7 +17811,8 @@
       "500-jingle-pay"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-jingle-pay"
   },
   {
     "id": "plugandplay-atem",
@@ -17750,7 +17988,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tobi Ololade",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ololaday/",
+        "twitter": "https://twitter.com/ololaday",
+        "bio": "Tobi Ololade is the Founder and CEO of Dojah. Tobi plays a leading role in driving key strategic initiatives across the global business. Previously he was the CTO of Tradebua, a data and API infrastructure for agriculture finance. Tobi became an entrepreneur in his early days as a student, running a business that served clients in multiple countries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15dd3c795c275a344324ea9c5b8e2b026306e02.jpg"
+      },
+      {
+        "name": "Ayomide Oso",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ayomideoso/",
+        "twitter": "https://www.twitter.com/in/susanspecs/",
+        "bio": "Ayomide is the co-founder and Head of product. Ayomide's tech journey started at Elta Solutions, a dev shop providing a range of services for building digital products. This gave her a good understanding of major problems innovators across the continent face. Ayomide worked on several products, including Ropay (https://ropay.ng/). While at this, she faced similar problem innovators across sectors are dealing with in \"sourcing API's and necessary data\" and decided to solve it once and for all.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbf9f6923f0b5b5cd34773007d390f971718e805.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dojah",
       "twitter": "https://x.com/dojahinc",
@@ -17770,7 +18025,8 @@
       "yc-dojah-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-dojah-inc"
   },
   {
     "id": "plugandplay-noble",
@@ -17794,7 +18050,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomer Biger",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tomer-biger-194a9ba3/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dafa446f5e533ac0a73e406dd0a028ea2466bbf5.jpg",
+        "active": false
+      },
+      {
+        "name": "Moran Mishan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/moran-mishan-9389b640/",
+        "bio": "\"Those who say it can't be done are usually interrupted by others doing it.\" -James Baldwin An experienced software engineer, with strong motivation and capabilities for getting the job done quickly and efficiently. #Coding#Surfing#Kids#Family#Hacking#Beer#sea#Gym#tech",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d14cd3925cf31115ddd72e52a82fed7284b7a13c.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/noble-team",
       "twitter": "https://x.com/BeNobleHQ",
@@ -17812,7 +18084,8 @@
     ],
     "sameAs": [
       "yc-noble"
-    ]
+    ],
+    "foundersFrom": "yc-noble"
   },
   {
     "id": "plugandplay-proofcheck",
@@ -18474,7 +18747,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/amsimcel",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -18485,7 +18758,12 @@
       "country": "Romania"
     },
     "country": "Romania",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-amsimcel"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -19007,7 +19285,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maxwell Obi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maxwellobi/",
+        "bio": "Maxwell is a 2x founder and experienced FinTech entrepreneur. Before Waza, he served as the Global Head of Business at Sendwave (W12) - which got acquired by Worldremit for $500M. While there he navigated partnerships and regulatory relationships in Africa, Asia and Latin America. Prior to that, he was the Co-founder of Amplify, a Nigeria-based FinTech which got acquired by Carbon in 2019. Maxwell has a background in Software Engineering and holds a Degree in Computer Science.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/342a2e097c7b1964a103fb53c687c34aa034a359.jpg"
+      },
+      {
+        "name": "Emmanuel Igbodudu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/emmanuel-igbodudu/",
+        "bio": "Emmanuel is a software engineer with strong experience building financial technology products. Betore Waza, he was a senior engineer at Revolut in London helping to build the vaults product. Prior to Revolut he had held leading roles at Fairmoney, Carbon and TeamApt (now Moneypoint)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/71db6c7173c23fa3d2216cc194de918b449a277d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wazahq",
       "twitter": "https://x.com/waza_hq",
@@ -19028,7 +19321,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@waza.co"
+    "contactEmail": "hello@waza.co",
+    "foundersFrom": "yc-waza"
   },
   {
     "id": "plugandplay-acus",
@@ -19180,7 +19474,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mansour Alhmaid",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -19200,7 +19500,8 @@
       "500-equiptal"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-equiptal"
   },
   {
     "id": "plugandplay-appliedai",
@@ -20500,7 +20801,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Afolabi Abimbola",
+        "role": "Founder & CEO",
+        "linkedin": "https://linkedin.com/in/afolabi-abimbola-134b5437",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1660591446/p7aou0rf2ogxcearnuax.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Samuel Orji",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/samuel-orji-931519b4/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1660591485/oltk3dyc48f93iverkac.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kredibank/",
       "twitter": "https://x.com/thekredibankng",
@@ -20520,7 +20835,8 @@
       "sosv-kredibank"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-kredibank"
   },
   {
     "id": "plugandplay-pnpai-co",
@@ -26245,7 +26561,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Olcay Silahlı",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Arda Eren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fazlagida",
       "twitter": "https://x.com/fazla_tr",
@@ -26267,6 +26594,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fazla.com",
+    "foundersFrom": "500-fazla-gida",
     "rounds": [
       {
         "date": "2021-07-14",
@@ -27288,7 +27616,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Rogers",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/claradotco",
       "twitter": "https://twitter.com/claradotco",
@@ -27311,6 +27645,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -29243,6 +29578,16 @@
         ],
         "url": "https://funding.tech.eu/deals/DD999E19-5AF7-44CA-9B25-DFC1EB90AEDB"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-26",
+        "title": "Early Artificial Lateral Prosthesis",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06705985"
+      }
     ]
   },
   {
@@ -30451,7 +30796,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nupur Mittal",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jon Santillan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrey Korchak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jon Edward Santillan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/weareocta",
       "twitter": "",
@@ -30471,7 +30837,8 @@
       "500-octa-weareocta-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-octa-weareocta-com"
   },
   {
     "id": "plugandplay-nepsis",
@@ -31195,7 +31562,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gustav Bang",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/gustavbangn/",
+        "bio": "CEO, Complir.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6644ca87428bf7e32a68c78f8acb753c5f9970ad.jpg"
+      },
+      {
+        "name": "Marc Kaa Brejner",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/marc-kaa-brejner/",
+        "bio": "CTO, Complir.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/525de72f6379fbef9587491d142604e3a4b31a5f.jpg"
+      },
+      {
+        "name": "Tine Kühnel",
+        "role": "Founder/CPO",
+        "linkedin": "https://www.linkedin.com/in/tinekuhnel/",
+        "bio": "CPO, Complir.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b25c73bd560bb552032f7504c12949ee6af59ef2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/complir",
       "twitter": "",
@@ -31216,6 +31605,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-complir",
     "rounds": [
       {
         "date": "2026-09-16",
@@ -32498,7 +32888,7 @@
   {
     "id": "plugandplay-zerobillbank-japan",
     "source": "plugandplay",
-    "name": "ZEROBILLBANK JAPAN株式会社",
+    "name": "ZEROBILLBANK JAPAN",
     "description": "Your coin, your way! Harness the power of your community by community coin",
     "logo": "https://cdn.playbook.vc/media/thumbnails/j0r7mxvknqckak2otera_QKwfKl1.png?Expires=1776781794&Signature=KQYPgk7~OwEhSoZ1V-Gy37sztTrSAUyjAlX~5Cqng6uxhS9TlqEnHYO7~00znkRyoHil1lBK4D5W5B675YuHGikR5Z5y9g-HqThyG9aXbYHZMtnBnv3Gr1R3OR7Vvk~qcIoVFF5rHZsPzKdK09MAIWN-uvBeXDj~IEVTppvJsxjxbnxiweLI6qWvYnFPaBYNMCzn0n-jChm8ZKOCACZiyocPTIlFp8hO18Z2S3EJboDvLh8V92wvpX4spTCyalOgsWwQwhug7~8HkHJV1HHOXs4P0ruh6mmldT8CEsen9HJ1Us1hUZ9Y-7phmt41RbHTmwedQ7YWXFdwdWlHhp1kPg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://zerobillbank.com/",
@@ -32615,7 +33005,7 @@
     "id": "plugandplay-biohalo",
     "source": "plugandplay",
     "name": "Biohalo",
-    "description": "BioHalo is transforming the halogenated chemicals industry by developing more sustainable and bio-based fluorinated polymers.\n\n有害なPFAS化学物質を環境に優しい高性能バイオポリマーに置き換える技術を開発",
+    "description": "BioHalo is transforming the halogenated chemicals industry by developing more sustainable and bio-based fluorinated polymers.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/biohalo.jpg?Expires=1776790481&Signature=hd6FROgm16-0f4LiIKZNlivpiUR7hbFRR5WDYj1xN4S2hxXerwG3x~yBI9QKxyfzcvcyLgDSMooBQlkkhTsvm6ynUl7byK-0KWS3rg1irh4stSO5BxEq~TL~fmyJkzJaMA6w8V3hqnXrBSCyBBFm1OmScEWanTUQRnHBwiaIG8Q05esA8ZSdFKjQPBHwVxTPlagVOrdn5tVYN4h~7lmSunBNge2069ptkmcXzbtDlbvuHzGGGHUPR1G3HhsPL~sblNXbWrt2Bz89HZiDMajHtxSFzD6uBQjCiDwLIX6yPT41BV9cW-gurccg033rrLn9ZNFJeEIB4nSZx0VkF~CIQg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://biohalo.io/",
     "location": "Denmark",
@@ -32646,7 +33036,8 @@
       "country": "Denmark"
     },
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "BioHalo is transforming the halogenated chemicals industry by developing more sustainable and bio-based fluorinated polymers.\n\n有害なPFAS化学物質を環境に優しい高性能バイオポリマーに置き換える技術を開発"
   },
   {
     "id": "plugandplay-eddytec",
@@ -33845,7 +34236,17 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-07-07",
+        "title": "Performance of CCoat Intra-Articular Injections in Mild to Moderate Knee Osteoarthritis: A Prospective, Randomized, Double-Blind, Multi-center Trial",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07052851"
+      }
+    ]
   },
   {
     "id": "plugandplay-mofapps",
@@ -34561,7 +34962,24 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-10-09",
+        "title": "Wishbone HAE",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260096"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-04-25",
+        "title": "Evaluation of Performance, Safety and Benefit of the Wishbone HA as Bone Graft Substitute, a Pre-market Clinical Investigation",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06383377"
+      }
+    ]
   },
   {
     "id": "plugandplay-veso-concept",
@@ -35418,6 +35836,56 @@
         "amountEur": 100000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/91048A65-B215-4C37-D538-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-14",
+        "title": "The Effects of PeptiStrong and Whey on Muscle Function In Older Adults",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07528469"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "The Effects of MediDrink Platinum+ and Fava Bean Protein Hydrolysate on Fitness in an Aged Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07322653"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "Effects of PeptiSleep on Sleep Quality in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07258433"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Effects of Lentil Protein Hydrolysate on Blood Pressure Control, Vascular Function and Exercise Performance",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894875"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-03",
+        "title": "A Study to Determine the Safety and Tolerability of a Range of Doses of PeptiControl in Pre-diabetic Individuals",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06440213"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-20",
+        "title": "Effects of PeptiSleep in Healthy Males and Females With Mild to Moderate Sleep Impairment",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06267586"
       }
     ]
   },
@@ -36394,6 +36862,24 @@
         ],
         "url": "https://funding.tech.eu/deals/3AEF51E7-C3B7-4F03-9F04-96421F1624EA"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-21",
+        "title": "MINDZ-- Minimally Invasive Approach Pilot Study",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07543406"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-01-12",
+        "title": "Evaluation of New Flexible High-density Intra-operative ECoG Electrodes for Epilepsy Surgery. ( EpiGrid )",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06205160"
+      }
     ]
   },
   {
@@ -36875,7 +37361,7 @@
     "id": "plugandplay-swave-b-v",
     "source": "plugandplay",
     "name": "Swave B.V.",
-    "description": "ホログラフィック表示技術を用いた空間コンピューティング向けチップを開発",
+    "description": "Chips for spatial computing that use holographic displays.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/g8pfxslgwt6xeza706b5?Expires=1780275268&Signature=IerNqe-03KbKg9KkvMRJitJ8yS9TvO5rv5Y8PwPszIN5P5KLnzbzgFEK27CGXSvOJzrtA76cpCyJOQK3qcmLVzzC8~W4xf99PRpZLkA3pBQrRY38awgsaL~tONDf8mnrSVZAJOWPGcvHlnmYlzVZl9j64Znfz0Hz0r85geV3UrohmoariYOIu3kXIYcM86YpkxZ8Po~ll1wMMEnEX8LMhEZWbK98saNfH4LmbXsrXDHR4SR0k6prKZaQEORhrb6NhF0gUcUDcwltE4uRhW4t4-dTw954mEWJfOjTBXC2qBoa7p0iUjCYXymL~GzhJ3wBwlZTo4bwsqALwrZVymktgw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://swave.io",
     "location": "Belgium",
@@ -36906,13 +37392,14 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "ホログラフィック表示技術を用いた空間コンピューティング向けチップを開発"
   },
   {
     "id": "plugandplay-yplasma-actuators-inc",
     "source": "plugandplay",
     "name": "Yplasma Actuators Inc.",
-    "description": "プラズマによる空気イオン化で気流を生む、ファンレス・超静音の次世代冷却ソリューション",
+    "description": "Fanless, silent cooling that moves air by ionizing it with plasma.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Logo-Yplasma.png?Expires=1780275275&Signature=UbYhyHRvJrWfv~mSgcnd3FCxLpepK3Z5pBQ35G-clCB03vVRlUw~yoMYwo3i9zrMkS7KBqBhe1QZwdHLqilzMpHuaI4kaO6wVZmdz-0LXuYBwCj57GxdBl8AnKLWN8NLlwGFOUivAg6xQg~mIlR--6iaB-Dq38bIwTqLMttJXosetuIU6OZhqZtsPnJyyJQbfU7v-GhAzCMRU-4c2674gWSD37OFRU69xokKUBEEcqepnQUOfow4fMOe5blnM8rd3D3PBn7UInZyJYLq9AyUcIKSQpWMrNn9SWdGgA~S3Ol5D7jLbUlW1D9HMhnivgJ6lDsihKF7teoLIYrq1AnoSw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.yplasma.tech/",
     "location": "Spain",
@@ -36945,7 +37432,8 @@
     "country": "Spain",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "descriptionOriginal": "プラズマによる空気イオン化で気流を生む、ファンレス・超静音の次世代冷却ソリューション"
   },
   {
     "id": "plugandplay-ascension-earth-resources-ltd",
@@ -36988,7 +37476,7 @@
     "id": "plugandplay-photon-bridge-bv",
     "source": "plugandplay",
     "name": "Photon Bridge BV",
-    "description": "AIデータセンター向けに、多波長レーザーを統合した光源PICを設計するファブレス企業",
+    "description": "Fabless company that designs light source chips with integrated multi-wavelength lasers for AI data centers.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c7d807b3ac44-PhotonBridge_Logo_Inverted_RGB.png?Expires=1780304167&Signature=Ytoz4L0mIVFBUy7veObfPM1t76x4tpyeraf29HNfVO~nA8jhCzCd6ACoeDhJyDGG7q2Uherz7ac8RcrfdCcOvlzChNpOpdRQeMI9gpI2tNfI-anHy2MmWGSzdPTBtZwjkYtpjIJIKEQEwu8nzAZrfA~26mo~zqPTFYPVg12S7mxcdEz-FjAEWHtKiroe9-2HzZIUN07iEgIQNtq1s~J0~BHOwdCDq0I4ivsDf9lBLJ-UU~U~jqcA5iilrzZ9divvxiN1Kau5GWGKmfjj0JG8SDDNBIz-aBcUbRRBjsVRo6y1ioqUFM6KZW7KrwJEohaQSHYxXhvQy8-DAJ2slOdBBQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://photonbridge.com",
     "location": "Netherlands",
@@ -37020,6 +37508,7 @@
     },
     "country": "Netherlands",
     "alsoIn": [],
+    "descriptionOriginal": "AIデータセンター向けに、多波長レーザーを統合した光源PICを設計するファブレス企業",
     "rounds": [
       {
         "date": "2026-10-21",
@@ -37040,7 +37529,7 @@
     "id": "plugandplay-exnaton-ag",
     "source": "plugandplay",
     "name": "Exnaton AG",
-    "description": "電力使用量のAI解析により、動的料金やEnergy Sharingの迅速な市場展開を実現する",
+    "description": "Analyzes electricity use with AI, so utilities can launch dynamic tariffs and energy sharing quickly.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/a5397da1bfdc-logo_teal.png?Expires=1780280850&Signature=MHOaQ~Ne~heoRi62FrhSIN96R2eH~65RpallXox4PtrTgnAi23vekDClT4WQ1Ds8gHR3~~1WNYh9D9On9rCPlsoio8DMCud3HbcqV00lIuw7RNrkANm31CVepQcGlgyke1fDAzV2VJQk~VRGgpc5hrVpW80UWLZ4vaGRjpAlHq3el40jcWUAG08kKSQNRIFrEegreoK3h~0hReVwqLHlPMm~oBdkrhPzcEzaUlU1OLBTLIdta1kYa451wc1KNQrn-5AtSgHhB3JaNBguQCqKsaDzYq89NVIqcL65bRnqwNmmTL47JC9dK-ulEn2iWZoatQr5i7LxHQAL7MxHiDO7BQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://exnaton.com",
     "location": "Switzerland",
@@ -37072,6 +37561,7 @@
     },
     "country": "Switzerland",
     "alsoIn": [],
+    "descriptionOriginal": "電力使用量のAI解析により、動的料金やEnergy Sharingの迅速な市場展開を実現する",
     "rounds": [
       {
         "date": "2025-10-23",
@@ -37110,7 +37600,7 @@
     "id": "plugandplay-oktogrid-oktogrid-io",
     "source": "plugandplay",
     "name": "Oktogrid",
-    "description": "後付け可能なIoTセンサー技術で、既設の変圧器のリアルタイム監視と長寿命化を実現する",
+    "description": "Retrofit IoT sensors that monitor existing transformers in real time and extend their life.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Oktogrid-logo-lockup-RGB-Black.png?Expires=1780280857&Signature=HaLLc4kM6U4gS6rx~eyHZIIK3QY6-kLJ9qPB1N2hD4fNgCDy5XlYSnFQm6g90czWWiYUbi-GrC75B8np1Ip~-03z-kUeBh17bspDa3gzrnsH4GRHzjMJbMXfTbAlgm6yDSPSp25BZfRlh1JqYaDQOioZsOSZz-bFjqhV5zVBuyQ7sPGlPzhYP5KfmxfBceLYCSsdv2GrbDzCeXtx~sCa9ukfLkSeFlj4f0uZqw5wRrwSc0YzRNCHL8QM~B82dgipn0Fj6w87qU9GPYylc1Q2z6~UH~QZ6LPPB8igVtLkrmFGCORmz3rSHAuWXyznKbGMPw~2O8osbqfxrYCOAzeO8w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.oktogrid.io",
     "location": "Denmark",
@@ -37142,6 +37632,7 @@
     },
     "country": "Denmark",
     "alsoIn": [],
+    "descriptionOriginal": "後付け可能なIoTセンサー技術で、既設の変圧器のリアルタイム監視と長寿命化を実現する",
     "sameAs": [
       "plugandplay-oktogrid-oktogrid-io-2"
     ],
@@ -37163,7 +37654,7 @@
     "id": "plugandplay-floatsync-ltd",
     "source": "plugandplay",
     "name": "FloatSync Ltd",
-    "description": "独自の機械式構造と特殊な化学処理液を組み合わせ、オンサイトでの高純度プラスチックリサイクルを実現する",
+    "description": "Recycles plastics to high purity on site, with its own machine design and a special liquid.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c35394b67002-Floatsync_22_colour_qVUbhBl.png?Expires=1780280863&Signature=dQmPAa14p1H8oiEZuhzGV8dnDPoLEvj7K--Tdi4Qcdpxbtvau~lMuBAkb33igfMMoVMpDGmHw7zhanB7LLgGtOqnvL6srozUH1V8SX65UWNX~9TKFO6bD7hgPN0T7l~V5mrPYsLajw3cjICoJVXVyNsYHsEm791qKIQ9tGsGOVUvb~5HJv-xYbphMgi4r1yEekcrYp0Xmm71a8cnK20KQzSEwTliIklOmDo2mGRCvWfT7rwAjI3e0UFSlQCmd3FECq5FY7Z54d-5nlnWpEFOdyFWa~DrzoxafX~RJciZuT8mVs4Hb5WR8BQG5KwzkAEp-dphYlfS2pkKdER42EdgHQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://floatsync.org",
     "location": "United Kingdom",
@@ -37195,6 +37686,7 @@
     },
     "country": "United Kingdom",
     "alsoIn": [],
+    "descriptionOriginal": "独自の機械式構造と特殊な化学処理液を組み合わせ、オンサイトでの高純度プラスチックリサイクルを実現する",
     "sameAs": [
       "plugandplay-floatsync"
     ]
@@ -37203,7 +37695,7 @@
     "id": "plugandplay-equium-equium-fr",
     "source": "plugandplay",
     "name": "EQUIUM",
-    "description": "音響波を利用した熱音響ヒートポンプにより、建物部門の脱炭素化と高効率な冷暖房を実現する",
+    "description": "Thermoacoustic heat pumps that heat and cool buildings with sound waves.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/95a8a6083aca-LOGO_BLEU_FORLIFE.png?Expires=1780280868&Signature=Pz2glX~M-r2Wxd8uP4oe3bc822TbLKW8o2Zwj~NuIN6ltlcVoJ0oBJGkrf9b1jh9yqCjaRM21iRld8dpZFfNZ7te4O0Sx0XKBkE-T0uBmOkYec2InMiIOdvnXA1zLcUrILwrsSm-RFtYg~h7RNPNK-jMN67ki-j-k3vs1mpj-sKkFH~OFt061CYPASTbyJ2TeCE0f3NjE2TMOayyROt7ntOGhhaYvHixaZ7mi0~ElJYr3PNLCgTnbyKVhbPDe~tQMh1IrQRZk7K2wyqcsc~JTXLWavwWMtDV2i7K2mCqqoOp6e2HxlLVXW9VddGIALNFrbeyMj5MQTgWZB5PEhvumw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.equium.fr/en/home",
     "location": "France",
@@ -37235,6 +37727,7 @@
     },
     "country": "France",
     "alsoIn": [],
+    "descriptionOriginal": "音響波を利用した熱音響ヒートポンプにより、建物部門の脱炭素化と高効率な冷暖房を実現する",
     "sameAs": [
       "plugandplay-equium-equium-fr-2"
     ]
@@ -37243,7 +37736,7 @@
     "id": "plugandplay-greenpow-greenpow-io",
     "source": "plugandplay",
     "name": "GreenPow",
-    "description": "従来のクラウド管理と異なり、炭素強度に基づくルーティングで排出量とコストを最適化",
+    "description": "Routes cloud workloads by carbon intensity, to cut both emissions and cost.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/065622dcd3f5-logo_greenpow.png?Expires=1780280879&Signature=SFQ7cxZ7bJTOeZePOfG6ykSKv8GnYBxWKU1KEunsWMYbkZkZkj6o215XDf-6KgihUvenldtxfopTx50SRJWnu6Tamshsz5RtxI0jsZIJI6d8KKeZ0dUOOCgrkh1sHPwhTk0tNDcTb-Dzusonz3hQeSf2a1ZHYrIFkUueb-p4FyCysxv1WSbmZlDD5XDo2Pzmvjq--mC3ueaPV4ImDXzal-1o4shMIOLvsoww8EsSxryMQ~5Qaz3M7JWW6mAodjX13zu8kygBsT~mikx0axKF4AaC3a~-oLi7itpx3YG9v3cGMjWMTvw6zz304mQDVFFFHWnHiWLUH153LN8EtjZBTw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.greenpow.io",
     "location": "Germany",
@@ -37275,6 +37768,7 @@
     },
     "country": "Germany",
     "alsoIn": [],
+    "descriptionOriginal": "従来のクラウド管理と異なり、炭素強度に基づくルーティングで排出量とコストを最適化",
     "sameAs": [
       "plugandplay-greenpow-greenpow-io-2"
     ]
@@ -37568,7 +38062,7 @@
     "id": "plugandplay-phononic-vibes-srl",
     "source": "plugandplay",
     "name": "Phononic Vibes Srl",
-    "description": "メタマテリアル技術を活用した、振動と騒音の制御および遮断のための新しい特許取得済み技術を開発",
+    "description": "Patented metamaterials that control and block vibration and noise.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/dd3ea158c973-PhononicVibes_Logo_Blu_Orizzontale.png?Expires=1780308533&Signature=E1gY4f~HVMw2hYwCX-ErEvVEbLhOy9wmI4cxm~KqOA0y-jbFBWO~warb4zXD8w3tiIcyJZdx~Vs3x-5ONfYjA3i4NKB67Efs3yjldiMp2UKkwleUGH7ogERh8gjZ2GXgxlpihAFX9ZdrhxyR2sHOnrYWXIfYMnqnZQWszmbc4zxN0L6SncxqR23JUzNr~2WvVEXe23C5hKkKe-aC3L1ervi36BvanYAhTZSqOeyWJXhoX5628GfOB9YI8LO0DJmhEWpdL0hNjH6qZem161rdLiy7uIzmuxClFiRJmOEvwJReVuLee1qpD6Mb0Nb3KN5zLiVXqH49cD043wMyT-p6gA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://phononicvibes.com",
     "location": "Italy",
@@ -37601,6 +38095,7 @@
     "firstSeen": "2026-12-04",
     "country": "Italy",
     "alsoIn": [],
+    "descriptionOriginal": "メタマテリアル技術を活用した、振動と騒音の制御および遮断のための新しい特許取得済み技術を開発",
     "rounds": [
       {
         "date": "2026-10-23",
@@ -38420,7 +38915,17 @@
       "country": "Ireland"
     },
     "country": "Ireland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-05",
+        "title": "Measurement of Ocular Microtremor With the iTremor Device in a Diverse US Cohort",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07858214"
+      }
+    ]
   },
   {
     "id": "plugandplay-appliedatomics-space",
@@ -38977,7 +39482,7 @@
     "id": "plugandplay-asperitas-asperitas-com-2",
     "source": "plugandplay",
     "name": "Asperitas",
-    "description": "省エネで高効率な液浸冷却システムを開発",
+    "description": "Develops an energy-efficient, high-performance immersion cooling system.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/d98c49e53a54-logo_blue.jpg?Expires=1796175992&Signature=Xp~f0upBzGBLft~f1xJiI5EymuvFEAju3E-y22sP3oQOmWklcmX7sDHz3SQOmg9PpvXkO4ZsGNgRqWP6Qp9YDGdbFbS8MljEXqcwvEpcHwvxZAG915f3F8Vhg1jUkQsUT~g53vSQTO7d7sbtTEO4wuzuINGGTA9DrakmzohpE6BPQsEGoExh3j5oRCVsh7Is1Ay58XAX-0CeRR4gY9vbPEWqRoIdjnquN5gOh5xbGF~sGfIHtIbtH80vE0wTUosehiwtp7lBbi5M6~J0SH5tak3KJnS2UZmE8~PXwGzimS41Wc15uDUtGyADykCKBjQ9nM2mlRuX1~Fv68zVIB293w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.asperitas.com",
     "location": "Netherlands",
@@ -39010,6 +39515,7 @@
     "firstSeen": "2026-12-04",
     "country": "Netherlands",
     "alsoIn": [],
+    "descriptionOriginal": "省エネで高効率な液浸冷却システムを開発",
     "sameAs": [
       "plugandplay-asperitas-asperitas-com"
     ],
@@ -39073,7 +39579,7 @@
     "id": "plugandplay-altilium-clean-technology-altilium-tech-2",
     "source": "plugandplay",
     "name": "Altilium Clean Technology",
-    "description": "EV廃バッテリーからリチウム等の重要鉱物を回収し、低炭素な電池材料へ再生",
+    "description": "Recovers lithium and other critical minerals from used EV batteries and turns them into low-carbon battery materials.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/28dbccf60690-altilium_RGB_H_pos_copy.png?Expires=1796176002&Signature=aLvl8x81KkEcaLu8OptEh8~kS6aATCXt~WZIO8JlFPYc8vo4vS5dvkoceRpIFhq5tROnSRBdUUjJOhU6i3NR5rJxOi51vA30g~g14AeTpVfulBw387PB1lnuG1pLxmTMLoz1sOssLnA7QQI-v4CcEc~A~9yORYG2qNUdcHDNQgU-pRT0ALe5lzJdzmF~hcXphz9hmX28l23Io12038PbNsS18RYs5fml-ifRWIlCtSN4Tn7IN5WsIclQvYw99rR5AkclBE2b~eJKiXHGrOK-S09oWmFBY7ooNdQlRqGYS6cj3lznycYwLrpxxz8QoR4OCzbev~bZPn1avuGIt6U6OA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://altilium.tech/",
     "location": "Germany",
@@ -39106,6 +39612,7 @@
     "firstSeen": "2026-12-04",
     "country": "Germany",
     "alsoIn": [],
+    "descriptionOriginal": "EV廃バッテリーからリチウム等の重要鉱物を回収し、低炭素な電池材料へ再生",
     "sameAs": [
       "plugandplay-altilium-clean-technology-altilium-tech"
     ]
@@ -39114,7 +39621,7 @@
     "id": "plugandplay-delfos-energy",
     "source": "plugandplay",
     "name": "Delfos Energy",
-    "description": "デジタルツインと予測モデルにより、再エネ発電所の発電損失と故障予兆を検知し、運用判断まで支援する。",
+    "description": "Detects losses and early signs of failure in renewable power plants with digital twins and predictive models, and supports decisions in operation.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Delfos_Logo.jpg?Expires=1796176007&Signature=b89bkIfJnlyeiZf4QbSK4HR3MRyHfPS4BTnyR9TYIvj~~9c~XgJtc7D1lSqlXR4fDkbHDdCgMZoWkGOzALjkLrQCLC7k0HyWbKUJqVUBWPyotmVTjcssd-PqA4C3hGiWKioVpOmTIltz9SQw8wqimMQNHt3916AenHeCVA00W4jWOFl4eIy2VaKARjt5CyWVVa4LdtBUaSQzG7Eu1J8LIQbJ078JciamykoFackxDgF8bFnAtwlsT0Im4cCW9w1gQkLeMEi3ZAO52liEupDJIO9jW72aLaccfs4ADWNT~cl9Aj6PTJVZuERRg04PnUaznJDyArNDX2T7F7U02tGjhg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.delfos.energy/",
     "location": "Spain",
@@ -39147,6 +39654,7 @@
     "firstSeen": "2026-12-04",
     "country": "Spain",
     "alsoIn": [],
+    "descriptionOriginal": "デジタルツインと予測モデルにより、再エネ発電所の発電損失と故障予兆を検知し、運用判断まで支援する。",
     "rounds": [
       {
         "date": "2026-03-12",
@@ -39225,7 +39733,7 @@
     "id": "plugandplay-megacool-technologies-megacool-technologies-com-2",
     "source": "plugandplay",
     "name": "MegaCool Technologies",
-    "description": "AIデータセンター向けに、独自アルゴリズムを用いた超高性能な液冷システムを開発",
+    "description": "Ultra-high-performance liquid cooling for AI data centers, based on its own algorithms.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c9921056bba3-MCT_Logo_Black_Clearspace.png?Expires=1796176021&Signature=oWU6dtpSLYisvDPFRZHRjRJJWGO-hJCBnO9oHSMZiNU08Yk0dVKJV6zYKe7PdZvBrr8RyBJgcLUg5JnjB85zfUV7smbbxqkSXx31M2jNIuzl1HDR-kZN4~nGJv1MpCneQN0pui6XaJxNeeokPik8YE4oM4eNXTsvJNFszUpwG0H690rYHf785-78U8v9uDKhtsAVlck9J2w-z2XTWj7hCfjHqg9NHlwOVuNGTrGLEyrrtDklRKWoX2wx2-bpL7cA2Robn1NbV6DF28ggHZ0dhCxg7cbSKqWnfJw5X9sl3uWJg9~DgtP3Q~NLxuUS9ObXyxEh91~aV6ppsSYXLO8bqQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.megacool-technologies.com/",
     "location": "Germany",
@@ -39258,6 +39766,7 @@
     "firstSeen": "2026-12-04",
     "country": "Germany",
     "alsoIn": [],
+    "descriptionOriginal": "AIデータセンター向けに、独自アルゴリズムを用いた超高性能な液冷システムを開発",
     "sameAs": [
       "plugandplay-megacool-technologies-megacool-technologies-com"
     ]
@@ -39266,7 +39775,7 @@
     "id": "plugandplay-eneida-grid-intelligence-s-a",
     "source": "plugandplay",
     "name": "ENEIDA Grid Intelligence, S.A.",
-    "description": "低圧配電網の後付けセンサーとAI解析により、設備増強なしの再エネ・EV受入拡大を実現する。",
+    "description": "Sensors for existing low-voltage grids and AI analysis, so they can take more renewables and EVs without new lines.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Eneida.png?Expires=1796176032&Signature=jTFC~Zq9Z-K8oF8z3rgHs03yA2Pa50pDA~I04PJLYdrob3-uZ0nG42RxrF6Ir2Wdjk5hgUqezyG5ys7cZFnuL0LiCJtx6uWL3gr9QODYFtVmBJkbQfArFazARZ3WTaF0XmpTnKREA7l7syDWZCWTEPyVHw2cNkHNs3X4xnzrxI-Wz11KICaQCObE-CK1-mpP8TBG8LaB~0TDx3XahQ51gTCdUIc3xHGpkjX32orCrlSkG8Tb6OgSwpiwflc6Iw7s4opdj5U-xSjDP~b7g8Qyyq4pgwVFtTn-pFzj2yYqV8JIV2wjsSBoSQVz~-Cw5MhcR9Ai-fsq8tOKEPKaMaEJ6A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://eneida.io/",
     "location": "Portugal",
@@ -39298,13 +39807,14 @@
     },
     "firstSeen": "2026-12-04",
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "低圧配電網の後付けセンサーとAI解析により、設備増強なしの再エネ・EV受入拡大を実現する。"
   },
   {
     "id": "plugandplay-kokomodo",
     "source": "plugandplay",
     "name": "Kokomodo",
-    "description": "細胞農業技術を活用し、気候変動に強い持続可能な本物のカカオを樹木不要で安定生産するスタートアップ",
+    "description": "Grows real cocoa from cells, without trees and safe from climate change.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Kokomodo.png?Expires=1796206777&Signature=Z3n-XCOfm5zhCXxe-XwTlj-nybOz4txq3nGyrNY~VS8uAKhFX6Xgah1HF3Q~yOV-ohxpDqtrqnfIpwbi8ACM14aRYHRulTuQKtrC49bZi0M64Sh8ucP1FdBumXfo091BVwLGaQQ0pgCbAwi2mZ~fpmxu-Gir9XmpVlM1eV37DA5Bbr6vkEeDNteSsicgqA1xSWpPnYZpEbptBJk5-Cg7DQaSuwGN~iCVA1VslHI15T7kmyuzvNq99xCkU5iQXphYKqINWSzEJlN0n2EHPPY-wn1LjXBC7SNdcCmQiA~7K9g6W5BiPUeZ1SE4rOawUegpdBhzPgvLCH9nS7ZZhaxt1g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.thekokomodo.com/",
     "location": "Israel",
@@ -39336,6 +39846,7 @@
     },
     "firstSeen": "2026-12-04",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "細胞農業技術を活用し、気候変動に強い持続可能な本物のカカオを樹木不要で安定生産するスタートアップ"
   }
 ]

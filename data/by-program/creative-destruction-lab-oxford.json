@@ -464,7 +464,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oriana Papin-Zoghbi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/orianazh/",
+        "twitter": "https://twitter.com/orianazh/",
+        "bio": "CEO & Co-Founder AOA Dx Inc. Passionate about Women's Health.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/183d711521ab377ea1c7f07690be8ddb18d2a47f.jpg"
+      },
+      {
+        "name": "Alex Fisher",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/alexanderjfisher/",
+        "bio": "Chief Operating Officer & Co-Founder of AOA Dx. Passion about improving women's health.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b7615143270cf5248ff11eb559dae53f66f701dd.jpg"
+      },
+      {
+        "name": "Anna Jeter",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anna-milik-jeter-88036329/",
+        "twitter": "https://twitter.com/anna_mj1",
+        "bio": "Chief Business Officer & Co-Founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c73025c81ec05af5c8f5be78c2fad4072892e205.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/aoadx",
       "twitter": "https://x.com/AOA_Dx",
@@ -483,7 +507,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@aoadx.com"
+    "contactEmail": "info@aoadx.com",
+    "foundersFrom": "yc-aoa-dx"
   },
   {
     "id": "cdl-archai",
@@ -616,7 +641,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Nalbant",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ahmet Özcan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazım Ozyılmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Berhan Kongel",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -633,6 +679,7 @@
     "sameAs": [
       "500-arf"
     ],
+    "foundersFrom": "500-arf",
     "rounds": [
       {
         "date": "2022-10-26",
@@ -986,8 +1033,32 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-07-28",
+        "title": "CaRi-Heart",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250042"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-23",
+        "title": "Study of Management Alterations Resulting From CaRi-Heart® Technology in Patients Undergoing Coronary Computed Tomography Angiography (CCTA) for the Evaluation of Coronary Artery Disease: A United States Based Multi-Centre Study (SMART-CCTA-1)",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06986733"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-20",
+        "title": "CaRi-Plaque",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242240"
+      }
+    ]
   },
   {
     "id": "cdl-caura",
@@ -1346,7 +1417,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexander von Boetticher",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alexvboe/",
+        "bio": "Co-founder at Cogram, previously research in theoretical physics (magnetic confinement fusion, plasma turbulence) at Oxford.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f672397c2b479358af8c061c654436a504f58d2.jpg"
+      },
+      {
+        "name": "Ricardo Wölker",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rwolker/",
+        "bio": "-",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ebc9498e52a503a58f116b5092ee8b08d93211a4.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cogramai",
       "twitter": "",
@@ -1365,7 +1451,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hi@cogram.com"
+    "contactEmail": "hi@cogram.com",
+    "foundersFrom": "yc-cogram"
   },
   {
     "id": "cdl-compass-labs",
@@ -1698,8 +1785,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-14",
+        "title": "SpermAlign Sperm Separation Device",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232980"
+      }
+    ]
   },
   {
     "id": "cdl-dapio-previously-paymob",
@@ -1885,7 +1981,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Clemens Tepel",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://linkedin.com/in/cltepel",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370497/t8yidfs8uqdgxzqpesqc.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Pedro Silva",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370403/y4mbpy2bpjjdeswavozp.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/deepspin",
       "twitter": "",
@@ -1902,6 +2012,7 @@
     "sameAs": [
       "sosv-deepspin"
     ],
+    "foundersFrom": "sosv-deepspin",
     "rounds": [
       {
         "date": "2020-06-30",
@@ -2336,6 +2447,15 @@
           "ZEISS Ventures"
         ],
         "url": "https://funding.tech.eu/deals/F5261206-DBF7-4B7B-977C-1FC6BC1D3759"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-24",
+        "title": "HyperSnap Surgical System (HSS)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250268"
       }
     ]
   },
@@ -2894,7 +3014,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "LUMENS-1 Canada Early Feasibility Study Clinical Investigation Plan",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07259018"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-07",
+        "title": "Lumens-1 eu efs cip",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06761365"
+      }
+    ]
   },
   {
     "id": "cdl-lynceus",
@@ -3510,7 +3648,33 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-01",
+        "title": "A Retrospective Study to Validate BioEP as an Assessment Aid for Seizure Susceptibility",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06669364"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-08-09",
+        "title": "OASIS: RetrOspective Analysis on EEGs for Identifying Seizure Susceptibility in paediatrIcs Using biomarkerS",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06546410"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-04-09",
+        "title": "A Study to Assess utiLity of BIoEP as an Early Prognostic Indicator for Predicting Anti-Seizure Medication (ASM) Efficacy",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06354868"
+      }
+    ]
   },
   {
     "id": "cdl-neurosight",
@@ -4358,7 +4522,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Qasim Akhtar",
+        "role": "Business Development Officer",
+        "linkedin": "https://www.linkedin.com/in/qasimakhtar/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570612951/l1eszxbxd87mn47tl334.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Chris Bullock",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/christopher-bullock-27a36670/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1580123919/y8c6yxbqn3bpqt4bxcc5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Richard Fu",
+        "role": "Medical Director & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/richard-fu-14a79375/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370429/f0dvlyneesme3k9yyev9.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qvbio",
       "twitter": "https://twitter.com/QVBio",
@@ -4375,6 +4559,7 @@
     "sameAs": [
       "sosv-qv-bioelectronics"
     ],
+    "foundersFrom": "sosv-qv-bioelectronics",
     "rounds": [
       {
         "date": "2026-01-22",

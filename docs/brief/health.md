@@ -1,7 +1,7 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-22 22:35 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
+Updated 2026-12-22 23:08 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -16,8 +16,23 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## US startups that won a government grant (last 30 days)
 
-- 2026-12-14: **Segmedix** (Fairport, New York) won $1.2M (SBIR Phase II) for: SI-Powered Prostate MRI Analysis Software. [website](https://segmedix.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2640809)
-- 2026-12-14: **Theracea Pharma** (Tucson, Arizona) won $1.2M (SBIR Phase II) for: Development of 18F-radiotracer Kits for Assessment of Immunotherapy by Positron Emission Tomography. [website](https://theracea.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605196)
+- 2026-12-18: **SonoVoice** (Raleigh, North Carolina) won $354K (STTR Phase I) for: Improving access to voice disorder care by developing a remote-enabled vocal assessment device. [source](https://reporter.nih.gov/project-details/11350125)
+- 2026-12-18: **Captura Biopharma** (Little Rock, Arkansas) won $1000K (SBIR Phase II) for: An orally administered decorporation agent to address internal contamination with heavy metal radionuclides. [source](https://reporter.nih.gov/project-details/11314026)
+- 2026-12-17: **Backyard Brains** (Ann Arbor, Michigan) won $347K (SBIR Phase I) for: Spiker:bit: A teacher-ready neuroengineering kit for K-12 coding using students' own body signals. [source](https://reporter.nih.gov/project-details/11410147)
+- 2026-12-16: **Halomine** (Ithaca, New York) won $999K (SBIR Phase II) for: Novel bio-compatible treatment to decontaminate Candida auris. [source](https://reporter.nih.gov/project-details/11408169)
+- 2026-12-16: **Prodigy Biotech** (West Chester, Pennsylvania) won $343K (STTR Phase I) for: Development of a nanoparticle-based formulation for oral delivery of antibodies for the treatment of alcohol associated hepatitis. [source](https://reporter.nih.gov/project-details/11408095)
+- 2026-12-15: **Revxon** (Jamaica Plain, Massachusetts) won $400K (SBIR Phase I) for: Accessible, Secure, and Fair: Multi-Omics Data Analysis Facilitated by Large Language Models. [source](https://reporter.nih.gov/project-details/11410014)
+- And 7 more: https://yigitmeteozcan.github.io/startups/funding.html?in=us
+
+## Cleared by the FDA, or a new clinical study (last 60 days)
+
+- 2026-12-21: **Tasso** (Seattle, United States): registered a clinical study: Clinical Use Testing of the Tasso Mini Lancet for HCP and Lay Caregiver Collections in Pediatric Patients. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-tasso) · [source](https://clinicaltrials.gov/study/NCT08006518)
+- 2026-12-21: **NeuroBionics**: registered a clinical study: Feasibility Study of the evStim System for Vagus Nerve Stimulation. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-neurobionics) · [source](https://clinicaltrials.gov/study/NCT08005647)
+- 2026-12-17: **Acorai** (Sweden): registered a clinical study: SAVE-CATH Hemodynamic Validation Study. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-acorai) · [source](https://clinicaltrials.gov/study/NCT08000941)
+- 2026-12-17: **ElastiMed** (Misgav IP, Israel): registered a clinical study: MyoSleeve Compression Device for Lymphedema. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-elastimed) · [source](https://clinicaltrials.gov/study/NCT07999173)
+- 2026-12-15: **Massive Bio** (United States): registered a clinical study: Reticulum Nexus Oncology Access and Outcomes Registry. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=500-massive-bio) · [source](https://clinicaltrials.gov/study/NCT07995195)
+- 2026-12-07: **Hydrumedical** (Guimaraes, Portugal): FDA 510(k) cleared: Precision MR®. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-hydrumedical) · [source](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260829)
+- And 20 more: https://yigitmeteozcan.github.io/startups/movers.html#health
 
 ## New startups in accelerators
 
@@ -43,7 +58,8 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Exin Therapeutics** (United States): started hiring on 2026-12-22, 1 open jobs. Agentic platform for predictive neuro drug discovery [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-exin-therapeutics)
 - **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
 - **Novelcare** (United States): started hiring on 2026-12-16, 1 open jobs. Empowering every doctor and every patient to participate in research [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
-- And 2 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Before Health** (United States): started hiring on 2026-12-12, 1 open jobs. Building the last wearable. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-before-health)
+- **Substrate** (United States): started hiring on 2026-12-10, 1 open jobs. Artificial Intelligence for your medical billing team [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-substrate-substrate-cc)
 
 ## Launched on Hacker News
 

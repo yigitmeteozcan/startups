@@ -184,7 +184,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Charlie Buffin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Peltier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Levine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim King",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/communitydotcom",
       "twitter": "https://twitter.com/community",
@@ -204,7 +225,8 @@
       "500-digits"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-digits"
   },
   {
     "id": "techstars-regard",
@@ -535,7 +557,41 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-21",
+        "title": "Clinical Use Testing of the Tasso Mini Lancet for HCP and Lay Caregiver Collections in Pediatric Patients",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT08006518"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-03",
+        "title": "Clinical Performance of Capillary Blood Samples Collected Using the Tasso+ Serum Gel Capillary Blood Collection System for Clinical Chemistry Testing of 14 Analytes on an Abbott Alinity Analyzer",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07260799"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-04-30",
+        "title": "A Multi-site Clinical Evaluation of Capillary Blood Samples Collected Using the Tasso+SST Device for Downstream Analyte Testing",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06392269"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-04-11",
+        "title": "A Comparator Study of a Tasso Device Blood Sample to Traditional Venous Blood Sample for CBC",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06360952"
+      }
+    ]
   },
   {
     "id": "techstars-own-up",
@@ -601,7 +657,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Soner Sensoy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Bilgin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Selin Ezer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Seyhmus Ölker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Emre Fadıllıoğlu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/app-samurai",
       "twitter": "https://twitter.com/AppSamurai",
@@ -621,7 +703,8 @@
       "500-appsamurai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-appsamurai"
   },
   {
     "id": "techstars-ultimate-ai",
@@ -6074,7 +6157,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Manmeet Maggu",
+        "role": "Founder/CEO",
+        "linkedin": "https://ca.linkedin.com/in/manmeetmaggu",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72496a76abbf9f5c7e2a09fadcc7ee961fff0094.jpg"
+      },
+      {
+        "name": "Rahul Udasi",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/rahul-udasi-7a7b6222",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0d94a00980f0255ded29fa999d5e9202e69a6579.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/22576006",
       "twitter": "https://twitter.com/trexorobotics",
@@ -6097,7 +6193,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@trexorobotics.com"
+    "contactEmail": "hello@trexorobotics.com",
+    "foundersFrom": "yc-trexo-robotics",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-09-02",
+        "title": "Trexo Theo",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254198"
+      }
+    ]
   },
   {
     "id": "techstars-invomatic",
@@ -11472,7 +11578,17 @@
       "date": "2025-11-05"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-12",
+        "title": "The ADVANCE (Assay Development and Validation for Pre-Natal and Obstetric Conditions) Study is the Largest U.S.-Based Prospective Study Demonstrating a Circulating Fetal Cell (CFC) Based Approach to Non-invasive Fetal Risk Assessment",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07643896"
+      }
+    ]
   },
   {
     "id": "yc-voiceops",
@@ -12907,7 +13023,17 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@mdalgorithms.com"
+    "contactEmail": "contact@mdalgorithms.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-19",
+        "title": "AI-Personalized Skincare Regimen for Facial Photoaging in Women",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07879833"
+      }
+    ]
   },
   {
     "id": "yc-extern",
@@ -15274,7 +15400,28 @@
       "date": "2023-07-20"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-09-16",
+        "stage": "",
+        "amountEur": 2550370,
+        "investors": [
+          "CABRA VC",
+          "S16",
+          "Starta Capital",
+          "TMT Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/0C88BD79-4405-4B1C-B297-D3FE5AC80E8D"
+      },
+      {
+        "date": "2016-11-01",
+        "stage": "Seed",
+        "amountEur": 91000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/77E6A097-7088-4F83-BD1C-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-request-network",
@@ -20324,7 +20471,16 @@
       "title": "FDA clears AI that predicts Alzheimer’s progression from an MRI scan",
       "url": "https://www.fiercebiotech.com/medtech/fda-clears-ai-predicts-alzheimers-progression-mri-scan",
       "date": "2024-01-12"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-01-11",
+        "title": "BrainSee",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN220066"
+      }
+    ]
   },
   {
     "id": "yc-safebutler",
@@ -22141,7 +22297,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@helpwear.ca"
+    "contactEmail": "info@helpwear.ca",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-03",
+        "title": "Conventional Lead Opposed to Novel ECG (CLONE)",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07624435"
+      }
+    ]
   },
   {
     "id": "yc-entocycle",
@@ -26677,7 +26843,17 @@
       "yc-billiontoone"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-12",
+        "title": "The ADVANCE (Assay Development and Validation for Pre-Natal and Obstetric Conditions) Study is the Largest U.S.-Based Prospective Study Demonstrating a Circulating Fetal Cell (CFC) Based Approach to Non-invasive Fetal Risk Assessment",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07643896"
+      }
+    ]
   },
   {
     "id": "500-bloomcredit",
@@ -29742,7 +29918,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-20",
+        "stage": "Series A",
+        "amountEur": 10615711,
+        "investors": [
+          "Camber Creek",
+          "DivcoWest",
+          "JLL Spark",
+          "Khosla Ventures",
+          "Rudin Management",
+          "Sage Realty"
+        ],
+        "url": "https://funding.tech.eu/deals/8EFB122C-09EC-4927-A4EA-AB46C7F0409E"
+      }
+    ]
   },
   {
     "id": "500-justlife",
@@ -38926,7 +39118,23 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-08-25",
+        "title": "Ceevra Reveal 4",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261595"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-04",
+        "title": "Ceevra Reveal 3+",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243933"
+      }
+    ]
   },
   {
     "id": "alchemist-4me-inc",
@@ -42390,7 +42598,23 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-03-11",
+        "stage": "",
+        "amountEur": 1261352,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/519FAE5C-4BFC-4C55-FAC5-08D91092C887"
+      },
+      {
+        "date": "2020-08-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5A669F7B-69AC-4156-FAC4-08D91092C887"
+      }
+    ]
   },
   {
     "id": "sosv-smartbite",
@@ -44117,7 +44341,17 @@
       "country": "Korea"
     },
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-10-16",
+        "title": "A Study of TeriQ Patch in Healthy Adult Female Participants",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06644040"
+      }
+    ]
   },
   {
     "id": "sparklabs-allganize",
@@ -45282,7 +45516,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Natasha Dhayagude",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/natashadhayagude",
+        "twitter": "https://twitter.com/nattydhy",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522993055/vklgo8s5gdxtgvy8u69o.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "David Brown",
+        "role": "COO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/david-brownm",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1519277826/cswkughwzamjtebe4drg.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/chinova-bioworks",
       "twitter": "https://twitter.com/chinovab",
@@ -45298,7 +45547,8 @@
     ],
     "sameAs": [
       "sosv-chinova-bioworks"
-    ]
+    ],
+    "foundersFrom": "sosv-chinova-bioworks"
   },
   {
     "id": "cdl-clir-renewables-inc",
@@ -45357,7 +45607,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Akwasi Apori",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/akwasi-apori-465b5211/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aead751f8c7e0367eb128f8f71a16b8255cc7f2f.jpg",
+        "active": false
+      },
+      {
+        "name": "Kursad Araz",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/kursadaraz",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/67065f7e4c3f0fc03e853b3aa16cfb48bb290473.jpg",
+        "active": false
+      },
+      {
+        "name": "Samuel Tia",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/samtia/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de81784e531e00400bebab8b65511031d0328690.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/8775625",
       "twitter": "",
@@ -45373,7 +45645,8 @@
     ],
     "sameAs": [
       "yc-correlia-biosystems"
-    ]
+    ],
+    "foundersFrom": "yc-correlia-biosystems"
   },
   {
     "id": "cdl-creatus-biosciences",
@@ -45784,7 +46057,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Luna Yu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/luna-yu-611a6197/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/05e8f1d6725982c938511f6cc84896b7179fa544.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/genecis-envirotech-inc.",
       "twitter": "https://x.com/gbioindustries",
@@ -45803,7 +46083,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genecis.co"
+    "contactEmail": "info@genecis.co",
+    "foundersFrom": "yc-genecis-bio"
   },
   {
     "id": "cdl-graphite-innovation-technologies-git",
@@ -46258,7 +46539,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yvonne Berg",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John van Pol",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ingu",
       "twitter": "",
@@ -46277,7 +46569,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@ingu.com"
+    "contactEmail": "info@ingu.com",
+    "foundersFrom": "500-ingu"
   },
   {
     "id": "cdl-innerspace",
@@ -46300,7 +46593,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Gamblen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt MacGillivray",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "James Wu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/innerspace",
       "twitter": "",
@@ -46318,7 +46627,8 @@
       "500-innerspace"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-innerspace"
   },
   {
     "id": "cdl-innovative-protein-technologies",
@@ -46377,7 +46687,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Austin Walker",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rhonevc/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/31b4d58b82219670165b408b74f92a140dcffea3.jpg",
+        "active": false
+      },
+      {
+        "name": "Al Chin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/pub/albert-k-chin-m-d/16/2b8/371",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/667097ee274655249325e0e4987088069fc575e6.jpg",
+        "active": false
+      },
+      {
+        "name": "Tom Kramer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/pub/tom-kramer/7/a2a/582",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/daf03b4921759652a4872296408d0736376b84b8.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -46395,7 +46727,8 @@
     "sameAs": [
       "yc-innovein",
       "startx-innovein"
-    ]
+    ],
+    "foundersFrom": "yc-innovein"
   },
   {
     "id": "cdl-instantia-labs",
@@ -46742,7 +47075,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vincent-Charles Hodder",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Gabriel Sirois",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/locallogic",
       "twitter": "https://x.com/local_logic",
@@ -46760,7 +47104,8 @@
       "500-local-logic"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-local-logic"
   },
   {
     "id": "cdl-lumiq",
@@ -47430,7 +47775,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-24",
+        "title": "PQ203 in Advanced Malignant Tumors Including Triple Negative Breast Cancer",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07190469"
+      }
+    ]
   },
   {
     "id": "cdl-qassurance",
@@ -48135,7 +48490,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ethan Sutin",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ethan-sutin-ba598b6",
+        "twitter": "https://twitter.com/EthanSutin",
+        "bio": "Cofounder Squad (acquired by Twitter) Cofounder Bee (aquired by Amazon)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a3d24c4433a52df601088a33a6eb7bd6736e362f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/squad",
@@ -48152,7 +48516,8 @@
     ],
     "sameAs": [
       "yc-squad"
-    ]
+    ],
+    "foundersFrom": "yc-squad"
   },
   {
     "id": "cdl-starling-minds",
@@ -50117,7 +50482,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Steven Hunter",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Huss EL-Sheikh",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -50134,6 +50510,7 @@
     "sameAs": [
       "500-9fin"
     ],
+    "foundersFrom": "500-9fin",
     "rounds": [
       {
         "date": "2026-03-31",
@@ -50753,7 +51130,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jalaluddin Shaik",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -50770,7 +51153,8 @@
     ],
     "sameAs": [
       "founderinstitute-gameface"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-gameface"
   },
   {
     "id": "startmate-leda",
@@ -51189,7 +51573,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mihails Scepanskis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Raimonds Vilums",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vadim Nareyko",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vadims Geza",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cenos",
       "twitter": "",
@@ -51208,7 +51613,21 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@cenos-platform.com"
+    "contactEmail": "info@cenos-platform.com",
+    "foundersFrom": "500-cenos",
+    "rounds": [
+      {
+        "date": "2022-02-01",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Capitalia",
+          "Startup Wise Guys",
+          "Uldis Sipols"
+        ],
+        "url": "https://funding.tech.eu/deals/68F40FB4-FB1E-4EBE-92D9-95C89EE27C2B"
+      }
+    ]
   },
   {
     "id": "startupwiseguys-zeew",
@@ -51236,7 +51655,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Ghaith",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -51257,6 +51682,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",
@@ -51582,7 +52008,49 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-21",
+        "title": "Observational Cross-reactivity Study for Colorectal Cancer Diagnosis",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06889844"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-21",
+        "title": "Development and Validation of a Blood Test for Early Diagnosis of Colorectal Cancer",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06889883"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-12-17",
+        "title": "Validation of a Molecular Signature for Early Detection of Colorectal Cancer",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06738511"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-25",
+        "title": "Evaluation of PreveCol's Efficiency As a Second Line Method for the Early Colorectal Cancer Detection",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06703632"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-20",
+        "title": "Exploring Participant Preference for Screening Methods and Experience Into Colorectal Cancer Screening Programme",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06696534"
+      }
+    ]
   },
   {
     "id": "eic-altratech",
@@ -57702,7 +58170,17 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-03-04",
+        "title": "Pre-Study of Wild Type Enterotoxigenic E. Coli (ETEC) Strain for Verification of a Planned Challenge Dose",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06290089"
+      }
+    ]
   },
   {
     "id": "eic-cogne-macchine-tessili",
@@ -58437,6 +58915,15 @@
         "amountEur": 550000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/042B4D44-5DF0-483E-BE5A-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-03-18",
+        "title": "QP-Prostate® CAD",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242683"
       }
     ],
     "raiseSoon": {
@@ -61330,7 +61817,17 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-06-17",
+        "title": "ACHIEVE2 - Safety and Preliminary Efficacy of Intravenous TCB008 in Patients With Relapse or Refractory Acute Myeloid Leukemia (AML) or Myelodysplastic Syndrome (MDS)/AML",
+        "step": "Phase 1",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06463327"
+      }
+    ]
   },
   {
     "id": "eic-genomic-expression",

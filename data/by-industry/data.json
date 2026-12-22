@@ -114,7 +114,7 @@
     "id": "parallel18-brainhi",
     "source": "parallel18",
     "name": "BrainHi",
-    "description": "",
+    "description": "Automated receptionist that answers missed calls for local businesses",
     "logo": "",
     "website": "https://brainhi.com/es/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -134,7 +134,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Emmanuel Oquendo",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/emmanuelfoquendo/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b22193bf5d457a6d4e4b8ed2142c52ec2f53381b.jpg"
+      },
+      {
+        "name": "Israel Figueroa Fontánez",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/israel11/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/01506c3ffcae20dd005cabdb9eb7e77233addec8.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/brainhi",
       "twitter": "",
@@ -153,7 +166,8 @@
       "yc-brainhi"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-brainhi"
   },
   {
     "id": "parallel18-datawifi-co",
@@ -2383,7 +2397,49 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-21",
+        "title": "Observational Cross-reactivity Study for Colorectal Cancer Diagnosis",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06889844"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-21",
+        "title": "Development and Validation of a Blood Test for Early Diagnosis of Colorectal Cancer",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06889883"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-12-17",
+        "title": "Validation of a Molecular Signature for Early Detection of Colorectal Cancer",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06738511"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-25",
+        "title": "Evaluation of PreveCol's Efficiency As a Second Line Method for the Early Colorectal Cancer Detection",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06703632"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-20",
+        "title": "Exploring Participant Preference for Screening Methods and Experience Into Colorectal Cancer Screening Programme",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06696534"
+      }
+    ]
   },
   {
     "id": "eic-apix-analytics",
@@ -3074,7 +3130,33 @@
       }
     ],
     "country": "Iceland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-19",
+        "title": "Safety and Efficacy of Topical AT-004 1% in Participants With Acne Vulgaris (AV)",
+        "step": "Phase 2",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07774364"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-03",
+        "title": "Safety, Tolerability and Biomarker-based Efficacy of NPI-001 (AT-001) in Subjects With MCI or Alzheimer's Disease (AD)",
+        "step": "Phase 2",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07741526"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-07-21",
+        "title": "Safety, Tolerability and Efficacy of NPI-001 in Patients With Hereditary Cystatin C Amyloid Angiopathy (HCCAA)",
+        "step": "Phase 2",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07716865"
+      }
+    ]
   },
   {
     "id": "eic-kvantify",
@@ -3535,7 +3617,25 @@
       }
     ],
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-19",
+        "title": "Digital Care Programs for Mental Health",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07183085"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-09-18",
+        "title": "Digital Physical Activity Program",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07179796"
+      }
+    ]
   },
   {
     "id": "eic-gigigo-mobile-services",
@@ -4689,7 +4789,17 @@
       }
     ],
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-04",
+        "title": "SENECA - Smart Therapies for Chronic Pain",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07628179"
+      }
+    ]
   },
   {
     "id": "eic-clarifruit",

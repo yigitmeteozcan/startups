@@ -126,7 +126,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-04",
+        "title": "ArteraAI Breast",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254115"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-31",
+        "title": "ArteraAI Prostate",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN240068"
+      }
+    ]
   },
   {
     "id": "techstars-splitty",
@@ -660,7 +676,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-08-13",
+        "title": "RelieVRx (Pico G3)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251519"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-12-04",
+        "title": "RelieVRx",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243417"
+      }
+    ]
   },
   {
     "id": "techstars-skopenow",
@@ -2112,7 +2144,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anthony Venus",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eugene Vyborov",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saul Frank",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/yaypay-inc",
       "twitter": "https://twitter.com/goyaypay",
@@ -2133,7 +2181,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "quadient.com"
+    "websiteMovedTo": "quadient.com",
+    "foundersFrom": "500-yaypay"
   },
   {
     "id": "techstars-cheerfy",
@@ -3691,7 +3740,23 @@
     "isUnicorn": false,
     "isBCorp": true,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kevin Krauth",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nathan Cohen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "James Dickhoner",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/orderlyhealth",
       "twitter": "https://twitter.com/orderlyhealth",
@@ -3712,7 +3777,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@orderlyhealth.com"
+    "contactEmail": "info@orderlyhealth.com",
+    "foundersFrom": "500-orderly-health"
   },
   {
     "id": "techstars-cyber-driveware",
@@ -4720,7 +4786,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "James Meier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jim Rand",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John Gauch",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/synervoz-communications-inc.",
       "twitter": "https://twitter.com/synervoz",
@@ -4742,7 +4824,8 @@
       "cdl-synervoz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-synervoz"
   },
   {
     "id": "techstars-zighra",
@@ -9411,7 +9494,25 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
-    "openRoles": 3
+    "openRoles": 3,
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-01",
+        "title": "ATUSA Ultrasound Diagnostic Imaging for Breast Lesions Evaluation (AUDIBLE) - iSono Health",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07505797"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-06",
+        "title": "ATUSA: World's First Wearable and Automated 3D Breast Ultrasound System with AI",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1043109,
+        "url": "https://reporter.nih.gov/project-details/10922543"
+      }
+    ]
   },
   {
     "id": "yc-tovala",
@@ -12018,7 +12119,39 @@
       "date": "2025-05-13"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-12-14",
+        "stage": "",
+        "amountEur": 26527544,
+        "investors": [
+          "Acequia Capital",
+          "Lugard Road Capital",
+          "Prosus Ventures",
+          "Slack Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/99251709-B9CB-4D06-B2C3-E81202AF15FB"
+      },
+      {
+        "date": "2016-08-01",
+        "stage": "Seed",
+        "amountEur": 1400000,
+        "investors": [
+          "Slack"
+        ],
+        "url": "https://funding.tech.eu/deals/0A3969AB-B195-4C7C-BA2E-08D91092C887"
+      },
+      {
+        "date": "2015-11-01",
+        "stage": "Seed",
+        "amountEur": 108923,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/8C5E0707-79DC-4B0E-BA2F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-constructvr",
@@ -15585,7 +15718,17 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-10",
+        "title": "REMIT (Rescue Mitochondrial Therapeutics): Unlocking Broad-Spectrum Mitochondrial Rescuers",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1016229,
+        "url": "https://reporter.nih.gov/project-details/11254547"
+      }
+    ]
   },
   {
     "id": "yc-qvin",
@@ -15653,7 +15796,17 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@qvin.com"
+    "contactEmail": "hello@qvin.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-15",
+        "title": "Evaluation of the Q-Pad hrHPV Test System for Identifying Precancer",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07281599"
+      }
+    ]
   },
   {
     "id": "yc-rappi",
@@ -18998,7 +19151,17 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-12-06",
+        "title": "Platform for Optimizing Yield and Quality of Therapeutic AAV Vector Manufacturing via Synthetic Helper Genes",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1640169,
+        "url": "https://reporter.nih.gov/project-details/11067394"
+      }
+    ]
   },
   {
     "id": "yc-hioperator",
@@ -19606,7 +19769,16 @@
       "title": "Commure: The AI Operating System for Healthcare",
       "url": "https://www.youtube.com/watch?v=p9qa1IO0Jsw",
       "date": "2025-10-29"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-06",
+        "title": "Athelas Home",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243348"
+      }
+    ]
   },
   {
     "id": "yc-starsky-robotics",
@@ -20772,7 +20944,55 @@
       "title": "How A.I-Powered Employee Coaching Technologies Can Help You Combat the Great Resignation | Inc.com",
       "url": "https://www.inc.com/oleg-rogynskyy/how-ai-powered-employee-coaching-technologies-can-help-you-combat-great-resignation.html",
       "date": "2022-03-15"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2021-08-12",
+        "stage": "",
+        "amountEur": 85186132,
+        "investors": [
+          "Akkadian Ventures",
+          "ICONIQ Capital",
+          "Lightspeed Venture Partners",
+          "Mubadala Investment Co."
+        ],
+        "url": "https://funding.tech.eu/deals/3B2E6C32-F023-4393-94C0-7B082C0E4ED3"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series C",
+        "amountEur": 53404539,
+        "investors": [
+          "ICONIQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A2B37AFB-0899-4B5D-DB26-08D91092C887"
+      },
+      {
+        "date": "2018-10-23",
+        "stage": "Series B",
+        "amountEur": 26136958,
+        "investors": [
+          "Andreessen Horowitz"
+        ],
+        "url": "https://funding.tech.eu/deals/E822C433-B30E-4310-8416-99400B895F7E"
+      },
+      {
+        "date": "2017-06-01",
+        "stage": "Series A",
+        "amountEur": 6238303,
+        "investors": [
+          "FIDIASZ"
+        ],
+        "url": "https://funding.tech.eu/deals/B6DD78F2-E36A-436E-DB25-08D91092C887"
+      },
+      {
+        "date": "2016-08-24",
+        "stage": "Seed",
+        "amountEur": 2662407,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B1214828-1D58-4F8D-905D-871EDD1E6748"
+      }
+    ]
   },
   {
     "id": "yc-apolloshield",
@@ -27068,7 +27288,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-15",
+        "title": "Reticulum Nexus Oncology Access and Outcomes Registry",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07995195"
+      }
+    ]
   },
   {
     "id": "500-melodics",
@@ -28438,7 +28668,39 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-03-17",
+        "stage": "Series A",
+        "amountEur": 45244774,
+        "investors": [
+          "Angel Investors",
+          "Dreamers VC",
+          "Shaun Neff"
+        ],
+        "url": "https://funding.tech.eu/deals/EFC7BCD5-699D-424E-9065-35A6EB79DCE1"
+      },
+      {
+        "date": "2021-09-09",
+        "stage": "Series A",
+        "amountEur": 38013178,
+        "investors": [
+          "Dreamers VC",
+          "H&M Group",
+          "Index Ventures",
+          "Virgin Group"
+        ],
+        "url": "https://funding.tech.eu/deals/352734EB-B2A9-42ED-8121-1E07F6071401"
+      },
+      {
+        "date": "2021-09-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5490FBE9-941C-462D-9DBE-9A67BF71E8AA"
+      }
+    ]
   },
   {
     "id": "500-prynt",
@@ -30146,7 +30408,27 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-30",
+        "stage": "",
+        "amountEur": 4400246,
+        "investors": [
+          "Flashpoint Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4F4B2C28-78A6-4162-9F78-26F4F862EFDA"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 2006904,
+        "investors": [
+          "Sistema VC"
+        ],
+        "url": "https://funding.tech.eu/deals/7D9C26AD-12F9-41EA-CF27-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-myhero",
@@ -34310,7 +34592,17 @@
       "investor": "Lakestar"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-05-17",
+        "title": "A Research Study to Explore the Impact of GP Support Via Text Messages to Patients With Asthma and/or COPD",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06419400"
+      }
+    ]
   },
   {
     "id": "ef-flexciton",
@@ -34635,7 +34927,17 @@
       "investor": ""
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-10-22",
+        "title": "Determining the Validity of ThinkSono Guidance for Ultrasound Image Acquisition and Remote Detection",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06652568"
+      }
+    ]
   },
   {
     "id": "ef-multiply",
@@ -42654,7 +42956,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Elie Daher",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vikrant Tomar",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fluentai",
       "twitter": "https://x.com/FluentAI",
@@ -42672,7 +42985,8 @@
       "500-fluent-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-fluent-ai"
   },
   {
     "id": "cdl-foodmesh",
@@ -42871,7 +43185,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nick Sherstyuk",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f679ec398ee130b566d1cfe3432d1b9c06e8e37.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/gbatteriesenergy",
       "twitter": "https://x.com/GBatteries",
@@ -42891,7 +43212,8 @@
       "plugandplay-gbatteries"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-gbatteries"
   },
   {
     "id": "cdl-gofetch",
@@ -42948,7 +43270,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andre Bertram",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/andrebertram/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f172ca83143b836783e6980539790b8fd965bbab.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/helpwear",
       "twitter": "",
@@ -42967,7 +43296,18 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@helpwear.ca"
+    "contactEmail": "info@helpwear.ca",
+    "foundersFrom": "yc-helpwear",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-03",
+        "title": "Conventional Lead Opposed to Novel ECG (CLONE)",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07624435"
+      }
+    ]
   },
   {
     "id": "cdl-icspi",
@@ -43548,7 +43888,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Edouard Harris",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/edouard-harris/",
+        "twitter": "https://twitter.com/neutronsNeurons",
+        "bio": "Cofounder of SharpestMinds (W18).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/865250418aceb960a2e2eb549e5697632b25d977.jpg",
+        "active": false
+      },
+      {
+        "name": "Jeremie Harris",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeremieharris",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9f5efc5e618b86cc2080d57734931321f73d0c.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sharpestminds",
       "twitter": "https://x.com/sharpestmindsai",
@@ -43565,7 +43922,8 @@
     ],
     "sameAs": [
       "yc-sharpestminds"
-    ]
+    ],
+    "foundersFrom": "yc-sharpestminds"
   },
   {
     "id": "cdl-synervoz",
@@ -43590,7 +43948,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "James Meier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jim Rand",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John Gauch",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/synervoz-communications-inc.",
       "twitter": "https://twitter.com/synervoz",
@@ -43610,7 +43984,8 @@
       "500-synervoz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-synervoz"
   },
   {
     "id": "cdl-tenstorrent",
@@ -43712,7 +44087,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Manmeet Maggu",
+        "role": "Founder/CEO",
+        "linkedin": "https://ca.linkedin.com/in/manmeetmaggu",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72496a76abbf9f5c7e2a09fadcc7ee961fff0094.jpg"
+      },
+      {
+        "name": "Rahul Udasi",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/rahul-udasi-7a7b6222",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0d94a00980f0255ded29fa999d5e9202e69a6579.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/22576006",
       "twitter": "https://twitter.com/trexorobotics",
@@ -43733,7 +44121,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@trexorobotics.com"
+    "contactEmail": "hello@trexorobotics.com",
+    "foundersFrom": "yc-trexo-robotics",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-09-02",
+        "title": "Trexo Theo",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254198"
+      }
+    ]
   },
   {
     "id": "cdl-tzoa",
@@ -45489,7 +45887,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matthew Matthew Hann",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eliot Brooks",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hamish Grierson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Livesey",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Christiana McPherson",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/thriva.co",
       "twitter": "https://x.com/thrivahealth",
@@ -45509,6 +45933,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@thriva.co",
+    "foundersFrom": "500-thriva",
     "rounds": [
       {
         "date": "2020-05-25",
@@ -45655,7 +46080,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ben Gateley",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Carrington Smith",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rob O'Donovan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/charliehr",
       "twitter": "https://x.com/JoinCharlie",
@@ -45673,7 +46114,8 @@
       "500-charlie"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-charlie"
   },
   {
     "id": "seedcamp-ai-build",
@@ -50312,7 +50754,62 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-27",
+        "title": "Liver Imaging and Validation of Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07962929"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-24",
+        "title": "Global Reference Ranges - Mexico",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07664982"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-03-09",
+        "title": "LiverMultiScan (v6.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253413"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-09-10",
+        "title": "Global Reference Ranges - Singapore",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07166471"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-08-01",
+        "title": "Haemdall: Developing a Quantitative MRI Biomarker of Infratentorial Superficial Siderosis of the Central Nervous System",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07098650"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-10-02",
+        "title": "VitruvianScan (v1.0)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241925"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-03-13",
+        "title": "MRCP+ version 2 (MRCP+ v2)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233930"
+      }
+    ]
   },
   {
     "id": "eic-kks",
@@ -50963,7 +51460,16 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-09-04",
+        "title": "Mobile Laser Unit (1001-N2); Thermoguide Workstation (1100-N1); Laser Applicator (4012-N5, 4017-N2, 4017-N4); MR Introducer (4013-N6)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251298"
+      }
+    ]
   },
   {
     "id": "eic-polarsol",
@@ -52600,7 +53106,16 @@
       }
     ],
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-10-25",
+        "title": "LYNX Photocoagulator",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242397"
+      }
+    ]
   },
   {
     "id": "eic-efos-informacijske-resitve",
@@ -54840,6 +55355,56 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/91048A65-B215-4C37-D538-08D91092C887"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-14",
+        "title": "The Effects of PeptiStrong and Whey on Muscle Function In Older Adults",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07528469"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "The Effects of MediDrink Platinum+ and Fava Bean Protein Hydrolysate on Fitness in an Aged Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07322653"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "Effects of PeptiSleep on Sleep Quality in Healthy Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07258433"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Effects of Lentil Protein Hydrolysate on Blood Pressure Control, Vascular Function and Exercise Performance",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894875"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-03",
+        "title": "A Study to Determine the Safety and Tolerability of a Range of Doses of PeptiControl in Pre-diabetic Individuals",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06440213"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-20",
+        "title": "Effects of PeptiSleep in Healthy Males and Females With Mild to Moderate Sleep Impairment",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06267586"
+      }
     ]
   },
   {
@@ -54885,7 +55450,16 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-08-22",
+        "title": "INSULCLOCK® v2.0 PRO",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241803"
+      }
+    ]
   },
   {
     "id": "eic-nelson-garden",
@@ -55303,7 +55877,33 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-11-26",
+        "title": "Pharmacokinetic Comparison of Vonafexor Acid and Its Lysine Salt and Evaluation of Potential Drug-Drug Interactions",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07251153"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-23",
+        "title": "Vonafexor in Patients With Impaired Renal Function and Suspected MASH (Metabolic Dysfunction-associated Steatohepatitis)",
+        "step": "Phase 2",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT06939816"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-05-22",
+        "title": "Vonafexor ALPort Syndrome Efficacy & Safety TRIAl-1 (ALPESTRIA-1)",
+        "step": "Phase 2",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06425055"
+      }
+    ]
   },
   {
     "id": "eic-goopti-inteligentne-transportne-resitve",

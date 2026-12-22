@@ -449,7 +449,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aravind Satkunasingam Kandiah",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Charles Wong Zheng Xun",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/bifrost-network",
       "twitter": "https://twitter.com/bifrost_ai",
@@ -468,7 +479,8 @@
       "surge-bifrost"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-bifrost"
   },
   {
     "id": "techstars-natural-intelligence-systems",
@@ -980,7 +992,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-15",
+        "title": "Feasibility of an L5 GPS-Based Tsunami Detection and Alerting System",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274694,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2345775"
+      }
+    ]
   },
   {
     "id": "techstars-vrotors",

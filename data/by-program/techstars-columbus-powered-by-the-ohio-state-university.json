@@ -686,7 +686,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jesper Voois",
+        "role": "",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/namu-robotics",
       "twitter": "",
@@ -706,7 +713,8 @@
       "sosv-namu-robotics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-namu-robotics"
   },
   {
     "id": "techstars-kenyi-technologies",
@@ -733,7 +741,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vincent Loncke",
+        "role": "",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973304/bj8zol7vxnlrks7px2d3.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/kenyi-technologies",
       "twitter": "",
@@ -754,7 +770,8 @@
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
   },
   {
     "id": "techstars-indexless",
@@ -1855,7 +1872,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-08-14",
+        "title": "Novel AI-driven music-based intervention to reduce behavioral and psychological symptoms for people living with dementia",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 250812,
+        "url": "https://reporter.nih.gov/project-details/11184642"
+      }
+    ]
   },
   {
     "id": "techstars-plugop-technologies",

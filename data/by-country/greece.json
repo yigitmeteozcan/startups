@@ -247,7 +247,30 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Antonis Mitropoulos",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antonis-mitropoulos/",
+        "bio": "Antonis is a Co-Founder at HOMLI. Prior to HOMLI, he focused on launching and scaling tech ventures through his work at McKinsey's New York Office, and SoFi's strategy team. He holds an MBA from MIT, and a Master's in Computer Engineering from the National Technical University of Athens.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b6dadb0d310fcaab8d21255b139ccc41db04bbe6.jpg"
+      },
+      {
+        "name": "Tim Ioannidis",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tim-ioannidis/",
+        "twitter": "https://twitter.com/tim_gr",
+        "bio": "Tim is a Co-Founder at HOMLI. Prior to HOMLI, he spent almost a decade working in the fields of finance, machine learning and software development. He was the Co-Founder of a successful software consulting agency and has additionally experience working in quantitative finance with tenures at Morgan Stanley and Ellington Management Group. At HOMLI, he's leading our technology team. He holds a PhD and an MBA from MIT as well as a Master's from the National Technical University of Athens.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/273bcc3ddbb7519d1e8e4c2cf76cda52dd8d55e0.jpg"
+      },
+      {
+        "name": "Nikos Legbelos",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nlegbelos/",
+        "bio": "Nikos is a Co-Founder at HOMLI. Prior to HOMLI, he worked at McKinsey & Company as an Engagement Manager, at Amazon as an Operations Manager in one of the largest fulfillment centers in the US, and at a US engineering firm advising nuclear power plants on safety topics. He holds an MBA from the MIT Sloan School of Management, an MEng in Structural Engineering from MIT, and an MSc in Civil Engineering from the Aristotle University of Thessaloniki.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aa3a1a99b8a0503e65990a45cbe4d4b170791dbe.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/homli",
       "twitter": "",
@@ -265,7 +288,8 @@
     ],
     "sameAs": [
       "yc-homli"
-    ]
+    ],
+    "foundersFrom": "yc-homli"
   },
   {
     "id": "plugandplay-synthesites",

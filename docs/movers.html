@@ -10,12 +10,12 @@
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#1827aa" />
 <title>Movers: startups on the move this week</title>
-<meta name="description" content="Startups from the top accelerators that are moving right now: new GitHub stars, talk on Hacker News and first job ads, counted again several times a day." />
+<meta name="description" content="Startups from the top accelerators that are moving right now: GitHub stars, npm downloads, Hugging Face, Hacker News, FDA clearances, new clinical studies and first job ads, counted again several times a day." />
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/movers.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Paperfinch Lite" />
 <meta property="og:title" content="Movers: startups on the move this week" />
-<meta property="og:description" content="Startups from the top accelerators that are moving right now: new GitHub stars, talk on Hacker News and first job ads, counted again several times a day." />
+<meta property="og:description" content="Startups from the top accelerators that are moving right now: GitHub stars, npm downloads, Hugging Face, Hacker News, FDA clearances, new clinical studies and first job ads, counted again several times a day." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/movers.html" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-movers.png" />
 <meta property="og:image:width" content="1280" />
@@ -65,14 +65,15 @@
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero hero-sm">
   <h1>On the move <span class="u">right now.</span></h1>
-  <p class="lede"><span>Startups that people star, talk about or that started hiring, counted again several times a day.</span></p>
+  <p class="lede"><span>Startups that people star, install, try and talk about, that began to hire or just got the FDA’s yes. Counted again several times a day.</span></p>
 </header>
 
 <main class="wrap">
   <div class="view-row">
     <span class="count" id="count" role="status" aria-live="polite"></span>
-    <div class="toolbar-actions mv-tools"><button type="button" class="btn" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Every morning</button><button type="button" class="btn btn-ink" id="btn-share" aria-haspopup="menu" disabled>Share</button></div>
+    <div class="toolbar-actions mv-tools"><button type="button" class="btn" id="btn-small" aria-pressed="false" disabled title="Hides unicorns and startups that exited">Skip the giants</button><button type="button" class="btn" data-morning="all" aria-haspopup="dialog" title="Your own ChatGPT or Claude reads the news to you">Every morning</button><button type="button" class="btn btn-ink" id="btn-share" aria-haspopup="menu" disabled>Share</button></div>
   </div>
+  <nav class="mv-jump" id="jump" aria-label="Boards"></nav>
   <div class="mv" id="results" tabindex="-1"><div class="loading">Loading the board…</div></div>
 </main>
 
@@ -84,7 +85,9 @@
   </div>
   <p>
     Stars: GitHub. Stories: <a href="https://news.ycombinator.com/">Hacker News</a> through its open search. Hiring: the day the startup’s accelerator page first said so; the number of jobs is the newest one we saw.
-    Stars and points show attention, not quality. ·
+    Downloads: <a href="https://www.npmjs.com/">npm</a>, which also counts build servers. Models: the trending lists of <a href="https://huggingface.co/">Hugging Face</a>.
+    Clearances: <a href="https://open.fda.gov/">openFDA</a>. Studies: <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a>, U.S. National Library of Medicine, read once a day; we matched the makers with our startups by name, field and country and shortened the titles. A clearance is not medical advice.
+    Stars, points and downloads show attention, not quality. ·
     <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json">JSON</a> · <a href="https://github.com/yigitmeteozcan/startups/blob/main/src/movers.js">How it is counted</a>
   </p>
 </footer>

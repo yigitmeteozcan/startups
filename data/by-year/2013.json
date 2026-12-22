@@ -352,7 +352,60 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-27",
+        "stage": "Series B",
+        "amountEur": 10329689,
+        "investors": [
+          "Altos Ventures",
+          "Spring Lake Equity Partners",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3A50B8E5-F1FA-4823-8B8C-DD6B1374ED5C"
+      },
+      {
+        "date": "2016-04-01",
+        "stage": "Series A",
+        "amountEur": 5533597,
+        "investors": [
+          "Altos Ventures",
+          "Data Collective",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3D77BC72-C906-4A46-A5A9-08D91092C887"
+      },
+      {
+        "date": "2015-03-01",
+        "stage": "Seed",
+        "amountEur": 889680,
+        "investors": [
+          "Galvanize Ventures",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/8BAE73BC-CE58-44FD-A5A8-08D91092C887"
+      },
+      {
+        "date": "2013-08-01",
+        "stage": "Seed",
+        "amountEur": 150659,
+        "investors": [
+          "Right Side Capital Management",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/EC3DEC3F-5657-4C30-A5A7-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Debt",
+        "amountEur": null,
+        "investors": [
+          "Right Side Capital Management"
+        ],
+        "url": "https://funding.tech.eu/deals/6068D4F6-7447-485E-A5A6-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-brandfolder",
@@ -595,7 +648,33 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "Accuracy Evaluation of the Owlet OSS 3.0-M1 Sensor in Toddlers and Preschoolers",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07321938"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-02-27",
+        "title": "Accuracy Of The Owlet OSS 3.0 During Standardized Stable Hypoxia Plateaus",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06850610"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-13",
+        "title": "Evaluation of Accuracy of the Owlet OSS 3.0 Sensor in the Neonatal Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06771206"
+      }
+    ]
   },
   {
     "id": "techstars-sketchfab",
@@ -1175,7 +1254,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Evans",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Will Eastcott",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/playcanvas",
       "twitter": "https://twitter.com/playcanvas",
@@ -1195,6 +1285,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -1353,7 +1444,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Weiting Liu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/10036603",
       "twitter": "https://twitter.com/codementorIO",
@@ -1373,7 +1470,8 @@
       "500-arc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-arc"
   },
   {
     "id": "techstars-sworkit",
@@ -1396,7 +1494,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Young",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sworkit",
       "twitter": "https://twitter.com/sworkit",
@@ -1416,7 +1520,8 @@
       "founderinstitute-blackchain-ops-llc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-blackchain-ops-llc"
   },
   {
     "id": "techstars-polymorph",
@@ -3116,7 +3221,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Erica Douglass",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Parnell Springmeyer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/marketvibe",
       "twitter": "https://twitter.com/WhooshTraffic",
@@ -3134,7 +3250,8 @@
     ],
     "sameAs": [
       "500-market-vibe"
-    ]
+    ],
+    "foundersFrom": "500-market-vibe"
   },
   {
     "id": "techstars-coachbase",
@@ -10722,7 +10839,45 @@
       "yc-algolia"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-29",
+        "stage": "Series D+",
+        "amountEur": 126337067,
+        "investors": [
+          "Accel",
+          "DAG Ventures",
+          "Fidelity Management & Research Company LLC",
+          "Glynn Capital Management",
+          "Lone Pine Capital",
+          "Owl Rock",
+          "Salesforce Ventures",
+          "STEADFAST Capital Ventures",
+          "Twilio",
+          "World Innovation Lab (WiL)"
+        ],
+        "url": "https://funding.tech.eu/deals/E22025B9-9CF6-4869-BDED-C5083303CEAB"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 101019377,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8ED796EF-B1CB-4ABD-DEAD-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": 47249710,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8503E955-C013-4940-DEAC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-artiphon",
@@ -17160,6 +17315,16 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/1D8DB888-5819-48D0-A38B-08D91092C887"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-09",
+        "title": "Validation Study of a New Digital Diagnostic and Treatment Test Based on Interactive Video Games for Alzheimer's Disease",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT06963879"
+      }
     ]
   },
   {
@@ -18489,7 +18654,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jim Robeson",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jimrobeson/",
+        "bio": "Jim Robeson is the Co-founder and CEO of PiinPoint, a location analytics solution that helps retailers identify and predict the financial performance of future store locations. Since its launch in 2014, more than 250,000 locations have been analyzed using PiinPoint’s services.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d778d4d0678bb0624b00a87f9165e935e1372885.jpg"
+      },
+      {
+        "name": "Adam Saunders",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/adamrsaunders/",
+        "bio": "Adam Saunders is the Co-founder and CTO of PiinPoint, a location analytics solution that helps businesses with Commercial Real Estate portfolios identify opportunities and predict the financial performance of future locations. Since its launch in 2014, millions of locations have been analyzed using PiinPoint’s services.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85e318506adfa1863607f427d2b9bdb3a7275bf1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/piinpoint",
       "twitter": "",
@@ -18509,7 +18689,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@piinpoint.com"
+    "contactEmail": "info@piinpoint.com",
+    "foundersFrom": "yc-piinpoint"
   },
   {
     "id": "cdl-push",
@@ -18566,7 +18747,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rehman Merali",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rehmanmerali",
+        "bio": "PhD in Robotics. Passionate about helping in the developing world.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4ad7a984f90c67a3699643c55f38b27dbe2026a0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/myteabot",
       "twitter": "https://x.com/myteabot",
@@ -18584,7 +18773,8 @@
       "yc-teabot"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-teabot"
   },
   {
     "id": "era-acquaintable",

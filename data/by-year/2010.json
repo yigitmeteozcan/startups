@@ -224,7 +224,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Sullivan",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/danielsullivan0",
+        "twitter": "https://twitter.com/danielmsullivan",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1512193092/mpabq9iq7u0neknpwijn.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/crowdly",
       "twitter": "https://twitter.com/crowdly",
@@ -244,7 +252,8 @@
       "sosv-crowdly"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-crowdly"
   },
   {
     "id": "techstars-spotright",

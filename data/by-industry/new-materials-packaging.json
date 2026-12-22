@@ -903,7 +903,7 @@
     "id": "plugandplay-topologic-inc-topologic-jp",
     "source": "plugandplay",
     "name": "TopoLogic Inc.",
-    "description": "Development of high -speed, high sensitivity, built -in thermal flow sensors and compact thermoelectric power generation devices using quantum mechanics materials / 量子力学材料を用いた、高速・高感度・組み込み可能な熱流センサやコンパクトな熱電発電デバイスの開発",
+    "description": "Development of high -speed, high sensitivity, built -in thermal flow sensors and compact thermoelectric power generation devices using quantum mechanics materials",
     "logo": "https://cdn.playbook.vc/media/thumbnails/xbusagzjfxwmq77br64x_WKzcHgM?Expires=1722947386&Signature=ZZZBlHznasnYmRNdtatMva6iYwVmR12mQhPKWgfJEN~SjtTj45YpsrjTPrdMG-jKccDksF9YDzbqebk5vgvhB5HT3lEtsv~6rujBAW-Wws86Ja8n~5hFCD93F9tzp5tcGAHKJkPHsWbXi54dbLaUnAR3Yo~RjNIpQVqWwkwBpZkYnlVFp4stXiosx280YW0Ow0U5G6EOZkih-r2-Eg1OHt1Icp~VWjheBm1NBw9Bqvtlfzi6FmSwnh39CQDEQO9kYhapU3K9LOuS-6-WcroVLLlukQc61xEQ0AK8sBo~31sUBv3tpWq2X2kcCAGbJxVGYrFkeGzFClW6s0WamRWfDw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.topologic.jp/",
     "location": "Japan",
@@ -937,6 +937,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "Development of high -speed, high sensitivity, built -in thermal flow sensors and compact thermoelectric power generation devices using quantum mechanics materials / 量子力学材料を用いた、高速・高感度・組み込み可能な熱流センサやコンパクトな熱電発電デバイスの開発",
     "sameAs": [
       "plugandplay-topologic",
       "plugandplay-topologic-inc-topologic-jp-2",
@@ -1125,7 +1126,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Clément Cid",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/clementcid/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1702387289/hrlquc1zeuqx4qxrps4y.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alan Gu",
+        "role": "CTO",
+        "linkedin": "https://linkedin.com/in/alan-gu-786292b8",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1702387308/zzxiocquty1fezjp8631.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/miticotech/",
       "twitter": "",
@@ -1143,7 +1158,8 @@
     ],
     "sameAs": [
       "sosv-mitico"
-    ]
+    ],
+    "foundersFrom": "sosv-mitico"
   },
   {
     "id": "plugandplay-smart-cocoon",
@@ -1265,7 +1281,17 @@
       "cdl-adept-materials"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-10",
+        "title": "Moisture Control Paint and Primer System for Bathroom Mold Prevention",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1244177,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507620"
+      }
+    ]
   },
   {
     "id": "plugandplay-narrativewave",
@@ -1490,7 +1516,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Negeen Zara",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/negin-zaraee/"
+      },
+      {
+        "name": "Moha Shahjamali",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mohammad-shahjamali/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1724416355/fwcuicqvqp0ttysr20kq.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hidrogenics",
       "twitter": "",
@@ -1510,7 +1549,8 @@
       "sosv-hidrogenics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-hidrogenics"
   },
   {
     "id": "plugandplay-blue-lake-packaging",
@@ -2727,7 +2767,7 @@
     "id": "plugandplay-meltin-mmi",
     "source": "plugandplay",
     "name": "MELTIN MMI",
-    "description": "Research and development and commercialization of medical devices and avatars using unique biological signal processing technology and biological imitation robot technology / 独自の生体信号処理技術と生体模倣ロボット技術を利用した医療機器やアバターなどの研究開発・事業化",
+    "description": "Research and development and commercialization of medical devices and avatars using unique biological signal processing technology and biological imitation robot technology",
     "logo": "https://cdn.playbook.vc/media/thumbnails/zzcb6wikh06yaxyuz4lu_HIBHr53?Expires=1776780047&Signature=JxqxnUgxaltOUcjqxNGiiBMLDxGMnRGiiPPiA1G1V3OPKkEiWRM0l31754mlTwOiwQ-v81umwGfIZYdGiD7ysgQ0ADFoib4fteEeUa6qwyysVg2VkEec2BdeIOWMbMvNmUPjPMIZn3S3eX94aibkRYL9hUktsCw--wR8SkOV-PJLudva57cScO3W6LQx-ls5cr0px0V5rFw7IGcQYgdWqo5N7nViPOiA4DaJbjf5xeMn~AVNq7uW0a~qKG6gSrSUhzd79kitO9u1Y0mI4ee0onLgFF7AzTmTx4k7LqmM2M6I9i1NBGbghL3227y04TFIc7TcZEdnn4bHVmjzb4CiNA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.meltin.jp/",
     "location": "Japan",
@@ -2761,6 +2801,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "Research and development and commercialization of medical devices and avatars using unique biological signal processing technology and biological imitation robot technology / 独自の生体信号処理技術と生体模倣ロボット技術を利用した医療機器やアバターなどの研究開発・事業化",
     "sameAs": [
       "jstartup-meltin-mmi"
     ]
@@ -2769,7 +2810,7 @@
     "id": "plugandplay-biomass-resin-minamiuonuma-co-ltd",
     "source": "plugandplay",
     "name": "Biomass Resin Minamiuonuma Co., Ltd.",
-    "description": "Manufacture and sales of domestic biomass plastic resin / 国産バイオマスプラスチック樹脂の製造・販売",
+    "description": "Manufacture and sales of domestic biomass plastic resin",
     "logo": "https://cdn.playbook.vc/media/thumbnails/nafttf5dga9pbfrejmks_NTj1kvo?Expires=1776780257&Signature=iy8-3G41nNf8XT4ZGTif9jqSv5mB1PpgBfSpwl-MNvmimoYkQpUM4e8P2ihxjehb4z-jiGiJ4QCbjJLE1xcPIXBE0JBQXsKWza2Oa7oZl5nqGaOgMPZ4gZYA5ka-z7jfbLueAZHW3pqUxYvZRIIdxUGq7JtFfFW3TDZmBrC9gaTvbthCof7dMSEAdg~-ZAq~xYx9v2F4GltkRMgDmoCETT9F4pNFVj1DMjkXeVCeR1UYHrptbURaYYwL7kFCIubT2J~UaxgkT4sknVgMza4ACudxyeZAHmY0k3Zpv8XsG-Rk4ghWWMILcoEvmaBCtQl41YgHkW8v~ZQ0usLxea3ItA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.biomass-resin.com/",
     "location": "Japan",
@@ -2800,7 +2841,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Manufacture and sales of domestic biomass plastic resin / 国産バイオマスプラスチック樹脂の製造・販売"
   },
   {
     "id": "plugandplay-topologic",
@@ -2852,7 +2894,7 @@
     "id": "plugandplay-ef-polymer-private-limited",
     "source": "plugandplay",
     "name": "EF Polymer Private Limited",
-    "description": "Developed water -absorbing polymer from agricultural residue / 農業残渣から吸水性ポリマーを開発",
+    "description": "Developed water -absorbing polymer from agricultural residue",
     "logo": "https://cdn.playbook.vc/media/thumbnails/x7enlr6usxsvk9cdk2ek_XTOgld2?Expires=1776780277&Signature=ZTt32q2XT0tQoo5rE1~bd62JnIoNvO2szPtTvIAQOl3DD4ie734c6ViLDDMqnjdbOvYqVPGNtZA-RzwpJG~fOL5wg7DGxFh-vIVirf7HNXly5xjnG6ljBs50DSBKoBfu8B18ZCHn~OX5Zuz~D12B23T7pXB99ODe0rgqQFc8~JjbJD1uzlTjTM3J4om7Hcuu9XqyolW714i~fXZ5zSZxPh1e4RkhacmpzVYUz~OC54A2BqakGoMEb~ImfhDeucuW9MQuxyJrdXw~5MU0YBnc0FlKyJL0vCIiecUh1csgzLagkyNgsssuDx-DhiMDwbGX8shC2U0D7q7CkXWFY27RmA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://efpolymer.com/",
     "location": "Japan",
@@ -2883,13 +2925,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developed water -absorbing polymer from agricultural residue / 農業残渣から吸水性ポリマーを開発"
   },
   {
     "id": "plugandplay-fibercraze-inc",
     "source": "plugandplay",
     "name": "FiberCraze Inc.",
-    "description": "Technology that drills nano -sized holes in film and fibers and confine the ingredients / フィルムや繊維にナノサイズの穴を空け成分を閉じ込める技術",
+    "description": "Technology that drills nano -sized holes in film and fibers and confine the ingredients",
     "logo": "https://cdn.playbook.vc/media/thumbnails/m3i82mkp9m4lowazb6ml_DUtYbRd?Expires=1776780282&Signature=Nk2HauKbEqprubCzf66Mo7r28LRikES44-XmDkfrmD2LCOqSAzvxHyq2oPAeAOGxPE6Nte49VaLJo4VFQYevoGOx-9xMbMho-lrSM2R74fnjDkrfUAUME8DdC17fRY6zf~3KHL1PrOFPYTIw5nsDgUj0dDafC0kAOLzpfNTV19eSUx5EKIaMniPrNVO1yZNxSHeBS9DzeE~3YSbHgO4836X81dMZ-4hW0AB2hLC2-wCYuWYBG2FltgmGyMDXI0pt-g2tgy8Why2ep0u1SGMYo2zNPZZf3js9Czy4WCI5scI6Kd4rOVTNpjYCSTbtUssUCIu0a7-Gb5c~wB2lmmzOIA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://fibercraze.com/",
     "location": "Japan",
@@ -2920,13 +2963,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Technology that drills nano -sized holes in film and fibers and confine the ingredients / フィルムや繊維にナノサイズの穴を空け成分を閉じ込める技術"
   },
   {
     "id": "plugandplay-fillerbank-limited",
     "source": "plugandplay",
     "name": "FillerBank Limited",
-    "description": "Manufacture of nanocellulos (powder) that is environmentally friendly and easy to process / 環境に優しく加工しやすいナノセルロース（粉末）の製造",
+    "description": "Manufacture of nanocellulos (powder) that is environmentally friendly and easy to process",
     "logo": "https://cdn.playbook.vc/media/thumbnails/bh6lprleletdieyxd9rn_tdAFFkU?Expires=1776780288&Signature=BDs2GYGTbRYKILZvkzCBaEAPS188IqIn7WDhmkafZOBYQI32SgcgHOi0Jv66ZvFrmaGFjkGeeWX99aPDP82BuZ9U8GOeh-HC6KHB8mhtUxgT2-VWqTaWocqtVtqBpPFCo6i8oq2Xy8~GT9~VU3JHqjL8jWN5-~zIAsuiwKp-ac7GFYesNTOwu7NnfuHAkHGF1ZBFwHcpR-Qofy9uw4hO4kQu7Jrd54Q8J-SPjBfMbdSnWu183Eg5jqaVJKjvRIrJV4-3p9Amm8iH2XX5XAe9i6A07-HH8dKLcme-HXzZGHYMTkrto6VW17GDBF2KO-ge8O5AM-mmxCzVk5XpOjYkSg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://fillerbank.co.jp/",
     "location": "Japan",
@@ -2957,13 +3001,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Manufacture of nanocellulos (powder) that is environmentally friendly and easy to process / 環境に優しく加工しやすいナノセルロース（粉末）の製造"
   },
   {
     "id": "plugandplay-kanalabo-co-ltd",
     "source": "plugandplay",
     "name": "kanalabo Co.,Ltd.",
-    "description": "Development of technology that gives adhesive properties to invasive materials / 接着不可能な材料に接着性を付与する技術の開発",
+    "description": "Development of technology that gives adhesive properties to invasive materials",
     "logo": "https://cdn.playbook.vc/media/thumbnails/cb4c0cf364420078f86c_LuUDWDX?Expires=1776780293&Signature=eszhUcKVY5i4JFVkZpA4sKfmG36LFw3dg8LpqDXkQJc29zko6y1nyXh~mcUDHMEp7aJ9N7hcXdU3eS4AJTRx~A8~m3QNlQz~pAanL47bPZ4xP0488y3WvQ-OoiPaxWtclsVNzGpC4mrfq-qLzu~scWy4OFEhoDdToTSpUeGuCk05E5yjArnPNKBZOXba2XMzFJALycMPyrsYEYmtxfUhrBDA-FGz5CdR5whd4lDNl2UNOLBrHdBlCNrn0Bjg0LTb3ieOuAhwd91QqFbwfaqRY23Vg6rsPHUNDtYDBaI-7Zfvoa8aqucoiA8VH~4TTegGgARaQr90kSZPM9u4fALCzg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://kana-labo-jp.com/wp/",
     "location": "Japan",
@@ -2994,13 +3039,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development of technology that gives adhesive properties to invasive materials / 接着不可能な材料に接着性を付与する技術の開発"
   },
   {
     "id": "plugandplay-materials-innovation-tsukuba-co-ltd",
     "source": "plugandplay",
     "name": "Materials Innovation Tsukuba Co. Ltd.",
-    "description": "Development of power storage devices using graphene composite materials for electrodes / グラフェン複合材料を電極に用いた蓄電デバイスの開発",
+    "description": "Development of power storage devices using graphene composite materials for electrodes",
     "logo": "https://cdn.playbook.vc/media/thumbnails/nfb2dzyqx3bamq9dljpl_we3ZgMY?Expires=1776780299&Signature=m1A7kSpGFG7-XhaQ7aJ~JES2Ut0z7M1x8GtSpMnWLarGY1QM4BaBfuheuiDntCjVdfr1wokOc~TVAjx43i~Z1z5nOexi2ikU5DwDk-Y2BtvLvRPO8uR0pvVAsiOxvGaOkJhnIo2wJr1~ZEesC9fD-fbFUEL-y0cElkQeHTDaRKGvXOrj5YURPLypYZpwHHxq3qJuBdoed-TTrt2jL7jFfcI9oY8AytX~Ue1IfAkAvzsgAvkhCNvnokh1rfO~APGaKWILtYZJZSUkPWp94pa4XJNJ4k5EkmYIg2bDWeVMXtEwZmbvxzTN~OW8wodrk69s0u4ba0cnE1M9Kh8uysfleA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.mitsukuba.com/",
     "location": "Japan",
@@ -3031,13 +3077,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development of power storage devices using graphene composite materials for electrodes / グラフェン複合材料を電極に用いた蓄電デバイスの開発"
   },
   {
     "id": "plugandplay-symbiobe-co-ltd",
     "source": "plugandplay",
     "name": "Symbiobe Co,Ltd.",
-    "description": "Creation of resource recycling platforms that utilize biomass resources and photosynthetic organisms / バイオマス資源と光合成生物を活用した資源循環型プラットフォームの創出",
+    "description": "Creation of resource recycling platforms that utilize biomass resources and photosynthetic organisms",
     "logo": "https://cdn.playbook.vc/media/thumbnails/zo5lur8azbybqelcc00f_TWtFx7t?Expires=1776780305&Signature=ONA-PqvDDtA4NVMqPc96yxHdtlZsWz65rzTVhrjOguzvL-HiptYEG14FxqmzaiEtqhrWumEQ8pEwO2m4DZiuubYxXwd72fmH3l6kvmOznXoDgkHI0kSSyduk0xS-X-m4Z4YxudK-iuwoQKH3jV4eKFT4Xt4q6zmc6F4gxo-YYvNjeE4eaathcOj43X3xJ~1QKUpckqO5uMi8CpU0S-3ubvhm77qChYnII9Q1FWRAABiyBkdOSJp8w3Qh5lfwn6yA3zxt-r6N0nPiEAZMVld~oVt8osrfEsYWp1zpNOyKyTBK7QOVhwu6FwJ-4Tje7eRYsJYgRvcu5xE0VV39rZbDQw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://symbiobe.jp/",
     "location": "Japan",
@@ -3068,7 +3115,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Creation of resource recycling platforms that utilize biomass resources and photosynthetic organisms / バイオマス資源と光合成生物を活用した資源循環型プラットフォームの創出"
   },
   {
     "id": "plugandplay-verne-crystal",
@@ -3481,7 +3529,7 @@
     "id": "plugandplay-digzyme-digzyme-com-3",
     "source": "plugandplay",
     "name": "digzyme",
-    "description": "バイオ生産のR&Dにおいて、「未知の遺伝子群から目的の酵素遺伝子を掘り当てる技術」を開発し、バイオ生産に取り組む化学・製薬メーカーをサポート → R&Dにかかる時間、コスト、ヒューマンリソースを短縮/削減。最適な合成経路を発見し、化合物の合成コストや環境負荷を抑える。",
+    "description": "Finds the right enzyme genes among unknown ones and the best synthesis route, so chemical and drug makers spend less time and money on bio-production R&D.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Digzyme-logo.png?Expires=1722944382&Signature=GOiXJbK~nmsAKIylspOIjIZ~pHLHWxRFrEMV-Le3xNL4Fdi461NdS~KBLkF~hlh1e~peYDJnGmyxxkuEFE9EfnEW1vZYlsPSxZEtY6rXlVOrLfDPyxdGhZSAwavR3~oZ7unT3NM8W8qTpW9ab4p~MttmAr1x7-KYAoPas1l6bNZGZ0ssWmb4VUha1zC-m-7p3nlIvJJrRtxl8vvpJNEXRj9IuCaA8HuiStEl1scFCshi21Cs2MSG0scdHRlEE~ckBfZSKQoJEpoFz1GP7r2s3l2gIEeUOub83gElFfdNTxKLjsAiuzH-83nstA34nLidvsyKPudcwlnFfDwK~fjCqg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://digzyme.com",
     "location": "Japan",
@@ -3513,6 +3561,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "バイオ生産のR&Dにおいて、「未知の遺伝子群から目的の酵素遺伝子を掘り当てる技術」を開発し、バイオ生産に取り組む化学・製薬メーカーをサポート → R&Dにかかる時間、コスト、ヒューマンリソースを短縮/削減。最適な合成経路を発見し、化合物の合成コストや環境負荷を抑える。",
     "sameAs": [
       "plugandplay-digzyme-digzyme-com",
       "plugandplay-digzyme-digzyme-com-2"
@@ -3524,7 +3573,7 @@
     "id": "plugandplay-topologic-inc-topologic-jp-2",
     "source": "plugandplay",
     "name": "TopoLogic Inc.",
-    "description": "「トポロジカル物質」と呼ばれる特異的な物性を示す量子科学に基づく新規材料を社会実装",
+    "description": "Brings topological materials, new quantum materials with unusual properties, into products.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/xbusagzjfxwmq77br64x_WKzcHgM?Expires=1722947386&Signature=ZZZBlHznasnYmRNdtatMva6iYwVmR12mQhPKWgfJEN~SjtTj45YpsrjTPrdMG-jKccDksF9YDzbqebk5vgvhB5HT3lEtsv~6rujBAW-Wws86Ja8n~5hFCD93F9tzp5tcGAHKJkPHsWbXi54dbLaUnAR3Yo~RjNIpQVqWwkwBpZkYnlVFp4stXiosx280YW0Ow0U5G6EOZkih-r2-Eg1OHt1Icp~VWjheBm1NBw9Bqvtlfzi6FmSwnh39CQDEQO9kYhapU3K9LOuS-6-WcroVLLlukQc61xEQ0AK8sBo~31sUBv3tpWq2X2kcCAGbJxVGYrFkeGzFClW6s0WamRWfDw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.topologic.jp/",
     "location": "Japan",
@@ -3558,6 +3607,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "「トポロジカル物質」と呼ばれる特異的な物性を示す量子科学に基づく新規材料を社会実装",
     "sameAs": [
       "plugandplay-topologic-inc-topologic-jp",
       "plugandplay-topologic",
@@ -4171,7 +4221,7 @@
     "id": "plugandplay-altilium-clean-technology-altilium-tech-2",
     "source": "plugandplay",
     "name": "Altilium Clean Technology",
-    "description": "EV廃バッテリーからリチウム等の重要鉱物を回収し、低炭素な電池材料へ再生",
+    "description": "Recovers lithium and other critical minerals from used EV batteries and turns them into low-carbon battery materials.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/28dbccf60690-altilium_RGB_H_pos_copy.png?Expires=1796176002&Signature=aLvl8x81KkEcaLu8OptEh8~kS6aATCXt~WZIO8JlFPYc8vo4vS5dvkoceRpIFhq5tROnSRBdUUjJOhU6i3NR5rJxOi51vA30g~g14AeTpVfulBw387PB1lnuG1pLxmTMLoz1sOssLnA7QQI-v4CcEc~A~9yORYG2qNUdcHDNQgU-pRT0ALe5lzJdzmF~hcXphz9hmX28l23Io12038PbNsS18RYs5fml-ifRWIlCtSN4Tn7IN5WsIclQvYw99rR5AkclBE2b~eJKiXHGrOK-S09oWmFBY7ooNdQlRqGYS6cj3lznycYwLrpxxz8QoR4OCzbev~bZPn1avuGIt6U6OA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://altilium.tech/",
     "location": "Germany",
@@ -4204,6 +4254,7 @@
     "firstSeen": "2026-12-04",
     "country": "Germany",
     "alsoIn": [],
+    "descriptionOriginal": "EV廃バッテリーからリチウム等の重要鉱物を回収し、低炭素な電池材料へ再生",
     "sameAs": [
       "plugandplay-altilium-clean-technology-altilium-tech"
     ]

@@ -3845,7 +3845,39 @@
       "date": "2025-05-13"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-12-14",
+        "stage": "",
+        "amountEur": 26527544,
+        "investors": [
+          "Acequia Capital",
+          "Lugard Road Capital",
+          "Prosus Ventures",
+          "Slack Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/99251709-B9CB-4D06-B2C3-E81202AF15FB"
+      },
+      {
+        "date": "2016-08-01",
+        "stage": "Seed",
+        "amountEur": 1400000,
+        "investors": [
+          "Slack"
+        ],
+        "url": "https://funding.tech.eu/deals/0A3969AB-B195-4C7C-BA2E-08D91092C887"
+      },
+      {
+        "date": "2015-11-01",
+        "stage": "Seed",
+        "amountEur": 108923,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/8C5E0707-79DC-4B0E-BA2F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-plato",
@@ -21278,7 +21310,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sair Ali",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/syedsairali/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1581330397/vfqftkpjvjii9imdyhju.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Mian Taimoor",
+        "role": "Head of Marketing & Growth",
+        "linkedin": "https://www.linkedin.com/in/miantaimoor/",
+        "twitter": "https://twitter.com/miantaimoor",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1578563683/yutmm0waubhkg0qg0ts9.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Ahmed Alvi",
+        "role": "CFO",
+        "linkedin": "https://linkedin.com/in/ahmedalialvi",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370352/dtlws1ku0l39o1dgx6qh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/blinkcotechnologies",
       "twitter": "https://twitter.com/EatMubarak_Pk",
@@ -21296,7 +21349,8 @@
       "sosv-blink"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-blink"
   },
   {
     "id": "500-boomerang",

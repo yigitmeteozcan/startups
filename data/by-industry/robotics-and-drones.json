@@ -981,7 +981,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aravind Satkunasingam Kandiah",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Charles Wong Zheng Xun",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/bifrost-network",
       "twitter": "https://twitter.com/bifrost_ai",
@@ -1000,7 +1011,8 @@
       "surge-bifrost"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-bifrost"
   },
   {
     "id": "techstars-victus-technologies",
@@ -2293,7 +2305,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-04",
+        "title": "Stable Manipulation via Hovering Drone for Electric Utility Maintenance and Component Installations",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1239847,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2604909"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-06-12",
+        "title": "Drone Localization Near and Manipulation Control in Contact with Power Lines",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 274853,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2414567"
+      }
+    ]
   },
   {
     "id": "techstars-dotterel",
@@ -3393,7 +3423,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vanessa Clark",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Brandon Seifert",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "William Kowalski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/atomosspace",
       "twitter": "https://twitter.com/AtomosSpace",
@@ -3413,7 +3459,8 @@
     "sameAs": [
       "founderinstitute-atomos-space",
       "cdl-atomos-nuclear-and-space-corporation"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-atomos-space"
   },
   {
     "id": "techstars-volumes",
@@ -3609,7 +3656,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jesper Voois",
+        "role": "",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/namu-robotics",
       "twitter": "",
@@ -3629,7 +3683,8 @@
       "sosv-namu-robotics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-namu-robotics"
   },
   {
     "id": "techstars-indexless",
@@ -4171,7 +4226,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-15",
+        "title": "Feasibility of an L5 GPS-Based Tsunami Detection and Alerting System",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274694,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2345775"
+      }
+    ]
   },
   {
     "id": "techstars-et-cetera-robotics",
@@ -4404,7 +4469,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Manmeet Maggu",
+        "role": "Founder/CEO",
+        "linkedin": "https://ca.linkedin.com/in/manmeetmaggu",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72496a76abbf9f5c7e2a09fadcc7ee961fff0094.jpg"
+      },
+      {
+        "name": "Rahul Udasi",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/rahul-udasi-7a7b6222",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0d94a00980f0255ded29fa999d5e9202e69a6579.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/22576006",
       "twitter": "https://twitter.com/trexorobotics",
@@ -4427,7 +4505,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@trexorobotics.com"
+    "contactEmail": "hello@trexorobotics.com",
+    "foundersFrom": "yc-trexo-robotics",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-09-02",
+        "title": "Trexo Theo",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254198"
+      }
+    ]
   },
   {
     "id": "techstars-sensate-robotics",
@@ -4470,7 +4558,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-29",
+        "title": "Tactile-enabled Robotic Quality Control Cell",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 304917,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2526616"
+      }
+    ]
   },
   {
     "id": "techstars-ursa",
@@ -4588,7 +4686,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-16",
+        "title": "Automated identification of larval mosquito species with computer vision",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 185640,
+        "url": "https://reporter.nih.gov/project-details/10931913"
+      }
+    ]
   },
   {
     "id": "techstars-styku",
@@ -5837,7 +5945,20 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-11-01",
+        "stage": "Seed",
+        "amountEur": 302297,
+        "investors": [
+          "Alexander Krivoruchko",
+          "Overkill VC",
+          "Ukrainian Investments Platform"
+        ],
+        "url": "https://funding.tech.eu/deals/1C414E61-73D0-455B-9DB8-85DEA2B6A22D"
+      }
+    ]
   },
   {
     "id": "techstars-ev-safe-charge",

@@ -15105,7 +15105,7 @@
     "id": "500-yaya-pass-inc",
     "source": "500",
     "name": "Yaya Pass, Inc.",
-    "description": "Купите одну подписку и посещайте любые занятия - все от робототехники и английского до плавания и шахмат",
+    "description": "One subscription for any class, from robotics and English to swimming and chess.",
     "logo": "",
     "website": "https://yaya.kz",
     "location": "United States",
@@ -15136,6 +15136,7 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "descriptionOriginal": "Купите одну подписку и посещайте любые занятия - все от робототехники и английского до плавания и шахмат",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@yaya.kz"
@@ -17254,7 +17255,7 @@
     "id": "parallel18-borderless",
     "source": "parallel18",
     "name": "Borderless",
-    "description": "",
+    "description": "We unlock the world's human capital",
     "logo": "",
     "website": "https://borderless.so/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -18198,7 +18199,7 @@
     "id": "parallel18-wisboo",
     "source": "parallel18",
     "name": "Wisboo",
-    "description": "",
+    "description": "Wisboo is an education portal that enables educations and small- and mid-sized businesses develop self-branded portals for social learning.",
     "logo": "",
     "website": "https://www.wisboo.com/es",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -18777,7 +18778,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomas Moska",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alanturing/",
+        "twitter": "https://twitter.com/TomasMoska",
+        "bio": "Tomas started his first company at only 17. At 20, he joined his first startup at its founding as a core team member and quickly grew to become a CTO. He is a self-taught engineer with a background in business & economics who studied engineering at the prestigious tech university 42 in Paris, France. At only 27, Tomas already has a decade of management & founder experience. In Turing, Tomas leads product & operation. He also serves as a chairman of the board.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/076c34ad09c5a52352e6a15dcf6255602afd555a.jpg"
+      },
+      {
+        "name": "Benas Sidlauskas",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/turingalan/",
+        "twitter": "https://twitter.com/Benas04457798",
+        "bio": "Ben created a leading global tech network for the Lithuanian diaspora at 19. He organized an event that received attention and Twitter coverage from Tesla and Elon Musk. He also co-organized the biggest alternative investment event in the Baltics. As a CEO, he bootstrapped a startup studio from zero to 350k USD in revenue over one year at the age of 21. Today, together with Lukas & Tomas and the whole team, Benas is accelerating the transition to data-driven IT learning with the EdTech startup.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/504ad3460d6c2ff2474f2d864af6e741cf54e348.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/turingcollege2",
       "twitter": "",
@@ -18809,6 +18827,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-turing-college",
     "rounds": [
       {
         "date": "2021-09-06",

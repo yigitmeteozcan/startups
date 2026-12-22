@@ -62,7 +62,29 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John S. Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/doshkim",
+        "twitter": "https://twitter.com/doshkim",
+        "bio": "Co-Founder & CEO of Sendbird (YC W16). Building Delight.ai — the best-in-class AI agent platform for customer service. Sendbird is the world's #1 conversation platform with 300M+ MAU. Founded Paprika Lab (social gaming, acquired). Korea’s all-time #1 Unreal Tournament champion. CS Engineer who likes brain, deep tech, & complexity. • Personal website: https://positivetenacity.com • IG: https://www.instagram.com/dosh",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0e508df889128ae9786cd3b0a4e150883ba76bf0.jpg"
+      },
+      {
+        "name": "Brandon Jeon",
+        "role": "Founder/Head of Trust and Safety",
+        "linkedin": "https://www.linkedin.com/in/brandonjeon/",
+        "bio": "Co-founder & Head of Developer Experience and Quality Engineering at Sendbird, the conversations platform for mobile apps.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d5e900e3abed428e8a44069f51fa639916c0a1.jpg"
+      },
+      {
+        "name": "Harry Kim",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ysharrykim",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab91cfbca9709fa61a59c225289eb7577de882b7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendbird",
       "twitter": "https://twitter.com/sendbird",
@@ -83,7 +105,8 @@
       "yc-sendbird"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sendbird"
   },
   {
     "id": "techstars-kadence",
@@ -906,7 +929,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Devon Tivona",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lianne Haug",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Felsenthal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/panaapp",
       "twitter": "https://twitter.com/HelloPana",
@@ -924,7 +963,8 @@
     ],
     "sameAs": [
       "500-pana"
-    ]
+    ],
+    "foundersFrom": "500-pana"
   },
   {
     "id": "techstars-kinetic",
@@ -1044,7 +1084,12 @@
       "country": "Estonia"
     },
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-lingvist-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1707,7 +1752,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Duffy",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2906237",
       "twitter": "https://twitter.com/pathgather",
@@ -1725,7 +1776,8 @@
     ],
     "sameAs": [
       "founderinstitute-pathgather"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-pathgather"
   },
   {
     "id": "techstars-nexlp",
@@ -2134,7 +2186,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Rothstein",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/marothstein",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea57d822aab0ddf8cdf46ce0aded1745d7de95f6.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/finalisrael",
       "twitter": "https://twitter.com/final",
@@ -2154,7 +2213,8 @@
       "yc-final"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-final"
   },
   {
     "id": "techstars-litographs",
@@ -2215,7 +2275,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Johnny Betancourt",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Artem Volos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alain Fontaine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcio Souza",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clutch-prep",
       "twitter": "https://twitter.com/ClutchPrep",
@@ -2233,7 +2314,8 @@
     ],
     "sameAs": [
       "500-clutch-learning"
-    ]
+    ],
+    "foundersFrom": "500-clutch-learning"
   },
   {
     "id": "techstars-infinit",
@@ -9733,7 +9815,45 @@
       "date": "2021-07-28"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-29",
+        "stage": "Series D+",
+        "amountEur": 126337067,
+        "investors": [
+          "Accel",
+          "DAG Ventures",
+          "Fidelity Management & Research Company LLC",
+          "Glynn Capital Management",
+          "Lone Pine Capital",
+          "Owl Rock",
+          "Salesforce Ventures",
+          "STEADFAST Capital Ventures",
+          "Twilio",
+          "World Innovation Lab (WiL)"
+        ],
+        "url": "https://funding.tech.eu/deals/E22025B9-9CF6-4869-BDED-C5083303CEAB"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 101019377,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8ED796EF-B1CB-4ABD-DEAD-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": 47249710,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8503E955-C013-4940-DEAC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-gobble",
@@ -18776,7 +18896,21 @@
       "parallel18-uxcam"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-17",
+        "stage": "Seed",
+        "amountEur": 4418522,
+        "investors": [
+          "Adjacent",
+          "Headline",
+          "Martin Bohringer",
+          "Tobias Balling"
+        ],
+        "url": "https://funding.tech.eu/deals/514F191B-23F6-442F-A4F6-17469022FC5D"
+      }
+    ]
   },
   {
     "id": "500-vaultdragon",
@@ -25546,7 +25680,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-11",
+        "title": "Use of a virtual reality headset to test the untestable patients with glaucoma",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1047810,
+        "url": "https://reporter.nih.gov/project-details/11406843"
+      }
+    ]
   },
   {
     "id": "sparklabs-genoplan",
@@ -27406,7 +27550,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rohan Silva",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Watson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tushar Agarwal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hubblehq",
       "twitter": "",
@@ -27424,7 +27584,8 @@
       "500-hubble"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-hubble"
   },
   {
     "id": "seedcamp-property-partner",

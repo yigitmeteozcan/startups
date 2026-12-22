@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:34:56.049Z",
+  "generatedAt": "2026-12-22T23:15:54.105Z",
   "sources": [
     {
       "name": "500",
@@ -239,7 +239,7 @@
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
   "total": 31163,
-  "startups": 29772,
+  "startups": 29761,
   "endpoints": {
     "all": {
       "count": 31163,
@@ -300,20 +300,26 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
     },
     "projects": {
-      "count": 774,
+      "count": 776,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/projects.json",
       "note": "Hackathon results as the teams state them on GitHub"
     },
     "grants": {
-      "count": 859,
+      "count": 3548,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json",
-      "credit": "NSF Award Search, public data of the US government",
-      "note": "US startups that won an SBIR or STTR grant of the National Science Foundation since 2024, newest first."
+      "credit": "NSF Award Search and NIH RePORTER, public data of the US government",
+      "note": "US startups that won an SBIR or STTR grant of the National Science Foundation or the National Institutes of Health since 2024, newest first."
+    },
+    "milestones": {
+      "count": 574,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/milestones.json",
+      "credit": "openFDA (CC0) and ClinicalTrials.gov, U.S. National Library of Medicine",
+      "note": "Medical devices of these startups that the FDA cleared, and clinical studies they registered, since 2024. Matched by us on name, field and country"
     },
     "movers": {
-      "count": 66,
+      "count": 117,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json",
-      "note": "Startups on the move: new GitHub stars, Hacker News stories, started hiring; counted several times a day"
+      "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day"
     },
     "game": {
       "count": 28,
@@ -331,7 +337,7 @@
       "note": "Products shown on Hacker News that sound like a company, in the makers’ own words"
     },
     "funds": {
-      "count": 2501,
+      "count": 2493,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json",
       "credit": "Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu"
     },
@@ -5447,25 +5453,25 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 12496,
+        "count": 12511,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json"
       },
       {
         "name": "Japan",
         "slug": "japan",
-        "count": 3124,
+        "count": 3123,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json"
       },
       {
         "name": "United Kingdom",
         "slug": "united-kingdom",
-        "count": 1493,
+        "count": 1495,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json"
       },
       {
         "name": "Canada",
         "slug": "canada",
-        "count": 1036,
+        "count": 1038,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json"
       },
       {
@@ -5519,7 +5525,7 @@
       {
         "name": "Italy",
         "slug": "italy",
-        "count": 305,
+        "count": 306,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/italy.json"
       },
       {
@@ -5643,16 +5649,16 @@
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/portugal.json"
       },
       {
-        "name": "Argentina",
-        "slug": "argentina",
-        "count": 84,
-        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/argentina.json"
-      },
-      {
         "name": "Belgium",
         "slug": "belgium",
         "count": 83,
         "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/belgium.json"
+      },
+      {
+        "name": "Argentina",
+        "slug": "argentina",
+        "count": 83,
+        "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/argentina.json"
       },
       {
         "name": "Austria",

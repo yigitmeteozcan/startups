@@ -264,7 +264,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abe Han",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/abehan",
+        "bio": "Software engineer with design training – deep product expertise, with much experience in hiring and managing technical teams. Former engineering lead at HoneyBook, and previously founded Works.io.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d63d90705b7dbadbea1d126bf76fcc36cbb9199.jpg"
+      },
+      {
+        "name": "Shadiah Sigala",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shadiah/",
+        "bio": "I'm a serial entrepreneur. Recently sold Kinside (S18) to UrbanSitter (marketplace). Before that, I cofounder HoneyBook (Unicorn). I broke ground in my first generation Mexican-American family by receiving degrees from Harvard (Master's in Public Policy) and Pomona College (BA in Latin American Studies). I currently live in San Francisco with my family.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3ba723f58d8e5a7e3c71ef624560c76f91495674.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/kinside",
       "twitter": "https://twitter.com/GetKinside",
@@ -282,7 +297,8 @@
     ],
     "sameAs": [
       "yc-kinside"
-    ]
+    ],
+    "foundersFrom": "yc-kinside"
   },
   {
     "id": "techstars-zogo-finance",

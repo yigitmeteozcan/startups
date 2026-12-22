@@ -905,7 +905,17 @@
       "date": "2025-11-05"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-12",
+        "title": "The ADVANCE (Assay Development and Validation for Pre-Natal and Obstetric Conditions) Study is the Largest U.S.-Based Prospective Study Demonstrating a Circulating Fetal Cell (CFC) Based Approach to Non-invasive Fetal Risk Assessment",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07643896"
+      }
+    ]
   },
   {
     "id": "yc-shield-bio",
@@ -1207,7 +1217,16 @@
       "title": "FDA clears AI that predicts Alzheimer’s progression from an MRI scan",
       "url": "https://www.fiercebiotech.com/medtech/fda-clears-ai-predicts-alzheimers-progression-mri-scan",
       "date": "2024-01-12"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-01-11",
+        "title": "BrainSee",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN220066"
+      }
+    ]
   },
   {
     "id": "yc-rev-genomics",
@@ -1562,7 +1581,25 @@
     "openRoles": 1,
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "duoseq.com"
+    "websiteMovedTo": "duoseq.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-09",
+        "title": "Validation of Duoseq as a Genomic Swiss Army Knife for the Diagnosis of Lymphomas",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1022841,
+        "url": "https://reporter.nih.gov/project-details/11316167"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-12-30",
+        "title": "Clinical validation of Duoseq, a Swiss army knife genomic approach to diagnosis of blood cancers",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 300682,
+        "url": "https://reporter.nih.gov/project-details/11066761"
+      }
+    ]
   },
   {
     "id": "yc-radix-labs",
@@ -2101,7 +2138,41 @@
     "founded": 2017,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@xgenomes.com"
+    "contactEmail": "hello@xgenomes.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-09",
+        "title": "Achieving ultra-high-density, ultra-high-precision single molecule localization microscopy with whole-video deep learning architectures",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 349280,
+        "url": "https://reporter.nih.gov/project-details/11185009"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-26",
+        "title": "A novel ctDNA analysis solution for the next-generation of liquid biopsy assays",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 399816,
+        "url": "https://reporter.nih.gov/project-details/11254540"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-05-21",
+        "title": "Sequencing of epigenetic modifications across the genome by single-molecule detection of oligonucleotide binding kinetics",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 397599,
+        "url": "https://reporter.nih.gov/project-details/11185004"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-25",
+        "title": "Super-resolution single-molecule sequencing by observing the dynamic hybridization of a repertoire of oligonucleotides to DNA targets",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 384418,
+        "url": "https://reporter.nih.gov/project-details/11008187"
+      }
+    ]
   },
   {
     "id": "yc-zergo",
@@ -3104,7 +3175,17 @@
       "date": "2022-01-18"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-05",
+        "title": "Automated One-Hour Testing for Bacterial Detection and Antibiotic Sensitivity in Clinical Samples",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 991832,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2423587"
+      }
+    ]
   },
   {
     "id": "yc-caire-health",
@@ -3170,7 +3251,16 @@
     "alsoIn": [],
     "founded": 2021,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-07-11",
+        "title": "FreeStyle Comfort (AS200 / FreeStyle Comfort)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250671"
+      }
+    ]
   },
   {
     "id": "yc-adravision",
@@ -3707,7 +3797,23 @@
     "founded": 2022,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@invisionmedtech.com"
+    "contactEmail": "info@invisionmedtech.com",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-05-21",
+        "title": "InVision Precision Cardiac Amyloid",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243866"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-04-25",
+        "title": "InVision Precision LVEF (LVEF)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232331"
+      }
+    ]
   },
   {
     "id": "yc-scanbase",
@@ -4204,7 +4310,17 @@
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-06-05",
+        "title": "The Development of an Affordable, Compact, and Silent Head-Only MRI Scanner",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1186778,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2449556"
+      }
+    ]
   },
   {
     "id": "yc-helios-intelligence",
@@ -4936,6 +5052,30 @@
     ],
     "sameAs": [
       "cdl-leadoptik"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-08",
+        "title": "Optical Precision Targeting for Informed Cancer biopsy (OPTIC)",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1477882,
+        "url": "https://reporter.nih.gov/project-details/11405793"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-12-19",
+        "title": "LIA-1 Catheter (542-1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251402"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-12-19",
+        "title": "LIA Console (542-7)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251730"
+      }
     ]
   },
   {

@@ -224,7 +224,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Harrison Crowe-Maxwell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/harrison-crowe-maxwell/"
+      },
+      {
+        "name": "Thien Long Tran",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/thien-long-tran/"
+      },
+      {
+        "name": "Shyeon Delnawaz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shyeon-delnawaz/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/puralink/",
       "twitter": "",
@@ -240,7 +256,8 @@
     ],
     "sameAs": [
       "startmate-puralink"
-    ]
+    ],
+    "foundersFrom": "startmate-puralink"
   },
   {
     "id": "surge-reinforce-labs",

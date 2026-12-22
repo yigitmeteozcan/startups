@@ -688,7 +688,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Young",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sworkit",
       "twitter": "https://twitter.com/sworkit",
@@ -708,7 +714,8 @@
       "founderinstitute-blackchain-ops-llc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-blackchain-ops-llc"
   },
   {
     "id": "techstars-nexlp",
@@ -1028,7 +1035,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Johnny Betancourt",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Artem Volos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alain Fontaine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcio Souza",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clutch-prep",
       "twitter": "https://twitter.com/ClutchPrep",
@@ -1046,7 +1074,8 @@
     ],
     "sameAs": [
       "500-clutch-learning"
-    ]
+    ],
+    "foundersFrom": "500-clutch-learning"
   },
   {
     "id": "techstars-tondon",

@@ -6,6 +6,7 @@ const { finalizeCompanies, shareFacts, slugify } = require('./finalize');
 const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
 const { applyFunding, loadFunding, readJson } = require('./funding');
+const { applyMilestones } = require('./milestones');
 const { writeLive } = require('./live');
 const { writeFunds } = require('./funds');
 const { writeDigest } = require('./digest');
@@ -184,8 +185,8 @@ function buildLeaderboard(companies) {
         firstYear: years.length ? years[0] : null,
         lastYear: years.length ? years[years.length - 1] : null,
         medianYear: years.length ? years[Math.floor(years.length / 2)] : null,
-        founderProfiles: list.reduce((n, c) => n + (c.founders || []).length, 0),
-        withFounders: list.filter((c) => (c.founders || []).length).length,
+        founderProfiles: list.reduce((n, c) => n + ownFounders(c).length, 0),
+        withFounders: list.filter((c) => ownFounders(c).length).length,
         hiring: list.filter((c) => c.isHiring && c.listed !== false).length,
         alsoInOtherPortfolios: list.filter((c) => (c.alsoIn || []).length).length,
       };
@@ -193,12 +194,15 @@ function buildLeaderboard(companies) {
     .sort((a, b) => b.companies - a.companies);
 }
 
+// Founders a record has from another record of the same startup count there.
+const ownFounders = (c) => (c.foundersFrom ? [] : c.founders || []);
+
 // Flat directory of every founder profile, one row per person per company.
 // Empty fields are left out to keep the file small.
 function buildFounders(companies) {
   const out = [];
   for (const c of companies) {
-    for (const f of c.founders || []) {
+    for (const f of ownFounders(c)) {
       if (!f || !f.name) continue;
       const row = {
         name: f.name,
@@ -271,7 +275,7 @@ function computeStats(companies) {
     delisted: companies.filter((c) => c.listed === false).length,
     hiring: companies.filter((c) => c.isHiring && c.listed !== false).length,
     byStatus: Object.fromEntries(countBy(companies, (c) => c.status)),
-    founders: companies.reduce((n, c) => n + (c.founders || []).length, 0),
+    founders: companies.reduce((n, c) => n + ownFounders(c).length, 0),
     byYear: Object.fromEntries(countBy(companies, (c) => c.year).sort((a, b) => a[0] - b[0])),
     topCountries: countBy(companies, (c) => c.country || c.extra?.country).slice(0, 15),
     topCities: countBy(companies, (c) => c.extra?.city).slice(0, 15),
@@ -384,6 +388,8 @@ function complete(companies, rootDir = '.') {
     const land = new Map(rounds.flatMap((r) => (r.country ? (r.portfolio || []).map((id) => [id, r.country]) : [])));
     for (const c of out) if (!c.country && land.has(c.id)) c.country = land.get(c.id);
   }
+  const file = (name) => readJson(path.join(rootDir, 'data', name), []);
+  applyMilestones(out, file('milestones.json'), file('grants.json'));
   return markNew(out);
 }
 
@@ -535,7 +541,8 @@ function writeDataset(
     launches: readJson(path.join(base, 'launches.json'), []).length,
     indie: readJson(path.join(base, 'indie.json'), []).length,
     grants: readJson(path.join(base, 'grants.json'), []).length,
-    movers: (({ stars = [], talk = [], hiring = [] }) => stars.length + talk.length + hiring.length)(readJson(path.join(base, 'movers.json'), {})),
+    movers: Object.values(readJson(path.join(base, 'movers.json'), {})).filter(Array.isArray).reduce((n, l) => n + l.length, 0),
+    milestones: readJson(path.join(base, 'milestones.json'), []).length,
     game: Object.keys(game.days).length,
     startups: stats.startups,
   };
@@ -686,8 +693,9 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),
-      ...(counts.grants ? { grants: { count: counts.grants, api: url('grants.json'), credit: 'NSF Award Search, public data of the US government', note: 'US startups that won an SBIR or STTR grant of the National Science Foundation since 2024, newest first.' } } : {}),
-      ...(counts.movers ? { movers: { count: counts.movers, api: url('movers.json'), note: 'Startups on the move: new GitHub stars, Hacker News stories, started hiring; counted several times a day' } } : {}),
+      ...(counts.grants ? { grants: { count: counts.grants, api: url('grants.json'), credit: 'NSF Award Search and NIH RePORTER, public data of the US government', note: 'US startups that won an SBIR or STTR grant of the National Science Foundation or the National Institutes of Health since 2024, newest first.' } } : {}),
+      ...(counts.milestones ? { milestones: { count: counts.milestones, api: url('milestones.json'), credit: 'openFDA (CC0) and ClinicalTrials.gov, U.S. National Library of Medicine', note: 'Medical devices of these startups that the FDA cleared, and clinical studies they registered, since 2024. Matched by us on name, field and country' } } : {}),
+      ...(counts.movers ? { movers: { count: counts.movers, api: url('movers.json'), note: 'Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day' } } : {}),
       ...(counts.game ? { game: { count: counts.game, api: url('game.json'), note: 'Would you have backed it? Five old startups a day, with the answers' } } : {}),
       ...(counts.indie ? { indie: { count: counts.indie, api: url('indie.json'), note: 'Independent AI startups from the open list awesome-ai-startups (CC0), newest first.' } } : {}),
       ...(counts.launches ? { launches: { count: counts.launches, api: url('launches.json'), note: 'Products shown on Hacker News that sound like a company, in the makers’ own words' } } : {}),

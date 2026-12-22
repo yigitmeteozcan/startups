@@ -58,7 +58,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bruno Faviero",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/faviero",
+        "twitter": "https://twitter.com/bfaviero",
+        "bio": "- PM of Palantir's AI Platform. - Founder of Synapse Technology - AI to automate airport security (Acquired by Palantir in 2020). - Angel and VC investor in over 50 companies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f072beb33954a4c746c913a5e57fd860ad2d6e08.jpg"
+      },
+      {
+        "name": "Arun Kirubarajan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/arunkirubarajan/",
+        "twitter": "https://twitter.com/arundotai",
+        "bio": "- Quant trading at Millennium - Early employee at Vise - Published NLP/ML researcher and CS lecturer at UPenn",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/09c0e78c14f7f23362c3b8a69a2cc4d0a2e91bf3.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/magnatokens",
@@ -79,7 +96,8 @@
       "yc-magna"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-magna"
   },
   {
     "id": "plugandplay-frich-frich-co-jp",
@@ -636,7 +654,40 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-03-18",
+        "stage": "Series C",
+        "amountEur": 111699001,
+        "investors": [
+          "Coatue",
+          "Ribbit Capital",
+          "Stripes"
+        ],
+        "url": "https://funding.tech.eu/deals/DE55D260-EA30-4D20-F86C-08D91092C887"
+      },
+      {
+        "date": "2020-11-18",
+        "stage": "Series B",
+        "amountEur": 25248275,
+        "investors": [
+          "Paradigm"
+        ],
+        "url": "https://funding.tech.eu/deals/EB88593E-A7BE-4B97-F86B-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series A",
+        "amountEur": 14241211,
+        "investors": [
+          "Eight Roads Ventures",
+          "MState",
+          "Tenaya Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/CA5158A0-25C0-4048-F86A-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-mesh",
@@ -790,7 +841,7 @@
     "id": "plugandplay-frich-n",
     "source": "plugandplay",
     "name": "Frich",
-    "description": "Instead of face -to -face or document procedures, it is easy to join a mutual aid with a smartphone completed. P2P Mutual Aid Platform / 対面や書類手続きではなく、スマホ完結で簡単・おトクに共済に加入。P2P共済プラットフォーム",
+    "description": "Instead of face -to -face or document procedures, it is easy to join a mutual aid with a smartphone completed. P2P Mutual Aid Platform",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "",
     "location": "Japan",
@@ -821,13 +872,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Instead of face -to -face or document procedures, it is easy to join a mutual aid with a smartphone completed. P2P Mutual Aid Platform / 対面や書類手続きではなく、スマホ完結で簡単・おトクに共済に加入。P2P共済プラットフォーム"
   },
   {
     "id": "plugandplay-emotive-inc",
     "source": "plugandplay",
     "name": "emotive.inc",
-    "description": "Sales of emotional analysis software, data analysis, emotional analysis plan construction / 感情解析ソフトウェアの販売、データ解析、感情解析のプラットフォーム構築",
+    "description": "Sales of emotional analysis software, data analysis, emotional analysis plan construction",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "",
     "location": "Japan",
@@ -858,12 +910,13 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Sales of emotional analysis software, data analysis, emotional analysis plan construction / 感情解析ソフトウェアの販売、データ解析、感情解析のプラットフォーム構築"
   },
   {
     "id": "plugandplay-double-jump-tokyo",
     "source": "plugandplay",
-    "name": "double jump.tokyo株式会社",
+    "name": "double jump.tokyo",
     "description": "double jump.tokyo Is a blockchain game developer and NFT solution provider for large-scale enterprises in the gaming & entertainment sector.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/fvfhu14gcxp9s68bfddf_xJ2jGAm?Expires=1776780892&Signature=n9b3ZVeICD2cr-jUMZIhZX1ZYizK6HuBwkziS4OBHJt5DSbaLfEeQyD0hErHczHFoidK3wGxJpuqY6xP9c9~Q1vISDr7MJUHVZkOND-Cd5XEZEIxFQhDgPxheszkDPt-~c54FYpza9NSoy8dU7rTeP~G1OPgxeRqNKr8MYC2aKUrJoBcV1YI2sHbYxivjSL1oaLRyyGnk7KMrTJasXsev4Z~aAWIJgwvqSuCiA1iG4iJdN~4cB5GBM18mWVMi7eLqiQTe3cPnY3of9ncuddLk4BTSnb5NH-fIvi2-HsKzaFMDllK0kSaUoW2BqCu72SfmvHSSdDG8r078jurgQ6qhg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.doublejump.tokyo/",
@@ -1460,7 +1513,7 @@
   {
     "id": "plugandplay-unknown-ango-ya-org",
     "source": "plugandplay",
-    "name": "合同会社暗号屋",
+    "name": "暗号屋",
     "description": "ango due to the spread of blockchain technology Enthusiastic about the arrival of the new Internet era focus on solving various problems.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/uofyb0pyol5hd3u0xbxo_FSLFmBu?Expires=1776783662&Signature=LbZ3AM8GIRzUcgTgsDbJYKeq9yW7T0zVXwOL02GLte12Mlt-jKD95TtBPZtPJ3TMahdsA8kuqAvDSscDXYGzpFF0AxeDeaoxF3x9cY0Ty4yfAfXXV8nfGuuyiCt37cxdeWgiT2OP3knKH-4Wwx4MEQCTdILA40XfMZnsFUeJHZzwAGLgDDdxMx5wat1rgQEl3i05aCNIVQkfLFDMsaOio7dt8ISpZ3XoxCz6GCtNYlPUX71y4XqIOVKvaRcBqwVk4Jlamd9Q-Lh2zJXjvLUK79M9hx0ZUo7NSE4W4OF5kRpSwXJEmCg~S0DXlAK8uRmeAn6R-pJbiMiKHZXAjLNMZw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.ango-ya.org/",
@@ -1756,7 +1809,7 @@
   {
     "id": "plugandplay-techtec",
     "source": "plugandplay",
-    "name": "株式会社techtec",
+    "name": "techtec",
     "description": "techtec provides assistance with cryptocurrency businesses, such as marketing assistance, document translation, and listing assistance.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/4191a503d66250e36b94_entGyQb?Expires=1776785476&Signature=BCTslvvX0TaXqYgYtYQugBHoDocHm~kLnHfP0iXmeL-luiDN~H62jr-rELAiJEnSKev2UMitTdKDMJPXfYEDPev32JLKWzK7KAmtrKDMV0sWzfAZBB5SJVlgBEzzq7kEqHRWCTZXc9qPKE6USgvPrV~gmgIPlrye5R4~gDRNhdT70VtuSUEvgPVVTIYzZW9P2uYwNjTLdpf3RvcFrOEuq313pLcelZi8bsTfVe1wqPZQdK5k8DyOxPfOeNw4eMQ9TanT0MPzo-41UG0Ri39BuxXihS1amTZtoO-HQV37S2TGtkP0E4Jct1nIgfALLHPzsgKp~uRE2MUPRqchlUTjgA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://techtec.co.jp/",

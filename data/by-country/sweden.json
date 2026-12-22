@@ -2935,7 +2935,20 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-08-05",
+        "stage": "Seed",
+        "amountEur": 1250000,
+        "investors": [
+          "Alliance Venture",
+          "Angel Investors",
+          "Antler"
+        ],
+        "url": "https://funding.tech.eu/deals/81EA14FC-2099-4516-AE0A-B15D210CBE17"
+      }
+    ]
   },
   {
     "id": "antler-frey",
@@ -3044,7 +3057,20 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-10-11",
+        "stage": "",
+        "amountEur": 455097,
+        "investors": [
+          "Aggregate Media",
+          "Angel Investors",
+          "Orkla Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/99A2A6EC-BB07-474B-9107-232122B756E5"
+      }
+    ]
   },
   {
     "id": "antler-hedda",
@@ -6134,7 +6160,12 @@
       "country": ""
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-iaroca"
+    ],
     "rounds": [
       {
         "date": "2024-12-02",
@@ -6166,6 +6197,32 @@
           "European Commission"
         ],
         "url": "https://funding.tech.eu/deals/06954346-1C65-4756-9CB5-4F40322DC0EF"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-17",
+        "title": "SAVE-CATH Hemodynamic Validation Study",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT08000941"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-26",
+        "title": "Non-Invasive Hemodynamic Monitoring in Hospitalized Heart Failure",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07671742"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-06-08",
+        "title": "A Multi-site, Prospective, Non-interventional, Observational Data Collection Study in Patients Undergoing a Right Heart Catheterization",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07010562"
       }
     ]
   },
@@ -7935,7 +7992,7 @@
     "name": "Iaroca",
     "description": "Acorai Heart Monitor - Non-invasive multi-sensor device for heart failure monitoring",
     "logo": "",
-    "website": "",
+    "website": "https://acorai.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101145549",
     "location": "Domsten, Sweden",
     "region": "",
@@ -7975,7 +8032,71 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-acorai"
+    ],
+    "rounds": [
+      {
+        "date": "2024-12-02",
+        "stage": "",
+        "amountEur": 4200000,
+        "investors": [
+          "European Innovation Council (EIC) Fund",
+          "Private investor",
+          "Taiwan Medical University"
+        ],
+        "url": "https://funding.tech.eu/deals/401074FA-9AA2-4655-9083-6D07F63EB6D1"
+      },
+      {
+        "date": "2024-01-22",
+        "stage": "",
+        "amountEur": 3673095,
+        "investors": [
+          "CerraCap Ventures",
+          "KHP Ventures",
+          "the Carma Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/F79D9859-4F6A-4783-BB8F-88444BD94E6F"
+      },
+      {
+        "date": "2023-11-14",
+        "stage": "Grant",
+        "amountEur": 2300000,
+        "investors": [
+          "European Commission"
+        ],
+        "url": "https://funding.tech.eu/deals/06954346-1C65-4756-9CB5-4F40322DC0EF"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-17",
+        "title": "SAVE-CATH Hemodynamic Validation Study",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT08000941"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-26",
+        "title": "Non-Invasive Hemodynamic Monitoring in Hospitalized Heart Failure",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07671742"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-06-08",
+        "title": "A Multi-site, Prospective, Non-interventional, Observational Data Collection Study in Patients Undergoing a Right Heart Catheterization",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07010562"
+      }
+    ]
   },
   {
     "id": "eic-qlucore",
@@ -8119,7 +8240,25 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-12",
+        "title": "An Investigation to Evaluate the Clinical Performance and Safety of pHyph in Adult Women With Vulvovaginal Candidiasis Compared With an Untreated Control Group",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07405853"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-02-06",
+        "title": "An Open Single-armed Investigation to Evaluate the Safety of pHyph Following a Prolonged Treatment Duration in Adult Women With Bacterial Vaginosis",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07394777"
+      }
+    ]
   },
   {
     "id": "eic-compular",
@@ -8259,7 +8398,16 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-27",
+        "title": "Multi4 System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250522"
+      }
+    ]
   },
   {
     "id": "eic-pharmnovo",
@@ -9678,7 +9826,33 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-04",
+        "title": "Observational Registry Evaluating the Clinical Impact of the Blood-Based Biomarker Test for Early-Stage Pancreatic Ductal Adenocarcinoma",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07805681"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-27",
+        "title": "Clinical Validation of Immunovia Next-Generation Blood Biomarker Test to Detect Early-Stage Pancreatic Cancer",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06947382"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-27",
+        "title": "Clinical Validation of a Blood Biomarker Test to Detect Early-Stage Pancreatic Cancer (VERIFI)",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06947395"
+      }
+    ]
   },
   {
     "id": "eic-saferme",
@@ -10053,7 +10227,16 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-09-04",
+        "title": "Mobile Laser Unit (1001-N2); Thermoguide Workstation (1100-N1); Laser Applicator (4012-N5, 4017-N2, 4017-N4); MR Introducer (4013-N6)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251298"
+      }
+    ]
   },
   {
     "id": "eic-ferroamp-elektronik",
@@ -10559,7 +10742,17 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-03-04",
+        "title": "Pre-Study of Wild Type Enterotoxigenic E. Coli (ETEC) Strain for Verification of a Planned Challenge Dose",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06290089"
+      }
+    ]
   },
   {
     "id": "eic-verigraft",
@@ -12367,7 +12560,17 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-04",
+        "title": "A Study to Investigate the Efficacy and Safety of Alpha1H as a Neoadjuvant Therapy in Participants With Low- to Intermediate-Risk/Low-Grade Papillary Non-Muscle Invasive Bladder Cancer",
+        "step": "Phase 3",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07804056"
+      }
+    ]
   },
   {
     "id": "eic-invoier",
@@ -12459,7 +12662,17 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-12-10",
+        "title": "Safe-Infusion Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06727240"
+      }
+    ]
   },
   {
     "id": "eic-modvion",

@@ -2688,7 +2688,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Silvana Spinelli",
+        "role": "CEO & Co-founder",
+        "linkedin": "https://linkedin.com/in/silvana-spinelli-65256255",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1686774859/ffcxhlfryabdyn5i38yr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Uciel Chorostecki",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ucielp/",
+        "twitter": "https://twitter.com/ucielp",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689272013/mahukwl8a5him5xbf0uv.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Carla Borini Etichetti",
+        "role": "Director of Lab Operations & Co-founder",
+        "linkedin": "https://www.linkedin.com/in/carla-borini-etichetti/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1780589808/umzmgbkcto2i37tck975.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kresko-rnatech/",
       "twitter": "https://twitter.com/kreskornatech",
@@ -2710,7 +2731,8 @@
       "parallel18-kresko-rnatech"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-kresko-rnatech"
   },
   {
     "id": "plugandplay-ucrop-it",
@@ -2951,44 +2973,6 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "id": "plugandplay-kernel",
-    "source": "plugandplay",
-    "name": "Kernel",
-    "description": "Kernel offers a wearable fNIRS system for real-time, high-resolution brain activity measurement.",
-    "logo": "https://cdn.playbook.vc/media/thumbnails/vtkmcdz3nfbwkoavyqnq?Expires=1776791142&Signature=PUA6i0npthKEiu6xmO~FAGreDS8n3MdhTapg6LVoaocBqiMs0bLNVLPyx0IT2-sGUxBtphjMSC-SXxTZO3QStcQCZ8OXaEAGTvdavVmW7sAknwA337E1NuQtIpQq6NkM558eLrmWKisaK~OSalYIvlWmyfuyAIC1nbzn52RhUncmaTfp3Kh6lsJs~XbEZMGj12WEbQdeNeA~~aE7Rby5zVCqVj7SaYVZEJk8vCwx-DJeh9Wz12TuuFoISCkZla2LlLAvoy2S1ALQ-bu3rv3KBP4uDEOJb97-Yt4XR40a1cJUQwI6iqYZLZ4IXNhWVIu2de7YXq1ihqnoShaC3rkQzQ__&Key-Pair-Id=K1EZH924FG48TE",
-    "website": "https://kernel.com",
-    "location": "Argentina",
-    "region": "Americas",
-    "subregion": "",
-    "tags": [
-      "Health & Longevity",
-      "Health"
-    ],
-    "year": "",
-    "program": "Plug and Play",
-    "programSlugs": [
-      "plugandplay"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "city": "Tokyo",
-      "state_province": "Japan",
-      "country": "Argentina"
-    },
-    "country": "Argentina",
-    "alsoIn": []
   },
   {
     "id": "sosv-giraffe-bio",
@@ -3926,7 +3910,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alejandro Sempe",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/abuffosempe/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846116/ttcnjovw2djkqr0v8b74.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Juan Fernandez",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/juanpablo-jpf",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846106/vbsghl6l0y5knu4ztesl.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/giraffe-bio/",
       "twitter": "",
@@ -3942,7 +3940,8 @@
     ],
     "sameAs": [
       "sosv-giraffe-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-giraffe-bio"
   },
   {
     "id": "cdl-ucrop-it",
@@ -3991,7 +3990,7 @@
     "id": "parallel18-ecomexperts",
     "source": "parallel18",
     "name": "EcomExperts",
-    "description": "",
+    "description": "Operator of an e-commerce management platform intended to help businesses of all sizes succeed online. The company offers a wide range of features, including website design and development, marketing and advertising, and fulfillment and shipping, enabling businesses to sell their products and services to a global audience and achieve their e-commerce goals.",
     "logo": "",
     "website": "https://ecomexperts.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4011,7 +4010,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mariano Chapperon",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -4027,13 +4032,14 @@
     ],
     "sameAs": [
       "500-ecomexperts"
-    ]
+    ],
+    "foundersFrom": "500-ecomexperts"
   },
   {
     "id": "parallel18-kresko-rnatech",
     "source": "parallel18",
     "name": "Kresko RNATech",
-    "description": "",
+    "description": "Kresko RNAtech pioneers bioactive RNA functional ingredients for use in supplements, beauty, and functional food & beverages.",
     "logo": "",
     "website": "https://www.kreskornatech.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4053,7 +4059,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Silvana Spinelli",
+        "role": "CEO & Co-founder",
+        "linkedin": "https://linkedin.com/in/silvana-spinelli-65256255",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1686774859/ffcxhlfryabdyn5i38yr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Uciel Chorostecki",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ucielp/",
+        "twitter": "https://twitter.com/ucielp",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689272013/mahukwl8a5him5xbf0uv.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Carla Borini Etichetti",
+        "role": "Director of Lab Operations & Co-founder",
+        "linkedin": "https://www.linkedin.com/in/carla-borini-etichetti/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1780589808/umzmgbkcto2i37tck975.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kresko-rnatech/",
       "twitter": "https://twitter.com/kreskornatech",
@@ -4073,13 +4100,14 @@
       "sosv-kresko-rnatech"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-kresko-rnatech"
   },
   {
     "id": "parallel18-nilus",
     "source": "parallel18",
     "name": "Nilus",
-    "description": "",
+    "description": "Nilus lowers the cost of access to food & groceries for low-income people by organizing community group buying networks.",
     "logo": "",
     "website": "https://www.nilus.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4121,7 +4149,7 @@
     "id": "parallel18-nume",
     "source": "parallel18",
     "name": "Nume",
-    "description": "",
+    "description": "Developer of a monthly subscription solution Platform intended to help women purchase contraceptives and access medical consultations in a simple and affordable way. The company's platform provides advice on sexual and reproductive health, and medical evaluation and offers contraceptive methods and pills at home, enabling women to eradicate unwanted pregnancies and reduce the occurrence of sexually transmitted diseases.",
     "logo": "",
     "website": "https://nuevometodo.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4141,7 +4169,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matias Corral",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ingrid Briggiler",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nuevometodo/",
       "twitter": "",
@@ -4159,13 +4198,14 @@
       "500-nuevo-metodo"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-nuevo-metodo"
   },
   {
     "id": "parallel18-wallbit",
     "source": "parallel18",
     "name": "Wallbit",
-    "description": "",
+    "description": "Neobank for global remote workers",
     "logo": "",
     "website": "https://wallbit.io/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4184,7 +4224,40 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rodrigo Vidal",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/rodrigovidal05",
+        "twitter": "https://twitter.com/rodrividal_",
+        "bio": "CEO @ Wallbit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/647ac9c6fb6e9a98473e24c1bd0c54a1d10b13de.jpg"
+      },
+      {
+        "name": "Tomas Bruzza",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tomasbruzza/",
+        "twitter": "https://twitter.com/tomasbruzza",
+        "bio": "Head of Product @ Wallbit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0602cf95549e2e2310fec7b236877649a7d726c0.jpg"
+      },
+      {
+        "name": "Braian Fritz",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/braian-nicolas-fritz-887966144/",
+        "twitter": "https://twitter.com/braian_fritz",
+        "bio": "Software Architect @ Wallbit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/95b5d6bf741d1208ba0e7e8da2952c9b64be85d9.jpg"
+      },
+      {
+        "name": "Martin Gira",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/martintg",
+        "twitter": "https://twitter.com/martin_tito_99",
+        "bio": "CTO @ Wallbit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/acd37c71a62471c69176bfbf3f8c683b19afc504.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wallbit",
       "twitter": "https://x.com/wallbit_app",
@@ -4202,13 +4275,14 @@
       "yc-wallbit"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-wallbit"
   },
   {
     "id": "parallel18-woowup",
     "source": "parallel18",
     "name": "WoowUp",
-    "description": "",
+    "description": "Developer of a cloud-based online marketing platform designed for automating customer retention campaigns and leveraging existing customer data. The company's platform converts the fans of a company into customers using a loyalty program on the website of the company or the Facebook fan page, allows integration with any sales channel, identifies the user as a single channel, and manages all point purchase and redemption interactions, enabling retailers to retain customers using automated marketing tools and artificial intelligence to predict purchases.",
     "logo": "",
     "website": "https://www.woowup.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -4228,7 +4302,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Biegun",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Enrique Novomisky",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/woowup",
       "twitter": "",
@@ -4246,7 +4331,8 @@
       "500-woowup"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-woowup"
   },
   {
     "id": "platanus-sendmage",
@@ -4286,7 +4372,7 @@
     "id": "platanus-unifyr",
     "source": "platanus",
     "name": "Unifyr",
-    "description": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
+    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
     "logo": "",
     "website": "https://unifyr.ai",
     "sourceUrl": "https://platan.us/startups/payhaus",
@@ -4314,7 +4400,8 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más."
   },
   {
     "id": "platanus-bircle",
@@ -4388,7 +4475,7 @@
     "id": "platanus-tu-mejor-amigo",
     "source": "platanus",
     "name": "Tu Mejor Amigo",
-    "description": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria.",
+    "description": "Pet services by subscription, starting with dog walks.",
     "logo": "",
     "website": "https://www.tumejoramigo.com.mx/",
     "sourceUrl": "https://platan.us/startups/tu-mejor-amigo",
@@ -4416,13 +4503,14 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria."
   },
   {
     "id": "platanus-morfy",
     "source": "platanus",
     "name": "Morfy",
-    "description": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
+    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
     "logo": "",
     "website": "https://morfy.app/",
     "sourceUrl": "https://platan.us/startups/morfy",
@@ -4450,6 +4538,7 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida."
   }
 ]

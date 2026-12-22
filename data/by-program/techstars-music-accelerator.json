@@ -24,7 +24,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Charlie Buffin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Peltier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Levine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim King",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/communitydotcom",
       "twitter": "https://twitter.com/community",
@@ -44,7 +65,8 @@
       "500-digits"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-digits"
   },
   {
     "id": "techstars-endel",
@@ -224,6 +246,32 @@
           "Verve Ventures"
         ],
         "url": "https://funding.tech.eu/deals/9DF5BEFF-CC93-4E9A-89F8-011278A8169A"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-30",
+        "title": "Examining the Medium-term Effect on Non Inferiority of the Previous Training With the DMD Poppins Clinical for Cognitive, Musical Training in Addition to Bi-monthly Speech and Reading Therapy on Reading Writing Abilities of Pediatric Patients With SLD Reading VS Control Group",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06902610"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Examining the Effect of a Digital MD for Cognitive and Musical Training + Reduced Conventional SOC on the Reading and Writing Skills of Pediatric Participants With a Specific Learning Disability With Reading and/or Written Expression Deficit vs a Control Group Receiving Conventional SOC.",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06592911"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Examining the Effect of a Digital Medical Device for Cognitive and Musical Training in Children With Reading Disabilities",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06596980"
       }
     ]
   },
@@ -2796,7 +2844,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Uzo Ometu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ometu/",
+        "twitter": "https://twitter.com/uzoometu",
+        "bio": "Uzo is a lover of all things media and hopes to bring more underrepresented voices into the content the world sees by leveraging his experience in journalism, entertainment, and technology.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ccafc221c0727f756ee154c95b73b9ee6f4da600.jpg",
+        "active": false
+      },
+      {
+        "name": "Iyanu Obidele",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/iyanu-obidele-8513a879",
+        "bio": "Iyanu - an entrepreneur at heart - is a product generalist with experience at companies like Intel and FB where he built custom cloud orchestration systems and products that enable over 120m+ small businesses respectively. He's deeply passionate about building impactful products for underrepresented communities and currently he's working alongside Uzo Ometu on BlackOakTV where they are building a unique black streaming experience.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f31ba9151da612e5f370eb5aca67c722981927f.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/blackoaktv",
       "twitter": "https://twitter.com/blackoaktv",
@@ -2814,7 +2880,8 @@
     ],
     "sameAs": [
       "yc-blackoaktv"
-    ]
+    ],
+    "foundersFrom": "yc-blackoaktv"
   },
   {
     "id": "techstars-audience",

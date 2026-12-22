@@ -182,7 +182,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon Frisby",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mat Ellis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "J.R. Storment",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/cloudability",
       "twitter": "https://twitter.com/apptio",
@@ -203,7 +219,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ibm.com"
+    "websiteMovedTo": "ibm.com",
+    "foundersFrom": "500-cloudability"
   },
   {
     "id": "techstars-tred",
@@ -541,7 +558,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Kador",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kyle Wild",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ryan Spraetz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/keen-io",
       "twitter": "https://twitter.com/keen_io",
@@ -561,7 +594,8 @@
       "500-keen-io"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-keen-io"
   },
   {
     "id": "techstars-coachup",
@@ -780,7 +814,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathan Helm",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kira Yugay",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lissy Hu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vivek Garipalli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jessica Hohman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/careport-health",
       "twitter": "https://twitter.com/careporthealth",
@@ -800,7 +860,8 @@
       "500-careport-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-careport-health"
   },
   {
     "id": "techstars-realty-mogul",
@@ -822,7 +883,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jilliene Helman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/realty-mogul",
       "twitter": "https://twitter.com/Realty_Mogul",
@@ -842,7 +909,8 @@
       "founderinstitute-realty-mogul"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-realty-mogul"
   },
   {
     "id": "techstars-databox",
@@ -19446,7 +19514,25 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-27",
+        "title": "NQ Square TMS for Major Depressive Disorder: One Day, Three Sessions in Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07369180"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-14",
+        "title": "NQ TMS for MDD Therapy Using 1 Day x 3 Sessions Protocol for Adult Patient",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06772987"
+      }
+    ]
   },
   {
     "id": "sosv-pandabus",
@@ -19734,7 +19820,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ashok Patel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Douglas Lusted",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vlad Pisanov",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -19750,7 +19852,8 @@
     ],
     "sameAs": [
       "500-linkett"
-    ]
+    ],
+    "foundersFrom": "500-linkett"
   },
   {
     "id": "cdl-north",
@@ -19773,7 +19876,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stephen Lake",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/slake",
+        "bio": "formerly founder of thalmic/North (YC W13). Now founder of Jetson.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e3a269779efe99b86fce93f1c9b4099aed008b2.jpg"
+      },
+      {
+        "name": "Matthew Bailey",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b389f55d12bd4582b7127688a3d1f6454f7ae6c.jpg"
+      },
+      {
+        "name": "Aaron Grant",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/60c76a98d8a01b14aa27285cfb46d26f946dc17d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -19790,7 +19913,8 @@
     ],
     "sameAs": [
       "yc-north"
-    ]
+    ],
+    "foundersFrom": "yc-north"
   },
   {
     "id": "cdl-nymi",

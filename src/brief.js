@@ -11,7 +11,7 @@ const { FIELDS, file } = require('../docs/morning.js');
 const SITE = 'https://yigitmeteozcan.github.io/startups/';
 const DAY = 86400000;
 const DAYS = 7;
-const MOST = { rounds: 20, grants: 6, added: 15, raise: 5, movers: 9, launches: 6, projects: 6, events: 6 };
+const MOST = { rounds: 20, grants: 6, milestones: 6, added: 15, raise: 5, movers: 12, launches: 6, projects: 6, events: 6 };
 
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 const flat = (s, max = 220) => {
@@ -34,7 +34,7 @@ const themesOf = (words) => {
 // A field of the picker is one or more themes; "all" is everything.
 const inField = (field, themes) => field.id === 'all' || field.themes.some((t) => themes.has(t));
 
-function sections({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, labels = {}, now }) {
+function sections({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, milestones = [], labels = {}, now }) {
   const today = day(now), since = day(now.getTime() - DAYS * DAY);
   const byId = new Map(companies.map((c) => [c.id, c]));
   const place = (x) => [x.city || (x.extra && x.extra.city), x.country].filter(Boolean).join(', ');
@@ -59,6 +59,13 @@ function sections({ companies = [], rounds = [], events = [], launches = [], pro
       })),
     },
     {
+      id: 'milestones', title: 'Cleared by the FDA, or a new clinical study (last 60 days)', more: 'movers.html#health',
+      list: milestones.filter((x) => x.date > day(now.getTime() - 60 * DAY) && x.date <= today && byId.has(x.startup)).map((x) => ({
+        themes: new Set([...themesOf(`${(byId.get(x.startup).tags || []).join(', ')}. ${x.title}`), 'health']),
+        text: `${x.date}: **${flat(x.company, 80)}**${place(byId.get(x.startup)) ? ` (${place(byId.get(x.startup))})` : ''}: ${x.kind === 'fda' ? `FDA ${x.step}` : `registered a clinical study${x.step === 'Study' ? '' : ` (${x.step.toLowerCase()})`}`}: ${flat(x.title)}. ${[link('startup page', page(x.startup)), link('source', x.url)].join(' · ')}`,
+      })),
+    },
+    {
       id: 'added', title: 'New startups in accelerators', more: './',
       list: companies.filter((c) => c.newSince && isNew(c.newSince) && c.listed !== false).sort((a, b) => (a.newSince < b.newSince ? 1 : -1)).map((c) => ({
         themes: themesOf(`${(c.tags || []).join(', ')}. ${c.description || ''}`),
@@ -78,6 +85,8 @@ function sections({ companies = [], rounds = [], events = [], launches = [], pro
       list: Array.from({ length: 150 }, (_, i) => [
         [(movers || {}).stars, (x) => `+${x.gain.toLocaleString('en-US')} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} days`} for ${link(x.repo, x.repoUrl)}${x.code ? `: ${flat(x.code)}` : ''}`],
         [(movers || {}).talk, (x) => `${x.points} points on Hacker News for ${link(x.stories[0].title, x.stories[0].url)}`],
+        [(movers || {}).models, (x) => `#${x.rank} on Hugging Face’s trending ${x.what}s: ${link(x.item, x.itemUrl)}`],
+        [(movers || {}).downloads, (x) => `npm downloads up ${x.percent}% in a week, to ${x.week.toLocaleString('en-US')}: ${link(x.package, x.packageUrl)}`],
         [(movers || {}).hiring, (x) => `started hiring on ${x.since}${x.roles ? `, ${x.roles} open jobs` : ''}${x.about ? `. ${flat(x.about)}` : ''}`],
       ].map(([list, say]) => { const x = (list || [])[i]; return x && { themes: themesOf(`${((byId.get(x.id) || {}).tags || []).join(', ')}. ${x.about}`), text: `**${flat(x.company, 80)}**${x.country ? ` (${x.country})` : ''}: ${say(x)} ${link('startup page', page(x.id))}` }; }).filter(Boolean)).flat(),
     },
@@ -107,7 +116,7 @@ function brief(field, parts, now) {
   const lines = [
     `# Startup brief: ${field.label}`, '',
     `Updated ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC. Covers the last ${DAYS} days, newest first.`,
-    `Everything is from ${SITE} (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.`,
+    `Everything is from ${SITE} (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.`,
   ];
   for (const s of parts) {
     const list = s.list.filter((x) => inField(field, x.themes));
@@ -140,7 +149,7 @@ function updateBriefs(rootDir, { companies, labels, now } = {}) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(rootDir, 'data', name), 'utf8')); } catch (_) { return fallback; } };
   return writeBriefs(rootDir, {
     companies, labels, now, rounds: read('funding.json', []), events: read('events.json', []), raise: read('raise.json', null),
-    launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), movers: read('movers.json', null),
+    launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), movers: read('movers.json', null), milestones: read('milestones.json', []),
   });
 }
 

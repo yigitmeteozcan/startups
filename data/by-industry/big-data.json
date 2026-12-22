@@ -583,7 +583,29 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-03-05",
+        "stage": "Series B",
+        "amountEur": 31800000,
+        "investors": [
+          "Felicis Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DC6A33D2-0F60-4FC5-FC83-08D91092C887"
+      },
+      {
+        "date": "2017-09-29",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Arthur Ventures",
+          "Galvanize",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/D2CB93C1-D3DF-45B7-FC82-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-remesh",
@@ -696,7 +718,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon Frisby",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mat Ellis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "J.R. Storment",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/cloudability",
       "twitter": "https://twitter.com/apptio",
@@ -717,7 +755,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ibm.com"
+    "websiteMovedTo": "ibm.com",
+    "foundersFrom": "500-cloudability"
   },
   {
     "id": "techstars-urban-sky",
@@ -1722,7 +1761,21 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-06",
+        "stage": "Series A",
+        "amountEur": 12000000,
+        "investors": [
+          "Cavalry Ventures",
+          "OMERS Ventures",
+          "Sequoia Capital",
+          "signals Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/3922F7BF-68B3-40F5-BF3E-D5EC18F96E07"
+      }
+    ]
   },
   {
     "id": "techstars-jome",
@@ -1803,7 +1856,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-08",
+        "title": "A mobile application to offer upfront healthcare prices and automated medical billing for socioeconomically disadvantaged Americans",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1185981,
+        "url": "https://reporter.nih.gov/project-details/10761476"
+      }
+    ]
   },
   {
     "id": "techstars-grips-intelligence",
@@ -1910,7 +1973,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Kador",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kyle Wild",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ryan Spraetz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/keen-io",
       "twitter": "https://twitter.com/keen_io",
@@ -1930,7 +2009,8 @@
       "500-keen-io"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-keen-io"
   },
   {
     "id": "techstars-serve-first",
@@ -2993,7 +3073,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-02-21",
+        "title": "High Fidelity Climate Simulation Powered by Generative Adversarial Networks",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335370"
+      }
+    ]
   },
   {
     "id": "techstars-themonetizr",
@@ -5638,7 +5728,23 @@
     "isUnicorn": false,
     "isBCorp": true,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kevin Krauth",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nathan Cohen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "James Dickhoner",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/orderlyhealth",
       "twitter": "https://twitter.com/orderlyhealth",
@@ -5659,7 +5765,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@orderlyhealth.com"
+    "contactEmail": "info@orderlyhealth.com",
+    "foundersFrom": "500-orderly-health"
   },
   {
     "id": "techstars-shoppermotion",
@@ -5820,7 +5927,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-15",
+        "title": "Multi-center, Single Blinded, RCT, Pivotal Study to Evaluate the Efficacy and Safety of DTx to Improve ADHD",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07173439"
+      }
+    ]
   },
   {
     "id": "techstars-soundcharts",
@@ -7156,7 +7273,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-16",
+        "title": "Automated identification of larval mosquito species with computer vision",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 185640,
+        "url": "https://reporter.nih.gov/project-details/10931913"
+      }
+    ]
   },
   {
     "id": "techstars-omicschart",
@@ -9831,7 +9958,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adam Baker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kim di Centa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/dealpad-io",
       "twitter": "",
@@ -9848,7 +9986,8 @@
     ],
     "sameAs": [
       "500-dealpad"
-    ]
+    ],
+    "foundersFrom": "500-dealpad"
   },
   {
     "id": "techstars-steno",

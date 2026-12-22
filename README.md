@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 29,772 startups funded by the world's top accelerators.</b><br>
+  <b>The free, open API for 29,761 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · EIC Accelerator<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
@@ -68,7 +68,7 @@ Write what a fund backs in plain words and get [the startups that fit](https://y
 > *We back pre-seed and seed fintech and AI startups in Turkey and MENA. No crypto.*
 
 - **It shows its work.** Each startup says what matches (✓), what is probable (≈) and what the data doesn't know (?). Exited, acquired and closed companies are left out.
-- **Start from a real fund.** Pick one of 2,501 investors and the filters fill in from the sectors, countries and stages it has backed in Europe since 2024.
+- **Start from a real fund.** Pick one of 2,493 investors and the filters fill in from the sectors, countries and stages it has backed in Europe since 2024.
 - **Use it anywhere.** Every thesis is a link you can share, a CSV, a list in your [pipeline](#-push-startups-into-your-pipeline), `--thesis="…"` in [push.js](integrations/README.md) or `?thesis=` on the [REST server](#rest-api-server).
 - **It stays with you.** Matching runs in your browser with [plain rules](docs/match.js), no AI service: what you type isn't sent anywhere.
 
@@ -137,7 +137,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-22**
 
-- **29,772** startups across **26** portfolio sources, in 31,163 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **29,761** startups across **26** portfolio sources, in 31,163 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **682** accelerator programs / cohorts
 - **708** industry verticals
 - **125** countries · **104** world regions, across **31** cohort years
@@ -243,7 +243,7 @@ print(meta["collections"]["by-industry"][:3])
 - **As a weekly summary:** [This week](https://yigitmeteozcan.github.io/startups/week.html) has the biggest rounds, new startups and deadlines, with a text ready to post.
 - **Per company:** `rounds` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no `rounds`, which does not mean they never raised.
-- **In the US:** [859 startups’ grants](https://yigitmeteozcan.github.io/startups/funding.html?in=us) from the National Science Foundation since 2024 ([`grants.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json)): who won, for building what, where and how much. The grant takes no shares.
+- **In the US:** [3,548 grants to startups](https://yigitmeteozcan.github.io/startups/funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([`grants.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json)): who won, for building what, where and how much. The grant takes no shares.
 
 ```python
 rounds = requests.get("https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json").json()
@@ -255,15 +255,17 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 ## 🚀 Movers and a daily quiz
 
 <p align="center">
-  <a href="https://yigitmeteozcan.github.io/startups/movers.html"><img src="docs/screenshot-movers.png" alt="Movers: three lists of startups, by new GitHub stars, points on Hacker News and new job openings" width="760"></a>
+  <a href="https://yigitmeteozcan.github.io/startups/movers.html"><img src="docs/screenshot-movers.png" alt="Movers: lists of startups by new GitHub stars, points on Hacker News, FDA clearances and new clinical studies, trending models, downloads and new job openings" width="760"></a>
 </p>
 
-- [Movers](https://yigitmeteozcan.github.io/startups/movers.html) ([`movers.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json)): startups on the move this week. New GitHub stars, stories on Hacker News, and who just started hiring, counted again several times a day. Attention, not quality.
+- [Movers](https://yigitmeteozcan.github.io/startups/movers.html) ([`movers.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json)): startups on the move this week. New GitHub stars, npm downloads, models that trend on Hugging Face, stories on Hacker News, and who just started hiring, counted again several times a day. Attention, not quality.
+- **Medicine:** the board also shows who was just cleared by the FDA or registered a clinical study. All 574 since 2024 are in [`milestones.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/milestones.json) and on the startups themselves.
+
 - [Would you have backed it?](https://yigitmeteozcan.github.io/startups/play.html) ([`game.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/game.json)): five old startups a day, one line each, no names. Back or pass, then see what became of them. The same five for everybody.
 
 ## 🌱 Early projects: hackathon winners and new launches
 
-[774 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,943 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
+[776 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,943 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
@@ -355,14 +357,15 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | YC companies hiring right now (links to their open roles) | [`hiring.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/hiring.csv) |
 | New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [`new.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.csv) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/new.xml) |
 | Funding rounds since 2024 (Europe), with the accelerators behind them | [`funding.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv) · [RSS / Atom feed](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml) |
-| US startups that won a National Science Foundation grant (SBIR, STTR) since 2024 | [`grants.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json) |
+| US startups that won an SBIR or STTR grant since 2024 (National Science Foundation, National Institutes of Health) | [`grants.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/grants.json) |
 | Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [`events.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.json) · [CSV](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv) |
 | Early projects: hackathon winners and finalists on GitHub, best signs first | [`projects.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/projects.json) |
 | Hacker News launches that sound like a company, best signs first | [`launches.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/launches.json) |
 | Independent AI startups from an open list, newest first | [`indie.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/indie.json) |
 | Who may raise next in Europe, an estimate with its test on the past | [`raise.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/raise.json) · [monthly lists](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/raise-log.json) |
 | What is new, one short Markdown page per field, for your AI to read | [`brief/all.md`](https://yigitmeteozcan.github.io/startups/brief/all.md) · [`llms.txt`](https://yigitmeteozcan.github.io/startups/llms.txt) |
-| Startups on the move: GitHub stars, Hacker News, started hiring | [`movers.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json) |
+| Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, medicine | [`movers.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/movers.json) |
+| FDA clearances and clinical studies of these startups since 2024 | [`milestones.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/milestones.json) |
 | Five old startups a day and what became of them | [`game.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/game.json) |
 | Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [`funds.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json) |
 | Open jobs at YC companies: title, place, salary, link | [`jobs.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/jobs.json) |
@@ -1294,10 +1297,10 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 
 | Country | Companies | API |
 |---|---|---|
-| United States | 12496 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
-| Japan | 3124 | [`by-country/japan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json) |
-| United Kingdom | 1493 | [`by-country/united-kingdom.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json) |
-| Canada | 1036 | [`by-country/canada.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json) |
+| United States | 12511 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
+| Japan | 3123 | [`by-country/japan.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/japan.json) |
+| United Kingdom | 1495 | [`by-country/united-kingdom.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/united-kingdom.json) |
+| Canada | 1038 | [`by-country/canada.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/canada.json) |
 | Germany | 673 | [`by-country/germany.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/germany.json) |
 | France | 646 | [`by-country/france.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/france.json) |
 | India | 531 | [`by-country/india.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/india.json) |
@@ -1306,7 +1309,7 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Israel | 376 | [`by-country/israel.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/israel.json) |
 | South Korea | 368 | [`by-country/south-korea.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/south-korea.json) |
 | Netherlands | 310 | [`by-country/netherlands.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/netherlands.json) |
-| Italy | 305 | [`by-country/italy.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/italy.json) |
+| Italy | 306 | [`by-country/italy.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/italy.json) |
 | Australia | 298 | [`by-country/australia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/australia.json) |
 | Turkey | 289 | [`by-country/turkey.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/turkey.json) |
 | Mexico | 254 | [`by-country/mexico.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/mexico.json) |
@@ -1327,8 +1330,8 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Chile | 99 | [`by-country/chile.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/chile.json) |
 | Colombia | 89 | [`by-country/colombia.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/colombia.json) |
 | Portugal | 88 | [`by-country/portugal.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/portugal.json) |
-| Argentina | 84 | [`by-country/argentina.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/argentina.json) |
 | Belgium | 83 | [`by-country/belgium.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/belgium.json) |
+| Argentina | 83 | [`by-country/argentina.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/argentina.json) |
 | Austria | 81 | [`by-country/austria.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/austria.json) |
 | Egypt | 79 | [`by-country/egypt.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/egypt.json) |
 | Kenya | 65 | [`by-country/kenya.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-country/kenya.json) |
@@ -2148,6 +2151,7 @@ Each company is an object with the following fields:
 | `totalRaised` | number | Total funding raised in USD, as reported by the source (SOSV, Alchemist) |
 | `rounds` | object[] | Known funding rounds, newest first: `date`, `stage`, `amountEur`, `investors`, `url` (European companies, from Tech.eu; only present when known) |
 | `grants` | object[] | EU grants it won in the EIC Accelerator or the SME Instrument before it, newest first: `date`, `amountEur`, `program`, `project`, `url` (from CORDIS) |
+| `milestones` | object[] | On record with the authorities since 2024, newest first: `kind` (`fda`, `trial` or `grant`), `date`, `title`, `step`, `url`, for grants `amountUsd` (openFDA, ClinicalTrials.gov, NSF, NIH) |
 | `raiseSoon` | object | European startups that may raise soon: `months` since the last round, `chance` of a new round within six months in percent, `times` the usual chance. An estimate, see `raise.json` |
 | `isHiring` | boolean | Hiring right now; open roles are at `sourceUrl` + `/jobs` (YC) |
 | `stage` | string | Stage as the source labels it: `Early` / `Growth` (YC); `Pre-Seed`, `Seed`, `Series A` … (500, SOSV, Alchemist) |
@@ -2161,6 +2165,8 @@ Each company is an object with the following fields:
 | `acquirer` | string | Who bought it, where the source says |
 | `websiteStatus` | string | What the last visit to its website found: `ok`, `moved` (leads to another company, see `websiteMovedTo`), `parked` (for sale, unused or taken over by somebody else), `down` (failed twice, days apart) or `unknown`; `websiteCheckedAt` has the date |
 | `contactEmail` | string | General address (`info@`, `hello@` …) the company links on its own homepage. Never a person’s address |
+| `descriptionOriginal` | string | What the source wrote, where the description is our translation or only its English half |
+| `foundersFrom` | string | Id of the startup’s other record that lists its founders; they are repeated here and counted once |
 | `teamNotes` | string[] | Lines a source listed as founders that aren’t people |
 | `social` | object | `linkedin`, `twitter`, `facebook`, `crunchbase`, `github` URLs |
 | `alsoIn` | string[] | Other portfolios the same company (same website) is in |
@@ -2262,4 +2268,4 @@ Spotted a wrong or missing company? [Open a data issue](https://github.com/yigit
 
 ## 📄 License
 
-The code is [MIT](LICENSE)-licensed. The data is sourced from the public Techstars, Y Combinator, Antler, 500 Global, Entrepreneur First, Alchemist, Plug and Play, SOSV, a16z speedrun, SparkLabs, Founder Institute, İTÜ Çekirdek, Creative Destruction Lab, StartX, parallel18, ERA, Seedcamp, Startmate, Startup Wise Guys, J-Startup, Iterative, Surge, Astana Hub, Platanus and Baobab Network portfolios and from the EIC Accelerator’s projects in [CORDIS](https://cordis.europa.eu/) (© European Union, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names and descriptions shortened) and remains subject to each provider's terms — the MIT license covers the code, not their data. This project is not affiliated with or endorsed by any of them. US grants are from the [NSF Award Search](https://www.nsf.gov/awardsearch/), public data of the US government. Funding rounds are from the [Tech.eu Funding Explorer](https://funding.tech.eu/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): if you reuse them, credit Tech.eu and link to it; we normalize country names and add the links to accelerators. Hackathons are from [Hack Club Hackathons](https://hackathons.hackclub.com/), conferences from [tech-conferences](https://github.com/tech-conferences/conference-data) (MIT), independent AI startups from [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) (CC0), and funding calls from the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) (© European Union, reused with the source acknowledged, summaries shortened). City coordinates in `geo.json` come from [GeoNames](https://www.geonames.org/) (CC BY 4.0); the globe uses [globe.gl](https://github.com/vasturiano/globe.gl) (MIT) and [Natural Earth](https://www.naturalearthdata.com/) country shapes (public domain); the explorer is set in [Geist](https://github.com/vercel/geist-font) (SIL OFL 1.1). To request a correction to a company or founder record, [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md).
+The code is [MIT](LICENSE)-licensed. The data is sourced from the public Techstars, Y Combinator, Antler, 500 Global, Entrepreneur First, Alchemist, Plug and Play, SOSV, a16z speedrun, SparkLabs, Founder Institute, İTÜ Çekirdek, Creative Destruction Lab, StartX, parallel18, ERA, Seedcamp, Startmate, Startup Wise Guys, J-Startup, Iterative, Surge, Astana Hub, Platanus and Baobab Network portfolios and from the EIC Accelerator’s projects in [CORDIS](https://cordis.europa.eu/) (© European Union, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), names and descriptions shortened) and remains subject to each provider's terms — the MIT license covers the code, not their data. This project is not affiliated with or endorsed by any of them. US grants are from the [NSF Award Search](https://www.nsf.gov/awardsearch/) and [NIH RePORTER](https://reporter.nih.gov/), public data of the US government. FDA clearances are from [openFDA](https://open.fda.gov/) (CC0). Clinical studies are from [ClinicalTrials.gov](https://clinicaltrials.gov/), U.S. National Library of Medicine, read once a day; we match sponsors with startups by name, field and country, and keep the title, phase, status and link. Downloads are from the [npm registry](https://github.com/npm/registry/blob/main/docs/download-counts.md), trending models from [Hugging Face](https://huggingface.co/). Funding rounds are from the [Tech.eu Funding Explorer](https://funding.tech.eu/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): if you reuse them, credit Tech.eu and link to it; we normalize country names and add the links to accelerators. Hackathons are from [Hack Club Hackathons](https://hackathons.hackclub.com/), conferences from [tech-conferences](https://github.com/tech-conferences/conference-data) (MIT), independent AI startups from [awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) (CC0), and funding calls from the [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/) (© European Union, reused with the source acknowledged, summaries shortened). City coordinates in `geo.json` come from [GeoNames](https://www.geonames.org/) (CC BY 4.0); the globe uses [globe.gl](https://github.com/vasturiano/globe.gl) (MIT) and [Natural Earth](https://www.naturalearthdata.com/) country shapes (public domain); the explorer is set in [Geist](https://github.com/vercel/geist-font) (SIL OFL 1.1). To request a correction to a company or founder record, [open an issue](https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md).

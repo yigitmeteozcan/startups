@@ -247,7 +247,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-07-20",
+        "title": "AI-Driven Visualization of Rehabilitation Documentation to Support Decision-Making Across Care Settings",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1250000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2546997"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-09",
+        "title": "SMARTCharts: A Rehabilitation Documentation Optimization Tool using machine learning (ML) and data visualization",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2415539"
+      }
+    ]
   },
   {
     "id": "techstars-pay4me-app",
@@ -859,7 +877,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Josh Earle",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/joshearle/",
+        "twitter": "https://x.com/RealEarle",
+        "bio": "co-founder @ outlit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f48f7914477e69ba12bee14fc74b25bb7d56c2e8.jpg"
+      },
+      {
+        "name": "Leo Paz",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/leo-paz",
+        "twitter": "https://x.com/LeosReal",
+        "bio": "Cofounder @ Outlit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8c49c37f02b6b1b66bf61651f3097095e5c00b79.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/outlit-app",
       "twitter": "https://x.com/outlit_ai",
@@ -880,7 +915,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@outlit.ai"
+    "contactEmail": "hello@outlit.ai",
+    "foundersFrom": "yc-outlit"
   },
   {
     "id": "techstars-mv-sales-logistics",

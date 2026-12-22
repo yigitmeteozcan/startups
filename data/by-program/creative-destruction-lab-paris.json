@@ -1260,7 +1260,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Thomas Laporte",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/thomaslaporte/",
+        "bio": "Co-founder & CBO at HyLight | My goal is to reduce greenhouse gas emissions. I do that by supporting utilities in taking care of their critical infrastructure (power lines, pipelines, railways etc) and helping them in detecting defects and risks before outages. Thanks to HyLight, our clients replace an old, not adapted solution (helicopter and human based inspections) with a high carbon footprint by our offer (HyLighter based inspection) with zero carbon footprint and no risks for human crews.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/baa91f6567508aa8dbb57a8367c6b92040bcc085.jpg"
+      },
+      {
+        "name": "Martin Bocken",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/martin-bocken/",
+        "bio": "Co-founder & CEO of @HyLight. I'm a doer at heart, my engineering background helped me to launch several entrepreneurial projects. I devote my energy to creating and designing the innovations that will enable us to live in a low-carbon world tomorrow.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fc2a3eb98268019633e365686398888f46b8dfc4.jpg"
+      },
+      {
+        "name": "Josef Rokusek",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/josef-rokusek/",
+        "bio": "Co-founder & CTO of @HyLight. With a boundless passion for innovation and a commitment to sustainable solutions, I've dedicated my life to making a difference in the world. My journey began with a solid foundation in mechanical engineering and sustainable energy. This background provided me with the tools to turn my creative ideas into real-world innovations. My mission? Lead the change in reshaping society's approach to technology, making it environmentally friendly.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/555fb088667941d22fbe137c580424eb0139aedf.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hylightaero",
       "twitter": "",
@@ -1279,6 +1301,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-hylight",
     "rounds": [
       {
         "date": "2026-10-12",
@@ -1538,7 +1561,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chor Chee Hoe",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qarbotech/",
       "twitter": "",
@@ -1556,7 +1585,8 @@
       "500-qarbotech"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-qarbotech"
   },
   {
     "id": "cdl-renaissance-fusion",
@@ -1697,7 +1727,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ling Ka Yi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ka-yi-ling-phd-66291576/",
+        "twitter": "https://twitter.com/drkyling",
+        "bio": "Dr. Ling Ka Yi, Founder of Sustainable Kalture, is a seasoned developmental and stem cell biologist with over a decade of expertise in stem cell research and five years of management experience. A recipient of A*STAR’s National Science Scholarship, Ka Yi earned her Bachelor’s and PhD degrees from the University of Wisconsin-Madison, collaborating with experts like James Thomson, Davor Solter, and Barbara Knowles. Driven by a passion for merging biotech research with a love for food, Ka Yi co-fou",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ca2a8191cf258cb9a124ea5aae75af74121232f0.jpg",
+        "active": false
+      },
+      {
+        "name": "Sandhya Sriram",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sandhyasriram/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/677fceada8ccdde4c74166e24249857ae20dafab.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shiokmeats",
       "twitter": "https://x.com/shiokmeats",
@@ -1716,7 +1763,8 @@
       "yc-shiok-meats"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-shiok-meats"
   },
   {
     "id": "cdl-sitowie",
@@ -1850,7 +1898,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Frydrych",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/martin-frydrych/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603376548/eqxa5ttngicu4hzar8ie.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alex Greenhalgh",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/alexjgreenhalgh/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602145898/fayjvavqo9tnu8cshe6t.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spintex/",
       "twitter": "https://twitter.com/spintexltd",
@@ -1866,7 +1928,8 @@
     ],
     "sameAs": [
       "sosv-spintex"
-    ]
+    ],
+    "foundersFrom": "sosv-spintex"
   },
   {
     "id": "cdl-stockholm-water-technology",
@@ -2101,7 +2164,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jack Reid",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/-jackreid-/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1626085208/ugj9o3apd0tomvhjd0re.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Adam Glen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/dradamglen/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1617720359/da4egugs5xksteh7kiuh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/unicorn-biotechnologies/",
       "twitter": "",
@@ -2117,7 +2194,8 @@
     ],
     "sameAs": [
       "sosv-unicorn-biotechnologies"
-    ]
+    ],
+    "foundersFrom": "sosv-unicorn-biotechnologies"
   },
   {
     "id": "cdl-valence-technologies",

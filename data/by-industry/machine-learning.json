@@ -91,7 +91,16 @@
     "alsoIn": [],
     "founded": 2011,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-06-21",
+        "title": "eCARTv5 Clinical Deterioration Suite (eCART)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233253"
+      }
+    ]
   },
   {
     "id": "yc-sift",
@@ -1779,7 +1788,16 @@
       "title": "FDA clears AI that predicts Alzheimer’s progression from an MRI scan",
       "url": "https://www.fiercebiotech.com/medtech/fda-clears-ai-predicts-alzheimers-progression-mri-scan",
       "date": "2024-01-12"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-01-11",
+        "title": "BrainSee",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN220066"
+      }
+    ]
   },
   {
     "id": "yc-flock-safety",
@@ -3842,7 +3860,17 @@
     "alsoIn": [],
     "founded": 2018,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-03-19",
+        "title": "A peripherally restricted MOR agonist for effective pain management with reduced risks",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 399230,
+        "url": "https://reporter.nih.gov/project-details/10922509"
+      }
+    ]
   },
   {
     "id": "yc-mindsdb",
@@ -7017,7 +7045,18 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "rounds": [
+      {
+        "date": "2021-10-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Digital Future"
+        ],
+        "url": "https://funding.tech.eu/deals/4592A150-CC45-4CB7-8909-8035BB3CDCC6"
+      }
+    ]
   },
   {
     "id": "yc-mach9",
@@ -7358,7 +7397,41 @@
       "date": "2026-05-11"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-14",
+        "title": "Dynamic single-cell analysis instrument commercial readiness (CRP)",
+        "step": "SBIR Commercialization, NIH",
+        "amountUsd": 998873,
+        "url": "https://reporter.nih.gov/project-details/11316644"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-21",
+        "title": "Functional signatures of post-infusion CAR T cells for early indication of patient response",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 399625,
+        "url": "https://reporter.nih.gov/project-details/11186616"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-08-08",
+        "title": "LF-TIMING: Large-scale label-free profiling of cell-cell interactions",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 349171,
+        "url": "https://reporter.nih.gov/project-details/11008612"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-04-30",
+        "title": "Integrated assays of single-cell dynamics and molecular phenotype for cell therapy manufacturing",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 350000,
+        "url": "https://reporter.nih.gov/project-details/10922484"
+      }
+    ]
   },
   {
     "id": "yc-spoken",
@@ -9252,7 +9325,17 @@
       "cdl-birch-biosciences"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-05",
+        "title": "Enzymes for Accelerated Plastic Recycling",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1199999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2414859"
+      }
+    ]
   },
   {
     "id": "yc-numind",
@@ -11516,7 +11599,25 @@
     ],
     "openRoles": 5,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-03",
+        "title": "A Study of the Beacon Platform for Holmium Laser Enucleation of the Prostate (HoLEP)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07741656"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-10-31",
+        "title": "A Prospective, Multicenter, Open-label Study of the Beacon Platform for Holmium Laser Enucleation of the Prostate (HoLEP)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06668142"
+      }
+    ]
   },
   {
     "id": "yc-catamaran",

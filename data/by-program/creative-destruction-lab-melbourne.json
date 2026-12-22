@@ -20,7 +20,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nelson Smith",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nelson-smith/"
+      },
+      {
+        "name": "William Jeremijenko",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/billy-jeremijenko-a31399183/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/aquilaspace/",
       "twitter": "",
@@ -36,7 +47,8 @@
     ],
     "sameAs": [
       "startmate-aquila"
-    ]
+    ],
+    "foundersFrom": "startmate-aquila"
   },
   {
     "id": "cdl-bionica",

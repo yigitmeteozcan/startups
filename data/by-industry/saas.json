@@ -304,7 +304,29 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John S. Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/doshkim",
+        "twitter": "https://twitter.com/doshkim",
+        "bio": "Co-Founder & CEO of Sendbird (YC W16). Building Delight.ai — the best-in-class AI agent platform for customer service. Sendbird is the world's #1 conversation platform with 300M+ MAU. Founded Paprika Lab (social gaming, acquired). Korea’s all-time #1 Unreal Tournament champion. CS Engineer who likes brain, deep tech, & complexity. • Personal website: https://positivetenacity.com • IG: https://www.instagram.com/dosh",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0e508df889128ae9786cd3b0a4e150883ba76bf0.jpg"
+      },
+      {
+        "name": "Brandon Jeon",
+        "role": "Founder/Head of Trust and Safety",
+        "linkedin": "https://www.linkedin.com/in/brandonjeon/",
+        "bio": "Co-founder & Head of Developer Experience and Quality Engineering at Sendbird, the conversations platform for mobile apps.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d5e900e3abed428e8a44069f51fa639916c0a1.jpg"
+      },
+      {
+        "name": "Harry Kim",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ysharrykim",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab91cfbca9709fa61a59c225289eb7577de882b7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendbird",
       "twitter": "https://twitter.com/sendbird",
@@ -325,7 +347,8 @@
       "yc-sendbird"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sendbird"
   },
   {
     "id": "techstars-kadence",
@@ -449,7 +472,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-04",
+        "title": "ArteraAI Breast",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254115"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-31",
+        "title": "ArteraAI Prostate",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN240068"
+      }
+    ]
   },
   {
     "id": "techstars-twelve-labs",
@@ -640,7 +679,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Charlie Buffin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Peltier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Levine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim King",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/communitydotcom",
       "twitter": "https://twitter.com/community",
@@ -660,7 +720,8 @@
       "500-digits"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-digits"
   },
   {
     "id": "techstars-synack",
@@ -1344,7 +1405,29 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-03-05",
+        "stage": "Series B",
+        "amountEur": 31800000,
+        "investors": [
+          "Felicis Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DC6A33D2-0F60-4FC5-FC83-08D91092C887"
+      },
+      {
+        "date": "2017-09-29",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Arthur Ventures",
+          "Galvanize",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/D2CB93C1-D3DF-45B7-FC82-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-soona",
@@ -1613,7 +1696,60 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-27",
+        "stage": "Series B",
+        "amountEur": 10329689,
+        "investors": [
+          "Altos Ventures",
+          "Spring Lake Equity Partners",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3A50B8E5-F1FA-4823-8B8C-DD6B1374ED5C"
+      },
+      {
+        "date": "2016-04-01",
+        "stage": "Series A",
+        "amountEur": 5533597,
+        "investors": [
+          "Altos Ventures",
+          "Data Collective",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3D77BC72-C906-4A46-A5A9-08D91092C887"
+      },
+      {
+        "date": "2015-03-01",
+        "stage": "Seed",
+        "amountEur": 889680,
+        "investors": [
+          "Galvanize Ventures",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/8BAE73BC-CE58-44FD-A5A8-08D91092C887"
+      },
+      {
+        "date": "2013-08-01",
+        "stage": "Seed",
+        "amountEur": 150659,
+        "investors": [
+          "Right Side Capital Management",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/EC3DEC3F-5657-4C30-A5A7-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Debt",
+        "amountEur": null,
+        "investors": [
+          "Right Side Capital Management"
+        ],
+        "url": "https://funding.tech.eu/deals/6068D4F6-7447-485E-A5A6-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-qusecure",
@@ -2537,7 +2673,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon King",
+        "role": "COW-FOUNDER & CEO",
+        "linkedin": "https://www.linkedin.com/in/jonathanjking/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1584999520/iekn8eteafopuvl8yxkh.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/milk-moovement",
       "twitter": "https://twitter.com/MilkMoovement",
@@ -2559,7 +2703,8 @@
       "cdl-milk-moovement"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-milk-moovement"
   },
   {
     "id": "techstars-cledara",
@@ -2901,7 +3046,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chandini Jain",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shubh Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/auquan",
       "twitter": "https://twitter.com/tradewithauquan",
@@ -2921,6 +3077,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -4086,7 +4243,21 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-06",
+        "stage": "Series A",
+        "amountEur": 12000000,
+        "investors": [
+          "Cavalry Ventures",
+          "OMERS Ventures",
+          "Sequoia Capital",
+          "signals Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/3922F7BF-68B3-40F5-BF3E-D5EC18F96E07"
+      }
+    ]
   },
   {
     "id": "techstars-qovery",
@@ -4243,7 +4414,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-08",
+        "title": "A mobile application to offer upfront healthcare prices and automated medical billing for socioeconomically disadvantaged Americans",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1185981,
+        "url": "https://reporter.nih.gov/project-details/10761476"
+      }
+    ]
   },
   {
     "id": "techstars-grips-intelligence",
@@ -5168,7 +5349,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anders Lillevik",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/getfocalpoint",
       "twitter": "https://twitter.com/focalpointps",
@@ -5188,7 +5375,8 @@
       "founderinstitute-focal-point"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-focal-point"
   },
   {
     "id": "techstars-tenzo",
@@ -7726,7 +7914,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Evans",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Will Eastcott",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/playcanvas",
       "twitter": "https://twitter.com/playcanvas",
@@ -7746,6 +7945,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -8734,7 +8934,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Payman Samadi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/eino",
       "twitter": "https://twitter.com/eino_inc",
@@ -8755,7 +8961,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@eino.ai"
+    "contactEmail": "hello@eino.ai",
+    "foundersFrom": "500-eino"
   },
   {
     "id": "techstars-sara-health",
@@ -9343,7 +9550,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Zelaya",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jessica Gonzalez",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/heavyconnect",
       "twitter": "https://twitter.com/HeavyConnected",
@@ -9361,7 +9579,8 @@
     ],
     "sameAs": [
       "500-heavyconnect"
-    ]
+    ],
+    "foundersFrom": "500-heavyconnect"
   },
   {
     "id": "techstars-university-startups",
@@ -11873,7 +12092,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Sullivan",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/danielsullivan0",
+        "twitter": "https://twitter.com/danielmsullivan",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1512193092/mpabq9iq7u0neknpwijn.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/crowdly",
       "twitter": "https://twitter.com/crowdly",
@@ -11893,7 +12120,8 @@
       "sosv-crowdly"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-crowdly"
   },
   {
     "id": "techstars-auxilius-ai",
@@ -13504,7 +13732,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Lee Escobedo Wu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Waleed Mohsen",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/tryverbal",
       "twitter": "https://twitter.com/TryVerbal",
@@ -13526,7 +13765,8 @@
       "plugandplay-verbal"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-verbal"
   },
   {
     "id": "techstars-slideflow-labs",
@@ -16970,7 +17210,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amy Stevens",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/amystevensslice/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/slicetobuy/",
       "twitter": "",
@@ -16988,7 +17234,8 @@
     ],
     "sameAs": [
       "startmate-slice"
-    ]
+    ],
+    "foundersFrom": "startmate-slice"
   },
   {
     "id": "techstars-sedso-ai",
@@ -25349,7 +25596,45 @@
       "date": "2021-07-28"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-29",
+        "stage": "Series D+",
+        "amountEur": 126337067,
+        "investors": [
+          "Accel",
+          "DAG Ventures",
+          "Fidelity Management & Research Company LLC",
+          "Glynn Capital Management",
+          "Lone Pine Capital",
+          "Owl Rock",
+          "Salesforce Ventures",
+          "STEADFAST Capital Ventures",
+          "Twilio",
+          "World Innovation Lab (WiL)"
+        ],
+        "url": "https://funding.tech.eu/deals/E22025B9-9CF6-4869-BDED-C5083303CEAB"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 101019377,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8ED796EF-B1CB-4ABD-DEAD-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": 47249710,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8503E955-C013-4940-DEAC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-dyspatch",
@@ -28634,7 +28919,39 @@
       "date": "2025-05-13"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-12-14",
+        "stage": "",
+        "amountEur": 26527544,
+        "investors": [
+          "Acequia Capital",
+          "Lugard Road Capital",
+          "Prosus Ventures",
+          "Slack Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/99251709-B9CB-4D06-B2C3-E81202AF15FB"
+      },
+      {
+        "date": "2016-08-01",
+        "stage": "Seed",
+        "amountEur": 1400000,
+        "investors": [
+          "Slack"
+        ],
+        "url": "https://funding.tech.eu/deals/0A3969AB-B195-4C7C-BA2E-08D91092C887"
+      },
+      {
+        "date": "2015-11-01",
+        "stage": "Seed",
+        "amountEur": 108923,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/8C5E0707-79DC-4B0E-BA2F-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-luciq-formerly-instabug",
@@ -29484,7 +29801,16 @@
       "title": "Commure: The AI Operating System for Healthcare",
       "url": "https://www.youtube.com/watch?v=p9qa1IO0Jsw",
       "date": "2025-10-29"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-06",
+        "title": "Athelas Home",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243348"
+      }
+    ]
   },
   {
     "id": "yc-people-ai",
@@ -29551,7 +29877,55 @@
       "title": "How A.I-Powered Employee Coaching Technologies Can Help You Combat the Great Resignation | Inc.com",
       "url": "https://www.inc.com/oleg-rogynskyy/how-ai-powered-employee-coaching-technologies-can-help-you-combat-great-resignation.html",
       "date": "2022-03-15"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2021-08-12",
+        "stage": "",
+        "amountEur": 85186132,
+        "investors": [
+          "Akkadian Ventures",
+          "ICONIQ Capital",
+          "Lightspeed Venture Partners",
+          "Mubadala Investment Co."
+        ],
+        "url": "https://funding.tech.eu/deals/3B2E6C32-F023-4393-94C0-7B082C0E4ED3"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series C",
+        "amountEur": 53404539,
+        "investors": [
+          "ICONIQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A2B37AFB-0899-4B5D-DB26-08D91092C887"
+      },
+      {
+        "date": "2018-10-23",
+        "stage": "Series B",
+        "amountEur": 26136958,
+        "investors": [
+          "Andreessen Horowitz"
+        ],
+        "url": "https://funding.tech.eu/deals/E822C433-B30E-4310-8416-99400B895F7E"
+      },
+      {
+        "date": "2017-06-01",
+        "stage": "Series A",
+        "amountEur": 6238303,
+        "investors": [
+          "FIDIASZ"
+        ],
+        "url": "https://funding.tech.eu/deals/B6DD78F2-E36A-436E-DB25-08D91092C887"
+      },
+      {
+        "date": "2016-08-24",
+        "stage": "Seed",
+        "amountEur": 2662407,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B1214828-1D58-4F8D-905D-871EDD1E6748"
+      }
+    ]
   },
   {
     "id": "yc-elemeno-health",
@@ -55950,7 +56324,22 @@
       "date": "2021-08-24"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-08-26",
+        "stage": "Seed",
+        "amountEur": 3399337,
+        "investors": [
+          "Angel Investors",
+          "FlashPoint VC",
+          "Phystech Ventures",
+          "PTV",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/9FF287BB-6716-4339-866F-A05311BCB686"
+      }
+    ]
   },
   {
     "id": "yc-enso",
@@ -57539,7 +57928,18 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "rounds": [
+      {
+        "date": "2021-10-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Digital Future"
+        ],
+        "url": "https://funding.tech.eu/deals/4592A150-CC45-4CB7-8909-8035BB3CDCC6"
+      }
+    ]
   },
   {
     "id": "yc-akute-health",
@@ -61427,7 +61827,33 @@
       "date": "2025-01-15"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-19",
+        "title": "CARDIAC CASCADE: Cardiomyopathy and Arrhythmia Risk Dissemination through Innovative Family Sharing",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 301161,
+        "url": "https://reporter.nih.gov/project-details/11183408"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-10-23",
+        "title": "Closing the GAPS: Guideline Adherence, Prevention and Surveillance in Hereditary Cancer",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06654466"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-19",
+        "title": "Closing the GAPS: Guideline Adherence, Prevention and Surveillance in Hereditary Cancer",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 291643,
+        "url": "https://reporter.nih.gov/project-details/11008729"
+      }
+    ]
   },
   {
     "id": "yc-blaze-withblaze-app",
@@ -84897,7 +85323,17 @@
     "founded": 2024,
     "partner": "Jared Friedman",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-03-28",
+        "title": "DelineateQSP: Accelerating Quantitative Systems Pharmacology Model Building and Repurposing",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 314363,
+        "url": "https://reporter.nih.gov/project-details/11069100"
+      }
+    ]
   },
   {
     "id": "yc-galini",
@@ -101523,7 +101959,32 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-01-19",
+        "stage": "Seed",
+        "amountEur": 3966505,
+        "investors": [
+          "Elev8.VC",
+          "Fernando Herrera",
+          "Here Technologies",
+          "SGInnovate",
+          "Venturerock"
+        ],
+        "url": "https://funding.tech.eu/deals/CD107F65-5B53-4B9F-9907-F55E6B6A1C3B"
+      },
+      {
+        "date": "2020-03-17",
+        "stage": "Seed",
+        "amountEur": 1792597,
+        "investors": [
+          "Elev8.VC",
+          "HERE Technologies"
+        ],
+        "url": "https://funding.tech.eu/deals/37AC14E5-176C-4E86-EB2C-08D91092C887"
+      }
+    ]
   },
   {
     "id": "sosv-rumarocket",
@@ -102821,7 +103282,7 @@
     "id": "parallel18-fitco",
     "source": "parallel18",
     "name": "Fitco",
-    "description": "",
+    "description": "Developer of a gym management and retention software designed to help fitness boutiques and sports centers grow their business. The company's gym management allows complete administration of fitness centers, including management of sales and monitoring of current customers, enabling customers to increase sales, grow their brand, and attract more clients.",
     "logo": "",
     "website": "https://www.fitcolatam.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -102841,7 +103302,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrea Baba",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alexander Mayor Espinoza",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alexander Mayor",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/fitco-inc.",
       "twitter": "https://twitter.com/fitco_latam",
@@ -102861,7 +103338,8 @@
       "500-fitco"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-fitco"
   },
   {
     "id": "parallel18-flutter-labs",
@@ -103089,7 +103567,7 @@
     "id": "parallel18-icm-hub",
     "source": "parallel18",
     "name": "ICM Hub",
-    "description": "",
+    "description": "AI powered customer service for airlines",
     "logo": "",
     "website": "https://www.icmhub.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104211,7 +104689,7 @@
     "id": "parallel18-supply-veins",
     "source": "parallel18",
     "name": "Supply Veins",
-    "description": "",
+    "description": "AI-Powered communications for your supply chain",
     "logo": "",
     "website": "https://www.supplyveins.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104626,7 +105104,7 @@
     "id": "parallel18-uxcam",
     "source": "parallel18",
     "name": "UXCam",
-    "description": "",
+    "description": "Developer of a user interface experience optimization tool designed to set up and maintain pipelines to gather comprehensive usage data from applications. The company's tool works in the background without any performance penalty and helps to record and analyze user experiences while understanding the problems and bugs in their applications, enabling businesses to understand how users use the product and understand where they get frustrated.",
     "logo": "",
     "website": "https://www.uxcam.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104646,7 +105124,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kishan Gupta",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Richard Groves",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ux-cam",
       "twitter": "",
@@ -104664,7 +105153,22 @@
       "500-uxcam"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-uxcam",
+    "rounds": [
+      {
+        "date": "2021-11-17",
+        "stage": "Seed",
+        "amountEur": 4418522,
+        "investors": [
+          "Adjacent",
+          "Headline",
+          "Martin Bohringer",
+          "Tobias Balling"
+        ],
+        "url": "https://funding.tech.eu/deals/514F191B-23F6-442F-A4F6-17469022FC5D"
+      }
+    ]
   },
   {
     "id": "parallel18-vaca-negra",
@@ -104744,7 +105248,7 @@
     "id": "parallel18-weavair",
     "source": "parallel18",
     "name": "WeavAir",
-    "description": "",
+    "description": "Proactive end-to-end solution for air distribution systems that prevents the spread of contamination and infection, while reducing operational and maintenance costs.",
     "logo": "",
     "website": "https://weavair.com",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104862,7 +105366,7 @@
     "id": "parallel18-wihom",
     "source": "parallel18",
     "name": "Wihom",
-    "description": "",
+    "description": "Financial operations automation platform for reconciliation, commission calculations, using no-code set up.",
     "logo": "",
     "website": "https://wihom.com.co/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104882,7 +105386,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Joan Rodriguez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Carlos Cuellar",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Cristobal Sosa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wihom/",
       "twitter": "",
@@ -104900,7 +105420,8 @@
       "500-konvex-wihom"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-konvex-wihom"
   },
   {
     "id": "parallel18-woocar-woolabs-llc",
@@ -104943,7 +105464,7 @@
     "id": "parallel18-woowup",
     "source": "parallel18",
     "name": "WoowUp",
-    "description": "",
+    "description": "Developer of a cloud-based online marketing platform designed for automating customer retention campaigns and leveraging existing customer data. The company's platform converts the fans of a company into customers using a loyalty program on the website of the company or the Facebook fan page, allows integration with any sales channel, identifies the user as a single channel, and manages all point purchase and redemption interactions, enabling retailers to retain customers using automated marketing tools and artificial intelligence to predict purchases.",
     "logo": "",
     "website": "https://www.woowup.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -104963,7 +105484,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Biegun",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Enrique Novomisky",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/woowup",
       "twitter": "",
@@ -104981,7 +105513,8 @@
       "500-woowup"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-woowup"
   },
   {
     "id": "parallel18-workep",
@@ -105098,7 +105631,7 @@
     "id": "parallel18-yaydoo",
     "source": "parallel18",
     "name": "YayDoo",
-    "description": "",
+    "description": "Provider of an office management platform designed to connect online retailers with customers. The company's digital concierge marketplace application uses chat bots and personalized interaction tools to manage expenses and accounting, simplify purchase decision and more, enabling customers to find and buy products from online retailers based their individual demand.",
     "logo": "",
     "website": "https://yaydoo.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -105118,7 +105651,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Roberto Flores Riveroll",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Guillermo Treviño",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sergio Almaguer Ramirez",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -105134,7 +105683,8 @@
     ],
     "sameAs": [
       "500-yaydoo"
-    ]
+    ],
+    "foundersFrom": "500-yaydoo"
   },
   {
     "id": "parallel18-yestoday",
@@ -106583,7 +107133,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mihails Scepanskis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Raimonds Vilums",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vadim Nareyko",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vadims Geza",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/cenos",
       "twitter": "",
@@ -106602,7 +107173,21 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@cenos-platform.com"
+    "contactEmail": "info@cenos-platform.com",
+    "foundersFrom": "500-cenos",
+    "rounds": [
+      {
+        "date": "2022-02-01",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Capitalia",
+          "Startup Wise Guys",
+          "Uldis Sipols"
+        ],
+        "url": "https://funding.tech.eu/deals/68F40FB4-FB1E-4EBE-92D9-95C89EE27C2B"
+      }
+    ]
   },
   {
     "id": "startupwiseguys-zeew",
@@ -106630,7 +107215,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Ghaith",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -106651,6 +107242,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zeew",
     "rounds": [
       {
         "date": "2022-08-29",
@@ -112043,7 +112635,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomas Moska",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alanturing/",
+        "twitter": "https://twitter.com/TomasMoska",
+        "bio": "Tomas started his first company at only 17. At 20, he joined his first startup at its founding as a core team member and quickly grew to become a CTO. He is a self-taught engineer with a background in business & economics who studied engineering at the prestigious tech university 42 in Paris, France. At only 27, Tomas already has a decade of management & founder experience. In Turing, Tomas leads product & operation. He also serves as a chairman of the board.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/076c34ad09c5a52352e6a15dcf6255602afd555a.jpg"
+      },
+      {
+        "name": "Benas Sidlauskas",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/turingalan/",
+        "twitter": "https://twitter.com/Benas04457798",
+        "bio": "Ben created a leading global tech network for the Lithuanian diaspora at 19. He organized an event that received attention and Twitter coverage from Tesla and Elon Musk. He also co-organized the biggest alternative investment event in the Baltics. As a CEO, he bootstrapped a startup studio from zero to 350k USD in revenue over one year at the age of 21. Today, together with Lukas & Tomas and the whole team, Benas is accelerating the transition to data-driven IT learning with the EdTech startup.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/504ad3460d6c2ff2474f2d864af6e741cf54e348.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/turingcollege2",
       "twitter": "",
@@ -112064,6 +112673,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-turing-college",
     "rounds": [
       {
         "date": "2021-09-06",

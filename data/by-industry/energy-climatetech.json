@@ -1860,7 +1860,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Manuel Schoenfeld",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/manuelschoenfeld/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/531b0795940688e8174a48d93505363d3df35afb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1879,7 +1886,8 @@
       "yc-powerx"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-powerx"
   },
   {
     "id": "antler-quantitas",

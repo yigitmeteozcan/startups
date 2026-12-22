@@ -1,14 +1,15 @@
 "use strict";
-// Movers: data/movers.json, made by src/movers.js several times a day. Three
-// boards side by side: GitHub stars, Hacker News, started hiring.
+// Movers: data/movers.json, made by src/movers.js several times a day. Boards
+// side by side: who is starred, installed, tried, talked about, hiring, cleared.
 
 (() => {
   const { $, h, extLink, getJson, fmt, safeUrl, shareMenu, SITE } = window.UI;
-  const FIRST = 10;
+  const FIRST = matchMedia("(max-width: 1000px)").matches ? 4 : 7; // of each board, before "All"
   const n = (x) => Number(x || 0).toLocaleString("en-US");
   const days = (d) => (d < 1 ? "today" : d === 1 ? "since yesterday" : `in ${d} days`);
   const open = new Set();
   let data = null;
+  let small = false; // without the ones everybody knows
 
   function since(t) {
     const min = Math.max(0, Math.round((Date.now() - Date.parse(t)) / 60000));
@@ -44,7 +45,24 @@
       row: (x) => ({ up: x.roles ? n(x.roles) : "New", unit: x.roles ? (x.roles === 1 ? "open job" : "open jobs") : "hiring", text: x.about, foot: [safeUrl(x.jobsUrl) && extLink(x.jobsUrl, "Jobs"), x.team && `team of ${n(x.team)}`, `since ${fmt(x.since, { year: undefined })}`] }),
       none: "Nobody new this week.",
     },
+    {
+      id: "downloads", title: "npm downloads", sub: () => "Their most installed package, this week against the last",
+      row: (x) => ({ up: `+${n(x.percent)}%`, unit: "in a week", line: spark(x.line), text: x.about, foot: [extLink(x.packageUrl, x.package), `${n(x.week)} downloads`, `${n(x.before)} before`] }),
+      none: "Nobody grew this week. Downloads fall over the holidays.",
+    },
+    {
+      id: "models", title: "Hugging Face", sub: () => "Among the thousand models, datasets and apps that trend now",
+      row: (x) => ({ up: `#${n(x.rank)}`, unit: `trending ${x.what}`, text: x.about, foot: [extLink(x.itemUrl, x.item.split("/")[1]), x.downloads > 0 && `${n(x.downloads)} downloads in 30 days`, `${n(x.likes)} likes`, x.more && `${x.more} more on the list`] }),
+      none: "Nothing of theirs trends right now.",
+    },
+    {
+      id: "health", title: "Medicine", sub: () => "Cleared by the FDA, or a new clinical study",
+      row: (x) => ({ up: x.kind === "fda" ? "FDA" : "Study", unit: fmt(x.date, { year: undefined }), text: extLink(x.url, x.title), foot: [x.kind === "fda" ? x.step : x.step === "Study" ? "New clinical study" : `New study, ${x.step.toLowerCase()}`, x.more && `${x.more} more lately`] }),
+      none: "Nothing new on record.",
+    },
   ];
+  const ORDER = ["stars", "talk", "health", "models", "downloads", "hiring"];
+  BOARDS.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 
   function item(x, r, i) {
     return h("li", { class: "mv-row" },
@@ -56,9 +74,12 @@
       h("div", { class: "mv-up" }, h("b", {}, r.up), h("span", {}, r.unit), r.line));
   }
 
+  // One above the other, the boards need a way down.
+  $("jump").replaceChildren(...BOARDS.map((b) => h("a", { class: "chip", href: `#${b.id}` }, b.title)));
+
   function render() {
     $("results").replaceChildren(...BOARDS.map((b) => {
-      const list = data[b.id] || [];
+      const list = (data[b.id] || []).filter((x) => !small || !(x.unicorn || x.exit));
       const shown = open.has(b.id) ? list : list.slice(0, FIRST);
       const more = list.length > shown.length && h("button", { type: "button", class: "btn mv-more" }, `All ${n(list.length)}`);
       if (more) more.addEventListener("click", () => { open.add(b.id); render(); });
@@ -77,12 +98,14 @@
     });
   });
 
+  $("btn-small").addEventListener("click", (e) => { small = !small; e.currentTarget.setAttribute("aria-pressed", String(small)); render(); });
+
   const get = () => getJson("movers.json").then((d) => {
     data = d;
-    $("count").textContent = `Counted ${since(d.updatedAt)}, ${n(d.watched.repositories)} GitHub projects watched`;
-    $("btn-share").disabled = false;
+    $("count").textContent = `Counted ${since(d.updatedAt)}, ${n(d.watched.repositories)} GitHub projects${d.watched.packages ? ` and ${n(d.watched.packages)} packages` : ""} watched`;
+    $("btn-share").disabled = $("btn-small").disabled = false;
     render();
   });
-  get().then(() => setInterval(() => { if (!document.hidden) get().catch(() => {}); }, 15 * 60000))
+  get().then(() => { const at = location.hash && document.getElementById(location.hash.slice(1)); if (at) at.scrollIntoView(); }).then(() => setInterval(() => { if (!document.hidden) get().catch(() => {}); }, 15 * 60000))
     .catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the board.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));
 })();

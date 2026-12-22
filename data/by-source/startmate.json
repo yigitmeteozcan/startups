@@ -4323,7 +4323,16 @@
       "techstars-bioticsai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-12-22",
+        "title": "BioticsAI",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250959"
+      }
+    ]
   },
   {
     "id": "startmate-ddloop",
@@ -11434,7 +11443,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jalaluddin Shaik",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -11451,7 +11466,8 @@
     ],
     "sameAs": [
       "founderinstitute-gameface"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-gameface"
   },
   {
     "id": "startmate-leda",
@@ -13013,7 +13029,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lauren Sullivan",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/lozsul/",
+        "bio": "Founder and Product leader with 15 years of tech and marketplace experience. Co-founder + CEO of Flightfox (YC S12). Co-founder of Float Health (YC W22).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/75a67e7878e0fb6f8e7cac5ecc0f80501fe23ba3.jpg",
+        "active": false
+      },
+      {
+        "name": "Todd Sullivan",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/todsul/",
+        "twitter": "https://x.com/todsul",
+        "bio": "CEO and co-founder of Humoniq, building voice AI agents for airlines and travel agencies. Previously co-founded and built Flightfox (YC S12) to over $20m in annual sales. Before that, I was a software engineer at DoD (AU) and Raytheon.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/303e984c9fa8bf6e11a3e6b1d93a3555983636fe.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -13031,7 +13064,8 @@
     "sameAs": [
       "yc-flightfox",
       "500-flightfox"
-    ]
+    ],
+    "foundersFrom": "yc-flightfox"
   },
   {
     "id": "startmate-happy-inspector",
@@ -13056,7 +13090,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jindou Lee",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrew Mackenzie-Ross",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Justin Morrison",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Jacobson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Simon Ru",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/happyco/",
       "twitter": "",
@@ -13074,7 +13134,8 @@
       "500-happyco"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-happyco"
   },
   {
     "id": "startmate-moojive",

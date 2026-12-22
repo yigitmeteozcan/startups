@@ -192,7 +192,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Charlie Buffin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Peltier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Levine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim King",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/communitydotcom",
       "twitter": "https://twitter.com/community",
@@ -212,7 +233,8 @@
       "500-digits"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-digits"
   },
   {
     "id": "techstars-placester",
@@ -361,7 +383,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Soner Sensoy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Bilgin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Selin Ezer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Seyhmus Ölker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Emre Fadıllıoğlu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/app-samurai",
       "twitter": "https://twitter.com/AppSamurai",
@@ -381,7 +429,8 @@
       "500-appsamurai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-appsamurai"
   },
   {
     "id": "techstars-remesh",
@@ -753,7 +802,21 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-06",
+        "stage": "Series A",
+        "amountEur": 12000000,
+        "investors": [
+          "Cavalry Ventures",
+          "OMERS Ventures",
+          "Sequoia Capital",
+          "signals Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/3922F7BF-68B3-40F5-BF3E-D5EC18F96E07"
+      }
+    ]
   },
   {
     "id": "techstars-promoboxx",
@@ -2612,7 +2675,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Paley",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dave Goldberg",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joe Coleman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Flanagan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shane Snow",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pearl Collings",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/contently",
       "twitter": "https://twitter.com/contently",
@@ -2632,7 +2726,8 @@
       "500-contently"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-contently"
   },
   {
     "id": "techstars-nevam-cx",
@@ -2882,7 +2977,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ramon Berrios",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/trend-io",
       "twitter": "https://twitter.com/trend_io",
@@ -2902,7 +3003,8 @@
       "500-trend"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-trend"
   },
   {
     "id": "techstars-foundry",
@@ -3854,7 +3956,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Enrike Nur",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Seymur Rasulov",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/whelp",
       "twitter": "https://twitter.com/getwhelp",
@@ -3877,7 +3990,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@whelp.co"
+    "contactEmail": "hello@whelp.co",
+    "foundersFrom": "500-whelp"
   },
   {
     "id": "techstars-vascai",
@@ -4690,7 +4804,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dominique Harrison-Bentzen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/dominiquehb/"
+      },
+      {
+        "name": "William Stone",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/williamstonerei/"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/agentlunar",
       "twitter": "",
@@ -4708,7 +4833,8 @@
     ],
     "sameAs": [
       "startmate-luniate"
-    ]
+    ],
+    "foundersFrom": "startmate-luniate"
   },
   {
     "id": "techstars-xena-intelligence",
@@ -5955,7 +6081,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adam Baker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kim di Centa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/dealpad-io",
       "twitter": "",
@@ -5972,7 +6109,8 @@
     ],
     "sameAs": [
       "500-dealpad"
-    ]
+    ],
+    "foundersFrom": "500-dealpad"
   },
   {
     "id": "techstars-airtorch",
@@ -7484,7 +7622,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Leonardo Gaitan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/autoparti",
       "twitter": "",
@@ -7504,7 +7648,8 @@
       "founderinstitute-autoparti-kiddo"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-autoparti-kiddo"
   },
   {
     "id": "techstars-zealous",

@@ -261,7 +261,29 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John S. Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/doshkim",
+        "twitter": "https://twitter.com/doshkim",
+        "bio": "Co-Founder & CEO of Sendbird (YC W16). Building Delight.ai — the best-in-class AI agent platform for customer service. Sendbird is the world's #1 conversation platform with 300M+ MAU. Founded Paprika Lab (social gaming, acquired). Korea’s all-time #1 Unreal Tournament champion. CS Engineer who likes brain, deep tech, & complexity. • Personal website: https://positivetenacity.com • IG: https://www.instagram.com/dosh",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0e508df889128ae9786cd3b0a4e150883ba76bf0.jpg"
+      },
+      {
+        "name": "Brandon Jeon",
+        "role": "Founder/Head of Trust and Safety",
+        "linkedin": "https://www.linkedin.com/in/brandonjeon/",
+        "bio": "Co-founder & Head of Developer Experience and Quality Engineering at Sendbird, the conversations platform for mobile apps.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d5e900e3abed428e8a44069f51fa639916c0a1.jpg"
+      },
+      {
+        "name": "Harry Kim",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ysharrykim",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab91cfbca9709fa61a59c225289eb7577de882b7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendbird",
       "twitter": "https://twitter.com/sendbird",
@@ -282,7 +304,8 @@
       "yc-sendbird"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sendbird"
   },
   {
     "id": "techstars-kadence",
@@ -446,7 +469,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-04",
+        "title": "ArteraAI Breast",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254115"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-31",
+        "title": "ArteraAI Prostate",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN240068"
+      }
+    ]
   },
   {
     "id": "techstars-twelve-labs",
@@ -634,7 +673,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Charlie Buffin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matthew Peltier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Levine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim King",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/communitydotcom",
       "twitter": "https://twitter.com/community",
@@ -654,7 +714,8 @@
       "500-digits"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-digits"
   },
   {
     "id": "techstars-regard",
@@ -1507,7 +1568,29 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-03-05",
+        "stage": "Series B",
+        "amountEur": 31800000,
+        "investors": [
+          "Felicis Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/DC6A33D2-0F60-4FC5-FC83-08D91092C887"
+      },
+      {
+        "date": "2017-09-29",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Arthur Ventures",
+          "Galvanize",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/D2CB93C1-D3DF-45B7-FC82-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-inspectorio",
@@ -2224,7 +2307,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon Frisby",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mat Ellis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "J.R. Storment",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/cloudability",
       "twitter": "https://twitter.com/apptio",
@@ -2245,7 +2344,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ibm.com"
+    "websiteMovedTo": "ibm.com",
+    "foundersFrom": "500-cloudability"
   },
   {
     "id": "techstars-and-global",
@@ -3986,7 +4086,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chandini Jain",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shubh Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/auquan",
       "twitter": "https://twitter.com/tradewithauquan",
@@ -4006,6 +4117,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -6125,7 +6237,12 @@
       "country": "Estonia"
     },
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-lingvist-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -6419,7 +6536,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aravind Satkunasingam Kandiah",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Charles Wong Zheng Xun",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/bifrost-network",
       "twitter": "https://twitter.com/bifrost_ai",
@@ -6438,7 +6566,8 @@
       "surge-bifrost"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-bifrost"
   },
   {
     "id": "techstars-ecomtent",
@@ -6989,7 +7118,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anders Lillevik",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/getfocalpoint",
       "twitter": "https://twitter.com/focalpointps",
@@ -7009,7 +7144,8 @@
       "founderinstitute-focal-point"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-focal-point"
   },
   {
     "id": "techstars-tenzo",
@@ -8861,6 +8997,32 @@
         ],
         "url": "https://funding.tech.eu/deals/9DF5BEFF-CC93-4E9A-89F8-011278A8169A"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-30",
+        "title": "Examining the Medium-term Effect on Non Inferiority of the Previous Training With the DMD Poppins Clinical for Cognitive, Musical Training in Addition to Bi-monthly Speech and Reading Therapy on Reading Writing Abilities of Pediatric Patients With SLD Reading VS Control Group",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06902610"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Examining the Effect of a Digital MD for Cognitive and Musical Training + Reduced Conventional SOC on the Reading and Writing Skills of Pediatric Participants With a Specific Learning Disability With Reading and/or Written Expression Deficit vs a Control Group Receiving Conventional SOC.",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06592911"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Examining the Effect of a Digital Medical Device for Cognitive and Musical Training in Children With Reading Disabilities",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06596980"
+      }
     ]
   },
   {
@@ -9421,6 +9583,43 @@
         "amountEur": 1200000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/493BFBB6-3BCE-476E-DDBC-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-08-28",
+        "title": "Rayvolve AZchest",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261378"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-12",
+        "title": "Rayvolve",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260378"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-26",
+        "title": "Rayvolve LN",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243831"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-21",
+        "title": "Rayvolve PTX-PE",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243808"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-07-17",
+        "title": "Rayvolve",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240845"
       }
     ]
   },
@@ -10080,7 +10279,31 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-21",
+        "title": "Artificial Intelligence Enabled Diagnostic Support for Echocardiography",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 290142,
+        "url": "https://reporter.nih.gov/project-details/11313586"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-11-21",
+        "title": "CardioVision",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251293"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-10-10",
+        "title": "EchoMeasure",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241430"
+      }
+    ]
   },
   {
     "id": "techstars-sirius",
@@ -11060,7 +11283,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anthony Venus",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eugene Vyborov",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saul Frank",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/yaypay-inc",
       "twitter": "https://twitter.com/goyaypay",
@@ -11081,7 +11320,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "quadient.com"
+    "websiteMovedTo": "quadient.com",
+    "foundersFrom": "500-yaypay"
   },
   {
     "id": "techstars-cron-systems",
@@ -11404,7 +11644,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-02-21",
+        "title": "High Fidelity Climate Simulation Powered by Generative Adversarial Networks",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335370"
+      }
+    ]
   },
   {
     "id": "techstars-sunthetics",
@@ -12359,7 +12609,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Saroop Bharwani",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/saroopbharwani",
+        "twitter": "https://twitter.com/saroopbharwani",
+        "bio": "Saroop Bharwani, a tech entrepreneur and AI thought leader, is the co-founder of Senso.ai, a company that delivers generative AI solutions to enterprises preparing to compete in the Age of AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e7287a47046236ce1fdee1b8ae39fcfce7f149e.jpg"
+      },
+      {
+        "name": "Thomas Nelson",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/thomas-nelson-35137b155",
+        "bio": "Innovative tech leader and AI enthusiast, Thomas is passionate about harnessing technology to enhance business intelligence and productivity. His diverse background in computer science and neuroscience, coupled with hands-on experience in startups and tech development, drives his success at Senso.ai.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a0eaab55b00e376b9a5d688725920a4e39646918.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/senso.ai",
       "twitter": "https://twitter.com/gosenso",
@@ -12379,7 +12645,8 @@
       "yc-senso"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-senso"
   },
   {
     "id": "techstars-vxb-aerospace",
@@ -12588,7 +12855,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Rogers",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/claradotco",
       "twitter": "https://twitter.com/claradotco",
@@ -12610,6 +12883,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -12716,7 +12990,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-04",
+        "title": "Stable Manipulation via Hovering Drone for Electric Utility Maintenance and Component Installations",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1239847,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2604909"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-06-12",
+        "title": "Drone Localization Near and Manipulation Control in Contact with Power Lines",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 274853,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2414567"
+      }
+    ]
   },
   {
     "id": "techstars-spatialedge",
@@ -13179,7 +13471,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Payman Samadi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/eino",
       "twitter": "https://twitter.com/eino_inc",
@@ -13200,7 +13498,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@eino.ai"
+    "contactEmail": "hello@eino.ai",
+    "foundersFrom": "500-eino"
   },
   {
     "id": "techstars-prograd",
@@ -16445,7 +16744,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoav Oren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zooghq",
       "twitter": "https://twitter.com/zooghq",
@@ -16464,7 +16769,8 @@
       "500-zoog-a-i"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zoog-a-i"
   },
   {
     "id": "techstars-rephrase-ai",
@@ -19337,7 +19643,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Rothstein",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/marothstein",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea57d822aab0ddf8cdf46ce0aded1745d7de95f6.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/finalisrael",
       "twitter": "https://twitter.com/final",
@@ -19357,7 +19670,8 @@
       "yc-final"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-final"
   },
   {
     "id": "techstars-simreka",
@@ -21279,7 +21593,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yousef Wadi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/7947195",
       "twitter": "https://twitter.com/Nestrom",
@@ -21296,7 +21616,8 @@
     ],
     "sameAs": [
       "500-nestrom"
-    ]
+    ],
+    "foundersFrom": "500-nestrom"
   },
   {
     "id": "techstars-caravel",
@@ -21736,7 +22057,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Sosa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/1387947",
       "twitter": "https://twitter.com/immersivelabs",
@@ -21756,7 +22083,8 @@
       "500-wiji"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-wiji"
   },
   {
     "id": "techstars-made-by-genie",
@@ -22317,7 +22645,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hilary Taylor",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Audrey Wooding",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sean Lamont",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wattsupev",
       "twitter": "",
@@ -22337,7 +22681,8 @@
       "era-wattsup"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-wattsup"
   },
   {
     "id": "techstars-promex",
@@ -23065,7 +23410,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Lee Escobedo Wu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Waleed Mohsen",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/tryverbal",
       "twitter": "https://twitter.com/TryVerbal",
@@ -23087,7 +23443,8 @@
       "plugandplay-verbal"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-verbal"
   },
   {
     "id": "techstars-slideflow-labs",
@@ -24078,7 +24435,23 @@
     "isUnicorn": false,
     "isBCorp": true,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kevin Krauth",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nathan Cohen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "James Dickhoner",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/orderlyhealth",
       "twitter": "https://twitter.com/orderlyhealth",
@@ -24099,7 +24472,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@orderlyhealth.com"
+    "contactEmail": "info@orderlyhealth.com",
+    "foundersFrom": "500-orderly-health"
   },
   {
     "id": "techstars-fintalo",
@@ -24345,7 +24719,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vincent Loncke",
+        "role": "",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973304/bj8zol7vxnlrks7px2d3.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/kenyi-technologies",
       "twitter": "",
@@ -24366,7 +24748,8 @@
       "sosv-kenyi-technologies-kenyitech-com-2"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-kenyi-technologies-kenyitech-com-2"
   },
   {
     "id": "techstars-indexless",
@@ -27653,7 +28036,41 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-17",
+        "title": "SMART-HRT: Smartwatch-Based Monitoring and Real-Time Tracking for Optimizing Hormone Replacement Therapy Efficacy in Menopause",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 313211,
+        "url": "https://reporter.nih.gov/project-details/11316421"
+      },
+      {
+        "kind": "grant",
+        "date": "2026-08-19",
+        "title": "HERMOSA: Understanding the Perimenopausal Health Experience of Latina Women Using Digital Biomarkers from Apple Watch",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 504222,
+        "url": "https://reporter.nih.gov/project-details/11349550"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-24",
+        "title": "Empowering Advanced Alzheimers Disease and Dementia Research Through Remote Patient Monitoring and Cloud-Connected Wearable Devices",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1419714,
+        "url": "https://reporter.nih.gov/project-details/10922009"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-08-23",
+        "title": "Augmented Preclinical Alzheimer's Disease Detection Through Wearable Health and Driving Behavior Data",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 505516,
+        "url": "https://reporter.nih.gov/project-details/11008460"
+      }
+    ]
   },
   {
     "id": "techstars-allumbra",
@@ -28867,7 +29284,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-15",
+        "title": "Feasibility of an L5 GPS-Based Tsunami Detection and Alerting System",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274694,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2345775"
+      }
+    ]
   },
   {
     "id": "techstars-zeph",
@@ -30980,7 +31407,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Enrike Nur",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Seymur Rasulov",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/whelp",
       "twitter": "https://twitter.com/getwhelp",
@@ -31003,7 +31441,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@whelp.co"
+    "contactEmail": "hello@whelp.co",
+    "foundersFrom": "500-whelp"
   },
   {
     "id": "techstars-vakya",
@@ -31148,7 +31587,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Mohamed",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/smart-bricks",
       "twitter": "",
@@ -31170,7 +31615,8 @@
       "speedrun-smart-bricks"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-smart-bricks"
   },
   {
     "id": "techstars-nee-ai",
@@ -31293,7 +31739,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-29",
+        "title": "Tactile-enabled Robotic Quality Control Cell",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 304917,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2526616"
+      }
+    ]
   },
   {
     "id": "techstars-nowfluence",
@@ -32378,7 +32834,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-16",
+        "title": "Automated identification of larval mosquito species with computer vision",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 185640,
+        "url": "https://reporter.nih.gov/project-details/10931913"
+      }
+    ]
   },
   {
     "id": "techstars-speeko",
@@ -34488,7 +34954,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@canomiks.com"
+    "contactEmail": "info@canomiks.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-06-12",
+        "title": "Genomics and AI technology to benchmark biological effects of active ingredients in dietary supplements, food, beverages and skincare to ensure safety and efficacy",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 998064,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335033"
+      }
+    ]
   },
   {
     "id": "techstars-roadeo",
@@ -36476,7 +36952,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amira Boutouchent",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/bridgr.co",
       "twitter": "https://twitter.com/wearebridgr",
@@ -36494,7 +36976,8 @@
     ],
     "sameAs": [
       "founderinstitute-bridgr"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-bridgr"
   },
   {
     "id": "techstars-blaise-transit",
@@ -40636,7 +41119,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Robhy Bustami",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robhybustami/"
+      },
+      {
+        "name": "Chaskin Saroff",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chaskin-saroff/"
+      },
+      {
+        "name": "Hisham Elgammal",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/hisham-elgammal-mb-bch-phd-90666a247/"
+      },
+      {
+        "name": "Salman Khan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/salmankhan28/"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/bioticsai",
       "twitter": "https://twitter.com/BioticsAI",
@@ -40656,7 +41160,17 @@
       "startmate-bioticsai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "startmate-bioticsai",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-12-22",
+        "title": "BioticsAI",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250959"
+      }
+    ]
   },
   {
     "id": "techstars-beatpulselabs",
@@ -40916,7 +41430,25 @@
       "cdl-aperture-bio"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-02-24",
+        "title": "Cyclic Immunofluorescent Imaging in Live Cells",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 404994,
+        "url": "https://reporter.nih.gov/project-details/11069776"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-05-15",
+        "title": "Rapid, Single Cell Proteomic Profiling for Biomarker Development in Precision Oncology",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 339990,
+        "url": "https://reporter.nih.gov/project-details/10911716"
+      }
+    ]
   },
   {
     "id": "techstars-alterecho",
@@ -41291,7 +41823,20 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-11-01",
+        "stage": "Seed",
+        "amountEur": 302297,
+        "investors": [
+          "Alexander Krivoruchko",
+          "Overkill VC",
+          "Ukrainian Investments Platform"
+        ],
+        "url": "https://funding.tech.eu/deals/1C414E61-73D0-455B-9DB8-85DEA2B6A22D"
+      }
+    ]
   },
   {
     "id": "techstars-maverick-iq",
@@ -43262,7 +43807,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yaseer Sheriff",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/yaseer-sheriff-14752b18/",
+        "bio": "My co-founders and I ran a software consultancy together, which evolved to focus on RPA. Axiom is a spin-out of that software consultancy and our previous RPA expertise. My background before that was engineering, computer science, automated theorem proving and computational biology (the latter two are surprisingly related). https://yaseersheriff.github.io/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/362950285846090d30c22bbfce09e31dad4f5c84.jpg"
+      },
+      {
+        "name": "Simon Williams",
+        "role": "Founder",
+        "linkedin": "https://uk.linkedin.com/in/simon-williams-20653618",
+        "bio": "I studied Psychology at university but then switched to programming afterwards when I saw that you could get paid for making things on the computer. This makes me a technical person who is also intersted in people and their many odd ways. Founded and ran a moderately successul software engineering and web design consultancy for about 8 years. My co-founders and I founded Axiom after transitioning from that business. I have a big passion for game design theory and making games, too.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2f111a66f0e84075045624fe82f139557b5984ff.jpg"
+      },
+      {
+        "name": "Alex Barlow",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alex-barlow-9b489330/",
+        "twitter": "https://twitter.com/BarlovianAlex",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/633b9ebd183c1f33e40cb8615b2ade85c5876cd0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/axiom-ai",
       "twitter": "https://twitter.com/AxiomRPA",
@@ -43281,7 +43848,8 @@
       "yc-axiom-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-axiom-ai"
   },
   {
     "id": "techstars-rootine",
@@ -44213,7 +44781,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-07-15",
+        "title": "AI-DRIVEN PERSONALIZATION FOR SCALABLE CUSTOM-FIT FOOTWEAR",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 990900,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335226"
+      }
+    ]
   },
   {
     "id": "techstars-erp365",
@@ -45345,7 +45923,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-06-21",
+        "title": "Early Disease Prediction with Cattle Muzzles Using Artificial Intelligence, Facial Recognition, and Camera Capturing Technology",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274866,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2330500"
+      }
+    ]
   },
   {
     "id": "techstars-menudata",
@@ -47608,7 +48196,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-08-14",
+        "title": "Novel AI-driven music-based intervention to reduce behavioral and psychological symptoms for people living with dementia",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 250812,
+        "url": "https://reporter.nih.gov/project-details/11184642"
+      }
+    ]
   },
   {
     "id": "techstars-rockhopper",
@@ -50580,7 +51178,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-04",
+        "title": "Real-Time Artificial Intelligence (AI) Bidirectional American Sign Language (ASL) Communication System",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1499999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2524698"
+      }
+    ]
   },
   {
     "id": "techstars-sensegrass",
@@ -50606,7 +51214,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lalit Gautam",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rahul Gundala",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/13419436",
       "twitter": "https://twitter.com/Sensegrass1",
@@ -50628,7 +51247,8 @@
       "startupwiseguys-sensegrass"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-sensegrass"
   },
   {
     "id": "techstars-rego",
@@ -51390,7 +52010,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "firstascentbiomedical.com"
+    "websiteMovedTo": "firstascentbiomedical.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-11",
+        "title": "xDRIVE for Florida-based Cancer Patients",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07167381"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-16",
+        "title": "xDRIVE in Metastatic Colorectal Cancer",
+        "step": "Study",
+        "status": "withdrawn",
+        "url": "https://clinicaltrials.gov/study/NCT06929338"
+      }
+    ]
   },
   {
     "id": "techstars-exovolar-industries",
@@ -51673,7 +52311,25 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-15",
+        "stage": "",
+        "amountEur": 700000,
+        "investors": [
+          "Bob Moore",
+          "Emily González-Cebrián Lombán",
+          "Patrick Thompson",
+          "Andrus Purde",
+          "Argyris Argyrou",
+          "Jiaqi Pan",
+          "Marathon Venture Capital",
+          "Michael Oikonomou"
+        ],
+        "url": "https://funding.tech.eu/deals/62357260-DB79-4A4D-972B-AAF5688C1BF7"
+      }
+    ]
   },
   {
     "id": "techstars-augurisk",
@@ -53007,7 +53663,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Josh Earle",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/joshearle/",
+        "twitter": "https://x.com/RealEarle",
+        "bio": "co-founder @ outlit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f48f7914477e69ba12bee14fc74b25bb7d56c2e8.jpg"
+      },
+      {
+        "name": "Leo Paz",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/leo-paz",
+        "twitter": "https://x.com/LeosReal",
+        "bio": "Cofounder @ Outlit",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8c49c37f02b6b1b66bf61651f3097095e5c00b79.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/outlit-app",
       "twitter": "https://x.com/outlit_ai",
@@ -53028,7 +53701,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@outlit.ai"
+    "contactEmail": "hello@outlit.ai",
+    "foundersFrom": "yc-outlit"
   },
   {
     "id": "techstars-mv-sales-logistics",
@@ -54340,7 +55014,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Fion Lee Madan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "David Van Bruwaene",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/fairlyai",
       "twitter": "https://twitter.com/fairlyai",
@@ -54360,7 +55045,8 @@
       "founderinstitute-asenion"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-asenion"
   },
   {
     "id": "techstars-dodocs",
@@ -54468,7 +55154,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "James Meier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jim Rand",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John Gauch",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/synervoz-communications-inc.",
       "twitter": "https://twitter.com/synervoz",
@@ -54490,7 +55192,8 @@
       "cdl-synervoz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-synervoz"
   },
   {
     "id": "techstars-osazomon",

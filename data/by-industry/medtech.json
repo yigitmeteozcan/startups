@@ -433,6 +433,17 @@
     ],
     "sameAs": [
       "techstars-brinter"
+    ],
+    "rounds": [
+      {
+        "date": "2021-06-11",
+        "stage": "Seed",
+        "amountEur": 1200000,
+        "investors": [
+          "Innovestor"
+        ],
+        "url": "https://funding.tech.eu/deals/2A30EF16-53A7-49E9-9937-0EF1F915AF48"
+      }
     ]
   },
   {
@@ -513,7 +524,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-05",
+        "title": "Advancing Diabetic Foot Ulcer Treatment with Provasliex, a Controlled PDGF Release Hydrogel for Promoting Vascularization and Managing Overactive Inflammation",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 324992,
+        "url": "https://reporter.nih.gov/project-details/11007010"
+      }
+    ]
   },
   {
     "id": "plugandplay-belun-technology",
@@ -552,7 +573,16 @@
     "country": "Hong Kong",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-10-11",
+        "title": "Belun Ring BLR-200 (BLR-200)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K234110"
+      }
+    ]
   },
   {
     "id": "plugandplay-oro-muscles-inc",
@@ -709,7 +739,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@sonogenmed.com"
+    "contactEmail": "info@sonogenmed.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-20",
+        "title": "Ultrasonic Fracture Healing Assessment",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335462"
+      }
+    ]
   },
   {
     "id": "plugandplay-orthopreserve",
@@ -811,7 +851,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vikas Karade",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vikaskarade/",
+        "bio": "I am the Founder and CEO of AlgoSurg, where I lead the development of AI-driven surgical planning and intelligence platforms for robotic surgeries, orthopedics, cardiac care, and beyond. My vision is to build the ultimate AI surgical assistant that improves precision, reduces workflow inefficiencies, and supports surgeons from pre-op planning to future real-time guidance.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c0296df8aeea172036964db34a078df3d495c02d.jpg"
+      },
+      {
+        "name": "Amit Maurya",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/amitdmaurya/",
+        "bio": "I am an innovator, entrepreneur and technology enthusiast. Y-combinator backed startup company founder with more than 10 years of experience in medical software development, AI/ML based medical image processing, surgical simulations (AR/VR), robotics, medical software, FDA, etc. (https://scholar.google.com/citations?user=EtBY6MQAAAAJ)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1d4142cec04ca98715d3b6bee8d65996cea7f81d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/10368877",
       "twitter": "",
@@ -832,7 +887,8 @@
       "plugandplay-algosurg-inc-algosurg-ai-2"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-algosurg-inc"
   },
   {
     "id": "plugandplay-atro-medical",
@@ -901,6 +957,16 @@
           "EIC Accelerator"
         ],
         "url": "https://funding.tech.eu/deals/DD999E19-5AF7-44CA-9B25-DFC1EB90AEDB"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-26",
+        "title": "Early Artificial Lateral Prosthesis",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06705985"
       }
     ]
   },
@@ -1129,7 +1195,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-25",
+        "title": "GeniPhys Collymer Self-Assembling Scaffold",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250329"
+      }
+    ]
   },
   {
     "id": "plugandplay-rif-robotics-corp",
@@ -1697,6 +1772,15 @@
     ],
     "sameAs": [
       "jstartup-cyberdyne-inc"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-07",
+        "title": "Medical HAL Lower Limb Type (HAL-ML)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233695"
+      }
     ]
   },
   {
@@ -1855,7 +1939,7 @@
   {
     "id": "plugandplay-unknown-atdose-com",
     "source": "plugandplay",
-    "name": "アットドウス株式会社",
+    "name": "アットドウス",
     "description": "atDose have developed a new mobile medication / infusion device, rooted in traditional treatments for serious illnesses such as cancer.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/tsib37ckui4ktmmenid7_GgPm8VZ?Expires=1776781902&Signature=LM21DXgYbSP1gbOMFaqUSZtcUL1V-xfYigWk5m09ByMCN-vSS6SdsDw2c1zwttrnuNwzuD72r5JDu7F5TciNLtuZ112qxPjcrzV~dGkZ8HO13q~NfvaLX1atDIA~V-3nQsUeaytp0w2aQeklwcxsH30f~W2hWeQunqYxUcrD99gWnEk8VzrfgbphsiZPfYZSItOIs5ZsYhlJTeeRev11lagfwo6bL95z1OjuF-NgRhpxNYBXGMMN0FufaEUZHEW2OF6N4rK2EESZxxGEtRQUAud6yv6fBCfEkUJdXOwyiQbUH7I2nxfPLXsThuRxCXaAp5vUk3hDcfK-zIqnbltHYw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://atdose.com/",
@@ -2040,7 +2124,7 @@
   {
     "id": "plugandplay-unknown-kairos-8k-co-jp",
     "source": "plugandplay",
-    "name": "カイロス株式会社",
+    "name": "カイロス",
     "description": "Kairos set forth medical devices with high resolutions.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/dpil0egqgnnywbryjhll_bN1INY1?Expires=1776782287&Signature=Bgb6Iy-9x7O6vo2yPEAsUiTYs7mDFBK0hZ2Z-NrWcLrWPh79~sS~vkJ-tGqSaC9kHEMnTW5zm~MOqHdmZybUJ~~SJ-o8NW-fKXGXPrjcpBvxDzTV-04Px77V1crd~zl7w85q7O-FC0wNthgUQX2zc3GDzO5s-SGh92-AdwwhbJ5uVKAlCXOarqbN0iVN4nTir88VzCBdlz9EWDuCfykxOpaBN4Tir-cCr7Gnk7tqATVc-VIBzIWYQQIpHD5xQMOvJZlQKteXHvRQyWV0Ar3FYJAvta4GoDj0fD8q5UeAFE-sJoFTdGaVy2JWlcndgzlhvy96Ln~I4XPVoXDI1~wbZg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://kairos-8k.co.jp/",
@@ -2146,7 +2230,17 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-05-26",
+        "title": "Pancreatic Cancer Screening Using the Enzeavour Assay in Japan",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07605819"
+      }
+    ]
   },
   {
     "id": "plugandplay-cosmo-bio",
@@ -2188,7 +2282,7 @@
   {
     "id": "plugandplay-unknown-susmed-co-jp",
     "source": "plugandplay",
-    "name": "サスメド株式会社",
+    "name": "サスメド",
     "description": "Sustainable Medicine AI automatic analysis system Development company.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/638cfabafdcaef071b18_7DjqqkE?Expires=1776782498&Signature=YOmrY4cB9WcrJMA2vMKz5ujjbH25mKNcr9x5zLa0xGRcz8pKghcwriTCAFobMLtrW0BmmIqagx1XEmKj9ewqyIaqa99fByMOQk1sKzPeeY2G94d8fXfN6DY~6rXuuh7Td86o7sV54vmmKp1ShQxUxCV3HqzBpCSlxbh2nMYOHDBtyQ3rlas1WEY7r~BQW6cg-NzsSq2g7QODT6Ydf3~umdvX8Gcq~tWKizTUD81ciIwgP~85faW8DoGQxIvmErwIZHuXoU~gHDWwUwM6v91Paoxiie1HT3gYJPjFFg0V7wicWT8hR1wVxCzk8NS3h2AoLTz22ThS9x5UTWRz31i4-w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.susmed.co.jp/",
@@ -2304,7 +2398,7 @@
   {
     "id": "plugandplay-unknown-tissuebynet-com",
     "source": "plugandplay",
-    "name": "ティシューバイネット株式会社",
+    "name": "ティシューバイネット",
     "description": "Tissue by Net is a contract manufacturer producing cell blocks from client-provided cells and media, with fibroblasts and MSCs as standards.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/jbplb1qll9hzkwxjpgas_PdLs2qg?Expires=1776782801&Signature=ZvSsq5LxwETr8Igx0NjPL3~qMZQJAH-7U8TCEAhXRkGswSCLBZV~tWH5NxxOBTJU2sBS9CV-mMAKt80ohroNbTY8P7GnHEYEo-CwJUAQ1gmmgJvhRXrKipzkxm~OT9tCHyQSDYvbQITv1oF3HzKJ2cni3hHgTBReZXyMi8to7w1vBWTXhUF2M~kA-EyTklnW200vy0RO-YjtEUjc5Zl-RLpMx7Re7EW6P3M~vgYdlXdcRF10rcHk0fROoMaNml~OeGx-8kNOI5BXfePvaNUlBSBCzCaptwdLGTkylVG8LN0QyUpr7rIwwLZFH-iYGwr0LPq~u9YPJCnm3DcORT1vTQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.tissuebynet.com/",
@@ -2489,7 +2583,7 @@
   {
     "id": "plugandplay-unknown-micantechnologies-com",
     "source": "plugandplay",
-    "name": "マイキャン・テクノロジーズ株式会社",
+    "name": "マイキャン・テクノロジーズ",
     "description": "MiCAN Technologies medical and nursing Care company.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/gbqxxgvsiebt6vzgslqq_fLj8K1Q?Expires=1776783239&Signature=ZKuPw6DbU2ACTPaEgrBS~8cTqUaTQib886oo-tmSfPdwisU7n75hcIh4QxfPUTzgG6cu-rnQgr-Ef4iwg3OmpfGnSZ-~1Wpy-dN0hQ0une9LrKtDiza5-GKpCRB4cgkY1pGcipGU8YlS-x8-t65D9w~YbaOYep4oFc3Yx1Dvjv07Q3MKAx5F49V3AfRFDGW329Q4a5-tJQiG~zSUCyVOu-nDxBZU7VcW4DcL829079FSTCWUNXezk8hT-mW2n2Br~S5ff8iHfT9B~mLhAOZ8Yqm-yaO1mJKWOahb7CKR2~2rBdqIVewxdO3SNBQ-TkWkgujJ834DDYbHFOULf558AQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.micantechnologies.com/",
@@ -3017,7 +3111,7 @@
   {
     "id": "plugandplay-healtheeone",
     "source": "plugandplay",
-    "name": "株式会社HealtheeOne",
+    "name": "HealtheeOne",
     "description": "HealtheeOne, founded in Iwaki-city, Fukushima, Japan, is an innovative provider of products and services in TMT and Healthcare industries.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/agfomzrcw91bgtrbcov1_qxukBLV.png?Expires=1776784513&Signature=o9gHi5Usyrl2~IFkolZX84B-Qlk-18o6DndN7vuJLVyTyPgRQntnB2wrz-5-8H3lCdecofjUrNf7R5~7IRZVKGOUlDtRsEMZEuDnF6qkatHI~RaHFyzeA9FGfAJ43Ad~reol5NeXs2JsEWsQ6cpwAD5KbOeremHdWDp~IwhaJauqnmEL0M~KqitV574DlRAIUrq32KltdcrZHDRsMCi1gI59YViJyEuH8h2nhfj76fMWjcvnyUrUjDUM3EOtnKiaBfFZmLg~k6JXif-EVX5Ufvj5HCuTTUyF94cULop1pF1uF14m8zq534wLSyM~ePX9G1LJvstbxlOif9OsgwmmvA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.healtheeone.com/",
@@ -3054,7 +3148,7 @@
   {
     "id": "plugandplay-inopase",
     "source": "plugandplay",
-    "name": "株式会社INOPASE",
+    "name": "INOPASE",
     "description": "Development of wireless powered, closed loop implantable neuromodulation",
     "logo": "https://cdn.playbook.vc/media/thumbnails/sesghnrtbs1cf1jpcnhx_mWUKWAq?Expires=1776784604&Signature=PRgA6EUHW5vFqRY7G4fdEFS-q6NgrQnJlkT32rAGqq0bbPri6FKnYfKTCCcvhstCjTaQXEbcMf9rCnrIAgRVXlHIzCE0ikLXARRtl5CKwxDe0t1WZ3XrPvfj~iOxeFJHZfUayL-qlOqq7Ib1RWbW72jwMDPFouflaIPe6lBkFKYin2IhRRBsDJjvC8KTTWXSuyCPlbuwF~c8-v3JxSXjaVZOG2cI-mNOldpmKVya~KzoEp0tAxMtV3T7pE4n7i5bjZV~xCv8q8Jlo7DQBtJYuhxZIAcJrUPFcHbF2kVfIEqNeL9lYj19yJrKHoe7zaj6zVCa0aHwwclLcwxprdiocA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://inopase.com/",
@@ -3123,7 +3217,10 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "plugandplay-lifescapes-lifescapes-jp-2"
+    ]
   },
   {
     "id": "plugandplay-medi-lx",
@@ -3165,7 +3262,7 @@
   {
     "id": "plugandplay-medivr",
     "source": "plugandplay",
-    "name": "株式会社mediVR",
+    "name": "mediVR",
     "description": "mediVR is a Medical equipment which applies the video technology of Virtual Reality, etc.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/iedfwrtvnlkzxcl4bcug_VXSCaNJ?Expires=1776784879&Signature=SWMxhPJoe7I-CLIKjCU9qX3HW1nD4F3C57iJGPecbHv3-5CatRJkiD-v1-YHMG1a3QDjVucF3tMmE0PKMhxCdSmNT6JYSrNsHLDHehNrw8krYFbAUkbst8cs5wuXs-qkLodTFHWgNU26bjpCJij4dZLpZ-rYHYWAsJhmf0hY7F7HEl4LQg6S4Yj79H1fmsUkSkuQ~44e~WjmeoltWoQWrXVgfatmra8r17qEpC~dWAR-DoVlTM0Qvcz5ofp~KMa1t6G5HUGb0jM4HTpGgfsOxzc9olPkgE7FSSIZngdXWWvtBW0~r0nU-UgaHmS9qnSNHXqA0jXcFYYjpYS8VbN~NQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.medivr.jp/",
@@ -3355,7 +3452,7 @@
   {
     "id": "plugandplay-wish-alize",
     "source": "plugandplay",
-    "name": "株式会社wish-alize",
+    "name": "wish-alize",
     "description": "Easy and reliable online management and recording of items used in surgery and billing work after surgery.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/i1pw7punseys4zlssyph_MtLvQce?Expires=1776785632&Signature=gpW5tQNigaes7emAPWE3xQ1Wqwgt0Hbij78eKhNmvtzdyTP7t4rtk5eJDtpDw7fDznuymJMckPAyDtjvD49SJwO-k3RS9BVB-QtbbiQlJmqVHU~~1FIWP5IzbYjlrpcb8eiUiJ8FcfDh10Zr3nLNHBPmbl9AsVSylS59pu~dGWLDhmT~tTsUsSGbkEl2S1agUl1obRgO3C14Eag9ERS1Wa4~3VPXmohx2x6XJjaXzKf7YZUidNVfJOqivO3RNvXfsbOnsprEPSWSJpCf7yKZytEgmH5~TUMZb8gieUx200BzSe3knMSHrn8Hs1n2Wlc4nRbrR6InlL3~hWzx3vIvyQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://wish-alize.com/",
@@ -3577,7 +3674,7 @@
   {
     "id": "plugandplay-unknown-genome-clinic-co-jp",
     "source": "plugandplay",
-    "name": "株式会社ゲノムクリニック",
+    "name": "ゲノムクリニック",
     "description": "Genome Clinic researches and develops technologies that contribute to people's health, aiming for medical implementation.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/qnwkpgzsyl478wckln8c_q6FGkeB?Expires=1776786694&Signature=l9bNOIKivUlyI~WCZfNp82IGh6LJ0MUFQlbtMeA-R7vdZccLwvlJguGP8ro-x~7Wdf5mJV9npNxnzgIMLyeABxrR4qQMbQeo8eHWQNHRDrPYnTaxfNQuPYAJRS2PGOUYVi830TbFREoQ~lgPsL506-Dj7mwoANoQWM8YIvgS3~Bo36CcQcRAGydld9wXmQpsgSqu9GjpqY8tncq1MC8S0xLCfSyHGgpheDzAvLdPFYKj7md~IGPYDRBiF0BQAEYDNRpTJZpS6HfAA~V6JZZW4m2eZBGqCrjL~eNMaEdEOwpKSFDwMRPi6GRwtsZ4r~wEm9jDhZjfwhD5rqY9b7Xw6w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://genome-clinic.co.jp/",
@@ -3698,7 +3795,7 @@
   {
     "id": "plugandplay-unknown-cellfiber-jp",
     "source": "plugandplay",
-    "name": "株式会社セルファイバ",
+    "name": "セルファイバ",
     "description": "Cell fiber technology was developed as a basic technology for handling cells in the engineering field.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/roiqdod4k8fop25f8tvu_dQ1oBWH?Expires=1776787206&Signature=jXqmHG1y3vkK~QYq4UWRNgFs06eC3B6IHIApydub5eZeViG6DiP3kFcHWWyTFC9k-rtXJwTAhpNC5dYyn9wu8OzM~JZi~b86ACTG4gjJ2-irCJZC5SM99bf3FS7kmJUZCWHkEoDOdvnqq0xlZ9~hYwnoNcD7xiDWSKA5TlY7ra8aL4ybGCmtFlEKeWJPWoFaSPGKTeiquLpQGNdMNMPAdRYTLuIqd7pbuExPuVVaUPBafCz1sLCC7jywpmEainVD92Y8D9FMe15NNmWv5giOMHuhuw~EoMu26fCWhD0BbC9AIV4Qiu3RtffoMfV5xIX9uq5PdL9x3571qgL1XQY4FA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://cellfiber.jp/",
@@ -3994,7 +4091,7 @@
   {
     "id": "plugandplay-unknown-medx-po-co-jp",
     "source": "plugandplay",
-    "name": "株式会社メディックス",
+    "name": "メディックス",
     "description": "MEDX endeavors to provide better support to users in the medical field, that advancing day by day.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/kr0schw5nx046jb0onf5_HsrXGS8?Expires=1776788483&Signature=KIv35bTiJqQ0FDXR~lcLmCmCP8s70MoJurxmOlrQHSgMheFEGXZ~mg5vMZ5avKGYdms0iD6PpVm3xz9kOK6r8FfWtAm7D3F4TD~~LMxwrWPv-LDV1q~w9okMVYqVeWp~wMdTwRnnUKq~bDq2NQvuQE1wv4UKyKjT2vK3PAHWg4MW8JhisjFsTmRLMwvGUhyvaOrFrI6OFYjyZ8kbrgUJFFPMXaLJG2-QG9WHdBT1ZRR78GORALyxO52JghANRv8b3tGUpiRP-EIu4e0ZNN4v4gpaUQCQhHOAB-PeSXo11OJQvw6tLw1UPbbmnISRZS-UHpuXCTX90MouRM~BPSZvVw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.medx-po.co.jp/",
@@ -4031,7 +4128,7 @@
   {
     "id": "plugandplay-unknown-medinet-inc-co-jp",
     "source": "plugandplay",
-    "name": "株式会社メディネット",
+    "name": "メディネット",
     "description": "Cancer immuno-cell therapy is an advanced medical practice.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ripmozczhxbvzmf8ierr_Xi4fud9.png?Expires=1776788488&Signature=LzkjAlleVk3EwhY0rEsinEZl5Avf5Ec9db7ARxcDDlIhp7DvXmKVzuEC0sLq4Fzxm~ZaUB93cyRu4EEEtUdFrhLV3hOuGFwIStXJkMI-we2wUoekV23PcKIBDtgnxTPfPy51vl7DWsZrIrR3N8IxOc8iEJxmY8afFF6tTGhw2uI2tXv9GO9bmkZEmt6Nw9qXkwy7WGELHCrEAzuBP2qX92-KnGDgQGm5cRFpmQe-2Fi3pUtRZg9HBDAXyta4ab0N6rrJvuAYhYkje5I-fOLzzSHQ8uIUes-yoFBQVyEm7GbaItp0R5wGQphH4LBjFHQFw7QyLT1ZbPYrer~QDhCDZQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.medinet-inc.co.jp/",
@@ -4105,6 +4202,16 @@
     ],
     "sameAs": [
       "jstartup-metcela-inc"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-20",
+        "title": "Long-term Safety Study Following to JRM-001 Treatment in Pediatric Patients With Congenital Heart Disease",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07884318"
+      }
     ]
   },
   {
@@ -4319,7 +4426,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vikas Karade",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vikaskarade/",
+        "bio": "I am the Founder and CEO of AlgoSurg, where I lead the development of AI-driven surgical planning and intelligence platforms for robotic surgeries, orthopedics, cardiac care, and beyond. My vision is to build the ultimate AI surgical assistant that improves precision, reduces workflow inefficiencies, and supports surgeons from pre-op planning to future real-time guidance.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c0296df8aeea172036964db34a078df3d495c02d.jpg"
+      },
+      {
+        "name": "Amit Maurya",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/amitdmaurya/",
+        "bio": "I am an innovator, entrepreneur and technology enthusiast. Y-combinator backed startup company founder with more than 10 years of experience in medical software development, AI/ML based medical image processing, surgical simulations (AR/VR), robotics, medical software, FDA, etc. (https://scholar.google.com/citations?user=EtBY6MQAAAAJ)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1d4142cec04ca98715d3b6bee8d65996cea7f81d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/10368877",
       "twitter": "",
@@ -4340,13 +4462,14 @@
       "plugandplay-algosurg-inc-algosurg-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-algosurg-inc"
   },
   {
     "id": "plugandplay-rebio-health-rebiohealth-com-2",
     "source": "plugandplay",
     "name": "Rebio Health",
-    "description": "電気化学殺菌技術により、難治性のバイオフィルム感染症を低侵襲かつ高効率に解決する医療機器を開発",
+    "description": "Medical device that treats stubborn biofilm infections with electrochemical sterilization.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/7f69407aae35-Rebio_Health_logo.png?Expires=1780325710&Signature=VWhGsUP6hr5yNGCd0p6E4DsLXXYZM3opMNan4t~SAxFSQ7Vi3L9TxeGFte6ADBtCa34lLGwqQ4JorkkDJWsRRKuaKojurf0Gwx3tidjvVXOEjso94gl~f9npw0iXPQmMiD6iS8M8q5nor3EL0uKP~L0Y7FoLLxIA-mE9gssyvtiHV3HGydu37mc5-QaBUeaa-MPPQJ7QhTVKAN6KQAGWYG5yp4UkANvPVykjPbAGl3NMWEF~MF-mkpb9yXSYCtgY8~1JKmop39TKZwXzm1kz0~i8Jao1-jPVVbTjsCJz2yJFR9z9YmEOzsP3tTeqfs5DT55gfUbIKr3HtLLX7Gsyyw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.rebiohealth.com/en",
     "location": "Japan",
@@ -4378,6 +4501,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "電気化学殺菌技術により、難治性のバイオフィルム感染症を低侵襲かつ高効率に解決する医療機器を開発",
     "sameAs": [
       "plugandplay-rebio-health-rebiohealth-com"
     ]
@@ -4491,7 +4615,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-09-05",
+        "title": "All-Suture Dual Anchor System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250095"
+      }
+    ]
   },
   {
     "id": "plugandplay-novajoint-orthopedics",
@@ -4719,7 +4852,7 @@
     "id": "plugandplay-ruten-inc",
     "source": "plugandplay",
     "name": "Ruten Inc.",
-    "description": "嚥下障害の患者向けに脳信号の計測と末梢神経・筋への刺激をリアルタイムに制御するクローズドループ型機器「Swallow Autopilot」を開発",
+    "description": "Swallow Autopilot, a closed-loop device for patients with swallowing disorders that reads brain signals and stimulates nerves and muscles in real time.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/d50fd9162388-ruten_logo_dark.png?Expires=1796176009&Signature=FKQlRM-T3MwFU4EDqirFCwkeuxnP6ViyFtr08v6aJjqgcdaMB7rNQLFZuNESrlsZ~9PDJ~qkO0OzZdO3IlIO~-WX8IqOf-8uC91V3goUqW-6rDeQQpLHd0LV7-GwWHt6kMszvwuRA~sWnrL308SYC0Mp2eqGoOa9Jzgg2XWD5LwxXzE8oOucfPqBbAOjT2VMpCMJv2dO00AeDsa986Y1-gCDlfCUYQMy2aUnFqqVvZ0bYvSHWDvLDPa8Rwv-WmY0~qJbbhvABuIW2EAnN07qeRExcUhXmx741WmBTx1tXDCsBt~FfqECTNF6WvWShDnroH5n95N6gEn6-jryTCYpwg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://ruten-neuro.com",
     "location": "United States",
@@ -4751,7 +4884,8 @@
     },
     "firstSeen": "2026-12-04",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "嚥下障害の患者向けに脳信号の計測と末梢神経・筋への刺激をリアルタイムに制御するクローズドループ型機器「Swallow Autopilot」を開発"
   },
   {
     "id": "sosv-hyivy-health",
@@ -5617,7 +5751,25 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-02-26",
+        "title": "Development of a Novel Biosensor to Accelerate Investigations of the Gut Microbiome",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1117161,
+        "url": "https://reporter.nih.gov/project-details/11067898"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-03-06",
+        "title": "Development of a Novel Measurement Technology to Enable Longitudinal Multiomic Investigations of the Gut Microbiome",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1172080,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2314685"
+      }
+    ]
   },
   {
     "id": "sosv-aluna-medical-diagnostics",
@@ -6436,7 +6588,25 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-27",
+        "title": "NQ Square TMS for Major Depressive Disorder: One Day, Three Sessions in Adults",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07369180"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-14",
+        "title": "NQ TMS for MDD Therapy Using 1 Day x 3 Sessions Protocol for Adult Patient",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06772987"
+      }
+    ]
   },
   {
     "id": "sosv-vivid-vision",
@@ -6489,7 +6659,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-11",
+        "title": "Use of a virtual reality headset to test the untestable patients with glaucoma",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1047810,
+        "url": "https://reporter.nih.gov/project-details/11406843"
+      }
+    ]
   },
   {
     "id": "startmate-borne",
@@ -6836,7 +7016,16 @@
       "techstars-bioticsai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-12-22",
+        "title": "BioticsAI",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250959"
+      }
+    ]
   },
   {
     "id": "startmate-lyrebird-health",
@@ -7506,7 +7695,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lalit Gautam",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rahul Gundala",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/13419436",
       "twitter": "https://twitter.com/Sensegrass1",
@@ -7526,7 +7726,8 @@
       "era-sensegrass"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-sensegrass"
   },
   {
     "id": "startupwiseguys-s-lab",
@@ -8637,6 +8838,16 @@
     ],
     "sameAs": [
       "plugandplay-coretissue-bioengineering-inc"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-08-19",
+        "title": "Obtain Safety and Effectiveness of CT-ACL001, a Regenerative Ligament Using Biological Tissue, in ACLR",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07129694"
+      }
     ]
   },
   {
@@ -8800,6 +9011,16 @@
     ],
     "sameAs": [
       "plugandplay-sonire-therapeutics"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-06-24",
+        "title": "Feasibility Study of Suizenji, in Patients With Unresectable Pancreatic Ductal Adenocarcinoma (SUNRISE-II)",
+        "step": "Early phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07033689"
+      }
     ]
   },
   {
@@ -8868,7 +9089,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomohiro Takano",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kensuke Numakura",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takamasa Kudo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuta Matsuda",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/genomelink",
       "twitter": "https://x.com/genomelink",
@@ -8892,7 +9134,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@genomelink.io"
+    "contactEmail": "info@genomelink.io",
+    "foundersFrom": "500-awakens"
   },
   {
     "id": "jstartup-thinkcyte-inc",
@@ -9351,7 +9594,25 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-07-07",
+        "title": "A Study of Theranostic Pair PD-32766D/T in Participants With Carbonic Anhydrase IX Positive Clear Cell Renal Cell Carcinoma",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07688187"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-04-09",
+        "title": "PA-001 Ph.1 Study in Healthy and Elderly Subjects",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07518771"
+      }
+    ]
   },
   {
     "id": "jstartup-alivexis-inc",
@@ -9514,6 +9775,16 @@
     ],
     "sameAs": [
       "plugandplay-metagen-therapeutics"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-03",
+        "title": "Safety, Dosage, and Microbiome Engraftment Study of MGT-006 for Ulcerative Colitis (ROOT Study)",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07913347"
+      }
     ]
   },
   {
@@ -9556,6 +9827,16 @@
     ],
     "sameAs": [
       "plugandplay-metcela"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-20",
+        "title": "Long-term Safety Study Following to JRM-001 Treatment in Pediatric Patients With Congenital Heart Disease",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07884318"
+      }
     ]
   },
   {
@@ -9751,6 +10032,16 @@
     ],
     "sameAs": [
       "plugandplay-rege-nephro"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-03-04",
+        "title": "Study of Tamibarotene in Patients With ADPKD",
+        "step": "Phase 2",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06289998"
+      }
     ]
   },
   {

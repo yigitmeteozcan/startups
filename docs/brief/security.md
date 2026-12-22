@@ -1,7 +1,7 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-22 22:35 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
+Updated 2026-12-22 23:08 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -10,6 +10,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **Raven Controls** (Glasgow, United Kingdom, Cybersecurity) raised an undisclosed amount, Growth/Late, from Blue Star Innovation Partners. [source](https://funding.tech.eu/deals/4D8A6BD8-D3BF-411F-8F42-36FAC4DFAABE)
 
 ## US startups that won a government grant (last 30 days)
+
+Nothing new.
+
+## Cleared by the FDA, or a new clinical study (last 60 days)
 
 Nothing new.
 

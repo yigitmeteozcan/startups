@@ -2212,7 +2212,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathan Helm",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kira Yugay",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lissy Hu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vivek Garipalli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jessica Hohman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/careport-health",
       "twitter": "https://twitter.com/careporthealth",
@@ -2232,7 +2258,8 @@
       "500-careport-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-careport-health"
   },
   {
     "id": "techstars-praxispro-ai",
@@ -2341,7 +2368,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anthony Venus",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eugene Vyborov",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saul Frank",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/yaypay-inc",
       "twitter": "https://twitter.com/goyaypay",
@@ -2362,7 +2405,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "quadient.com"
+    "websiteMovedTo": "quadient.com",
+    "foundersFrom": "500-yaypay"
   },
   {
     "id": "techstars-tbh",
@@ -3290,7 +3334,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Daniel Sullivan",
+        "role": "CEO & Founder",
+        "linkedin": "https://linkedin.com/in/danielsullivan0",
+        "twitter": "https://twitter.com/danielmsullivan",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1512193092/mpabq9iq7u0neknpwijn.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/crowdly",
       "twitter": "https://twitter.com/crowdly",
@@ -3310,7 +3362,8 @@
       "sosv-crowdly"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-crowdly"
   },
   {
     "id": "techstars-crosscope",
@@ -3989,7 +4042,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Aye Moah",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alex Moore",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mike Chin",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/baydin",
       "twitter": "https://twitter.com/baydin",
@@ -4009,7 +4078,8 @@
       "500-boomerang"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-boomerang"
   },
   {
     "id": "techstars-homebinder",
@@ -5651,7 +5721,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Robhy Bustami",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/robhybustami/"
+      },
+      {
+        "name": "Chaskin Saroff",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chaskin-saroff/"
+      },
+      {
+        "name": "Hisham Elgammal",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/hisham-elgammal-mb-bch-phd-90666a247/"
+      },
+      {
+        "name": "Salman Khan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/salmankhan28/"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/bioticsai",
       "twitter": "https://twitter.com/BioticsAI",
@@ -5671,7 +5762,17 @@
       "startmate-bioticsai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "startmate-bioticsai",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-12-22",
+        "title": "BioticsAI",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250959"
+      }
+    ]
   },
   {
     "id": "techstars-aperture-bio",
@@ -5716,7 +5817,25 @@
       "cdl-aperture-bio"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-02-24",
+        "title": "Cyclic Immunofluorescent Imaging in Live Cells",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 404994,
+        "url": "https://reporter.nih.gov/project-details/11069776"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-05-15",
+        "title": "Rapid, Single Cell Proteomic Profiling for Biomarker Development in Precision Oncology",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 339990,
+        "url": "https://reporter.nih.gov/project-details/10911716"
+      }
+    ]
   },
   {
     "id": "techstars-amherst-intelligent-security",
@@ -6566,7 +6685,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-04",
+        "title": "Real-Time Artificial Intelligence (AI) Bidirectional American Sign Language (ASL) Communication System",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1499999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2524698"
+      }
+    ]
   },
   {
     "id": "techstars-rivetapp",
@@ -6689,7 +6818,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "firstascentbiomedical.com"
+    "websiteMovedTo": "firstascentbiomedical.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-11",
+        "title": "xDRIVE for Florida-based Cancer Patients",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07167381"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-16",
+        "title": "xDRIVE in Metastatic Colorectal Cancer",
+        "step": "Study",
+        "status": "withdrawn",
+        "url": "https://clinicaltrials.gov/study/NCT06929338"
+      }
+    ]
   },
   {
     "id": "techstars-beakid",
@@ -6867,7 +7014,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ralph Shao",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/ralphshao",
+        "twitter": "https://twitter.com/ralphshao",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1542146747/acrtvbhcqmjbv5yqc556.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Dave Bisceglia",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/davebisceglia",
+        "twitter": "https://twitter.com/tapdave",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056809/szcnfd9dkiwrjshtheie.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/the-tap-lab",
       "twitter": "https://twitter.com/thetaplab",
@@ -6885,7 +7047,8 @@
     ],
     "sameAs": [
       "sosv-the-tap-lab"
-    ]
+    ],
+    "foundersFrom": "sosv-the-tap-lab"
   },
   {
     "id": "techstars-tapglue",
@@ -7308,7 +7471,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Fitton",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/oneforty",
       "twitter": "https://twitter.com/oneforty",
@@ -7326,7 +7495,8 @@
     ],
     "sameAs": [
       "500-oneforty"
-    ]
+    ],
+    "foundersFrom": "500-oneforty"
   },
   {
     "id": "techstars-fetchnotes",

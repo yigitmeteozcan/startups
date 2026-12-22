@@ -657,7 +657,12 @@
       "country": ""
     },
     "country": "Ireland",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-equal-1-laboratories-ireland"
+    ],
     "rounds": [
       {
         "date": "2026-01-15",
@@ -1260,7 +1265,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tamas Gorbe",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tamasgorbe/",
+        "twitter": "https://twitter.com/tamas_gorbe",
+        "bio": "TechBio startup founder with hands-on operational and finance experience. Working at the intersection of chemistry, biology, and computer science. Passionate about investing and value creation in the Life Science ecosystem. Outside of work, I enjoy several different sports activities, such as scuba diving, surfing, MTB, wakeboarding, and have 10 years of triathlon experience.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6de8a246cdb3e568733a6b19a862edd034871b7b.jpg"
+      },
+      {
+        "name": "Hans Melo",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/hansmelo/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de9ac4bf8cc70fd0a0ebcbb9440426322b4cebd1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/menten-ai",
       "twitter": "https://x.com/menten_ai",
@@ -1280,7 +1300,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@menten.ai"
+    "contactEmail": "info@menten.ai",
+    "foundersFrom": "yc-menten-ai"
   },
   {
     "id": "cdl-miraex",
@@ -1850,7 +1871,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-24",
+        "title": "PQ203 in Advanced Malignant Tumors Including Triple Negative Breast Cancer",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07190469"
+      }
+    ]
   },
   {
     "id": "cdl-qassurance",

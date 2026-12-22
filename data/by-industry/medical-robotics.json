@@ -62,7 +62,16 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@trexorobotics.com"
+    "contactEmail": "hello@trexorobotics.com",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-09-02",
+        "title": "Trexo Theo",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254198"
+      }
+    ]
   },
   {
     "id": "yc-zeta-surgical",
@@ -135,7 +144,44 @@
       "date": "2026-10-07"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-07-09",
+        "title": "Zeta TMS Navigation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261471"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-01",
+        "title": "Zeta Navigation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253663"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-10",
+        "title": "Zeta Navigation System (ZNS131-US)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251927"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-10-04",
+        "title": "Zeta Cranial Navigation System (ZNS131-US)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242351"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-01-10",
+        "title": "Zeta Cranial Navigation System (ZNS131-US)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233903"
+      }
+    ]
   },
   {
     "id": "yc-revolve-surgical",
@@ -200,7 +246,16 @@
       "cdl-revolve-surgical"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-10-03",
+        "title": "Revolve Surgical System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243968"
+      }
+    ]
   },
   {
     "id": "yc-illuminant-surgical",
@@ -262,7 +317,41 @@
     "founded": 2021,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@illuminant.ai"
+    "contactEmail": "founders@illuminant.ai",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-11",
+        "title": "Scanner Agnostic Image-Guided Biopsy Platform Employing Advanced Computer Vision and Computer Graphics to Enable Non-Invasive Registration and Dynamic Projection Mapping",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1107943,
+        "url": "https://reporter.nih.gov/project-details/11314158"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-15",
+        "title": "Novel Camera-Projector Device Leveraging Non-invasive Registration and Projected Augmented Reality for Navigation in Minimally Invasive Spine Procedures",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1250000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507300"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-12",
+        "title": "Software Development and Cadaveric Testing of Deformable Registration Pipeline in Novel Camera-Projector Surgical Navigation Device",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 294992,
+        "url": "https://reporter.nih.gov/project-details/10922438"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-01-08",
+        "title": "Novel Camera-Projector Device Leveraging Markerless Skin Registration and Projected Augmented Reality Software to Enable Navigation for Minimally Invasive Procedures",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274865,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2321906"
+      }
+    ]
   },
   {
     "id": "yc-andromeda-surgical",
@@ -331,6 +420,24 @@
     ],
     "openRoles": 5,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-03",
+        "title": "A Study of the Beacon Platform for Holmium Laser Enucleation of the Prostate (HoLEP)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07741656"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-10-31",
+        "title": "A Prospective, Multicenter, Open-label Study of the Beacon Platform for Holmium Laser Enucleation of the Prostate (HoLEP)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06668142"
+      }
+    ]
   }
 ]

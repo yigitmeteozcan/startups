@@ -1226,7 +1226,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yat Siu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1244,7 +1250,8 @@
     ],
     "sameAs": [
       "500-appionics"
-    ]
+    ],
+    "foundersFrom": "500-appionics"
   },
   {
     "id": "plugandplay-fx-expert",
@@ -1512,7 +1519,7 @@
   {
     "id": "plugandplay-unknown-mobike-com",
     "source": "plugandplay",
-    "name": "モバイク・ジャパン株式会社",
+    "name": "モバイク・ジャパン",
     "description": "Meituan Bike (formerly Mobike) is a Chinese fully station-less bicycle-sharing system.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/pdsci7hk90jg6doqcavu_WIVgSZ7?Expires=1776783350&Signature=CVn7BvMCgpDSCoLXxEvjCHAkRfS5kAZ6uggaHJzIWCNCSWtEoU~8Yr7FQKwVJEmv4Ocl20fpuBLvAFtdO6fzgdvd0r4gbUPYgWGm74OCedgJPWDsIcjfSyYd633pHC0zzLb3u0MJ6ox-OfGUSqevncCMGp~BtPH412~fQ~YUasfQFE6dxkHvHTnpK8LP710l-UO3UiXz-y45c6caAGGy3wII1k2X0cojpQ8b-2TCU4va-nCBUId~MqNFQ6Cz-UltCW1UlDJyPfHjGekhp1vT3yjCukxyEb7rR7BOB8XtgapSupd1CCHnprtYi9sgRpwBYrIScqaIG5HuKSEJ3~G9og__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://mobike.com/jp/",
@@ -2845,7 +2852,7 @@
     "id": "sosv-weflex",
     "source": "sosv",
     "name": "WeFlex",
-    "description": "Gym and studio management software 健身房与健身工作室管理软件",
+    "description": "Gym and studio management software",
     "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781223377/j17moeax5cqffyja4jwe.png?_a=BACMTiGT",
     "website": "http://www.getweflex.com/",
     "sourceUrl": "https://sosv.com/company/weflex/",
@@ -2890,7 +2897,8 @@
       "country": "China"
     },
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Gym and studio management software 健身房与健身工作室管理软件"
   },
   {
     "id": "sosv-247",
@@ -3916,7 +3924,7 @@
     "id": "sosv-heartland-brothers",
     "source": "sosv",
     "name": "Heartland Brothers",
-    "description": "Meats from US family farms to Chinese consumers 将美国家庭农场生产的优质肉类带给中国消费者",
+    "description": "Meats from US family farms to Chinese consumers",
     "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781223364/sanujzg0grf9exy73un7.png?_a=BACMTiGT",
     "website": "http://www.heartlandbrothers.com/",
     "sourceUrl": "https://sosv.com/company/heartland-brothers/",
@@ -3962,7 +3970,8 @@
       "country": "China"
     },
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Meats from US family farms to Chinese consumers 将美国家庭农场生产的优质肉类带给中国消费者"
   },
   {
     "id": "sosv-gmobi",

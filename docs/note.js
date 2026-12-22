@@ -19,6 +19,7 @@
     if (n >= 999.5e3) return `${f(n / 1e6)}M`;
     return `${Math.max(1, Math.round(n / 1e3))}K`;
   }
+  const cutTo = (s, n) => (String(s).length <= n ? String(s) : `${String(s).slice(0, n).replace(/\s+\S*$/, "")}…`);
   function month(d) {
     const m = /^(\d{4})-(\d{2})/.exec(d || "");
     return m ? `${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m[2] - 1]} ${m[1]}` : "";
@@ -50,6 +51,10 @@
     const last = (c.rounds || [])[0];
     if (last && last.date >= since(365)) out.push({ kind: "round", text: roundText(last), url: http(last.url) });
     for (const m of c.moving || []) out.push({ kind: "move", text: m.text, url: http(m.url) });
+    const step = (c.milestones || []).find((x) => x.kind !== "grant" && x.date >= since(365));
+    if (step) out.push({ kind: "step", text: step.kind === "fda" ? `${step.step.startsWith("De") ? "New kind of device granted" : "Device cleared"} by the FDA, ${month(step.date)}: ${cutTo(step.title, 60)}` : `New clinical study, ${month(step.date)}: ${cutTo(step.title, 60)}`, url: http(step.url) });
+    const won = (c.milestones || []).find((x) => x.kind === "grant" && x.date >= since(365));
+    if (won) out.push({ kind: "step", text: `Won $${short(won.amountUsd)} from the US government, ${month(won.date)}`, url: http(won.url) });
     if (c.raiseSoon) out.push({ kind: "soon", text: `May raise soon: ${c.raiseSoon.times}× the usual chance`, url: `${SITE}raise.html?${new URLSearchParams({ q: c.name })}` });
     const roles = Number(c.openRoles) || 0;
     if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
@@ -71,14 +76,22 @@
   function moving(c, movers) {
     const mine = new Set([c.id, ...(c.sameAs || [])]);
     const of = (list) => (list || []).find((x) => mine.has(x.id));
-    const star = of(movers && movers.stars), talk = of(movers && movers.talk), hire = of(movers && movers.hiring);
+    const star = of(movers && movers.stars), talk = of(movers && movers.talk), hire = of(movers && movers.hiring), npm = of(movers && movers.downloads), hub = of(movers && movers.models);
     return [
       star && { text: `+${star.gain.toLocaleString("en-US")} GitHub stars ${star.days < 1 ? "today" : star.days === 1 ? "since yesterday" : `in ${star.days} days`}`, url: star.repoUrl },
       talk && talk.stories[0] && { text: `${talk.points.toLocaleString("en-US")} points on Hacker News this week`, url: talk.stories[0].url },
+      npm && { text: `npm downloads up ${npm.percent}% in a week, to ${npm.week.toLocaleString("en-US")}`, url: npm.packageUrl },
+      hub && { text: `#${hub.rank} on Hugging Face’s trending ${hub.what}s`, url: hub.itemUrl },
       hire && { text: `Started hiring on ${Number(hire.since.slice(8))} ${month(hire.since)}`, url: "" },
     ].filter(Boolean);
   }
 
+  // "FDA 510(k) cleared, Dec 2026" for a line of c.milestones
+  function stepText(x) {
+    const what = x.kind === "fda" ? `FDA ${x.step}` : x.kind === "trial" ? `${x.step === "Study" ? "Clinical study" : `Clinical study, ${x.step.toLowerCase()}`}${x.status ? `, ${x.status}` : ""}` : `$${short(x.amountUsd)} grant, ${x.step}`;
+    return `${what}, ${month(x.date)}`;
+  }
+  const of = (c, kind) => (c.milestones || []).filter((x) => x.kind === kind);
   // [label, value] pairs, only for what is known. `about` marks an estimate.
   function facts(c, { now = new Date() } = {}) {
     const stage = M.stageOf(c, now.getFullYear());
@@ -93,6 +106,9 @@
       ["Team", c.teamSize ? `${Number(c.teamSize).toLocaleString("en-US")} ${Number(c.teamSize) === 1 ? "person" : "people"}` : c.teamSizeRange ? `${c.teamSizeRange} people` : ""],
       ["Raised", usd > 0 ? `$${short(usd)}, as reported by ${accelerator(c.source)}` : ""],
       ["EU grant", (c.grants || []).slice(0, 2).map((g) => `€${short(g.amountEur)} from the ${g.program}, ${String(g.date).slice(0, 4)}`).join("; ")],
+      ["US grants", ((l) => (l.length ? `$${short(l.reduce((n, x) => n + (x.amountUsd || 0), 0))} in ${l.length === 1 ? "one" : l.length} since 2024, the last in ${month(l[0].date)}` : ""))(of(c, "grant"))],
+      ["FDA", ((l) => (l.length ? `${l.length === 1 ? "One device" : `${l.length} devices`} cleared since 2024, the last in ${month(l[0].date)}` : ""))(of(c, "fda"))],
+      ["Studies", ((l) => (l.length ? `${l.length} registered since 2024, the last in ${month(l[0].date)}` : ""))(of(c, "trial"))],
       ["Industries", (c.tags || []).slice(0, 6).join(", ")],
       ["YC partner", c.partner || ""],
       ["Website check", siteCheck(c)],
@@ -194,6 +210,8 @@
     if ((c.rounds || []).length) {
       lines.push("", "## Known rounds", ...c.rounds.map((r) => `- ${roundText(r).replace(/^Raised /, "")}${(r.investors || []).length ? `, with ${r.investors.join(", ")}` : ""}`), "Rounds: Tech.eu Funding Explorer, CC BY 4.0");
     }
+    const record = (c.milestones || []).slice(0, 8);
+    if (record.length) lines.push("", "## On record", ...record.map((x) => `- ${stepText(x)}${x.title ? `: ${x.title}` : ""}`), `From ${and([...new Set(record.map((x) => ({ fda: "openFDA", trial: "ClinicalTrials.gov", grant: "NSF and NIH award data" })[x.kind]))])}`);
     if (similar.length) lines.push("", "## Similar startups", ...similar.map(({ row }) => `- ${row.name} (${[accelerator(row.source), row.country].filter(Boolean).join(", ")})${row.description ? `: ${row.description}` : ""}`));
     if (investors.length) lines.push("", "## Investors with deals like this in Europe", ...investors.map(({ fund }) => `- ${fund.name}, ${fund.rounds} rounds since 2024`));
     const q = questions(c, { similar, now });
@@ -266,7 +284,8 @@
   // The names it had before, each once: "Presto (E la Carte)" and "E la Carte"
   // are one old name, and the current name is none.
   function formerNames(c) {
-    const key = (s) => M.fold(s).replace(/[^\p{L}\p{N}]+/gu, "");
+    // "XGenomes Corp." is not what XGenomes was called before.
+    const key = (s) => M.fold(s).replace(/[\s,]+(?:inc|corp|corporation|co|ltd|llc|limited|gmbh|company)\.?$/i, "").replace(/[^\p{L}\p{N}]+/gu, "");
     const seen = new Set([key(c.name), ""]);
     const out = [];
     for (const n of c.formerNames || []) {
@@ -281,5 +300,5 @@
     return out;
   }
 
-  return { signals, moving, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
+  return { signals, moving, stepText, formerNames, facts, team, questions, note, mail, hello, mailList, mailto, siteCheck, backers, roundText, place, accelerator, and, month, short };
 });

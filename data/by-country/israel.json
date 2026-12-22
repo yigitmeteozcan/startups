@@ -800,7 +800,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoav Oren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zooghq",
       "twitter": "https://twitter.com/zooghq",
@@ -819,7 +825,8 @@
       "500-zoog-a-i"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zoog-a-i"
   },
   {
     "id": "techstars-tatio",
@@ -5005,7 +5012,17 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@mdalgorithms.com"
+    "contactEmail": "contact@mdalgorithms.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-19",
+        "title": "AI-Personalized Skincare Regimen for Facial Photoaging in Women",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07879833"
+      }
+    ]
   },
   {
     "id": "yc-neema",
@@ -9144,7 +9161,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomer Biger",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tomer-biger-194a9ba3/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dafa446f5e533ac0a73e406dd0a028ea2466bbf5.jpg",
+        "active": false
+      },
+      {
+        "name": "Moran Mishan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/moran-mishan-9389b640/",
+        "bio": "\"Those who say it can't be done are usually interrupted by others doing it.\" -James Baldwin An experienced software engineer, with strong motivation and capabilities for getting the job done quickly and efficiently. #Coding#Surfing#Kids#Family#Hacking#Beer#sea#Gym#tech",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d14cd3925cf31115ddd72e52a82fed7284b7a13c.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/noble-team",
       "twitter": "https://x.com/BeNobleHQ",
@@ -9162,7 +9195,8 @@
     ],
     "sameAs": [
       "yc-noble"
-    ]
+    ],
+    "foundersFrom": "yc-noble"
   },
   {
     "id": "plugandplay-polopo",
@@ -10020,7 +10054,7 @@
   {
     "id": "plugandplay-zerobillbank-japan",
     "source": "plugandplay",
-    "name": "ZEROBILLBANK JAPAN株式会社",
+    "name": "ZEROBILLBANK JAPAN",
     "description": "Your coin, your way! Harness the power of your community by community coin",
     "logo": "https://cdn.playbook.vc/media/thumbnails/j0r7mxvknqckak2otera_QKwfKl1.png?Expires=1776781794&Signature=KQYPgk7~OwEhSoZ1V-Gy37sztTrSAUyjAlX~5Cqng6uxhS9TlqEnHYO7~00znkRyoHil1lBK4D5W5B675YuHGikR5Z5y9g-HqThyG9aXbYHZMtnBnv3Gr1R3OR7Vvk~qcIoVFF5rHZsPzKdK09MAIWN-uvBeXDj~IEVTppvJsxjxbnxiweLI6qWvYnFPaBYNMCzn0n-jChm8ZKOCACZiyocPTIlFp8hO18Z2S3EJboDvLh8V92wvpX4spTCyalOgsWwQwhug7~8HkHJV1HHOXs4P0ruh6mmldT8CEsen9HJ1Us1hUZ9Y-7phmt41RbHTmwedQ7YWXFdwdWlHhp1kPg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://zerobillbank.com/",
@@ -10360,7 +10394,17 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-07-07",
+        "title": "Performance of CCoat Intra-Articular Injections in Mild to Moderate Knee Osteoarthritis: A Prospective, Randomized, Double-Blind, Multi-center Trial",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07052851"
+      }
+    ]
   },
   {
     "id": "plugandplay-incredo-incredosugar-com-2",
@@ -10517,7 +10561,7 @@
     "id": "plugandplay-kokomodo",
     "source": "plugandplay",
     "name": "Kokomodo",
-    "description": "細胞農業技術を活用し、気候変動に強い持続可能な本物のカカオを樹木不要で安定生産するスタートアップ",
+    "description": "Grows real cocoa from cells, without trees and safe from climate change.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Kokomodo.png?Expires=1796206777&Signature=Z3n-XCOfm5zhCXxe-XwTlj-nybOz4txq3nGyrNY~VS8uAKhFX6Xgah1HF3Q~yOV-ohxpDqtrqnfIpwbi8ACM14aRYHRulTuQKtrC49bZi0M64Sh8ucP1FdBumXfo091BVwLGaQQ0pgCbAwi2mZ~fpmxu-Gir9XmpVlM1eV37DA5Bbr6vkEeDNteSsicgqA1xSWpPnYZpEbptBJk5-Cg7DQaSuwGN~iCVA1VslHI15T7kmyuzvNq99xCkU5iQXphYKqINWSzEJlN0n2EHPPY-wn1LjXBC7SNdcCmQiA~7K9g6W5BiPUeZ1SE4rOawUegpdBhzPgvLCH9nS7ZZhaxt1g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.thekokomodo.com/",
     "location": "Israel",
@@ -10549,7 +10593,8 @@
     },
     "firstSeen": "2026-12-04",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "細胞農業技術を活用し、気候変動に強い持続可能な本物のカカオを樹木不要で安定生産するスタートアップ"
   },
   {
     "id": "sosv-flux-climate-tech",
@@ -11674,7 +11719,23 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-09-20",
+        "title": "zLOCK Lumbar Facet Fixation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242650"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-04-18",
+        "title": "zLOCK Lumbar Facet Fixation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240085"
+      }
+    ]
   },
   {
     "id": "eic-compira-labs",
@@ -11767,7 +11828,25 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-05",
+        "title": "TRI-SUCCESS - Tricuspid Regurgitation Study of the Unica™ Cross-Caval System for the Evaluation of Efficacy and Safety in Significant TR Subjects",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07919366"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-01-18",
+        "title": "Innoventric Trillium™ Stent Graft Early Feasibility Study (EFS)",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06212193"
+      }
+    ]
   },
   {
     "id": "eic-plas-free",
@@ -11812,7 +11891,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-01-07",
+        "title": "Evaluation of ClearPlasma in Patients With Upper Gastrointestinal Bleeding.",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06761430"
+      }
+    ]
   },
   {
     "id": "eic-yonalink",
@@ -11954,7 +12043,25 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-21",
+        "title": "Self Neuro-modulation Therapy for Major Depressive Disorder (MDD) With Anhedonia",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06982820"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-03",
+        "title": "The Prism Conformity Trial for Post-Traumatic Stress Disorder in Adolescents",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06854328"
+      }
+    ]
   },
   {
     "id": "eic-colospan",
@@ -12281,7 +12388,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-02-28",
+        "title": "Vsling™ I: Clinical Evaluation of the Vsling™ Device for Ventricular Repair in Patients With Heart Failure",
+        "step": "Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06851949"
+      }
+    ]
   },
   {
     "id": "eic-restore-medical",
@@ -12328,7 +12445,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-04",
+        "title": "Early Assessment of the Safety and Feasibility of ContraBandTM in Subjects With Heart Failure With Preserved Ejection Fraction (HFpEF)",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07974668"
+      }
+    ]
   },
   {
     "id": "eic-newphotonics",
@@ -12475,7 +12602,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Evaluation of the Aortoseal™ for Sealing and Fixation of AAA Endovascular Grafts to Aortic Wall",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06586021"
+      }
+    ]
   },
   {
     "id": "eic-wi-charge",
@@ -12661,7 +12798,16 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-27",
+        "title": "C-Lant Port",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252714"
+      }
+    ]
   },
   {
     "id": "eic-paragate-medical",
@@ -12715,7 +12861,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-14",
+        "title": "Percutaneously Delivered Automated Continual Fluid Removal System in Patients With Advanced Diuretic-Resistant Heart Failure",
+        "step": "Study",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT06689553"
+      }
+    ]
   },
   {
     "id": "eic-x-trodes",
@@ -12762,7 +12918,16 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-02-04",
+        "title": "X-trodes System M",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232210"
+      }
+    ]
   },
   {
     "id": "eic-butterfly-medical",
@@ -12856,7 +13021,16 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-03-04",
+        "title": "Mendit",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260380"
+      }
+    ]
   },
   {
     "id": "eic-neureality",
@@ -12997,7 +13171,25 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-07",
+        "title": "Safety and Effectiveness Clinical Study of Novelrad Vascular Closure System (NVCS)",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07862309"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-10-05",
+        "title": "Initial Safety and Preliminary Efficacy of the Novelrad Vascular Closure System (NVCS)",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07858903"
+      }
+    ]
   },
   {
     "id": "eic-nectin-therapeutics",
@@ -13376,7 +13568,33 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-07-09",
+        "title": "An Open Label, Single Treatment, Single Arm, Multiple Dose Phase-2 Study to Evaluate the Pharmacokinetics, Safety, and Clinical Performance of EscharEx (EX-03) in Participants With Venous Leg Ulcers",
+        "step": "Phase 2",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07692178"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-11-15",
+        "title": "Controlled Study, Performed to Evaluate the Safety and Efficacy of EscharEx and Its Placebo (Gel Vehicle) Compared to Non-surgical Standard of Care in Participants With Venous Leg Ulcers (VLU)",
+        "step": "Phase 2",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06690177"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-08-23",
+        "title": "A Double Blind Study Performed to Evaluate the Efficacy and the Safety of EscharEx in Debridement of VLU (VALUE)",
+        "step": "Phase 3",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06568627"
+      }
+    ]
   },
   {
     "id": "eic-raaam-memory-technologies",
@@ -14182,7 +14400,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-10-30",
+        "title": "A Multicenter Prospective Observational Study to Derive and Verify the Performance of a Host-response Based Diagnostic Tool for Early Detection of Severe Infections.",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06665542"
+      }
+    ]
   },
   {
     "id": "eic-lingacom",
@@ -14988,7 +15216,24 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-17",
+        "title": "MyoSleeve Compression Device for Lymphedema",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07999173"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-12-23",
+        "title": "SACS PRO",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243177"
+      }
+    ]
   },
   {
     "id": "eic-triox-nano",
@@ -15177,7 +15422,16 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-02",
+        "title": "HemoScreen Hematology Analyzer",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240636"
+      }
+    ]
   },
   {
     "id": "eic-vectorious",
@@ -15314,7 +15568,33 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-07",
+        "title": "Bladder EpiCheck Product Development Study",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07514143"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-02-10",
+        "title": "Bladder EpiCheck European Haematuria Study",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06818136"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-07",
+        "title": "Lung EpiCheck Biomarkers Development Study",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06245876"
+      }
+    ]
   },
   {
     "id": "eic-vayavision",
@@ -16860,7 +17140,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-04-26",
+        "title": "EMAGINE 2.0 - Electromagnetic Field Ischemic Stroke - Novel Subacute Treatment",
+        "step": "Study",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT06386874"
+      }
+    ]
   },
   {
     "id": "eic-criaterra-innovations",

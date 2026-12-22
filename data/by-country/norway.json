@@ -2677,7 +2677,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andreas Edesberg",
+        "role": "Co-Founder, CEO",
+        "linkedin": "https://linkedin.com/in/edesberg",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/15e6bbc4-30a1-4432-8183-0902bca5f8c2/images/Andreas_Edesberg3-kopi_2.jpg"
+      },
+      {
+        "name": "Avi Latner",
+        "role": "Cofounder, CPO",
+        "linkedin": "https://linkedin.com/in/avilatner",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/157d3026-5169-4659-9659-e75e69118c23/images/avi-latner-sloyd.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sloyd",
       "twitter": "https://x.com/sloydai",
@@ -2697,6 +2710,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@sloyd.ai",
+    "foundersFrom": "speedrun-sloyd",
     "rounds": [
       {
         "date": "2024-06-06",
@@ -4705,7 +4719,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anita Schjøll Abildgaard",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Maria Ritola",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Victor Botev",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacobo Elosua",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/iris-ai",
       "twitter": "https://x.com/theirisai",
@@ -4735,6 +4770,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-iris-ai",
     "rounds": [
       {
         "date": "2024-05-29",
@@ -4836,7 +4872,25 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-04-17",
+        "title": "Evaluation of Bilirubin Measurements in Newborns From Smartphone Digital Images in a Population in Botswana",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06372093"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-03-26",
+        "title": "Intermountain Inpatient Bilirubin Decision Accuracy Study Using Smartphone-based Measurements by Picterus Jaundice Pro",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06329843"
+      }
+    ]
   },
   {
     "id": "eic-excess-engineering",
@@ -7642,7 +7696,24 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-17",
+        "title": "Validation of a Wearable Bioimpedance Sensor for Hydration Monitoring",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07655401"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-16",
+        "title": "Re:Balans",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243727"
+      }
+    ]
   },
   {
     "id": "eic-crayonano",

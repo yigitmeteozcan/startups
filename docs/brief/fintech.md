@@ -1,7 +1,7 @@
 # Startup brief: Fintech
 
-Updated 2026-12-22 22:35 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
+Updated 2026-12-22 23:12 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -14,6 +14,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-16: **GoDutch** (Amsterdam, Netherlands, Fintech) raised €12M, Series A, from Dutch Dragons, Fj Labs, Swan Capital, Luxembourg Finance House. [source](https://funding.tech.eu/deals/1685E467-504D-4BCF-82A2-431BEF990B95)
 
 ## US startups that won a government grant (last 30 days)
+
+Nothing new.
+
+## Cleared by the FDA, or a new clinical study (last 60 days)
 
 Nothing new.
 
@@ -32,6 +36,7 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
+- **Freya** (Turkey): #331 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
 - **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
 - **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)
 - **Avout** (United States): started hiring on 2026-12-11, 1 open jobs. Financing the physical buildout of the American frontier [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-avout)

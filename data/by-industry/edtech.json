@@ -703,7 +703,12 @@
       "country": "Estonia"
     },
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-lingvist-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1139,6 +1144,32 @@
         ],
         "url": "https://funding.tech.eu/deals/9DF5BEFF-CC93-4E9A-89F8-011278A8169A"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-30",
+        "title": "Examining the Medium-term Effect on Non Inferiority of the Previous Training With the DMD Poppins Clinical for Cognitive, Musical Training in Addition to Bi-monthly Speech and Reading Therapy on Reading Writing Abilities of Pediatric Patients With SLD Reading VS Control Group",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06902610"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Examining the Effect of a Digital MD for Cognitive and Musical Training + Reduced Conventional SOC on the Reading and Writing Skills of Pediatric Participants With a Specific Learning Disability With Reading and/or Written Expression Deficit vs a Control Group Receiving Conventional SOC.",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06592911"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Examining the Effect of a Digital Medical Device for Cognitive and Musical Training in Children With Reading Disabilities",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06596980"
+      }
     ]
   },
   {
@@ -1406,7 +1437,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Weiting Liu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/10036603",
       "twitter": "https://twitter.com/codementorIO",
@@ -1426,7 +1463,8 @@
       "500-arc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-arc"
   },
   {
     "id": "techstars-zzish",
@@ -1932,7 +1970,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoav Oren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zooghq",
       "twitter": "https://twitter.com/zooghq",
@@ -1951,7 +1995,8 @@
       "500-zoog-a-i"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zoog-a-i"
   },
   {
     "id": "techstars-blue-studios",
@@ -1978,7 +2023,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kelley Cambry",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Emile Cambry Jr.",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/blue-studios-io",
       "twitter": "https://twitter.com/bluestudiosusa",
@@ -1998,7 +2054,8 @@
       "500-blue-studios-io-bluestudios"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-blue-studios-io-bluestudios"
   },
   {
     "id": "techstars-tutornow",
@@ -2396,7 +2453,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Johnny Betancourt",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Artem Volos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alain Fontaine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcio Souza",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clutch-prep",
       "twitter": "https://twitter.com/ClutchPrep",
@@ -2414,7 +2492,8 @@
     ],
     "sameAs": [
       "500-clutch-learning"
-    ]
+    ],
+    "foundersFrom": "500-clutch-learning"
   },
   {
     "id": "techstars-college-contact",
@@ -3972,7 +4051,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-05-26",
+        "stage": "Pre-Seed",
+        "amountEur": 275000,
+        "investors": [
+          "Ivo Mägi",
+          "James Berdigans",
+          "Martin Villig",
+          "Ragnar Sass",
+          "Taavi Kotka",
+          "Taavi Tamkivi"
+        ],
+        "url": "https://funding.tech.eu/deals/A5CCA63F-A919-48E8-9A3F-944278CB0721"
+      }
+    ]
   },
   {
     "id": "techstars-international-scientific-advisors",
@@ -10054,7 +10149,7 @@
     "id": "techstars-weflawless",
     "source": "techstars",
     "name": "Weflawless",
-    "description": "اكتشف مسارك المهني مع flawless. نقدم خدمات الإرشاد المهني، مقياس Flawless، والجلسات الاستشارية المتخصصة لمساعدتك في تحقيق أهدافك المهنية",
+    "description": "Find your career path: career guidance, the Flawless assessment and sessions with advisers.",
     "logo": "",
     "website": "https://weflawless.co",
     "location": "Riyadh, Saudi Arabia",
@@ -10085,6 +10180,7 @@
     },
     "country": "Saudi Arabia",
     "alsoIn": [],
+    "descriptionOriginal": "اكتشف مسارك المهني مع flawless. نقدم خدمات الإرشاد المهني، مقياس Flawless، والجلسات الاستشارية المتخصصة لمساعدتك في تحقيق أهدافك المهنية",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13362,7 +13458,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tomas Moska",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alanturing/",
+        "twitter": "https://twitter.com/TomasMoska",
+        "bio": "Tomas started his first company at only 17. At 20, he joined his first startup at its founding as a core team member and quickly grew to become a CTO. He is a self-taught engineer with a background in business & economics who studied engineering at the prestigious tech university 42 in Paris, France. At only 27, Tomas already has a decade of management & founder experience. In Turing, Tomas leads product & operation. He also serves as a chairman of the board.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/076c34ad09c5a52352e6a15dcf6255602afd555a.jpg"
+      },
+      {
+        "name": "Benas Sidlauskas",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/turingalan/",
+        "twitter": "https://twitter.com/Benas04457798",
+        "bio": "Ben created a leading global tech network for the Lithuanian diaspora at 19. He organized an event that received attention and Twitter coverage from Tesla and Elon Musk. He also co-organized the biggest alternative investment event in the Baltics. As a CEO, he bootstrapped a startup studio from zero to 350k USD in revenue over one year at the age of 21. Today, together with Lukas & Tomas and the whole team, Benas is accelerating the transition to data-driven IT learning with the EdTech startup.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/504ad3460d6c2ff2474f2d864af6e741cf54e348.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/turingcollege2",
       "twitter": "",
@@ -13383,6 +13496,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-turing-college",
     "rounds": [
       {
         "date": "2021-09-06",

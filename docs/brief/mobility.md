@@ -1,7 +1,7 @@
 # Startup brief: Mobility
 
-Updated 2026-12-22 22:35 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
+Updated 2026-12-22 23:12 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -9,6 +9,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-16: **Morpheus Logistik** (Dortmund, Germany, Transportation) raised €10M, from Eisen Fendt, Andreas Schröter, Ralf Rottmann, German state of North Rhine-Westphalia. [source](https://funding.tech.eu/deals/5BFFE573-F52F-479E-AB47-4ED48FE8B772)
 
 ## US startups that won a government grant (last 30 days)
+
+Nothing new.
+
+## Cleared by the FDA, or a new clinical study (last 60 days)
 
 Nothing new.
 
@@ -27,6 +31,7 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
+- **EmbeDL** (Sweden): #406 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
 - **Conduit** (United States): started hiring on 2026-12-18, 2 open jobs. The operating system for shipping and receiving. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-conduit-getconduit-ai)
 
 ## Launched on Hacker News

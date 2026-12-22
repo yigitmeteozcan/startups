@@ -1980,7 +1980,7 @@
     "id": "plugandplay-eneida-grid-intelligence-s-a",
     "source": "plugandplay",
     "name": "ENEIDA Grid Intelligence, S.A.",
-    "description": "低圧配電網の後付けセンサーとAI解析により、設備増強なしの再エネ・EV受入拡大を実現する。",
+    "description": "Sensors for existing low-voltage grids and AI analysis, so they can take more renewables and EVs without new lines.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Eneida.png?Expires=1796176032&Signature=jTFC~Zq9Z-K8oF8z3rgHs03yA2Pa50pDA~I04PJLYdrob3-uZ0nG42RxrF6Ir2Wdjk5hgUqezyG5ys7cZFnuL0LiCJtx6uWL3gr9QODYFtVmBJkbQfArFazARZ3WTaF0XmpTnKREA7l7syDWZCWTEPyVHw2cNkHNs3X4xnzrxI-Wz11KICaQCObE-CK1-mpP8TBG8LaB~0TDx3XahQ51gTCdUIc3xHGpkjX32orCrlSkG8Tb6OgSwpiwflc6Iw7s4opdj5U-xSjDP~b7g8Qyyq4pgwVFtTn-pFzj2yYqV8JIV2wjsSBoSQVz~-Cw5MhcR9Ai-fsq8tOKEPKaMaEJ6A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://eneida.io/",
     "location": "Portugal",
@@ -2012,7 +2012,8 @@
     },
     "firstSeen": "2026-12-04",
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "低圧配電網の後付けセンサーとAI解析により、設備増強なしの再エネ・EV受入拡大を実現する。"
   },
   {
     "id": "sosv-smartex",
@@ -2404,7 +2405,7 @@
     "id": "parallel18-cargofive",
     "source": "parallel18",
     "name": "Cargofive",
-    "description": "",
+    "description": "E-Pricing & Sales automation software for container shipping.",
     "logo": "",
     "website": "https://cargofive.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -2698,7 +2699,16 @@
       }
     ],
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-11",
+        "title": "AI4CMR v2.0",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252084"
+      }
+    ]
   },
   {
     "id": "eic-rubynanomed",
@@ -2793,7 +2803,51 @@
       }
     ],
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-11-04",
+        "title": "PeekMed® web",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262667"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-12-22",
+        "title": "PeekMed web",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252856"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-11-12",
+        "title": "PeekMed web",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252452"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-14",
+        "title": "PeekMed web",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251096"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-19",
+        "title": "PeekMed web",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250042"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-12-06",
+        "title": "PeekMed web",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240926"
+      }
+    ]
   },
   {
     "id": "eic-immunethep",
@@ -2982,7 +3036,24 @@
       }
     ],
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-12-07",
+        "title": "Precision MR®",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260829"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-12-05",
+        "title": "Evaluation of the Safety and Performance of the Hydrustent® Biodegradable Hydrogel Ureteral Stent",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06719089"
+      }
+    ]
   },
   {
     "id": "eic-sea4us",
@@ -3316,7 +3387,25 @@
       }
     ],
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-19",
+        "title": "Digital Care Programs for Mental Health",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07183085"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-09-18",
+        "title": "Digital Physical Activity Program",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07179796"
+      }
+    ]
   },
   {
     "id": "eic-ubq-ii",
@@ -3991,7 +4080,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Fernando Nogueira",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/fernando-nogueira-bbb1441",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nuada-lda/about/",
       "twitter": "",
@@ -4018,7 +4114,8 @@
     ],
     "sameAs": [
       "sosv-nuada"
-    ]
+    ],
+    "foundersFrom": "sosv-nuada"
   },
   {
     "id": "eic-didimo",
@@ -4303,7 +4400,17 @@
       }
     ],
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-25",
+        "title": "Retrospective Clinical Validation of HepatoPredict",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06894524"
+      }
+    ]
   },
   {
     "id": "eic-smartex",
@@ -4328,7 +4435,41 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Paulo Ribeiro",
+        "role": "Software Engineer & Co-Founder",
+        "linkedin": "https://linkedin.com/in/paulo-ribeiro-818880129",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1551712356/jczzeqxvvmsduwpeqv6t.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Gilberto Loureiro",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/gilberto-loureiro/",
+        "twitter": "https://twitter.com/Gilberto_M_L",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1549298811/thkhm8dmzqsrlorphd6f.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "António Rocha",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/antonio-rocha-eng-physics/",
+        "twitter": "https://twitter.com/theantoniorocha",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1549694962/orzm4jpp482unmju9x7v.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Catarina Violante",
+        "role": "VP Operations",
+        "linkedin": "https://linkedin.com/in/catarinaviolante",
+        "avatar": "https://res.cloudinary.com/hlsr7ls49/image/upload/v1652808159/k241lz2pgrcisz8a97mv.jpg"
+      },
+      {
+        "name": "Pedro Farinha",
+        "role": "Principal Devops Engineer",
+        "linkedin": "https://linkedin.com/in/plfarinha",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/hlsr7ls49/image/upload/v1732724591/qswyijowyeg4d0fesvum.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/smartex-ai",
       "twitter": "",
@@ -4356,6 +4497,7 @@
     "sameAs": [
       "sosv-smartex"
     ],
+    "foundersFrom": "sosv-smartex",
     "rounds": [
       {
         "date": "2022-11-03",

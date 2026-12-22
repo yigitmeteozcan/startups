@@ -378,7 +378,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Isaac Saldana",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jose Lopez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim Jenkins",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendgrid",
       "twitter": "https://twitter.com/Twilio",
@@ -399,7 +415,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "twilio.com"
+    "websiteMovedTo": "twilio.com",
+    "foundersFrom": "500-sendgrid"
   },
   {
     "id": "techstars-veho",
@@ -928,7 +945,29 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John S. Kim",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/doshkim",
+        "twitter": "https://twitter.com/doshkim",
+        "bio": "Co-Founder & CEO of Sendbird (YC W16). Building Delight.ai — the best-in-class AI agent platform for customer service. Sendbird is the world's #1 conversation platform with 300M+ MAU. Founded Paprika Lab (social gaming, acquired). Korea’s all-time #1 Unreal Tournament champion. CS Engineer who likes brain, deep tech, & complexity. • Personal website: https://positivetenacity.com • IG: https://www.instagram.com/dosh",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0e508df889128ae9786cd3b0a4e150883ba76bf0.jpg"
+      },
+      {
+        "name": "Brandon Jeon",
+        "role": "Founder/Head of Trust and Safety",
+        "linkedin": "https://www.linkedin.com/in/brandonjeon/",
+        "bio": "Co-founder & Head of Developer Experience and Quality Engineering at Sendbird, the conversations platform for mobile apps.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d5e900e3abed428e8a44069f51fa639916c0a1.jpg"
+      },
+      {
+        "name": "Harry Kim",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ysharrykim",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab91cfbca9709fa61a59c225289eb7577de882b7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendbird",
       "twitter": "https://twitter.com/sendbird",
@@ -949,7 +988,8 @@
       "yc-sendbird"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sendbird"
   },
   {
     "id": "techstars-pillpack",
@@ -1121,7 +1161,33 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "Accuracy Evaluation of the Owlet OSS 3.0-M1 Sensor in Toddlers and Preschoolers",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07321938"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-02-27",
+        "title": "Accuracy Of The Owlet OSS 3.0 During Standardized Stable Hypoxia Plateaus",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06850610"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-13",
+        "title": "Evaluation of Accuracy of the Owlet OSS 3.0 Sensor in the Neonatal Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06771206"
+      }
+    ]
   },
   {
     "id": "techstars-latch",
@@ -3029,7 +3095,45 @@
       "date": "2021-07-28"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-29",
+        "stage": "Series D+",
+        "amountEur": 126337067,
+        "investors": [
+          "Accel",
+          "DAG Ventures",
+          "Fidelity Management & Research Company LLC",
+          "Glynn Capital Management",
+          "Lone Pine Capital",
+          "Owl Rock",
+          "Salesforce Ventures",
+          "STEADFAST Capital Ventures",
+          "Twilio",
+          "World Innovation Lab (WiL)"
+        ],
+        "url": "https://funding.tech.eu/deals/E22025B9-9CF6-4869-BDED-C5083303CEAB"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 101019377,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8ED796EF-B1CB-4ABD-DEAD-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": 47249710,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8503E955-C013-4940-DEAC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "yc-checkr",
@@ -4131,7 +4235,17 @@
       "title": "Eight Sleep raises $50M at $1.5B valuation",
       "url": "https://techcrunch.com/2026/03/04/eight-sleep-raises-50m-at-1-5b-valuation/",
       "date": "2026-03-04"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-30",
+        "title": "The Impact of Overnight Active Temperature Regulation on the Gut Microbiome, Inflammation, and Circadian Rhythm.",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07848594"
+      }
+    ]
   },
   {
     "id": "yc-human-interest",
@@ -5238,7 +5352,17 @@
       "date": "2025-11-05"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-12",
+        "title": "The ADVANCE (Assay Development and Validation for Pre-Natal and Obstetric Conditions) Study is the Largest U.S.-Based Prospective Study Demonstrating a Circulating Fetal Cell (CFC) Based Approach to Non-invasive Fetal Risk Assessment",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07643896"
+      }
+    ]
   },
   {
     "id": "yc-meesho",
@@ -5361,7 +5485,16 @@
       "title": "Commure: The AI Operating System for Healthcare",
       "url": "https://www.youtube.com/watch?v=p9qa1IO0Jsw",
       "date": "2025-10-29"
-    }
+    },
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-06",
+        "title": "Athelas Home",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243348"
+      }
+    ]
   },
   {
     "id": "yc-flutterwave",
@@ -5555,7 +5688,55 @@
       "title": "How A.I-Powered Employee Coaching Technologies Can Help You Combat the Great Resignation | Inc.com",
       "url": "https://www.inc.com/oleg-rogynskyy/how-ai-powered-employee-coaching-technologies-can-help-you-combat-great-resignation.html",
       "date": "2022-03-15"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2021-08-12",
+        "stage": "",
+        "amountEur": 85186132,
+        "investors": [
+          "Akkadian Ventures",
+          "ICONIQ Capital",
+          "Lightspeed Venture Partners",
+          "Mubadala Investment Co."
+        ],
+        "url": "https://funding.tech.eu/deals/3B2E6C32-F023-4393-94C0-7B082C0E4ED3"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series C",
+        "amountEur": 53404539,
+        "investors": [
+          "ICONIQ Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A2B37AFB-0899-4B5D-DB26-08D91092C887"
+      },
+      {
+        "date": "2018-10-23",
+        "stage": "Series B",
+        "amountEur": 26136958,
+        "investors": [
+          "Andreessen Horowitz"
+        ],
+        "url": "https://funding.tech.eu/deals/E822C433-B30E-4310-8416-99400B895F7E"
+      },
+      {
+        "date": "2017-06-01",
+        "stage": "Series A",
+        "amountEur": 6238303,
+        "investors": [
+          "FIDIASZ"
+        ],
+        "url": "https://funding.tech.eu/deals/B6DD78F2-E36A-436E-DB25-08D91092C887"
+      },
+      {
+        "date": "2016-08-24",
+        "stage": "Seed",
+        "amountEur": 2662407,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B1214828-1D58-4F8D-905D-871EDD1E6748"
+      }
+    ]
   },
   {
     "id": "yc-bird",
@@ -9353,7 +9534,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bahadir Ozdemir",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -9371,7 +9558,8 @@
     "sameAs": [
       "plugandplay-airalo",
       "surge-airalo"
-    ]
+    ],
+    "foundersFrom": "surge-airalo"
   },
   {
     "id": "antler-lovable",
@@ -9538,7 +9726,45 @@
       "yc-algolia"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-29",
+        "stage": "Series D+",
+        "amountEur": 126337067,
+        "investors": [
+          "Accel",
+          "DAG Ventures",
+          "Fidelity Management & Research Company LLC",
+          "Glynn Capital Management",
+          "Lone Pine Capital",
+          "Owl Rock",
+          "Salesforce Ventures",
+          "STEADFAST Capital Ventures",
+          "Twilio",
+          "World Innovation Lab (WiL)"
+        ],
+        "url": "https://funding.tech.eu/deals/E22025B9-9CF6-4869-BDED-C5083303CEAB"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 101019377,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8ED796EF-B1CB-4ABD-DEAD-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": 47249710,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/8503E955-C013-4940-DEAC-08D91092C887"
+      }
+    ]
   },
   {
     "id": "500-applyboard",
@@ -9647,7 +9873,17 @@
       "yc-billiontoone"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-12",
+        "title": "The ADVANCE (Assay Development and Validation for Pre-Natal and Obstetric Conditions) Study is the Largest U.S.-Based Prospective Study Demonstrating a Circulating Fetal Cell (CFC) Based Approach to Non-invasive Fetal Risk Assessment",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07643896"
+      }
+    ]
   },
   {
     "id": "500-bukalapak",
@@ -10817,7 +11053,28 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Simon Borrero",
+        "role": "Founder/CEO",
+        "linkedin": "https://co.linkedin.com/in/simonborrero",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7ce14cc0ff3ad1d967559b3c6189ffe21202e321.jpg"
+      },
+      {
+        "name": "Sebastian Mejia",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sebastianmejia",
+        "twitter": "https://twitter.com/mejiasebas",
+        "bio": "Rappi founder. Rappi is the category leader in e-commerce + delivery across Latin America. Rappi has played an essential role in the transformation of the tech ecosystem in the region. Builder at heart and investor in +100 companies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b9484114348a2dd4b3914e3917a5943b5dcf47da.jpg"
+      },
+      {
+        "name": "Felipe Villamarin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/felipe-villamarin-85518161",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cb2124cc19bb3a7dc4925afde6479be38bf16afc.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/rappi",
       "twitter": "https://x.com/rappicolombia",
@@ -10836,7 +11093,8 @@
     ],
     "sameAs": [
       "yc-rappi"
-    ]
+    ],
+    "foundersFrom": "yc-rappi"
   },
   {
     "id": "plugandplay-bigid",
@@ -10937,7 +11195,21 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adeleke Adekoya",
+        "role": "Founder",
+        "linkedin": "https://ng.linkedin.com/in/adeleke-adekoya-68ab7626",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/05222820a71e224e1246e5d5ba6c0914e7cc5cb5.jpg"
+      },
+      {
+        "name": "Olugbenga GB Agboola",
+        "role": "Founder",
+        "linkedin": "https://ng.linkedin.com/in/gbengagb",
+        "twitter": "https://twitter.com/techprod_arch",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9480783b30aa070eab62947899f964932bb92be1.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/flutterwave",
       "twitter": "https://x.com/theflutterwave",
@@ -10956,7 +11228,8 @@
     ],
     "sameAs": [
       "yc-flutterwave"
-    ]
+    ],
+    "foundersFrom": "yc-flutterwave"
   },
   {
     "id": "plugandplay-owkin",
@@ -11437,7 +11710,45 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "visby.com"
+    "websiteMovedTo": "visby.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-22",
+        "title": "Clinical Evaluation of Visby Medical Men's Sexual Health Test",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07659808"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-27",
+        "title": "Visby Medical Flu and COVID-19 Test",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253971"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-01",
+        "title": "Visby Medical Men's Sexual Health Test",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251501"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-28",
+        "title": "Visby Medical Women's Sexual Health Test",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN240020"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-19",
+        "title": "Visby Medical Respiratory Health Test",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242526"
+      }
+    ]
   },
   {
     "id": "plugandplay-iterative-health",
@@ -11477,7 +11788,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-12-22",
+        "title": "SKOUT system",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253664"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-05-09",
+        "title": "SKOUT system",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251126"
+      }
+    ]
   },
   {
     "id": "plugandplay-mantl",
@@ -11545,7 +11872,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Behrens Wu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Max Diez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Simon Kreuz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shippo",
       "twitter": "https://x.com/shippo",
@@ -11565,7 +11908,8 @@
       "500-popout"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-popout"
   },
   {
     "id": "plugandplay-ro",
@@ -11706,7 +12050,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Basiri",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -11726,7 +12076,8 @@
       "500-applyboard"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-applyboard"
   },
   {
     "id": "plugandplay-airalo",
@@ -11750,7 +12101,13 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bahadir Ozdemir",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -11770,7 +12127,8 @@
     "sameAs": [
       "antler-airalo",
       "surge-airalo"
-    ]
+    ],
+    "foundersFrom": "surge-airalo"
   },
   {
     "id": "plugandplay-zama",
@@ -11950,7 +12308,21 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ty Wang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tyw/",
+        "bio": "Send it ▶️",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/98c271368029dedb6c2ab3d65d20f69d6d5cde6d.jpg"
+      },
+      {
+        "name": "Anirban Gangopadhyay",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anirban-gangopadhyay-388b8565/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/68f6a9a8dda9ed03540e439b96770a1abbc0033d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/30772774",
       "twitter": "",
@@ -11971,7 +12343,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hi@anglehealth.com"
+    "contactEmail": "hi@anglehealth.com",
+    "foundersFrom": "yc-angle-health"
   },
   {
     "id": "plugandplay-sift-sift-com",
@@ -11995,7 +12368,17 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Tan",
+        "role": "Founder/CEO",
+        "linkedin": "http://www.linkedin.com/in/jas0ntan",
+        "twitter": "https://twitter.com/jasontan",
+        "bio": "I'm an engineer/entrepreneur with a passion for great products and amazing people. I love to learn, whether it be from books or people, and constantly challenge myself and others to be better. I thrive off positive energy and feed it right back. I believe there's opportunity everywhere you look -- the world is only as small as you make it.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e8d7ed82da200ef22e4b8d28f9e1443e20fc2980.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/getsift",
       "twitter": "https://x.com/GetSift",
@@ -12016,7 +12399,8 @@
       "yc-sift"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sift"
   },
   {
     "id": "plugandplay-hippo-myhippo-com",
@@ -12120,7 +12504,24 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Drew Houston",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/drewhouston/",
+        "twitter": "https://twitter.com/drewhouston",
+        "bio": "Drew co-founded Dropbox in 2007. He’s led our growth from a simple idea to a service used by hundreds of millions of people around the world. Drew’s responsible for the direction and product strategy of our company.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5dcd89d032aa6a56e9c8acfd6c990c8e9f9f4689.jpg"
+      },
+      {
+        "name": "Arash Ferdowsi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/arashferdowsi/",
+        "twitter": "https://twitter.com/arashf",
+        "bio": "Dropbox co-founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d06b1a3acf3585fc97b3bbaa8a4aadd51bd50541.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dropbox",
       "twitter": "https://x.com/Dropbox",
@@ -12138,7 +12539,8 @@
     ],
     "sameAs": [
       "yc-dropbox"
-    ]
+    ],
+    "foundersFrom": "yc-dropbox"
   },
   {
     "id": "plugandplay-fiscal-note",
@@ -12391,7 +12793,30 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yahya Mokhtarzada",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/yahyamokhtarzada",
+        "bio": "Founder of Truebill, Acquired by Rocket Companies for $1.3b",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/621b18d72fa34f49634d2bf15358f3c5aba30880.jpg"
+      },
+      {
+        "name": "Haroon Mokhtarzada",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/haroonmokhtarzada/",
+        "twitter": "https://www.twitter.com/haroon",
+        "bio": "Serial Entrepreneur / Angel Investor. Founder/CEO Webs (Sold to Vistaprint for $117M). Founder/CEO of Truebill (Sold to Rocket Companies for $1.3B) Angel investments: Relativity Space, Boom, Instacart, Sweetgreen, Rappi, PlutoTV, more.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f9040e05727c6b4570066aafc642804532a5e7d2.jpg"
+      },
+      {
+        "name": "Idris Mokhtarzada",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/idrismokhtarzada",
+        "twitter": "https://twitter.com/idris",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5ac6cf73b9809f3d2a0db4e442de369dfe5317da.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/rocketmoney",
       "twitter": "https://x.com/rocketmoneyapp",
@@ -12412,7 +12837,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "rocketmoney.com"
+    "websiteMovedTo": "rocketmoney.com",
+    "foundersFrom": "yc-truebill"
   },
   {
     "id": "plugandplay-n26",
@@ -12540,7 +12966,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-02",
+        "title": "Decision Counseling and Follow-up for Shield+ Patients",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07620535"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-17",
+        "title": "Shield Post-Approval Study Protocol",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06880055"
+      }
+    ]
   },
   {
     "id": "plugandplay-starcloud",
@@ -12564,7 +13008,30 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Philip Johnston",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/philipjohnst0n",
+        "twitter": "https://x.com/philipjohnston",
+        "bio": "Philip is a second-time founder who previously spent time at McKinsey & Co. working on satellite projects for national space agencies. Philip has an MPA in National Security & Technology from Harvard University, an MBA from Wharton, an MA in Applied Mathematics & Theoretical Physics from Columbia University, and is a CFA Charter holder.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d3394d5d9bde1ea05b6e234ac597803afa51503a.jpg"
+      },
+      {
+        "name": "Ezra Feilden",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/ezrafeilden",
+        "bio": "Ezra has a decade of experience with satellite design, specializing in deployable solar arrays and large deployable structures. Ezra comes from Airbus Defense & Space (SSTL) and Oxford Space Systems, where he worked on many missions, including NASA's Lunar Pathfinder. Ezra has a PhD in Materials Engineering from Imperial College London.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b6a499a75b563eb52dd9821819b834e5119c29eb.jpg"
+      },
+      {
+        "name": "Adi Oltean",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/adioltean/",
+        "bio": "I have a software and hardware background. As part of SpaceX and Microsoft I delivered key features in satellite networks, operating systems, cloud and machine learning infra. My focus areas at Starcloud include software, hardware and engineering design aspects of our satellite constellation.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f6967e1c2ef4027c9198509b6ec69fb6aa3265b.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/starcloudinc",
       "twitter": "https://x.com/Starcloud_",
@@ -12585,7 +13052,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@starcloud.com"
+    "contactEmail": "info@starcloud.com",
+    "foundersFrom": "yc-starcloud"
   },
   {
     "id": "plugandplay-decagon",
@@ -12692,7 +13160,32 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Pablo Palafox",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/pablorpalafox",
+        "twitter": "https://twitter.com/pablorpalafox",
+        "bio": "Cofounder of Happyrobot (S23). Previously PhD Candidate @ TU Munich working on Computer Vision (https://pablopalafox.github.io/), research intern at Reality Labs (Meta).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3c15f78e02ca693f6af4d55b37258d649aa8ee95.jpg"
+      },
+      {
+        "name": "Luis Paarup",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/luispaarup",
+        "twitter": "https://twitter.com/PaarupLuis",
+        "bio": "Co-founder of Happyrobot (happyrobot.ai), working on AI agents that speak on the phone.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6ff5c4cb693accf866ea814aff20650012d12a2c.jpg"
+      },
+      {
+        "name": "Javier Palafox",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/javierpalafox",
+        "twitter": "https://twitter.com/javypalafox",
+        "bio": "Javi is the co-founder and COO of Happyrobot. Previously, he served as CFO for a $300M CPG brand.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/06706d9e1436483e01015def6a69e02e45cc0bb8.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/happyrobot",
       "twitter": "https://x.com/happyrobot_ai",
@@ -12714,6 +13207,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-happyrobot",
     "rounds": [
       {
         "date": "2026-08-04",
@@ -12982,7 +13476,27 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matteo Franceschetti",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/matteofranceschetti",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a07db6448b456facf601c0a9985449c7fd0a3646.jpg"
+      },
+      {
+        "name": "Massimo Andreasi Bassi",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/maghis",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/49780060487cb7b7050c682b3771922161b64e17.jpg"
+      },
+      {
+        "name": "Alexandra Zatarain",
+        "role": "Founder/CMO",
+        "linkedin": "http://www.linkedin.com/in/alexandrazatarain/",
+        "twitter": "https://twitter.com/a_zatarain",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e88d028cff0842cce0ae3dc899a8ec1f7b25d07.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/eightsleep",
@@ -13001,6 +13515,17 @@
     ],
     "sameAs": [
       "yc-eight-sleep"
+    ],
+    "foundersFrom": "yc-eight-sleep",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-30",
+        "title": "The Impact of Overnight Active Temperature Regulation on the Gut Microbiome, Inflammation, and Circadian Rhythm.",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07848594"
+      }
     ]
   },
   {
@@ -13568,7 +14093,7 @@
     "id": "cdl-rigetti",
     "source": "cdl",
     "name": "Rigetti",
-    "description": "",
+    "description": "Quantum coherent supercomputing.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/12/Rigetti.png",
     "website": "https://www.rigetti.com/",
     "sourceUrl": "https://creativedestructionlab.com/companies/rigetti/",
@@ -13585,7 +14110,17 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chad Rigetti",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/chad-rigetti-9891562",
+        "twitter": "https://twitter.com/ChadRigetti",
+        "bio": "I build quantum computers. Founder of Rigetti Computing (YC S14, NASDAQ: RGTI). ex-IBM. Yale Ph.D.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9e4ac4daf1a3a94aea2e758ffff39833656fd3bf.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -13602,7 +14137,8 @@
     ],
     "sameAs": [
       "yc-rigetti-computing"
-    ]
+    ],
+    "foundersFrom": "yc-rigetti-computing"
   },
   {
     "id": "startx-bolt",
@@ -13676,7 +14212,7 @@
     "id": "startx-sourcegraph",
     "source": "startx",
     "name": "Sourcegraph",
-    "description": "",
+    "description": "Sourcegraph accelerates how software gets built, helping developers search, understand, and write code in complex codebases with AI.",
     "logo": "https://startx.com/system/companies/logos/000/000/429/medium/Sourcegraph.PNG?1548978094",
     "website": "https://www.sourcegraph.com",
     "sourceUrl": "https://startx.com/companies",

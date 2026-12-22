@@ -241,7 +241,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Seungwan Kim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Willy Halim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eric Januar",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/baniql/?viewAsMember=true",
       "twitter": "https://x.com/baniql",
@@ -259,7 +275,8 @@
       "500-baniql"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-baniql"
   },
   {
     "id": "cdl-big-blue-technologies",
@@ -544,7 +561,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alejandro Sempe",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/abuffosempe/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846116/ttcnjovw2djkqr0v8b74.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Juan Fernandez",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/juanpablo-jpf",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1729846106/vbsghl6l0y5knu4ztesl.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/giraffe-bio/",
       "twitter": "",
@@ -560,7 +591,8 @@
     ],
     "sameAs": [
       "sosv-giraffe-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-giraffe-bio"
   },
   {
     "id": "cdl-groundedai",
@@ -1154,7 +1186,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sasha Milshteyn",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/amilshteyn/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1708640831/pbrxdmmojtqp4fsez6mb.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Alexandra Shiluk",
+        "role": "Co-founder and COO",
+        "linkedin": "https://www.linkedin.com/in/alexandra-shiluk/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1716993713/nau80sqai6wij8lfuau7.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/transition-metal-solutions/",
       "twitter": "",
@@ -1170,6 +1216,7 @@
     ],
     "sameAs": [
       "sosv-transition"
-    ]
+    ],
+    "foundersFrom": "sosv-transition"
   }
 ]

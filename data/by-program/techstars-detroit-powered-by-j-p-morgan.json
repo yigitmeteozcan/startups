@@ -952,7 +952,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lanna Last",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/lanna-last-3b487b141/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1667258510/qrpw3u4u6dojqozkjv1h.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Melanie Borg",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/melanieterborg/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1666730091/p94nz4mtjj1pdnpfvf6h.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Mali Meibod",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/mali-meibod-a8b44480/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1667264941/mghudbl4poukkcujok9z.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/aima-inc",
       "twitter": "https://twitter.com/thisismyaima",
@@ -970,7 +990,8 @@
     ],
     "sameAs": [
       "sosv-aima"
-    ]
+    ],
+    "foundersFrom": "sosv-aima"
   },
   {
     "id": "techstars-adventurely",

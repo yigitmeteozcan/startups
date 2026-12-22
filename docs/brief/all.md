@@ -1,7 +1,7 @@
 # Startup brief: Everything
 
-Updated 2026-12-22 22:45 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
+Updated 2026-12-22 23:12 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -30,8 +30,22 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## US startups that won a government grant (last 30 days)
 
 - 2026-12-21: **Underlying Pathos** (Sacramento, California) won $293K (SBIR Phase I) for: Closed-Loop Neuro-Linguistic Modeling for Real-Time Error Detection and Decision-Support Under Extreme Pressure. [website](https://underlyingpathos.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2638005)
-- 2026-12-14: **Segmedix** (Fairport, New York) won $1.2M (SBIR Phase II) for: SI-Powered Prostate MRI Analysis Software. [website](https://segmedix.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2640809)
-- 2026-12-14: **Theracea Pharma** (Tucson, Arizona) won $1.2M (SBIR Phase II) for: Development of 18F-radiotracer Kits for Assessment of Immunotherapy by Positron Emission Tomography. [website](https://theracea.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605196)
+- 2026-12-18: **SonoVoice** (Raleigh, North Carolina) won $354K (STTR Phase I) for: Improving access to voice disorder care by developing a remote-enabled vocal assessment device. [source](https://reporter.nih.gov/project-details/11350125)
+- 2026-12-18: **Captura Biopharma** (Little Rock, Arkansas) won $1000K (SBIR Phase II) for: An orally administered decorporation agent to address internal contamination with heavy metal radionuclides. [source](https://reporter.nih.gov/project-details/11314026)
+- 2026-12-17: **Backyard Brains** (Ann Arbor, Michigan) won $347K (SBIR Phase I) for: Spiker:bit: A teacher-ready neuroengineering kit for K-12 coding using students' own body signals. [source](https://reporter.nih.gov/project-details/11410147)
+- 2026-12-16: **Halomine** (Ithaca, New York) won $999K (SBIR Phase II) for: Novel bio-compatible treatment to decontaminate Candida auris. [source](https://reporter.nih.gov/project-details/11408169)
+- 2026-12-16: **Prodigy Biotech** (West Chester, Pennsylvania) won $343K (STTR Phase I) for: Development of a nanoparticle-based formulation for oral delivery of antibodies for the treatment of alcohol associated hepatitis. [source](https://reporter.nih.gov/project-details/11408095)
+- And 8 more: https://yigitmeteozcan.github.io/startups/funding.html?in=us
+
+## Cleared by the FDA, or a new clinical study (last 60 days)
+
+- 2026-12-21: **Tasso** (Seattle, United States): registered a clinical study: Clinical Use Testing of the Tasso Mini Lancet for HCP and Lay Caregiver Collections in Pediatric Patients. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-tasso) · [source](https://clinicaltrials.gov/study/NCT08006518)
+- 2026-12-21: **NeuroBionics**: registered a clinical study: Feasibility Study of the evStim System for Vagus Nerve Stimulation. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-neurobionics) · [source](https://clinicaltrials.gov/study/NCT08005647)
+- 2026-12-17: **Acorai** (Sweden): registered a clinical study: SAVE-CATH Hemodynamic Validation Study. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-acorai) · [source](https://clinicaltrials.gov/study/NCT08000941)
+- 2026-12-17: **ElastiMed** (Misgav IP, Israel): registered a clinical study: MyoSleeve Compression Device for Lymphedema. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-elastimed) · [source](https://clinicaltrials.gov/study/NCT07999173)
+- 2026-12-15: **Massive Bio** (United States): registered a clinical study: Reticulum Nexus Oncology Access and Outcomes Registry. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=500-massive-bio) · [source](https://clinicaltrials.gov/study/NCT07995195)
+- 2026-12-07: **Hydrumedical** (Guimaraes, Portugal): FDA 510(k) cleared: Precision MR®. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-hydrumedical) · [source](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260829)
+- And 20 more: https://yigitmeteozcan.github.io/startups/movers.html#health
 
 ## New startups in accelerators
 
@@ -54,14 +68,17 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 - **OpenCode** (Canada): +3,462 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **Unsloth AI** (United States): #9 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **PostHog** (United States): +740 GitHub stars in 13 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
 - **GitLab** (United States): 329 points on Hacker News for [Gitlab.com now supports post-quantum SSH keys](https://news.ycombinator.com/item?id=50961089) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gitlab)
+- **ego** (United States): #87 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
 - **Firecrawl** (United States): +699 GitHub stars in 25 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
 - **Andon Labs** (United States): 224 points on Hacker News for [Vending-Bench 3](https://news.ycombinator.com/item?id=50960488) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-andon-labs)
+- **Magnitude** (United States): #292 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
-- And 66 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 80 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

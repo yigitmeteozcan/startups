@@ -349,7 +349,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ben Kellman",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-kellman-97ab9392/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1769728049/qbiumueuev1k7wrwrcna.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/augment-biologics/",
       "twitter": "",
@@ -365,7 +373,8 @@
     ],
     "sameAs": [
       "sosv-augment-biologics"
-    ]
+    ],
+    "foundersFrom": "sosv-augment-biologics"
   },
   {
     "id": "cdl-bioxplor",
@@ -1139,7 +1148,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Robert Gross",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saoud Khalifah",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -1155,7 +1175,8 @@
     ],
     "sameAs": [
       "500-fakespot"
-    ]
+    ],
+    "foundersFrom": "500-fakespot"
   },
   {
     "id": "cdl-falcondale",
@@ -1508,7 +1529,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Peter Weijmarshausen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/peterweijmarshausen/",
+        "twitter": "https://twitter.com/weijmarshausen",
+        "bio": "Building a highly efficient platform to make artificial viruses as cancer therapeutics. Serial entrepreneur. Founder and former CEO of Shapeways. Have built and led software and product teams for 3 companies. Love to code, grow plants, brew beer, cook Asian food, and more. BSc Applied Physics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c80fa760237fa6db66fe68f64c6135a99b966673.jpg"
+      },
+      {
+        "name": "Chad Moles",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chadmoles/",
+        "twitter": "https://twitter.com/cmmoles",
+        "bio": "Building a platform to engineer viruses as precision cancer therapies. Previous: Biotech, Columbia & Public Health, Tulane. Interested in sailing and pickleball.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4adc2ffc4bdd9136d03226e9eb686eb151c3bcc9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/humanegenomics",
       "twitter": "",
@@ -1527,7 +1565,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@humanegenomics.com"
+    "contactEmail": "info@humanegenomics.com",
+    "foundersFrom": "yc-humane-genomics"
   },
   {
     "id": "cdl-hutano-diagnostics",
@@ -1867,7 +1906,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ariana Martinez",
+        "role": "Co-founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/ari-martinez-ph-d-a36205a6/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973661/xcla7vf7atabnnicaa9d.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/juno-propulsion/",
       "twitter": "",
@@ -1883,6 +1930,25 @@
     ],
     "sameAs": [
       "sosv-juno-propulsion"
+    ],
+    "foundersFrom": "sosv-juno-propulsion",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-27",
+        "title": "Rotating Detonation Combustion Satellite Thruster Using Novel, Non-toxic Propellants",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1206649,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605066"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-10",
+        "title": "Rotating Detonation Combustion Satellite Thruster Using Novel, Non-toxic Propellants",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274969,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2415516"
+      }
     ]
   },
   {
@@ -2678,7 +2744,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-07",
+        "title": "Clinical Utility of ClarityDX Prostate",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT06678828"
+      }
+    ]
   },
   {
     "id": "cdl-neoclease",
@@ -4223,7 +4299,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-06",
+        "title": "Phase 1/2 Study of Intravenous Injection of STX-003 in Advanced Solid Tumors as Monotherapy or in Combination With Pembrolizumab",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07751042"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-08",
+        "title": "Phase 1/2 Study of Intratumoral Injection of STX-001 in Advanced Solid Tumors as Monotherapy or in Combination With Pembrolizumab",
+        "step": "Phase 1 and Phase 2",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06249048"
+      }
+    ]
   },
   {
     "id": "cdl-stratotegic-inc",
@@ -4451,7 +4545,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Hsieh",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/laurajhsieh/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689347184/spogkjudgld8gmcdlojd.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tippingpoint-biosciences",
       "twitter": "",
@@ -4467,7 +4569,8 @@
     ],
     "sameAs": [
       "sosv-tippingpoint-biosciences"
-    ]
+    ],
+    "foundersFrom": "sosv-tippingpoint-biosciences"
   },
   {
     "id": "cdl-undo",

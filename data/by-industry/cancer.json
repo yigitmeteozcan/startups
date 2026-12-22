@@ -95,7 +95,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anu Parvatiyar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anuparvatiyar/",
+        "twitter": "https://twitter.com/anu_par",
+        "bio": "Cofounder & CEO at Ananya Health. I’m a medical device engineer turned public health technologist. I love building products that expand access to healthcare in emerging markets — from better data tools to improve childhood vaccination rates in Nigeria, to medical devices that allow nurses and midwives to deliver the same high-quality standard of medicine as specialized Ob/Gyns.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1f9cf88c2c21e36cf9c5b6e34830aa95922dc7d7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ananya-health",
       "twitter": "",
@@ -113,7 +122,18 @@
       "yc-ananya-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-ananya-health",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-23",
+        "title": "Portable, low-cost cryotherapy system that does not require consumable cryogen gas for the treatment of cervical precancerous lesions",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1172978,
+        "url": "https://reporter.nih.gov/project-details/11008761"
+      }
+    ]
   },
   {
     "id": "cdl-aperture-bio",
@@ -156,7 +176,25 @@
       "techstars-aperture-bio"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-02-24",
+        "title": "Cyclic Immunofluorescent Imaging in Live Cells",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 404994,
+        "url": "https://reporter.nih.gov/project-details/11069776"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-05-15",
+        "title": "Rapid, Single Cell Proteomic Profiling for Biomarker Development in Precision Oncology",
+        "step": "STTR Phase II, NIH",
+        "amountUsd": 339990,
+        "url": "https://reporter.nih.gov/project-details/10911716"
+      }
+    ]
   },
   {
     "id": "cdl-brainspec",
@@ -229,7 +267,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-04-18",
+        "title": "First-in-human Trial of STC-1010, an Immunotherapy, in Patients With Unresectable Locally Advanced or Metastatic Colorectal Cancer",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06934538"
+      }
+    ]
   },
   {
     "id": "cdl-case45",
@@ -579,7 +627,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Peter Weijmarshausen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/peterweijmarshausen/",
+        "twitter": "https://twitter.com/weijmarshausen",
+        "bio": "Building a highly efficient platform to make artificial viruses as cancer therapeutics. Serial entrepreneur. Founder and former CEO of Shapeways. Have built and led software and product teams for 3 companies. Love to code, grow plants, brew beer, cook Asian food, and more. BSc Applied Physics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c80fa760237fa6db66fe68f64c6135a99b966673.jpg"
+      },
+      {
+        "name": "Chad Moles",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chadmoles/",
+        "twitter": "https://twitter.com/cmmoles",
+        "bio": "Building a platform to engineer viruses as precision cancer therapies. Previous: Biotech, Columbia & Public Health, Tulane. Interested in sailing and pickleball.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4adc2ffc4bdd9136d03226e9eb686eb151c3bcc9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/humanegenomics",
       "twitter": "",
@@ -598,7 +663,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@humanegenomics.com"
+    "contactEmail": "info@humanegenomics.com",
+    "foundersFrom": "yc-humane-genomics"
   },
   {
     "id": "cdl-integrated-nanotherapeutics-inc",
@@ -860,7 +926,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-07",
+        "title": "Clinical Utility of ClarityDX Prostate",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT06678828"
+      }
+    ]
   },
   {
     "id": "cdl-nuvobio",
@@ -1365,7 +1441,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Hsieh",
+        "role": "Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/laurajhsieh/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689347184/spogkjudgld8gmcdlojd.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tippingpoint-biosciences",
       "twitter": "",
@@ -1381,7 +1465,8 @@
     ],
     "sameAs": [
       "sosv-tippingpoint-biosciences"
-    ]
+    ],
+    "foundersFrom": "sosv-tippingpoint-biosciences"
   },
   {
     "id": "cdl-voxcell-bioinnovation",

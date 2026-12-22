@@ -1655,7 +1655,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Weiting Liu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/10036603",
       "twitter": "https://twitter.com/codementorIO",
@@ -1675,7 +1681,8 @@
       "500-arc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-arc"
   },
   {
     "id": "techstars-olive-technologies",
@@ -3484,7 +3491,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-05-26",
+        "stage": "Pre-Seed",
+        "amountEur": 275000,
+        "investors": [
+          "Ivo Mägi",
+          "James Berdigans",
+          "Martin Villig",
+          "Ragnar Sass",
+          "Taavi Kotka",
+          "Taavi Tamkivi"
+        ],
+        "url": "https://funding.tech.eu/deals/A5CCA63F-A919-48E8-9A3F-944278CB0721"
+      }
+    ]
   },
   {
     "id": "techstars-mobiledevhq",
@@ -3826,7 +3849,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adam Baker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kim di Centa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/dealpad-io",
       "twitter": "",
@@ -3843,7 +3877,8 @@
     ],
     "sameAs": [
       "500-dealpad"
-    ]
+    ],
+    "foundersFrom": "500-dealpad"
   },
   {
     "id": "techstars-airtorch",

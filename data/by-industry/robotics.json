@@ -2267,7 +2267,17 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@perceptive.io"
+    "contactEmail": "info@perceptive.io",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-07-30",
+        "title": "Optical Coherence Tomography (OCT) Based Intraoral Scanner",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07092592"
+      }
+    ]
   },
   {
     "id": "yc-pashi",
@@ -3519,7 +3529,17 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "astroforge.com",
-    "contactEmail": "hello@astroforge.com"
+    "contactEmail": "hello@astroforge.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-02-29",
+        "title": "Electromagnetic-ablative PGM Refining for In-situ Asteroid Mining",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2327078"
+      }
+    ]
   },
   {
     "id": "yc-shinkei-systems",
@@ -9621,7 +9641,17 @@
     "founded": 2026,
     "partner": "Diana Hu",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-08-04",
+        "title": "Advancing Metal Additive Manufacturing with Novel Acoustic Molding Technology",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2506381"
+      }
+    ]
   },
   {
     "id": "yc-moving-atoms",
@@ -13945,7 +13975,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-17",
+        "title": "Development of an automated image enhancement system to improve point-of-care ultrasound imaging for out-of-hospital settings",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 337355,
+        "url": "https://reporter.nih.gov/project-details/11183628"
+      }
+    ]
   },
   {
     "id": "sosv-metal-light",
@@ -14201,7 +14241,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-05",
+        "title": "Registration of Below-Canopy, Above-Canopy, and Satellite Sensor Streams for Forest Inventories",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1000000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2423614"
+      }
+    ]
   },
   {
     "id": "sosv-cargo-kite",
@@ -17829,7 +17879,7 @@
     "id": "jstartup-groove-x",
     "source": "jstartup",
     "name": "GROOVE X",
-    "description": "",
+    "description": "GROOVE X is designing and developing a next-generation household robot that truly touches people's hearts and inspires real affection.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_070.png",
     "website": "https://groove-x.com/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/070-groovex.html",
@@ -17889,7 +17939,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tetsuya Sawanobori",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -17909,7 +17965,8 @@
       "plugandplay-connected-robotics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-connected-robotics"
   },
   {
     "id": "jstartup-cyberdyne-inc",
@@ -17950,6 +18007,15 @@
     ],
     "sameAs": [
       "plugandplay-cyberdyne"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-07",
+        "title": "Medical HAL Lower Limb Type (HAL-ML)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233695"
+      }
     ]
   },
   {
@@ -18156,7 +18222,7 @@
     "id": "jstartup-homura-heavy-industries-corporation",
     "source": "jstartup",
     "name": "Homura Heavy Industries Corporation.",
-    "description": "PeptiDream is a biopharmaceutical company that employs its proprietary Peptide Discovery Platform System (PDPS) Technology, a revolutionary next-generation hit finding platform for new drugs. PeptiDream can identify hit candidates against almost any drug target rapidly, allowing for faster planning and decision making as to druggability.",
+    "description": "",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_180.png",
     "website": "https://www.hmrc.co.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/182-homura.html",
@@ -18346,7 +18412,7 @@
     "id": "jstartup-rapyuta-robotics",
     "source": "jstartup",
     "name": "Rapyuta Robotics",
-    "description": "Raksul aims to change the world by reinventing traditional industry structures with the power of the Internet.",
+    "description": "Rapyuta Robotics, cloud-connected low-cost multi-robot systems for security and inspection.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_219.png",
     "website": "https://www.rapyuta-robotics.com/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/218-rapyuta.html",
@@ -18659,7 +18725,17 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-23",
+        "title": "Evaluation of MUSA-3 in Microsurgical Anastomoses",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07427823"
+      }
+    ]
   },
   {
     "id": "eic-contego-sports",
@@ -18851,7 +18927,23 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-09-20",
+        "title": "zLOCK Lumbar Facet Fixation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242650"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-04-18",
+        "title": "zLOCK Lumbar Facet Fixation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240085"
+      }
+    ]
   },
   {
     "id": "eic-minima-processor",
@@ -19211,7 +19303,17 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-10-01",
+        "title": "Evaluation of Correlations Between Volatile Organic Compounds and Venous Blood Glucose in Subjects With Type 2 Diabetes",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06621030"
+      }
+    ]
   },
   {
     "id": "eic-plant-e",
@@ -20552,7 +20654,38 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-03-26",
+        "title": "Surgify Halo (54.085.SHD.U1); Surgify Halo (54.140.SHD. U1); Surgify Halo (54.070.NVG.U1); Surgify Halo (54.125.NVG.U1); Surgify Halo (54.000.SEE.U1); Surgify Halo (40.070.NVG.U1); Surgify Halo (40.125.NVG.U1); Surgify Halo (40.000.SEE.U1); Surgify Halo (30.070.NVG.U2); Surgify Halo (30.125.NVG.U2); Surgify Halo (30.000.SEE.U2)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253627"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-06-04",
+        "title": "Surgify Halo (54.085.SHD.H1); Surgify Halo (54.140.SHD.H1); Surgify Halo (54.070.NVG.H1); Surgify Halo (54.125.NVG.H1); Surgify Halo (54.000.SEE.H1); Surgify Halo (40.070.NVG.H1); Surgify Halo (40.125.NVG.H1); Surgify Halo (40.000.SEE.H1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251433"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-13",
+        "title": "Surgify Halo (54.085.SHD.H1); Surgify Halo (54.140.SHD.H1); Surgify Halo (54.070.NVG.H1); Surgify Halo (54.125.NVG.H1); Surgify Halo (54.000.SEE.H1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250380"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-02-14",
+        "title": "An Open, Parallel-group, Randomized, Medical Device Study to Assess the Usability and Performance of Surgify HaloTM in Spine Surgery Versus State-of-art (Rosen Burr)",
+        "step": "Study",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT06827795"
+      }
+    ]
   },
   {
     "id": "eic-axiles-bionics",
@@ -21767,7 +21900,17 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-05-29",
+        "title": "Medicsen Smartpatch: Safety & Performance (SOUNDD)",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07615959"
+      }
+    ]
   },
   {
     "id": "eic-hybrid-lidar-systems",
@@ -22020,7 +22163,16 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-08-19",
+        "title": "Aletta® Autonomous Robotic Phlebotomy Device (ARPD) (Gen1 US)",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250046"
+      }
+    ]
   },
   {
     "id": "eic-cephalgo",
@@ -22634,7 +22786,7 @@
     "name": "Iaroca",
     "description": "Acorai Heart Monitor - Non-invasive multi-sensor device for heart failure monitoring",
     "logo": "",
-    "website": "",
+    "website": "https://acorai.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101145549",
     "location": "Domsten, Sweden",
     "region": "",
@@ -22674,7 +22826,71 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-acorai"
+    ],
+    "rounds": [
+      {
+        "date": "2024-12-02",
+        "stage": "",
+        "amountEur": 4200000,
+        "investors": [
+          "European Innovation Council (EIC) Fund",
+          "Private investor",
+          "Taiwan Medical University"
+        ],
+        "url": "https://funding.tech.eu/deals/401074FA-9AA2-4655-9083-6D07F63EB6D1"
+      },
+      {
+        "date": "2024-01-22",
+        "stage": "",
+        "amountEur": 3673095,
+        "investors": [
+          "CerraCap Ventures",
+          "KHP Ventures",
+          "the Carma Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/F79D9859-4F6A-4783-BB8F-88444BD94E6F"
+      },
+      {
+        "date": "2023-11-14",
+        "stage": "Grant",
+        "amountEur": 2300000,
+        "investors": [
+          "European Commission"
+        ],
+        "url": "https://funding.tech.eu/deals/06954346-1C65-4756-9CB5-4F40322DC0EF"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-17",
+        "title": "SAVE-CATH Hemodynamic Validation Study",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT08000941"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-26",
+        "title": "Non-Invasive Hemodynamic Monitoring in Hospitalized Heart Failure",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07671742"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-06-08",
+        "title": "A Multi-site, Prospective, Non-interventional, Observational Data Collection Study in Patients Undergoing a Right Heart Catheterization",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07010562"
+      }
+    ]
   },
   {
     "id": "eic-quantumdiamonds",
@@ -28916,7 +29132,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Naim Kosayyer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/naim-kosayyer-66b5988a/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/491e78caeebc4f893e4e38635305edebb9d67996.jpg"
+      },
+      {
+        "name": "Nour Lake",
+        "role": "Founder/COO",
+        "linkedin": "https://linkedin.com/in/nourlake",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/882101375c8ba477eded7ba32f0c43e70c917e87.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/anasen",
       "twitter": "https://x.com/AnasenData",
@@ -28945,7 +29174,8 @@
       "yc-anasen"
     ],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-anasen"
   },
   {
     "id": "eic-olfactomics",
@@ -30787,7 +31017,17 @@
       }
     ],
     "country": "Austria",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-04",
+        "title": "SENECA - Smart Therapies for Chronic Pain",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07628179"
+      }
+    ]
   },
   {
     "id": "eic-r3-reliable-realtime-radio-communications",
@@ -30933,7 +31173,17 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-04-26",
+        "title": "EMAGINE 2.0 - Electromagnetic Field Ischemic Stroke - Novel Subacute Treatment",
+        "step": "Study",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT06386874"
+      }
+    ]
   },
   {
     "id": "eic-crypto-quantique",
@@ -31512,7 +31762,17 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-04-25",
+        "title": "Implementation for Heart Failure Therapies Post-discharge Followed by CardiOSIgnal at HOME",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06944405"
+      }
+    ]
   },
   {
     "id": "eic-nestwave",
@@ -31895,7 +32155,31 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-03-08",
+        "title": "Onera SleepMap (SLEEPMAP)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253668"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-03",
+        "title": "Onera STS 2 (ONERA STS 2)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243220"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-18",
+        "title": "US Development and Evaluation Study of a Patch-Based PSG System",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06881667"
+      }
+    ]
   },
   {
     "id": "eic-avy",
@@ -32166,7 +32450,41 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Paulo Ribeiro",
+        "role": "Software Engineer & Co-Founder",
+        "linkedin": "https://linkedin.com/in/paulo-ribeiro-818880129",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1551712356/jczzeqxvvmsduwpeqv6t.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Gilberto Loureiro",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/gilberto-loureiro/",
+        "twitter": "https://twitter.com/Gilberto_M_L",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1549298811/thkhm8dmzqsrlorphd6f.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "António Rocha",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/antonio-rocha-eng-physics/",
+        "twitter": "https://twitter.com/theantoniorocha",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1549694962/orzm4jpp482unmju9x7v.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Catarina Violante",
+        "role": "VP Operations",
+        "linkedin": "https://linkedin.com/in/catarinaviolante",
+        "avatar": "https://res.cloudinary.com/hlsr7ls49/image/upload/v1652808159/k241lz2pgrcisz8a97mv.jpg"
+      },
+      {
+        "name": "Pedro Farinha",
+        "role": "Principal Devops Engineer",
+        "linkedin": "https://linkedin.com/in/plfarinha",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/hlsr7ls49/image/upload/v1732724591/qswyijowyeg4d0fesvum.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/smartex-ai",
       "twitter": "",
@@ -32194,6 +32512,7 @@
     "sameAs": [
       "sosv-smartex"
     ],
+    "foundersFrom": "sosv-smartex",
     "rounds": [
       {
         "date": "2022-11-03",
@@ -32737,7 +33056,24 @@
       }
     ],
     "country": "Norway",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-17",
+        "title": "Validation of a Wearable Bioimpedance Sensor for Hydration Monitoring",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07655401"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-16",
+        "title": "Re:Balans",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243727"
+      }
+    ]
   },
   {
     "id": "eic-glassomer",

@@ -23,7 +23,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anu Parvatiyar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anuparvatiyar/",
+        "twitter": "https://twitter.com/anu_par",
+        "bio": "Cofounder & CEO at Ananya Health. I’m a medical device engineer turned public health technologist. I love building products that expand access to healthcare in emerging markets — from better data tools to improve childhood vaccination rates in Nigeria, to medical devices that allow nurses and midwives to deliver the same high-quality standard of medicine as specialized Ob/Gyns.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1f9cf88c2c21e36cf9c5b6e34830aa95922dc7d7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ananya-health",
       "twitter": "",
@@ -41,7 +50,18 @@
       "yc-ananya-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-ananya-health",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-23",
+        "title": "Portable, low-cost cryotherapy system that does not require consumable cryogen gas for the treatment of cervical precancerous lesions",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1172978,
+        "url": "https://reporter.nih.gov/project-details/11008761"
+      }
+    ]
   },
   {
     "id": "cdl-aspero-medical",
@@ -76,8 +96,25 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-01",
+        "title": "Ancora-SB",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260314"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-07-04",
+        "title": "Balloon Overtube Access Device for Improved Interventional Endoscopy in the Upper GI",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1024810,
+        "url": "https://reporter.nih.gov/project-details/10919076"
+      }
+    ]
   },
   {
     "id": "cdl-augment-health-inc",
@@ -426,7 +463,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tyler Melton",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tylermelton/",
+        "bio": "Medical Device | Biomedical Engineering | Business Strategy",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8d9aeadededb3b420c4a23a5af90f867b48ef24f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/corveus-medical",
       "twitter": "",
@@ -444,7 +489,8 @@
       "yc-corveus-medical"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-corveus-medical"
   },
   {
     "id": "cdl-current-surgical",
@@ -564,7 +610,23 @@
       "plugandplay-deep-breathe"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-10-23",
+        "title": "BlineSlide",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261679"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-06",
+        "title": "BlineSlide",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252007"
+      }
+    ]
   },
   {
     "id": "cdl-djit-medtech-inc",
@@ -857,6 +919,16 @@
     ],
     "sameAs": [
       "techstars-gisens-biotech"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-20",
+        "title": "Non-invasive Testing for End-Stage Chronic Kidney Disease",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07777523"
+      }
     ]
   },
   {
@@ -1367,6 +1439,16 @@
     ],
     "sameAs": [
       "sosv-primary-bioscience"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-07",
+        "title": "Development of an Ultra-Low Concentration Amino Acid Sensor for Use in Protein Sequencing",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2451102"
+      }
     ]
   },
   {
@@ -1555,6 +1637,16 @@
     ],
     "sameAs": [
       "plugandplay-tissueform"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-15",
+        "title": "NatruGel: Next-Generation and Granular Tissue Bioinks for 3D Bioprinting",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274822,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2423489"
+      }
     ]
   },
   {

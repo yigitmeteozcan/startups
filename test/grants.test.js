@@ -4,7 +4,7 @@ const assert = require('node:assert');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const { updateGrants, parseAward } = require('../src/grants');
+const { updateGrants, parseAward, parseNih } = require('../src/grants');
 const { buildLive } = require('../src/live');
 
 const award = (o) => ({
@@ -32,6 +32,39 @@ test('names lose the legal form, people and other programmes are left out', () =
   assert.equal(parseAward(award({ date: '12/14/2023' })), null);
 });
 
+const project = (o) => ({
+  appl_id: 11000001, organization: { org_name: 'VOLTA ENERGY, INC.', org_city: 'SAN JOSE', org_state: 'CA', org_country: 'UNITED STATES' }, award_notice_date: '2026-12-18T00:00:00', award_amount: 350000,
+  project_title: 'A PATCH THAT READS THE HEART', activity_code: 'R43', award_type: '1', abstract_text: 'Volta Energy builds a cardiac patch.', principal_investigators: [{ full_name: 'Some One' }], ...o,
+});
+
+test('NIH grants: the stage from the programme, only the first year, no names of people', () => {
+  const x = parseNih(project());
+  assert.deepEqual([x.id, x.company, x.summary, x.city, x.state, x.stage, x.amountUsd, x.date, x.url], ['nih-11000001', 'Volta Energy', 'A patch that reads the heart', 'San Jose', 'California', 'SBIR Phase I', 350000, '2026-12-18', 'https://reporter.nih.gov/project-details/11000001']);
+  assert.ok(x.sectors.some((s) => /health|biotech/i.test(s)));
+  assert.ok(!/Some One/.test(JSON.stringify(x)));
+  assert.equal(parseNih(project({ activity_code: 'R01' })), null);
+  assert.equal(parseNih(project({ award_amount: 0 })), null);
+  assert.equal(parseNih(project({ organization: { org_name: 'X', org_country: 'CANADA' } })), null);
+});
+
+test('NIH and NSF together: page by page, and a link only to a startup in medicine', async () => {
+  const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), 'grants-'));
+  fs.mkdirSync(path.join(rootDir, 'data'));
+  const asked = [];
+  const fetchFn = async (url, o) => {
+    if (!url.includes('reporter.nih.gov')) return { ok: true, json: async () => ({ response: { award: [], metadata: { totalCount: 0 } } }) };
+    const body = JSON.parse(o.body);
+    asked.push(body.offset);
+    const results = body.offset ? [project({ appl_id: 1 })] : Array.from({ length: 500 }, (_, i) => project({ appl_id: 100 + i, organization: { ...project().organization, org_name: 'OTHER LABS' } }));
+    return { ok: true, json: async () => ({ meta: { total: 501 }, results }) };
+  };
+  const run = (tags) => updateGrants({ rootDir, now: new Date('2026-12-20'), log: () => {}, pause: 0, fetchFn, companies: [{ id: 'yc-volta', name: 'Volta Energy', source: 'yc', tags, website: 'https://volta.example', description: '', country: 'United States' }] });
+  const linked = (all) => all.filter((x) => x.portfolio).map((x) => x.id);
+  assert.deepEqual(linked(await run(['Energy'])), []);
+  assert.deepEqual(linked(await run(['Healthcare'])), ['nih-1']);
+  assert.deepEqual(asked.slice(0, 2), [0, 500]);
+});
+
 test('grants are kept, new ones join, startups of this dataset are linked, a broken answer changes nothing', async () => {
   const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), 'grants-'));
   fs.mkdirSync(path.join(rootDir, 'data'));
@@ -39,7 +72,8 @@ test('grants are kept, new ones join, startups of this dataset are linked, a bro
   const asked = [];
   const run = (awards) => updateGrants({
     rootDir, now: new Date('2026-12-20'), log: () => {}, companies: [{ id: 'yc-volta', name: 'Volta Energy', source: 'yc', website: 'https://volta.example', country: 'United States' }],
-    fetchFn: async (url) => { asked.push(new URL(url).searchParams.get('dateStart')); return { ok: true, json: async () => ({ response: awards ? { award: awards, metadata: { totalCount: awards.length } } : { serviceNotification: [{ notificationMessage: 'down' }] } }) }; },
+    pause: 0,
+    fetchFn: async (url) => { if (url.includes('reporter.nih.gov')) return { ok: false, status: 503 }; asked.push(new URL(url).searchParams.get('dateStart')); return { ok: true, json: async () => ({ response: awards ? { award: awards, metadata: { totalCount: awards.length } } : { serviceNotification: [{ notificationMessage: 'down' }] } }) }; },
   });
   await run([award()]);
   const all = await run([award({ id: '2600002', awardeeName: 'OTHER LABS LLC', date: '12/16/2026' }), award({ id: '2600003', date: '12/31/2026' })]);
@@ -59,5 +93,5 @@ test('the committed grants: ids once, amounts, links, no email addresses', () =>
   assert.ok(all.length > 800);
   assert.equal(new Set(all.map((x) => x.id)).size, all.length);
   assert.ok(!/[\w.]@[\w-]+\./.test(text));
-  for (const x of all) assert.ok(x.company && x.summary && x.amountUsd > 0 && /^https:\/\/www\.nsf\.gov\//.test(x.url) && /^\d{4}-\d\d-\d\d$/.test(x.date), x.id);
+  for (const x of all) assert.ok(x.company && x.summary && x.amountUsd > 0 && /^https:\/\/(www\.nsf\.gov|reporter\.nih\.gov)\//.test(x.url) && /^\d{4}-\d\d-\d\d$/.test(x.date), x.id);
 });

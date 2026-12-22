@@ -1560,7 +1560,7 @@
     "id": "antler-nearound",
     "source": "antler",
     "name": "Nearound",
-    "description": "비프랜차이즈 카페 대상 신규고객 유입 및 세일즈/프로모션 플랫폼",
+    "description": "Platform that brings new customers and promotions to independent cafés.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2Ff6946ce87be5d1403bd3.png&w=1280&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://nearound.co/",
     "location": "South Korea",
@@ -1590,6 +1590,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "비프랜차이즈 카페 대상 신규고객 유입 및 세일즈/프로모션 플랫폼",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1672,7 +1673,7 @@
     "id": "antler-our-precious",
     "source": "antler",
     "name": "Our Precious",
-    "description": "비대면 중고거래 대행 서비스",
+    "description": "Handles second-hand sales for people, without the two sides meeting.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F639111929fba3466d67d.png&w=828&q=80&dpl=dpl_52V8nf8YAMbBgfroVpVYdUdMdaGk",
     "website": "https://ourprecious.site/",
     "location": "South Korea",
@@ -1702,6 +1703,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "비대면 중고거래 대행 서비스",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@ourprecious.site"
@@ -6851,7 +6853,33 @@
       "country": "South Korea"
     },
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-08-18",
+        "title": "MORA Cure for Knee Osteoarthritis With Anterior Knee Pain",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07769593"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-24",
+        "title": "Safety and Efficacy of MORA Cure LBP in Patients With Chronic Low Back Pain",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07664267"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-15",
+        "title": "A Confirmatory Trial of Multidisciplinary Digital Therapeutics for Patellofemoral Pain Syndrome",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06260865"
+      }
+    ]
   },
   {
     "id": "plugandplay-rlwrld",
@@ -7325,7 +7353,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Young Park",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/21%EC%84%B8%EA%B8%B0%EC%A0%84%ED%8C%8C%EC%83%81",
       "twitter": "",
@@ -7343,7 +7377,8 @@
     ],
     "sameAs": [
       "500-21-market"
-    ]
+    ],
+    "foundersFrom": "500-21-market"
   },
   {
     "id": "plugandplay-woori-b-b",
@@ -8163,7 +8198,7 @@
     "id": "plugandplay-viscure-korea-inc-viscure-co-kr",
     "source": "plugandplay",
     "name": "VisCure Korea Inc.",
-    "description": "ディスプレイ向けにUV遮断と高い透過率の両方を実現する可視光硬化型透明接着剤を開発",
+    "description": "Clear adhesive for displays that cures in visible light, blocks UV and lets light through.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/9078911c6b0e-4.png?Expires=1780304182&Signature=cQeXWBG7Cm-cdjQX-rS8BMzkn-4pAF13zs73vIyJf5lBfCJOkpB1tWaHvEyOiwrlSlZJBn08T38my9ryo4IIFcTZwEPbOpY~uaIFkOQpoWZPVYFlRsWbulWiEwQ4NaCyrythcFI2O0pNMsOIc2EzvKT4nprqmP8lNC1ahKrg91eInSKMqsvb4Y9ahQjpteExl4NIf8diXFEl1k~X7oIbyk4pywYVjWt65Ov4zLxlbCpXYqdDQIET8~HRG0-555AAIzbzccAChT2oRf8fl~NsRyw~NrhCBYaL1HTcLiuRQA0l8rDEvxCJ9usWWu38rThWwjIBEHSE79smBU0UFaaLzA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://viscure.co.kr/en/home-2/",
     "location": "South Korea",
@@ -8195,6 +8230,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "ディスプレイ向けにUV遮断と高い透過率の両方を実現する可視光硬化型透明接着剤を開発",
     "sameAs": [
       "plugandplay-viscure-korea-inc-viscure-co-kr-2"
     ]
@@ -8203,7 +8239,7 @@
     "id": "plugandplay-viscure-korea-inc-viscure-co-kr-2",
     "source": "plugandplay",
     "name": "VisCure Korea Inc.",
-    "description": "ディスプレイ向けにUV遮断と高い透過率の両方を実現する可視光硬化型透明接着剤を開発",
+    "description": "Clear adhesive for displays that cures in visible light, blocks UV and lets light through.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/9078911c6b0e-4.png?Expires=1787213568&Signature=YvzIUB3yYEwYm7gz5Q6xoqKeu9iswb4cYn7Xldb0TMtjdKGSvN9Tu9si83neCxH7wdqVuivIyyPvVywSZdrOF5qoEeOSy603GJJEEVLW0u9ejaN152CTin9-6LtqW4kPkk~~0kxA7jElSzPQYigaPAg1BJBPo0AlYnMFXnXKMFS3OEDVJd4r3tCE1c56S1cPoQ4w3pbaSUVBvVkWq93YcVGxmOUd8SWOVnYlhwwj7RZkLQU3TsQswm3GoCFSqrkIEJv9n529hwqjVU8nLWIkEBZzjvKHUh~l0nCPbkhYzQJHjJM6fP5jz-sMXyULK2WGquFysc9xNnoJnFWJxYdPGw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://viscure.co.kr/en/home-2/",
     "location": "Democratic Peoples Republic of Korea",
@@ -8235,6 +8271,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "ディスプレイ向けにUV遮断と高い透過率の両方を実現する可視光硬化型透明接着剤を開発",
     "sameAs": [
       "plugandplay-viscure-korea-inc-viscure-co-kr"
     ]
@@ -8316,7 +8353,7 @@
     "id": "plugandplay-kalman-inc",
     "source": "plugandplay",
     "name": "KALMAN Inc",
-    "description": "産業現場における危険作業を代替する高耐久性自律走行ロボットや水中機を開発する企業",
+    "description": "Rugged autonomous robots and underwater vehicles that take over dangerous work in industry.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/adb71b1cd1d0-kalman_logo__c02.png?Expires=1796134936&Signature=ffWRUNCCNwGPh-gfXhuGJIWY2r8sGmJW5zPsSjn8gYbD4OUCgazMkSTbcIr5bB~B76nBFFa9BsIXmoXDBQqfQD2Fj43A32jTpNlz5cZkcRzlU8qIKg5te19SewJVD3Hm5gffrN7WScpX7sUL9x5-s~IuGt0vbMivwBcLpJN8an9qZwb3MiwUAlcNkXK14kHuL9lhS5M2kvWkIqlDFJBa1gsSV6kFiIcB8U5c3RcCaVCy9Gf5H1i5xdfCx0fJp5NrONQKfnBKRA76xYpgTCkF8HmSDUjaSzSuIr6SKLvSLRPfYf1WL7u0ruv4Kx6vhiesoTGoOOJ-WuBA4enU~48DAg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.kalman.kr/",
     "location": "South Korea",
@@ -8346,7 +8383,8 @@
     },
     "firstSeen": "2026-12-04",
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "産業現場における危険作業を代替する高耐久性自律走行ロボットや水中機を開発する企業"
   },
   {
     "id": "plugandplay-elspes-inc-elspes-com",
@@ -8393,7 +8431,7 @@
     "id": "plugandplay-elspes-inc-elspes-com-2",
     "source": "plugandplay",
     "name": "ELSPES Inc.",
-    "description": "AIや宇宙・防衛向けの高密度・高品質なシリコンキャパシタの開発",
+    "description": "High-density silicon capacitors for AI, space and defense.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ed7a57201041-ELSPES_Logo_600x200.png?Expires=1796176034&Signature=ZyqIIBaDzGaDmNcUBDQEnsmG~FsTKq-1ve9Ru5FlQbBn5o52n71kLG8eT1aAOtdAFSZSZe~IWSLfDuQmiaYV2M5JLNTlfm1-CdIJ~YYFmUznlroiVf-6X8uR36nJJLGw5Sg5eU~BhIBIe1j3TWc-sRjVykXZut-F147LWTAUToIK4oygpSY6EJEeeqkzPeIrEtzlVsJ0m92oVZOLA2K9nbE8xEQWvvBzHUOaa8cFlAEMKCFob9sscluFLxVO5LLnZmsdLIvLxRXOzAYaIYCA1U2oegsMRDXbOMoZqJb2KRwxCEo7LO94fLfC5p9XHDOO1aQk7Y~QaBI-9suT-AIY9A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://elspes.com",
     "location": "South Korea",
@@ -8426,6 +8464,7 @@
     "firstSeen": "2026-12-04",
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "AIや宇宙・防衛向けの高密度・高品質なシリコンキャパシタの開発",
     "sameAs": [
       "plugandplay-elspes-inc-elspes-com"
     ]
@@ -9075,7 +9114,17 @@
       "country": "Korea"
     },
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-10-16",
+        "title": "A Study of TeriQ Patch in Healthy Adult Female Participants",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06644040"
+      }
+    ]
   },
   {
     "id": "sparklabs-fescaro",
@@ -9511,7 +9560,25 @@
       "country": "Korea"
     },
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-07-26",
+        "title": "Updating Deep Learning Algorithms for OSA Monitoring",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06522815"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-07-23",
+        "title": "Validation Study of CART BP as a Wearable Cuffless Blood Pressure Monitor",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06513975"
+      }
+    ]
   },
   {
     "id": "sparklabs-sparkplus",
@@ -16087,7 +16154,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Seungwan Kim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Willy Halim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eric Januar",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/baniql/?viewAsMember=true",
       "twitter": "https://x.com/baniql",
@@ -16105,7 +16188,8 @@
       "500-baniql"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-baniql"
   },
   {
     "id": "cdl-seven-point-one",

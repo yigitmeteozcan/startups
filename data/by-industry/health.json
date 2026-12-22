@@ -22,7 +22,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Esma Dervisevic",
+        "role": "Senior Development Scientist",
+        "linkedin": "https://www.linkedin.com/in/esmadervisevicbiosensors/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370450/pnzptw4uaiounh4ohn0u.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Sahan Ranamukha",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/sahanranamukha/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1643740044/vwosa3zdkm524nxttzy2.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Francis Steiner",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/francissteiner/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370452/xjmdelvxd7encvoqednu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Victor Cadarso",
+        "role": "CSO and Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/victorcadarso/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370435/ho6mv3kcamb8fhaxj0pc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/protonintelligence",
       "twitter": "",
@@ -46,7 +72,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "protonintelligence.com",
-    "contactEmail": "info@protonintel.com"
+    "contactEmail": "info@protonintel.com",
+    "foundersFrom": "sosv-protonintel"
   },
   {
     "id": "plugandplay-quibim",
@@ -119,6 +146,15 @@
         "amountEur": 550000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/042B4D44-5DF0-483E-BE5A-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-03-18",
+        "title": "QP-Prostate® CAD",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242683"
       }
     ],
     "raiseSoon": {
@@ -433,7 +469,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adrian Kilian",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/adrian-kilian",
+        "twitter": "https://x.com/thegadak",
+        "bio": "building AI agents for orthopedic planning. ex-dentist and voice actor. we are building a world where every orthopedic surgery is patient-specific and simulated.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/460ecfe0ae63b8503c57e832308834d23fa3f029.jpg"
+      },
+      {
+        "name": "Jorge Padilla Perez",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/jorge-padilla-perez/",
+        "twitter": "https://x.com/padilla_peres",
+        "bio": "Research in AI, XR, and robotics in medicine — now building the foundations of AI for autonomous orthopedic surgeries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bc60aaa459c844ed4e11d41956573c4359cb03bb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mangomedical",
       "twitter": "",
@@ -454,7 +507,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "mangomedical.com"
+    "websiteMovedTo": "mangomedical.com",
+    "foundersFrom": "yc-mango-medical"
   },
   {
     "id": "plugandplay-ciba-health",
@@ -1069,7 +1123,25 @@
       "cdl-nanochon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-21",
+        "title": "Nanochon Chondrograft First in Human (FIH) Early Feasibility Study (EFS) - Panama",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07542184"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-11-25",
+        "title": "Nanochon Chondrograft First in Human (FIH) Early Feasibility Study (EFS) - Canada",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07249489"
+      }
+    ]
   },
   {
     "id": "plugandplay-carevive-systems-inc",
@@ -1216,7 +1288,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Henk Jan Scholten",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jie Fu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ran Ma",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sirencare",
       "twitter": "https://x.com/SirenCare",
@@ -1236,7 +1324,8 @@
       "500-siren"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-siren"
   },
   {
     "id": "plugandplay-akido",
@@ -1261,7 +1350,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jared Goodner",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/profile/view?id=40518626",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3d492c568bd9543dfe66fd6a974535aeb0f707f2.jpg"
+      },
+      {
+        "name": "Prashant Samant",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/profile/view?id=25361409&trk=nav_responsive_tab_profile",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3e2b84b6a0aa40a1bc3a49300adfa9e5c75bfa68.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/akido-labs",
       "twitter": "",
@@ -1279,7 +1381,8 @@
     ],
     "sameAs": [
       "yc-akido-labs"
-    ]
+    ],
+    "foundersFrom": "yc-akido-labs"
   },
   {
     "id": "plugandplay-kali-care-fka-rxense",
@@ -1487,7 +1590,17 @@
       "startx-renovorx"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-02-03",
+        "title": "PumaRx Registry Trial",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06805461"
+      }
+    ]
   },
   {
     "id": "plugandplay-owkin",
@@ -1995,7 +2108,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Melissa Bime",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/melissa-jane-bime-b833b5126/",
+        "bio": "Melissa Bime is the co-founder of Infiuss Health. She is a RN, and has got to experience first hand the challenges patients faced across diverse health care settings in Africa. After completing Nursing school, Melissa started INFIUSS, a startup that connects life science companies to patients for clinical research and clinical trials in Africa to help ensure that Africa’s Diverse population is included in global research studies and clinical trials.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a49c788d61b16c3d02e4caf1bbde91ae6c7fe5a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/infiuss",
       "twitter": "https://x.com/infiuss",
@@ -2015,7 +2136,8 @@
       "yc-infiuss-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-infiuss-health"
   },
   {
     "id": "plugandplay-semantic-health",
@@ -2116,7 +2238,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eesha Sharma",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eesha-sharma-50a99119a?trk=people-guest_people_search-card&challengeId=AQEVcjyf9X53gwAAAXTvXJu4ysPfAnEIQuq9UU2czR-m2CEZacafjf4Y_3BsXL9287GEXIePQDDHzPNCJWdgMqiIg2N04PXs1w&submissionId=757336c6-5e89-3a16-4091-740f31f76b2e",
+        "bio": "Eesha is CEO of Lamar Health, helping intelligently automate healthcare workflows. Eesha is a Ph.D. in Genetics and has consulted for the government and biotech companies on precision medicine and AI. Her research work included working on the AI model used to optimize the COVID Pfizer vaccine and a state of the art model for DNA energy hybridization. At Lamar Health, Eesha and the team are applying data science and AI to scale staff expertise for. specialty medication workflows.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3398db82988ff03b550e355efc79a50f573c510c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lamarhealth",
       "twitter": "",
@@ -2136,7 +2266,8 @@
       "yc-lamar-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-lamar-health"
   },
   {
     "id": "plugandplay-scan-com",
@@ -2281,6 +2412,29 @@
         ],
         "url": "https://funding.tech.eu/deals/0D0F98BA-80EC-4AC0-AB25-A50D9FE85DAE"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-03-30",
+        "title": "Avatar Medical Vision",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253950"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-20",
+        "title": "brAIn Shoulder Positioning",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252665"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-20",
+        "title": "brAIn Shoulder Positioning",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243292"
+      }
     ]
   },
   {
@@ -2346,7 +2500,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bimohit Bawa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Leo Popov",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/truecare24",
       "twitter": "https://x.com/truecare24",
@@ -2366,7 +2531,8 @@
       "500-truecare24"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-truecare24"
   },
   {
     "id": "plugandplay-nodexus",
@@ -2694,7 +2860,30 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kristian Ranta",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/kristian-ranta/",
+        "twitter": "https://twitter.com/ihqkristian",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a7c2084e1cbb339ae441e92cb1af90a0874da38.jpg"
+      },
+      {
+        "name": "Riku Lindholm",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/rikulindholm",
+        "twitter": "https://twitter.com/RikuLindholm",
+        "bio": "Co-founder & COO @ Meru Health (YC S18)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dea2bf5b431291df8dcfe6ec0fc03a283faac26e.jpg"
+      },
+      {
+        "name": "Albert Nazander",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/nazander",
+        "bio": "Technical co-founder of Meru Health. Built out the initial service and run Product & Engineering for 7 years. Last 2 years spent focusing on leading product & marketing. Experienced in health care market, privacy regulations, and common challenges.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/06a479ca81b1e7c0f92a7c105c08c4f62e56025f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/meru-health",
       "twitter": "https://x.com/meruhealth",
@@ -2715,7 +2904,31 @@
       "yc-meru-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-meru-health",
+    "rounds": [
+      {
+        "date": "2021-09-23",
+        "stage": "Series B",
+        "amountEur": 32437047,
+        "investors": [
+          "Bold Capital Partners",
+          "FMZ Ventures",
+          "Freestyle VC",
+          "Industry Ventures",
+          "J.P. Morgan",
+          "Leksell Social Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/32E418F0-6137-4B72-A93C-81BFD306889C"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/BB58F3B6-91F6-401D-D0A3-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-flytehealth",
@@ -2960,7 +3173,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@syantra.com"
+    "contactEmail": "info@syantra.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-10-21",
+        "title": "Clinical Validation of Early Detection Blood Test for Universal Large-scale Breast Cancer Screening",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07219277"
+      }
+    ]
   },
   {
     "id": "plugandplay-xp-health",
@@ -3188,7 +3411,42 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Les Miranda",
+        "role": "CSO",
+        "linkedin": ""
+      },
+      {
+        "name": "Larry Grace",
+        "role": "Chief Operating Officer",
+        "linkedin": ""
+      },
+      {
+        "name": "Mike Nohaile",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/mike-nohaile/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1776722941/l8m8mnjgd6slz8y4ignp.jpg?_a=BACJ3SGT"
+      },
+      {
+        "name": "Kevin Chapman",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/kevin-chapman-2078b13/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1645038485/nxuxgcwc6sqja3f0rm9q.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Yelda Kaya",
+        "role": "CBO",
+        "linkedin": "https://www.linkedin.com/in/dr-yelda-kaya/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1645038501/fovn9jlaf1ramttwuqf8.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Matt Niemiec",
+        "role": "Controller",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/prellis-biologics/",
       "twitter": "https://twitter.com/PrellisBio",
@@ -3208,7 +3466,8 @@
       "sosv-prellis-biologics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-prellis-biologics"
   },
   {
     "id": "plugandplay-flux-biosciences",
@@ -3289,7 +3548,45 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "visby.com"
+    "websiteMovedTo": "visby.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-22",
+        "title": "Clinical Evaluation of Visby Medical Men's Sexual Health Test",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07659808"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-27",
+        "title": "Visby Medical Flu and COVID-19 Test",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253971"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-01",
+        "title": "Visby Medical Men's Sexual Health Test",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251501"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-28",
+        "title": "Visby Medical Women's Sexual Health Test",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN240020"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-19",
+        "title": "Visby Medical Respiratory Health Test",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242526"
+      }
+    ]
   },
   {
     "id": "plugandplay-cliniserve",
@@ -3387,7 +3684,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-11-09",
+        "title": "esolution® Esophageal Retractor",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243233"
+      }
+    ]
   },
   {
     "id": "plugandplay-iterative-health",
@@ -3427,7 +3733,23 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-12-22",
+        "title": "SKOUT system",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253664"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-05-09",
+        "title": "SKOUT system",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251126"
+      }
+    ]
   },
   {
     "id": "plugandplay-limbix",
@@ -4005,7 +4327,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@mediview.com"
+    "contactEmail": "info@mediview.com",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-07-02",
+        "title": "Clinical Evaluation of an Augmented Reality Intraprocedural Needle Guidance Platform for Soft Tissue Biopsy",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07046832"
+      }
+    ]
   },
   {
     "id": "plugandplay-virtonomy",
@@ -4359,7 +4691,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-26",
+        "title": "Detecting Absence Seizures Using Hyperventilation In a Home Environment",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 542373,
+        "url": "https://reporter.nih.gov/project-details/11254153"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-03-15",
+        "title": "Assessing Comorbidities in Epilepsy Using Eye Movement Recordings",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06310772"
+      }
+    ]
   },
   {
     "id": "plugandplay-medicai",
@@ -4424,7 +4774,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Agbor Ashumanyi Ako",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/agbor-ashu-068a10111/",
+        "twitter": "https://twitter.com/AAgbor10",
+        "bio": "Medical Doctor with passion for public health and proposing new solutions to improve access to care. Previously consultant for Gates Foundation via Gavi, UNFPA, the World Bank and Plan International.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/872c0a4527122bd14bf1eafa7a0c8919ac8c7d56.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/myHealthlane",
@@ -4442,7 +4801,8 @@
     ],
     "sameAs": [
       "yc-healthlane"
-    ]
+    ],
+    "foundersFrom": "yc-healthlane"
   },
   {
     "id": "plugandplay-mira-health",
@@ -4687,7 +5047,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dimeji Sofowora",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/dimeji-sofowora-65a20a3b/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a95155cfcd4eb4a553ae60ac26c7f5f7dca3e668.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/11053562",
       "twitter": "https://x.com/HeliumHealth",
@@ -4707,7 +5074,8 @@
       "yc-helium-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-helium-health"
   },
   {
     "id": "plugandplay-angle-health",
@@ -4732,7 +5100,21 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ty Wang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tyw/",
+        "bio": "Send it ▶️",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/98c271368029dedb6c2ab3d65d20f69d6d5cde6d.jpg"
+      },
+      {
+        "name": "Anirban Gangopadhyay",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anirban-gangopadhyay-388b8565/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/68f6a9a8dda9ed03540e439b96770a1abbc0033d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/30772774",
       "twitter": "",
@@ -4753,7 +5135,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hi@anglehealth.com"
+    "contactEmail": "hi@anglehealth.com",
+    "foundersFrom": "yc-angle-health"
   },
   {
     "id": "plugandplay-visionairy-health",
@@ -4914,7 +5297,17 @@
       "cdl-remmie"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-24",
+        "title": "Remmie.ai a deep learning diagnostic engine for ear-nose throat disease",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1499051,
+        "url": "https://reporter.nih.gov/project-details/10921632"
+      }
+    ]
   },
   {
     "id": "plugandplay-minqi",
@@ -5779,7 +6172,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Evan Zimmerman",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/ejz",
+        "twitter": "https://twitter.com/ejzim",
+        "bio": "Co-Founder of Edge, the ultimate IP assistant. Every company Evan has ever done has involved patents and he holds a JD from UC Berkeley Law School with a specialization in intellectual property. Reach out to talk about how we can help you get better patents! I can also refer you to IP attorneys in my network; I went to the top IP law school in the country.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4ead0653282f64aab91221a3a6ae34a305748cb3.jpg"
+      },
+      {
+        "name": "Len Boyette",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lenb/",
+        "twitter": "https://twitter.com/kevlened",
+        "bio": "Len was an early Okta engineer, who founded Okta's developer experience team. He built a platform to power hundreds of Okta integrations and maintained open-source projects which have over a billion installs.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d51ac2e2d555498ebe6b8cc1c681bdec6e3eb223.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/workwithedge",
       "twitter": "https://x.com/workwithedge",
@@ -5799,7 +6209,8 @@
       "yc-edge"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-edge"
   },
   {
     "id": "plugandplay-daslab",
@@ -6073,7 +6484,16 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@deepecho.io"
+    "contactEmail": "contact@deepecho.io",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-05-23",
+        "title": "Deepecho",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242594"
+      }
+    ]
   },
   {
     "id": "plugandplay-oma-robotics",
@@ -6657,7 +7077,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-08",
+        "title": "A mobile application to offer upfront healthcare prices and automated medical billing for socioeconomically disadvantaged Americans",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1185981,
+        "url": "https://reporter.nih.gov/project-details/10761476"
+      }
+    ]
   },
   {
     "id": "plugandplay-somethings-somethings-com",
@@ -7085,7 +7515,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-03",
+        "title": "Wearable Recognition of Invasive Hemodynamic Status Trial",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07974148"
+      }
+    ]
   },
   {
     "id": "plugandplay-titan-intake",
@@ -7188,7 +7628,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Sohum Shah",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sidd Hariharan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/architect-health",
       "twitter": "https://x.com/get_architect",
@@ -7208,7 +7659,8 @@
       "era-architect-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-architect-health"
   },
   {
     "id": "plugandplay-dymemedical",
@@ -7350,7 +7802,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Natalie Park",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Batman Feldman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saumya Rawat",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/pharmesolinc\\",
       "twitter": "",
@@ -7370,7 +7838,8 @@
       "era-pharmesol"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-pharmesol"
   },
   {
     "id": "plugandplay-r-grid",
@@ -8098,7 +8567,23 @@
       "cdl-deepbreathe-ai-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-10-23",
+        "title": "BlineSlide",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261679"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-06",
+        "title": "BlineSlide",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252007"
+      }
+    ]
   },
   {
     "id": "plugandplay-relup",
@@ -8434,7 +8919,16 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-26",
+        "title": "JAZBI Resorbable Bone Void Filler",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252797"
+      }
+    ]
   },
   {
     "id": "plugandplay-ht-vet-ltd",
@@ -9003,7 +9497,105 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-03",
+        "title": "Impact of Lepteridine™ Mānuka Honey in Adults With Gastrointestinal Discomfort",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07913711"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-10-14",
+        "title": "Radicle GI HealthTM VKP: A Study Assessing the Impact of Health and Wellness Products on Gastrointestinal-related Quality of Life and Related Health Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07873216"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-09-23",
+        "title": "Radicle Women's Sexual HealthTM CIX: A Study Assessing the Impact of Health and Wellness Products on Sexual Health and Related Health Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07835763"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-09-23",
+        "title": "Radicle GI Health™ RFY: A Study Assessing the Impact of DAO Supplementation on Gastrointestinal and Other Histamine Intolerance Symptoms",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07835776"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-09-23",
+        "title": "Radicle Relaxation™ CIX: A Study Assessing the Impact of Health and Wellness Products on Stress and Related Health Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07835997"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-09-14",
+        "title": "Radicle HealthTM VIP: A Study Assessing the Impact of Health and Wellness Products on Metabolic Health and Related Health Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07819110"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-09-03",
+        "title": "Radicle PerformanceTM VKN: A Study Assessing the Impact of Health and Wellness Products on Fatigue and Related Health Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07802587"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-04",
+        "title": "Radicle RestTM VGI: A Study Assessing the Impact of Health and Wellness Products Gene III® L-Ergothioneine Capsules and Gene III® L-Ergothioneine on Sleep and Related Health Outcomes",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07744997"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-04",
+        "title": "Radicle Energy™ DNB: A Study Assessing the Impact of Health and Wellness Products on Fatigue and Related Health Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07745010"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-07-29",
+        "title": "Radicle Women's Health DNS™: A Study Assessing the Impact of Health and Wellness Products on Fatigue and Related Women's Health Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07735247"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-07-20",
+        "title": "Radicle GI HealthTM VNB: A Study Assessing the Impact of Health and Wellness Products on Constipation and Related Health Outcomes",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07713810"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-17",
+        "title": "Radicle Energy VBMTM: A Study Assessing the Impact of Health and Wellness Products on Fatigue and Related Health Outcomes",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07653724"
+      }
+    ]
   },
   {
     "id": "plugandplay-onalabs-inno-hub",
@@ -9240,7 +9832,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-08-28",
+        "title": "OxiWear",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233827"
+      }
+    ]
   },
   {
     "id": "plugandplay-sevenpointone-inc",
@@ -9674,7 +10275,7 @@
     "id": "plugandplay-nahls-corporation",
     "source": "plugandplay",
     "name": "NAHLS Corporation",
-    "description": "化粧品原料・自社化粧品の製造販売",
+    "description": "Makes and sells cosmetic ingredients and its own cosmetics.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/nahls_logo_8E6st8t.jpg?Expires=1776776278&Signature=fONc05MHnFKj0Qm~TfNs~M176PbMfwAmZGS51dUSsBpPyqCRCgJ3OhdY~17lfMGR0-nqZjAdm0Yt5ymhJ9jGneqJmSUSHM7iu9DYIipbPp9dEKNvcUh8Cvzbcffc2N12vbmPmCf0gmls~flJUbFsqR5nXTGOGNra66oX3QMt6kbrncREmeYDzsRUOTeZ5SeLDWdGXD2H7CtXQR~LynuumbdMM6PCto1UUeZYMM4pmJbm7RRquHLwkbojgIuQwMp1XF1hqIPGVrPAPUMA6HEBM4df5sgjIuOk715makR~wlUh6quQMV9mVTw5aCRjm4go~KCBuSLBpO4E8L0t3Kx5Fw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.nahls.jp",
     "location": "Japan",
@@ -9706,7 +10307,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "化粧品原料・自社化粧品の製造販売"
   },
   {
     "id": "plugandplay-epistra-inc",
@@ -10054,7 +10656,7 @@
     "id": "plugandplay-3sunny-inc-3sunny-net",
     "source": "plugandplay",
     "name": "3Sunny Inc.",
-    "description": "Hospital in / out support service SaaS. (病院の入退院支援業務SaaS)",
+    "description": "Software that supports hospitals when patients are admitted and discharged.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/3sunny-logo-320-132_7C7yDrM.png?Expires=1776776509&Signature=W2JY2GJ-XSQ8vGMppAS0rJcNWtBTEz-1YqFMYpLeozCv75Dm15aZqRrXeOj-4og4o5xSzmD-4~s3WNmfFdb9ceHWALiipmWopUEq--Mz3gbbfzvtaatJ2Zc98L2nzP6-WbDSMRzvFv0F7kSYxodDw6wTGUbfsyOelEax62-Wf2KxTPogG5BqWKCwWs6jLjjnElu7dvBpCO1UUK-W8y7fcTxTb5oxwKu3KuP27Iq-guccvi4RaOM-Trwf~gAI08avwBWh~eSM55KPazkWIKn7u1bXAwF-1el4Q8e9RDrJIvzufZW51TojtGUMRJYDtm8ERZmiCSkXmkhgkdNdyLeLPw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://3sunny.net",
     "location": "Japan",
@@ -10086,7 +10688,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Hospital in / out support service SaaS. (病院の入退院支援業務SaaS)"
   },
   {
     "id": "plugandplay-luxonus-inc",
@@ -11455,6 +12058,16 @@
     ],
     "sameAs": [
       "jstartup-coretissue-bioengineering-inc"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-08-19",
+        "title": "Obtain Safety and Effectiveness of CT-ACL001, a Regenerative Ligament Using Biological Tissue, in ACLR",
+        "step": "Study",
+        "status": "enrolling by invitation",
+        "url": "https://clinicaltrials.gov/study/NCT07129694"
+      }
     ]
   },
   {
@@ -12035,6 +12648,16 @@
     ],
     "sameAs": [
       "jstartup-sonire-therapeutics-inc"
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-06-24",
+        "title": "Feasibility Study of Suizenji, in Patients With Unresectable Pancreatic Ductal Adenocarcinoma (SUNRISE-II)",
+        "step": "Early phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07033689"
+      }
     ]
   },
   {
@@ -12468,7 +13091,7 @@
     "id": "plugandplay-synamon-inc",
     "source": "plugandplay",
     "name": "Synamon Inc.",
-    "description": "Providing one -stop -off VR space construction solutions that can be considered from prototypes with low cost and time / コストと時間を抑えてプロトタイプから検討可能なワンストップ提供型のVR空間構築ソリューションを提供",
+    "description": "Providing one -stop -off VR space construction solutions that can be considered from prototypes with low cost and time",
     "logo": "https://cdn.playbook.vc/media/thumbnails/r0ufn5zu6xbl6gpucrld_Cfk5lbi.png?Expires=1776779478&Signature=JSBq13OkstvtsiGXLzdPmlhKrDWdO9RI5ZbI~Iyd8puOk4Ey~PPIU~T3lmAna83m1WAxcZoKknigAoc~GToJNdIwtBg0ajt4vbDj~WFk3MgTCbO9lwWYOajF-M-Y06Jmy2teYN~bSLWgYH82p0qv0OX9hanzQG49DxyBwDF~bHsnQrYvTrQ8~Oq4ruoRpvGtbBHCI6wvGa-BoxGgjTOJk3L-MdllDLD-U4HsXFzY4BpPqMj49Pn9DYcjGeJE78EWuleqILVsYXfNEinoxbvSuMkgT-axkaMjUwflCAyEBLDllOQqVWMxx~bhY~-~40gDSV-diCyLmsnGg9f3coniNA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://synamon.jp/",
     "location": "Japan",
@@ -12500,13 +13123,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing one -stop -off VR space construction solutions that can be considered from prototypes with low cost and time / コストと時間を抑えてプロトタイプから検討可能なワンストップ提供型のVR空間構築ソリューションを提供"
   },
   {
     "id": "plugandplay-accelstars-inc",
     "source": "plugandplay",
     "name": "ACCELStars, Inc.",
-    "description": "The University of Tokyo Medical! Sleep with the world's highest accuracy with arm-mounted equipment-Captures awakening, and discover, treat, and prevent brain and mental illness. / 東大医発！腕装着機器で世界最高精度の技術で睡眠-覚醒を捉え、脳と心の病気等を早期発見・治療・予防する",
+    "description": "The University of Tokyo Medical! Sleep with the world's highest accuracy with arm-mounted equipment-Captures awakening, and discover, treat, and prevent brain and mental illness.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/sentqzlcjye5s7bmg4kb_MqoWPoh?Expires=1776779705&Signature=Ksw8du5pdjv~5Ta-A51AHhVmzfl~VDk9HaXLFx-ph6wLSnHNeolbUhR-vCTNITSP9c5Q9sWWUfmtX4mArlPuy5cG1jwatP6LCU7U3RYW26HX9~rrogAbL87sC8w2jrYY3nVxMH16~Ej8O9A~TV~WZFAJzRrgkUXfjltoRnkBpnSLsbrEbzYGCvAHETESOaDeWa~euTxZTSsXV4M-jNZQQg3elopGIcQJDlh0LfKL51IGbcrwFa9yu80hQH7EMWDpUwXgzn7RbXWWajwXHRGe7IQFD-8IRQF6H7VG7QGf5gL~CiwvGS4EMffJ6ovKdUTJSxGuIMd3ilGNaxlT6z8dJA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.accelstars.com",
     "location": "Japan",
@@ -12538,13 +13162,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "The University of Tokyo Medical! Sleep with the world's highest accuracy with arm-mounted equipment-Captures awakening, and discover, treat, and prevent brain and mental illness. / 東大医発！腕装着機器で世界最高精度の技術で睡眠-覚醒を捉え、脳と心の病気等を早期発見・治療・予防する"
   },
   {
     "id": "plugandplay-showcase-inc",
     "source": "plugandplay",
     "name": "showcase Inc",
-    "description": "Developed the fitness app \"ZEEHAA\" for 5 minutes a day / 1日5分のおうちフィットネスアプリ「zeehaa(ゼーハー)」を展開",
+    "description": "Developed the fitness app \"ZEEHAA\" for 5 minutes a day",
     "logo": "https://cdn.playbook.vc/media/thumbnails/41fa3cf7ec3fdb920a70_Nk0zG9P?Expires=1776779763&Signature=MrjLcBIRJ7gDf~nVfyNUdHAh2qEq-ZEjevr-vGcQRWSpkCrFDMLVOqLCV-j7xFUvW1MYn6VTGYjVW6WOuI~qlL164nQvqIFwuGu6-9qTcezwQH5~2i2rCJU9Ec9QrgX~aL5w52WMjUVnVta-Gsx0J2BS~IiOjAEAppqMOR7xMGH--r~oJqArIGe9B2JaTXKqsu8KDVGBrZyrAOZvaJJUmRZ2qZTozK~VbQSCR2lLTC-bcBTz668YSKlGXvmriSwRuBNXq2XT49EIrjRlSlNzEihmIpq~bbitRlXO44t6A55tr9v6zvUYL7W-dC8uMbghxVgnwbJ26Z40YrPLJofWyA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.showcase.jp.net/",
     "location": "Japan",
@@ -12576,13 +13201,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developed the fitness app \"ZEEHAA\" for 5 minutes a day / 1日5分のおうちフィットネスアプリ「zeehaa(ゼーハー)」を展開"
   },
   {
     "id": "plugandplay-craif-inc",
     "source": "plugandplay",
     "name": "Craif Inc.",
-    "description": "Liquid biopsy startup company. Conducted cancer early diagnosis initiatives / リキッド・バイオプシーのスタートアップ企業。ガンの早期診断の取り組みを実施",
+    "description": "Liquid biopsy startup company. Conducted cancer early diagnosis initiatives",
     "logo": "https://cdn.playbook.vc/media/thumbnails/278d6265e5aaa812a2bf_pYUR56i?Expires=1776779802&Signature=hZ7d4~6MZkHiIySo2TZW9lTSce2MiJ6sGuXgsBjb501bohT7WcD91OZl49sf142moC6xXIBlrXyyliooxfRCGD~qsdMhEjdqvcivFeHdZxb75h-qwSau7C9lm8yhhq~CCp9o-Q75UOB3cyTBXaAjmp~7zaZNnyedAFOBkTiAH-KZIrif2pV1STeZoynELwjyaxKHAVJSb0-TfsfrAgUHCe~5j4ZNsZ1qLb6C2i1L6bf-6~GCfSB9H-458GCk0PkMG5Qn5ehSE9cbqyJ8gVS2lEh6FPYk96Of5zLiXmNc5sxzMKsKEHT9y50l90WYfu85EJIduUuoWw7y8xhpLpxsLA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://craif.com/",
     "location": "Japan",
@@ -12614,13 +13240,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Liquid biopsy startup company. Conducted cancer early diagnosis initiatives / リキッド・バイオプシーのスタートアップ企業。ガンの早期診断の取り組みを実施"
   },
   {
     "id": "plugandplay-yukashikado-inc",
     "source": "plugandplay",
     "name": "YUKASHIKADO Inc.",
-    "description": "Develop a mail -type inspection service that allows you to understand nutritional status just by sending urine / 尿を送るだけで栄養状態がわかる郵送型検査サービスVitaNoteを展開",
+    "description": "Develop a mail -type inspection service that allows you to understand nutritional status just by sending urine",
     "logo": "https://cdn.playbook.vc/media/thumbnails/fe9832808f4070e7f3ca_JSrx1HD?Expires=1776779808&Signature=Wrlhihgwh4lJTCbJ~iqRHxRw87SppSqq6Wv-8kgxknXn3swihLIc1n4PGOBaVF5pp~b~Po~BJf5c3kcTDZpV0354z3a31CVOXBnoHFNGrnTkUjCu2x5fYaAbc2GV31jcsKgzvFOw4kEFlBfrCwYfVGqYsycEwq2kc5dudZJ3AiZ3F42OfCcc4x7n5NSXcBOEGyYzjbvko-ZypitVOgl4Ma7TsX6xI7uH7Y7F0fPWApgehJQ~HEiQLkuliUUSufK3Psy4T8TqgqjGUwsUnqASTAgcPqjwbstwnQcglU0R5HCitSiul7hhyZKee2QbxSV705IhR0-w5FHe3a4oD8PdEg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.yukashikado.co.jp/",
     "location": "Japan",
@@ -12652,13 +13279,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Develop a mail -type inspection service that allows you to understand nutritional status just by sending urine / 尿を送るだけで栄養状態がわかる郵送型検査サービスVitaNoteを展開"
   },
   {
     "id": "plugandplay-aeterlink-inc",
     "source": "plugandplay",
     "name": "Aeterlink, Inc.",
-    "description": "Venture companies that realize a digital world without wireless power by wireless power supply to edge devices / エッジデバイスへのワイヤレス給電によって配線のないデジタル世界を実現するベンチャー企業",
+    "description": "Venture companies that realize a digital world without wireless power by wireless power supply to edge devices",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://aeterlink.jp/",
     "location": "Japan",
@@ -12690,13 +13318,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Venture companies that realize a digital world without wireless power by wireless power supply to edge devices / エッジデバイスへのワイヤレス給電によって配線のないデジタル世界を実現するベンチャー企業"
   },
   {
     "id": "plugandplay-cell-factor-inc",
     "source": "plugandplay",
     "name": "Cell Factor Inc.",
-    "description": "Renewal medicine 3 elements +1 authentic society implementation -from postcolona, from intractable diseases to pre -empty medical care. / 再生医療3要素 +1の本格社会実装 ～ポストコロナ、難病から先制医療まで～",
+    "description": "Renewal medicine 3 elements +1 authentic society implementation -from postcolona, from intractable diseases to pre -empty medical care.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ita1tozdhybbtub03wez_2aPrLoD?Expires=1776780032&Signature=TxMXYVspxoiG5Akw0kYgkI-dO2OOuUkYIx3OUEjwN~TDeQAFvWoYpGFSoKdWHC5RDTGVKUdedc~~Z92VGmxss3n2Xv0-zmPsS7IIkY~59iD5XAIaAvUMcpxIeMK~EOBQEsxyEYi0uavtKVYRbiQv3eaiolyJFImqKDv3sRPVlYMeA2pvNhCfvx6YMPY4IKMiEtTuQkQAylEwTuDHJbN4wuFWVYYi1zT4uSdaVjzne99jz5Xp2vweIKz938Tq1hDTawJGL4w0OLcRGspLIgh8yz4g9e-E5rBLEax3bq2DTEEzeSxtECZC4Haia6sawlF46tZ3TTFxHaue3m89WnKzuQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://cellfactor.co.jp/",
     "location": "Japan",
@@ -12728,13 +13357,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Renewal medicine 3 elements +1 authentic society implementation -from postcolona, from intractable diseases to pre -empty medical care. / 再生医療3要素 +1の本格社会実装 ～ポストコロナ、難病から先制医療まで～"
   },
   {
     "id": "plugandplay-fiber-medicine-co-ltd",
     "source": "plugandplay",
     "name": "Fiber Medicine Co., Ltd.",
-    "description": "Develop an in -bodies diagnostic device that monitors inflammatory intestinal disease disease activity / 炎症性腸疾患の疾患活動性をモニターする体外診断機器を開発",
+    "description": "Develop an in -bodies diagnostic device that monitors inflammatory intestinal disease disease activity",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://fiber-medicine.co.jp/",
     "location": "Japan",
@@ -12766,13 +13396,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Develop an in -bodies diagnostic device that monitors inflammatory intestinal disease disease activity / 炎症性腸疾患の疾患活動性をモニターする体外診断機器を開発"
   },
   {
     "id": "plugandplay-lucasland-co-ltd",
     "source": "plugandplay",
     "name": "LucasLand Co. Ltd.",
-    "description": "Chemical sensor that realizes high -sensitivity and multiple chemical sensing of complex analysis based on the surface enhanced raman lighting method / 表面増強ラマン分光法をベースに、複雑な分析対象物の高感度・多重化学センシングを実現する化学センサー",
+    "description": "Chemical sensor that realizes high -sensitivity and multiple chemical sensing of complex analysis based on the surface enhanced raman lighting method",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://www.lucasland.jp/jp.html",
     "location": "Japan",
@@ -12804,13 +13435,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Chemical sensor that realizes high -sensitivity and multiple chemical sensing of complex analysis based on the surface enhanced raman lighting method / 表面増強ラマン分光法をベースに、複雑な分析対象物の高感度・多重化学センシングを実現する化学センサー"
   },
   {
     "id": "plugandplay-tearexo-co-ltd",
     "source": "plugandplay",
     "name": "TearExo Co., Ltd.",
-    "description": "High sensitivity and quick detection of cancer marker cells with 1 drop of tears / 涙1滴でがんマーカー細胞外小胞を高感度・迅速に検出",
+    "description": "High sensitivity and quick detection of cancer marker cells with 1 drop of tears",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://tearexo.jp/",
     "location": "Japan",
@@ -12842,13 +13474,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "High sensitivity and quick detection of cancer marker cells with 1 drop of tears / 涙1滴でがんマーカー細胞外小胞を高感度・迅速に検出"
   },
   {
     "id": "plugandplay-bipsee-co-ltd",
     "source": "plugandplay",
     "name": "BiPSEE Co., Ltd.",
-    "description": "Digital psychosomatic medicine treatment using AR / VR / AR・VRを使ったデジタル心療内科治療",
+    "description": "Digital psychosomatic medicine treatment using AR / VR",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rpusofas7gq9vxfjislp_9RcDD26?Expires=1776780064&Signature=FzGc8XVeVKoiD5dv8XQjCCs8cKIiVYraLbiPEfP-BOX~8Ko10n-lLXw2FVSe6jIB3AwRUbXfQ7Jc6H45UHed875NsoXKv3j0bCiGiQeX~3Q9lf7s0X~1anecrSylSrnMk4B-hvWv6v0JK59pKoPlVqYA8TIMdy86ATfQBcNuVGwpziHmeX9Fwka5KokrHeN-TO~NrzlDbLBgNUvrF4m18OUebulA7eFaANmJs-6Ssddku7FoOvTz9480NvqYhtfXIq7NguAhai5zsLgvwoFpUNLKXKa6RwojqM~FVJgncbov85~u1NOnG1wjkTimOJwxhK5TjBeCOSOgPLeuHwhkwg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://bipsee.co.jp/",
     "location": "Japan",
@@ -12880,7 +13513,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Digital psychosomatic medicine treatment using AR / VR / AR・VRを使ったデジタル心療内科治療"
   },
   {
     "id": "plugandplay-imu",
@@ -12924,7 +13558,7 @@
     "id": "plugandplay-kids-public-inc",
     "source": "plugandplay",
     "name": "Kids Public, Inc.",
-    "description": "Remote medical services that can consult with pediatrics and obstetrics and gynecologists / 小児科・産婦人科医に相談できる遠隔医療サービス",
+    "description": "Remote medical services that can consult with pediatrics and obstetrics and gynecologists",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://kids-public.co.jp/",
     "location": "Japan",
@@ -12956,13 +13590,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Remote medical services that can consult with pediatrics and obstetrics and gynecologists / 小児科・産婦人科医に相談できる遠隔医療サービス"
   },
   {
     "id": "plugandplay-miloqs-inc",
     "source": "plugandplay",
     "name": "MILOQS Inc.",
-    "description": "VR and chatbot for mental training / メンタルトレーニング用のVRとチャットボット",
+    "description": "VR and chatbot for mental training",
     "logo": "https://cdn.playbook.vc/media/thumbnails/wvdshcrg7awjk8ivjq8h_CnPh6bi?Expires=1776780081&Signature=WXXGjtJyIGI4zCfr0FkMipUTIKjqXQ5Au1t-qFabRK9JAC6h-hUuISnWXRlU2awG1UYIsVXfzY2JUHmWnJuHF531T6lrc~2tihpUylvySo00pjSeXJNjZkJdzOG2cAyPMF7eFByCB2-Nh7Arjp2ePi5JwiLPgCX2zR8Gj9W~k-HbvnhIWVRgWYkjESe2oOiB2XtQcluivqCT3InC-PEtOCSmoX-n9bFa1UyG6YPi19JZmBmsr9lZGxq2E0nweeqJ9mZLE4m8hvysJwfxqt80Nxd1h~-JHokOKLlKVPS5LOTy8-V6iRf~f5UhFDvYu44FohftUanvpzJmkfitihQLLg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.miloqs.co.jp/",
     "location": "Japan",
@@ -12994,13 +13629,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "VR and chatbot for mental training / メンタルトレーニング用のVRとチャットボット"
   },
   {
     "id": "plugandplay-soxai-inc",
     "source": "plugandplay",
     "name": "SOXAI Inc.",
-    "description": "A ring -shaped ultra -small sensor that gets biological information and exercise information / 生体情報と運動情報を取得する指輪型超小型センサー",
+    "description": "A ring -shaped ultra -small sensor that gets biological information and exercise information",
     "logo": "https://cdn.playbook.vc/media/thumbnails/hq0hala40rix042xai1g_BUPWFnJ?Expires=1776780092&Signature=N6XZ4rK38GVuDfQEajpDk2-IJneYlR1wvnGL99IrbstqLOhyeIZR2JI4wFA~OuRcAprroeAZaDZ9JT~Z0Ka7LmV2raVUeLe8zTQs-lj3D~j797dxeIRAa9q8vAyiBh4T6xL0HHb2S54WtCqnVX3hkU5nQrEi9kCp9yQl4OqPOQ2qDQVxx78LkxDLpL5gDo~sJbfLwPh-o~jegamyb-Ky~~Ux3Ro-e5hTwncLPnAqL08w3mw9ahbWCVYHj0E2RUsZD8-Gb3d96yrU5hZ~siDxcf3mX8DNV44TdhmwcDqCWDmCK5bOXKyU6EP7AuIs2lJ6KLr30Kww~AaeBeqh1r6yZg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://soxai.co.jp/",
     "location": "Japan",
@@ -13032,13 +13668,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "A ring -shaped ultra -small sensor that gets biological information and exercise information / 生体情報と運動情報を取得する指輪型超小型センサー"
   },
   {
     "id": "plugandplay-toregem-bio-pharma-co-ltd",
     "source": "plugandplay",
     "name": "Toregem Bio Pharma Co., Ltd.",
-    "description": "Tooth regeneration therapy / 歯の再生治療薬",
+    "description": "Tooth regeneration therapy",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ih5zckbeadjah0dhpmpj_pTgskaL?Expires=1776780098&Signature=XzMf31neNIgPGZDeRpJe6nAzNoq67-9Cd3gm-TAsusiNxaceCZld~1jC-ESikRWd3SkULbOO5Xbte5T1b-jZkcHrk9dK~4RImw5X7OjoW7p8KYKZfyGjUo1qJ~avqBnAOIkLJC7K8vvkMxSJQ-DaEs4YUAOfY9glY9eH7jGHMKIJ3YyOhfCW7uUKOsgqricAmZ7qvUfNCC-JC3wcYbs3x7WzvgeFOGp1JboGagPBK1ZidwKRzpO-Ew~t6jnEhxs4OTs7RHYa1j33EkSAVU2I-CuKdCjkbRiPBV6QYD6chbJkN5cqooEWggqTBkEIdrpbPj6YiG~JK1hflsDdH0O~8g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://toregem.co.jp/",
     "location": "Japan",
@@ -13073,6 +13710,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "Tooth regeneration therapy / 歯の再生治療薬",
     "sameAs": [
       "jstartup-toregem-biopharma-co-ltd"
     ]
@@ -13081,7 +13719,7 @@
     "id": "plugandplay-untracked-inc",
     "source": "plugandplay",
     "name": "UNTRACKED, Inc.",
-    "description": "Standing function test that evaluates \"weakness\" for falling / 転倒に対する「弱さ」を評価する立位機能検査",
+    "description": "Standing function test that evaluates \"weakness\" for falling",
     "logo": "https://cdn.playbook.vc/media/thumbnails/wubzz1q3m2nnadetrdol_AtnB72a?Expires=1776780103&Signature=eqPIdSvgxtq9UukIPX4lvXiQ7BPCVhe8xBlh0qM0cCgt7t76T4uz1ZeR7gzWF5hgpfBfziT-EdkUE4swoLbKIlYAP8FO~rswyMDTRrmYyR-4yPH1TjPT6CJB1JFdzYK2vaODbMJuJ4Salvhke~IXbSDQlnj4fJ6TCll8qsXdPiKAFdo~nsW~m0mfvwYYug9ImAKZ9pkfO93l3Zh1zCsF~1vMdxQgyEfhG77td-~1VNYf7bTo2ImJ-tIrr2qlRyw1HWvJbyzMRviA5N8E0hdy~9j4~guMsv-Jbld9ETw9GEzdHFWi3K6-CJrLrSaGqBHex7WS0QjyFrqrsYntITwsGw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.untracked.co.jp/",
     "location": "Japan",
@@ -13113,13 +13751,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Standing function test that evaluates \"weakness\" for falling / 転倒に対する「弱さ」を評価する立位機能検査"
   },
   {
     "id": "plugandplay-moff-inc",
     "source": "plugandplay",
     "name": "Moff Inc.",
-    "description": "Providing rehabilitation and functional training services for nursing care businesses utilizing sensors / センサーを活用した介護事業者向けのリハビリ・機能訓練サービスの提供",
+    "description": "Providing rehabilitation and functional training services for nursing care businesses utilizing sensors",
     "logo": "https://cdn.playbook.vc/media/thumbnails/verldlphfipaz37ihjkr_5uGmc1E.png?Expires=1776780109&Signature=LmOww2-TjdCdm8ELz8Q46htc8ELiO7nxOvzhglGLxt1RCua4~V24sM4QnrQ9utU67zYPqizAaJTQohL6VRdgccbtj5mk6rJJmNW0UGy6He7Tx5j~NLOBFvWjXogeiOrOQbx2cCJlNt4flvPHlGP9CbqG1Eq16YjRH8KDczVl88tg1fZ~ZzsnJ88WUOWPh~tK~-4xt7uVO7uX1d0Menl0qFUbrnru93065l-DyX0GtrjYaQ84p-iu0Ia-ydfqH8qFlqJtQiu-t8vICxdVB1Y-hNDJSOChMpXCy6y~csS3soYo92ICpBlfxh47PKnsmH-Ut-8rpeu5SxKiLJb9Fxpnyg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://jp.moff.mobi/",
     "location": "Japan",
@@ -13151,13 +13790,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing rehabilitation and functional training services for nursing care businesses utilizing sensors / センサーを活用した介護事業者向けのリハビリ・機能訓練サービスの提供"
   },
   {
     "id": "plugandplay-natsume-research-institute-co-ltd",
     "source": "plugandplay",
     "name": "Natsume Research Institute, Co.,Ltd.",
-    "description": "Provided as an objective data by conducting basic research on pupil analysis technology and quantifying the obtained data. / 瞳孔解析技術の基礎研究を行い、得られたデータを数値化することで、客観的データとして提供",
+    "description": "Provided as an objective data by conducting basic research on pupil analysis technology and quantifying the obtained data.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/379df91c1f82febfab0d_0pu0h6d?Expires=1776780126&Signature=n79zAf~dxqr8jMIUxk7yosRDuFg56rj3wkTpJcb3Bg2NwSrp~969pVGFwMelo7CdyEC4x~1onCfb8kl1E6HwQ-oxVgvlV7s9Y~h4akNHwgE0ae2dUeuoENph-aAC2mUEDGNlGGM~-0W0yaeahTB~xMk4-75ecv0WUP50THgYmjQijCp44aMdhqlHw-3i-m~9ewFpAkPmhsZN1v7JHpW36AYXImU2SvIeP3QjLv4U-R0v~Bw01kw615UfLui-fRvrgJ-Duo19ONOEeVnkxpSwZGDrvk~14BFPfDPQV6036aEA69OLKsuy0QhMklOMRj5Aq423foEV7Hou4wo9~gyN-w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://natsumelab.co.jp/",
     "location": "Japan",
@@ -13189,13 +13829,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Provided as an objective data by conducting basic research on pupil analysis technology and quantifying the obtained data. / 瞳孔解析技術の基礎研究を行い、得られたデータを数値化することで、客観的データとして提供"
   },
   {
     "id": "plugandplay-oh-my-teeth-co",
     "source": "plugandplay",
     "name": "Oh my teeth, Co.",
-    "description": "Dental correction DTOC service / 歯科矯正のDtoCサービス",
+    "description": "Dental correction DTOC service",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ec1e7ae2805a9cdeb412_GczNKn2?Expires=1776780132&Signature=EPTFkaVBVvIESsOGMfSKSgqzoejnVC9RE2AHTRBdZXinsvntgSAKnJO8hE6ryNXB8OXfjfwx0xK9HdDaMzV8jee-jky56c29ArF7axu520gDYca-vfYaW1M2VRJ7fDvSbN7Tv2vwXHSb1nS6RpEXcJKg8ZPEiQh9WUG0pT3yo7ko0u6m37PlExgxUxh0gIROdL4cUkHr06jV8wFcW5SEir-UkVfTmFA5S7-0c9gTA2TPloiKlLDVXGrweQ9uftpALaEXh2CBHDdkhFlAnCCDlZODm6XWquisu4OCM~SjwODXLOFMiElHjP0AYImLP6zou2MvZz3buvvLsiw1bO23Mg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.oh-my-teeth.com/",
     "location": "Japan",
@@ -13227,13 +13868,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Dental correction DTOC service / 歯科矯正のDtoCサービス"
   },
   {
     "id": "plugandplay-crossedgelab-inc",
     "source": "plugandplay",
     "name": "CrossEdgeLab Inc.",
-    "description": "Elderly watching system using 360 ° thermography / 360°サーモグラフィを使用した高齢者見守りシステム",
+    "description": "Elderly watching system using 360 ° thermography",
     "logo": "https://cdn.playbook.vc/media/thumbnails/g7jfvknbrvpaayylkvso_L3skv9O?Expires=1776780138&Signature=Et3ASH43OGYwoc~SnWCd7RX5ZLYU4mLVtMGiJTXkbfJNqBzr~bwFV5lh7WocInoBdA~L7pMLSaFww7SszdsJW-YoYRvvfapSfo3Y8YGlxBf2SlYPxoouPCnqXpBZDznSA~6rC8SV-72AX2VieiS0tUgkbfSBSJ5wsRn66DNyZ3v0-pxzNRySVwql~j9UGvmUdvW6fsLTbXceZO3W~dSVCXk8OPjckcOvlvq3RK9GCMo~kcoRwIkg53w7694Qj-tkR1Z~9MYfz3lf~0kGDk7LDBzfsMUdEXM1oOHs~O5Jnzk9krutnPSExGHnn0EhY2-dm3emT78f3evqz960GUptyg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://crossedgelab.jimdosite.com/",
     "location": "Japan",
@@ -13265,13 +13907,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Elderly watching system using 360 ° thermography / 360°サーモグラフィを使用した高齢者見守りシステム"
   },
   {
     "id": "plugandplay-ad-dice-co-ltd",
     "source": "plugandplay",
     "name": "ad-dice Co., Ltd.",
-    "description": "Automated with independent AI, which can teach experts themselves that cannot be used by medical and industrial experts / 医療、産業の専門家の言葉にできない知見・経験を専門家自身で教えられる自立型AIで自動化",
+    "description": "Automated with independent AI, which can teach experts themselves that cannot be used by medical and industrial experts",
     "logo": "https://cdn.playbook.vc/media/thumbnails/whie1p2tyjtw2vpyinqz_Kik2hzs?Expires=1776780150&Signature=RWmX5hz3egPMJvrj~~b5i1k0okEofhcB6EFffllYz8CAN-~8vvDCAu4dZmYu7hUgkIcjbcecivJFhRo2wdEfyItvHy92iQTJJ09z0hPYxpEymBMFC0lgwXu0tQQMY4l2sWyY7mbIkwpt34K65nhXS~qE6TlcmuSQCBVeZoylRNhY3InS4o6gZTzV4NFsc7BjmRVNOc2k74rCBBG623AJqNhkRSZY37Y-XgeKflhHVcLqrKfGck6lVDF88xNCJoJMedayMMZ1yl5MevNUnonHdcGPCxY3jLgbyaVbsc93ZbgzVQPR5AiWnE9EuJkTfMHOM5Y2~vAYL7md8Jj~32BSQw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.ad-dice.com",
     "location": "Japan",
@@ -13303,13 +13946,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Automated with independent AI, which can teach experts themselves that cannot be used by medical and industrial experts / 医療、産業の専門家の言葉にできない知見・経験を専門家自身で教えられる自立型AIで自動化"
   },
   {
     "id": "plugandplay-enishia-inc",
     "source": "plugandplay",
     "name": "enishia Inc",
-    "description": "Development and sales of \"SATOMI\", a medical recorder in which the medical record data is contributed to the work style reform of doctors / 医師の働き方改革に貢献しつつカルテデータの活用を図る、カルテ要約支援ソフトウェア「SATOMI」の開発・販売",
+    "description": "Development and sales of \"SATOMI\", a medical recorder in which the medical record data is contributed to the work style reform of doctors",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ffdkwujzds2ofsbtxvac_EY8bf7B?Expires=1776780156&Signature=F7lF4GQvJVCDW10F0B5xaaoV3zxv30m2o8kfLwJyYCDLCT3CgJ92Jy5WYRnRbfeFu~arhbYg5lcwO473KTHhHJLlB1fJfnPMKAwZDY-eIGF52HMhQNUNqqek0Okszbp0yEMrpj~d7NuFlm~Jqfp3Py7YyPfZk7ToDrAiPZzKMt0ipFpB3HTaClzOHadZfoVN8R9Bc0kEfeOXHa1GoYSZ07q5CdaUmrPiec3pzPpfiWvSgMhDM8IMKqvTKNwhros8kwGKfS2pKCZwQHkBY9HJipdQQmYf10Zb2VOXNQl9MhIe~22d~8MYX2bqjyPjcjhTEFBQcHA9nGotRd7dYmA60w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://enishia-inc.co.jp/",
     "location": "Japan",
@@ -13344,13 +13988,14 @@
       "enishia Inc"
     ],
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development and sales of \"SATOMI\", a medical recorder in which the medical record data is contributed to the work style reform of doctors / 医師の働き方改革に貢献しつつカルテデータの活用を図る、カルテ要約支援ソフトウェア「SATOMI」の開発・販売"
   },
   {
     "id": "plugandplay-icornet-laboratory-co",
     "source": "plugandplay",
     "name": "iCorNet.Laboratory. Co",
-    "description": "Providing medical devices for treatment of heart and arrhythmias using a patient -only heart support net / 患者専用の心臓サポートネットを用いた、心不全および不整脈の治療用医療機器を提供",
+    "description": "Providing medical devices for treatment of heart and arrhythmias using a patient -only heart support net",
     "logo": "https://cdn.playbook.vc/media/thumbnails/psw9nxftjbdzzl76o7fi_Q00droZ?Expires=1776780162&Signature=ZnVrDofqDg7yH8OPL5NO2TBQHl1SHO9pL~qMJy-PcD3g~Z~kwjBgWfdn8VcknAosBXzm8SQho-A4siaxAXS-fbq2G1z~cEM1co8-h6uTrHyf--sMybsEECNRbc6Xb962R8VPWwSIXUtvx3GGdvD8gxV5l-gn0FXo9SknOfNDWOYUbNKNm2ctkssbNCZMp6HDW8LHNyT4-jfDbcHQvhQMuz7-XQU2S8YFeOoqsuYPcVD89IX7s1l2SyWqnIaGdQW1TE0IrGudXaXLC8BCZ6iOjIz-JuyIjFamP4ANG8M6BHXX940jk2dqeyHI9nabr69tDg1s~nKPgtnz925db0SK5g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://icornet.jp",
     "location": "Japan",
@@ -13382,13 +14027,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing medical devices for treatment of heart and arrhythmias using a patient -only heart support net / 患者専用の心臓サポートネットを用いた、心不全および不整脈の治療用医療機器を提供"
   },
   {
     "id": "plugandplay-photo-soni-tech",
     "source": "plugandplay",
     "name": "Photo Soni Tech",
-    "description": "Contract research by light ultrasonic microscope. Development and sales of light ultrasonic imaging devices / 光超音波顕微鏡による受託研究。光超音波イメージング装置の開発と販売",
+    "description": "Contract research by light ultrasonic microscope. Development and sales of light ultrasonic imaging devices",
     "logo": "https://cdn.playbook.vc/media/thumbnails/loyqi1ve4jvqus31xdo4_T3mcOoA?Expires=1776780167&Signature=l7Q90XXaypB04m1dX5Zu4gFQAzXtiC8Dtc95aRRsjQwvm7~-1VW2kFgMs-Ul0QqHJQMlBJOdifN0j1F-lBz3wy9rYf67WlvYxc-fwN820fmQIJArNTXtjicSZfBgTmM-XxyG-8SJvwbWNwAglEX~j4EiCn9sUpxv5YU6JzGssLBtCUdZrlcmQ6qYmpk-UrAVKAszPEreWN2Ibmg~~vxWYOMcvmWozhk-t5DPvVT2W3m2WntG5jofzfwTy5viFqZIHg8LIZruAKxvhuJnpwGvoAbFjwzMC9c3RmpfYxhZtSNZ5MZxz1rNgsRwnrKccM~eV-NXORz1-BO4fgmwMb4AAQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://aird.jp/photosonitech/",
     "location": "Japan",
@@ -13420,13 +14066,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Contract research by light ultrasonic microscope. Development and sales of light ultrasonic imaging devices / 光超音波顕微鏡による受託研究。光超音波イメージング装置の開発と販売"
   },
   {
     "id": "plugandplay-sqrie",
     "source": "plugandplay",
     "name": "Sqrie",
-    "description": "Visualization of chronological changes in the oral cavity and the whole body, functional data analysis and distance (space) / 口腔はじめ全身の時系列変化と機能データ解析と距離（空間）のギャップレスを可視化",
+    "description": "Visualization of chronological changes in the oral cavity and the whole body, functional data analysis and distance (space)",
     "logo": "https://cdn.playbook.vc/media/thumbnails/scsgnryqjwer5svc6keb_onKv5zp?Expires=1776780173&Signature=ErxM5y-rDmA53JZGDaQkUC6RZXast6x6ihe9H~jB9FFyduUqO40FbmKcpd~uESKXTmlLKLWiyGOljWM5Mwp3x8rwhuRkTazXbek8jO0YNIz0I6pqC519wx4GI7nXcYrpyt6S0netS3fe0WVNOuU0P7SZdnDhjkHYXc3JXxV3ZMKa67YFVC1wDL1mT53VB4T9XLO5Al4LbFfiUHORJIaAhrKnM4bs3nX3oVL1PVVgtjr5XqQezov-1k0vAyjSkjoOhiSwvSjqxlemt~0oP8orR4Q7WsxprZXTNNUXHy1FkbZhpAjpFfUYTkmTE02BpUnN0v8VHdmpoHX~iFIGvbmavQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://sqrie.jp",
     "location": "Japan",
@@ -13458,13 +14105,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Visualization of chronological changes in the oral cavity and the whole body, functional data analysis and distance (space) / 口腔はじめ全身の時系列変化と機能データ解析と距離（空間）のギャップレスを可視化"
   },
   {
     "id": "plugandplay-t-icu-co-ltd",
     "source": "plugandplay",
     "name": "T-ICU Co., Ltd.",
-    "description": "Providing 24/365 support services by intensive treatment specialists for hospitals / 病院向けに集中治療専門医による24/365の支援サービスを遠隔で提供",
+    "description": "Providing 24/365 support services by intensive treatment specialists for hospitals",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://t-icu.co.jp/jpn/",
     "location": "Japan",
@@ -13496,7 +14144,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing 24/365 support services by intensive treatment specialists for hospitals / 病院向けに集中治療専門医による24/365の支援サービスを遠隔で提供"
   },
   {
     "id": "plugandplay-altura-x",
@@ -14771,8 +15420,8 @@
   {
     "id": "plugandplay-unknown-quadlytics-com",
     "source": "plugandplay",
-    "name": "クアドリティクス株式会社",
-    "description": "独自のウェアラブルシステムと機械学習技術で、てんかん発作を事前に予測し、患者にアラートする",
+    "name": "クアドリティクス",
+    "description": "Predicts epileptic seizures with its own wearable system and machine learning, and warns the patient.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vpq7ustbc8gkcdy1pzee_net87vo?Expires=1776782343&Signature=KLu2EreqRoYRKFSZGmnOmPK1pAOcm4WGOQF74uDhimHupbDvyd9A~OpeUY0A0CvR9gMwkp8zTtbtZ~V8cZU~zNMdKd~M2zAaKOsOuIKXHT1V7ijYs~iIXsx6w0FRt41fr8k5mGxoAKf8xp~T4TzwCHJsx2nfLtI-WJoS~-ww2~eUuyEr2zH~kI~Nl5T4TKBNPw1j0MTrr8E-FgjXuSWxUyJlTWI9IQWBpPHX7WGjzeproV5HmBczXGzAxGPJyP8tKXYDR1AL-L6WjmgU39ZLBA0dSWQ-C9Ia04WDpF9Ct6cc1cHuNx9ZpRU-HgEvJ9pF8leU7YenEss2eTYPaAkvWQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.quadlytics.com/",
     "location": "Japan",
@@ -14803,7 +15452,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "独自のウェアラブルシステムと機械学習技術で、てんかん発作を事前に予測し、患者にアラートする"
   },
   {
     "id": "plugandplay-sports-x",
@@ -15188,7 +15838,7 @@
   {
     "id": "plugandplay-age-technologies",
     "source": "plugandplay",
-    "name": "株式会社AGE technologies",
+    "name": "AGE technologies",
     "description": "AGE technologies provides finance, housing, and medical care services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/lce9u6nj83koghln2wmx_noZuu7v?Expires=1776783863&Signature=lVxgWCR0Tx7qTQEMqKIwK6-q8czpAatNs~K33M9l2ZaYViRu3hItqWPQ1ZETQ3Atjc-2832puv6nnyE~aBxPwZw9KhJRDJt7zkbECzRP0NJ-eRpemDb-NqnhHVbek7VmyjmkXAeMjp~bW6-FmYaVL8pW5MkCBhtlKtahgw2DklFFl7ZylJr0LuwcjK1zIbp3YK68lTOADuQPfgOU09L1-WHyaItpskV-8eTA~DOVOgksfvyiKJX5tQThssUCZ3uqPgOvl2gLModtrKtc~R1c8QPj1PlfyXB9XjQZaGe7ZPCgVEM9mYo7ACfOkVFj84mlMpxb~zW-ZGcz8AxxFn2d3Q__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://age-technologies.co.jp/",
@@ -15226,7 +15876,7 @@
   {
     "id": "plugandplay-do-sukasu",
     "source": "plugandplay",
-    "name": "株式会社do.Sukasu",
+    "name": "do.Sukasu",
     "description": "do. Sukasu is a software company that specializes in the development of visual space perception ability for brain science approaches.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/yxikwbjua79h3tus4v3l_YRYqhsZ?Expires=1776784210&Signature=mspdOeUITsq2~~q9rvrsK7A6iDWFFbw14dg4mE6Fx~1IlgI00cFcSxhXl~H6IFy7o1F6dDI6AQc4dDlfNGIF9Mu-4JMq~VaLJ7fRegB3YzN7Xq6Pa3ddPLC6ANR2b~GnPpH4gFER~oNlIDzUS8dBC3bcTkS8Sr3N6Sj6CxOLNLV5p7iqzgLMui2swAPtnee2hV6E9zXwGQFhYs7GLNGJSdTH5r3fKza5tSwUKA4FRH~YsauMp1E1qHxya5i7ngUhEAqwO4g63MDWwyd~8IJf9ZdBHtqdvilwu96fkT-Rg7aPPNps8Ynu1owTduetTstH1J4jPRlDrA9UYNelcaHLIg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.dosukasu.co/",
@@ -15416,7 +16066,7 @@
   {
     "id": "plugandplay-geek-guild",
     "source": "plugandplay",
-    "name": "株式会社Geek Guild",
+    "name": "Geek Guild",
     "description": "Applied research of Artificial Intelligence and various technologies in the field of computer software Consulting on Artificial Intelligence",
     "logo": "https://cdn.playbook.vc/media/thumbnails/cg9j8fbgzjmovbzx2nyr_45391qq?Expires=1776784413&Signature=YdVEaPMLpASw9fmDQZX35UUDeOPjaWXKbmJ7YoXqGG3hn17aHKBxuTgdjQdKmIkY-SqcNxj9j4rpoDXWjpBXbiCvIJMmPLBf~Ug56yfIghnt3UUNk26ZF51RU0siZmaEg9cwWuUNI4FfS-MoR9-In4blhbaogbB3slBkaeFYq34zEvidLzKx3juwbgzes6O9wD9lJmHZevTE1S4cJvqUhUYF1moxksTVnoqK9XN8azMc2jV3CAPp~fctT2y7dW9eA0lUgHlWjlVU503Li3P4V6500gHT3T3Tu5PZJ7YdWjte1X~yone4F0io1vCEu8Mbgq-XknXBULW7ZyDytA1bpg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.geek-guild.jp/",
@@ -15568,7 +16218,7 @@
   {
     "id": "plugandplay-icare",
     "source": "plugandplay",
-    "name": "株式会社iCARE",
+    "name": "iCARE",
     "description": "Big-Data without Data Scientists. Our product is toorPIA that lets anyone analyze big data without help of data scientists.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/qmtflap4cioenx7zn7dj_bddCK8P.jpg?Expires=1776784568&Signature=buhvL-YdndxEmkNkFLRTBrryIJz2ycYi9Q1ozyNX25gZOd1cBP4HNgqUyhXj63RYMWJEoPgnIJwsHgjN9V5fgOsIKul8HrcjhyNPhlvCEQWixZRgkfYYLOTp1EJkiwyAnpSJgBNGuOygF6rTTktBEhoDaaLftK-GO6SoYl0IjDJQ85HE4H0Y1whB5MED~w9WK0Gi7RPqtyhJjqIamdQ5J00xiPirDNsJaam1mlU4fbMLHwW127GgN3JQvwRfC8XBDpxUn7Vv1~PlfCFnJESVMqcmw4G0o879fzlzoZMlwJL5yCyUILpgubcdr4otk5E4LBzlqXgUcdTo-qAT77IEDg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.icare.jpn.com/",
@@ -15682,7 +16332,7 @@
   {
     "id": "plugandplay-kompeito",
     "source": "plugandplay",
-    "name": "株式会社KOMPEITO",
+    "name": "KOMPEITO",
     "description": "Office de Yasai is an online platform that enables users to order and get vegetables delivered to their offices.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/jqavvkn5am8j0zltunma_OImZol6.png?Expires=1776784712&Signature=YqJlqjsVkUzKFxMQ3YrFBUBpfkOInsxciRYB8YqOUpiJT~AB5up6RuT0sUiMk8YREQStkKe6iCarwRhXYzJPJand9~DZBL0fpPUzg~kzLqBsOEOtXb0cjw97HMIbO9O0z7an3PyesrmNGdsDZ8s6qi68AQVPHdYAQa5daVrjwJkskJhyhsRMH2GV9Dst68ioDSxZP58nJvHUmaM6z-8aCzE3JzOmThMMBJo0rE5UCa8nIKWEIa823EhpFq~eTnJn6OraVfjv9OeKjMjEQcYMjAYpJZ8jH9tZEg1LuZdZ1qJBhVtuRgPQa5K3~gT1MicUaDStVmVp1Ceq4BYqmq-nsQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.officedeyasai.jp/",
@@ -16138,7 +16788,7 @@
   {
     "id": "plugandplay-raise-the-flag",
     "source": "plugandplay",
-    "name": "株式会社Raise the Flag.",
+    "name": "Raise the Flag.",
     "description": "Raise the Flag is an RtF Glass and Mizuiro Clip products manufacturing company.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/a3803fdc085161edd7c4_kpVJYu3?Expires=1776785233&Signature=GgqoAUCWBN8g-KFAeT7T~M~8kSrLiVcYderIh9d33hH3W3JGUep829cSMaU1TZcfdwWFx-QjMgSAIv9NczEXIJfT4Fmy7~~gyhszFnwlsH5~qFW5Nt0Twd-v~6gmy3dlFRW7CaLcLeK0cAMAGkJnN5mpbaq58CB61qjO05Me71pdKKKIF7A946mRC-I4--bMnpS5JjBA3WF~VzXUziaJ2s8CEmOhFyan0P0QbDCcRotJHyCU7bgrbcbP1gcxWBlCn-NFg1JEiQNzlC0ljT8-H4ghOHg7KG9slbYRSPNXud88rPyhfx-FZmu48DJJdvybAICRNJOsQmyuobFyG8FvDw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://rtf.co.jp",
@@ -16252,7 +16902,7 @@
   {
     "id": "plugandplay-smarthr",
     "source": "plugandplay",
-    "name": "株式会社SmartHR",
+    "name": "SmartHR",
     "description": "Japan-based HR SaaS company that provides cloud-sourced personnel management software for businesses.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/aganmjdzupzkmafcybuc_vzGoPwG?Expires=1776785382&Signature=dUpeo0sDgYprb2d5EHYD2zoVWzqPIlktmIrHxFJMUnKIju~JB9SbioGYG2NaMX~tDR0bbwBnicCBwRa6YLBIRW~zJ2h3zmOkmXgweTi68LRWVc0PQE91dlmJVtWM2m5GjEADGT~eBtdUJ3VcbRl2daQT0lhfLW9ymwGuS278aS3bUG2mqYd4-QJhqWK4w5YAf0geWTrUyPSSFVieWhUQsqJiccUcUR7CU3-LlE4DaFrlSsqhdAQO0ExPXq2iCSCRBl455c3l10lSt5Dfvj2-sUcBJp2h-2G5GRDuDP4jp7Y1HabllbdZd3KvohxBzqyd1liuuZe9gVN0QuR-wPfL5Q__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://smarthr.co.jp",
@@ -16272,7 +16922,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shoji Miyata",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuji Mori",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuichi Yokomizo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kensuke Naito",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yota Kojima",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/smarthr_jp",
@@ -16294,7 +16970,8 @@
       "jstartup-smarthr-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-kufu"
   },
   {
     "id": "plugandplay-swell",
@@ -16489,7 +17166,7 @@
   {
     "id": "plugandplay-xcura",
     "source": "plugandplay",
-    "name": "株式会社xCura",
+    "name": "xCura",
     "description": "xCura alleviating pain and anxiety of people with the help of technology and the product therapy VR.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vk0qr5niqmy4qbrkyute_bB2iz95?Expires=1776785665&Signature=oEgIZi6bF8p2AhEO7h2PrJCUfMyVwWN0q7rzSG2VqqERnZK64uavm0Sg6L6w-j-Kfu2rTOcu9XRS0bSWdIWb9HTC-QgGCfWg5h2RhzL46AwVUH0xpCsGmtNSjA1QB5UZG3CqVA7mzgAxgqFwD9kO69vQ3jT0fn4v1Wh7UmzXgMRPOBXytV-235970GopIimDaXP-paF0KUFFkU8Nj9Bu5gJJzkLiAAETpO1Qlbggwh7Y8MSCWYi-dGUFitb~CQ589PBqgjCSBTXdeS9qKBK6Hhb937VW4FlrYuD7-aLn0oNrrRqr1qIiS~VSE3oVBdaXjhJlhwEWAcilfv9nHYI7ZA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://x-cura.com/",
@@ -16603,7 +17280,7 @@
   {
     "id": "plugandplay-unknown-agrodesign-co-jp",
     "source": "plugandplay",
-    "name": "株式会社アグロデザイン・スタジオ",
+    "name": "アグロデザイン・スタジオ",
     "description": "AgroDesign Studio conducts research and development of pesticides using active ingredient compounds.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/gj1zkh7i9y7vg90kqrkc_bMI5lyl?Expires=1776785851&Signature=bXAsVTRtSmZMCnnrY1dfe-~mtJPC74pNVItmXJQOPIt3TWVl1QwknOB1GId9Jemp6NkCWMDhiWh9SHORkQq61TXIgQVHmnzsZRvqA3uP9mlw-muG95DtLBR0D8aitKhfhGPGtDyfI-34KTGgQVehR3OY13Pk7ImzVYuDEvEhXyRzBwxKduPRVQLi3AqmkUf2XcgwjbtftkgvnlA2oVZJNOXREaluOlflVSmezfBNf4fCzTpK2zlm34FcPSrF7ycoycY1CG8KaOppwXq~148Mwq4UDnaqqind0XM0XGAwkO3qVSHi4wxlVfDukbvJtzPBtzQj4Tms45yebVK7fzZJyw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.agrodesign.co.jp/",
@@ -16641,7 +17318,7 @@
   {
     "id": "plugandplay-unknown-integrity-healthcare-co-jp",
     "source": "plugandplay",
-    "name": "株式会社インテグリティ・ヘルスケア",
+    "name": "インテグリティ・ヘルスケア",
     "description": "Integrity Healthcare an online medical system that mainly complements face-to-face treatment.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.integrity-healthcare.co.jp/",
@@ -16679,7 +17356,7 @@
   {
     "id": "plugandplay-unknown-wellnas-biz",
     "source": "plugandplay",
-    "name": "株式会社ウェルナス",
+    "name": "ウェルナス",
     "description": "Wellnas originated in order to make use of the research results on food functionality of the Faculty of Agriculture.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://wellnas.biz/_wp/",
@@ -16869,7 +17546,7 @@
   {
     "id": "plugandplay-unknown-corp-oishi-kenko-com",
     "source": "plugandplay",
-    "name": "株式会社おいしい健康",
+    "name": "おいしい健康",
     "description": "Oishi kenko is a healthcare business through food as a philosophy so that everyone can eat delicious forever.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/9ccef46a446fc8fddaab_sSIX2d0?Expires=1776786323&Signature=mE8WDh4pNrrQAy7Q1XbjaCL7S-8ZDnQd0vc~h-uk8rZaZdx9p9E2ENEnXHWOzJ1oBmkJ7F7VdQ9ALeqvZsUutV-9ynZsEZYn8jMjGScX1vCEsuKM5ebPkAL9WSi1lo5KdMcCDyHkAat7NkpXsacBqKm70DjW7cZXWDN-zAA6fzyf9gi6FykfqG33OannD0TWwH4AAHhD2BlMQhiaY7IMW9KZskR~zQXf~xp59TlPcNti~mtDXE7HXIvlDxmtJm8ARQBAwcxscVYdt1Q7~qSKzVrKyDR6A16aUzpRdZ1gEsTkiu6bN3F~OM2sC-kjJ8Fbg195lioKsQTHigQ1uM~jGA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://corp.oishi-kenko.com/",
@@ -16927,7 +17604,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yutaka Nakao",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Satoshi Ebihara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Nakagawa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shingo Ito",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/kakehashiPR",
@@ -16949,7 +17647,8 @@
       "jstartup-kakehashi-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-kakehashi"
   },
   {
     "id": "plugandplay-kanamic-network",
@@ -17258,7 +17957,7 @@
   {
     "id": "plugandplay-unknown-zest-jp",
     "source": "plugandplay",
-    "name": "株式会社ゼスト",
+    "name": "ゼスト",
     "description": "Marketplace for Home Healthcare - Family Belongs Home",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ij13xxprczswb3u6icvw_WbpNjmG.png?Expires=1776787188&Signature=Ym7iMvOo8Y6mm9SLgmWN74C6uSbpSd~5jAD7Bi8xJ~S4WU7ZZ0YVXsMxgz6gIL6Dfe8yORasHPbHEEdfZD9kMhBRDL6yxltLeL7bW2o8xsacJid6VimRGU8KUxUDe0Z4b5GG855eERPlblJxpOcBgM5D5PtEAjpIqFX6fbBf3GUyvNtiFcRvqMVnnVn6izac637EapGNhce5u6~vHqogQ~fbhn~m8VBTTbZ2rwMhS2DiKbjaHERZ2D4Schw57Dxp33wFqg1vyh95Sufph6CDqBU46efBq85JwyZIM2Fk8bvbayEcZ75ENpRvrZlmsohDMc13xTM~teraS58YqL~TBQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.zest.jp/",
@@ -17600,7 +18299,7 @@
   {
     "id": "plugandplay-unknown-fundoshibu-com",
     "source": "plugandplay",
-    "name": "株式会社バディトレ",
+    "name": "バディトレ",
     "description": "sale and promotion of traditional Japanese underwear bundo",
     "logo": "https://cdn.playbook.vc/media/thumbnails/f4f2758e2fdd5a87802b_162B8Gb?Expires=1776787773&Signature=dRhp55uf4~EAofNGSHfVSp1NnRCZo~IEs-Og315I7yCGnUvovgS0xi14zNlu~XOouZ2s8BNsc~ItD520aVLXp95HUbhZuDc0sUuq~Qw3WTW4Try8-9uxbk~nPpI359mw6zf7BBhVf5US2crNCXAquvRrBEEqyOuI5UpxcmVpfclC~CwcUKWfIke8W3qmdlU244C9aIS~5FsEOu3BBuPbOGGtMgnE9OBGJA68gyrSxyskKlBNsnjoOd5SPWdKtLJnbvWnTrI1~3F8aNyO~CihJwp27iaSSJPNVMwPkVIZF1vJ7xZzKLXI~OOhlBcvg76f-hX0IfUE8d1sTBryOgXFOg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://fundoshibu.com/",
@@ -18023,7 +18722,7 @@
   {
     "id": "plugandplay-unknown-macromill-com",
     "source": "plugandplay",
-    "name": "株式会社マクロミル",
+    "name": "マクロミル",
     "description": "MACROMILL (recently merged with MetrixLab) is a of insights and analytics solutions through 27 offices worldwide.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/3591bc9378849832f7c164480caad019_H4jsLTT.png?Expires=1776788294&Signature=bG8a-RGbcMzQ-i~awly5mQm0-S8aukfgog~XW-PtsFjulFjj1efq1fMopVOlkFgNatqy1rKvs6KdSS4QbjiJElO4mwuooxjkSEW-wAXijr-XnvmgG91JHmV6U3tkAOeHoiVyPKvPaw92x7dmg2hRzTFSH1oCrL0Ybh-XsIFHQiN8CmL9BQsDI0O7jEtZ1niIqK8L-I~uIlbbmWOm1fAygcpmgBqkwhp2Uk4YpWq-8GtkzII8g4DkSOXW~YqKu5ROpUkD5uSrwVAMexwbsidHUih4nYa0eyw~CNZIH9z6cXLOCbqxLxNLCg0HqM8PYg-k5ETyC9-B2o3zcAjKv8RxTA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.macromill.com/",
@@ -18370,7 +19069,7 @@
   {
     "id": "plugandplay-unknown-lafool-co-jp",
     "source": "plugandplay",
-    "name": "株式会社ラフール",
+    "name": "ラフール",
     "description": "lafool is a health care company.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.lafool.co.jp/",
@@ -18484,7 +19183,7 @@
   {
     "id": "plugandplay-unknown-lmi-ne-jp",
     "source": "plugandplay",
-    "name": "株式会社リンクアンドモチベーション",
+    "name": "リンクアンドモチベーション",
     "description": "Link and Motivation specializes in providing IT consultancy services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rylmvlorr0qc67xda6ea_7gLBzaq.png?Expires=1776788725&Signature=a~LtXqnu0n~F0cMuQKIxqv1D-vbr-XfIh~NKzjGaacccrPzyGRk0hd-r9Aj7w2h9FHYNfDZGU6zI~CSU9G9XQz40k6RX6F6OhvTDnBgWl8bk3J68iEZpZbnS7wTPe4VpGjYU1PeKx3t3WBEbuW1mBN6ZDmwmIU6KuqHRR4wba~bUOR0AkimElA5P72aodrDS2KpQnFzT~JsssTh5C9t7HWqSie1qpD-lnz87Qofid85OyIO0o-sTkFw16c2Sg2YLiQ0bNrLaV7OmboY4B76KHjfohh1Gu5r-cINlJsxccin5EXB46wHZGoJmzsKjqAvXNJiM-iFtlvzNP67TPnY-vg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.lmi.ne.jp/",
@@ -18636,7 +19335,7 @@
   {
     "id": "plugandplay-unknown-snbl-co-jp",
     "source": "plugandplay",
-    "name": "株式会社新日本科学",
+    "name": "新日本科学",
     "description": "Shin Nippon Biomedical Laboratories (SNBL), was founded in Kagoshima as Japan’s first contract research organization in 1957.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ve5zdngutxytk2teehr7_DJiq026.png?Expires=1776788991&Signature=YVnp3XX3tORncnIS8DfZfHf7tTuwV-8c6ahPZPHtWqLhEJK~R0VAZnTBdhdfUF9tM9fuoq8KYe4PK-6-HO24aihRJjxedvdlWEgtZIbelVgIrrBPTLVopBjz-WjbAsQ9gGT-qcIpAQl~RULJZVg4ZNPiSY1NYFPTM2cdCdXGPf0f5XZbWusyd7pbhib1OEBiXUz2MsNjopEOtJR~li4rhCCiieK13qqGDoXdAsdabDOPoIbid3mkKqmD1X-JU4pd3eGEHV-nEDXD3v9VU~CMAzUTdUPYcPSjCKf~6~POW3HDiQIGqKIjhq58gOUXURRMq0mZvx5H6fN~URSPXw7bNQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.snbl.co.jp/",
@@ -19206,7 +19905,7 @@
   {
     "id": "plugandplay-unknown-progresstech-jp",
     "source": "plugandplay",
-    "name": "プログレステクノロジーズ株式会社",
+    "name": "プログレステクノロジーズ",
     "description": "Progress Technologies will pursue technology together with engineers who love to be excited and create products and services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/dna0yw69qwm9pn3zei4n_JeOEVcb?Expires=1776789455&Signature=jhRYDvJVvex9oWfJET8IIJS5dBWME0FcEmrj8BUX-4ic5Q-hmFEZR04~oSsC~Yt0b7nhVt9B1WiSsaTP1MnoX2wObRbhfrey0phJd6VZehvdTw9NzysR~yXGFdQUVub30Rw5Rv~sGmTOuwlVU3lhojjwb-ZhFudZv8wr0stPW1gaWQZaqqSw9~I8p82z~oya4La18CXqD5Zi3sOSkd3chTdT-q5GSeTogn-5genl0o287PSAsLLzO8JWhXokRs2p~Lo7qTlB8YDI5a73KdgHVZB3sBaZn3kqDDq1fXCWT~Ari-Tj64OuRzb5UaO8k1HCl~7SGseUwsQ3iOq6zHXhrA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://progresstech.jp/service/robot.html",
@@ -19966,7 +20665,7 @@
   {
     "id": "plugandplay-unknown-simplex-q-com",
     "source": "plugandplay",
-    "name": "シンプレクスクオンタム株式会社",
+    "name": "シンプレクスクオンタム",
     "description": "Simplex Quantum conducts research and development of AI-based solutions in the healthcare field and operates the SQ-bar service.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/qj0nubvnwbr4qlmrkcrn_h4norb3?Expires=1776789793&Signature=TD4y6EAVtir9wQbK5~aAb2z-BvYcRP-rCZT8SUsd~EOz-kP8QT7nQ3FueKrnlmx6dwDjMeMHmKGS~63yG7J8EixYpiGKw6~wLRaKjEANPK4JIyhZfI22WWF-gPLRFDuRWIZVh2L6Rwe8Eugr2qUnCku44l8D7IgQ0adQxhDX9EFMgJ50~GNXdYtwbLpumbU8k61K~B89cw9IvHKnimnLUBOIAg4kUP3V2W2JgbIarNRWUtoGjKhbVkfs99aFOV6C6AGtcrPONmoZzs1P3uNBBzYe4UVuzRFh8JBuTn7Mkkc7qyLqT6uGe-JXbXDUoNzDGYV5MgSPpg4pxPFo8nqMrg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://simplex-q.com",
@@ -20194,7 +20893,7 @@
   {
     "id": "plugandplay-unknown-marine-nf-com",
     "source": "plugandplay",
-    "name": "株式会社マリンナノファイバー",
+    "name": "マリンナノファイバー",
     "description": "Marine nanofibers are ultrafine (10-20nm) chitin nanofibers made from the shells of crustaceans such as crab shells.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.marine-nf.com/company",
@@ -20422,8 +21121,8 @@
   {
     "id": "plugandplay-unknown-qff-jp",
     "source": "plugandplay",
-    "name": "株式会社クォンタムフラワーズ＆フーズ",
-    "description": "中性子線とAIによる高速品種改良技術を提供し、非遺伝子組換えでの食料増産と脱炭素社会を推進",
+    "name": "クォンタムフラワーズ＆フーズ",
+    "description": "Breeds plants faster with neutron beams and AI, without genetic modification, for more food and less carbon.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/z261ihez6mwhvbaexgl3?Expires=1776790429&Signature=U82GJTVcgpJwT6kHwpmqjLkv-b2W4PrCDTFvz7wobMX3lV~RpQimKqiAgZOzBFeb7m1UkKZTDwC9wzzj9w6UBf9zQE2yV3-ieOy8GpfaNEy2kCOBiALmqXHB92DgCBYjhBisZR0FuvAiAz05uB6TupMrcLlhQrthbiI3YuoNCVzAy0aEk3-n~DS3YeSY-t4cHTaX4Q4z9P3fA4lkHcUHFSxIVVcI~x0Z7RBVNxf72iB0GMwRDB2QC7~KV44bzGgSgLGdaVqGqxzdi2YRzus06I4VVYyQzL9DQpDebMI7uun~iVa5QhZ5IkYKNbxIWyTW-NgHaJQHREJcK-fDd8RsdA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://qff.jp/",
     "location": "Japan",
@@ -20454,13 +21153,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "中性子線とAIによる高速品種改良技術を提供し、非遺伝子組換えでの食料増産と脱炭素社会を推進"
   },
   {
     "id": "plugandplay-flora-discovery",
     "source": "plugandplay",
     "name": "Flora Discovery",
-    "description": "腸内フローラ検査など10種類以上の疾患リスクを測定する検査サービスを提供",
+    "description": "Tests such as gut flora analysis that measure the risk of more than ten diseases.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/PreMedica-1514.png?Expires=1776790441&Signature=P5mqElfOvj0Iae~BHMKmfxRdRU2KRzH1OTbW8fA9L~mpzl7rjkouCtlGOOj63sWrm9Ug0kQOyXZjGhd6tvhXVTnP96xWzIWJWAX6h5mSYfnj2sKC9DEhEVizqvXqGiHNAZAK60yAGdt77EUD9OKAdt6pSfJQSB-UqBKiFsn-zJ8M4N-zyCSPQ61VazGGQClmWFrmVqMjd4kHvl8MrPDWPnBQiG9dyP~wDXGmmOoZlk~BmNr8paUjh53YrTn5QaVxqTpR7C6kPVXKmywIpRHLOkfkEUM9pupNXEt3p-0MrwqAOTMQnDqLKL2C73mZ1D1HIeP-cVQbdBc-PpHSt8hYuQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.premedica.co.jp/",
     "location": "Japan",
@@ -20492,7 +21192,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "腸内フローラ検査など10種類以上の疾患リスクを測定する検査サービスを提供"
   },
   {
     "id": "plugandplay-pittan",
@@ -20720,7 +21421,49 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-10-10",
+        "title": "A Study to Determine the Flow Changes And/or AHI Reduction When Stimulating Two Targets (neural And/or Muscular) for the Treatment of Obstructive Sleep Apnea in Adult Subjects",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06635265"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-10-04",
+        "title": "A Study to Investigate the Feasibility and Respiratory Effects of Stimulating Two Functional Targets (Neural and/or Muscular) for the Treatment of Obstructive Sleep Apnea",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06627127"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-05-16",
+        "title": "Proof-of-Concept Study to Determine the Flow Changes When Stimulating Two Neural Targets for the Treatment of Obstructive Sleep Apnea",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06415981"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-28",
+        "title": "Evaluation of the Effects of Hypoglossal Nerve Stimulation in Humans With Obstructive Sleep Apnea",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06283017"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-02-28",
+        "title": "Evaluation of Hypoglossal Nerve Stimulation in Humans With Obstructive Sleep Apnea",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06283030"
+      }
+    ]
   },
   {
     "id": "plugandplay-syd",
@@ -20796,7 +21539,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-02-25",
+        "title": "MOTION Clinical Trial",
+        "step": "Study",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06843980"
+      }
+    ]
   },
   {
     "id": "plugandplay-turn-biotechnologies",
@@ -20956,7 +21709,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-26",
+        "title": "Beginning Radiation Immediately With GammaTile at GBM Excision Versus Standard of Care",
+        "step": "Phase 3",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07195591"
+      }
+    ]
   },
   {
     "id": "plugandplay-medigle-medigle-jp",
@@ -21073,7 +21836,24 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-09-18",
+        "title": "Magenta blast",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261736"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-03-11",
+        "title": "Performance Assessment of the MAGENTA Blast Algorithm for Embryo Prediction",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07464275"
+      }
+    ]
   },
   {
     "id": "plugandplay-kernel",
@@ -21110,8 +21890,18 @@
       "state_province": "Japan",
       "country": "Argentina"
     },
-    "country": "Argentina",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-19",
+        "title": "Prediction of REsponse to Depression Interventions (Accelerated rTMS) Using Clinical and TD-fNIRS Measurements",
+        "step": "Study",
+        "status": "terminated",
+        "url": "https://clinicaltrials.gov/study/NCT07294924"
+      }
+    ]
   },
   {
     "id": "plugandplay-isha-health",
@@ -21539,7 +22329,7 @@
     "id": "plugandplay-liquid-mine-inc-liquidmine-co-jp-3",
     "source": "plugandplay",
     "name": "Liquid Mine, Inc.",
-    "description": "Whole Genome Sequencing （WGS）を活用した、白血病患者の遺伝子変異解析及びモニタリング。特に、病状進行把握のための検査を骨髄穿刺（太い針 + 毎回入院が必要）→ 腕からの採血に代替する。",
+    "description": "Uses whole genome sequencing to analyze and monitor mutations in leukemia patients, with a blood sample from the arm in place of a bone marrow puncture.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Liquid_Mine_cover.jpeg?Expires=1777548306&Signature=VZSOCVcviJjDNDB8S~MoWrsrXGv30ZLermrTi4EgrDggLDmsP7knHzNDgTd1GuDGlzddOzgwi2b5~X789HbLbW6LCVL0gkhEtx2UyjcUbCnnvVt8bpxsNyqIDNnCFvFKjsDla-HqVLCUM3fioUFow~MRLPQu5lQC2OU5aqczkGytgZXo37Hc9C2VNJ5NFWUALaWzzyG~~hBL-5v23fyr7-pp-upJWzHjK6oc8gHPQre~3ZyHQXvjy8T9hTquFjEzeFdq35Q~OgxIIf14c2YS1d84WPMJ6AEiuXE9wKigT3xQq3EJoT9GGgswa28~zcf4cjhjAljpb3QivDWxuHH8aA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.liquidmine.co.jp",
     "location": "Japan",
@@ -21572,6 +22362,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "Whole Genome Sequencing （WGS）を活用した、白血病患者の遺伝子変異解析及びモニタリング。特に、病状進行把握のための検査を骨髄穿刺（太い針 + 毎回入院が必要）→ 腕からの採血に代替する。",
     "sameAs": [
       "plugandplay-liquid-mine-inc-liquidmine-co-jp",
       "plugandplay-liquid-mine-inc-liquidmine-co-jp-2"
@@ -21583,7 +22374,7 @@
     "id": "plugandplay-medigle-medigle-jp-2",
     "source": "plugandplay",
     "name": "Medigle",
-    "description": "地域医療連携促進を目的とした病院向けのCRMソフトウェア等の提供",
+    "description": "CRM and other software for hospitals that helps local medical providers work together.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vgnzv0x5y3mvphf2bwho?Expires=1776791097&Signature=S7Om0-wQ3aFhnmHsn7fvbYdFQA06bR~MOZJS6PDlbHERqBBj1akqjjxxg~azcRGysjC1dBoQoylOYjdFEvJKQ~C52QHubdiuXs8gYm9GDtczGtnwq8c7uXk33mXe0VoZ9Vkmut7U9USDEOYRY88eF3v-K8L8ojS3pLyMkRc22v1pTCXnRaPLOt2qxjEEb-ZaCfAM7-QxuBj~3DzGXoTUFW6rnNtVALvGbINWIGJQQRg312OZ3bkBuiYd7GggWxuj0aQu7c~p5NJNj-VH7uoSJRIjQlw-o7xquAb9iWwTkbSnkjk40dZT2iB6FN9hxyCcN7ZHjlZUUkxmGGzz9SW~6A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://medigle.jp/",
     "location": "Japan",
@@ -21616,6 +22407,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "地域医療連携促進を目的とした病院向けのCRMソフトウェア等の提供",
     "sameAs": [
       "plugandplay-medigle-medigle-jp"
     ]
@@ -21623,8 +22415,8 @@
   {
     "id": "plugandplay-hitotsu",
     "source": "plugandplay",
-    "name": "HITOTSU株式会社",
-    "description": "医療機器管理DX",
+    "name": "HITOTSU",
+    "description": "Digital management of medical equipment.",
     "logo": "https://cdn.playbook.vc/media/null-logo_KrJhEwP.png?Expires=1780282325&Signature=Q719haF~r-o9AOPgHB~ImmgoNBGpzB1KXVpO9dwzJrOWBv-RXMbEdl8KUB4fougeUKCC2L3rnRKt3SEKRjJrUpEPDoUr2u8sz43cbhaSYq8y0Ids8xG4-SqzazZGJxH8BQhC79cnUlXpTl5dyXLnWp7YbfXw6i3D3B3-MGAl0zFTnhDRUKO60DhledmDwhxolh1ZZDbx8IlWVuysPtXuOxN6L-VW686pQGy7Kfo76mvJ3EsLVWBzYA2JEZTgymlvuGpyKCUGpWNgv2M8B8H2n6aK9IQvLSeLDz9ZSU-nd-pQ4MyD3K0EZY0TWubkwN-bj-nuwgL7aUIavmTaAwWTWA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "",
     "location": "Japan",
@@ -21655,13 +22447,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "医療機器管理DX"
   },
   {
     "id": "plugandplay-unknown-sennotx-com",
     "source": "plugandplay",
-    "name": "株式会社センノ・セラピューティクス",
-    "description": "ヒトiPS細胞由来の肝前駆細胞を活用した急性肝不全に対する細胞治療の開発",
+    "name": "センノ・セラピューティクス",
+    "description": "Cell therapy for acute liver failure with liver progenitor cells made from human iPS cells.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/a96c7746e243-2503_sennotherapeutics_logo_yoko_color.png?Expires=1780325715&Signature=TLsvcN3jm4cAIbkxFRsaKvnjctBrOohpAdtwKaul7~L5V8STrodkv6n2PWRPAn6BJka59WYyB~9ikH9ksG1ySwVJkkWCJiL4VNotqlfQj7EhnwrkiR0fmXfvChiJyR7Q5MHzMkwT7Tlfi6JVbmz0RnHE04Paq80lmXipcM8acKMqZhiM9hJ2HG~xD31~u7v1gGilXywA3VY64ahoKBxXnTbIBHC0BKTLLLazxLznGiwKOFQcXfriBfaCL1RcU-iPWW5AcOEi6PpXr~M-7Wdr37i5qUU2rS2HKLTZY8dkCVQCxdiUMPLXJkvn3iuA0BxP2VU81Ob1gDexaSPWKvdsXw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://sennotx.com/en/",
     "location": "Japan",
@@ -21693,7 +22486,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "ヒトiPS細胞由来の肝前駆細胞を活用した急性肝不全に対する細胞治療の開発"
   },
   {
     "id": "cdl-16-bit",
@@ -21873,7 +22667,12 @@
       "country": ""
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-iaroca"
+    ],
     "rounds": [
       {
         "date": "2024-12-02",
@@ -21905,6 +22704,32 @@
           "European Commission"
         ],
         "url": "https://funding.tech.eu/deals/06954346-1C65-4756-9CB5-4F40322DC0EF"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-12-17",
+        "title": "SAVE-CATH Hemodynamic Validation Study",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT08000941"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-06-26",
+        "title": "Non-Invasive Hemodynamic Monitoring in Hospitalized Heart Failure",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07671742"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-06-08",
+        "title": "A Multi-site, Prospective, Non-interventional, Observational Data Collection Study in Patients Undergoing a Right Heart Catheterization",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07010562"
       }
     ]
   },
@@ -22149,7 +22974,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-08",
+        "title": "A Study of Zunveyl on Safety, Tolerability, Neuropsychiatric Symptoms, and Caregiver Distress in Alzheimer's Disease (RESOLVE)",
+        "step": "Phase 4",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07633470"
+      }
+    ]
   },
   {
     "id": "cdl-altay-therapeutics",
@@ -22174,7 +23009,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Ozes",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ali-ozes-9694621b/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1105af78f970befcd33feac20c237259355ec65d.jpg"
+      },
+      {
+        "name": "Osman Ozes",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/osman-nidai-ozes-ph-d-aa365b45/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/53505b379e81a9317bb391b5b16029909f0265a0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/69914567",
       "twitter": "",
@@ -22193,7 +23041,18 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@altaytherapeutics.com"
+    "contactEmail": "info@altaytherapeutics.com",
+    "foundersFrom": "yc-altay-therapeutics",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-10",
+        "title": "The development of a STAT3 inhibitor for lung scleroderma",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 299999,
+        "url": "https://reporter.nih.gov/project-details/10922280"
+      }
+    ]
   },
   {
     "id": "cdl-altis-labs",
@@ -22290,7 +23149,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oriana Papin-Zoghbi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/orianazh/",
+        "twitter": "https://twitter.com/orianazh/",
+        "bio": "CEO & Co-Founder AOA Dx Inc. Passionate about Women's Health.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/183d711521ab377ea1c7f07690be8ddb18d2a47f.jpg"
+      },
+      {
+        "name": "Alex Fisher",
+        "role": "Founder/COO",
+        "linkedin": "https://www.linkedin.com/in/alexanderjfisher/",
+        "bio": "Chief Operating Officer & Co-Founder of AOA Dx. Passion about improving women's health.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b7615143270cf5248ff11eb559dae53f66f701dd.jpg"
+      },
+      {
+        "name": "Anna Jeter",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anna-milik-jeter-88036329/",
+        "twitter": "https://twitter.com/anna_mj1",
+        "bio": "Chief Business Officer & Co-Founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c73025c81ec05af5c8f5be78c2fad4072892e205.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/aoadx",
       "twitter": "https://x.com/AOA_Dx",
@@ -22309,7 +23192,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@aoadx.com"
+    "contactEmail": "info@aoadx.com",
+    "foundersFrom": "yc-aoa-dx"
   },
   {
     "id": "cdl-applikate-technologies",
@@ -22953,7 +23837,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Marco Lobba",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/marco-lobba/",
+        "bio": "CEO and Co-Founder at Catena Biosciences. Marco completed his Ph.D. at UC Berkeley jointly between the labs of Matt Francis and Jennifer Doudna. When not starting a company or doing science Marco likes to backpack, rock climb, kayak, and just about any activity that involves not being inside.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b808d2c6d6a3082cdd7a058cf31eca372b76e4b.jpg"
+      },
+      {
+        "name": "Matthew Francis",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/matthew-francis-b5018a146?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BheGjvsiEQVaZjFM4Oe07YA%3D%3D",
+        "avatar": "https:///avatars/thumb/missing.png"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/catena-biosciences",
       "twitter": "",
@@ -22972,7 +23870,18 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "catenabio.com"
+    "websiteMovedTo": "catenabio.com",
+    "foundersFrom": "yc-catena-biosciences",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-17",
+        "title": "Advancing Site-Selective Multi-Payload HER2-Targeted Conjugates to Overcome Resistance and Boost Survival in Breast and Gastric Cancers",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1072102,
+        "url": "https://reporter.nih.gov/project-details/11408201"
+      }
+    ]
   },
   {
     "id": "cdl-cellbricks-gmbh",
@@ -23223,12 +24132,21 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "startx"
     ],
     "sameAs": [
       "startx-concha-labs"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-15",
+        "title": "Concha Sol Hearing Aids (CL-1001)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233747"
+      }
     ]
   },
   {
@@ -23254,7 +24172,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Akwasi Apori",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/akwasi-apori-465b5211/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aead751f8c7e0367eb128f8f71a16b8255cc7f2f.jpg",
+        "active": false
+      },
+      {
+        "name": "Kursad Araz",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/kursadaraz",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/67065f7e4c3f0fc03e853b3aa16cfb48bb290473.jpg",
+        "active": false
+      },
+      {
+        "name": "Samuel Tia",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/samtia/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de81784e531e00400bebab8b65511031d0328690.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/8775625",
       "twitter": "",
@@ -23270,7 +24210,8 @@
     ],
     "sameAs": [
       "yc-correlia-biosystems"
-    ]
+    ],
+    "foundersFrom": "yc-correlia-biosystems"
   },
   {
     "id": "cdl-cosm-medical",
@@ -23306,7 +24247,16 @@
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-06",
+        "title": "Gynethotics Pessary",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231786"
+      }
+    ]
   },
   {
     "id": "cdl-covira-surgical",
@@ -23449,8 +24399,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-03-14",
+        "title": "SpermAlign Sperm Separation Device",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232980"
+      }
+    ]
   },
   {
     "id": "cdl-decoy-therapeutics",
@@ -23511,7 +24470,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Clemens Tepel",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://linkedin.com/in/cltepel",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370497/t8yidfs8uqdgxzqpesqc.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Pedro Silva",
+        "role": "Co-Founder & CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofreiresilva/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370403/y4mbpy2bpjjdeswavozp.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/deepspin",
       "twitter": "",
@@ -23528,6 +24501,7 @@
     "sameAs": [
       "sosv-deepspin"
     ],
+    "foundersFrom": "sosv-deepspin",
     "rounds": [
       {
         "date": "2020-06-30",
@@ -23604,7 +24578,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Woytek Bartkowski",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/woytek-bartkowski-05835a10/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570652301/vyzxvccdczu3hihqbvks.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Mickey Pentecost",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/biofuturist/",
+        "twitter": "https://twitter.com/biofuturist",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570575623/mkr652o1vceaitatrhns.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/19064452/",
       "twitter": "https://twitter.com/diadembio",
@@ -23620,7 +24608,8 @@
     ],
     "sameAs": [
       "sosv-diadem-biotherapeutics"
-    ]
+    ],
+    "foundersFrom": "sosv-diadem-biotherapeutics"
   },
   {
     "id": "cdl-domore-diagnostics",
@@ -23768,8 +24757,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-27",
+        "title": "Evala Nerve Stimulator (EPNR002)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253536"
+      }
+    ]
   },
   {
     "id": "cdl-exogene",
@@ -23902,7 +24900,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mohamed Okasha",
+        "role": "Lead Scientist",
+        "linkedin": "https://linkedin.com/in/mohamed-okasha-35b9037b",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550259767/crvmvxkf1htaskztcdsk.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Abdallah El-Falou",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/aelfalou/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550259668/m8dzyfpozsr919zfauu7.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Youssef Helwa",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/youssef-helwa",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550259798/uz9lmcfl0dkhrtxmaovp.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Amr Abdelgawad",
+        "role": "COO",
+        "linkedin": "https://linkedin.com/in/amr-abdelgawad-951a3943",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1550259701/oyhki2v2fberysiuvsiu.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nerv-inc-/",
       "twitter": "https://twitter.com/NERvTech",
@@ -23921,7 +24945,8 @@
     ],
     "sameAs": [
       "sosv-fluidai"
-    ]
+    ],
+    "foundersFrom": "sosv-fluidai"
   },
   {
     "id": "cdl-fluoretiq",
@@ -24209,7 +25234,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-12",
+        "title": "A Prospective Analysis To Assess The Potential Use Of ECGio In Clinical Practice",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07405866"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-01-29",
+        "title": "Analysis of ECGio to Predict Coronary Stenosis Against a Mixed Reference Standard",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07375810"
+      }
+    ]
   },
   {
     "id": "cdl-human-in-motion-robotics",
@@ -24306,7 +25349,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rachel Bartholomew",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/rachelmbartholomew/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1756141476/yoeg5c2qhnodzdcpj9tc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hyivy-health/",
       "twitter": "",
@@ -24322,7 +25373,8 @@
     ],
     "sameAs": [
       "sosv-hyivy-health"
-    ]
+    ],
+    "foundersFrom": "sosv-hyivy-health"
   },
   {
     "id": "cdl-hypervision-surgical",
@@ -24385,6 +25437,15 @@
           "ZEISS Ventures"
         ],
         "url": "https://funding.tech.eu/deals/F5261206-DBF7-4B7B-977C-1FC6BC1D3759"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-24",
+        "title": "HyperSnap Surgical System (HSS)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250268"
       }
     ]
   },
@@ -24555,7 +25616,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Austin Walker",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rhonevc/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/31b4d58b82219670165b408b74f92a140dcffea3.jpg",
+        "active": false
+      },
+      {
+        "name": "Al Chin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/pub/albert-k-chin-m-d/16/2b8/371",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/667097ee274655249325e0e4987088069fc575e6.jpg",
+        "active": false
+      },
+      {
+        "name": "Tom Kramer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/pub/tom-kramer/7/a2a/582",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/daf03b4921759652a4872296408d0736376b84b8.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -24573,7 +25656,8 @@
     "sameAs": [
       "yc-innovein",
       "startx-innovein"
-    ]
+    ],
+    "foundersFrom": "yc-innovein"
   },
   {
     "id": "cdl-inso-biosciences",
@@ -24598,7 +25682,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Harvey Tian",
+        "role": "CEO & Co-founder",
+        "linkedin": "https://www.linkedin.com/in/harveytian/",
+        "twitter": "https://twitter.com/HarveyCTian",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1643227156/tjgfm5hnlbvlmxten51o.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Adam Bisogni",
+        "role": "CSO & Co-founder",
+        "linkedin": "https://linkedin.com/in/adam-bisogni-0b02231a3",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370516/fs9nbzwmp4agnhzeuivr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Harold Craighead",
+        "role": "Advisor",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370396/tfs9iga8rnxqt4o4nkck.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/insobio/",
       "twitter": "https://twitter.com/InsoBiosciences",
@@ -24614,7 +25719,8 @@
     ],
     "sameAs": [
       "sosv-inso-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-inso-bio"
   },
   {
     "id": "cdl-inteligex",
@@ -24794,7 +25900,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-09",
+        "title": "To studyJUV-161 Administered to Healthy Volunteers Undergoing Unilateral Lower Limb Immobilization (ULLI)",
+        "step": "Phase 1 and Phase 2",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07397468"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-04-09",
+        "title": "First-In-Human Study to Evaluate Single and Multiple Ascending Doses of JUV-161 in Healthy Adult Volunteers",
+        "step": "Phase 1",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06918925"
+      }
+    ]
   },
   {
     "id": "cdl-kheiron-medical-technologies",
@@ -24978,7 +26102,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mike Dooley",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/mike-dooley",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370366/jj8gdkucl3fyaiuhspju.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Nikolai Romanov",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/nikolai-romanov-8852871",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370534/e081lpoh5fbnelqskprx.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/labradorsystems",
       "twitter": "",
@@ -24994,7 +26132,8 @@
     ],
     "sameAs": [
       "sosv-labrador-systems"
-    ]
+    ],
+    "foundersFrom": "sosv-labrador-systems"
   },
   {
     "id": "cdl-leadoptik",
@@ -25019,7 +26158,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Reza Khorasaninejad",
+        "role": "CEO & Founder",
+        "linkedin": "https://www.linkedin.com/in/reza-khorasaninejad-52ab2329/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1646435828/oihvobd6jdeqa1vt15se.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/leadoptik",
       "twitter": "",
@@ -25035,6 +26182,31 @@
     ],
     "sameAs": [
       "sosv-leadoptik"
+    ],
+    "foundersFrom": "sosv-leadoptik",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-08",
+        "title": "Optical Precision Targeting for Informed Cancer biopsy (OPTIC)",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1477882,
+        "url": "https://reporter.nih.gov/project-details/11405793"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-12-19",
+        "title": "LIA-1 Catheter (542-1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251402"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-12-19",
+        "title": "LIA Console (542-7)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251730"
+      }
     ]
   },
   {
@@ -25060,7 +26232,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ryan Fobel",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ryan-fobel/",
+        "twitter": "https://twitter.com/ryanfobel",
+        "avatar": "https://res.cloudinary.com/hlsr7ls49/image/upload/v1603376576/gi0ozri0nz5s0jxbhziz.jpg"
+      },
+      {
+        "name": "Keith Pardee",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/keith-pardee-bb46783",
+        "avatar": "https://res.cloudinary.com/hlsr7ls49/image/upload/v1603376469/oo45c12gochzylmxfbkm.jpg"
+      },
+      {
+        "name": "Aidan Tinafar",
+        "role": "Co-Founder and CEO",
+        "linkedin": "https://www.linkedin.com/in/aidan-tinafar",
+        "twitter": "https://twitter.com/Tinafar",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1588975925/jcejvmmuhpvntnee4crs.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/liberumbio",
       "twitter": "https://twitter.com/LiberumBio",
@@ -25076,7 +26269,8 @@
     ],
     "sameAs": [
       "sosv-liberum-bio"
-    ]
+    ],
+    "foundersFrom": "sosv-liberum-bio"
   },
   {
     "id": "cdl-lightspeed-microscopy",
@@ -25256,7 +26450,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-02",
+        "title": "LUMENS-1 Canada Early Feasibility Study Clinical Investigation Plan",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07259018"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-07",
+        "title": "Lumens-1 eu efs cip",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06761365"
+      }
+    ]
   },
   {
     "id": "cdl-magellan-biomedical",
@@ -25587,7 +26799,25 @@
       "plugandplay-nanochon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-04-21",
+        "title": "Nanochon Chondrograft First in Human (FIH) Early Feasibility Study (EFS) - Panama",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07542184"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-11-25",
+        "title": "Nanochon Chondrograft First in Human (FIH) Early Feasibility Study (EFS) - Canada",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07249489"
+      }
+    ]
   },
   {
     "id": "cdl-nanology-labs",
@@ -25684,7 +26914,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Roy Stillwell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/roy-stillwell-12448916/",
+        "twitter": "https://twitter.com/stillwell_roy",
+        "bio": "Roy Stillwell is the co-founder, CEO and chief engineer of NearWave, which he co-founded with Professor Thomas O'Sullivan in 2020. He has a PhD in electrical engineering, with a focus in biophotonics research. Originally from Colorado, Roy is a father, husband, technologist, gamer, boarder, and loves to build.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fa6d624bf89f9bd5f64732bdf206bc741ce339ef.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nearwave",
       "twitter": "https://x.com/NearWave",
@@ -25702,7 +26941,8 @@
       "yc-nearwave"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-nearwave"
   },
   {
     "id": "cdl-neobe-therapeutics",
@@ -25882,7 +27122,33 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-11-01",
+        "title": "A Retrospective Study to Validate BioEP as an Assessment Aid for Seizure Susceptibility",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06669364"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-08-09",
+        "title": "OASIS: RetrOspective Analysis on EEGs for Identifying Seizure Susceptibility in paediatrIcs Using biomarkerS",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06546410"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-04-09",
+        "title": "A Study to Assess utiLity of BIoEP as an Early Prognostic Indicator for Predicting Anti-Seizure Medication (ASM) Efficacy",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06354868"
+      }
+    ]
   },
   {
     "id": "cdl-neutrogen-therapeutics",
@@ -26509,8 +27775,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-12-06",
+        "title": "CDM Insights",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240680"
+      }
+    ]
   },
   {
     "id": "cdl-oxford-heartbeat",
@@ -27058,7 +28333,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Esma Dervisevic",
+        "role": "Senior Development Scientist",
+        "linkedin": "https://www.linkedin.com/in/esmadervisevicbiosensors/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370450/pnzptw4uaiounh4ohn0u.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Sahan Ranamukha",
+        "role": "Co-Founder & CEO",
+        "linkedin": "https://www.linkedin.com/in/sahanranamukha/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1643740044/vwosa3zdkm524nxttzy2.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Francis Steiner",
+        "role": "Co-Founder & COO",
+        "linkedin": "https://www.linkedin.com/in/francissteiner/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370452/xjmdelvxd7encvoqednu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Victor Cadarso",
+        "role": "CSO and Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/victorcadarso/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370435/ho6mv3kcamb8fhaxj0pc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/protonintelligence",
       "twitter": "",
@@ -27080,7 +28381,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "protonintelligence.com",
-    "contactEmail": "info@protonintel.com"
+    "contactEmail": "info@protonintel.com",
+    "foundersFrom": "sosv-protonintel"
   },
   {
     "id": "cdl-qsm-diagnostics",
@@ -27177,7 +28479,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Qasim Akhtar",
+        "role": "Business Development Officer",
+        "linkedin": "https://www.linkedin.com/in/qasimakhtar/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1570612951/l1eszxbxd87mn47tl334.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Chris Bullock",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/christopher-bullock-27a36670/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1580123919/y8c6yxbqn3bpqt4bxcc5.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Richard Fu",
+        "role": "Medical Director & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/richard-fu-14a79375/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1657370429/f0dvlyneesme3k9yyev9.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qvbio",
       "twitter": "https://twitter.com/QVBio",
@@ -27194,6 +28516,7 @@
     "sameAs": [
       "sosv-qv-bioelectronics"
     ],
+    "foundersFrom": "sosv-qv-bioelectronics",
     "rounds": [
       {
         "date": "2026-01-22",
@@ -27408,7 +28731,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Peter Francis",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/peterfrancis19/",
+        "bio": "Background in Mechatronics Engineering (undergrad) and surgical robotics (graduate-level). Engineer #2 at a medical robotics startup in the Bay area and worked on a CSA lunar rover.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2103b72c4e0a41062e302cd0e0fa4d507a87828c.jpg"
+      },
+      {
+        "name": "Matthew Kang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/matthew-kang/",
+        "bio": "I build stuff: MedTech, ML/CV, robots",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/afd54366ab433fb30f2e03f6af7e9f1e4b558365.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/revolve-surgical",
       "twitter": "",
@@ -27426,7 +28764,17 @@
       "yc-revolve-surgical"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-revolve-surgical",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-10-03",
+        "title": "Revolve Surgical System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243968"
+      }
+    ]
   },
   {
     "id": "cdl-safkan-health",
@@ -27605,8 +28953,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Canada",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-26",
+        "title": "Velacur One (LI-1100)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251728"
+      }
+    ]
   },
   {
     "id": "cdl-sonus-microsystems",
@@ -28269,7 +29626,17 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-01-13",
+        "title": "Dose Escalation and Expansion Study Evaluating ODC-IL2 in Adult Patients With Advanced or Metastatic Solid Tumors",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06770764"
+      }
+    ]
   },
   {
     "id": "cdl-tybr-health",
@@ -28294,7 +29661,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tim Keane",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/timjkeanejr",
+        "bio": "Tim Keane is a co-founder & CEO of TYBR Health. He has expertise in regenerative medicine and biomaterials and over 30 publications to support the science behind TYBR's technology. Prior to co-founding TYBR, Tim completed a Biodesign Fellowship at Texas Medical Center. He has a PhD in bioengineering from the University of Pittsburgh and completed post-doctoral fellowships at Imperial College London.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3acd5df96699ada6ba435dea5e9a212e6b4fbe06.jpg"
+      },
+      {
+        "name": "Alex Smith",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/palexsmith/",
+        "bio": "Alex is a cofounder and TYBR’s CTO. He has a BS and MEng in Biomedical Engineering from Texas A&M University and a PhD in Mechanical Engineering from University of Houston. He has nearly a decade of experience in medical device development for dialysis access, vaginal dilators, and ventricular assist pump design. At TYBR, he prototypes the delivery system for ECM spray, plans studies, and manages manufacturability & cost control of the delivery device.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/48d909f471625089b950c1ce229144209c405c6c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/tybr-health",
       "twitter": "",
@@ -28314,7 +29696,17 @@
       "plugandplay-tybr-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-tybr-health",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-06-06",
+        "title": "TYBR Collagen Gel",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250109"
+      }
+    ]
   },
   {
     "id": "cdl-unravel-biosciences",
@@ -28350,7 +29742,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-02",
+        "title": "Rett REVOLUTION Trial: An Exploratory Evaluation of the Safety and Efficacy of Vorinostat in Rett Syndrome",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07150013"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-09-02",
+        "title": "An Exploratory Evaluation of the Safety and Efficacy of Vorinostat in Pitt Hopkins Syndrome",
+        "step": "Phase 1",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07150026"
+      }
+    ]
   },
   {
     "id": "cdl-virocarb",
@@ -28487,6 +29897,24 @@
           "Private investor"
         ],
         "url": "https://funding.tech.eu/deals/E6025B43-4664-491A-9955-6596E7E79917"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-11-06",
+        "title": "Hypothermic Kidney Machine Perfusion With Omnisol",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07920926"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-08-28",
+        "title": "Hypothermic Machine Perfusion With Omnisol of Deceased Donor Kidneys Prior to Transplantation",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07792317"
       }
     ]
   },
@@ -28674,7 +30102,7 @@
     "id": "startx-alixia",
     "source": "startx",
     "name": "Alixia",
-    "description": "",
+    "description": "Targeting the Tumor Ecosystem to address cancer drug resistance.",
     "logo": "https://startx.com/system/companies/logos/000/000/916/medium/Logo-04.png?1696973271",
     "website": "http://www.alixia.com",
     "sourceUrl": "https://startx.com/companies",
@@ -28693,7 +30121,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Olof Mollstedt",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/olof-mollstedt-95b4a1/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/56244742a9432a1e8ccb215b0bd26d98230bea8e.jpg"
+      },
+      {
+        "name": "Helen Chen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/helen-y-chen-7951641/",
+        "bio": "Cancer & aging researcher | entrepreneur| mentor |",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dcfd0dfa105260c79bd854eac50dc82cda36da04.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/alixia-therapeutics",
       "twitter": "",
@@ -28712,7 +30154,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@alixia.com"
+    "contactEmail": "info@alixia.com",
+    "foundersFrom": "yc-alixia"
   },
   {
     "id": "startx-apostle-inc",
@@ -29277,7 +30720,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Liza Velarde",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/lizavelarde/",
+        "twitter": "https://twitter.com/liza_velarde21",
+        "bio": "Co-Founder and acting CEO at Delee Corp. Velarde has been responsible for the development and execution of the company's strategic plans. Velarde's outstanding work has been highly regarded by international institutions such as Cartier Women's Initiative Awards and WeXchange (from the Inter-American Development Bank). She also lead and supervised the development of the Zen FluidicsTM scientific line, a group of products that enables researchers to develop their own microfluidic applications.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3fc7f37e65c672c0830a8b4317008838a8ddebde.jpg"
+      },
+      {
+        "name": "Alejandro Abarca-Blanco",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/alejandroabarca",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5cb50dbc32e479e507c7d69201bd6b7bf5c9ed56.jpg"
+      },
+      {
+        "name": "Juan Felipe Yee De León",
+        "role": "Founder",
+        "linkedin": "https://mx.linkedin.com/in/juan-felipe-yee-55107a5b",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85a63ebcc27be009e3e88f32a8a52c7ade4a94e9.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/35691474",
       "twitter": "https://x.com/deleecorp",
@@ -29295,7 +30759,8 @@
       "yc-delee"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-delee"
   },
   {
     "id": "startx-deliberate-ai",
@@ -29337,7 +30802,7 @@
     "id": "startx-dorian-therapeutics",
     "source": "startx",
     "name": "Dorian Therapeutics",
-    "description": "",
+    "description": "New therapeutics to rejuvenate tissue and treat age-related diseases",
     "logo": "https://startx.com/system/companies/logos/000/000/732/medium/Dorian_logo_MBC.jpeg?1558063845",
     "website": "http://www.doriantherapeutics.com",
     "sourceUrl": "https://startx.com/companies",
@@ -29356,7 +30821,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maddalena Adorno",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/adornomaddalena",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3397ba70f7ec0a6795de85051d1da29ba833e0c7.jpg"
+      },
+      {
+        "name": "Benedetta di Robilant",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/benedetta-di-robilant-a196ba15/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da0498b09a6d009d4d9e0dfe14223c21bb2b17ba.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/doriantx",
       "twitter": "",
@@ -29373,7 +30851,8 @@
     ],
     "sameAs": [
       "yc-dorian-therapeutics"
-    ]
+    ],
+    "foundersFrom": "yc-dorian-therapeutics"
   },
   {
     "id": "startx-elidah",
@@ -29408,8 +30887,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-01-23",
+        "title": "Elitone for Men",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253285"
+      }
+    ]
   },
   {
     "id": "startx-emme",
@@ -29775,7 +31263,7 @@
     "id": "startx-genapsys",
     "source": "startx",
     "name": "GenapSys",
-    "description": "",
+    "description": "GenapSys has developed a novel DNA sequencing technology and detection system for applied genomic testing and medical sequencing.",
     "logo": "",
     "website": "https://www.genapsys.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -29996,7 +31484,7 @@
     "id": "startx-humandx",
     "source": "startx",
     "name": "HumanDx",
-    "description": "",
+    "description": "The Human Diagnosis Project.",
     "logo": "",
     "website": "https://www.humandx.org/",
     "sourceUrl": "https://startx.com/companies",
@@ -30015,7 +31503,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jay Komarneni",
+        "role": "Founder/CEO",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aa8cf47dc7946feccac70f36fb31e769c6698bc4.jpg"
+      },
+      {
+        "name": "Irving Lin",
+        "role": "Founder/Team Member",
+        "linkedin": "https://www.linkedin.com/in/irvinglin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/45a31c22b09026f796896efae5b37e3df9f15843.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -30032,7 +31533,8 @@
     ],
     "sameAs": [
       "yc-human-dx"
-    ]
+    ],
+    "foundersFrom": "yc-human-dx"
   },
   {
     "id": "startx-hyalos-therapeutics",
@@ -30074,7 +31576,7 @@
     "id": "startx-imprimed",
     "source": "startx",
     "name": "ImpriMed",
-    "description": "",
+    "description": "Precision medicine for pet cancer care",
     "logo": "https://startx.com/system/companies/logos/000/000/839/medium/imprimed_final-square-optimized-01.png?1677713121",
     "website": "https://www.imprimedicine.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -30146,8 +31648,39 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-11-07",
+        "title": "Fibresolve (with PCCP)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252041"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-07-23",
+        "title": "A fully automated tool for more accurate malignancy assessment in pulmonary nodules from chest CT",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 399112,
+        "url": "https://reporter.nih.gov/project-details/11179505"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-01-10",
+        "title": "ScreenDx",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241891"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-01-12",
+        "title": "Fibresolve",
+        "step": "De Novo granted",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN220040"
+      }
+    ]
   },
   {
     "id": "startx-isothrive-inc",
@@ -30189,7 +31722,7 @@
     "id": "startx-known-medicine",
     "source": "startx",
     "name": "Known Medicine",
-    "description": "",
+    "description": "Combining 3D cell culture & AI to translate drugs to clinical success",
     "logo": "https://startx.com/system/companies/logos/000/001/063/medium/Known_Medicine_-_Full_color_logo.png?1670258579",
     "website": "http://knownmed.com",
     "sourceUrl": "https://startx.com/companies",
@@ -30267,7 +31800,7 @@
     "id": "startx-lief-therapeutics",
     "source": "startx",
     "name": "Lief Therapeutics",
-    "description": "",
+    "description": "Wearable that helps you combat stress",
     "logo": "https://startx.com/system/companies/logos/000/001/008/medium/Logo_PNG_3x.png?1670258324",
     "website": "https://getlief.com",
     "sourceUrl": "https://startx.com/companies",
@@ -30286,7 +31819,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rohan Dixit",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/pub/rohan-dixit/33/3a8/545",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1510983351/ham4anlkaxgxzwjxznbn.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Nathanael Wolfe",
+        "role": "Co-Founder",
+        "linkedin": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1491975501/xjaveltlbxjlonz9ii6x.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Billy Frese",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/billyfrese",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1491975499/klgi1fqa9anyjdh950nm.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lief-therapeutics",
       "twitter": "https://twitter.com/getlief",
@@ -30302,13 +31855,14 @@
     ],
     "sameAs": [
       "sosv-lief-therapeutics"
-    ]
+    ],
+    "foundersFrom": "sosv-lief-therapeutics"
   },
   {
     "id": "startx-logomix-inc",
     "source": "startx",
     "name": "Logomix Inc.",
-    "description": "",
+    "description": "Logomix is a synthetic biology company, reshaping the landscape of human genome engineering. Its Geno-Writing™ platform enables precise engineering of Mb-scale genomic sequences within human cells, and thus facilitates the development of super-functionalized cells for the fields of cell therapy, regenerative medicine and any future cell-based therapies.",
     "logo": "https://startx.com/system/companies/logos/000/001/127/medium/220206_Final_logo_Logomix_2.png?1692344345",
     "website": "https://logomix.bio/",
     "sourceUrl": "https://startx.com/companies",
@@ -30387,7 +31941,7 @@
     "id": "startx-lucira-health",
     "source": "startx",
     "name": "Lucira Health",
-    "description": "",
+    "description": "Next generation infectious disease test kits",
     "logo": "https://startx.com/system/companies/logos/000/000/324/medium/Lucira_Health_Logo.png?1635368001",
     "website": "http://www.lucirahealth.com",
     "sourceUrl": "https://startx.com/companies",
@@ -30406,7 +31960,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Debkishore Mitra",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/debkishoremitra",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f7dd5d25bfd086d4fdf1d75520f770bc6636402c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lucira-health",
       "twitter": "",
@@ -30423,7 +31984,8 @@
     ],
     "sameAs": [
       "yc-lucira-health"
-    ]
+    ],
+    "foundersFrom": "yc-lucira-health"
   },
   {
     "id": "startx-medigram",
@@ -30448,7 +32010,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Chiu",
+        "role": "Founder/CEO",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f2ecc48fe64442f89b95922797979c4eb93ab16.jpg",
+        "active": false
+      },
+      {
+        "name": "Yuhao Ding",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/yuhaoding",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/87c3b8beb4ac60cc57cfd4f54cf7c9cfd96678ac.jpg",
+        "active": false
+      },
+      {
+        "name": "Stephen Oakley",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bf176cf712b740356c2f44f5670b9778090962b5.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/medigram-inc-",
       "twitter": "",
@@ -30467,7 +32051,8 @@
       "yc-medigram"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-medigram"
   },
   {
     "id": "startx-medwhat",
@@ -30545,7 +32130,7 @@
     "id": "startx-modulus-discovery-inc",
     "source": "startx",
     "name": "Modulus Discovery, Inc.",
-    "description": "",
+    "description": "We are a technology-driven drug discovery firm with offices in Tokyo and Boston. We are pursuing its proprietary portfolio of small-molecule discovery programs and collaborations through integration of its unique core biology insights, cutting-edge discovery platform utilizing supercomputers, and scalable networked operations. We are focused on the efficient delivery of breakthrough medicines for patients and their families with unmet medical needs in areas including oncology, chronic inflammation / immune disorders, and rare genetic conditions.",
     "logo": "https://startx.com/system/companies/logos/000/001/042/medium/Alivexis_Logo.png?1751565939",
     "website": "http://www.alivexis.com",
     "sourceUrl": "https://startx.com/companies",
@@ -30850,6 +32435,32 @@
         "url": "https://funding.tech.eu/deals/C3ED5A6C-8DED-493A-EC88-08D91092C887"
       }
     ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-05-02",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Anxiety in Adolescents",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06956105"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-05-02",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Improving Sleep in Visually Impaired Patients",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06956118"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-06-24",
+        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Major Depressive Disorder (MDD)",
+        "step": "Study",
+        "status": "withdrawn",
+        "url": "https://clinicaltrials.gov/study/NCT06470035"
+      }
+    ],
     "raiseSoon": {
       "months": 6,
       "chance": 10,
@@ -31069,14 +32680,30 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-06-05",
+        "title": "EyeBOX SNAP",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254086"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-04-04",
+        "title": "EyeBOX EBX-4.1",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242116"
+      }
+    ]
   },
   {
     "id": "startx-odoc",
     "source": "startx",
     "name": "oDoc",
-    "description": "",
+    "description": "oDoc is an app that connects you with doctors for video, audio and chat consultations.",
     "logo": "https://startx.com/system/companies/logos/000/000/683/medium/oDoc-Black-Logo-1032X282-01.png?1588385397",
     "website": "https://www.odoc.life",
     "sourceUrl": "https://startx.com/companies",
@@ -31400,8 +33027,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-01-17",
+        "title": "Prenuvo Body Composition",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242825"
+      }
+    ]
   },
   {
     "id": "startx-prescient",
@@ -31443,7 +33079,7 @@
     "id": "startx-probiusdx",
     "source": "startx",
     "name": "ProbiusDx",
-    "description": "",
+    "description": "ProbiusDx has developed an analytical platform that brings the unique integration of multiscale biological information to identify small and large molecules. This multiscale phenotyping can be performed in the background matrix directly, without sample preparation and in limited sample volumes to enable broad-spectrum and efficient longitudinal studies for preclinical therapeutic discovery and validation.",
     "logo": "https://startx.com/system/companies/logos/000/000/661/medium/probius.png?1584538396",
     "website": "https://www.probiusdx.com",
     "sourceUrl": "https://startx.com/companies",
@@ -31520,7 +33156,7 @@
     "id": "startx-quantumcyte-inc",
     "source": "startx",
     "name": "Quantumcyte, Inc",
-    "description": "",
+    "description": "Answers from every biopsy",
     "logo": "https://startx.com/system/companies/logos/000/000/710/medium/Logo_for_Bio.JPG?1749402757",
     "website": "https://quantumcyte.com",
     "sourceUrl": "https://startx.com/companies",
@@ -31539,7 +33175,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bidhan Chaudhuri",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/bidhan-chaudhuri-a68b002/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1505281447/fl1tqliome5fc7xmgxcr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "John Butler",
+        "role": "President, CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/john-butler-8744923",
+        "twitter": "https://twitter.com/Quantumcyte",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1557526921/rr4tdwmypxfssijgqpbi.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/quantumcyte-inc./",
       "twitter": "https://twitter.com/Quantumcyte",
@@ -31555,7 +33205,8 @@
     ],
     "sameAs": [
       "sosv-quantumcyte"
-    ]
+    ],
+    "foundersFrom": "sosv-quantumcyte"
   },
   {
     "id": "startx-qventus",
@@ -31627,7 +33278,33 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-22",
+        "title": "Dual System Study: Transvaginal Fetal Pulse Oximetry Measurement Systems",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07296419"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-05-09",
+        "title": "Trans-Abdominal Fetal Pulse Oximetry - EFS-IDE",
+        "step": "Early phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06405984"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-01-23",
+        "title": "DAISY Uterine Drain Device Evaluation",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06219538"
+      }
+    ]
   },
   {
     "id": "startx-recoveryrecord",
@@ -31669,7 +33346,7 @@
     "id": "startx-rejuvenation-technologies",
     "source": "startx",
     "name": "Rejuvenation Technologies",
-    "description": "",
+    "description": "mRNA therapeutics to extend healthspan entering clinical trials",
     "logo": "https://startx.com/system/companies/logos/000/000/616/medium/RTI_2205.jpg?1675725017",
     "website": "http://rejuvenationtech.com",
     "sourceUrl": "https://startx.com/companies",
@@ -31688,7 +33365,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Glenn Markov",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/glennmarkov/",
+        "bio": "Stanford PhD Genetics (2018)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a56bc931d6209b5b6271761fac6314f084d0bdbe.jpg"
+      },
+      {
+        "name": "John Ramunas",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/johnramunas",
+        "bio": "John Ramunas, PhD, invented TERT mRNA telomere extension at Stanford in Helen Blau's lab — reversing a decade of telomere shortening in one treatment. 50+ granted patents across 7 families through 2046. Preclinical efficacy in 4 organ systems. FDA INTERACT cleared. Khosla Ventures seed. YC S18. Raising $10M seed extension ($2M wired) for 3 clinical trials — Phase I readout Q3 2027. Subject #1 in first human trial.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/78c9daa6b85e2b4ccd29f05dd92ac1f3dfb0f9b2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -31706,7 +33398,34 @@
       "yc-rejuvenation-technologies-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-rejuvenation-technologies-inc",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-07-01",
+        "title": "Advancing a telomere extension biologic to treat alcohol-associated liver damage to IND",
+        "step": "SBIR Commercialization, NIH",
+        "amountUsd": 2063303,
+        "url": "https://reporter.nih.gov/project-details/11409838"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-04",
+        "title": "Clinically-useful vehicles for in vivo delivery of mRNA to stem and progenitor cells",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 324998,
+        "url": "https://reporter.nih.gov/project-details/10830538"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-07-26",
+        "title": "Advanced tools for translation of intravenously-infused RNA LNP therapeutics to the clinic",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1084194,
+        "url": "https://reporter.nih.gov/project-details/11008472"
+      }
+    ]
   },
   {
     "id": "startx-remedly",
@@ -31892,7 +33611,7 @@
     "id": "startx-safebeat-rx-inc",
     "source": "startx",
     "name": "SafeBeat Rx Inc.",
-    "description": "",
+    "description": "First ECG AI to go beyond diagnostics and recommend treatment",
     "logo": "https://startx.com/system/companies/logos/000/001/169/medium/Safebeat_Rx_logo_%281%29.png?1660008166",
     "website": "http://www.safebeat.com",
     "sourceUrl": "https://startx.com/companies",
@@ -31911,7 +33630,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rachita Navara",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rachita-navara-md-3b49551b8/",
+        "bio": "Dr. Navara is an EP cardiologist and bioengineer internationally recognized for her contributions to heart rhythm research and medical innovation. While caring for patients in the hospital, she identified the need to expand access to patients starting heart drugs. To solve this problem, she assembled a multi-disciplinary team including heart rhythm physicians, data scientists, AI engineers, clinical trialists, and regulatory experts. Her passion is to use engineering to transform heart health.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1fbe360667725c7d96cd35e947d193aae2bce1c0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/safebeatrx",
       "twitter": "https://x.com/SafeBeat",
@@ -31929,7 +33656,33 @@
       "yc-safebeat"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-safebeat",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-06",
+        "title": "SafeBeat Rx App",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251218"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-17",
+        "title": "A novel, smartwatch-enabled, automated mobile heart rhythm analysis technology to start antiarrhythmic medications safely at home",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 295153,
+        "url": "https://reporter.nih.gov/project-details/10921676"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-07-19",
+        "title": "Novel, automated mobile heart rhythm analysis technology to start antiarrhythmic medications safely at home",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 994131,
+        "url": "https://reporter.nih.gov/project-details/10815458"
+      }
+    ]
   },
   {
     "id": "startx-sequel",
@@ -32115,7 +33868,7 @@
     "id": "startx-spect",
     "source": "startx",
     "name": "Spect",
-    "description": "",
+    "description": "Value-based retinal screening in primary care to prevent blindness.",
     "logo": "https://startx.com/system/companies/logos/000/000/706/medium/Spect-v.png?1670257893",
     "website": "https://www.getspect.com",
     "sourceUrl": "https://startx.com/companies",
@@ -32134,7 +33887,32 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ankur Gupta",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/regenMD",
+        "twitter": "http://twitter.com/regenmd",
+        "bio": "After undergrad and a Master's at Stanford University, where I completed the Biodesign program, I started my career in healthcare venture capital. Afterward, I went to medical school at UT Southwestern in Texas and did my residency training in Ophthalmology at the National Eye Institute (NIH), University of Chicago, Geisinger, and Stanford Medicine. I’ve mentored several and started three companies, including Spect.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/74bb2120f6caf335746a26828d48308e9a97b1a8.jpg",
+        "active": false
+      },
+      {
+        "name": "Ted Leng",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/theodoreleng/",
+        "bio": "Co-founder of Spect (YC S17) and Placid0 (acquired by Waldo), Professor of Ophthalmology at Stanford, Medical Informatics Director at Stanford Health Care, Director of clinical trials for Stanford Ophthalmology. Currently working on cell therapies and oculomics.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ff6731da75388c4fd7ab88f8ad28315bef7371ac.jpg",
+        "active": false
+      },
+      {
+        "name": "Rishab Gargeya",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rishab-gargeya-a617b3132/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bc504d98c4b78d12fe5b3b37ec5ca759e2454376.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -32150,7 +33928,8 @@
     ],
     "sameAs": [
       "yc-spect"
-    ]
+    ],
+    "foundersFrom": "yc-spect"
   },
   {
     "id": "startx-spiral-therapeutics",
@@ -32329,8 +34108,60 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-05-15",
+        "title": "SubtleHD-CT (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254120"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-14",
+        "title": "SubtleHD-PET (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254013"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-12",
+        "title": "SubtleHD (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243250"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-08-21",
+        "title": "AiMIFY (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240290"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-07-11",
+        "title": "SubtleSYNTH (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241329"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-04-29",
+        "title": "SubtleREFORMAT (1.x)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233699"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-01-25",
+        "title": "MR Image Synthesis With Low Gadobutrol Dose and AI",
+        "step": "Phase 1",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06224543"
+      }
+    ]
   },
   {
     "id": "startx-sylvatica-biotech-inc",
@@ -32372,7 +34203,7 @@
     "id": "startx-synova-life-sciences-inc",
     "source": "startx",
     "name": "Synova Life Sciences, Inc.",
-    "description": "",
+    "description": "Synova Life Sciences is a hardware company that is developing an automated device that extracts stem cells from fat tissue. It is a cell therapy platform for use in point-of-care regenerative medicine, tissue engineering, and clean meat production. Synova’s patented process uses modified shockwaves applied to a sterile container to reduce a three to four hour process to three minutes, resulting in 50 percent more cells that are healthier than cells obtained from traditional processes.",
     "logo": "https://startx.com/system/companies/logos/000/000/714/medium/SYNOVA-R-layers-Metropolis-large-primary_Large.jpeg?1680809430",
     "website": "https://www.synovalife.com",
     "sourceUrl": "https://startx.com/companies",
@@ -32413,7 +34244,7 @@
     "id": "startx-tag-bio",
     "source": "startx",
     "name": "Tag.bio",
-    "description": "",
+    "description": "Tag.bio sells Software-as-a-Service (SaaS) to interactively analyze healthcare and life sciences data. The company’s proprietary platform— which includes a data mesh architecture, extensible analytical pipelines, and a collaborative, interactive interface—connects disparate sources of data together to enable medical experts, IT organizations, and data scientists to analyze their own data.",
     "logo": "https://startx.com/system/companies/logos/000/000/727/medium/tagbio.png?1670257912",
     "website": "https://tag.bio/",
     "sourceUrl": "https://startx.com/companies",
@@ -32797,7 +34628,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shreya Mehta",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/pub/shreya-mehta/5/57/49a",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/672fe3205896fd9d313d3295ab075cda0e30dc28.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/torix-medical",
       "twitter": "https://x.com/zenflowinc",
@@ -32815,7 +34653,33 @@
       "yc-zenflow"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-zenflow",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-01",
+        "title": "Prospective Post Market Clinical Trial for the Zenflow Spring System - A Minimally Invasive Treatment for LUTS Associated With BPH.",
+        "step": "Phase 4",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07797348"
+      },
+      {
+        "kind": "trial",
+        "date": "2026-04-20",
+        "title": "Prospective Post Market Clinical Registry for the Zenflow Spring System - A Minimally Invasive Treatment for LUTS Associated With BPH Spring System Registry",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07538622"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-09-23",
+        "title": "Zenflow Spring Scope",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251140"
+      }
+    ]
   },
   {
     "id": "seedcamp-granit",
@@ -33602,7 +35466,21 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-02-14",
+        "stage": "Series A",
+        "amountEur": 17674090,
+        "investors": [
+          "Atomico",
+          "Clocktower Technology Ventures",
+          "Kindred Capital",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/DFE59D13-4EA2-47AF-8B72-3F132EA67F27"
+      }
+    ]
   },
   {
     "id": "seedcamp-tooth-fairy",
@@ -33971,6 +35849,15 @@
     ],
     "sameAs": [
       "plugandplay-ezra-ai"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-01-02",
+        "title": "Ezra Flash",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242334"
+      }
     ]
   },
   {
@@ -34307,7 +36194,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matthew Matthew Hann",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eliot Brooks",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hamish Grierson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Livesey",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Christiana McPherson",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/thriva.co",
       "twitter": "https://x.com/thrivahealth",
@@ -34327,6 +36240,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@thriva.co",
+    "foundersFrom": "500-thriva",
     "rounds": [
       {
         "date": "2020-05-25",

@@ -2736,7 +2736,32 @@
       "country": "Singapore"
     },
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-01-19",
+        "stage": "Seed",
+        "amountEur": 3966505,
+        "investors": [
+          "Elev8.VC",
+          "Fernando Herrera",
+          "Here Technologies",
+          "SGInnovate",
+          "Venturerock"
+        ],
+        "url": "https://funding.tech.eu/deals/CD107F65-5B53-4B9F-9907-F55E6B6A1C3B"
+      },
+      {
+        "date": "2020-03-17",
+        "stage": "Seed",
+        "amountEur": 1792597,
+        "investors": [
+          "Elev8.VC",
+          "HERE Technologies"
+        ],
+        "url": "https://funding.tech.eu/deals/37AC14E5-176C-4E86-EB2C-08D91092C887"
+      }
+    ]
   },
   {
     "id": "sosv-catallact-inc",
@@ -4094,7 +4119,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mriganka Pattnaik",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Raina Goyal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/merklescience",
       "twitter": "https://x.com/MerkleScience",
@@ -4113,7 +4149,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@merklescience.com"
+    "contactEmail": "contact@merklescience.com",
+    "foundersFrom": "500-merkle-science"
   },
   {
     "id": "cdl-moon-technologies",
@@ -4138,7 +4175,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ken Kruger",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/paywithmoon/",
       "twitter": "",
@@ -4154,7 +4197,8 @@
     ],
     "sameAs": [
       "era-moon"
-    ]
+    ],
+    "foundersFrom": "era-moon"
   },
   {
     "id": "cdl-onomy-protocol",

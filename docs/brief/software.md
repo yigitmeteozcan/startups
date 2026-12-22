@@ -1,7 +1,7 @@
 # Startup brief: Software
 
-Updated 2026-12-22 22:45 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
+Updated 2026-12-22 23:12 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -10,6 +10,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## US startups that won a government grant (last 30 days)
 
 - 2026-12-14: **Theracea Pharma** (Tucson, Arizona) won $1.2M (SBIR Phase II) for: Development of 18F-radiotracer Kits for Assessment of Immunotherapy by Positron Emission Tomography. [website](https://theracea.com) · [source](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2605196)
+
+## Cleared by the FDA, or a new clinical study (last 60 days)
+
+Nothing new.
 
 ## New startups in accelerators
 
@@ -30,14 +34,17 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 - **OpenCode** (Canada): +3,462 GitHub stars in 10 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **Unsloth AI** (United States): #9 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **PostHog** (United States): +740 GitHub stars in 13 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
 - **GitLab** (United States): 329 points on Hacker News for [Gitlab.com now supports post-quantum SSH keys](https://news.ycombinator.com/item?id=50961089) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gitlab)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
 - **Firecrawl** (United States): +699 GitHub stars in 25 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
+- **Magnitude** (United States): #292 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **T3 Chat** (United States): +73 GitHub stars in 1 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Trigger.dev** (United Kingdom): 113 points on Hacker News for [Making Firecracker Deterministic](https://news.ycombinator.com/item?id=50924597) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-trigger-dev)
+- **Cactus Compute** (United States): #325 on Hugging Face’s trending models: [Cactus-Compute/mirage](https://huggingface.co/Cactus-Compute/mirage) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-cactus-compute)
 - **Expo** (United States): +176 GitHub stars in 20 days for [expo/ibex](https://github.com/expo/ibex): JIT-less TypeScript VM where Rust and TypeScript share data directly. Fast. Petite. CapSec. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-expo)
-- And 28 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 36 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

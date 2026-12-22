@@ -3693,7 +3693,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kazuma Hanyu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daichi Ishii",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A1%E3%83%BC",
       "twitter": "",
@@ -3713,7 +3724,8 @@
       "plugandplay-graffer"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-graffer"
   },
   {
     "id": "jstartup-kotozna-inc",
@@ -4443,7 +4455,7 @@
     "id": "jstartup-holoeyes",
     "source": "jstartup",
     "name": "Holoeyes",
-    "description": "",
+    "description": "Holoeyes provides 3D library of cases and surgical procedures for doctors and medical students based on Virtual Reality technology .",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_186.png",
     "website": "https://holoeyes.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/186-holoeyes.html",

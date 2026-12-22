@@ -1278,7 +1278,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chandini Jain",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shubh Jain",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/auquan",
       "twitter": "https://twitter.com/tradewithauquan",
@@ -1298,6 +1309,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "surge-auquan",
     "rounds": [
       {
         "date": "2024-10-29",
@@ -2635,7 +2647,12 @@
       "country": "Estonia"
     },
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-lingvist-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -4052,6 +4069,32 @@
         ],
         "url": "https://funding.tech.eu/deals/9DF5BEFF-CC93-4E9A-89F8-011278A8169A"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-30",
+        "title": "Examining the Medium-term Effect on Non Inferiority of the Previous Training With the DMD Poppins Clinical for Cognitive, Musical Training in Addition to Bi-monthly Speech and Reading Therapy on Reading Writing Abilities of Pediatric Patients With SLD Reading VS Control Group",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06902610"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Examining the Effect of a Digital MD for Cognitive and Musical Training + Reduced Conventional SOC on the Reading and Writing Skills of Pediatric Participants With a Specific Learning Disability With Reading and/or Written Expression Deficit vs a Control Group Receiving Conventional SOC.",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06592911"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-09-19",
+        "title": "Examining the Effect of a Digital Medical Device for Cognitive and Musical Training in Children With Reading Disabilities",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06596980"
+      }
     ]
   },
   {
@@ -4343,6 +4386,43 @@
         "amountEur": 1200000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/493BFBB6-3BCE-476E-DDBC-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-08-28",
+        "title": "Rayvolve AZchest",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261378"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-12",
+        "title": "Rayvolve",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260378"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-26",
+        "title": "Rayvolve LN",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243831"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-21",
+        "title": "Rayvolve PTX-PE",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243808"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-07-17",
+        "title": "Rayvolve",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240845"
       }
     ]
   },
@@ -5470,7 +5550,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Evans",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Will Eastcott",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/playcanvas",
       "twitter": "https://twitter.com/playcanvas",
@@ -5490,6 +5581,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -14728,7 +14820,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "team@neurotype.uk"
+    "contactEmail": "team@neurotype.uk",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-03-11",
+        "title": "Brain Training for Substance Use Disorders",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06870110"
+      }
+    ]
   },
   {
     "id": "techstars-audit-xprt",
@@ -24621,7 +24723,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yaseer Sheriff",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/yaseer-sheriff-14752b18/",
+        "bio": "My co-founders and I ran a software consultancy together, which evolved to focus on RPA. Axiom is a spin-out of that software consultancy and our previous RPA expertise. My background before that was engineering, computer science, automated theorem proving and computational biology (the latter two are surprisingly related). https://yaseersheriff.github.io/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/362950285846090d30c22bbfce09e31dad4f5c84.jpg"
+      },
+      {
+        "name": "Simon Williams",
+        "role": "Founder",
+        "linkedin": "https://uk.linkedin.com/in/simon-williams-20653618",
+        "bio": "I studied Psychology at university but then switched to programming afterwards when I saw that you could get paid for making things on the computer. This makes me a technical person who is also intersted in people and their many odd ways. Founded and ran a moderately successul software engineering and web design consultancy for about 8 years. My co-founders and I founded Axiom after transitioning from that business. I have a big passion for game design theory and making games, too.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2f111a66f0e84075045624fe82f139557b5984ff.jpg"
+      },
+      {
+        "name": "Alex Barlow",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alex-barlow-9b489330/",
+        "twitter": "https://twitter.com/BarlovianAlex",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/633b9ebd183c1f33e40cb8615b2ade85c5876cd0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/axiom-ai",
       "twitter": "https://twitter.com/AxiomRPA",
@@ -24640,7 +24764,8 @@
       "yc-axiom-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-axiom-ai"
   },
   {
     "id": "techstars-veeplay",
@@ -26285,7 +26410,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adam Baker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kim di Centa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/dealpad-io",
       "twitter": "",
@@ -26302,7 +26438,8 @@
     ],
     "sameAs": [
       "500-dealpad"
-    ]
+    ],
+    "foundersFrom": "500-dealpad"
   },
   {
     "id": "techstars-bebop-audio-messaging",
@@ -27605,7 +27742,25 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-07-15",
+        "stage": "",
+        "amountEur": 700000,
+        "investors": [
+          "Bob Moore",
+          "Emily González-Cebrián Lombán",
+          "Patrick Thompson",
+          "Andrus Purde",
+          "Argyris Argyrou",
+          "Jiaqi Pan",
+          "Marathon Venture Capital",
+          "Michael Oikonomou"
+        ],
+        "url": "https://funding.tech.eu/deals/62357260-DB79-4A4D-972B-AAF5688C1BF7"
+      }
+    ]
   },
   {
     "id": "techstars-arway",
@@ -38680,7 +38835,40 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Giulio Cantoro",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/giulio-cantoro-663665168",
+        "bio": "I like to invent new things, break and rebuild them. Graduated in management engineering from the Politecnico di Milano and from the Alta Scuola Politecnica. I worked at Bosch on last mile delivery solutions before founding Blink in early 2020.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1a51ad84c59be71f9222e9e1d2c2f879813cf715.jpg",
+        "active": false
+      },
+      {
+        "name": "Jacopo Berlusconi",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/jacopo-berlusconi",
+        "bio": "Work Hard & Play Hard, willing to impact society for better. Always up for learning something new. Ambitious, Positive, Extrovert and Team Player. Energy Engineer with a passion for innovation: understand a need, build a solution, make sure the people who need it can actually access it. Co-Founder of Blink, offering sustainable same day delivery to direct to consumer brands. Responsible for Sales and Partnerships.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b1d0cacc42379b667c99c17bda3542f5015df2a6.jpg",
+        "active": false
+      },
+      {
+        "name": "Marco Boretto",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/marco-boretto",
+        "bio": "MSc in Industrial Engineering, passionate about mobility. Now taking care of Ops excellence and Product development at Blink",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c6ed72d9eacb5659e68f1cbfcb343174cf182dcf.jpg",
+        "active": false
+      },
+      {
+        "name": "Marco Turetta",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/marco-turetta",
+        "bio": "I am a computer engineer with 7+ years of experience with different startups and big companies, driving now the excellence of Product and Technology at Blink. My areas of expertise are scalable web applications, machine learning and optimization algorithms. I have a strong passion for innovation and for making an impact on people's lives.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0ab1b9cdf11ef0338f633e41986781f114b997bf.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/blinklastmile",
       "twitter": "",
@@ -38697,7 +38885,8 @@
     ],
     "sameAs": [
       "yc-blink-blinklastmile-com"
-    ]
+    ],
+    "foundersFrom": "yc-blink-blinklastmile-com"
   },
   {
     "id": "techstars-saas-vortex",
@@ -44085,7 +44274,21 @@
       "parallel18-uxcam"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-11-17",
+        "stage": "Seed",
+        "amountEur": 4418522,
+        "investors": [
+          "Adjacent",
+          "Headline",
+          "Martin Bohringer",
+          "Tobias Balling"
+        ],
+        "url": "https://funding.tech.eu/deals/514F191B-23F6-442F-A4F6-17469022FC5D"
+      }
+    ]
   },
   {
     "id": "500-virtual-internship-partners",

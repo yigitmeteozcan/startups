@@ -509,7 +509,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gözde Büyükacaroğlu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Miray Tayfun",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Radman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/vivooapp",
       "twitter": "https://twitter.com/VivooApp",
@@ -531,7 +547,8 @@
       "itucekirdek-vivoo"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-vivoo"
   },
   {
     "id": "techstars-playerdata",
@@ -2357,7 +2374,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Young",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sworkit",
       "twitter": "https://twitter.com/sworkit",
@@ -2377,7 +2400,8 @@
       "founderinstitute-blackchain-ops-llc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-blackchain-ops-llc"
   },
   {
     "id": "techstars-polygon",
@@ -3208,7 +3232,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-03",
+        "title": "Emily's Care Nourish Test System (Model 1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K234088"
+      }
+    ]
   },
   {
     "id": "techstars-psycapps",
@@ -4429,7 +4462,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-09-15",
+        "title": "Multi-center, Single Blinded, RCT, Pivotal Study to Evaluate the Efficacy and Safety of DTx to Improve ADHD",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT07173439"
+      }
+    ]
   },
   {
     "id": "techstars-it-s-july",
@@ -5815,7 +5858,17 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@canomiks.com"
+    "contactEmail": "info@canomiks.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-06-12",
+        "title": "Genomics and AI technology to benchmark biological effects of active ingredients in dietary supplements, food, beverages and skincare to ensure safety and efficacy",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 998064,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335033"
+      }
+    ]
   },
   {
     "id": "techstars-applied-particle-technology",
@@ -5897,7 +5950,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-18",
+        "title": "Zinnia All Day: An application for mobile devices and connected TVs to assist care partners promote routine in activities of daily living in persons with Alzheimer's Disease and Related Dementias",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 499898,
+        "url": "https://reporter.nih.gov/project-details/11066734"
+      }
+    ]
   },
   {
     "id": "techstars-tuktu-care",
@@ -7682,7 +7745,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lanna Last",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/lanna-last-3b487b141/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1667258510/qrpw3u4u6dojqozkjv1h.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Melanie Borg",
+        "role": "COO",
+        "linkedin": "https://www.linkedin.com/in/melanieterborg/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1666730091/p94nz4mtjj1pdnpfvf6h.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Mali Meibod",
+        "role": "CSO",
+        "linkedin": "https://www.linkedin.com/in/mali-meibod-a8b44480/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1667264941/mghudbl4poukkcujok9z.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/aima-inc",
       "twitter": "https://twitter.com/thisismyaima",
@@ -7700,7 +7783,8 @@
     ],
     "sameAs": [
       "sosv-aima"
-    ]
+    ],
+    "foundersFrom": "sosv-aima"
   },
   {
     "id": "techstars-adventurely",

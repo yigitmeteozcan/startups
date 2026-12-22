@@ -893,7 +893,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Walton",
+        "role": "Founder",
+        "linkedin": "http://linkedin.com/in/mpatrickwalton",
+        "twitter": "https://twitter.com/mpatrickwalton",
+        "bio": "Co-founder, CEO, and project engineer at Care Weather. As project engineer, he funded, architected, licensed, and operates the company's five satellites on orbit. He has an M.S. and B.S in electrical and mechanical engineering from BYU. As an undergrad, he started BYU's nationally-recognized rocketry club and won $1M from NASA to lead a team of 20 in launching BYU’s first two satellites.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6b962ec93a7e9abecbabe4a774212b4ea13e09c6.jpg"
+      },
+      {
+        "name": "Alex Laraway",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alex-laraway-8ba461169/",
+        "bio": "Alex is a full-stack aerospace engineer. He single-handedly designed and built multiple record-breaking satellites that are on orbit now. Alex got his B.S. in manufacturing from BYU. His space experience goes back to age 10 machining high-altitude rockets on a lathe in his garage and flying them at Mach 4 to the edge of space.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ed7677fc465451b242ff816051231980ca11208a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/careweather",
       "twitter": "https://x.com/CareWeather",
@@ -912,7 +928,8 @@
       "yc-care-weather"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-care-weather"
   },
   {
     "id": "cdl-celerity-craft-inc",
@@ -971,7 +988,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Natasha Dhayagude",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/natashadhayagude",
+        "twitter": "https://twitter.com/nattydhy",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522993055/vklgo8s5gdxtgvy8u69o.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "David Brown",
+        "role": "COO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/david-brownm",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1519277826/cswkughwzamjtebe4drg.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/chinova-bioworks",
       "twitter": "https://twitter.com/chinovab",
@@ -987,7 +1019,8 @@
     ],
     "sameAs": [
       "sosv-chinova-bioworks"
-    ]
+    ],
+    "foundersFrom": "sosv-chinova-bioworks"
   },
   {
     "id": "cdl-circadian-positioning-systems-inc",
@@ -1046,7 +1079,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jeremy Andrews",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeremyandrewsmun",
+        "bio": "Mechanical engineer from Newfoundland and Labrador, Canada. Identified a need for better collaboration tools for mechanical engineers while working at Tesla, designing components for the Model 3 battery pack. Co-founded CoLab Software in 2017 to develop a modern, collaborative design review solution.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a046078cfe76e0856d8c6b1a178f2420e11ca61c.jpg"
+      },
+      {
+        "name": "Adam Keating",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/adammichaelkeating/",
+        "twitter": "https://twitter.com/adamkeatingnl",
+        "bio": "Mechanical Engineer building collaboration software to give other mechanical engineers and their teams the tools they need for efficient agile hardware development. Previously worked on one the world's first hyperloop vehicles, a patent-pending electric propulsion system for large-scale aircraft, the world's first biology-guided radiotherapy system and several multi-billion dollar energy projects.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/194c25fb6c4a4337f3c89b38091bcf7ba3618a48.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/colabsoftware",
       "twitter": "https://x.com/colab_software",
@@ -1064,7 +1113,8 @@
       "yc-colab"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-colab"
   },
   {
     "id": "cdl-coloursmith",
@@ -1514,7 +1564,17 @@
       "country": ""
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-24",
+        "title": "Safety of a Contraceptive Copper Vaginal Ring",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07666997"
+      }
+    ]
   },
   {
     "id": "cdl-emagix-inc",
@@ -2101,7 +2161,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tom Loefler",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/tom-loefler/"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hullbot/?originalSubdomain=au",
       "twitter": "",
@@ -2117,7 +2183,8 @@
     ],
     "sameAs": [
       "startmate-hullbot"
-    ]
+    ],
+    "foundersFrom": "startmate-hullbot"
   },
   {
     "id": "cdl-hydromea",
@@ -2526,7 +2593,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jamal Zeinalov",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/jazei/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603586736/tq3e83ry3utirh3isvyr.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Nisha Sarveswaran",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/nisha-s-4676997/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1603378021/e6gostlugg4xebetkwoc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kraken-sense-ltd/",
       "twitter": "https://twitter.com/krakensense",
@@ -2542,7 +2623,8 @@
     ],
     "sameAs": [
       "sosv-krakensense"
-    ]
+    ],
+    "foundersFrom": "sosv-krakensense"
   },
   {
     "id": "cdl-lillianah-technologies-inc",
@@ -2567,7 +2649,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Slotnick",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-slotnick-a2948333/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1689272187/ktlcnlq171qqzwnfiiqu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Michael Beman",
+        "role": "CSO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lillianah-technologies/",
       "twitter": "",
@@ -2583,7 +2678,8 @@
     ],
     "sameAs": [
       "sosv-lillianah-technologies"
-    ]
+    ],
+    "foundersFrom": "sosv-lillianah-technologies"
   },
   {
     "id": "cdl-locarius",
@@ -3031,7 +3127,25 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-10-27",
+        "title": "Testing Settings of NovaResp's cMAP® Software During Home PAP Therapy",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07898254"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-03-20",
+        "title": "The Adherence of Proactive Sleep Apnea Therapy",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06319482"
+      }
+    ]
   },
   {
     "id": "cdl-novasonix-healthcare-inc",
@@ -3194,7 +3308,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alexander Dungate",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexander-dungate/",
+        "bio": "Solving vision @ OnDeck. BSc in CS + biology, National Geographic Explorer.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2cb92fb1e2f11f9bd040c8681d3875328c486091.jpg"
+      },
+      {
+        "name": "Sepand Dyanatkar",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/sepandd",
+        "twitter": "https://x.com/SepandD",
+        "bio": "Solving vision. Masters @ Cambridge in multi-agent RL. Research in swarm robotics for space, and built software at Amazon and the European Space Agency.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9b396c35a4599135d95d8b377d1bace2b0ca3453.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ondeckai",
       "twitter": "https://x.com/OnDeckAI",
@@ -3212,7 +3342,8 @@
       "yc-ondeck-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-ondeck-ai"
   },
   {
     "id": "cdl-opas-mobile",

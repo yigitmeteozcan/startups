@@ -674,7 +674,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Samir Sen",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/samir-sen-3a2b72123/",
+        "bio": "Stanford BS/MS in computer science. Prev. Apple. Building full self-driving for real estate and lending.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c3fc89488bc6aa07801580d2365a8837b7b4a291.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/flair-labs-1",
       "twitter": "",
@@ -692,7 +700,8 @@
       "yc-flair-labs"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-flair-labs"
   },
   {
     "id": "antler-flowspace-uk",

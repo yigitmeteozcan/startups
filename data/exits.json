@@ -178,7 +178,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Isaac Saldana",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jose Lopez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tim Jenkins",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/sendgrid",
       "twitter": "https://twitter.com/Twilio",
@@ -199,7 +215,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "twilio.com"
+    "websiteMovedTo": "twilio.com",
+    "foundersFrom": "500-sendgrid"
   },
   {
     "id": "techstars-door",
@@ -1289,7 +1306,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jon Frisby",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mat Ellis",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "J.R. Storment",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/cloudability",
       "twitter": "https://twitter.com/apptio",
@@ -1310,7 +1343,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ibm.com"
+    "websiteMovedTo": "ibm.com",
+    "foundersFrom": "500-cloudability"
   },
   {
     "id": "techstars-tred",
@@ -1430,7 +1464,33 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "Accuracy Evaluation of the Owlet OSS 3.0-M1 Sensor in Toddlers and Preschoolers",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07321938"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-02-27",
+        "title": "Accuracy Of The Owlet OSS 3.0 During Standardized Stable Hypoxia Plateaus",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06850610"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-13",
+        "title": "Evaluation of Accuracy of the Owlet OSS 3.0 Sensor in the Neonatal Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06771206"
+      }
+    ]
   },
   {
     "id": "techstars-urban-sdk",
@@ -2529,7 +2589,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Devon Tivona",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lianne Haug",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sam Felsenthal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/panaapp",
       "twitter": "https://twitter.com/HelloPana",
@@ -2547,7 +2623,8 @@
     ],
     "sameAs": [
       "500-pana"
-    ]
+    ],
+    "foundersFrom": "500-pana"
   },
   {
     "id": "techstars-evertrue",
@@ -3198,7 +3275,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bart Ciak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joseph Alfano",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Talbot",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Samantha Holloway",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2286254",
       "twitter": "https://twitter.com/gospotcheck",
@@ -3218,7 +3316,8 @@
       "500-gospotcheck"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-gospotcheck"
   },
   {
     "id": "techstars-nutrisense",
@@ -3314,7 +3413,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Kador",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kyle Wild",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ryan Spraetz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/keen-io",
       "twitter": "https://twitter.com/keen_io",
@@ -3334,7 +3449,8 @@
       "500-keen-io"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-keen-io"
   },
   {
     "id": "techstars-trojai",
@@ -3477,7 +3593,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abe Han",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/abehan",
+        "bio": "Software engineer with design training – deep product expertise, with much experience in hiring and managing technical teams. Former engineering lead at HoneyBook, and previously founded Works.io.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d63d90705b7dbadbea1d126bf76fcc36cbb9199.jpg"
+      },
+      {
+        "name": "Shadiah Sigala",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/shadiah/",
+        "bio": "I'm a serial entrepreneur. Recently sold Kinside (S18) to UrbanSitter (marketplace). Before that, I cofounder HoneyBook (Unicorn). I broke ground in my first generation Mexican-American family by receiving degrees from Harvard (Master's in Public Policy) and Pomona College (BA in Latin American Studies). I currently live in San Francisco with my family.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3ba723f58d8e5a7e3c71ef624560c76f91495674.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/kinside",
       "twitter": "https://twitter.com/GetKinside",
@@ -3495,7 +3626,8 @@
     ],
     "sameAs": [
       "yc-kinside"
-    ]
+    ],
+    "foundersFrom": "yc-kinside"
   },
   {
     "id": "techstars-liveoak-technologies",
@@ -5057,7 +5189,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathan Helm",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kira Yugay",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lissy Hu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vivek Garipalli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jessica Hohman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/careport-health",
       "twitter": "https://twitter.com/careporthealth",
@@ -5077,7 +5235,8 @@
       "500-careport-health"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-careport-health"
   },
   {
     "id": "techstars-vanilla-forums",
@@ -5422,7 +5581,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Anthony Venus",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eugene Vyborov",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saul Frank",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/yaypay-inc",
       "twitter": "https://twitter.com/goyaypay",
@@ -5443,7 +5618,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "quadient.com"
+    "websiteMovedTo": "quadient.com",
+    "foundersFrom": "500-yaypay"
   },
   {
     "id": "techstars-cycle",
@@ -5645,7 +5821,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Evans",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Will Eastcott",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/playcanvas",
       "twitter": "https://twitter.com/playcanvas",
@@ -5665,6 +5852,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -5706,7 +5894,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Cliff Shaw",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Richard K. Miller",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/mocavo-com",
       "twitter": "https://twitter.com/mocavo",
@@ -5724,7 +5923,8 @@
     ],
     "sameAs": [
       "500-mocavo"
-    ]
+    ],
+    "foundersFrom": "500-mocavo"
   },
   {
     "id": "techstars-legalpad",
@@ -6440,7 +6640,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Saroop Bharwani",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/saroopbharwani",
+        "twitter": "https://twitter.com/saroopbharwani",
+        "bio": "Saroop Bharwani, a tech entrepreneur and AI thought leader, is the co-founder of Senso.ai, a company that delivers generative AI solutions to enterprises preparing to compete in the Age of AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e7287a47046236ce1fdee1b8ae39fcfce7f149e.jpg"
+      },
+      {
+        "name": "Thomas Nelson",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/thomas-nelson-35137b155",
+        "bio": "Innovative tech leader and AI enthusiast, Thomas is passionate about harnessing technology to enhance business intelligence and productivity. His diverse background in computer science and neuroscience, coupled with hands-on experience in startups and tech development, drives his success at Senso.ai.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a0eaab55b00e376b9a5d688725920a4e39646918.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/senso.ai",
       "twitter": "https://twitter.com/gosenso",
@@ -6460,7 +6676,8 @@
       "yc-senso"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-senso"
   },
   {
     "id": "techstars-clara",
@@ -6484,7 +6701,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Rogers",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/claradotco",
       "twitter": "https://twitter.com/claradotco",
@@ -6506,6 +6729,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -6823,7 +7047,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Weiting Liu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/10036603",
       "twitter": "https://twitter.com/codementorIO",
@@ -6843,7 +7073,8 @@
       "500-arc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-arc"
   },
   {
     "id": "techstars-wib",
@@ -7017,7 +7248,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Duffy",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2906237",
       "twitter": "https://twitter.com/pathgather",
@@ -7035,7 +7272,8 @@
     ],
     "sameAs": [
       "founderinstitute-pathgather"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-pathgather"
   },
   {
     "id": "techstars-nexlp",
@@ -7915,7 +8153,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jilliene Helman",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/realty-mogul",
       "twitter": "https://twitter.com/Realty_Mogul",
@@ -7935,7 +8179,8 @@
       "founderinstitute-realty-mogul"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-realty-mogul"
   },
   {
     "id": "techstars-lou-web-technologies",
@@ -8689,7 +8934,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bec Wilder",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bec-chapin/",
+        "bio": "Bec Wilder is the CEO of Green Canopy NODE, a full-service development partner delivering sustainable housing through integrated services and cutting-edge construction technology. A Y Combinator alum (S19) and co-founder of NODE, they bring deep expertise in strategic leadership, prefabrication, and scaling mission-driven companies. Bec also serves as a Board Director of the Washington Mass Timber Accelerator, advancing low-carbon construction across Washington State. They are passionate about l",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1d574b5d16d59a01202ed14740e093d10f9609e4.jpg"
+      },
+      {
+        "name": "Don Bunnell",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/donald-bunnell-92b409/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c8dd719aeaf1ff6a2861a62ef7e98a9113ff712b.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/green-canopy-node",
       "twitter": "https://twitter.com/nodeeco",
@@ -8709,7 +8968,8 @@
       "yc-green-canopy-node"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-green-canopy-node"
   },
   {
     "id": "techstars-good-co",
@@ -9717,7 +9977,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-03",
+        "title": "Emily's Care Nourish Test System (Model 1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K234088"
+      }
+    ]
   },
   {
     "id": "techstars-dodoc",
@@ -10302,7 +10571,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Rothstein",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/marothstein",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea57d822aab0ddf8cdf46ce0aded1745d7de95f6.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/finalisrael",
       "twitter": "https://twitter.com/final",
@@ -10322,7 +10598,8 @@
       "yc-final"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-final"
   },
   {
     "id": "techstars-sidetour",
@@ -10762,7 +11039,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Johnny Betancourt",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Artem Volos",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Alain Fontaine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcio Souza",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/clutch-prep",
       "twitter": "https://twitter.com/ClutchPrep",
@@ -10780,7 +11078,8 @@
     ],
     "sameAs": [
       "500-clutch-learning"
-    ]
+    ],
+    "foundersFrom": "500-clutch-learning"
   },
   {
     "id": "techstars-asksid-conversational-ai",
@@ -10956,7 +11255,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Micah Baldwin",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/graphicly",
       "twitter": "https://twitter.com/graphicly",
@@ -10974,7 +11279,8 @@
     ],
     "sameAs": [
       "500-graphicly"
-    ]
+    ],
+    "foundersFrom": "500-graphicly"
   },
   {
     "id": "techstars-verbalizeit",
@@ -11730,7 +12036,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Paley",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dave Goldberg",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joe Coleman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Flanagan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shane Snow",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pearl Collings",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/contently",
       "twitter": "https://twitter.com/contently",
@@ -11750,7 +12087,8 @@
       "500-contently"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-contently"
   },
   {
     "id": "techstars-litestack",
@@ -13619,7 +13957,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yousef Wadi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/7947195",
       "twitter": "https://twitter.com/Nestrom",
@@ -13636,7 +13980,8 @@
     ],
     "sameAs": [
       "500-nestrom"
-    ]
+    ],
+    "foundersFrom": "500-nestrom"
   },
   {
     "id": "techstars-glider",
@@ -13969,7 +14314,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ramon Berrios",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/trend-io",
       "twitter": "https://twitter.com/trend_io",
@@ -13989,7 +14340,8 @@
       "500-trend"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-trend"
   },
   {
     "id": "techstars-heyaxel",
@@ -14289,7 +14641,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Sosa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/1387947",
       "twitter": "https://twitter.com/immersivelabs",
@@ -14309,7 +14667,8 @@
       "500-wiji"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-wiji"
   },
   {
     "id": "techstars-omnio",
@@ -15428,7 +15787,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vanessa Clark",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Brandon Seifert",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "William Kowalski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/atomosspace",
       "twitter": "https://twitter.com/AtomosSpace",
@@ -15448,7 +15823,8 @@
     "sameAs": [
       "founderinstitute-atomos-space",
       "cdl-atomos-nuclear-and-space-corporation"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-atomos-space"
   },
   {
     "id": "techstars-amper-music",
@@ -15586,7 +15962,23 @@
     "isUnicorn": false,
     "isBCorp": true,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kevin Krauth",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nathan Cohen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "James Dickhoner",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/orderlyhealth",
       "twitter": "https://twitter.com/orderlyhealth",
@@ -15607,7 +15999,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@orderlyhealth.com"
+    "contactEmail": "info@orderlyhealth.com",
+    "foundersFrom": "500-orderly-health"
   },
   {
     "id": "techstars-roximity",
@@ -17228,7 +17621,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Amira Boutouchent",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/bridgr.co",
       "twitter": "https://twitter.com/wearebridgr",
@@ -17246,7 +17645,8 @@
     ],
     "sameAs": [
       "founderinstitute-bridgr"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-bridgr"
   },
   {
     "id": "techstars-bamba-corp",
@@ -17839,7 +18239,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Drew Taylor",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Arroyo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joshua White",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/3170431",
       "twitter": "https://twitter.com/AstroPrint3D",
@@ -17857,7 +18273,8 @@
     ],
     "sameAs": [
       "500-3dagogo"
-    ]
+    ],
+    "foundersFrom": "500-3dagogo"
   },
   {
     "id": "techstars-robin",
@@ -19571,7 +19988,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ralph Shao",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/ralphshao",
+        "twitter": "https://twitter.com/ralphshao",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1542146747/acrtvbhcqmjbv5yqc556.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Dave Bisceglia",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/davebisceglia",
+        "twitter": "https://twitter.com/tapdave",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056809/szcnfd9dkiwrjshtheie.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/the-tap-lab",
       "twitter": "https://twitter.com/thetaplab",
@@ -19589,7 +20021,8 @@
     ],
     "sameAs": [
       "sosv-the-tap-lab"
-    ]
+    ],
+    "foundersFrom": "sosv-the-tap-lab"
   },
   {
     "id": "techstars-teltoo",
@@ -23247,7 +23680,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Laura Fitton",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/oneforty",
       "twitter": "https://twitter.com/oneforty",
@@ -23265,7 +23704,8 @@
     ],
     "sameAs": [
       "500-oneforty"
-    ]
+    ],
+    "foundersFrom": "500-oneforty"
   },
   {
     "id": "techstars-messy-fm",
@@ -24068,7 +24508,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Erica Douglass",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Parnell Springmeyer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/marketvibe",
       "twitter": "https://twitter.com/WhooshTraffic",
@@ -24086,7 +24537,8 @@
     ],
     "sameAs": [
       "500-market-vibe"
-    ]
+    ],
+    "foundersFrom": "500-market-vibe"
   },
   {
     "id": "techstars-purple",
@@ -28143,7 +28595,23 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "rounds": [
+      {
+        "date": "2021-05-20",
+        "stage": "",
+        "amountEur": 1843809,
+        "investors": [
+          "Alphabit",
+          "Genesis Block Ventures",
+          "LD Capital",
+          "Moonrock Capital",
+          "NGC Ventures",
+          "SL2"
+        ],
+        "url": "https://funding.tech.eu/deals/1D02BC76-E904-429B-885D-A60FC85CB12F"
+      }
+    ]
   },
   {
     "id": "yc-firebase",
@@ -43831,7 +44299,17 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-05-02",
+        "title": "Spire Health Remote Patient Monitor Human Factors Summative Study Protocol",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06395350"
+      }
+    ]
   },
   {
     "id": "yc-lumi",
@@ -47243,7 +47721,17 @@
       "date": "2025-11-05"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-12",
+        "title": "The ADVANCE (Assay Development and Validation for Pre-Natal and Obstetric Conditions) Study is the Largest U.S.-Based Prospective Study Demonstrating a Circulating Fetal Cell (CFC) Based Approach to Non-invasive Fetal Risk Assessment",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07643896"
+      }
+    ]
   },
   {
     "id": "yc-seneca-systems",
@@ -81592,7 +82080,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Manuel Schoenfeld",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/manuelschoenfeld/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/531b0795940688e8174a48d93505363d3df35afb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -81611,7 +82106,8 @@
       "yc-powerx"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-powerx"
   },
   {
     "id": "500-410-labs",
@@ -82170,7 +82666,17 @@
       "yc-billiontoone"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-12",
+        "title": "The ADVANCE (Assay Development and Validation for Pre-Natal and Obstetric Conditions) Study is the Largest U.S.-Based Prospective Study Demonstrating a Circulating Fetal Cell (CFC) Based Approach to Non-invasive Fetal Risk Assessment",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07643896"
+      }
+    ]
   },
   {
     "id": "500-blissmo",
@@ -86647,7 +87153,39 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-03-17",
+        "stage": "Series A",
+        "amountEur": 45244774,
+        "investors": [
+          "Angel Investors",
+          "Dreamers VC",
+          "Shaun Neff"
+        ],
+        "url": "https://funding.tech.eu/deals/EFC7BCD5-699D-424E-9065-35A6EB79DCE1"
+      },
+      {
+        "date": "2021-09-09",
+        "stage": "Series A",
+        "amountEur": 38013178,
+        "investors": [
+          "Dreamers VC",
+          "H&M Group",
+          "Index Ventures",
+          "Virgin Group"
+        ],
+        "url": "https://funding.tech.eu/deals/352734EB-B2A9-42ED-8121-1E07F6071401"
+      },
+      {
+        "date": "2021-09-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5490FBE9-941C-462D-9DBE-9A67BF71E8AA"
+      }
+    ]
   },
   {
     "id": "500-propagate",
@@ -120628,7 +121166,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chun Jiang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chunonline/",
+        "twitter": "https://twitter.com/chunonline",
+        "bio": "Chun is the co-founder and CEO of Monterey AI. Previously led products and design at companies like Unfolded (acquired by Foursquare), Scale AI, and Uber. Chun graduated from Cornell in 2018, and has been obsessed with building the most ambitious and delightful Data and AI products in productivity, developer tooling, and autonomous vehicles.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bec3819b8324d423230b63bdaaacce47c747e341.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/monterey-ai",
       "twitter": "https://x.com/montereyai",
@@ -120649,7 +121196,8 @@
       "yc-monterey-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-monterey-ai"
   },
   {
     "id": "plugandplay-carevive-systems-inc",
@@ -120799,7 +121347,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "John Reinsch",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Tiplady",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Trevor Branon",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -120817,7 +121381,8 @@
     ],
     "sameAs": [
       "500-qwil"
-    ]
+    ],
+    "foundersFrom": "500-qwil"
   },
   {
     "id": "plugandplay-quanticmind",
@@ -121221,7 +121786,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Haro",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Chris Hulls",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -121241,7 +121817,8 @@
     "sameAs": [
       "500-lready",
       "startx-life-360"
-    ]
+    ],
+    "foundersFrom": "500-lready"
   },
   {
     "id": "plugandplay-renovorx",
@@ -121286,7 +121863,17 @@
       "startx-renovorx"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-02-03",
+        "title": "PumaRx Registry Trial",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06805461"
+      }
+    ]
   },
   {
     "id": "plugandplay-augmented-pixels",
@@ -121479,7 +122066,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-12-12",
+        "title": "REVEAL Study - Diagnostic Testing for PTSD Using the Senseye Diagnostic Tool",
+        "step": "Phase 3",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07280065"
+      }
+    ]
   },
   {
     "id": "plugandplay-zelros",
@@ -121908,7 +122505,32 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maxime Agostini",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maximeago/",
+        "twitter": "https://twitter.com/maximeago?lang=en",
+        "bio": "Maxime Agostini is Sarus cofounder and CEO. He previously cofounded AlephD a ML startup solving publishers monetization challenges. As CEO, he grew the business internationally and led the company up to a successful exit to Verizon Media in 2016. Maxime graduated from Ecole Polytechnique in computer science and physics. He interned at Google and Stanford physics lab.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fa46756d809ae8d17163de13b53cfbecd89efb9.jpg"
+      },
+      {
+        "name": "Nicolas Grislain",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nicolas-grislain/",
+        "twitter": "https://twitter.com/ngrislain",
+        "bio": "Nicolas Grislain is Chief Science Officer at Sarus Technologies. He graduated from École Normale Supérieure de Lyon in Mathematics and Computer Science. Nicolas started his career in economics and finance modeling at the French Treasury and then at Société Générale. He co-founded a first company: AlephD, in 2012, where he was also leading Research and Development. AlephD got acquired by Yahoo in 2016. In 2020 he co-founded Sarus Technologies with the same founding team as AlephD.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db6f560e93e6e0fac031fb035d42806c32f5408b.jpg"
+      },
+      {
+        "name": "Vincent Lepage",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/vincent-lepage-064ab41/",
+        "twitter": "https://twitter.com/vincentLep",
+        "bio": "repeat entrepreneur (Sarus is my third startup), former CTO & co-founder Alephd (ML & big data for online advertising, sell-side). Former CPO Owkin (AI for medical research) Love to make things work.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/13bc2f72f65e3df96cc91f1be8cebb51544255ea.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sarus-technologies",
       "twitter": "https://x.com/sarus_tech",
@@ -121930,6 +122552,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-sarus",
     "rounds": [
       {
         "date": "2020-04-22",
@@ -121999,7 +122622,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Veer Gidwaney",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ansel-health",
       "twitter": "",
@@ -122019,7 +122648,8 @@
       "500-clara-joinansel-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-clara-joinansel-com"
   },
   {
     "id": "plugandplay-wah",
@@ -122118,7 +122748,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bruno Faviero",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/faviero",
+        "twitter": "https://twitter.com/bfaviero",
+        "bio": "- PM of Palantir's AI Platform. - Founder of Synapse Technology - AI to automate airport security (Acquired by Palantir in 2020). - Angel and VC investor in over 50 companies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f072beb33954a4c746c913a5e57fd860ad2d6e08.jpg"
+      },
+      {
+        "name": "Arun Kirubarajan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/arunkirubarajan/",
+        "twitter": "https://twitter.com/arundotai",
+        "bio": "- Quant trading at Millennium - Early employee at Vise - Published NLP/ML researcher and CS lecturer at UPenn",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/09c0e78c14f7f23362c3b8a69a2cc4d0a2e91bf3.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/magnatokens",
@@ -122139,7 +122786,8 @@
       "yc-magna"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-magna"
   },
   {
     "id": "plugandplay-kustomer",
@@ -122409,7 +123057,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Lyman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dave Tobias",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -122430,7 +123089,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "nearmap.com"
+    "websiteMovedTo": "nearmap.com",
+    "foundersFrom": "500-betterview-marketplace"
   },
   {
     "id": "plugandplay-ople-ai",
@@ -123804,7 +124464,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Levy",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/in/levyalex",
+        "bio": "Leveraging AI to revolutionize the physical sciences, Alex Levy is the CEO and co-founder of Atmo, the leading company integrating AI into global weather forecasting. Previously, he co-founded Atomwise (W15), a pioneering AI company in small molecule drug discovery, boasting over 800 active programs and $1 billion in pharmaceutical partnerships. An alumnus of the University of Toronto, he began his career by leading a computer vision research lab within the Computer Science Department.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9d6b2d29f328539e24d2cb0bac16217cc3f8838b.jpg"
+      },
+      {
+        "name": "Johan Mathe",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/johmathe/",
+        "twitter": "https://twitter.com/johmathe",
+        "bio": "As co-founder and CTO of Atmo, Johan spearheads groundbreaking advancements in climate and weather science, leveraging AI, applied mathematics, and distributed systems. His lifelong mission is to bring applied mathematics and AI to the physical sciences. His expertise is backed by an 8-year tenure at Google, including Google X's Project Loon, where he lead critical efforts in the planning and simulation, and as a founding team member of Caption Health (acq. 2023) and Apollo Fusion (IPO 2021).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/140822548475d2414b46dec1a3515a808fd42ecb.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/atmo-ai",
       "twitter": "https://x.com/atmo_ai",
@@ -123826,7 +124502,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "team@atmo.ai"
+    "contactEmail": "team@atmo.ai",
+    "foundersFrom": "yc-atmo"
   },
   {
     "id": "plugandplay-concertio",
@@ -124176,7 +124853,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "waleed Elroby",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fawaterak",
       "twitter": "",
@@ -124196,7 +124879,8 @@
       "500-easypay"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-easypay"
   },
   {
     "id": "plugandplay-delt-ai",
@@ -124220,7 +124904,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alejandro Cedeño",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alejandro00",
+        "bio": "I'm a software engineer focused on efficient software architecture design, applying general best practices for SDLC, from algorithms and data structure to complex workflows and patterns. My other interests are AI and Fintech, especially how both can play together and deliver solutions.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6ecb879d4888fa26fc3b9478d41509339ed84632.jpg"
+      },
+      {
+        "name": "Jose de la Luz Lopez S",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/josedelaluz/",
+        "twitter": "https://twitter.com/josedelaluz_",
+        "bio": "I am CEO and founder @ delt.ai I enjoy solving problems and building high-performance teams, my experience comes from finance in all areas including investments, Latam Stocks, Startups financial management, and corporate finance. I am convinced delt.ai will level the playfield on financial services for startups, SMEs and Freelancers in Latam. In my free time I teach at different places where I am invited.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/251bf44333160b6a23be18c8391e3671e59e44c0.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/delt-ai",
       "twitter": "",
@@ -124240,7 +124940,8 @@
       "yc-delt-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-delt-ai"
   },
   {
     "id": "plugandplay-ponicode",
@@ -124640,7 +125341,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Van Tran",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Geoffrey See",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sean Ang",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -124658,7 +125375,8 @@
     ],
     "sameAs": [
       "500-poko"
-    ]
+    ],
+    "foundersFrom": "500-poko"
   },
   {
     "id": "plugandplay-syndi-health",
@@ -125109,7 +125827,24 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Drew Houston",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/drewhouston/",
+        "twitter": "https://twitter.com/drewhouston",
+        "bio": "Drew co-founded Dropbox in 2007. He’s led our growth from a simple idea to a service used by hundreds of millions of people around the world. Drew’s responsible for the direction and product strategy of our company.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5dcd89d032aa6a56e9c8acfd6c990c8e9f9f4689.jpg"
+      },
+      {
+        "name": "Arash Ferdowsi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/arashferdowsi/",
+        "twitter": "https://twitter.com/arashf",
+        "bio": "Dropbox co-founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d06b1a3acf3585fc97b3bbaa8a4aadd51bd50541.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dropbox",
       "twitter": "https://x.com/Dropbox",
@@ -125127,7 +125862,8 @@
     ],
     "sameAs": [
       "yc-dropbox"
-    ]
+    ],
+    "foundersFrom": "yc-dropbox"
   },
   {
     "id": "plugandplay-animoca-brands",
@@ -125151,7 +125887,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yat Siu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -125169,7 +125911,8 @@
     ],
     "sameAs": [
       "500-appionics"
-    ]
+    ],
+    "foundersFrom": "500-appionics"
   },
   {
     "id": "plugandplay-honey",
@@ -125385,7 +126128,30 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yahya Mokhtarzada",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/yahyamokhtarzada",
+        "bio": "Founder of Truebill, Acquired by Rocket Companies for $1.3b",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/621b18d72fa34f49634d2bf15358f3c5aba30880.jpg"
+      },
+      {
+        "name": "Haroon Mokhtarzada",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/haroonmokhtarzada/",
+        "twitter": "https://www.twitter.com/haroon",
+        "bio": "Serial Entrepreneur / Angel Investor. Founder/CEO Webs (Sold to Vistaprint for $117M). Founder/CEO of Truebill (Sold to Rocket Companies for $1.3B) Angel investments: Relativity Space, Boom, Instacart, Sweetgreen, Rappi, PlutoTV, more.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f9040e05727c6b4570066aafc642804532a5e7d2.jpg"
+      },
+      {
+        "name": "Idris Mokhtarzada",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/idrismokhtarzada",
+        "twitter": "https://twitter.com/idris",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5ac6cf73b9809f3d2a0db4e442de369dfe5317da.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/rocketmoney",
       "twitter": "https://x.com/rocketmoneyapp",
@@ -125406,7 +126172,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "rocketmoney.com"
+    "websiteMovedTo": "rocketmoney.com",
+    "foundersFrom": "yc-truebill"
   },
   {
     "id": "plugandplay-guardant-health",
@@ -125443,7 +126210,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-06-02",
+        "title": "Decision Counseling and Follow-up for Shield+ Patients",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07620535"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-03-17",
+        "title": "Shield Post-Approval Study Protocol",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06880055"
+      }
+    ]
   },
   {
     "id": "plugandplay-moveworks",
@@ -126104,7 +126889,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patrick Rogers",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/claradotco",
       "twitter": "https://twitter.com/claradotco",
@@ -126127,6 +126918,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-clara-clara-co",
     "rounds": [
       {
         "date": "2022-04-12",
@@ -126264,7 +127056,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Somsubhra Choudhuri",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/aipalette/",
       "twitter": "https://x.com/aipalette",
@@ -126284,7 +127082,8 @@
       "500-ai-palette"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-ai-palette"
   },
   {
     "id": "plugandplay-modella-ai",
@@ -126614,7 +127413,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kazuo Ishigame",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Naomi Kurahara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Noriyuki Okada",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -126636,7 +127451,8 @@
       "jstartup-infostellar"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-infostellar"
   },
   {
     "id": "plugandplay-alpaca-ai-japan-co",
@@ -126883,7 +127699,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Junichi Ryusekido",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -126904,7 +127726,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "sony-sasti.jp"
+    "websiteMovedTo": "sony-sasti.jp",
+    "foundersFrom": "500-p2p-inc"
   },
   {
     "id": "plugandplay-smartscan",
@@ -127065,7 +127888,7 @@
     "id": "plugandplay-3sunny-inc-3sunny-net",
     "source": "plugandplay",
     "name": "3Sunny Inc.",
-    "description": "Hospital in / out support service SaaS. (病院の入退院支援業務SaaS)",
+    "description": "Software that supports hospitals when patients are admitted and discharged.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/3sunny-logo-320-132_7C7yDrM.png?Expires=1776776509&Signature=W2JY2GJ-XSQ8vGMppAS0rJcNWtBTEz-1YqFMYpLeozCv75Dm15aZqRrXeOj-4og4o5xSzmD-4~s3WNmfFdb9ceHWALiipmWopUEq--Mz3gbbfzvtaatJ2Zc98L2nzP6-WbDSMRzvFv0F7kSYxodDw6wTGUbfsyOelEax62-Wf2KxTPogG5BqWKCwWs6jLjjnElu7dvBpCO1UUK-W8y7fcTxTb5oxwKu3KuP27Iq-guccvi4RaOM-Trwf~gAI08avwBWh~eSM55KPazkWIKn7u1bXAwF-1el4Q8e9RDrJIvzufZW51TojtGUMRJYDtm8ERZmiCSkXmkhgkdNdyLeLPw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://3sunny.net",
     "location": "Japan",
@@ -127097,7 +127920,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Hospital in / out support service SaaS. (病院の入退院支援業務SaaS)"
   },
   {
     "id": "plugandplay-credit-engine-creditengine-jp",
@@ -127905,7 +128729,7 @@
     "id": "plugandplay-hmcomm-inc",
     "source": "plugandplay",
     "name": "Hmcomm Inc.",
-    "description": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning / 音声や環境音などの音をディープラーニングを用いて可視化するプラットフォームソリューションを提供",
+    "description": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning",
     "logo": "https://cdn.playbook.vc/media/thumbnails/8ea45a123cbdc7349753_ZUx1WW6?Expires=1776779389&Signature=mTA4oOfhUEw9NqqgfyPOMMeNnk2kndZxoQkovXcnq7EhRlepC0jNekIcJEO3KNDNlV~9IEzcxsgjUKOBfKdRwp3rZpjyDfO7j-Sd6IB0~X8O2aUejjqhangB-jbBQUUO~sCaEekWXKrFD~BnwAtYy0uRe59B7JpdCXs-TzMF~23tBmhqR01BBM69WnVa5SRFmZ3GfORbDf2k5L4vyPCLlk6nzXQYH9K2TLy-qMkyF45ZUCJkub-3fUj48miYIhHirvPdHIyh22P9FMS8wR86WeWD-fhK2icR5ldO6sodpaiSg6~5e3vzeJRYlo2AqTvQLyfXDmGd3a0nmYeb-vsMww__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://hmcom.co.jp/",
     "location": "Japan",
@@ -127936,13 +128760,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing a platform solution that visualizes sounds such as audio and environmental sounds using deep learning / 音声や環境音などの音をディープラーニングを用いて可視化するプラットフォームソリューションを提供"
   },
   {
     "id": "plugandplay-code-meee-inc",
     "source": "plugandplay",
     "name": "CODE Meee Inc.",
-    "description": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser / 各ユーザーにパーソナライズされたアロマを自宅へ届け、IoT型ディフューザーを通じて香り体験を提供する",
+    "description": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser",
     "logo": "https://cdn.playbook.vc/media/thumbnails/fpoe3z5o8oxsuhkrkmsl_OrDQoVD?Expires=1776779456&Signature=hOSim3i14ZtXaLb7uA-a5pyCj5ekMEqn5Ju6IdB3~O3TTLMmrpuWtQYTcyJCbf2ck-6qZkcnZ3659Mm8J8fxjjaefGu9a~2GEyaUZ46IeGr9trh5MbbnX3bRSdjmqBI-Z82vxNY7D2UpnZSxsqwqnhpjPrScS-Ws6XX03mew6-IKIwpDPHuAWoGLrWKmvtP60tPB0k7xSKoC2iiA2Kpjn~cO8L4B6k3BFzVokU3xFg1XjtciayRKkSKQ~nNaKHjt48q0WBTn0yaPh3eLo7iE9mVo9KGLCF6~tVATe9oWrM4GPDLCKdGj-n0m92AivcwVZ~4EVYwaGF7IPaxnpQ~UMQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.codemeee.com/",
     "location": "Japan",
@@ -127973,13 +128798,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Deliver personalized aroma to each user to your home and provide a scent experience through IoT diffuser / 各ユーザーにパーソナライズされたアロマを自宅へ届け、IoT型ディフューザーを通じて香り体験を提供する"
   },
   {
     "id": "plugandplay-gva-tech",
     "source": "plugandplay",
     "name": "GVA TECH",
-    "description": "Development/provision of Legaltech Service \"AI-Con Series (Registration Material Creation, Draft Creation, Contract Review)\" / リーガルテック サービス「AI-CONシリーズ（登記資料作成、ドラフト作成、契約書レビュー）」の開発/提供",
+    "description": "Development/provision of Legaltech Service \"AI-Con Series (Registration Material Creation, Draft Creation, Contract Review)\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/so6a2y6glcafcbcmxcv5_XV7QaQm?Expires=1776779586&Signature=W1GLyIhKaa26VHcgYUwCd67ANlQhHoTVOVHw1fwBIhIQwfHIvJFGabJmKpAGZkiLEMSKIqT112ZfmRZXnJ5HvoO2Hr2PlWivgNbX2uX5D0JJy0ztoiXQWIb1lhvI6tdY1XvhcQuto0-AoU-Deri-4ilvzpfv1FbzSC864YP-Z98UHuJGBF7iBoqjZQvyxm2CbIJYKy9Sh~~0Av6VZVsUN~IVzvK2uP7HU2MgLH33o8fUEEGcwsg~cZWO94bQHI-iPn~242M5sNAfdhw1r5z~BsfzXYInc1ITqsjb9cLKrTfEhS0qy5UiSgj81~S3kWKyBe-NFOHMcsHcDywE-8CH4g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://gvatech.co.jp/",
     "location": "Japan",
@@ -128010,13 +128836,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development/provision of Legaltech Service \"AI-Con Series (Registration Material Creation, Draft Creation, Contract Review)\" / リーガルテック サービス「AI-CONシリーズ（登記資料作成、ドラフト作成、契約書レビュー）」の開発/提供"
   },
   {
     "id": "plugandplay-trim-inc",
     "source": "plugandplay",
     "name": "Trim Inc.",
-    "description": "Breastfeeding room diaper changing motto search application that can be raised comfortably, complete private room nations / 快適に子育てができるような授乳室おむつ交換台検索アプリ、完全個室ナーシングルーム",
+    "description": "Breastfeeding room diaper changing motto search application that can be raised comfortably, complete private room nations",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c6acc61ef40f4862c022_0Shzhb9?Expires=1776779746&Signature=DMYrGyIoNj3cOq2mgMJaBfwNJsr9CDeX21JAEX4wARZ6Hu7rj8Q5FggnpTWBjYNPY6bbggwK2P7mN6QvBNko4KOQZ4CgrEVlW1qY23LYAi82XMLNWCS8njGR-nup44OIxkUBxlmOh2WQlSMVzD-FVl5eovkQ9e0rhs39BRnVAKeutX-4yrBt0rNS1FFo65rS0MGA86Hw-P4hB9cUHoXk8a0zxvUhGtFcYQ8YJB~c6QopYwgxVrI7I~LjAI6Fng0VvOC32BwXnz9hTL2kw9XBECDi37mZXv14DDM33BzHd1CHHO774O-oE-H6OJxudKFSbRK~tyUfNU0Ypey~xp1a3A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.trim-inc.com/",
     "location": "Japan",
@@ -128047,13 +128874,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Breastfeeding room diaper changing motto search application that can be raised comfortably, complete private room nations / 快適に子育てができるような授乳室おむつ交換台検索アプリ、完全個室ナーシングルーム"
   },
   {
     "id": "plugandplay-pixie-dust-technologies-inc",
     "source": "plugandplay",
     "name": "Pixie Dust Technologies, Inc.",
-    "description": "Research and development of various products to form the optimal relationship between computers and humans or things / 計算機とヒトあるいはモノの最適な関係性を形作るための各種プロダクトを研究・開発",
+    "description": "Research and development of various products to form the optimal relationship between computers and humans or things",
     "logo": "https://cdn.playbook.vc/media/thumbnails/jsujiqus6ioyc4dpwwks_P6CVhhj?Expires=1776780053&Signature=fjbnRjepxXF2RNptfbOxtV-5iLi5Fah70C~b2X1ulmXknPd3rMGA8wInicNxMl~pIfX09ZnMCuRTj2D5wzSuFeYsVRTHk01Uf3gTHVZxQvqBR-IsMFjj~Wi2uj0l-egZNKoCBXcnarMOxK7cPzwEXSotsO2IRF-1ZlcPIgPf4WBe7G4J43t2hw9OEQBgJwlmW7Lw6GCeX-CF0h8GFRR5MtRLnIci4aqpxaNgye7x-szEt52cz8Jc1Z7-BvyL-~klvrJFkWvr3JQa1pZozWjPkJdr66GK8w6nqKrzDdBVz51zUFXNp8xJMz2s4dKOMFh3d9TpLWBePsS6vcVhmgzrPg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://pixiedusttech.com/",
     "location": "Japan",
@@ -128087,6 +128915,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "Research and development of various products to form the optimal relationship between computers and humans or things / 計算機とヒトあるいはモノの最適な関係性を形作るための各種プロダクトを研究・開発",
     "sameAs": [
       "jstartup-pixie-dust-technologies-inc"
     ]
@@ -128095,7 +128924,7 @@
     "id": "plugandplay-symmetry-dimensions-inc",
     "source": "plugandplay",
     "name": "Symmetry Dimensions Inc.",
-    "description": "Develop and provide the digital twin construction platform \"Symmetry\" / デジタルツイン構築プラットフォーム「SYMMETRY（シンメトリー）」を開発・提供",
+    "description": "Develop and provide the digital twin construction platform \"Symmetry\"",
     "logo": "https://cdn.playbook.vc/media/thumbnails/yymdiuehlrd8x6lwmr71_fnYl5w5?Expires=1776780240&Signature=hcwD6XaPicz01ydArn1P0~JMGRa5YA4M2uoxYKNdZkU-zF0DCvhdqjzv8j7I6wuTL3jPHeykwRPmhX8eouS56IjJZ3Eae7e1~hWgTkPih4HZQQVztEKDwJygtlKSsFstEImQ6APUpMzhh~iL8D8QF2FR9DBO0RjiGTOeRdrabMq2qB-EPt6C1024oCyG9Y~BSExu2sB5GZSQYTDpv72X9vIUtr67S8dfOLoP3IBz9PliiWSZeQEKR72DDzP~fjBoNc5z6abrvuegHN5n93~6Z5bXzwOTIbV59TzFm6MsgDNHd~ciOe0R4vXDXdg~LZvPxnuT-rqyUo1KsqT5BSxaRA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.symmetry-dimensions.com/",
     "location": "Japan",
@@ -128113,7 +128942,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Shogo Numakura",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tomonori Takata",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tsutomu Kawashima",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -128129,12 +128974,14 @@
     "alsoIn": [
       "500"
     ],
+    "descriptionOriginal": "Develop and provide the digital twin construction platform \"Symmetry\" / デジタルツイン構築プラットフォーム「SYMMETRY（シンメトリー）」を開発・提供",
     "sameAs": [
       "500-dverse"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "symmetry-inc.co.jp"
+    "websiteMovedTo": "symmetry-inc.co.jp",
+    "foundersFrom": "500-dverse"
   },
   {
     "id": "plugandplay-kekkai-kekkai-io",
@@ -128179,7 +129026,7 @@
   {
     "id": "plugandplay-and-factory",
     "source": "plugandplay",
-    "name": "and factory株式会社",
+    "name": "and factory",
     "description": "And factory is a smartphone business company that works on different service applications centered on the smartphone business.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vp86cqh2klp3i89ngxs6_wjoY7Q1?Expires=1776780637&Signature=iH9M7KNCqlCkaJZ5iTsl1a2DaN4zeNgKOZpLvz9d067BdzdOPf3V6axudOYG~azPnOOecgO86REcAoJnRyOlmP4slf8ha5CgjSIN62RyCljMFfuLpJ~KBq3f1Uy~TSPeZEI2GqDi8UAm5q~tG57FTamd8wTrKyYwD14WvesKuRavvH68rS~--1-HFP6abGiudjbd3vOHVG9MC85aqfK8oox3ASnMWyeoaqSPepgyLAbShBkPOK4AMEGxjaKewuD2GUtuzMUissANbDG4diMwEXEM-6F3fvKZtGjcxzpjsMiQbCVDYQ136430lpvCs-S1rkEv6gBOFfSKOHW7VjU9nw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://andfactory.co.jp/",
@@ -128437,6 +129284,15 @@
     ],
     "sameAs": [
       "jstartup-cyberdyne-inc"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-07",
+        "title": "Medical HAL Lower Limb Type (HAL-ML)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233695"
+      }
     ]
   },
   {
@@ -128514,7 +129370,7 @@
   {
     "id": "plugandplay-double-jump-tokyo",
     "source": "plugandplay",
-    "name": "double jump.tokyo株式会社",
+    "name": "double jump.tokyo",
     "description": "double jump.tokyo Is a blockchain game developer and NFT solution provider for large-scale enterprises in the gaming & entertainment sector.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/fvfhu14gcxp9s68bfddf_xJ2jGAm?Expires=1776780892&Signature=n9b3ZVeICD2cr-jUMZIhZX1ZYizK6HuBwkziS4OBHJt5DSbaLfEeQyD0hErHczHFoidK3wGxJpuqY6xP9c9~Q1vISDr7MJUHVZkOND-Cd5XEZEIxFQhDgPxheszkDPt-~c54FYpza9NSoy8dU7rTeP~G1OPgxeRqNKr8MYC2aKUrJoBcV1YI2sHbYxivjSL1oaLRyyGnk7KMrTJasXsev4Z~aAWIJgwvqSuCiA1iG4iJdN~4cB5GBM18mWVMi7eLqiQTe3cPnY3of9ncuddLk4BTSnb5NH-fIvi2-HsKzaFMDllK0kSaUoW2BqCu72SfmvHSSdDG8r078jurgQ6qhg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.doublejump.tokyo/",
@@ -129078,7 +129934,7 @@
   {
     "id": "plugandplay-supership",
     "source": "plugandplay",
-    "name": "Supership株式会社",
+    "name": "Supership",
     "description": "Supership as a data technology company, is built on a solid foundation of reliable technology.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/zplhjf33nwn7vhtlsibe_O2FhOWQ?Expires=1776781567&Signature=Am55P0zJOSgUDX5-SRoa~znLUQ1Fdsr7z5wx0P3KNtbgAcnmyLbS3G4ohm2XFK~NS1J5dlGNYOjDgPv87BZi~9OK08CLk0-xalStU~9GFo182oJ36jgYKHMgSXQjwqRzYagRKLT1MZyh1nk8OVkM993pTibMm4IuiSxX-PkG0jlfNp-i0GdvfpuZP8smarfJKkstd2XwFhdUeXqOVeqeXfpy8vbuOyOCmOnVUMXzRhvyNBP~c3xwLZyZ9B3PJolvJUUxQ7VISZ62vAFKXlGtk8eGNQgT5fYU9HlCMboruwNad7BQk64g25X2X9-jlf6nUv313QNkMOLPAJWAGUVx5Q__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://supership.jp/",
@@ -129278,7 +130134,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Takuya Akiyama",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Naomitsu Kodaka",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Morisawa Takeshi",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tomohide Kamei",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hajime Ataka",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -129296,7 +130178,8 @@
     ],
     "sameAs": [
       "500-tokyootakumode"
-    ]
+    ],
+    "foundersFrom": "500-tokyootakumode"
   },
   {
     "id": "plugandplay-itmedia",
@@ -130036,7 +130919,7 @@
   {
     "id": "plugandplay-unknown-kairos-8k-co-jp",
     "source": "plugandplay",
-    "name": "カイロス株式会社",
+    "name": "カイロス",
     "description": "Kairos set forth medical devices with high resolutions.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/dpil0egqgnnywbryjhll_bN1INY1?Expires=1776782287&Signature=Bgb6Iy-9x7O6vo2yPEAsUiTYs7mDFBK0hZ2Z-NrWcLrWPh79~sS~vkJ-tGqSaC9kHEMnTW5zm~MOqHdmZybUJ~~SJ-o8NW-fKXGXPrjcpBvxDzTV-04Px77V1crd~zl7w85q7O-FC0wNthgUQX2zc3GDzO5s-SGh92-AdwwhbJ5uVKAlCXOarqbN0iVN4nTir88VzCBdlz9EWDuCfykxOpaBN4Tir-cCr7Gnk7tqATVc-VIBzIWYQQIpHD5xQMOvJZlQKteXHvRQyWV0Ar3FYJAvta4GoDj0fD8q5UeAFE-sJoFTdGaVy2JWlcndgzlhvy96Ln~I4XPVoXDI1~wbZg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://kairos-8k.co.jp/",
@@ -130145,7 +131028,7 @@
   {
     "id": "plugandplay-unknown-coubic-com",
     "source": "plugandplay",
-    "name": "クービック株式会社",
+    "name": "クービック",
     "description": "Start accepting online bookings right away All-in-one solution to manage your business",
     "logo": "https://cdn.playbook.vc/media/thumbnails/u7teurtgcvoaiemrjhjy_8IZIMqb.png?Expires=1776782337&Signature=ajJ5ZiBjmywfSkeqbFEZN3WoopHBqqJQc47-EgSc6IAjHYAVG4184OxF-vjojXPBrx8FfRsfxVVFkTfVHPdyIt0eyi92IVmuHAplh5pVWoUgx5Vhol-y68hzIbqSW6bdgCifY6s3wXh917Q60LDjVroQU1~3Q3FuBsBhf3etB4XZxwO~SQGN6KIxUQDxKagR5fTMwZgunEwSLMJHPGr006q-hEBhUx9hTD05N9CcCNq5xqTNWIC2yA~GDSV5lcY7eqM7BfpMicExhl~~pjwXmr4deihjFOEEOW-Wym8u1QiHPyK02W2K-qnSvWdKXgXa7qzqruv3z8RbdkyuH9hyNg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://coubic.com/",
@@ -130661,7 +131544,7 @@
   {
     "id": "plugandplay-unknown-datasection-co-jp",
     "source": "plugandplay",
-    "name": "データセクション株式会社",
+    "name": "データセクション",
     "description": "Datasection, a social big data company, provides various kind of big data analysis tools primarily for the Japanese market.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/jpuoshjo8pwfl4alprct_WbU8ZF0?Expires=1776782778&Signature=Bq9Yuj7Je~TgMbrkFtUhO3PRhIj7Oryng8TR6OkjF-bxGe-bIh4dlW8QHwalZxBWzBfudCGY1KkuCqrM77gAzzHcJpXG2kAHgiiclSyqHHJjDQvlJz-z3SjoAZy0TdO1L6YPwvmC8lrIKVg9OKa4UgeQT4NcYXegvOLt--gujLWBdoiJGOPBux6zJbL0M2XxGYb2aP6QXfSvodQ33vdV0PTiuYlsNl~nF35LpznrzGD0Xr1wMnTA9DPSWH723UXlAfEYglCi3fhnrk-hTO0YS-eEkshwKjawuLrTyRK-9Xfo6f~UI3MfVBYWofiIJHylfhCb7pRF3uNVWrRhuCaaWQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.datasection.co.jp/",
@@ -131544,7 +132427,7 @@
   {
     "id": "plugandplay-unknown-medcare-jp",
     "source": "plugandplay",
-    "name": "メドケア株式会社",
+    "name": "メドケア",
     "description": "Medcare leads the sustainable society and medical systems by its cutting-edge, optimized mix of therapy and prevention measures.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/chpxbfsezc6ypfgfvdxt_83L9iK2?Expires=1776783306&Signature=Q4HYeVDhXAWIvV2gs8DRkADQejxUsf-peD~vuNrx8ESRLiVie4gz3Q7I7IV9CPnHxYn-mHeLNUZFnI1kxZNqTBOsTJurMM52gVX0JCPPkU3DKY4dyKhmgBecWPekcIx7zK6BM~LT0njyHYOkY-fyyh5haCilKYYsQQy78CUMOaWuvNLTR0NcMaoddutSmdemx7hSspLUwSL9WcxlkptfGHoSVSFGNhM7ZAo~sTOakAdX2LDdtldejy9PUzOac2z~B~OF3iAeERp8QY3KrbB5OvMklWsIgJciIguu9zT1Q2HC3g3hNHUGdTgzQIuSz-n24ftarOM6U-NZlRcXjdXYCg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.medcare.jp/",
@@ -131618,7 +132501,7 @@
   {
     "id": "plugandplay-unknown-mobike-com",
     "source": "plugandplay",
-    "name": "モバイク・ジャパン株式会社",
+    "name": "モバイク・ジャパン",
     "description": "Meituan Bike (formerly Mobike) is a Chinese fully station-less bicycle-sharing system.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/pdsci7hk90jg6doqcavu_WIVgSZ7?Expires=1776783350&Signature=CVn7BvMCgpDSCoLXxEvjCHAkRfS5kAZ6uggaHJzIWCNCSWtEoU~8Yr7FQKwVJEmv4Ocl20fpuBLvAFtdO6fzgdvd0r4gbUPYgWGm74OCedgJPWDsIcjfSyYd633pHC0zzLb3u0MJ6ox-OfGUSqevncCMGp~BtPH412~fQ~YUasfQFE6dxkHvHTnpK8LP710l-UO3UiXz-y45c6caAGGy3wII1k2X0cojpQ8b-2TCU4va-nCBUId~MqNFQ6Cz-UltCW1UlDJyPfHjGekhp1vT3yjCukxyEb7rR7BOB8XtgapSupd1CCHnprtYi9sgRpwBYrIScqaIG5HuKSEJ3~G9og__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://mobike.com/jp/",
@@ -131766,7 +132649,7 @@
   {
     "id": "plugandplay-unknown-ug-inc-net",
     "source": "plugandplay",
-    "name": "ユナイトアンドグロウ株式会社",
+    "name": "ユナイトアンドグロウ",
     "description": "Unite and Grow is a time-sharing information systems department company.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ivmu5voykbemimuogcsy_HqwPAD2?Expires=1776783392&Signature=Z7YZkXX~os69yQRSsF5ShN8Zf6EgCIg1WMQ~ubD7MaSm0BysttnuZz0bt6TGTYIHb0J53ZVqTU-YB9B5t3LiIhBSRdHjVh9QYOEIg~jtdjkFVxpz5Ufe7Z-LCdsXxV8Eaz5OlBXytg6tMT840uP84xCISo3j7yJG5e6~YFSGE8JyYAjdpABuCqM~Vnq43MgHNnSfZRmXE07LvHTy3XW5DcX~TgsMC5xgmls6u1SqG7VeXjfzWIVQsbuFMIwgdWp9i8SVC0vpnI7zv~j1-4tXjNyDsVG6vz2CkgyG3B4zB7tcqtTLMNNDpb5eo-gVIxqR4J5eDIMkwsmhYeLayrN5Pw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.ug-inc.net/",
@@ -132689,7 +133572,7 @@
   {
     "id": "plugandplay-cycraft-japan",
     "source": "plugandplay",
-    "name": "株式会社CyCraft Japan",
+    "name": "CyCraft Japan",
     "description": "CyCraft forges the future of cybersecurity resilience through F/A/S/T (fast, accurate, simple, and thorough) human-AI collaboration.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/kjufsufts1b17xgjwl4x_kUO9v7q?Expires=1777168943&Signature=VEQJFLszUgGEjiNR1H2HU1Jiik~XseWEvFx8FGLUfU6nFsxS9ItxM4NeiIicERHp2nBmecdqe1wWEPyuTyH7IIX~RaY1we20T1Nh4ndwinKwZHo8DWb-EcgSuZfh4kcQAaW1lGjD5D9Bomgw7ylZmdcckTomRzTWHYVakWHs~fo7WAmTqySUzTrgnFsmP~9MA3Js63CUAomYmXLwZtZst8XB-MMj0gQVd2xC7SyjGQpsO6yEb6Be6AZwDRhyre8alHpNyQK23XjQLyyhxVPyKyxNcAwFmv8h8tL~H5Q24ruyzevEHienhdIxSRwtFPCZoMHyRZ871sepBAogkyfISw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.cycraft.com/en-us/",
@@ -132853,7 +133736,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Romaine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Robert Laing",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/gengo",
       "twitter": "",
@@ -132873,7 +133767,8 @@
       "500-gengo"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-gengo"
   },
   {
     "id": "plugandplay-geolonia",
@@ -133536,7 +134431,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yusuke Yusuke Sasaki",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Yuki Yuki Yabuuchi",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Russell Cummer",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/paidy",
       "twitter": "https://x.com/paidyjp",
@@ -133556,7 +134467,8 @@
       "500-exco"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-exco"
   },
   {
     "id": "plugandplay-pksha-technology",
@@ -133872,7 +134784,7 @@
   {
     "id": "plugandplay-techtec",
     "source": "plugandplay",
-    "name": "株式会社techtec",
+    "name": "techtec",
     "description": "techtec provides assistance with cryptocurrency businesses, such as marketing assistance, document translation, and listing assistance.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/4191a503d66250e36b94_entGyQb?Expires=1776785476&Signature=BCTslvvX0TaXqYgYtYQugBHoDocHm~kLnHfP0iXmeL-luiDN~H62jr-rELAiJEnSKev2UMitTdKDMJPXfYEDPev32JLKWzK7KAmtrKDMV0sWzfAZBB5SJVlgBEzzq7kEqHRWCTZXc9qPKE6USgvPrV~gmgIPlrye5R4~gDRNhdT70VtuSUEvgPVVTIYzZW9P2uYwNjTLdpf3RvcFrOEuq313pLcelZi8bsTfVe1wqPZQdK5k8DyOxPfOeNw4eMQ9TanT0MPzo-41UG0Ri39BuxXihS1amTZtoO-HQV37S2TGtkP0E4Jct1nIgfALLHPzsgKp~uRE2MUPRqchlUTjgA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://techtec.co.jp/",
@@ -134238,7 +135150,7 @@
   {
     "id": "plugandplay-unknown-i-mobile-co-jp",
     "source": "plugandplay",
-    "name": "株式会社アイモバイル",
+    "name": "アイモバイル",
     "description": "The largest advertising network in Japan the covers all devices and various ad formats.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/revduvvwhytr77utlfcm_w7Yu0ZX.jpg?Expires=1776785778&Signature=lYKDJjsH~EhpJdtfB~-9aUFy2uHOxCMDyKpbxFMqvPajOfcASRJbzpjY5uzT-uGWepBDm6c36BV-LExLrAbIRBf1wbCXAvD4cbXhFrAe67nhQ8Cm9lS86RXX2p8rQZBmmTi8va3XF~diqM1SZf-rpSvmEqyyWDHRg6F72wPL5xIhy3Xd-yIJXviAihtpOkaMz1o7eeUoDRTJ3gxlPdaYT7RqZoNM5wQERe8cESSgNfdTwMLNzyHhhcsxP9O-YFckOBlcje6nGQmKbk4WzgEnFLCJariiGM1aHfFYUY5APmPnvx3y422I~rykUtXDNZhqrFvlnmAwm6QvpgrYnAbREQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.i-mobile.co.jp/",
@@ -134715,7 +135627,7 @@
   {
     "id": "plugandplay-unknown-e-logit-com",
     "source": "plugandplay",
-    "name": "株式会社イー・ロジット",
+    "name": "イー・ロジット",
     "description": "No1 fulfillment service company for eCommerce companies in Japan, based on excellent logistics services",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ep1dleojyofqlyf7etxm_8mc7Dir.jpg?Expires=1776785938&Signature=KTocFpqnce0vVKX8bOGhccateii2t60AK5ct50WTTV2B0UGZ5eA1SfmjT5qlbFS-klmeXxCUstHJZVtt9fh4jCcxVUiagFFXzCe4cWMViXRWDeR-p40wa4rAmi9RvwfhZss6uiGUJevG4fD1O6mJsipR2rfpPgNRuY781iDehrggiRRiN0amKk7GrPmBsV3qNVSQTmIpp4zBn~taitZZQAJl5SmDWOAUK8rV9buS5v7DwBp~cPZlWdH81VD~wfhdaxLvGNhOK~iNqgVryKUlQkkT~119yHv2bbxvW9LIOw~CLAbzGBK3TMZQRVTNLb5ct9cpfNifSy45aJb2EnRMXw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.e-logit.com/",
@@ -134937,7 +135849,7 @@
   {
     "id": "plugandplay-unknown-e-infonet-jp",
     "source": "plugandplay",
-    "name": "株式会社インフォネット",
+    "name": "インフォネット",
     "description": "infoNet offers WEB site construction, CMS site construction, and system development services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c5k7uu48ahuxudecpqwo_jFYs86u?Expires=1776786013&Signature=lDViP-MbjUgjOG73bKmATkXy95JTSjLZry4N2t3vWplAIKD1UdUiC6CR3jo92me0lasE~mf2kbsX8fLmxj9qd3szsNzcg11oiBcIyG2AzRowpL-AEYLZmpsQNbuvZA8SAgIz0Er2W61Rvaq1yd976QppfPASFVEdCW3r7ZWvEKbMgfcKVkZt0Ebxj09Rc5bQoC6u4iqiD-gzO4XioMUgloHackRMOfzsvZfrbeBIUiNeAX2pV06-mv5jNDfWm-zRgTrtZJHwidp2jgi70gi4ztBfa3OHIh3SBm-YC7L51wIETCZm4LDclQLhTQEVJVm~SsCffjPl84wZVzU8upAQnA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.e-infonet.jp",
@@ -134974,7 +135886,7 @@
   {
     "id": "plugandplay-unknown-infomart-co-jp",
     "source": "plugandplay",
-    "name": "株式会社インフォマート",
+    "name": "インフォマート",
     "description": "info Mart Corporation is an information technology company.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/uszufiji1lhigmbqty9y_PNgK8pc?Expires=1776786025&Signature=aCCRz13GFw3toqhT1QARbml0OX6J983JlC65GDbObDTVQsNQf139XSqrc3H1g-CFAOKcQiqYkACV5RkKVxX-y217v0QhmUU31taN7eunfGYVUiQpVnjLkcDVdx0TChSac8i7mOYzNyAkamCzMoUMmRSqXJvfL3tJk-bEhvBdEM31gUeZSBtxMgPt2fEf5EnrsRyrujMP4iRNrYWwHeyEF0PuAl6yanqFjYXjVuRIXeNkYeeKtw5JEdn5HJihTBC5XTpVIPuZgnkxsQcbwAuqGhIQ8mwWK5C0mUY46LIYIUj4PCFsfOlSDGmzJlmP5pqgGYS4h~khAbHqJbhw9~fTGQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.infomart.co.jp/",
@@ -135270,7 +136182,7 @@
   {
     "id": "plugandplay-unknown-eure-jp",
     "source": "plugandplay",
-    "name": "株式会社エウレカ",
+    "name": "エウレカ",
     "description": "runs marriage hunting app, apps for couples",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rdbuhtttn908mgkkvaxk_gyKz2R7.png?Expires=1776786158&Signature=frDV9J-v5U6aclfrQd0Kuc4j2TMLlL7GeOw-1Lmxit1OzIhX5ZoUm3hfxMi~a-RDip9YbaDU5Pe7HXPOgPWwNHbLJ06SALEiTpa4B7EApOz93pM-11Wt-AFLyDZ~dhOVDq8JuUBm1D2wB-Mn-V1n0OP-gFHk-z4xKYBNDYy~tUxmpmnwltnBsBePukhOvW1PNf5sQgTOVFMwpX11iMyXfuGBqOt9DJXeHzXHyfP~qpfqZmh1WfaX03IuZuUZ4m40B2URQZfwgw324me2ewP0g8lplw3T7jflcGyspjvKOWx2YS~zUVj-94qMk8Y2RHv~NUnEWbn1hMLqtLwuM4ct8w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://eure.jp/",
@@ -135459,7 +136371,7 @@
   {
     "id": "plugandplay-unknown-opendoor-co-jp",
     "source": "plugandplay",
-    "name": "株式会社オープンドア",
+    "name": "オープンドア",
     "description": "OpenDoor specialises in the development of online systems for the internet and mobile phones.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/bd32ec60c09a3872485b_C2qxyl0?Expires=1776786306&Signature=C74M8ozfpjHat3KzudxmKBUQCpPSQDvlMR1Jfzp3GNmDhFv4-pDbQBxA1Jo0BfrCVo99CmJ120iuX5SKT9mHuSS1R70TTjB6WPVc3IJd5A9dTyvn0H4aPuLdxLBHfM6rP4HPffkQsqYedAX-t0nH9EWCwAfG7VqbfsUMd3KCfzfEYfOKuOdxFcXkC39tKUi19Dljz~44PjpsFbAGlH9~iePcfb3svFU6mPYwHjLceAwBoIdWCrawBld5FNc7fQg4xrD~U84J5GfCVpc1VD3e4N7f1pgfQk50WkvptG~oq5azdCEU0kLCCYUkp-LHbl6xm1PcoH-sAbTBYrD-bMP-Og__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.opendoor.co.jp/",
@@ -135496,7 +136408,7 @@
   {
     "id": "plugandplay-unknown-alt-ai",
     "source": "plugandplay",
-    "name": "株式会社オルツ",
+    "name": "オルツ",
     "description": "alt is a technology company that develops personal AI, SaaS, and infrastructure solutions to create lasting value in human life.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://alt.ai/",
@@ -135533,7 +136445,7 @@
   {
     "id": "plugandplay-unknown-altplus-co-jp",
     "source": "plugandplay",
-    "name": "株式会社オルトプラス",
+    "name": "オルトプラス",
     "description": "Altplus primarily engages in the social game business.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/idccwhngsbefqflqguvj_2O0GOex?Expires=1776786369&Signature=cRwNEBY23z3odBL9jM5v5wFrV6hw7osCK3XZf-HbKVS3~01tVsHWLhdzxOZGYa6Okkbck1iK01BTIit7m-lnReVq6EQFQaKjxmLZW8pr4Vtpo9kvZRCbf-aZqHnNRzN7J9EArPKTpaSSxG0WVS7J3005W8QFV~4e9mUNnDKq3na5wF9KxVOjP57qytuNfu8KRUZUxusqqa7JI-Qr~Y9dq0GqL15C16M7mAHbh5xyIGWSL39-zVqR6UUKnu2h5rSgJlrJ~SAJg3GcS~Id46hVX-BsOpFvRAbhU~Y2ZZXPDeZLn4pCFiuvvVPBpcxFUKlB9K09DbX~Cg7VtLg392hphw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.altplus.co.jp/",
@@ -135704,7 +136616,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yutaka Nakao",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Satoshi Ebihara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Nakagawa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shingo Ito",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/kakehashiPR",
@@ -135726,7 +136659,8 @@
       "jstartup-kakehashi-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-kakehashi"
   },
   {
     "id": "plugandplay-kanamic-network",
@@ -136107,7 +137041,7 @@
   {
     "id": "plugandplay-unknown-game8-co-jp",
     "source": "plugandplay",
-    "name": "株式会社ゲームエイト",
+    "name": "ゲームエイト",
     "description": "Operation of a comprehensive community site for game cheats",
     "logo": "https://cdn.playbook.vc/media/thumbnails/7d8a0afcdc5c5d5e628e_EMb0Gpb?Expires=1776786666&Signature=Jzv6atYOzeUh112FvcCSLWDhyW1Fhv8~81j5zTlP5Cj8U-wu5aSfrIwhfuIntGK-6ZlTe5iMU-hIfwt8ya74LtbDDEoixAvXqkhdpJ9Ph0l4Veyef6gN8J1xX4Xp1NDAmMMGkChboE9sSIDjnKS1waOVBd6UdRuh859XyKPuaNjMuhEnCylxJveyIbWHViLdx1dmK7EwBcEsR97aLEHMDHhfywjwuBRYvedc7V9ST282T6XwK-nRpFR6nt~kOufAxTaonPy7EVy4MXZnfh7FA8cxmnR3cXXunq~3HgcUdj8l4syu0Vi0kqAAw1JuRv02XX5kZocpLFB4FOndYFi4bg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://game8.co.jp/",
@@ -136220,7 +137154,7 @@
   {
     "id": "plugandplay-unknown-codetakt-com",
     "source": "plugandplay",
-    "name": "株式会社コードタクト",
+    "name": "コードタクト",
     "description": "codeTakt builds Solve To explore a new way of Education and the arts through IT and to nurture sensibility.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/d06b115a89286a286821_Cl9Nn8H?Expires=1776786704&Signature=BEM2y3PrOBz4yo6KmIFdlgr4-97sdtzdSOzHQ1uNAOokW1RvNHKpLae3QKuLVV1GrNWEWNAL2U8kq~plU6UHH8fHt82ogT1IGTAQJ-YHZVfQjKxHb0zy9fR9l5S7QPfVekHJhqfYAzIo~oitS6NJYoMT~0d94~UYQD6MS8L3kfZC8lddCa8xZ46yuOAMUm~QrEAe1drUTzklBm7r1sxScmk4jNKf~Fg1C9nIAaC6TbACavMUpAlTYPzilfb6~pIAfeRuBSryqNXMiPTjj0DNVI7CxpI3fR28KkUtZ974JVyCTdlMWstPZXg1USP-LLwbDOGA9RorZGOIJEprRciM0A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://codetakt.com/",
@@ -136255,7 +137189,7 @@
   {
     "id": "plugandplay-unknown-cocodoru-fun",
     "source": "plugandplay",
-    "name": "株式会社ココドル",
+    "name": "ココドル",
     "description": "cocodoru is an HR service company.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/bb193277c53f3a4db331_NfEe3Ep?Expires=1776786718&Signature=ddthMBrZZOCxrXkEagOtCOWSfJmLLcfScqr586FK0Bmz2Q7Br7nprIQl-uvyzP5VyEzelvlSAq5Ew-BkKWlbtZeg41LNhCMxsI-aDRpmFFnqO2H~GBUsLXm1jZSMeIvBRZ1AvKCRRlhsedxHgbfRqY9LbiYHz8ch7G8kAUuGuWkTBE2sJ94WIbpsSjOhYlS433-QFBMoPDDfzwPq4tS3d6SPaOqat8jn2I-Pa7TX2gHTKNlvie~IfWMMkMJX1ZYahTO5ploA7NYdqUpfM9G8oiibuoFK8AsaQRUH2P51nilL4-IWIY10gCS~N2LWf-UySuY5Ks4Qvq5iwhDq4iPiSw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://cocodoru.fun/",
@@ -136329,7 +137263,7 @@
   {
     "id": "plugandplay-unknown-golfdigest-co-jp",
     "source": "plugandplay",
-    "name": "株式会社ゴルフダイジェスト・オンライン",
+    "name": "ゴルフダイジェスト・オンライン",
     "description": "Golf digest online is an online golf store that sells golf gear, apparel, and accessories.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vp6se0r32vrrsxer5oae_nQfAuKZ.png?Expires=1776786758&Signature=iifL3Uw5srkP0QZop8m8kDeWjKeAir90erp1NtacVwTGmu2vPesshh6FO8AP~20cnBpb45Mrg35~B8HwRc6rXhyFt92l~6P~c24AkVx5Hhe36tLOAmXbgbXwDTNzyDtugusYiq68ulST04vfqPIZO7UYe5k1jiZ40OfLH5-MnlNMdAZ0Oj-YnP9t~snVpUJ4Qybtfnq~e-A16pnkD6CrQj3QA6CCA-IVgWxAx7eT0-VORMEc0o9WnJN7O9FUrZocB3Y0gWLbG-Xe70S9VoZkA6iTDwS9o2eg6Db69EDKB-oDTCqPb4404za6vNIbRkwSCf0gu-oq6PIBNgvpPrqZag__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.golfdigest.co.jp/",
@@ -136730,7 +137664,7 @@
   {
     "id": "plugandplay-unknown-showcase-tv-com",
     "source": "plugandplay",
-    "name": "株式会社ショーケース",
+    "name": "ショーケース",
     "description": "Web-site optimization service provider",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rq0rldblcbnh8syms3iy_lAvc5xf.jpg?Expires=1776786961&Signature=jsWK9wjWT6U6mDj5~8gLDEhgbZuVeh3eDw78b-~95IyWYHtWsCldDvw23qOkpeaeP8DgzXUuGveGmHLBcqLcM3Ggg1N3m3GJtJeVfsKf8leCQuzWLE4wOqQPpKYBeorAal8kpNMdXPx83CfQSicYo1WS4GjO-fIjtUPBJF11NAqpf5RdAVktSt-6-vg6ea8lEi86NB-evSMNriv1kiZ9HqLa5orPAK68alb6ISzeeJdx-QQGlAWqc3hdAx0yTZQ3-kXAy7YqKHjQruxHXlb3x5fHaazmqJrNcMzGgnOsoRZOYCmOVtwPALZEF0QZg1-obSDhwIBrV10fKPMwxHqfyQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.showcase-tv.com/",
@@ -136951,7 +137885,7 @@
   {
     "id": "plugandplay-unknown-stmn-co-jp",
     "source": "plugandplay",
-    "name": "株式会社スタメン",
+    "name": "スタメン",
     "description": "stmn is an Operation of Engagement Management Consulting.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://stmn.co.jp/",
@@ -137099,7 +138033,7 @@
   {
     "id": "plugandplay-unknown-sotoasobi-net",
     "source": "plugandplay",
-    "name": "株式会社そとあそび",
+    "name": "そとあそび",
     "description": "sotoasobi is an online platform that enables children and their families to book leisure activities.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/zb1tlxyr07symykd1qxk_AHsLzdY.png?Expires=1776787244&Signature=JIBwi9pZM9hDhd7kiq-BC3vWZZhh6T0eYA6YFYTmd4qiD~hLPlwoAbDfd3kVSVEFz5tPOoBqq3kSsfLbT7HXPpixNgpoYcEuIhWepqZ6BoJIGoGdsomzwyllqNWfi4ag4DNiSCMaccO18ph5M~pNPirvMeJG42AwHksIEy1DKyk8AE2frIRTMXSrsrL3aEaLO4cgTiwAGyVqz9uxpikFFF1w0tNmsRuoNmBsvMDpXCI1qSRkmLwzrmeXBCDR5EgFgXbie4cQSEvD62nlKdAgkmLHeNiyMcPZc5Fm9OdHoxUhd9rJvbgtBwpc2uNTSIMg4OgMDZuLRBg3LUbdebTAYw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://sotoasobi.net/",
@@ -138590,7 +139524,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kei Tokado",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -138608,7 +139548,8 @@
     ],
     "sameAs": [
       "500-pocket-menu"
-    ]
+    ],
+    "foundersFrom": "500-pocket-menu"
   },
   {
     "id": "plugandplay-mercuria-investment",
@@ -138761,7 +139702,7 @@
   {
     "id": "plugandplay-unknown-macromill-com",
     "source": "plugandplay",
-    "name": "株式会社マクロミル",
+    "name": "マクロミル",
     "description": "MACROMILL (recently merged with MetrixLab) is a of insights and analytics solutions through 27 offices worldwide.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/3591bc9378849832f7c164480caad019_H4jsLTT.png?Expires=1776788294&Signature=bG8a-RGbcMzQ-i~awly5mQm0-S8aukfgog~XW-PtsFjulFjj1efq1fMopVOlkFgNatqy1rKvs6KdSS4QbjiJElO4mwuooxjkSEW-wAXijr-XnvmgG91JHmV6U3tkAOeHoiVyPKvPaw92x7dmg2hRzTFSH1oCrL0Ybh-XsIFHQiN8CmL9BQsDI0O7jEtZ1niIqK8L-I~uIlbbmWOm1fAygcpmgBqkwhp2Uk4YpWq-8GtkzII8g4DkSOXW~YqKu5ROpUkD5uSrwVAMexwbsidHUih4nYa0eyw~CNZIH9z6cXLOCbqxLxNLCg0HqM8PYg-k5ETyC9-B2o3zcAjKv8RxTA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.macromill.com/",
@@ -139134,7 +140075,7 @@
   {
     "id": "plugandplay-unknown-medinet-inc-co-jp",
     "source": "plugandplay",
-    "name": "株式会社メディネット",
+    "name": "メディネット",
     "description": "Cancer immuno-cell therapy is an advanced medical practice.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ripmozczhxbvzmf8ierr_Xi4fud9.png?Expires=1776788488&Signature=LzkjAlleVk3EwhY0rEsinEZl5Avf5Ec9db7ARxcDDlIhp7DvXmKVzuEC0sLq4Fzxm~ZaUB93cyRu4EEEtUdFrhLV3hOuGFwIStXJkMI-we2wUoekV23PcKIBDtgnxTPfPy51vl7DWsZrIrR3N8IxOc8iEJxmY8afFF6tTGhw2uI2tXv9GO9bmkZEmt6Nw9qXkwy7WGELHCrEAzuBP2qX92-KnGDgQGm5cRFpmQe-2Fi3pUtRZg9HBDAXyta4ab0N6rrJvuAYhYkje5I-fOLzzSHQ8uIUes-yoFBQVyEm7GbaItp0R5wGQphH4LBjFHQFw7QyLT1ZbPYrer~QDhCDZQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.medinet-inc.co.jp/",
@@ -139283,7 +140224,7 @@
   {
     "id": "plugandplay-unknown-yappli-co-jp",
     "source": "plugandplay",
-    "name": "株式会社ヤプリ",
+    "name": "ヤプリ",
     "description": "B2B SaaS software company that provides a platform to build, manage, and analyze enterprise-grade native mobile apps without coding skills.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/raqh4d2s0txrfu1jytxb_hqBuuiF?Expires=1776788530&Signature=cjec2vB6t1F7szALmTubWUPJj4JjzU4r9d3B~PcuWBIXecXA7jW29chChbzddpsFnuINM5fcT2Zv55LQuhWyX4GfrTyYntRsOek5eEZ0jL1uASEb2uMJt~1iIxc83JGtWZXmkL0KDaWZ32qNTBxhlQH-x37e0NktZv-d3jI4nsnp5lDRDFteBs8Vi0TP2wXYc4FZ3p3osqR8FcG9Lhg-Ddh5GvTQ8w2QNuYvuEXhhWj24igUTpViQ5qKpypVk8JcvBzUd-JhO~zP3DsZVTBav-OafpjH~EwkdsqemFjQbuADkvPC-xP4DmShQBppxFB7x~qxFBD8g4JVt8uSVNlmEg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://yappli.co.jp/",
@@ -139320,7 +140261,7 @@
   {
     "id": "plugandplay-unknown-euglena-jp",
     "source": "plugandplay",
-    "name": "株式会社ユーグレナ",
+    "name": "ユーグレナ",
     "description": "euglena engages in the research, development, and production of microalgae such as Euglena.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ppoozeshxqg9h2pkiug8_w3dIL4b.jpg?Expires=1776788541&Signature=fd0Athx1ayobqvFvphh45r4VmuyXIghfqFJv5F10jmX6cwaHUr2N4Ejuf6n2~QGESVdmi8JzGX1GBx1RbT1~ADrhonVqPKTrdZfFvoT3i-yaFVHeLd16mh29AFAtA0iMm8huO7ursqau~w1pHhPpM83bafYky98B6dCEZ1vmePCbNHV3ChkbtxKOO2g7H9VcX-dsh2WwYkSVzFNOzqTDU7edwj1wIuIZvUx8cLRMG12Vfx47Ua~uJOXvaEtis6pFj4R9GPfURkV7XvlldsNwc-an3p93S67FYtIlEH-VMYsDSKmUd-6nu~WsYEfFC1EKKX22rK9pJBamZP2UKbvK3w__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.euglena.jp/",
@@ -139699,7 +140640,7 @@
   {
     "id": "plugandplay-unknown-lmi-ne-jp",
     "source": "plugandplay",
-    "name": "株式会社リンクアンドモチベーション",
+    "name": "リンクアンドモチベーション",
     "description": "Link and Motivation specializes in providing IT consultancy services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rylmvlorr0qc67xda6ea_7gLBzaq.png?Expires=1776788725&Signature=a~LtXqnu0n~F0cMuQKIxqv1D-vbr-XfIh~NKzjGaacccrPzyGRk0hd-r9Aj7w2h9FHYNfDZGU6zI~CSU9G9XQz40k6RX6F6OhvTDnBgWl8bk3J68iEZpZbnS7wTPe4VpGjYU1PeKx3t3WBEbuW1mBN6ZDmwmIU6KuqHRR4wba~bUOR0AkimElA5P72aodrDS2KpQnFzT~JsssTh5C9t7HWqSie1qpD-lnz87Qofid85OyIO0o-sTkFw16c2Sg2YLiQ0bNrLaV7OmboY4B76KHjfohh1Gu5r-cINlJsxccin5EXB46wHZGoJmzsKjqAvXNJiM-iFtlvzNP67TPnY-vg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.lmi.ne.jp/",
@@ -139923,7 +140864,7 @@
   {
     "id": "plugandplay-unknown-snbl-co-jp",
     "source": "plugandplay",
-    "name": "株式会社新日本科学",
+    "name": "新日本科学",
     "description": "Shin Nippon Biomedical Laboratories (SNBL), was founded in Kagoshima as Japan’s first contract research organization in 1957.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ve5zdngutxytk2teehr7_DJiq026.png?Expires=1776788991&Signature=YVnp3XX3tORncnIS8DfZfHf7tTuwV-8c6ahPZPHtWqLhEJK~R0VAZnTBdhdfUF9tM9fuoq8KYe4PK-6-HO24aihRJjxedvdlWEgtZIbelVgIrrBPTLVopBjz-WjbAsQ9gGT-qcIpAQl~RULJZVg4ZNPiSY1NYFPTM2cdCdXGPf0f5XZbWusyd7pbhib1OEBiXUz2MsNjopEOtJR~li4rhCCiieK13qqGDoXdAsdabDOPoIbid3mkKqmD1X-JU4pd3eGEHV-nEDXD3v9VU~CMAzUTdUPYcPSjCKf~6~POW3HDiQIGqKIjhq58gOUXURRMq0mZvx5H6fN~URSPXw7bNQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.snbl.co.jp/",
@@ -140181,7 +141122,7 @@
   {
     "id": "plugandplay-unknown-isid-co-jp",
     "source": "plugandplay",
-    "name": "株式会社電通国際情報サービス",
+    "name": "電通国際情報サービス",
     "description": "International Services Information Dentsu is an IT service management company that provides private computer time-sharing service.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/qkyjsdqlrpctuznycuem_Ozdx32e.png?Expires=1776789080&Signature=XcwOIWgRWd~vgG30TmWpjgMAblwcWm5Yn9TNQq3ngl7ojiybdxYDVhwRw3Fn-mTHxwbSj5K5h0djQjk5eaeUcASZPkMOQNBfsTbcffILf316P14fMH9HfOT0ctOonnOttW3l2zlwbRHM7jFnhuvq7B2gjSN9~orXKYFEO23Ar2-GJ3-~kogq55MZKmp9saC3ysBmQFDaSFzKDQlTqIyYTkpBMy2LVnRcR7GzuQP0VEkJKJYA8h5fU0inEaJ0givD1w8cDD4vWAeQgiui1zFXUJcTfkEE9pWNChK7GggNz-IladVdioKeQb6QkjWwjLNBxF3VluU~E4U1up35qMjQww__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.isid.co.jp/",
@@ -140218,7 +141159,7 @@
   {
     "id": "plugandplay-unknown-kochi-bank-co-jp",
     "source": "plugandplay",
-    "name": "株式会社高知銀行",
+    "name": "高知銀行",
     "description": "Bank of Kochi contributes to the development of the region and the improvement of living with unlimited enthusiasm.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/vccvctbusadc8huctn6d_STq30p7?Expires=1776789086&Signature=JZ7jx0VuGvc4xBbHe6xFlxx7HgL1cYuUBntiGY8YKYCRbXWT08Dg1bGqNmIhMKTcTvTBTjBwoJsEDWEgAUGYMzxTXBFTjwOdaT9OX5D64WzZ~8zQ0tfauywvGVotD4JmHPb8k8kunBBXyyncvfjwrxVGnHFer-lnvR8bRCUpbYsy~fzoRsiUtEX9iZJx1WDn401R-y-Dto6mKeCrdZqp8r1LH24iDfUzLPUgwvhd7Mi-CViNtyBLjVzzffl83toUlrmlJOvjS543QxKQLi~2Tje2XeRCD81ufvtRUe0dcjWaq1-9A1HIZe-xabrUZDfIr-VBBkRPG72ZXzU9hBu1IA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.kochi-bank.co.jp/",
@@ -140438,7 +141379,7 @@
   {
     "id": "plugandplay-unknown-eijipress-co-jp",
     "source": "plugandplay",
-    "name": "英治出版株式会社",
+    "name": "英治出版",
     "description": "Eiji Press as a corporate branding tool, provides publishing methods, merits, past cases, etc.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://www.eijipress.co.jp/",
@@ -140662,7 +141603,7 @@
   {
     "id": "plugandplay-unknown-progresstech-jp",
     "source": "plugandplay",
-    "name": "プログレステクノロジーズ株式会社",
+    "name": "プログレステクノロジーズ",
     "description": "Progress Technologies will pursue technology together with engineers who love to be excited and create products and services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/dna0yw69qwm9pn3zei4n_JeOEVcb?Expires=1776789455&Signature=jhRYDvJVvex9oWfJET8IIJS5dBWME0FcEmrj8BUX-4ic5Q-hmFEZR04~oSsC~Yt0b7nhVt9B1WiSsaTP1MnoX2wObRbhfrey0phJd6VZehvdTw9NzysR~yXGFdQUVub30Rw5Rv~sGmTOuwlVU3lhojjwb-ZhFudZv8wr0stPW1gaWQZaqqSw9~I8p82z~oya4La18CXqD5Zi3sOSkd3chTdT-q5GSeTogn-5genl0o287PSAsLLzO8JWhXokRs2p~Lo7qTlB8YDI5a73KdgHVZB3sBaZn3kqDDq1fXCWT~Ari-Tj64OuRzb5UaO8k1HCl~7SGseUwsQ3iOq6zHXhrA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://progresstech.jp/service/robot.html",
@@ -140958,7 +141899,7 @@
   {
     "id": "plugandplay-unknown-marine-nf-com",
     "source": "plugandplay",
-    "name": "株式会社マリンナノファイバー",
+    "name": "マリンナノファイバー",
     "description": "Marine nanofibers are ultrafine (10-20nm) chitin nanofibers made from the shells of crustaceans such as crab shells.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.marine-nf.com/company",
@@ -141329,7 +142270,7 @@
   {
     "id": "plugandplay-unknown-techfirm-co-jp",
     "source": "plugandplay",
-    "name": "テックファーム株式会社",
+    "name": "テックファーム",
     "description": "Techfirm primarily engages in the information technology business.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/pnc8oaqnubp13py4qlrp_niKnSAV.png?Expires=1776790384&Signature=bfBcj4kC5lOeLNMSs5qwCmJmpIDSmRH24hucZXwpk0vInzw6EUosIFcelFC4AttFFt8RVSgyToRrHJ0uGLBhok3uJ2BEClEElL8o-WFmY34Kdm280y-EpNqx6D~AemlpHVNJJsM2lJRkHKtuJRtjhqhQ6g~1PnIO3s1xr8bFXSW9mF~jHbzGMmqhmT9EOB88vbmJFVPOf3g7BBeywVNpVctKQ-wxU10ZmQAgjq24PS0~-6btorjK0O5iNC9YLG9y2KsWzbiKskl5-WWaaJgACa06HEXiZnNgJF~HK5HdP0ej0w29xPSltyx~3WU-fi7B9rQbxc~Pg1HhwZ5nUtnXNA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.techfirm.co.jp/",
@@ -141510,6 +142451,15 @@
     ],
     "sameAs": [
       "seedcamp-ezra"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-01-02",
+        "title": "Ezra Flash",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242334"
+      }
     ]
   },
   {
@@ -142016,7 +142966,7 @@
     "id": "plugandplay-kokomodo",
     "source": "plugandplay",
     "name": "Kokomodo",
-    "description": "細胞農業技術を活用し、気候変動に強い持続可能な本物のカカオを樹木不要で安定生産するスタートアップ",
+    "description": "Grows real cocoa from cells, without trees and safe from climate change.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Kokomodo.png?Expires=1796206777&Signature=Z3n-XCOfm5zhCXxe-XwTlj-nybOz4txq3nGyrNY~VS8uAKhFX6Xgah1HF3Q~yOV-ohxpDqtrqnfIpwbi8ACM14aRYHRulTuQKtrC49bZi0M64Sh8ucP1FdBumXfo091BVwLGaQQ0pgCbAwi2mZ~fpmxu-Gir9XmpVlM1eV37DA5Bbr6vkEeDNteSsicgqA1xSWpPnYZpEbptBJk5-Cg7DQaSuwGN~iCVA1VslHI15T7kmyuzvNq99xCkU5iQXphYKqINWSzEJlN0n2EHPPY-wn1LjXBC7SNdcCmQiA~7K9g6W5BiPUeZ1SE4rOawUegpdBhzPgvLCH9nS7ZZhaxt1g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.thekokomodo.com/",
     "location": "Israel",
@@ -142048,7 +142998,8 @@
     },
     "firstSeen": "2026-12-04",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "細胞農業技術を活用し、気候変動に強い持続可能な本物のカカオを樹木不要で安定生産するスタートアップ"
   },
   {
     "id": "sosv-the-tap-lab",
@@ -144606,7 +145557,25 @@
       "country": "Korea"
     },
     "country": "South Korea",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2024-07-26",
+        "title": "Updating Deep Learning Algorithms for OSA Monitoring",
+        "step": "Study",
+        "status": "unknown",
+        "url": "https://clinicaltrials.gov/study/NCT06522815"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-07-23",
+        "title": "Validation Study of CART BP as a Wearable Cuffless Blood Pressure Monitor",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06513975"
+      }
+    ]
   },
   {
     "id": "sparklabs-muzlive",
@@ -146731,7 +147700,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vanessa Clark",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Brandon Seifert",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "William Kowalski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/atomosspace",
       "twitter": "https://twitter.com/AtomosSpace",
@@ -146750,7 +147735,8 @@
     "sameAs": [
       "techstars-atomos-space",
       "founderinstitute-atomos-space"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-atomos-space"
   },
   {
     "id": "cdl-casectrl",
@@ -146999,7 +147985,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Robert Gross",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Saoud Khalifah",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -147015,7 +148012,8 @@
     ],
     "sameAs": [
       "500-fakespot"
-    ]
+    ],
+    "foundersFrom": "500-fakespot"
   },
   {
     "id": "cdl-linkett",
@@ -147038,7 +148036,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ashok Patel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Douglas Lusted",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Vlad Pisanov",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -147054,7 +148068,8 @@
     ],
     "sameAs": [
       "500-linkett"
-    ]
+    ],
+    "foundersFrom": "500-linkett"
   },
   {
     "id": "cdl-mayday",
@@ -147116,7 +148131,27 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stephen Lake",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/slake",
+        "bio": "formerly founder of thalmic/North (YC W13). Now founder of Jetson.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e3a269779efe99b86fce93f1c9b4099aed008b2.jpg"
+      },
+      {
+        "name": "Matthew Bailey",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b389f55d12bd4582b7127688a3d1f6454f7ae6c.jpg"
+      },
+      {
+        "name": "Aaron Grant",
+        "role": "Founder",
+        "linkedin": "",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/60c76a98d8a01b14aa27285cfb46d26f946dc17d.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -147133,7 +148168,8 @@
     ],
     "sameAs": [
       "yc-north"
-    ]
+    ],
+    "foundersFrom": "yc-north"
   },
   {
     "id": "cdl-orbillion-bio",
@@ -147158,7 +148194,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Patricia Bubner",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/patriciabubner/",
+        "bio": "Patricia Bubner, PhD, is the CEO and founder of Orbillion Bio, a food tech startup pioneering scalable bioprocesses for cultivated meat. With a PhD in Biotechnology, she has led Orbillion from inception to acquisition and has raised over $15M. Her career spans biopharma (Boehringer Ingelheim), battery tech (Sila Nanotechnologies), and global entrepreneurship, fostering strategic partnerships across industries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/419e2c0427e91e91f0d22d9a41dc31cdc173b1c8.jpg"
+      },
+      {
+        "name": "Patricia Bubner, Phd",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/patriciabubner/",
+        "bio": "Patricia Bubner, PhD, is the CEO and founder of Orbillion Bio, a food tech startup pioneering scalable bioprocesses for cultivated meat. With a PhD in Biotechnology, she has led Orbillion from inception to acquisition and has raised over $15M. Her career spans biopharma (Boehringer Ingelheim), battery tech (Sila Nanotechnologies), and global entrepreneurship, fostering strategic partnerships across industries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/419e2c0427e91e91f0d22d9a41dc31cdc173b1c8.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/orbillion",
       "twitter": "https://x.com/Orbillion1",
@@ -147175,7 +148226,8 @@
     ],
     "sameAs": [
       "yc-orbillion-bio"
-    ]
+    ],
+    "foundersFrom": "yc-orbillion-bio"
   },
   {
     "id": "cdl-partnerstack",
@@ -147200,7 +148252,35 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Neil Chudleigh",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/neilchudleigh",
+        "twitter": "https://twitter.com/neilsuperduper",
+        "bio": "Founder of superwhisper (https://superwhisper.com) Co-founder of PartnerStack",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8bc8018914419560d451fb19396eb8510e5007a.jpg"
+      },
+      {
+        "name": "Bryn Jones",
+        "role": "Founder",
+        "linkedin": "https://ca.linkedin.com/pub/bryn-jones/44/a1/619/",
+        "twitter": "https://twitter.com/bryncdn",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4c622522d08c98b107e0585d44f8b71df66eb7c5.jpg"
+      },
+      {
+        "name": "Jonathan Mendes",
+        "role": "Founder/Designer",
+        "linkedin": "https://ca.linkedin.com/in/jonathanmendes",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e18f1866ea47265385a56ca854ca33ebe2e0cc27.jpg"
+      },
+      {
+        "name": "Luke Swanek",
+        "role": "Founder",
+        "linkedin": "http://ca.linkedin.com/in/lswanek/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6edb868d196c826726819b2b0d6c200d24a8c214.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/partnerstack",
       "twitter": "https://x.com/partnerstack",
@@ -147220,7 +148300,8 @@
       "yc-partnerstack"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-partnerstack"
   },
   {
     "id": "cdl-preteckt",
@@ -147245,7 +148326,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ken Sills",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sasha Kucharczyk",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Peter Bassa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/preteckt",
       "twitter": "",
@@ -147263,7 +148360,8 @@
       "500-preteckt"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-preteckt"
   },
   {
     "id": "cdl-proof-data-technology",
@@ -147310,7 +148408,7 @@
     "id": "cdl-rigetti",
     "source": "cdl",
     "name": "Rigetti",
-    "description": "",
+    "description": "Quantum coherent supercomputing.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/12/Rigetti.png",
     "website": "https://www.rigetti.com/",
     "sourceUrl": "https://creativedestructionlab.com/companies/rigetti/",
@@ -147327,7 +148425,17 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Chad Rigetti",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/chad-rigetti-9891562",
+        "twitter": "https://twitter.com/ChadRigetti",
+        "bio": "I build quantum computers. Founder of Rigetti Computing (YC S14, NASDAQ: RGTI). ex-IBM. Yale Ph.D.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9e4ac4daf1a3a94aea2e758ffff39833656fd3bf.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -147344,7 +148452,8 @@
     ],
     "sameAs": [
       "yc-rigetti-computing"
-    ]
+    ],
+    "foundersFrom": "yc-rigetti-computing"
   },
   {
     "id": "cdl-shiok-meats",
@@ -147369,7 +148478,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ling Ka Yi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ka-yi-ling-phd-66291576/",
+        "twitter": "https://twitter.com/drkyling",
+        "bio": "Dr. Ling Ka Yi, Founder of Sustainable Kalture, is a seasoned developmental and stem cell biologist with over a decade of expertise in stem cell research and five years of management experience. A recipient of A*STAR’s National Science Scholarship, Ka Yi earned her Bachelor’s and PhD degrees from the University of Wisconsin-Madison, collaborating with experts like James Thomson, Davor Solter, and Barbara Knowles. Driven by a passion for merging biotech research with a love for food, Ka Yi co-fou",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ca2a8191cf258cb9a124ea5aae75af74121232f0.jpg",
+        "active": false
+      },
+      {
+        "name": "Sandhya Sriram",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sandhyasriram/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/677fceada8ccdde4c74166e24249857ae20dafab.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shiokmeats",
       "twitter": "https://x.com/shiokmeats",
@@ -147388,7 +148514,8 @@
       "yc-shiok-meats"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-shiok-meats"
   },
   {
     "id": "cdl-squad",
@@ -147413,7 +148540,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ethan Sutin",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ethan-sutin-ba598b6",
+        "twitter": "https://twitter.com/EthanSutin",
+        "bio": "Cofounder Squad (acquired by Twitter) Cofounder Bee (aquired by Amazon)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a3d24c4433a52df601088a33a6eb7bd6736e362f.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/squad",
@@ -147430,7 +148566,8 @@
     ],
     "sameAs": [
       "yc-squad"
-    ]
+    ],
+    "foundersFrom": "yc-squad"
   },
   {
     "id": "cdl-stepsize",
@@ -147496,7 +148633,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jamie Gull",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jamie-gull/",
+        "twitter": "https://twitter.com/jamiegull",
+        "bio": "Jamie graduated from Stanford University with bachelor's and master's degree in Aerospace Engineering. He then joined Scaled Composites as an aircraft design engineer Jamie then moved to SpaceX where he was the responsible engineer on the aft thermal shield of the Falcon 9 rocket that enabled the first hypersonic reentry of an orbital rocket and reuse of the first stage. He now runs Wave Function Ventures, investing in early stage hardware.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f5f0d888e28ab071586ae788e521a52bb3ddef3.jpg"
+      },
+      {
+        "name": "Evan Mucasey",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/evan-mucasey-878655108/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f653bb3243708ec83a35230d8eb92a0bd2621ff.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/talyn-air",
       "twitter": "https://x.com/TalynAir",
@@ -147515,7 +148667,8 @@
       "yc-talyn-air"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-talyn-air"
   },
   {
     "id": "cdl-trojai",
@@ -147564,7 +148717,7 @@
     "id": "startx-apportable",
     "source": "startx",
     "name": "Apportable",
-    "description": "",
+    "description": "iOS porting",
     "logo": "",
     "website": "http://www.apportable.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -147606,7 +148759,7 @@
     "id": "startx-apptimize",
     "source": "startx",
     "name": "Apptimize",
-    "description": "",
+    "description": "Apptimize lets mobile teams innovate faster to create an amazing user…",
     "logo": "https://startx.com/system/companies/logos/000/000/440/medium/apptimize.png?1548978096",
     "website": "https://www.apptimize.com",
     "sourceUrl": "https://startx.com/companies",
@@ -147623,7 +148776,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nancy Hua",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/nancyhua/",
+        "twitter": "http://twitter.com/huanancy",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/166b15ca48480d4cd751151e041fbcb8bef77f1c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/apptimize-inc",
       "twitter": "https://x.com/apptimizeAB",
@@ -147640,13 +148801,14 @@
     ],
     "sameAs": [
       "yc-apptimize"
-    ]
+    ],
+    "foundersFrom": "yc-apptimize"
   },
   {
     "id": "startx-bluecrew",
     "source": "startx",
     "name": "BlueCrew",
-    "description": "",
+    "description": "Bluecrew is a web based staffing agency.",
     "logo": "https://startx.com/system/companies/logos/000/000/430/medium/Bluecrew.PNG?1548978094",
     "website": "http://www.bluecrewjobs.com",
     "sourceUrl": "https://startx.com/companies",
@@ -147663,7 +148825,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gino Rooney",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/profile/view?id=105157101&authType=NAME_SEARCH&authToken=mGeh&locale=en_US&srchid=1438108271427503471278&srchindex=1&srchtotal=1&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A1438108271427503471278%2CVSRPtargetId%3A105157101%2CVSRPcmpt%3Aprimary%2CVSRPnm%3A",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ae5a3b855adaf60c277946607dd48d1e79f02751.jpg"
+      },
+      {
+        "name": "Cooper Newby",
+        "role": "Founder/CPO",
+        "linkedin": "https://www.linkedin.com/profile/view?id=40659328",
+        "twitter": "https://x.com/cooper_newby",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c96ef27ee9cf99fe9f5265e7b67e4d9a8293cdce.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -147680,13 +148856,14 @@
     ],
     "sameAs": [
       "yc-bluecrew"
-    ]
+    ],
+    "foundersFrom": "yc-bluecrew"
   },
   {
     "id": "startx-boosted-boards",
     "source": "startx",
     "name": "Boosted Boards",
-    "description": "",
+    "description": "Simple, fun, and fast electric vehicles.",
     "logo": "",
     "website": "https://www.boostedboards.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -147703,7 +148880,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matt Tran",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/matthew-tran-12159a18/",
+        "twitter": "https://twitter.com/aerotran",
+        "bio": "Co-founder Skip scooters, W18 Co-founder Boosted boards, S12",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7ec451e71428da0dd9b89c72f910fa8ceb447e17.jpg",
+        "active": false
+      },
+      {
+        "name": "John Ulmen",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/john-ulmen-464b8456/",
+        "bio": "Founder",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bdc84f5a2f89f7bf62f1cb9ebe9e536291a2e119.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -147720,13 +148915,14 @@
     ],
     "sameAs": [
       "yc-boosted"
-    ]
+    ],
+    "foundersFrom": "yc-boosted"
   },
   {
     "id": "startx-crossing-minds",
     "source": "startx",
     "name": "Crossing Minds",
-    "description": "",
+    "description": "Crossing Minds has developed an entertainment recommendation platform designed to provide personalized recommendations without putting consumer’s privacy at risk. The company’s platform uses advanced deep learning to understand human behaviour through comprehensive taste analytics combined with technologies such as collaborative filtering, large data, and data analysis, which enables users to get personalized push service recommendations.",
     "logo": "https://startx.com/system/companies/logos/000/000/598/medium/logo-XM-final.jpg?1670257904",
     "website": "https://crossingminds.com",
     "sourceUrl": "https://startx.com/companies",
@@ -147767,7 +148963,7 @@
     "id": "startx-dagworks-inc",
     "source": "startx",
     "name": "DAGWorks Inc.",
-    "description": "",
+    "description": "Open source tools & services for reliable AI Agents & AI Applications",
     "logo": "https://startx.com/system/companies/logos/000/001/230/medium/logo_portrait.png?1692250864",
     "website": "https://www.dagworks.io/",
     "sourceUrl": "https://startx.com/companies",
@@ -147784,7 +148980,26 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Stefan Krawczyk",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/skrawczyk/",
+        "twitter": "https://twitter.com/stefkrawczyk",
+        "bio": "A hands-on leader and Silicon Valley veteran, Stefan has spent the last 15 years working on data and machine learning systems at companies like Stitch Fix, Idibon, Nextdoor, and LinkedIn. Before DAGWorks Inc., Stefan led the Model Lifecycle team at Stitch Fix, where its mission was to streamline the model productionization process for over 100+ data scientists. That's when he co-created https://github.com/dagworks-inc/hamilton, which he's excited to continue driving today with DAGWorks Inc.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4846a217a87b816cef9b43c93ac9fb4bf3cdcdf6.jpg",
+        "active": false
+      },
+      {
+        "name": "Elijah ben Izzy",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/elijahbenizzy",
+        "twitter": "https://twitter.com/elijahbenizzy",
+        "bio": "Elijah has spent his career building tools for Data Scientists, Quantitative-minded engineers, and AI researchers. Prior to founding DAGWorks, Inc., Elijah built out Stitch Fix's machine learning platform, which was used and loved by over 100 data scientists. A core component of this was Hamilton (https://github.com/dagworks-inc/hamilton), an open-source framework for managing dataflows that DAGWorks's is now driving forward.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/376e0e11a4f37bad6d7e27c6baa103a0376f6dc0.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dagworks-inc",
       "twitter": "https://x.com/dagworks",
@@ -147804,13 +149019,14 @@
       "yc-dagworks-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-dagworks-inc"
   },
   {
     "id": "startx-dorian-therapeutics",
     "source": "startx",
     "name": "Dorian Therapeutics",
-    "description": "",
+    "description": "New therapeutics to rejuvenate tissue and treat age-related diseases",
     "logo": "https://startx.com/system/companies/logos/000/000/732/medium/Dorian_logo_MBC.jpeg?1558063845",
     "website": "http://www.doriantherapeutics.com",
     "sourceUrl": "https://startx.com/companies",
@@ -147829,7 +149045,20 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Maddalena Adorno",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/adornomaddalena",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3397ba70f7ec0a6795de85051d1da29ba833e0c7.jpg"
+      },
+      {
+        "name": "Benedetta di Robilant",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/benedetta-di-robilant-a196ba15/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da0498b09a6d009d4d9e0dfe14223c21bb2b17ba.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/doriantx",
       "twitter": "",
@@ -147846,13 +149075,14 @@
     ],
     "sameAs": [
       "yc-dorian-therapeutics"
-    ]
+    ],
+    "foundersFrom": "yc-dorian-therapeutics"
   },
   {
     "id": "startx-game-closure",
     "source": "startx",
     "name": "Game Closure",
-    "description": "",
+    "description": "Provider of a mobile application intended to offer a HTML5 game development platform. The company's mobile application helps game studios to develop and publish games across the iOS and Android ecosystems, enabling users to play games on various devices.",
     "logo": "",
     "website": "http://www.gameclosure.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -147869,7 +149099,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Martin Hunt",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Carter",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Fairfield",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Justin Waldron",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -147885,13 +149136,14 @@
     ],
     "sameAs": [
       "500-weeby"
-    ]
+    ],
+    "foundersFrom": "500-weeby"
   },
   {
     "id": "startx-garten-formerly-oh-my-green",
     "source": "startx",
     "name": "garten (formerly Oh My Green)",
-    "description": "",
+    "description": "Creating workplace wellbeing.",
     "logo": "https://startx.com/system/companies/logos/000/000/307/medium/47482CE7-B190-44A5-8BE8-AC826528FA6F.png?1596414166",
     "website": "http://www.garten.co/",
     "sourceUrl": "https://startx.com/companies",
@@ -147908,7 +149160,17 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Michael Heinrich",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/mheinrich",
+        "twitter": "https://twitter.com/mheinrich",
+        "bio": "Michael is building the largest AI Layer 1 to make AI a public good. Prev. founder & CEO of garten, a Ycombinator Top (S16, YCG F19) and Stanford StartX company. Michael started in technical product management and software engineering at SAP and Microsoft, then worked at Bain and Bridgwater Associates before becoming an entrepreneur. Educated at Stanford (Threshold Venture Fellow, OnTrack Innovation Scholar), Harvard, UC Berkeley (summa cum Laude, Phi Beta Kappa, Americorps Bonner Leader).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7117130749069674e86dabfabc3e1359dcf353be.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/garten",
       "twitter": "https://x.com/getgarten",
@@ -147930,13 +149192,14 @@
       "yc-garten"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-garten"
   },
   {
     "id": "startx-heart-this",
     "source": "startx",
     "name": "Heart This",
-    "description": "",
+    "description": "Provider of an online shopping platform. The company provides users with an online platform to purchase goods and accessories of various brands, with home delivery.",
     "logo": "https://startx.com/system/companies/logos/000/000/288/medium/heartthis_symbol_cmyk.jpg?1548978038",
     "website": "https://www.heartthis.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -147953,7 +149216,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Andrew Gadson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jennifer Gee",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lance Tokuda",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -147969,13 +149248,14 @@
     ],
     "sameAs": [
       "500-heartthis"
-    ]
+    ],
+    "foundersFrom": "500-heartthis"
   },
   {
     "id": "startx-hingeto-company",
     "source": "startx",
     "name": "Hingeto Company",
-    "description": "",
+    "description": "A B2B marketplace that connects inventory to online stores",
     "logo": "https://startx.com/system/companies/logos/000/000/491/medium/hingeto.png?1548978107",
     "website": "https://www.hingeto.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -147992,7 +149272,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Leandrew Robinson",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/leandrew-robinson-b679079",
+        "bio": "An entrepreneur whose businesses generated a collective $500 million in ecommerce sales. After selling his last start-up Hingeto, a dropship platform he joined shipping software company, Auctane as an executive. Hingeto raised $2.8M in venture funding and powered dropship functionality for 20,000 online stores. Prior to Hingeto, Leandrew was second in command at a $130M per year e-tailer Karmaloop.com.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/882e813f7732828c89aa9f82a8e800750111a2dd.jpg"
+      },
+      {
+        "name": "Akintunde Ismail Maiyegun",
+        "role": "Founder/CTO",
+        "linkedin": "http://www.linkedin.com/in/maiyegun",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4be5c929fe898122c542ec471678548e28a459a6.jpg"
+      },
+      {
+        "name": "Yaw Owusu-Barimah",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/yawza",
+        "twitter": "https://twitter.com/yawza",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7cb90f1ab2b647743f149968e84b3d4f917b6acf.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148009,13 +149310,14 @@
     ],
     "sameAs": [
       "yc-hingeto"
-    ]
+    ],
+    "foundersFrom": "yc-hingeto"
   },
   {
     "id": "startx-hypahub-inc",
     "source": "startx",
     "name": "HypaHub, Inc.",
-    "description": "",
+    "description": "A Cloud-Based Bioinformatics and AI Platform",
     "logo": "https://startx.com/system/companies/logos/000/000/877/medium/HypaHub_Logo_v2.png?1670258039",
     "website": "https://www.hypahub.com",
     "sourceUrl": "https://startx.com/companies",
@@ -148032,7 +149334,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hugo Lam",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/hugoyklam/",
+        "bio": "Hugo has over 20 years of experience in software, bioinformatics, and genomics, including time at Roche (SW: ROG), Bina (acquired by Roche), Personalis (NASDAQ: PSNL), 23andMe (NASDAQ: ME), and PCCW (SEHK: 8). Prior to founding HypaHub, Hugo was Senior Director and Head of Bioinformatics at Roche. He is an alumnus of HKUST, Imperial College London, Yale University, Stanford Medical School, and Cambridge Judge Business School. He has published in over 40 publications with over 35,000 citations.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8d42c0b0e5510887d6e9e137d6850ba1c07141ba.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hypahub",
       "twitter": "",
@@ -148051,13 +149361,14 @@
       "yc-hypahub"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-hypahub"
   },
   {
     "id": "startx-hyperplane-ai",
     "source": "startx",
     "name": "Hyperplane AI",
-    "description": "",
+    "description": "Hyperplane builds the brain for financial institutions. Our data platform uses first-party data for hyper-personalization and machine intelligence through specialized foundational models.",
     "logo": "https://startx.com/system/companies/logos/000/001/173/medium/Hyperplane_logo-06.png?1706800242",
     "website": "http://hyperplane.ai",
     "sourceUrl": "https://startx.com/companies",
@@ -148099,7 +149410,7 @@
     "id": "startx-known-medicine",
     "source": "startx",
     "name": "Known Medicine",
-    "description": "",
+    "description": "Combining 3D cell culture & AI to translate drugs to clinical success",
     "logo": "https://startx.com/system/companies/logos/000/001/063/medium/Known_Medicine_-_Full_color_logo.png?1670258579",
     "website": "http://knownmed.com",
     "sourceUrl": "https://startx.com/companies",
@@ -148141,7 +149452,7 @@
     "id": "startx-life-360",
     "source": "startx",
     "name": "Life 360",
-    "description": "",
+    "description": "Provider of a location and communication smartphone application intended to keep millions of families and close friends connected. The company's location and communication application addresses the immediate concerns of parents and rapidly redefining the safety and security landscape, enabling users to see where family members are on a private map, get help in an emergency and group chat.",
     "logo": "https://startx.com/system/companies/logos/000/000/289/medium/life360_logotagline_gradient_cmyk.jpg?1548978038",
     "website": "https://www.life360.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -148158,7 +149469,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alex Haro",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Chris Hulls",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148176,13 +149498,14 @@
     "sameAs": [
       "500-lready",
       "plugandplay-life360"
-    ]
+    ],
+    "foundersFrom": "500-lready"
   },
   {
     "id": "startx-lucira-health",
     "source": "startx",
     "name": "Lucira Health",
-    "description": "",
+    "description": "Next generation infectious disease test kits",
     "logo": "https://startx.com/system/companies/logos/000/000/324/medium/Lucira_Health_Logo.png?1635368001",
     "website": "http://www.lucirahealth.com",
     "sourceUrl": "https://startx.com/companies",
@@ -148201,7 +149524,14 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Debkishore Mitra",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/debkishoremitra",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f7dd5d25bfd086d4fdf1d75520f770bc6636402c.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lucira-health",
       "twitter": "",
@@ -148218,13 +149548,14 @@
     ],
     "sameAs": [
       "yc-lucira-health"
-    ]
+    ],
+    "foundersFrom": "yc-lucira-health"
   },
   {
     "id": "startx-motion-math",
     "source": "startx",
     "name": "Motion Math",
-    "description": "",
+    "description": "Developer of engaging educational games designed to help children find delight in intellectual challenge. The company's games use an innovative learning model that playfully teaches the conceptual foundations of math with interactive visuals and provides access to over 900 levels of adaptive content on the web or via iPad applications, enabling students to master the most challenging K-6 standards.",
     "logo": "",
     "website": "http://motionmathgames.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -148241,7 +149572,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Gabriel Adauto",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacob Klein",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148257,13 +149599,14 @@
     ],
     "sameAs": [
       "500-motion-math"
-    ]
+    ],
+    "foundersFrom": "500-motion-math"
   },
   {
     "id": "startx-nebia",
     "source": "startx",
     "name": "Nebia",
-    "description": "",
+    "description": "Nebia is a breakthrough shower system, based on a premium experience,…",
     "logo": "https://startx.com/system/companies/logos/000/000/435/medium/Nebia-Logo-ColorDrk.png?1548978095",
     "website": "https://www.nebia.com",
     "sourceUrl": "https://startx.com/companies",
@@ -148280,7 +149623,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Philip Winter",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/pub/philip-winter/2a/9ba/a17",
+        "twitter": "https://x.com/philipwinter_",
+        "bio": "Co-founded Nebia in 2013 (S15). Designed water atomizing showers that provided a steam shower experience, with a powerful spray, while saving over 50% of the water/energy used by traditional showers. Pre-sold over $10m on Kickstarter through six campaigns. Sold the company in 2022 to Brondell.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f6f24879148f2e6c9fb78aaa0cc50ebdc6d398c.jpg"
+      },
+      {
+        "name": "Carlos Gomez Andonaegui",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/hp/?dnr=LIJCAe4nQLmiNdcXL4i7hHdWALa1rFfX",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4fa8044dc093f3cc447f44b513515ef8e2952091.jpg"
+      },
+      {
+        "name": "Gabriel Parisi-Amon",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/profile/view?id=51776883&trk=hp-identity-name",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9cdae9c85184c57b0f43106c63e572a6a6709a07.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nebia",
       "twitter": "https://x.com/nebia",
@@ -148300,13 +149664,14 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "brondell.com"
+    "websiteMovedTo": "brondell.com",
+    "foundersFrom": "yc-nebia"
   },
   {
     "id": "startx-optery-inc",
     "source": "startx",
     "name": "Optery, Inc.",
-    "description": "",
+    "description": "Opt out software that removes your private info from the internet",
     "logo": "https://startx.com/system/companies/logos/000/001/080/medium/Optery-Logo-1000x500.png?1670258596",
     "website": "https://www.optery.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -148323,7 +149688,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Lawrence Gentilello",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/gentilello",
+        "twitter": "https://twitter.com/gentilello",
+        "bio": "As CEO and Founder, Lawrence grew Optery to $20M+ ARR, 1M+ users, and profitability prior to its acquisition by Surfshark. Lawrence also co-founded the remote collaboration company Screenleap and launched the first online facebook at Stanford in 1999. Lawrence is an alumnus of Stanford (BA), Duke (MBA), and Y Combinator (Optery (W22) and Screenleap (W12)).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d03c2c80fdbd7e671f17b1f557a9f3900d66ab5c.jpg"
+      },
+      {
+        "name": "Chen Atlas",
+        "role": "Founder",
+        "linkedin": "http://www.linkedin.com/in/atlaschen",
+        "bio": "Chen is CTO and Founder at Optery. Prior to founding Optery, Chen was tech lead and architect for 50+ engineers at Runa HR. Prior to Runa HR he was Co-Founder and CTO of As You Stay, and Cleanly, the on-demand laundry service. Chen was recruited out of high school by the Israel Defense Forces (Mamram) to build logistics platforms and is an expert in building large scale complex systems with high availability. Chen is an alumnus of Bar-Ilan University (BA) and Y Combinator (Cleanly, W15).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e9eb8ccd2121e0b1121cbbbfa690198b0abc57e7.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/optery",
       "twitter": "https://x.com/Optery",
@@ -148342,13 +149723,14 @@
       "yc-optery"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-optery"
   },
   {
     "id": "startx-predictionio",
     "source": "startx",
     "name": "PredictionIO",
-    "description": "",
+    "description": "Developer of an open-source, machine-learning server. The company offers a machine learning platform for software developers and data engineers to create predictive features, such as personalization, recommendation and content discovery.",
     "logo": "https://startx.com/system/companies/logos/000/000/309/medium/predictionio-banner_%281%29.png?1548978042",
     "website": "http://prediction.io",
     "sourceUrl": "https://startx.com/companies",
@@ -148365,7 +149747,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Donald Szeto",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kenneth Chan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Thomas Stone",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Simon Chan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148381,13 +149784,14 @@
     ],
     "sameAs": [
       "500-predictionio"
-    ]
+    ],
+    "foundersFrom": "500-predictionio"
   },
   {
     "id": "startx-renovorx",
     "source": "startx",
     "name": "RenovoRx",
-    "description": "",
+    "description": "RenovoRx is developing innovative solutions for targeted delivery of fluids to selected sites in the peripheral vascular system.",
     "logo": "https://startx.com/system/companies/logos/000/000/416/medium/RenovoRx.PNG?1548978092",
     "website": "http://www.renovorx.com",
     "sourceUrl": "https://startx.com/companies",
@@ -148422,13 +149826,23 @@
       "plugandplay-renovorx"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-02-03",
+        "title": "PumaRx Registry Trial",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06805461"
+      }
+    ]
   },
   {
     "id": "startx-shapertools",
     "source": "startx",
     "name": "ShaperTools",
-    "description": "",
+    "description": "Human-involved robotics company",
     "logo": "https://startx.com/system/companies/logos/000/000/521/medium/ShaperBlack.png?1548978113",
     "website": "https://shapertools.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -148445,7 +149859,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alec Rivers",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/alecrrivers",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1592586029/u1zjzhvtpvzsgfggaibn.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Ilan Moyer",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/ilan-moyer-31903291/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1563200769/ewtjyhrjaxpepsebcdop.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/shapertools",
       "twitter": "https://twitter.com/shapertools",
@@ -148461,13 +149889,14 @@
     ],
     "sameAs": [
       "sosv-shaper"
-    ]
+    ],
+    "foundersFrom": "sosv-shaper"
   },
   {
     "id": "startx-taro",
     "source": "startx",
     "name": "Taro",
-    "description": "",
+    "description": "Help high-growth tech companies hire strong engineers",
     "logo": "https://startx.com/system/companies/logos/000/001/194/medium/1_TARO_favicon.png?1673331604",
     "website": "https://www.jointaro.com/",
     "sourceUrl": "https://startx.com/companies",
@@ -148484,7 +149913,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rahul Pandey",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rpandey1234/",
+        "twitter": "https://twitter.com/rpandey1234",
+        "bio": "Founder of Taro (joinTaro.com) to enable better careers for engineers. Taught mobile dev at Stanford, ran a YT channel with 120K subscribers, and taught courses on Taro, LI Learning, and Codepath. I previously worked at Meta + Pinterest, and I spend most of my free time playing pickleball.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5c35826c7e784f88099e8cb4948cf93231c4abeb.jpg"
+      },
+      {
+        "name": "Alex Chiou",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alexander-chiou/",
+        "twitter": "https://twitter.com/AlexChiou",
+        "bio": "Founder of Taro (joinTaro.com), which provides engineers with bite-sized actionable advice from top tech talent. Content is organized by company, level, and problem area. I love to build: I've published ~30 apps with 3 million installs combined in my free time. In high school, I built a YT channel with 50M+ video views. My cofounder Rahul and I organically built a community of 17K+ people called \"Tech Career Growth\", which inspired Taro. Prior, I was a TL at Robinhood, Meta, and Course Hero.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c008b4de02e11ebbd9322634414fd98e5cb3cc4e.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/jointaro",
       "twitter": "https://x.com/join_taro",
@@ -148502,13 +149948,14 @@
     ],
     "sameAs": [
       "yc-taro"
-    ]
+    ],
+    "foundersFrom": "yc-taro"
   },
   {
     "id": "startx-techmate",
     "source": "startx",
     "name": "Techmate",
-    "description": "",
+    "description": "Techmate is a platform that provides businesses with on-demand technical support. Focusing on remote and satellite offices, we match customers with IT experts based on office location, appointment time, and job scope. With Techmate, businesses get a vetted, highly-qualified technician on-site in two hours – at half the industry rate.",
     "logo": "https://startx.com/system/companies/logos/000/000/796/medium/Primary_Wordmark.png?1580790053",
     "website": "https://www.techmate.com",
     "sourceUrl": "https://startx.com/companies",
@@ -148525,7 +149972,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Colin Barceloux",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/cbarceloux",
+        "bio": "Colin is currently the CEO of Lively Root, a rapidly growing online home and gardening eCommerce platform. Previously Colin founded Axius, a venture-backed startup creating a platform for device management and cybersecurity in Smart Homes that went through StartX. Colin also founded Techmate (YC S16), an on-demand service for in-home tech support, and BookRenter.com, the very first textbook rental service and pioneered the entire multi-billion dollar industry.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2d11a113aca0e6b67469307326560f918df88d5d.jpg",
+        "active": false
+      },
+      {
+        "name": "Scott Hasbrouck",
+        "role": "Founder/CTO (YC S16)",
+        "linkedin": "https://www.linkedin.com/in/scotthasbrouck",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/527f73733189b9424122bb6b94dbf1b098b724d6.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/techmates",
       "twitter": "https://x.com/techmateteam",
@@ -148546,13 +150009,14 @@
       "yc-techmate",
       "500-techmate",
       "era-techmate"
-    ]
+    ],
+    "foundersFrom": "yc-techmate"
   },
   {
     "id": "startx-tinfoil-security",
     "source": "startx",
     "name": "Tinfoil Security",
-    "description": "",
+    "description": "Developer of website and application programming interface (API) security software designed to make website and mobile security accessible to the world. The company's web application scanner checks website vulnerabilities using automated scan checks and tracks external hackers picking through each access point on the website, enabling developers to identify how to fix vulnerable areas before they get hacked.",
     "logo": "https://startx.com/system/companies/logos/000/000/427/medium/Tinfoil_Security.PNG?1548978094",
     "website": "https://www.tinfoilsecurity.com",
     "sourceUrl": "https://startx.com/companies",
@@ -148569,7 +150033,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ainsley Braun",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Michael Borohovski",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148585,13 +150060,14 @@
     ],
     "sameAs": [
       "500-tinfoil-security"
-    ]
+    ],
+    "foundersFrom": "500-tinfoil-security"
   },
   {
     "id": "startx-worklife",
     "source": "startx",
     "name": "WorkLife",
-    "description": "",
+    "description": "Provider of a Web application to conduct meetings. The company provides a virtual meeting platform that lets co-workers collaborate in real time on things like documents, notes, agendas, and tasks.",
     "logo": "https://startx.com/system/companies/logos/000/000/391/medium/Worklife_Logo.png?1548978086",
     "website": "https://www.worklife.com",
     "sourceUrl": "https://startx.com/companies",
@@ -148608,7 +150084,30 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dave Kashen",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/davekashen",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8f4c24c754396622d889d9a23129236885ff8a6.jpg",
+        "active": false
+      },
+      {
+        "name": "Val Agostino",
+        "role": "Founder/President",
+        "linkedin": "https://www.linkedin.com/in/valagostino",
+        "bio": "Co-founder and CEO of Monarch Money. Formerly Co-founder of Worklife (YC W15, acq by Cisco), CEO of Britely (acq by Groupon), product at Mint.com (acq by Intuit ), and GM Ebags (acq by Samonsite).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/26bef2b3a3cbda9fac5fefbd7a6a11872e0e9ad7.jpg",
+        "active": false
+      },
+      {
+        "name": "Dave Bryand",
+        "role": "Founder/Technical",
+        "linkedin": "https://www.linkedin.com/in/davebryand",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/46f53dd2e2c113730f59e33e87dbbb44393eda19.jpg",
+        "active": false
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148627,13 +150126,14 @@
     "sameAs": [
       "yc-worklife",
       "500-worklife"
-    ]
+    ],
+    "foundersFrom": "yc-worklife"
   },
   {
     "id": "parallel18-cargofive",
     "source": "parallel18",
     "name": "Cargofive",
-    "description": "",
+    "description": "E-Pricing & Sales automation software for container shipping.",
     "logo": "",
     "website": "https://cargofive.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -148701,7 +150201,7 @@
     "id": "parallel18-chui-true-face-ai",
     "source": "parallel18",
     "name": "Chui (True Face.AI)",
-    "description": "",
+    "description": "Provider of computer vision solutions that augment any existing camera feed into intelligent, actionable data capable of identifying persons of interest, objects and more.",
     "logo": "",
     "website": "https://www.trueface.ai/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -148720,7 +150220,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nezare Chafni",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shaun Moore",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148736,13 +150247,14 @@
     ],
     "sameAs": [
       "500-chui"
-    ]
+    ],
+    "foundersFrom": "500-chui"
   },
   {
     "id": "parallel18-ecomexperts",
     "source": "parallel18",
     "name": "EcomExperts",
-    "description": "",
+    "description": "Operator of an e-commerce management platform intended to help businesses of all sizes succeed online. The company offers a wide range of features, including website design and development, marketing and advertising, and fulfillment and shipping, enabling businesses to sell their products and services to a global audience and achieve their e-commerce goals.",
     "logo": "",
     "website": "https://ecomexperts.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -148762,7 +150274,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mariano Chapperon",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148778,13 +150296,14 @@
     ],
     "sameAs": [
       "500-ecomexperts"
-    ]
+    ],
+    "foundersFrom": "500-ecomexperts"
   },
   {
     "id": "parallel18-wisboo",
     "source": "parallel18",
     "name": "Wisboo",
-    "description": "",
+    "description": "Wisboo is an education portal that enables educations and small- and mid-sized businesses develop self-branded portals for social learning.",
     "logo": "",
     "website": "https://www.wisboo.com/es",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -148825,7 +150344,7 @@
     "id": "parallel18-yaydoo",
     "source": "parallel18",
     "name": "YayDoo",
-    "description": "",
+    "description": "Provider of an office management platform designed to connect online retailers with customers. The company's digital concierge marketplace application uses chat bots and personalized interaction tools to manage expenses and accounting, simplify purchase decision and more, enabling customers to find and buy products from online retailers based their individual demand.",
     "logo": "",
     "website": "https://yaydoo.com/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -148845,7 +150364,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Roberto Flores Riveroll",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Guillermo Treviño",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sergio Almaguer Ramirez",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -148861,7 +150396,8 @@
     ],
     "sameAs": [
       "500-yaydoo"
-    ]
+    ],
+    "foundersFrom": "500-yaydoo"
   },
   {
     "id": "era-admittedly",
@@ -151347,7 +152883,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adil Bouhdadi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/adilbouhdadi/",
+        "bio": "Over his career, Adil has worked within the retail industry across leading luxury fashion companies in Paris, New York, and London. In 2020, he co-founded Autone to help retail & consumer goods businesses scale their performances by accurately understanding, planning and forecasting their sales & operation flows. In his free time, Adil enjoys exploring Italy on the weekend, visiting family in Marrakech, or traveling around Europe.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1130727e88f0ac1ac7f61fa3aacc37cb04a55d06.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hello-autone",
       "twitter": "",
@@ -151367,6 +152911,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-autone",
     "rounds": [
       {
         "date": "2024-10-16",
@@ -151447,6 +152992,15 @@
     ],
     "sameAs": [
       "plugandplay-ezra-ai"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-01-02",
+        "title": "Ezra Flash",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242334"
+      }
     ]
   },
   {
@@ -151472,7 +153026,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rohan Silva",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Watson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tushar Agarwal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hubblehq",
       "twitter": "",
@@ -151490,7 +153060,8 @@
       "500-hubble"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-hubble"
   },
   {
     "id": "seedcamp-codeship",
@@ -151599,7 +153170,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Alari Koppelmaa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kris Hiiemaa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kristian Hiiemaa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kristjan Randma",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/erply",
       "twitter": "https://x.com/erply",
@@ -151617,7 +153209,8 @@
       "500-erply"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-erply"
   },
   {
     "id": "seedcamp-stupeflix",
@@ -151642,7 +153235,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Etienne Albert",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "François Lagunas",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicolas Steegman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeff Jean-Francois Boudier",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -151659,6 +153273,7 @@
     "sameAs": [
       "500-stupeflix"
     ],
+    "foundersFrom": "500-stupeflix",
     "rounds": [
       {
         "date": "2008-09-01",
@@ -151924,7 +153539,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jalaluddin Shaik",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -151941,7 +153562,8 @@
     ],
     "sameAs": [
       "founderinstitute-gameface"
-    ]
+    ],
+    "foundersFrom": "founderinstitute-gameface"
   },
   {
     "id": "startupwiseguys-vitalfields",
@@ -153108,7 +154730,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kazuo Ishigame",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Naomi Kurahara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Noriyuki Okada",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -153128,7 +154766,8 @@
       "plugandplay-infostellar"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-infostellar"
   },
   {
     "id": "jstartup-exawizards-inc",
@@ -153235,7 +154874,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yutaka Nakao",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Satoshi Ebihara",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Nakagawa",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shingo Ito",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/kakehashiPR",
@@ -153255,7 +154915,8 @@
       "plugandplay-kakehashi"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-kakehashi"
   },
   {
     "id": "jstartup-ininstitute-for-q-shu-pioneers-of-space-inc-iqps-inc",
@@ -153378,6 +155039,15 @@
     ],
     "sameAs": [
       "plugandplay-cyberdyne"
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-05-07",
+        "title": "Medical HAL Lower Limb Type (HAL-ML)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233695"
+      }
     ]
   },
   {
@@ -153507,7 +155177,7 @@
     "id": "jstartup-gra",
     "source": "jstartup",
     "name": "GRA",
-    "description": "",
+    "description": "GRA is a Production and sales and export of agricultural products company.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_105.png",
     "website": "http://www.gra-inc.jp/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/093-gra.html",
@@ -153590,7 +155260,7 @@
     "id": "jstartup-pksha-technology-inc",
     "source": "jstartup",
     "name": "PKSHA Technology Inc.",
-    "description": "",
+    "description": "PKSHA Technology is an information technology company that provides data analytics solutions for its clients.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_150.jpg",
     "website": "https://pkshatech.com/",
     "sourceUrl": "https://www.j-startup.go.jp/en/startups/146-pksha.html",
@@ -154062,7 +155732,33 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mark Koh",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Susian Yeap",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tze Hui Kee",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Min Lee",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Isaac Heng Wai Tan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/supa-ai",
       "twitter": "",
@@ -154080,7 +155776,8 @@
       "500-supa"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-supa"
   },
   {
     "id": "eic-swiftcomply",

@@ -631,7 +631,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Evans",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Will Eastcott",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/playcanvas",
       "twitter": "https://twitter.com/playcanvas",
@@ -651,6 +662,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-playcanvas",
     "rounds": [
       {
         "date": "2014-11-01",
@@ -1326,7 +1338,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoav Oren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zooghq",
       "twitter": "https://twitter.com/zooghq",
@@ -1345,7 +1363,8 @@
       "500-zoog-a-i"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zoog-a-i"
   },
   {
     "id": "techstars-gamesight",
@@ -2666,7 +2685,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Simmons",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sandra Smith",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/immersive-systems-inc",
       "twitter": "https://twitter.com/ImmerseOS",
@@ -2686,7 +2716,8 @@
       "era-immersive-systems"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "era-immersive-systems"
   },
   {
     "id": "techstars-groovy-antoid",
@@ -4892,7 +4923,23 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "James Meier",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jim Rand",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "John Gauch",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/synervoz-communications-inc.",
       "twitter": "https://twitter.com/synervoz",
@@ -4914,7 +4961,8 @@
       "cdl-synervoz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-synervoz"
   },
   {
     "id": "techstars-freewriter",
@@ -5181,7 +5229,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ralph Shao",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/ralphshao",
+        "twitter": "https://twitter.com/ralphshao",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1542146747/acrtvbhcqmjbv5yqc556.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Dave Bisceglia",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/davebisceglia",
+        "twitter": "https://twitter.com/tapdave",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056809/szcnfd9dkiwrjshtheie.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/the-tap-lab",
       "twitter": "https://twitter.com/thetaplab",
@@ -5199,7 +5262,8 @@
     ],
     "sameAs": [
       "sosv-the-tap-lab"
-    ]
+    ],
+    "foundersFrom": "sosv-the-tap-lab"
   },
   {
     "id": "techstars-checkio",
@@ -17128,7 +17192,21 @@
     },
     "extra": {},
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-10-07",
+        "stage": "Seed",
+        "amountEur": 5189414,
+        "investors": [
+          "Anton Gauffin",
+          "Kristian Segerstråle",
+          "Play Ventures",
+          "Riccardo Zacconi"
+        ],
+        "url": "https://funding.tech.eu/deals/4037579A-344E-41A1-BA01-9134DCDF163C"
+      }
+    ]
   },
   {
     "id": "speedrun-rascal-games",
@@ -21210,7 +21288,7 @@
     "id": "eic-spika-tech",
     "source": "eic",
     "name": "Spika Tech",
-    "description": "Visualización de Biopotenciales Para Equipos Cardiológicos",
+    "description": "Shows biopotentials for cardiology equipment.",
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/190123244",
@@ -21252,7 +21330,8 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Visualización de Biopotenciales Para Equipos Cardiológicos"
   },
   {
     "id": "eic-peili-vision",
@@ -21399,7 +21478,16 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-09-10",
+        "title": "LumiNE US; Lumi",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240094"
+      }
+    ]
   },
   {
     "id": "eic-treble-technologies",
@@ -21632,6 +21720,29 @@
           "Rives Croissance"
         ],
         "url": "https://funding.tech.eu/deals/0D0F98BA-80EC-4AC0-AB25-A50D9FE85DAE"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-03-30",
+        "title": "Avatar Medical Vision",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253950"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-20",
+        "title": "brAIn Shoulder Positioning",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252665"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-03-20",
+        "title": "brAIn Shoulder Positioning",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243292"
       }
     ]
   },

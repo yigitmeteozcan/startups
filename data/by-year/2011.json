@@ -770,7 +770,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bart Ciak",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joseph Alfano",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Talbot",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Samantha Holloway",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/2286254",
       "twitter": "https://twitter.com/gospotcheck",
@@ -790,7 +811,8 @@
       "500-gospotcheck"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-gospotcheck"
   },
   {
     "id": "techstars-welcome",
@@ -889,7 +911,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Cliff Shaw",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Richard K. Miller",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/mocavo-com",
       "twitter": "https://twitter.com/mocavo",
@@ -907,7 +940,8 @@
     ],
     "sameAs": [
       "500-mocavo"
-    ]
+    ],
+    "foundersFrom": "500-mocavo"
   },
   {
     "id": "techstars-onswipe",
@@ -1288,7 +1322,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Paley",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Dave Goldberg",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Joe Coleman",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Flanagan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Shane Snow",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pearl Collings",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/contently",
       "twitter": "https://twitter.com/contently",
@@ -1308,7 +1373,8 @@
       "500-contently"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-contently"
   },
   {
     "id": "techstars-vizify",
@@ -1447,7 +1513,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jason Sosa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/1387947",
       "twitter": "https://twitter.com/immersivelabs",
@@ -1467,7 +1539,8 @@
       "500-wiji"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-wiji"
   },
   {
     "id": "techstars-shuttlecloud",
@@ -1683,7 +1756,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ralph Shao",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/ralphshao",
+        "twitter": "https://twitter.com/ralphshao",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1542146747/acrtvbhcqmjbv5yqc556.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Dave Bisceglia",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/davebisceglia",
+        "twitter": "https://twitter.com/tapdave",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1520056809/szcnfd9dkiwrjshtheie.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/the-tap-lab",
       "twitter": "https://twitter.com/thetaplab",
@@ -1701,7 +1789,8 @@
     ],
     "sameAs": [
       "sosv-the-tap-lab"
-    ]
+    ],
+    "foundersFrom": "sosv-the-tap-lab"
   },
   {
     "id": "techstars-lore",
@@ -3594,7 +3683,16 @@
     "alsoIn": [],
     "founded": 2011,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-06-21",
+        "title": "eCARTv5 Clinical Deterioration Suite (eCART)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233253"
+      }
+    ]
   },
   {
     "id": "yc-clerky",
@@ -3892,7 +3990,23 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "rounds": [
+      {
+        "date": "2021-05-20",
+        "stage": "",
+        "amountEur": 1843809,
+        "investors": [
+          "Alphabit",
+          "Genesis Block Ventures",
+          "LD Capital",
+          "Moonrock Capital",
+          "NGC Ventures",
+          "SL2"
+        ],
+        "url": "https://funding.tech.eu/deals/1D02BC76-E904-429B-885D-A60FC85CB12F"
+      }
+    ]
   },
   {
     "id": "yc-firebase",

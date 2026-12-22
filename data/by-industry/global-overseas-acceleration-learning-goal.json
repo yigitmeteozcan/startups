@@ -1789,7 +1789,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Benjamin Yang",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/benjamin-yang-4b0609159/",
+        "bio": "Benjamin is an open-minded IDE expert who has been developing IDE databases for 15 years. He is now a full-time cloud-based PaaS developer, with a 21-year experience in software development and a bachelor's degree in computer science from Hanshin University. Ben's IDE expertise and data connectivity foundation enable the company to provide top-notch SQL editing, querying, and collaboration tools to QueryPie's development team, enabling seamless data governance and data analytics integration.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f66163da31928bdd381db4dc9496262d9d87a7c2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/querypie",
       "twitter": "https://x.com/querypie",
@@ -1809,7 +1817,8 @@
       "yc-querypie-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-querypie-ai"
   },
   {
     "id": "plugandplay-umami-bioworks",
@@ -3531,7 +3540,7 @@
     "id": "plugandplay-hivebotics-pte-ltd-hivebotics-tech-2",
     "source": "plugandplay",
     "name": "Hivebotics Pte Ltd",
-    "description": "商業施設向けトイレ清掃ロボットを開発する企業",
+    "description": "Develops robots that clean toilets in commercial buildings.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/76640b3805c5-Hivebotics_Square_scaled.jpg?Expires=1796134983&Signature=eHdu26M07UbIyCkGX4zaZUW8juvi6HIJYo2C6CIxx6f2Vg0diSPNSu577LmDZMCWqt~o9A6yBk~g8DyCwsRqdG2hmOw7UsIagzA8xJ-404esR0yaU-lDxmebfw9kOvChNIhaJ9MHz9rPBDOWaN4y4oOHOLeXEJVH82wyiD70yReHkJxL5bHEd2KRn~kiicsGsas4yPmvjAyLs2eFpSDz3Kb6TckKLrodvKwFeBm3OFNawctm1wuhmCRAdeA9SPSMJuDU~cWElpEqghbCMeZ~yDH~nZB-U~EMy80-2Ot2LS0WKviurfV-xRDnsi7CzUXtfkANNjn3GURAGtj8uXUChg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.hivebotics.tech",
     "location": "Singapore",
@@ -3564,6 +3573,7 @@
     "firstSeen": "2026-12-04",
     "country": "Singapore",
     "alsoIn": [],
+    "descriptionOriginal": "商業施設向けトイレ清掃ロボットを開発する企業",
     "sameAs": [
       "plugandplay-hivebotics-pte-ltd-hivebotics-tech"
     ]

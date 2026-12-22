@@ -765,7 +765,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adit Patel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pateladit/",
+        "bio": "Adit Patel is a cofounder & CEO at Blockscope. After building multiple projects in the Web3 space, it was abundantly clear to us that interacting with on-chain data is an unnecessarily complex process. We are building out a Web3 Data Platform that enables all types of individuals, developers, portfolio managers, institutions or even crypto newcomers to capture, analyze and understand any on-chain data! Easy to use crypto tools for all.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/956bfcb705a303bf213dcde3e1f3c9875f360566.jpg"
+      },
+      {
+        "name": "Maharshi Patel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maharshipatel1997/",
+        "bio": "Maharshi is a software engineer at Blockscope.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/39edf8f6b180217d682fe9dfe1037b61f1cb12e2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -783,7 +798,8 @@
       "yc-blockscope"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-blockscope"
   },
   {
     "id": "cdl-bloom",

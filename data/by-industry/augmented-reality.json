@@ -38,7 +38,60 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-10-27",
+        "stage": "Series B",
+        "amountEur": 10329689,
+        "investors": [
+          "Altos Ventures",
+          "Spring Lake Equity Partners",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3A50B8E5-F1FA-4823-8B8C-DD6B1374ED5C"
+      },
+      {
+        "date": "2016-04-01",
+        "stage": "Series A",
+        "amountEur": 5533597,
+        "investors": [
+          "Altos Ventures",
+          "Data Collective",
+          "Vertex Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3D77BC72-C906-4A46-A5A9-08D91092C887"
+      },
+      {
+        "date": "2015-03-01",
+        "stage": "Seed",
+        "amountEur": 889680,
+        "investors": [
+          "Galvanize Ventures",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/8BAE73BC-CE58-44FD-A5A8-08D91092C887"
+      },
+      {
+        "date": "2013-08-01",
+        "stage": "Seed",
+        "amountEur": 150659,
+        "investors": [
+          "Right Side Capital Management",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/EC3DEC3F-5657-4C30-A5A7-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Debt",
+        "amountEur": null,
+        "investors": [
+          "Right Side Capital Management"
+        ],
+        "url": "https://funding.tech.eu/deals/6068D4F6-7447-485E-A5A6-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-occipital",
@@ -422,7 +475,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yoav Oren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/zooghq",
       "twitter": "https://twitter.com/zooghq",
@@ -441,7 +500,8 @@
       "500-zoog-a-i"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-zoog-a-i"
   },
   {
     "id": "techstars-tagspace",
@@ -2854,7 +2914,44 @@
       "date": "2026-10-07"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-07-09",
+        "title": "Zeta TMS Navigation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261471"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-05-01",
+        "title": "Zeta Navigation System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253663"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-10-10",
+        "title": "Zeta Navigation System (ZNS131-US)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251927"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-10-04",
+        "title": "Zeta Cranial Navigation System (ZNS131-US)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242351"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-01-10",
+        "title": "Zeta Cranial Navigation System (ZNS131-US)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K233903"
+      }
+    ]
   },
   {
     "id": "yc-hyper-online",
@@ -3087,7 +3184,41 @@
     "founded": 2021,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@illuminant.ai"
+    "contactEmail": "founders@illuminant.ai",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-11",
+        "title": "Scanner Agnostic Image-Guided Biopsy Platform Employing Advanced Computer Vision and Computer Graphics to Enable Non-Invasive Registration and Dynamic Projection Mapping",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1107943,
+        "url": "https://reporter.nih.gov/project-details/11314158"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-15",
+        "title": "Novel Camera-Projector Device Leveraging Non-invasive Registration and Projected Augmented Reality for Navigation in Minimally Invasive Spine Procedures",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1250000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507300"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-12",
+        "title": "Software Development and Cadaveric Testing of Deformable Registration Pipeline in Novel Camera-Projector Surgical Navigation Device",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 294992,
+        "url": "https://reporter.nih.gov/project-details/10922438"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-01-08",
+        "title": "Novel Camera-Projector Device Leveraging Markerless Skin Registration and Projected Augmented Reality Software to Enable Navigation for Minimally Invasive Procedures",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274865,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2321906"
+      }
+    ]
   },
   {
     "id": "yc-weel",

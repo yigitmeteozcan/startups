@@ -2228,7 +2228,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Nir Perry",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rotem Kerner",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -2248,7 +2259,8 @@
       "500-cybewrite"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-cybewrite"
   },
   {
     "id": "plugandplay-rxall",
@@ -2272,7 +2284,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adebayo Alonge",
+        "role": "CEO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/adebayo-alonge-309b1814/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1574781425/qxwkhe7oxtzhxjafvidy.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Amy Kao",
+        "role": "CMO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/amykao02/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1602728477/jbfisvl0rqoqldaskkey.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/rxall-inc",
       "twitter": "",
@@ -2292,7 +2318,8 @@
       "sosv-rxall-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-rxall-inc"
   },
   {
     "id": "plugandplay-lula-luladelivery-com",
@@ -2317,7 +2344,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adit Gupta",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/guptaadit/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1610071607/fjndsvbc5fkgsk7qgiiu.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Tom Falzani",
+        "role": "Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/tom-falzani/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1610072040/za2mzurcbeluagollmtd.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lula-delivery/",
       "twitter": "https://twitter.com/lula_delivery",
@@ -2338,7 +2379,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "lulacommerce.com"
+    "websiteMovedTo": "lulacommerce.com",
+    "foundersFrom": "sosv-lula-inc"
   },
   {
     "id": "plugandplay-emsense",
@@ -2830,7 +2872,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matheus Riolfi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/mriolfi/",
+        "twitter": "https://twitter.com/mriolfi",
+        "bio": "Co-founder and CEO of Tint. Before this, he was the Director of International Expansion at Turo and launched the company in Canada, UK, and Germany. He pioneered the operations, including designing risk management in different stages of the company and sourcing insurance in various countries. He is a licensed insurance broker, holds an MBA from Harvard Business school and a dual degree in business from University of São Paulo and Kedge Business School.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c95fa40240b9085cc4c59d2e27b1ccba934944cd.jpg"
+      },
+      {
+        "name": "Jérôme Selles",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeromeselles/",
+        "twitter": "https://twitter.com/jeromeselles",
+        "bio": "Jérôme co-founded Tint.ai, an API-based and AI-powered platform for embedded insurance. Before Tint.ai, he was the head of Data at Turo. He holds a MSc. in Applied Mathematics from ENSTA ParisTech and MSc. in Telecommunications from UPC BarcelonaTech.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/df3755e1e84be5d0df937f1cd776a9538a186806.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/heytint",
       "twitter": "https://x.com/heytint",
@@ -2849,7 +2908,8 @@
     ],
     "sameAs": [
       "yc-tint"
-    ]
+    ],
+    "foundersFrom": "yc-tint"
   },
   {
     "id": "plugandplay-lula-lula-is",
@@ -3485,7 +3545,7 @@
     "id": "plugandplay-elevationspace-elevation-space-com",
     "source": "plugandplay",
     "name": "ElevationSpace",
-    "description": "ElevationSpace offers high quality & well equipped workspaces giving tenants a nurturing environment .",
+    "description": "ElevationSpace is a space startup company with the vision of \"Building an on-orbit transportation network\". ElevationSpace is developing a space transportation service from space to Earth, based on Japan's world-class re-entry technology, in collaboration with Tohoku University and JAXA. ElevationSpace is developing a small spacecraft that can transport goods experimented, developed, and manufactured in the microgravity environment to Earth.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://www.elevation-space.com",
     "location": "Japan",
@@ -3585,7 +3645,24 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Tobi Ololade",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ololaday/",
+        "twitter": "https://twitter.com/ololaday",
+        "bio": "Tobi Ololade is the Founder and CEO of Dojah. Tobi plays a leading role in driving key strategic initiatives across the global business. Previously he was the CTO of Tradebua, a data and API infrastructure for agriculture finance. Tobi became an entrepreneur in his early days as a student, running a business that served clients in multiple countries.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a15dd3c795c275a344324ea9c5b8e2b026306e02.jpg"
+      },
+      {
+        "name": "Ayomide Oso",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ayomideoso/",
+        "twitter": "https://www.twitter.com/in/susanspecs/",
+        "bio": "Ayomide is the co-founder and Head of product. Ayomide's tech journey started at Elta Solutions, a dev shop providing a range of services for building digital products. This gave her a good understanding of major problems innovators across the continent face. Ayomide worked on several products, including Ropay (https://ropay.ng/). While at this, she faced similar problem innovators across sectors are dealing with in \"sourcing API's and necessary data\" and decided to solve it once and for all.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbf9f6923f0b5b5cd34773007d390f971718e805.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dojah",
       "twitter": "https://x.com/dojahinc",
@@ -3605,7 +3682,8 @@
       "yc-dojah-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-dojah-inc"
   },
   {
     "id": "plugandplay-lemurian-labs",
@@ -3901,7 +3979,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Adam Rice",
+        "role": "CEO and Co-Founder",
+        "linkedin": "https://linkedin.com/in/arice",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1637608121/pfeqyvlp1liszxf8cjoe.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Chris Healy",
+        "role": "COO",
+        "linkedin": "https://linkedin.com/in/chrishealy",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1635181553/os8nflyhm4rth396d6xr.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/asset-direct/mycompany/",
       "twitter": "",
@@ -3921,7 +4013,8 @@
       "sosv-asset-direct"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-asset-direct"
   },
   {
     "id": "plugandplay-ethr",
@@ -4280,7 +4373,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Liza Rodewald",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/instant-teams",
       "twitter": "https://x.com/Instant_Teams",
@@ -4300,7 +4399,8 @@
       "founderinstitute-instant-teams"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "founderinstitute-instant-teams"
   },
   {
     "id": "plugandplay-keye",
@@ -4324,7 +4424,29 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Rohan Parikh",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/parikhrohan/",
+        "bio": "Co-Founder & CEO at Keye, Rohan has over 6+ yrs in investment banking, spanning front-office roles across IB and Global Markets. Within 5 years, he was promoted to Director, where he drove a 7x increase in deal flow and revenue. Previously, he worked as a management consultant with Accenture before transitioning to Standard & Poor’s credit division in finance. Rohan holds an MBA from Wharton, complemented by a technical background with a Master's in Financial Engg. & B.Eng degree",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/53ce18fd6f09dfb172814725d53cdc8853ce2627.jpg"
+      },
+      {
+        "name": "Conor Brown",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/conor-brown-9a02849b/",
+        "bio": "Conor is a Co-Founder and the Chief Operating Officer of Keye. Before co-founding Keye, Conor co-founded SecureFlow, a funds flow and deal insights platform for M&A, while earning an MBA from The Wharton School. He has also held key roles as an investor at Vista Equity Partners and an investment banker at Goldman Sachs. He attended Amherst College for his BA, where he also captained the hockey team.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1800dcd48cec9f3d213e65648dc84d92af4d06e5.jpg"
+      },
+      {
+        "name": "Lalit Lal",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/lalitlal",
+        "bio": "Lalit is a Cofounder and CTO at Keye. By trade, Lalit is a seasoned software engineer with a over 7 years in industry experience leading and building SaaS products from the ground up. Working through 2 historical SaaS acquisitions as an early engineer and leading technical teams of various sizes, Lalit is comfortable across the stack (devops, frontend, backend, and ML). He comes from a background in Robotics (University of Waterloo) and Machine Learning (University of Toronto).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fb691eb08480ccb79da6be8c993e6a4427229f70.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/keye",
       "twitter": "https://x.com/keye_co",
@@ -4346,7 +4468,8 @@
       "era-keye"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-keye"
   },
   {
     "id": "plugandplay-ashare",
@@ -4633,7 +4756,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Yat Siu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -4651,7 +4780,8 @@
     ],
     "sameAs": [
       "500-appionics"
-    ]
+    ],
+    "foundersFrom": "500-appionics"
   },
   {
     "id": "plugandplay-fx-expert",
@@ -4712,7 +4842,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Manit Parikh",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/manitparikh/",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1669014310/ghkqrurvk8s0ulgrxcbk.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/fandonetwork/",
       "twitter": "",
@@ -4732,7 +4870,8 @@
       "sosv-fando"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "sosv-fando"
   },
   {
     "id": "plugandplay-deloce",
@@ -4793,7 +4932,30 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Philip Johnston",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/philipjohnst0n",
+        "twitter": "https://x.com/philipjohnston",
+        "bio": "Philip is a second-time founder who previously spent time at McKinsey & Co. working on satellite projects for national space agencies. Philip has an MPA in National Security & Technology from Harvard University, an MBA from Wharton, an MA in Applied Mathematics & Theoretical Physics from Columbia University, and is a CFA Charter holder.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d3394d5d9bde1ea05b6e234ac597803afa51503a.jpg"
+      },
+      {
+        "name": "Ezra Feilden",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/ezrafeilden",
+        "bio": "Ezra has a decade of experience with satellite design, specializing in deployable solar arrays and large deployable structures. Ezra comes from Airbus Defense & Space (SSTL) and Oxford Space Systems, where he worked on many missions, including NASA's Lunar Pathfinder. Ezra has a PhD in Materials Engineering from Imperial College London.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b6a499a75b563eb52dd9821819b834e5119c29eb.jpg"
+      },
+      {
+        "name": "Adi Oltean",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/adioltean/",
+        "bio": "I have a software and hardware background. As part of SpaceX and Microsoft I delivered key features in satellite networks, operating systems, cloud and machine learning infra. My focus areas at Starcloud include software, hardware and engineering design aspects of our satellite constellation.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f6967e1c2ef4027c9198509b6ec69fb6aa3265b.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/starcloudinc",
       "twitter": "https://x.com/Starcloud_",
@@ -4814,7 +4976,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@starcloud.com"
+    "contactEmail": "info@starcloud.com",
+    "foundersFrom": "yc-starcloud"
   },
   {
     "id": "plugandplay-moveworks",
@@ -5110,7 +5273,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ayna Arora",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/aynaarora/",
+        "bio": "Building an AI Powered CAD platform for robotics and machine engineers. Backed with a grant from the UK government. Founded 2 businesses in manufacturing tech previously, setting up factories each time (one of them is now series B). Former VC (software, manufacturing, and CPG focus). Harvard MBA / Industrials + Manufacturing undergrad.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fbb25788fb7817f3b1da61f3e473e82d22cc0557.jpg"
+      },
+      {
+        "name": "Andrew Spielberg",
+        "role": "Founder/CRO",
+        "linkedin": "https://www.linkedin.com/in/andrew-spielberg-82073926a/",
+        "bio": "CTO-->Now CRO @ MorphoAI - interested in simulation methods, design algorithms, and digital manufacturing processes.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ce7186cd93e4275f6a302f4199728c7a03d3d3a.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/morphoai",
       "twitter": "https://x.com/morphingfuture",
@@ -5130,7 +5308,8 @@
       "yc-morphoai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "yc-morphoai"
   },
   {
     "id": "plugandplay-mechanical-ai",
@@ -5535,7 +5714,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Wun Chi Lam",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Duncan Hui",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/spaceshiphk/",
       "twitter": "",
@@ -5555,7 +5745,8 @@
       "500-spaceship"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-spaceship"
   },
   {
     "id": "plugandplay-zence-object-tech",
@@ -6685,7 +6876,7 @@
     "id": "plugandplay-arne-technologies-inc",
     "source": "plugandplay",
     "name": "ARNE Technologies Inc.",
-    "description": "需要予測や異常検知等、データドリブンな意思決定をサポートし、業務を効率化/自動化/最適化するツールの開発・提供をしています。",
+    "description": "Tools for demand forecasting and anomaly detection that support decisions with data and automate work.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2020-05-21_13.49.54.png?Expires=1776776330&Signature=pEywZ99vPmoscufNpTWsl2DT0KP2gCYGFKkNrX6CanE6oFKmrxOZ-624gA28Drsr6cXqCD85bY~5eHyez3UjEDsR0ZCS8DELl8vHfpEuHTbPOA2rBaCl7wWqup1mL4niUw6DZ-gMT~MFqOEI4CQwXWrOla8yDd8YT5JUxgsEidnFRWxT~UobKV4YOEmtjnT~CFswMpLKPbM3vGG3-JhwueOP9VyR7OPHi1OsI9s50sIFKeg8NXfD9UGAl9i9ClKN-vky2u94eAUZi56u0HPk6E~zuimur3y20a-3qGolrtgdXCkBFJz7DGPYfCiDTFvcziRQLtHsDTTOnQ6OevcTww__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.arnecorp.com",
     "location": "Japan",
@@ -6716,7 +6907,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "需要予測や異常検知等、データドリブンな意思決定をサポートし、業務を効率化/自動化/最適化するツールの開発・提供をしています。"
   },
   {
     "id": "plugandplay-philduct-inc",
@@ -6856,7 +7048,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kai Higuchi",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -6876,7 +7074,8 @@
       "500-koska"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "foundersFrom": "500-koska"
   },
   {
     "id": "plugandplay-algoage",
@@ -6956,7 +7155,7 @@
     "id": "plugandplay-gthnooze",
     "source": "plugandplay",
     "name": "Gthnooze",
-    "description": "組織支援リスニングプラットフォーム「Askit」の開発・販売 、人事業務の支援・コンサルティング",
+    "description": "Askit, a listening platform that supports organizations, and consulting for HR teams.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Gthnooze_LOGO_BZtP3qq.png?Expires=1776776515&Signature=PZb-OMpl6ymiq4ztZNN4xJAmIJBl9VhXEdbaw0D92ku44v0CRVoCXY3JAH7p7JH9Bxnt8L8m4sbCy9SnwMlocdT4-1lz30~-dL2mYzY-xBd10p7jbx6Y6F9Vou3Z4zDlaPevo8rD9xDaqIZSoaDIbELZvncBUuaCEsX912HEMdHsOSNQ15MN~6Jjj2JBMwkR5x2ByDRyIieTbzyCGGFFSF-hQVFoHGQAyQXfA98fMxToHp2jicM9w~QVLe7KpYyjpc6FjYIlCHnTZV~b4MGsFXaiSRlaOyPK8rQ-BqJn1dPmd7zRnAgMyRT1MKwM6CE4fYRqSZHdr3bo05ZDEOn3-A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.gthnooze.com",
     "location": "Japan",
@@ -6987,7 +7186,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "組織支援リスニングプラットフォーム「Askit」の開発・販売 、人事業務の支援・コンサルティング"
   },
   {
     "id": "plugandplay-jiksak-bioengineering",
@@ -7251,8 +7451,8 @@
   {
     "id": "plugandplay-unknown-yocto-life-co-jp",
     "source": "plugandplay",
-    "name": "ヨクト株式会社",
-    "description": "ヨガとシステム開発をしている会社",
+    "name": "ヨクト",
+    "description": "Company for yoga and software development.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/yocto_logo.png?Expires=1776777072&Signature=PgNBWwaTxgRT0aZrwZjWhWV2gSV0xZq8b7hJ4KVUJx7ill7WuhfzkZbOIiDnyi2kUHIusxsQHEO3bj5NnHFFOcs0LH0yldWHeCLbvzLvxlPCwy2Cw9BUVEQXIF0iThl4e0~LM~ascyz14y3o4vKoWfYGv9jHcpMe2Tlb6NO76lqpPUDExG0hQBW1tXWgNRPK2ugbgOk9RDZrGg1xtsoq7aKTOGrmXBbnm0gnswPYttk-UALYONM40ZxcqW4VE-Q9~K~umrFL0gxppe9p~uCurYdnYkhqQk8zpaQ~j2chzkgGMFOig6FJZl9C499GTwW2bUBSHQYKXV3R-9QPfDsQmg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.yocto-life.co.jp",
     "location": "Japan",
@@ -7283,7 +7483,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "ヨガとシステム開発をしている会社"
   },
   {
     "id": "plugandplay-origin-wireless-japan",
@@ -7363,7 +7564,7 @@
     "id": "plugandplay-techtouch-inc",
     "source": "plugandplay",
     "name": "Techtouch, Inc.",
-    "description": "あらゆるwebシステムの画面上に、操作ガイドを追加することができ、ユーザーの “わからない”を解消することができる\"テックタッチ\"の開発・運営を行っています。",
+    "description": "Adds step-by-step guidance on top of any web system, so users are never lost.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/logo_01.jpg?Expires=1776777201&Signature=IU68sost7qhwPiAChAJMWUv~UhX9irK~wFmV8-b1~lOuYzdjEUV-i9QBHxt3u-EXYUC-3yiAF7AGuqrjhS1M0Mw5d-wjT3YiJ36NrJpEQHJSvXh0k3sQRUir46GoM6z1UAnhVGUCj846bDyWSCHtNUu-T06vDGoLMElixYlE32rva8ypvyUkWjaxLQI6N28SjYIJXXHJqA~K2zu6sxW4IUPGGmjDk1Hz0WUWNanfFky~rDUzTkwD~0P52tpQZ4DUVO9CghFwLRtvGqjaaTdHpZ0HbEmcl0YHj5yzD8tN-EakkO0yxwUJh1lG7i-sCOmxb61f0aW9IbOyDCf-ywc2WQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://techtouch.jp",
     "location": "Japan",
@@ -7397,6 +7598,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "あらゆるwebシステムの画面上に、操作ガイドを追加することができ、ユーザーの “わからない”を解消することができる\"テックタッチ\"の開発・運営を行っています。",
     "sameAs": [
       "jstartup-techtouch-inc"
     ]
@@ -7405,7 +7607,7 @@
     "id": "plugandplay-gauss",
     "source": "plugandplay",
     "name": "GAUSS",
-    "description": "AIを活用したソリューション事業",
+    "description": "Solutions built with AI.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/GAUSS_logo.png?Expires=1776777257&Signature=LSFt-ij7gtAhUu16maHNpJ2ZijsOOUNeEyUSnX2LMi85wqcLwbablvb15R5Kc6OBp8C71u3tUWe1SXFd9JGwHSArVPFTBSAEoiWK95rWjUxUc3OQA7K3TrblV8piTbTacvGwZsImeEUayoH~zbX9XQZKaVWFC5l6Y0Tula8PQnJtzBE2QP~RUSXJ1MIqKnE0SEe0Yk2uQNTQ8L3IFUshXnK1ay7r9FCiDmbbWxBIwrnJC4l6rIudc8bNyZto0ZsevRowcgXX0gNpPffy-Su--SbS0KWCNOz6gI680CgI~Qb-37qRb6aQGdHbbdrFu-vgLIZElKwxkLbCr~oyO8V2lg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.gauss-ai.jp",
     "location": "Japan",
@@ -7436,7 +7638,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "AIを活用したソリューション事業"
   },
   {
     "id": "plugandplay-catalyna",
@@ -7553,7 +7756,7 @@
     "id": "plugandplay-via-at-inc",
     "source": "plugandplay",
     "name": "Via-at, Inc.",
-    "description": "via-at（ヴィアート）は街をコワーキングスペースに変える、プラットフォームです。活動する人と場所、時間の関係性が最適な社会を実現します。",
+    "description": "Turns the city into a coworking space by matching people, places and time.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/via-at_logo_600x146.png?Expires=1776777403&Signature=K1AbTQq1qg6inZ~j~zxRmZvz~J6JVd-WDBzkbTgJcXAumGzF6azGGKVj1S3PJXquSoB2zslb3JvR25aSHNpwKxh1cBbEniIuCGejcGyEwDY8ShVU~pEbD6keL15aNvcrP49Z0vQ4pjvKG6Lu5oipGmEKlQR~C-H-RU72ZUw3kwGmDpvUkmH6skSXjK4whUkgG42QuM26RWwRtljtKRDYnMM64fqI86dSbN5jr6xRyRQjhFZ9sQa3Hwrp3uuGj1QnhwShlXLu31UCQwoTDpzlFRPgHsOyVWDvxPhqCXvJ6ohcPRqiZsxlsz0A3dDOmW48w1rMAre4lTh0V3P~va4wAQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.via-at.space",
     "location": "Japan",
@@ -7584,13 +7787,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "via-at（ヴィアート）は街をコワーキングスペースに変える、プラットフォームです。活動する人と場所、時間の関係性が最適な社会を実現します。"
   },
   {
     "id": "plugandplay-a1a",
     "source": "plugandplay",
     "name": "A1A",
-    "description": "製造業向けの見積査定SaaSシステムRFQクラウドの開発・販売",
+    "description": "RFQ Cloud, software for manufacturers to compare and assess quotes.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/logo_a1a2x-1.png?Expires=1776777437&Signature=ogKdkNvhnr8QRX7SA9jFSvrZy4DwcUP8Ht1a7yO7Ejmb8o1muTt6mcjZkEdgITnhaoWz59eyr7M7LE4tHFWZS4jCjO9I-auOqgXl~WPCh2K-zAU4oR9Xa4B7RTbW0nyNBKhoEztfGwOCD~Peq4ouRi9RkQXGyatHjKnmxMgTh-9Lizc3c6PtyMpYFxnttcxC1OCCXAmLog~Mf~4Rmc0yvxW5VeSIH47udJV-qr-tYBSuVFqb4TLtBn5Je86~lVe~5JbDj-OqDSVeKwzLHboN71l-XnJ1z3lkWpYwxx~z6tHCeCdPXXoLV3KWPU1yubvoQu80bWYXGE3qpYdBjY1IfQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.a1a.co.jp",
     "location": "Japan",
@@ -7621,7 +7825,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "製造業向けの見積査定SaaSシステムRFQクラウドの開発・販売"
   },
   {
     "id": "plugandplay-futurocket-co",
@@ -8558,7 +8763,15 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Masaya Aso",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/masaya-aso-45459942/",
+        "twitter": "https://twitter.com/MasayaASO",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1675111385/p1v3lg2wk6xxb09yyxqc.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lexxpluss/",
       "twitter": "",
@@ -8576,7 +8789,8 @@
     ],
     "sameAs": [
       "sosv-lexxpluss"
-    ]
+    ],
+    "foundersFrom": "sosv-lexxpluss"
   },
   {
     "id": "plugandplay-kyoto-robotics",
@@ -8846,7 +9060,7 @@
     "id": "plugandplay-tryeting-inc",
     "source": "plugandplay",
     "name": "TRYETING Inc.",
-    "description": "No code AI cloud efficiency / ノーコードAIクラウドで業務を効率化",
+    "description": "No code AI cloud efficiency",
     "logo": "https://cdn.playbook.vc/media/thumbnails/7e346ff511e67e5d767c_o99Qfqd?Expires=1776779323&Signature=n6ZuNYjCeL5bMv7xtYibFblmkli~P0AP3kYnHhMqvkh-2iafRB5-EF7UaAfgI0BX8fTNSAlQbkoZl~lBhK0jqG8dutE62QFbemHPR8R13h6Rs~0NDvO3qNG1PqRMRkjcjbT2LcAeQ6Zsi7cgucFDBODIxDY6dMKuk8klWDlTRxxfTAbwbWcnWndwgEXwSzlNRVldgpBNMdZ4iFKdpeq~5Urg9xsftVzecGOUhkSk8gzlEKTME-DDApgypCgC-2BW70uNJMBCn96Ma4F2CNRShvHl4Ew827OaY9viP8K4IXE8hv~wCCjd5yDxRncMmotsGsnyUUDL5ArhQ3mEjxgssg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.tryeting.jp",
     "location": "Japan",
@@ -8877,13 +9091,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "No code AI cloud efficiency / ノーコードAIクラウドで業務を効率化"
   },
   {
     "id": "plugandplay-ai6",
     "source": "plugandplay",
-    "name": "ai6株式会社",
-    "description": "Development of Wirelessai algorithms that detect the movement, falling, breathing during bedtime, opening and closing of the door during bedtime / 室内の人の動き・転倒・就寝中の呼吸・ドアの開閉などを検知するWirelessAIアルゴリズムの開発",
+    "name": "ai6",
+    "description": "Development of Wirelessai algorithms that detect the movement, falling, breathing during bedtime, opening and closing of the door during bedtime",
     "logo": "https://cdn.playbook.vc/media/thumbnails/up80pemmecbpwzdbwgjd_yNcq6GC?Expires=1776779356&Signature=BBQZVnJZdzlL52wStZDMf0KKBQgHxx-7zT6r3aKpgJpgCFMDcr0idmO~KM3CMwmiByZPGeTA2WhFEODsnZ3rYnWPAxg-BIbKLz7vmg9cMyn7gyh5NBsyT6HYButtXRB78uiV7PC-UiwRZC40cm8XY0T8OzlwKraRaL7owbMZuRMxLUJbeSU9WQkFqDtpeW9VoFsPqwG7LHeqE7pzHnDgRL8HghDSgiGt6pDZyw0IovpMHkv318AoSqsDJ3eCjzoZbjuuNA3tXUx1qz45J08teDgw4jDHyoYcx2xlx3qYEfHp8BwfXit28vyOkYAlIeJaVFLQKFZlRM4F63CS7FTNEQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://ai6.jp/",
     "location": "Japan",
@@ -8914,13 +9129,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development of Wirelessai algorithms that detect the movement, falling, breathing during bedtime, opening and closing of the door during bedtime / 室内の人の動き・転倒・就寝中の呼吸・ドアの開閉などを検知するWirelessAIアルゴリズムの開発"
   },
   {
     "id": "plugandplay-conol-inc",
     "source": "plugandplay",
     "name": "Conol,Inc",
-    "description": "Independent IoT devices that allow you to connect to various services simply by holding up your smartphone by using NFC / NFCを活用しスマホをかざすだけで様々なサービスへ接続可能になる独自開発のIoTデバイス",
+    "description": "Independent IoT devices that allow you to connect to various services simply by holding up your smartphone by using NFC",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ec19f035c9d6e85ab3ab_pIvCO42?Expires=1776779362&Signature=mBvJ1dAd-LVtI3RvTCDE2zxBAvqwdF8Hz0KUj9gYRmqHOVC1yD7eDeMB0xSnzqoHu5S6Jhq6Fdk2J6VibcDbmCnZkfc3Zbbi1AGUMqhz0bZPj1LDlEeGsXm2bJuHS7WU3YzOK0MxtAcuNimRpHkgfO2l2jIiAqYC0rkITKbxvaxdAMhydmWnFlwgSdg4WIP-M~Zw0poLxh-V49-~aBOmzceSTdgTAoN1HICjf9yCp5EJROHAJhknGLKccdMRCtAvh3UmqhwWjDnuw9n~HcDpGQMeeFCP63t1mFqjALi3QC3oAO0GmhP5T9MBzgjSAH5AJTxpo~4AS3fzeiyH0cWQ5Q__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://conol.co.jp/",
     "location": "Japan",
@@ -8951,13 +9167,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Independent IoT devices that allow you to connect to various services simply by holding up your smartphone by using NFC / NFCを活用しスマホをかざすだけで様々なサービスへ接続可能になる独自開発のIoTデバイス"
   },
   {
     "id": "plugandplay-ideaai-corp",
     "source": "plugandplay",
     "name": "IDEAAI Corp.",
-    "description": "Utilizing the unique technology that combines image processing technology and AI to improve the exterior inspection of electronic devices / 画像処理技術とAIを融合した独自技術を活用し、電子機器の外観検査を効率化",
+    "description": "Utilizing the unique technology that combines image processing technology and AI to improve the exterior inspection of electronic devices",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://ideaai.co.jp",
     "location": "Japan",
@@ -8988,13 +9205,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Utilizing the unique technology that combines image processing technology and AI to improve the exterior inspection of electronic devices / 画像処理技術とAIを融合した独自技術を活用し、電子機器の外観検査を効率化"
   },
   {
     "id": "plugandplay-pacport-corp",
     "source": "plugandplay",
     "name": "PacPort Corp.",
-    "description": "Next -generation IoT Delivery Box System / 次世代型IoT宅配ボックスシステム",
+    "description": "Next -generation IoT Delivery Box System",
     "logo": "https://cdn.playbook.vc/media/thumbnails/384fd8e26950965065b5_0snHFU6?Expires=1776779378&Signature=ZGAyQYS2lmkb1r~cllUSYlEtSwHGVlB-OKwTTPKyzLO1iSoYHhNzyhGF~OQeDB8wzJwNnkR1-soh1wq9iiWyuUcN9~gCUgLo14Npfs3aGUPLb9W88HxVesARPt5ANBGhFznsDWVMBIocwaTFI1QohDq7QFMnMdKLbZupSGnwbEj8YWZsIHNYTbTNVQpeleNSfT-aiCI3qh40Rmu0EX~hWqikBjXm2xjB4bMEVkXy2J~AJ~yG-51kd2xMZfFXmIcXqNnuKNHYHlOvtCpB1p9JgradkuaZ-KWWil~z9ZA8alJDaSF33HUwYuy~g5ALOHr8tPXfbJC5mqqF8IxH16J4gQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.pacport.com/",
     "location": "Japan",
@@ -9025,13 +9243,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Next -generation IoT Delivery Box System / 次世代型IoT宅配ボックスシステム"
   },
   {
     "id": "plugandplay-anytech-co-ltd",
     "source": "plugandplay",
     "name": "AnyTech Co., Ltd.",
-    "description": "Develop a water quality judgment AI that analyzes the liquid in the camera video and detects abnormalities in real time / カメラ動画内の流動体を解析し、リアルタイムに異常を検知する水質判定AIを開発",
+    "description": "Develop a water quality judgment AI that analyzes the liquid in the camera video and detects abnormalities in real time",
     "logo": "https://cdn.playbook.vc/media/thumbnails/mvjz44b2dglb02t6hix6_sGAvba2?Expires=1776779384&Signature=RNDAoZ483hYhlYgHNOpSJ95L6yoIkN0FZqvEWPLKDeUGLx-NwPQ-b024mb9VhlwwPSpcBiC7vnci8rnSNrGGBjmAcWMQvR3TKPCdTu16aC63hz6VUnp5t0x-lrbX2q6Rz2JYUkieF7JNFh3DwXhw8gtxymqo15bJPqL-HsQhpsgerbx8b2JOJLI6ePrvnEMN3xywAF0rUuw8-Ugm0VDsi2X7peO1aMih9iVCFNuFgmTyHQRT-AyYYA20yJJ8xT8aHDcpJpIAa-3Cwo0awCxkiMoyBHw7Uw7fG-oNKY0M6nKDJayNnXkRk9qckl13-lJaIRhchkruoV8qeqAlKgf4xA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.anytech.io/",
     "location": "Japan",
@@ -9062,13 +9281,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Develop a water quality judgment AI that analyzes the liquid in the camera video and detects abnormalities in real time / カメラ動画内の流動体を解析し、リアルタイムに異常を検知する水質判定AIを開発"
   },
   {
     "id": "plugandplay-inaho-inc",
     "source": "plugandplay",
     "name": "inaho Inc.",
-    "description": "Providing automatic vegetable harvest robots using artificial intelligence that automatically judge only vegetables in the best harvest and perform harvesting work unmanned / 収穫適期の野菜のみを自動で判断して無人で収穫作業を行う人工知能を駆使した自動野菜収穫ロボットを提供",
+    "description": "Providing automatic vegetable harvest robots using artificial intelligence that automatically judge only vegetables in the best harvest and perform harvesting work unmanned",
     "logo": "https://cdn.playbook.vc/media/thumbnails/93561a75284a8f80a824_dMr8I60?Expires=1776779395&Signature=K6YJJcMVxY7iH0FNpqfnkD7secwMmdkBiNtzSqPrghMR0i1eu0T2-HGuMxj9YoaaATFPx5D-j7oHEhhReJUWDNm7L97WiIRO6QAL5TjZpwhLu8VmYBIA1-NeA-T8D0VBofRF02eimlUJZCdJH04Nz1AeN2Xc~OFJuCwiwpg4jvxPqzO8WvyS2FJ2Q7UmU6~k1yLPEBWKfI3Z2nkAL4byIXlZ-yyaLI5J4pEiP4-f6DZT5REIQ-EdhB-ao5X1tCOdoOVvapJKmWwZa0~WYPqdjmXMjzVoQjgU5eLgj2SDK-IGKIbX~wrMuHbCPdQXm5PocwtSgv6l2Adyuv7~Q2572A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://inaho.co/",
     "location": "Japan",
@@ -9099,13 +9319,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing automatic vegetable harvest robots using artificial intelligence that automatically judge only vegetables in the best harvest and perform harvesting work unmanned / 収穫適期の野菜のみを自動で判断して無人で収穫作業を行う人工知能を駆使した自動野菜収穫ロボットを提供"
   },
   {
     "id": "plugandplay-mashroom-inc",
     "source": "plugandplay",
     "name": "Mashroom Inc.",
-    "description": "Developed a smartphone -controlled smart delivery box that does not require networks / power laying / ネットワーク･電源敷設不要なスマホ制御型スマートデリバリーボックスを開発",
+    "description": "Developed a smartphone -controlled smart delivery box that does not require networks / power laying",
     "logo": "https://cdn.playbook.vc/media/thumbnails/rkfgeioiuhbuir4gp51y_L2DsYjz?Expires=1776779401&Signature=OnKi0B4ieNYI1ntNG-sao2OSBqz3ILWfAxqeVJa6xR9dEK3Ryg9NbWgOXmobL9rZ4z4wCdopDpE8VWEjLpi5KuU9hQXGpba3Ri6RGG75pOjcxsg3m~cIFf~IF1ZHVikG0p2XMf3E6zDYRHkgefey5GoDcMQ5o3pBgShbPVsGtuK0FWbG3xZ36yP6VozownHuNUEzRtz2b-6x4UJa5d9Tbsw0VW-9dSb-f~k0JTUpK13M~NnISmFuOcfFmzXaPqbc2TA1pXBUcEGS~J9q2aZWKBvipZNgtNrSMYvZWCyrmnlnQVg4m4-bXObgJNdZ8E9GM1VjLRUouI3xHdGp9NN8RA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://mashroo.me/",
     "location": "Japan",
@@ -9136,13 +9357,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developed a smartphone -controlled smart delivery box that does not require networks / power laying / ネットワーク･電源敷設不要なスマホ制御型スマートデリバリーボックスを開発"
   },
   {
     "id": "plugandplay-retrieva-inc",
     "source": "plugandplay",
     "name": "Retrieva, Inc.",
-    "description": "Providing software solutions using natural language processing and machine learning at high quality and low cost / 自然言語処理及び機械学習を用いたソフトウェアソリューションを高品質・低コストで提供",
+    "description": "Providing software solutions using natural language processing and machine learning at high quality and low cost",
     "logo": "https://cdn.playbook.vc/media/thumbnails/f5ff80a9fa68cfbdf879_DHyw5jz?Expires=1776779406&Signature=RvOKmA0hil1BowNoLZCi-6m0o2pWfRGTx953-bOc4v6hfrt~lRZZPFDJtik4kBE5xser7iOzW4Wme-kqpsng17gl0qjG5Zm-SpdAZVBTjaTLQa09E2N2yiOXibeZuPbrDFrk3SpM3kMypvPfUNEMDISOKFHOjnPlRf70p9q2qNjdL7-9g07X67Fxe-TBzxP3G9OfUUOmUc6UZKAMvvfogzEXQBMRKPrnSQYskxIRuFa~tIyse0MdwSti8ZKLylF5der0IJ7fT7xX-JZNQtUIz-Lrvjd7lGy0J2LQk4vKJia93axUbeWKEKTOe5Wym5YnB7pnBz5iIioTcFOmHeX9Ew__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://retrieva.jp/",
     "location": "Japan",
@@ -9173,13 +9395,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing software solutions using natural language processing and machine learning at high quality and low cost / 自然言語処理及び機械学習を用いたソフトウェアソリューションを高品質・低コストで提供"
   },
   {
     "id": "plugandplay-adinte-co-ltd-aibeacon-jp",
     "source": "plugandplay",
     "name": "AdInte co.,ltd.",
-    "description": "Developed O2O Solution AI Beacon that allows consumer data to be obtained at shopping malls and events / ショッピングモールやイベント等で消費者データを取得可能なO2O ソリューションAI Beacon を開発",
+    "description": "Developed O2O Solution AI Beacon that allows consumer data to be obtained at shopping malls and events",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://aibeacon.jp/",
     "location": "Japan",
@@ -9210,13 +9433,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developed O2O Solution AI Beacon that allows consumer data to be obtained at shopping malls and events / ショッピングモールやイベント等で消費者データを取得可能なO2O ソリューションAI Beacon を開発"
   },
   {
     "id": "plugandplay-bitkey-inc",
     "source": "plugandplay",
     "name": "Bitkey Inc.",
-    "description": "Developing key technologies that are unbalanced and costly benefit using various distributed technologies and encryption technology / 各種分散技術、暗号化技術を用いた改ざん不可能でコストメリットに優れたキーテクノロジーを開発",
+    "description": "Developing key technologies that are unbalanced and costly benefit using various distributed technologies and encryption technology",
     "logo": "https://cdn.playbook.vc/media/thumbnails/21109c71b188333f4cdc_RhvXTTm?Expires=1776779418&Signature=WU7kj~0oX-hG7MzWWw-GZy-bfZK0IkODGLZ5LtWj3Cis-kKSEBJpcz~RNl6f~U39vDhVU96Le6Cb3E~wjz-x5ZZhS4BY3GqTcozV7yY~ppb-vuBcZkgLUdG-9JaX4pw~RNQdgMFaUFJYL9HbBFk-J7cDlTP04drSWstQ0fx5v2lkk-yc4YapOWWuJgdkWIJTty2sUGh0Xso7raOCge4fbm0Gh-IRNsdQCkxkBlathQmk5DA3m3tWQgY9V~5Qzg2SP~SMgNRRi~u8UZUYHEO-67p1qhVKJu1dALyanaVn8tUCWHn~742uItiv5vQHnTMm6Eq2rhuA8ve0WgjVorrxtg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://bitkey.co.jp/",
     "location": "Japan",
@@ -9250,6 +9474,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "Developing key technologies that are unbalanced and costly benefit using various distributed technologies and encryption technology / 各種分散技術、暗号化技術を用いた改ざん不可能でコストメリットに優れたキーテクノロジーを開発",
     "sameAs": [
       "jstartup-bitkey-inc"
     ]
@@ -9258,7 +9483,7 @@
     "id": "plugandplay-edison-ai",
     "source": "plugandplay",
     "name": "edison.ai",
-    "description": "Develop a solution that analyzes the large number of images of SNS with the own development image recognition AI and identifies logo, product, consumption scene, etc. / SNS の大量画像を自社開発画像認識AI で解析しロゴ、製品、消費シーン等を特定するソリューションを開発",
+    "description": "Develop a solution that analyzes the large number of images of SNS with the own development image recognition AI and identifies logo, product, consumption scene, etc. / SNS",
     "logo": "https://cdn.playbook.vc/media/thumbnails/y9axdg8fnmitffgbgwma_qriVIUx?Expires=1776779424&Signature=iZ-3-xeeQg45noeN3u2wd-vxJBWdi7S4WvAMrnsqe2tCDnKUGxtKtXoJFYR92hyRgu2e5EQgPxvE7oDisuw~LlK6SU1JGWYn4jt02J37ncCp~hxRiK4nTTA49OQlykzEzj7mfXoKuP~J755W3BKavln6SIASF5PFmPYdOz6-UueGi0t7HJaw4oJVubxtDRELRoKl0Q2BjTBqi6H8LSfyISGOzvtnqN~9-BC5b2mspdMKcgU3NUvyDbdsuAJxszngyWqUL0hefL4Weyx~KvWNSo7FntG-MhgfGcANK~HRLpMpJr7rASLYg-07aewsM7FezO5Iks2f4aDmw-jjuXGWhg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://edison.ai",
     "location": "Japan",
@@ -9292,6 +9517,7 @@
     "alsoIn": [
       "techstars"
     ],
+    "descriptionOriginal": "Develop a solution that analyzes the large number of images of SNS with the own development image recognition AI and identifies logo, product, consumption scene, etc. / SNS の大量画像を自社開発画像認識AI で解析しロゴ、製品、消費シーン等を特定するソリューションを開発",
     "sameAs": [
       "techstars-edison-ai"
     ],
@@ -9302,7 +9528,7 @@
     "id": "plugandplay-nexvision",
     "source": "plugandplay",
     "name": "Nexvision",
-    "description": "Develop a recognition algorithm for realizing smart city factory using a camera and LIDAR. / カメラやLiDAR 等の各センサーを用いスマートシティ・ファクトリー実現のための認識アルゴリズムを開発",
+    "description": "Develop a recognition algorithm for realizing smart city factory using a camera and LIDAR. / カメラやLiDAR",
     "logo": "https://cdn.playbook.vc/media/thumbnails/zj3xakyaaw6h95zjaeyf_jmKUP6K?Expires=1776779430&Signature=O1sWLIF--~rs4T9mmlvje2aPfUJ5uVXPwU3fdwLlsDkUTrg3WREA9FPbwnvb2~wZjkkyFEQxgsi~tu6rUEqNrV4wWu5sDvkTEihUDIU4YL-cJXH2pDXOns6eO-kABcePG~3A9z4ZQgjbatBOgkCxtHsv14sIC3nDez4egJeiVOXJPhMbG5M4cDVHBs8nu~Exs3BZG0CwaK3BxVpGdwc4IGreZ-gx3hPH3BBzhgZmg1yi0yGeJdZ6Kcbs8kO8xNMqkakwlOaglszXzwB3CQxQ9YuTtcaHvzjK-er06FKu2KaB~U2oFLJ8LIMLFnzNuk6P2Juaz4q5aqX98oL4oSoBZQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://nexvision.co.jp/",
     "location": "Japan",
@@ -9333,13 +9559,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Develop a recognition algorithm for realizing smart city factory using a camera and LIDAR. / カメラやLiDAR 等の各センサーを用いスマートシティ・ファクトリー実現のための認識アルゴリズムを開発"
   },
   {
     "id": "plugandplay-no-new-folk-studio-inc",
     "source": "plugandplay",
     "name": "no new folk studio Inc.",
-    "description": "Developed a platform of shoe -shaped wearable devices with motion sensors and communication functions / モーションセンサーや通信機能を備えた靴型ウェアラブルデバイスのプラットフォームORPHE を開発",
+    "description": "Developed a platform of shoe -shaped wearable devices with motion sensors and communication functions",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://no-new-folk.com",
     "location": "Japan",
@@ -9370,13 +9597,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developed a platform of shoe -shaped wearable devices with motion sensors and communication functions / モーションセンサーや通信機能を備えた靴型ウェアラブルデバイスのプラットフォームORPHE を開発"
   },
   {
     "id": "plugandplay-sensy-inc",
     "source": "plugandplay",
     "name": "SENSY Inc.",
-    "description": "Development of a personal AI that analyzes the sensitivity of each person by making use of its own technology, such as natural language processing and image analysis technology / 自然言語処理・画像解析技術など独自技術を生かした一人ひとりの感性を個別に解析するパーソナルAI の開発",
+    "description": "Development of a personal AI that analyzes the sensitivity of each person by making use of its own technology, such as natural language processing and image analysis technology",
     "logo": "https://cdn.playbook.vc/media/thumbnails/neqy4uttfq0liwll8tx1_wNoU6SA.jpg?Expires=1776779441&Signature=fg-qirQ5eB-H3~JnXzG~eWMGOm1vM~QfjEt5wq1g6d8SWaCc5uGflCmF9t0C7Lvl5MRXz1F2FNbtkP39Xv1--uNamW~7df0bauzUIYHLdTAn6Z7uJTqd2SfXSjqaSOZ8Pv3Rxk4U17JzZQ31kwWal51AItY5CAjq2rgirq1GtG4vndaEOx03MSCRKibNTHZ8kwU6b33ekGNs1DG-kzSL-ZCWC4UaBU-uH33pAYdQny7-aaTQT0uTq4sUBrPdDKWkn~KeYlxhZqBGfgaFx-DsYaToWPGaXSqb~P2bjhfvpOMv-N2DWAfBHEegHb2kEJYZKUKgCQXkzTrNgykDFQlwIg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.sensy.ai/",
     "location": "Japan",
@@ -9407,13 +9635,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Development of a personal AI that analyzes the sensitivity of each person by making use of its own technology, such as natural language processing and image analysis technology / 自然言語処理・画像解析技術など独自技術を生かした一人ひとりの感性を個別に解析するパーソナルAI の開発"
   },
   {
     "id": "plugandplay-unirobot-corporation",
     "source": "plugandplay",
     "name": "Unirobot Corporation.",
-    "description": "Manufacture and sale of next -generation partner robot UNibo, which learns users' hobbies, tastes, and lifestyle and provides daily life support / 利用者の趣味・嗜好・生活習慣を学習し日常の生活支援を行う次世代型のパートナーロボットユニボの製造販売",
+    "description": "Manufacture and sale of next -generation partner robot UNibo, which learns users' hobbies, tastes, and lifestyle and provides daily life support",
     "logo": "https://cdn.playbook.vc/media/thumbnails/xp5yntlecx0hcfeauz0c_BZor5zf.png?Expires=1776779446&Signature=Eml1zcOgZMYXKGMnnExDzSEMst7PDzEHEXtn0ic~pM-Bm89C6Ppr5G59PbBp3euPEp53byBG0bodfj26MDbv5Xo28a6ThyaEE5w03W8M9vUwKor4TxklFQ6YGaKbSxwA9oFv~j5tCFP0IyR2gO3av3cLUzL7a0hDHB905-Qxx6EYOFutVA6atc9bwpdMzEoRJzZ-~ona5aOn7STofdIPxmYvP8bsndY7CpzORxyPejy6-5~-MTNkdrUXMfohgM223VPjxbpAX1NCqCQWjtnS63J4jVEJOkW9nGtLBXx1d4g8irOnz8M0Q3qBIJyz24timKEglwG-hzIYjAkEFXWFKA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.unirobot.com/",
     "location": "Japan",
@@ -9444,13 +9673,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Manufacture and sale of next -generation partner robot UNibo, which learns users' hobbies, tastes, and lifestyle and provides daily life support / 利用者の趣味・嗜好・生活習慣を学習し日常の生活支援を行う次世代型のパートナーロボットユニボの製造販売"
   },
   {
     "id": "plugandplay-acall-inc",
     "source": "plugandplay",
     "name": "ACALL Inc.",
-    "description": "Realization of business negotiations with an original development OMOTENASHI engine that automates smart visitors RPA services / 独自開発OMOTENASHIエンジンによる商談プロセス自動化を実現するスマート来客対応RPAサービス",
+    "description": "Realization of business negotiations with an original development OMOTENASHI engine that automates smart visitors RPA services",
     "logo": "https://cdn.playbook.vc/media/thumbnails/oqvsiyl97cdeepx00s2l_4z8uWMS?Expires=1776779451&Signature=ZjJHvK-je9z8EjnExeVWSG4sNzJOZJs0xyrl2fPOkuIroZMIOg3Q0DEDLq7s8ejB-om6Tkg11KRUFeXkqXUKov7GAxr7mX~TC9oobbWuOIz59qVgZ-TTePQtdnA95kf4qf1q~-HM7QUzmYvi~Eu4q7w6JQrONEzJS3lvluR5drIU3bGkWqLw~CauoI7gTJLHdsUf9Vq~yNNdGGOlU3e7dsFCbkdPbDnoG6FxxmJA2GIu0GBBIxR~e7zitYekSoEJ6dlvC-cFNujb1D3e84gD4zzbvQ2hYDZIup7WVfFlbUwTcXS09WaX55rI-D4QQMk4znAr2mqixBe1jgsRKECx8g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://acall.jp",
     "location": "Japan",
@@ -9481,13 +9711,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Realization of business negotiations with an original development OMOTENASHI engine that automates smart visitors RPA services / 独自開発OMOTENASHIエンジンによる商談プロセス自動化を実現するスマート来客対応RPAサービス"
   },
   {
     "id": "plugandplay-galution",
     "source": "plugandplay",
     "name": "Galution",
-    "description": "Providing services that aggregate and support necessary information for processes related to inheritance, such as a funeral company selection and inheritance procedure / 葬儀会社選定や遺産相続手続きなど、相続に関連するプロセスに必要な情報を集約し支援を行うサービスを提供",
+    "description": "Providing services that aggregate and support necessary information for processes related to inheritance, such as a funeral company selection and inheritance procedure",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://galution.co.jp/",
     "location": "Japan",
@@ -9518,13 +9749,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing services that aggregate and support necessary information for processes related to inheritance, such as a funeral company selection and inheritance procedure / 葬儀会社選定や遺産相続手続きなど、相続に関連するプロセスに必要な情報を集約し支援を行うサービスを提供"
   },
   {
     "id": "plugandplay-novars-inc",
     "source": "plugandplay",
     "name": "Novars Inc.",
-    "description": "Developed battery output control and battery voltage / current monitoring IoT battery solution / 電池出力コントロールや電池電圧・電流モニタリングを可能にする乾電池活用IoT電池ソリューションを開発",
+    "description": "Developed battery output control and battery voltage / current monitoring IoT battery solution",
     "logo": "https://cdn.playbook.vc/media/thumbnails/l01rsnewidejwfbynnhy_oU0dChC?Expires=1776779473&Signature=d-E-6AgPaV7XkMb490JOCI8mOsPtNbGNdS5STCfWKLk1F~WW1o6dXAGI-GDz1VToJdWhm27CJUumJ-yNICZN3uecd8XOK4BGveRoDPKNR95h55AKtZYzs6GgQU6PwcDFIds2cr9QCFACG2D-Tt4XR9lqsrUCtHHiweAEX41ImCSxRd6DJ~JzbzJoQZy5gRmyu-bmLQFdgRsPlDKTZ~FCLtt8ZcZ6pon0TLoo0DFCmS0W9n-9~wMS3KklGAQ8hS~BUyzWSfJ6zOSYRV05DS6NyeyOKwfTQhG0EcMqbDRFxYATWmvjgNF6RuaXbAtlXB7~P0SqfOMZG3ubqtVP~YOC-g__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://novars.jp/",
     "location": "Japan",
@@ -9555,13 +9787,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Developed battery output control and battery voltage / current monitoring IoT battery solution / 電池出力コントロールや電池電圧・電流モニタリングを可能にする乾電池活用IoT電池ソリューションを開発"
   },
   {
     "id": "plugandplay-field-system",
     "source": "plugandplay",
     "name": "FIELD SYSTEM",
-    "description": "OS -free device -free chip -free development of sound wave communication technology that supports real -time encoding / OSフリー・デバイスフリー・チップフリーでリアルタイムエンコードに対応した音波通信技術を開発",
+    "description": "OS -free device -free chip -free development of sound wave communication technology that supports real -time encoding",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "http://fieldsystem.co.jp/pc/index.php",
     "location": "Japan",
@@ -9592,13 +9825,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "OS -free device -free chip -free development of sound wave communication technology that supports real -time encoding / OSフリー・デバイスフリー・チップフリーでリアルタイムエンコードに対応した音波通信技術を開発"
   },
   {
     "id": "plugandplay-aidiot-inc",
     "source": "plugandplay",
     "name": "aidiot inc.",
-    "description": "Promoting the industry DX using AI and software, mainly for the optimization of distribution of supply chains / サプライチェーンの物流最適化を主に、データを軸にAIやソフトウェアを駆使して業界DXを推進",
+    "description": "Promoting the industry DX using AI and software, mainly for the optimization of distribution of supply chains",
     "logo": "https://cdn.playbook.vc/media/thumbnails/crnyvxjbgn9jjzfqwt0p_xH4qtGZ?Expires=1776780217&Signature=gjSUPiWjkiTfa3POKlPuBPj9vGO~LE0UpmR1ICfNNlZDINyYSQ1smPD14nI10e9tpzsKAWgr469fbp5MLVs01EeG7MS6iGiwiWammuEkUfeNC6NTA7nwYuM9vYrd7rpu5scAOzZurXRn~TL-2p-zLMpINYZea55XK558-uiQk2~pAMh6jKMOzBuziZ~ls8GVUCFk-~iwGPMrw3SRLSxSCx5rdJNkf75wq1~tcmL7r3UsZD5ab2e9HZfLOtaxYTvobJrvORHYwY-gY6eFGbqYCqfQoXz-WHidrxh-hdg7PHQlP87fQ2JJ6jY0f0-TgZoYhfhTc07do4WOjRxvO6Rw~A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://aidiot.jp/",
     "location": "Japan",
@@ -9629,13 +9863,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Promoting the industry DX using AI and software, mainly for the optimization of distribution of supply chains / サプライチェーンの物流最適化を主に、データを軸にAIやソフトウェアを駆使して業界DXを推進"
   },
   {
     "id": "plugandplay-opsion-inc",
     "source": "plugandplay",
     "name": "OPSION Inc",
-    "description": "Providing a business \"RISA\" for business that can be used in offices, events, and education. / オフィス、イベント、教育の場で活用可能な、ビジネス向けのメタバース「RISA」を提供",
+    "description": "Providing a business \"RISA\" for business that can be used in offices, events, and education.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/d42324d4ce700a884133_Sfck0Vm?Expires=1776780234&Signature=maa~YqK6862rU3vaNoOJW2VF-AsIsFoOvkhf1NqzKT0gSb-bdiP~xokT-gPZYK864kFZ528ydx0t5j6YO1WF3IOlD~ETMWLpB~xdolHpi~wmkvTKagjuf-N-OH3BVliDFqGW1kPGXjTe8EaTaz1syn2eZ~iJdrN2ucAoL8ziuuGi5oRfEQL8dhXtSeiV01jliRBvij6gSzFiOoqEHt-GburQMmMjSRDoQZZXoQjvqlwS90EbQ0PPLagnySHIlaRvkqApo7SVLxD11D0enE~BFidxjuNS6OZof-FUa9TxIgsVuZxjVdEmcu2JZ0wt8lSFj-r7J3xe-xmhfhNZwZDZSQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.opsion.jp/",
     "location": "Japan",
@@ -9666,7 +9901,8 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing a business \"RISA\" for business that can be used in offices, events, and education. / オフィス、イベント、教育の場で活用可能な、ビジネス向けのメタバース「RISA」を提供"
   },
   {
     "id": "plugandplay-musio",
@@ -9967,7 +10203,7 @@
   {
     "id": "plugandplay-inqs",
     "source": "plugandplay",
-    "name": "inQs株式会社",
+    "name": "inQs",
     "description": "inQs is developed the world's first high-purity SiO2 material that generates power even with invisible light .",
     "logo": "https://cdn.playbook.vc/media/thumbnails/047a1ce3c01342837231_ld9Y3tu?Expires=1776781086&Signature=Z~3fKAPTLUO19m-5yD34F2iD69Rv7vzkmeWngC3Oc5W1IAdGDX4cNELt5lmVcXdHIa4~S7twQ7aCY-pOe8jTaALRtiBjpczZ4GtLBwIecqTh2dQuoA-ULIDW-kAzSeEgKzqZcrten7n1P46UocmLF21BhR3SX9oJwvFSo2BnjsW5lDqiy9bzz1BXxu3y8Tl9yTQJl~RYOOnFGyXhbai4UDJG4DCQzJ121mU9WLq21WkpoQXgRBnk73Oir1Ren5rDYmOfpbORaW~fAN5BKbbfR9QWPPjplOwvCwzNpO~7zhIFBDZ3~TPTleSLoc2fYWJXjJVeQPZzdz95GAPWWDJ5XA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://www.inqs.co.jp/",
@@ -10786,7 +11022,7 @@
   {
     "id": "plugandplay-unknown-osaka-heat-cool-com",
     "source": "plugandplay",
-    "name": "大阪ヒートクール株式会社",
+    "name": "大阪ヒートクール",
     "description": "Osaka Heat Coo research and development company that manufactures and sells IoT-related equipment.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/v2atllgsy2618cvg7rts_NEl2z8H?Expires=1776783705&Signature=Wht0~a0ZRXE8T33YEJ1Wyt5KmXf0SxNYld2wRJ2iK-O7xV2rnxqrcGucwKsZEf7Mhdo3ts9fg40JvnaNP3bZ3E2JDYm8d7ReD0fki5fJhjBgx2~PE6qIcXe3e~nXYhi1mUMJxaNrU5G7B9aHNlFptLg0hTGhfNuemOpA7IWvg9p8FGEoWSP9~zoJzbPmqGv~DKwbaM5JXe~KWRSyLqISi-mYtGsWR~9ADP6TrTI2AjLyPBhx4MEpBdFzssN7aSrV6yQfW4TDlkY0tCa4VqX7y~~U4QZYiLyjRjx8AZu2~vbqNDy2f6v9btaqKEcJbAYjuF5Y4qYan73huXj2iMaHCQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.osaka-heat-cool.com/",
@@ -11230,7 +11466,7 @@
   {
     "id": "plugandplay-piezo-sonic",
     "source": "plugandplay",
-    "name": "株式会社Piezo Sonic",
+    "name": "Piezo Sonic",
     "description": "Piezo Sonic Co., Ltd.is a manufacturing firm that manufcatures & sell consumer goods,provides Iot services & consulting.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ve4zgkrgble0mlb6lhqm_hEsyDxC?Expires=1776785149&Signature=dPLtNxKPmrYiJiVzOp7GfJ-YxjbQteCQsgLKJsdpqJB-MJH-~dBoxxNnIbduKOQedwwmwbpSeXKDsaKhfss8oFP5aUZAWSlf7S~Ef6JjhkqV2ZwihnF~i0mLqsgpEskBbB24ynUj27jqIWZ4xGyjSVG8cdz1y0x-rXJZJLH1V-Zy3Xf9WgLaljUsoxQJiowYovPQQvKwuXEJpc48PyyP28rb-ZVGXyrBjCjBhUqCLzP83Na69sNmoiiJ7ckKPKYldRxKBKdVMSRyQCm1yqsTYeILQUg6~H-kacbXoDapjjpHMqo6ZskDBkIk9VE78JBtPIrat7Ln92ARzI7F150IVQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.piezo-sonic.com/",
@@ -11647,7 +11883,7 @@
   {
     "id": "plugandplay-unknown-alt-ai",
     "source": "plugandplay",
-    "name": "株式会社オルツ",
+    "name": "オルツ",
     "description": "alt is a technology company that develops personal AI, SaaS, and infrastructure solutions to create lasting value in human life.",
     "logo": "https://cdn.playbook.vc/media/startup-no-logo-placeholder.png",
     "website": "https://alt.ai/",
@@ -11795,7 +12031,7 @@
   {
     "id": "plugandplay-unknown-xooms-co-jp",
     "source": "plugandplay",
-    "name": "株式会社ズームス",
+    "name": "ズームス",
     "description": "Largest mission of our Corporation Zumusu is, \"Connecting science and technology and society\" thing.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/zfki0uczsyhrz89b22hk_9lsIDjJ.png?Expires=1776787011&Signature=OY8LNVy-tYb-REknPoDmYqqJUwXNJmXol6Hlbw4TJILaBSX~xV2V2u53RwIPRc61aSfjG7xodhyJmcgMbDuh4HENDiuo3HNrCOo~VnKjSwdHKiI30cNr0cgXwB2o6H1YPlkbRO~LJzcZC-YueeyO~5uLHHCdzTrFTx0k0s9C-yFPMyE2hZj0MBaTCHl38VxD72IcXcCBPgK1loURw0208TmRr6MnWVWeaAL9P42zCBZOorKxmDEaGw0LHRcb8FrldIXENfzWUA1k9bJAwfZPLAOiiRCLiRqfXfli1KyGuUY0trzSUIbGXe0PnkpOcn~H3RbOfNMhDokOEco6sGL9WA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://xooms.co.jp/",
@@ -12091,7 +12327,7 @@
   {
     "id": "plugandplay-unknown-lne-st",
     "source": "plugandplay",
-    "name": "株式会社リバネス",
+    "name": "リバネス",
     "description": "Leave a Nest provides science and technology education, HR development, start-ups planning, and consultation services.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/pnt0mrsndxofzv5r8twm_GLr5O33?Expires=1776788693&Signature=VP1AHNb0UOE4FnzZjy-1DtfPqGWqXCC1mz6-LUZtatNYoJkVet3LaB7cs87QInMjDXJsg3C0~FYkaXN7AsXOnYQU77c6PeXQDY5tGkZuw6BJWIvzMPE01affkl3MJjsQNLFicA8jSPE1CuQFHTljUT~VIfsGd3M~Fd6LLwdqgmVCw36MXdyeAOtbS7URoNz3BQ4XWyTpA2KNVCYrfkiq8U~CgjvkcwuYF0FUncZKS2fRNcLeRidHEij2VEp4u674FtWbasmHMi6sMbrlycxCLVzTG-CkaqhZgfjyzTr8zTUb12EirxJp4QF85i8lY6rN2dKzhu-LNPz3IyTJ3nB-oQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://lne.st/",
@@ -12128,7 +12364,7 @@
   {
     "id": "plugandplay-unknown-livingrobot-co-jp",
     "source": "plugandplay",
-    "name": "株式会社リビングロボット",
+    "name": "リビングロボット",
     "description": "Living robot offers robots for humans everyday life.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/1c90c3670b160e728dab_CyN30FC?Expires=1776788698&Signature=i6dZuHIhCQlrVWmtQzAS~SPoHfaxDQbRywM31ahWYrn6GW79U1O6IVOcHWx90ljZT~cvJvi4YyW8Sw2pJKgckuuHbSlcq-rKmFxsNezsNOnpHWXsDDkLsxKl-chlm9yo0KfxbmZHLEXToGByREA~X2LVujLTXIPeHRiLAi9LEXOqmoRLNrbTU~lVGmgLdCpppzKT~OhhvrhaGXGMwh~5UzMOgza9~xcc2vkrXBVzr7JNfnk9DyLii194qPfXWcam9yeEI~KQIhpxEP5R12i0nzK1irwxoCQu8fNTU9PnFiYjQvbnUtZ1OnVWrv5eKZZ9wwePx1~FNEVJaY3sN-s9~Q__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://livingrobot.co.jp/",
@@ -12356,7 +12592,7 @@
     "id": "plugandplay-hulix-technologies",
     "source": "plugandplay",
     "name": "HULIX Technologies",
-    "description": "Providing advanced human flow and spatial analysis services using LiDAR to enrich the city through spatial engineering\n空間エンジニアリングで街を豊かにするためにLiDARを用いた高度な人流・空間解析サービスを提供",
+    "description": "Providing advanced human flow and spatial analysis services using LiDAR to enrich the city through spatial engineering",
     "logo": "https://cdn.playbook.vc/media/thumbnails/HULIXLogo2.png?Expires=1776790452&Signature=AN8R9Y0q8ivKL66hSDUUrFDuLThws47Ae-cIiXe9QrGV5d9DyxcsvRxru9Y0HQkRl2vqJvAD86hpFbdXbYkwqE0NvAJXU486PQr9YGp7yFJvKoq6eNpOiQINinjKFB1QHbwpqzBtUxMQyNVG082xDVAas3PKEWNbk~OZZe5P7UyUveLRMTJ0YCqJ-oa6wzJ~QmB1WTbQq1bkixVx-TBvKxTyada~Y2mTUt9kmNZutrhp3sMWBRQvQZ9iGSQndDDEYgEWNC9AN~kb1nnFNkwiCpHATUiQzmuKyXp7zlJ6xbcvEvxZDZyw2mrRCgZURl76DqpuwTNXtTW0Rfntkzh5XA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.hulix-tech.com/",
     "location": "Japan",
@@ -12387,13 +12623,14 @@
       "country": "Japan"
     },
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Providing advanced human flow and spatial analysis services using LiDAR to enrich the city through spatial engineering\n空間エンジニアリングで街を豊かにするためにLiDARを用いた高度な人流・空間解析サービスを提供"
   },
   {
     "id": "plugandplay-biohalo",
     "source": "plugandplay",
     "name": "Biohalo",
-    "description": "BioHalo is transforming the halogenated chemicals industry by developing more sustainable and bio-based fluorinated polymers.\n\n有害なPFAS化学物質を環境に優しい高性能バイオポリマーに置き換える技術を開発",
+    "description": "BioHalo is transforming the halogenated chemicals industry by developing more sustainable and bio-based fluorinated polymers.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/biohalo.jpg?Expires=1776790481&Signature=hd6FROgm16-0f4LiIKZNlivpiUR7hbFRR5WDYj1xN4S2hxXerwG3x~yBI9QKxyfzcvcyLgDSMooBQlkkhTsvm6ynUl7byK-0KWS3rg1irh4stSO5BxEq~TL~fmyJkzJaMA6w8V3hqnXrBSCyBBFm1OmScEWanTUQRnHBwiaIG8Q05esA8ZSdFKjQPBHwVxTPlagVOrdn5tVYN4h~7lmSunBNge2069ptkmcXzbtDlbvuHzGGGHUPR1G3HhsPL~sblNXbWrt2Bz89HZiDMajHtxSFzD6uBQjCiDwLIX6yPT41BV9cW-gurccg033rrLn9ZNFJeEIB4nSZx0VkF~CIQg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "http://biohalo.io/",
     "location": "Denmark",
@@ -12424,7 +12661,8 @@
       "country": "Denmark"
     },
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "BioHalo is transforming the halogenated chemicals industry by developing more sustainable and bio-based fluorinated polymers.\n\n有害なPFAS化学物質を環境に優しい高性能バイオポリマーに置き換える技術を開発"
   },
   {
     "id": "plugandplay-kepler",
@@ -13120,7 +13358,27 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Matteo Franceschetti",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/matteofranceschetti",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a07db6448b456facf601c0a9985449c7fd0a3646.jpg"
+      },
+      {
+        "name": "Massimo Andreasi Bassi",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/maghis",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/49780060487cb7b7050c682b3771922161b64e17.jpg"
+      },
+      {
+        "name": "Alexandra Zatarain",
+        "role": "Founder/CMO",
+        "linkedin": "http://www.linkedin.com/in/alexandrazatarain/",
+        "twitter": "https://twitter.com/a_zatarain",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e88d028cff0842cce0ae3dc899a8ec1f7b25d07.jpg"
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "https://x.com/eightsleep",
@@ -13139,6 +13397,17 @@
     ],
     "sameAs": [
       "yc-eight-sleep"
+    ],
+    "foundersFrom": "yc-eight-sleep",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-09-30",
+        "title": "The Impact of Overnight Active Temperature Regulation on the Gut Microbiome, Inflammation, and Circadian Rhythm.",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07848594"
+      }
     ]
   },
   {
@@ -13620,7 +13889,17 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2025-07-07",
+        "title": "Performance of CCoat Intra-Articular Injections in Mild to Moderate Knee Osteoarthritis: A Prospective, Randomized, Double-Blind, Multi-center Trial",
+        "step": "Study",
+        "status": "not yet recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07052851"
+      }
+    ]
   },
   {
     "id": "plugandplay-khokmaw",
@@ -15449,7 +15728,24 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-10-09",
+        "title": "Wishbone HAE",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260096"
+      },
+      {
+        "kind": "trial",
+        "date": "2024-04-25",
+        "title": "Evaluation of Performance, Safety and Benefit of the Wishbone HA as Bone Graft Substitute, a Pre-market Clinical Investigation",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06383377"
+      }
+    ]
   },
   {
     "id": "plugandplay-roha-biotech",
@@ -15752,7 +16048,17 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-30",
+        "title": "Additive Manufacturing for Soft Tissue Repair by Three-Dimensional Microfiber Fabrication (3DMF)",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 979298,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2404176"
+      }
+    ]
   },
   {
     "id": "plugandplay-tissueform",
@@ -15794,6 +16100,16 @@
     ],
     "sameAs": [
       "cdl-tissueform"
+    ],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-15",
+        "title": "NatruGel: Next-Generation and Granular Tissue Bioinks for 3D Bioprinting",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274822,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2423489"
+      }
     ]
   },
   {
@@ -16312,7 +16628,37 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2025-07-22",
+        "title": "VersaCoat Nerve Protector (VTP-44G2); VersaCoat Nerve Protector (VTP-12G1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251505"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-18",
+        "title": "VersaCoat Tendon Protector (VTP-44G2); VersaCoat Tendon Protector (VTP-12G1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251655"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-07-17",
+        "title": "VersaWrap Nerve Protector (VTP-2201); VersaWrap Nerve Protector (VTP-1201)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251175"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-06-14",
+        "title": "VersaWrap",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240817"
+      }
+    ]
   },
   {
     "id": "plugandplay-nordtreat",
@@ -17832,7 +18178,7 @@
     "id": "plugandplay-elevationspace-elevation-space-com-2",
     "source": "plugandplay",
     "name": "ElevationSpace",
-    "description": "小型人工衛星の製作、運用サービス。将来的には、宇宙空間における研究開発活動を安価で実現していくために、打ち上げから試料の回収までを一貫したサービスを提供予定。東北大学の桒原研での衛星関連技術がベース。",
+    "description": "Builds and operates small satellites, and plans a full service for research in space, from launch to bringing the samples back. Based on satellite technology from Tohoku University.",
     "logo": "https://cdn.playbook.vc/media/ElevationSpace-logo.png?Expires=1777549285&Signature=djQrJdM3AlUyy1XaRIuzrHfhQemv7Wi3aZol6aHhxaDeBQ776GrVB6yzos1zA6v2hONmImBmBGMjr68W576U3FnJxiwC7HO4esw32rQPo~RhnLGpw1PfwVelXVslRy~Dm3JoFc3aZb6xCYRtI9u57~L-kxT52XtXo9tu7iAZF6145qM5lvOst97YSf-k5bQUC~lvlc5BLjRUvzkK0tC4acWjtN1CPF9cscsvB~RdXOBUR8r13nb5xw7~Md6e3-Mlaxu3-xOCbt66wsfCn94m7iwmVJ3Mtc45BZ-oQnaybJSJX9CGGHmbNEwAdOgQfIjYfllQE~1CJvE99flX8CB1gg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.elevation-space.com",
     "location": "Japan",
@@ -17866,6 +18212,7 @@
     "alsoIn": [
       "jstartup"
     ],
+    "descriptionOriginal": "小型人工衛星の製作、運用サービス。将来的には、宇宙空間における研究開発活動を安価で実現していくために、打ち上げから試料の回収までを一貫したサービスを提供予定。東北大学の桒原研での衛星関連技術がベース。",
     "sameAs": [
       "plugandplay-elevationspace-elevation-space-com",
       "jstartup-elevationspace-inc"
@@ -18023,7 +18370,7 @@
     "id": "plugandplay-swave-b-v",
     "source": "plugandplay",
     "name": "Swave B.V.",
-    "description": "ホログラフィック表示技術を用いた空間コンピューティング向けチップを開発",
+    "description": "Chips for spatial computing that use holographic displays.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/g8pfxslgwt6xeza706b5?Expires=1780275268&Signature=IerNqe-03KbKg9KkvMRJitJ8yS9TvO5rv5Y8PwPszIN5P5KLnzbzgFEK27CGXSvOJzrtA76cpCyJOQK3qcmLVzzC8~W4xf99PRpZLkA3pBQrRY38awgsaL~tONDf8mnrSVZAJOWPGcvHlnmYlzVZl9j64Znfz0Hz0r85geV3UrohmoariYOIu3kXIYcM86YpkxZ8Po~ll1wMMEnEX8LMhEZWbK98saNfH4LmbXsrXDHR4SR0k6prKZaQEORhrb6NhF0gUcUDcwltE4uRhW4t4-dTw954mEWJfOjTBXC2qBoa7p0iUjCYXymL~GzhJ3wBwlZTo4bwsqALwrZVymktgw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://swave.io",
     "location": "Belgium",
@@ -18054,13 +18401,14 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "ホログラフィック表示技術を用いた空間コンピューティング向けチップを開発"
   },
   {
     "id": "plugandplay-yplasma-actuators-inc",
     "source": "plugandplay",
     "name": "Yplasma Actuators Inc.",
-    "description": "プラズマによる空気イオン化で気流を生む、ファンレス・超静音の次世代冷却ソリューション",
+    "description": "Fanless, silent cooling that moves air by ionizing it with plasma.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/Logo-Yplasma.png?Expires=1780275275&Signature=UbYhyHRvJrWfv~mSgcnd3FCxLpepK3Z5pBQ35G-clCB03vVRlUw~yoMYwo3i9zrMkS7KBqBhe1QZwdHLqilzMpHuaI4kaO6wVZmdz-0LXuYBwCj57GxdBl8AnKLWN8NLlwGFOUivAg6xQg~mIlR--6iaB-Dq38bIwTqLMttJXosetuIU6OZhqZtsPnJyyJQbfU7v-GhAzCMRU-4c2674gWSD37OFRU69xokKUBEEcqepnQUOfow4fMOe5blnM8rd3D3PBn7UInZyJYLq9AyUcIKSQpWMrNn9SWdGgA~S3Ol5D7jLbUlW1D9HMhnivgJ6lDsihKF7teoLIYrq1AnoSw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.yplasma.tech/",
     "location": "Spain",
@@ -18093,13 +18441,14 @@
     "country": "Spain",
     "alsoIn": [
       "sosv"
-    ]
+    ],
+    "descriptionOriginal": "プラズマによる空気イオン化で気流を生む、ファンレス・超静音の次世代冷却ソリューション"
   },
   {
     "id": "plugandplay-phosio-corporation-phosio-com",
     "source": "plugandplay",
     "name": "Phosio Corporation",
-    "description": "金属酸化物薄膜を高速・低コストで成膜・直接パターニング可能にする材料を開発",
+    "description": "Materials that make metal oxide thin films quick and cheap to deposit and pattern directly.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/bf1zzsfmhwn6vutsvydc?Expires=1780275281&Signature=USzJsRtVADx5TEIzR2pJmVznX11yvQf3buhJKfjdqHgNv0CSekIzUChFOoS8biSiSFquRKBLkIlK8NaLJL~4lg7BcTRhCALbSsK6XzyoZtwon2tBnWygFnegyEQl2pCnT2SMobmvkRFnKZj5~JviN0Gnl-xFQtVpCMhjUul0EYdyFlEW0NCz0hpDPRySKqy-YgQOhP-PwaEdlojCyJXTb9PiOw6aDzYKSgpksUKRS26QMfXtPa2~WjzqcFb7jlMmKUSuKuGw6stV~XFsLF8fJeiWNlNcELUXuBJZzm7ChbB5FxwexXKr~hzebyEasy1LeoQ-6a9G3dg6Avcsi6v2nw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://www.phosio.com/",
     "location": "United States",
@@ -18131,6 +18480,7 @@
     },
     "country": "United States",
     "alsoIn": [],
+    "descriptionOriginal": "金属酸化物薄膜を高速・低コストで成膜・直接パターニング可能にする材料を開発",
     "sameAs": [
       "plugandplay-phosio-corporation-phosio-com-2"
     ]
@@ -18176,7 +18526,7 @@
     "id": "plugandplay-photon-bridge-bv",
     "source": "plugandplay",
     "name": "Photon Bridge BV",
-    "description": "AIデータセンター向けに、多波長レーザーを統合した光源PICを設計するファブレス企業",
+    "description": "Fabless company that designs light source chips with integrated multi-wavelength lasers for AI data centers.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/c7d807b3ac44-PhotonBridge_Logo_Inverted_RGB.png?Expires=1780304167&Signature=Ytoz4L0mIVFBUy7veObfPM1t76x4tpyeraf29HNfVO~nA8jhCzCd6ACoeDhJyDGG7q2Uherz7ac8RcrfdCcOvlzChNpOpdRQeMI9gpI2tNfI-anHy2MmWGSzdPTBtZwjkYtpjIJIKEQEwu8nzAZrfA~26mo~zqPTFYPVg12S7mxcdEz-FjAEWHtKiroe9-2HzZIUN07iEgIQNtq1s~J0~BHOwdCDq0I4ivsDf9lBLJ-UU~U~jqcA5iilrzZ9divvxiN1Kau5GWGKmfjj0JG8SDDNBIz-aBcUbRRBjsVRo6y1ioqUFM6KZW7KrwJEohaQSHYxXhvQy8-DAJ2slOdBBQ__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://photonbridge.com",
     "location": "Netherlands",
@@ -18208,6 +18558,7 @@
     },
     "country": "Netherlands",
     "alsoIn": [],
+    "descriptionOriginal": "AIデータセンター向けに、多波長レーザーを統合した光源PICを設計するファブレス企業",
     "rounds": [
       {
         "date": "2026-10-21",
@@ -18227,8 +18578,8 @@
   {
     "id": "plugandplay-listie-listie-co-jp",
     "source": "plugandplay",
-    "name": "LiSTie株式会社",
-    "description": "リチウム回収技術「LiSMIC」で資源循環と安定供給を実現",
+    "name": "LiSTie",
+    "description": "Recovers lithium with its LiSMIC technology.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/6c7442c78993-logo_LiSTie_2.jpg?Expires=1780304174&Signature=B4O5djhOe2eZ3Q1T36eaow7G7Q-g7shF9GYDd4C4lgGK5wazP8bbLYqcMU6meiP47xK6gm0svBddK-8cGEdy88FjwfVvc2uRlUF0Zd3YT-ITv9ntc8sRnmeCvfQe6mVKGO1izzoOd8-d3Bae-DQ1qD6pStRerJjH8d9csJV7kYjDu69Je5QvrZ-XPFtpSq5clnThby8QYxBJpf-AX3L-pgBkGXWze8qJ1uAZ0RkVwTyFVr2cVYJS2ejJgXxaRLISRzKf0~uFTYmM1lZRF0rwcmtP1S4eavQs6rzLtGY76zkm4NiloDi34dvbeiqstc97PJdnS2zRFH-4BR9PfUoDug__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://listie.co.jp/",
     "location": "Japan",
@@ -18260,6 +18611,7 @@
     },
     "country": "Japan",
     "alsoIn": [],
+    "descriptionOriginal": "リチウム回収技術「LiSMIC」で資源循環と安定供給を実現",
     "sameAs": [
       "plugandplay-listie-listie-co-jp-2"
     ]
@@ -18268,7 +18620,7 @@
     "id": "plugandplay-viscure-korea-inc-viscure-co-kr",
     "source": "plugandplay",
     "name": "VisCure Korea Inc.",
-    "description": "ディスプレイ向けにUV遮断と高い透過率の両方を実現する可視光硬化型透明接着剤を開発",
+    "description": "Clear adhesive for displays that cures in visible light, blocks UV and lets light through.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/9078911c6b0e-4.png?Expires=1780304182&Signature=cQeXWBG7Cm-cdjQX-rS8BMzkn-4pAF13zs73vIyJf5lBfCJOkpB1tWaHvEyOiwrlSlZJBn08T38my9ryo4IIFcTZwEPbOpY~uaIFkOQpoWZPVYFlRsWbulWiEwQ4NaCyrythcFI2O0pNMsOIc2EzvKT4nprqmP8lNC1ahKrg91eInSKMqsvb4Y9ahQjpteExl4NIf8diXFEl1k~X7oIbyk4pywYVjWt65Ov4zLxlbCpXYqdDQIET8~HRG0-555AAIzbzccAChT2oRf8fl~NsRyw~NrhCBYaL1HTcLiuRQA0l8rDEvxCJ9usWWu38rThWwjIBEHSE79smBU0UFaaLzA__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://viscure.co.kr/en/home-2/",
     "location": "South Korea",
@@ -18300,6 +18652,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "ディスプレイ向けにUV遮断と高い透過率の両方を実現する可視光硬化型透明接着剤を開発",
     "sameAs": [
       "plugandplay-viscure-korea-inc-viscure-co-kr-2"
     ]
@@ -18308,7 +18661,7 @@
     "id": "plugandplay-taiwan-ruomei-technology-corp-ruomei-com-tw",
     "source": "plugandplay",
     "name": "Taiwan Ruomei Technology Corp.",
-    "description": "従来の熱伝導依存の放熱性に加え、放射冷却を組み合わせた高性能TIMを提供",
+    "description": "High-performance thermal interface materials that add radiative cooling to heat conduction.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/7f7c2a42857b-Logo_%E5%8E%BB%E8%83%8C.png?Expires=1780304191&Signature=jYWrVOAj3jE34Hvyzs54ZTgWsfYTsyogcqTQeVE3dSbkIu9uSWcsuoZrtIVmPvrY8C30jSNcxEW5Fji4Jj8Kvs~adA1cedngRENwPcbyKxi4yTmAZekZ-p5yJ~V-R63l6TBo~O~S07odSUjfeKngWA1yC9yte10RZp8wal8pw6u8efU0wSdEX3C5hncvcL9ovoUp5oO3nOCDKh3Q03TE03gp9v5LEIl~yP2MXImuC9toRXiNZRC~vl5o1Cc11dWEtU8qswpEtwmTjoIqitZl9EV4pqMgre-Ck7Y0YyLsECSrC7jR5K7qM738B~1Bv8zMPwisd-~0WUaoOQf0GsssXw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://ruomei.com.tw/jp",
     "location": "Taiwan",
@@ -18340,6 +18693,7 @@
     },
     "country": "Taiwan",
     "alsoIn": [],
+    "descriptionOriginal": "従来の熱伝導依存の放熱性に加え、放射冷却を組み合わせた高性能TIMを提供",
     "sameAs": [
       "plugandplay-taiwan-ruomei-technology-corp-ruomei-com-tw-2"
     ]
@@ -18423,7 +18777,7 @@
     "id": "plugandplay-taiwan-ruomei-technology-corp-ruomei-com-tw-2",
     "source": "plugandplay",
     "name": "Taiwan Ruomei Technology Corp.",
-    "description": "Combining AI with exclusive Trahvo radiative cooling metamaterials to completely break extreme thermal bottlenecks from terrestrial AI to deep space.\n\nAIと独自のTrahvo放射冷却メタマテリアルを組み合わせ、地上のAI演算から宇宙空間までの極限の排熱ボトルネックを打破します。",
+    "description": "Combining AI with exclusive Trahvo radiative cooling metamaterials to completely break extreme thermal bottlenecks from terrestrial AI to deep space.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/7f7c2a42857b-Logo_%E5%8E%BB%E8%83%8C.png?Expires=1788141046&Signature=QdHUW5O9paGtBeLHNwZOxo098LnET80JVJWuLNaUp6UCagZrKtRRlDz4-NIhzGt1sgt1M28tNo3~~OmgHwGDJe0jYsPua7ZGyDVDBBRKSQhRBwYWfBv~oTsn0Op6oIDwR-zX4PlATaXEHW5KyU2x3rXJA3t-~QFfwU2AIGElhB452XJnO5X4izYGhpkcvAWIlZbLM-fzArHKms7TPJUf2tsZd0A8PM05ROEtzMeTQCRNSHpFs1o6IvrEDyUV5bgkPg7ML9WEOicnlzQBxJTlkFripSYTj6f2fIJx5h9paFBcVyCfT5UeuVp3oHWixKNo1LPYt9G8L63iHNXuphs7Ig__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://ruomei.com.tw/jp",
     "location": "Taiwan",
@@ -18455,6 +18809,7 @@
     },
     "country": "Taiwan",
     "alsoIn": [],
+    "descriptionOriginal": "Combining AI with exclusive Trahvo radiative cooling metamaterials to completely break extreme thermal bottlenecks from terrestrial AI to deep space.\n\nAIと独自のTrahvo放射冷却メタマテリアルを組み合わせ、地上のAI演算から宇宙空間までの極限の排熱ボトルネックを打破します。",
     "sameAs": [
       "plugandplay-taiwan-ruomei-technology-corp-ruomei-com-tw"
     ]
@@ -18463,7 +18818,7 @@
     "id": "plugandplay-viscure-korea-inc-viscure-co-kr-2",
     "source": "plugandplay",
     "name": "VisCure Korea Inc.",
-    "description": "ディスプレイ向けにUV遮断と高い透過率の両方を実現する可視光硬化型透明接着剤を開発",
+    "description": "Clear adhesive for displays that cures in visible light, blocks UV and lets light through.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/9078911c6b0e-4.png?Expires=1787213568&Signature=YvzIUB3yYEwYm7gz5Q6xoqKeu9iswb4cYn7Xldb0TMtjdKGSvN9Tu9si83neCxH7wdqVuivIyyPvVywSZdrOF5qoEeOSy603GJJEEVLW0u9ejaN152CTin9-6LtqW4kPkk~~0kxA7jElSzPQYigaPAg1BJBPo0AlYnMFXnXKMFS3OEDVJd4r3tCE1c56S1cPoQ4w3pbaSUVBvVkWq93YcVGxmOUd8SWOVnYlhwwj7RZkLQU3TsQswm3GoCFSqrkIEJv9n529hwqjVU8nLWIkEBZzjvKHUh~l0nCPbkhYzQJHjJM6fP5jz-sMXyULK2WGquFysc9xNnoJnFWJxYdPGw__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://viscure.co.kr/en/home-2/",
     "location": "Democratic Peoples Republic of Korea",
@@ -18495,6 +18850,7 @@
     },
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "ディスプレイ向けにUV遮断と高い透過率の両方を実現する可視光硬化型透明接着剤を開発",
     "sameAs": [
       "plugandplay-viscure-korea-inc-viscure-co-kr"
     ]
@@ -18605,7 +18961,7 @@
     "id": "plugandplay-riiico-riiico-com-2",
     "source": "plugandplay",
     "name": "RIIICO",
-    "description": "工場現場をデジタルツイン化するソフトウェアを提供する企業",
+    "description": "Software that turns factory floors into digital twins.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/61d73b3dcb37-Logo_RIIICO_grey_3424__1.png?Expires=1796134974&Signature=mNrdpmXuYMN~Iq9rwXcGgaiM4QIWeH2R7cYJGj6oiXwFx3~gz01IhqEb18EuJuD6PwcEZlY6EcdH7w8tVlmTr8SEKpt3ykCTK9ZjqxxZNDPybaRM1tGZSd2yECwud-C8Eb0WdksnAOkG2v1husMu8UeIS6arcLffjYWOzk7vO62xNb5PsxqkxtCp8Ew7kStlmyNPW2s0IO8lVhp5Q3CwH50fNtIyYJQrluvs2zXrT-DAkpRwZz-mHnHYYkQl3pVNmWI1xEvTY2oPHPffqP~XbxpfMVOrZ2OrSA5SHNRjAtkNjlwUR3Lqxp2zkXbxULuE81RwHyVczoSII57YH2BPJg__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://riiico.com",
     "location": "United States",
@@ -18638,6 +18994,7 @@
     "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": [],
+    "descriptionOriginal": "工場現場をデジタルツイン化するソフトウェアを提供する企業",
     "sameAs": [
       "plugandplay-riiico-riiico-com"
     ],
@@ -18711,7 +19068,7 @@
     "id": "plugandplay-elspes-inc-elspes-com-2",
     "source": "plugandplay",
     "name": "ELSPES Inc.",
-    "description": "AIや宇宙・防衛向けの高密度・高品質なシリコンキャパシタの開発",
+    "description": "High-density silicon capacitors for AI, space and defense.",
     "logo": "https://cdn.playbook.vc/media/thumbnails/ed7a57201041-ELSPES_Logo_600x200.png?Expires=1796176034&Signature=ZyqIIBaDzGaDmNcUBDQEnsmG~FsTKq-1ve9Ru5FlQbBn5o52n71kLG8eT1aAOtdAFSZSZe~IWSLfDuQmiaYV2M5JLNTlfm1-CdIJ~YYFmUznlroiVf-6X8uR36nJJLGw5Sg5eU~BhIBIe1j3TWc-sRjVykXZut-F147LWTAUToIK4oygpSY6EJEeeqkzPeIrEtzlVsJ0m92oVZOLA2K9nbE8xEQWvvBzHUOaa8cFlAEMKCFob9sscluFLxVO5LLnZmsdLIvLxRXOzAYaIYCA1U2oegsMRDXbOMoZqJb2KRwxCEo7LO94fLfC5p9XHDOO1aQk7Y~QaBI-9suT-AIY9A__&Key-Pair-Id=K1EZH924FG48TE",
     "website": "https://elspes.com",
     "location": "South Korea",
@@ -18744,6 +19101,7 @@
     "firstSeen": "2026-12-04",
     "country": "South Korea",
     "alsoIn": [],
+    "descriptionOriginal": "AIや宇宙・防衛向けの高密度・高品質なシリコンキャパシタの開発",
     "sameAs": [
       "plugandplay-elspes-inc-elspes-com"
     ]
