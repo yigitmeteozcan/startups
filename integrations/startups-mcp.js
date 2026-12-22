@@ -790,7 +790,7 @@ modules["note.js"] = (module, exports, load) => {
     return [
       ["Accelerator", [[accelerator(c.source), program && !program.includes(accelerator(c.source)) ? `(${program})` : ""].filter(Boolean).join(" "), ...(c.alsoIn || []).map(accelerator)].join(", ")],
       Number(c.year) > now.getFullYear() ? ["Batch", String(c.year)] : [M.yearLabel(c.source), c.year ? String(c.year) : ""],
-      ["Founded", c.founded && c.founded !== Number(c.year) ? String(c.founded) : ""],
+      ["Founded", c.founded && c.founded !== Number(c.year) ? `${c.founded}${Number(c.year) && c.founded > Number(c.year) ? ", after joining" : ""}` : ""],
       ["Based in", place(c)],
       ["Stage", M.investable(c) && stage.ids ? stage.text : ""],
       ["Team", c.teamSize ? `${Number(c.teamSize).toLocaleString("en-US")} ${Number(c.teamSize) === 1 ? "person" : "people"}` : c.teamSizeRange ? `${c.teamSizeRange} people` : ""],

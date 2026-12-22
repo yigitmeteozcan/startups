@@ -140,3 +140,9 @@ test('a long list of names without roles is not called the founders', () => {
   assert.ok(!Note.mail(names(100)).body.includes('Founders:'));
   assert.ok(Note.note(names(100)).includes('## People listed by 500 Global'));
 });
+
+test('founded after it joined: said, not left as a riddle', () => {
+  const Note = require('../docs/note.js');
+  const founded = (year, f) => (Note.facts({ id: 'yc-acme', name: 'Acme', source: 'yc', year, founded: f }).find(([k]) => k === 'Founded') || [])[1];
+  assert.deepEqual([founded(2011, 2015), founded(2011, 2009), founded(2011, 2011), founded(null, 2015)], ['2015, after joining', '2009', undefined, '2015']);
+});
