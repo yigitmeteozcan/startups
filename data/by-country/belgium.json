@@ -198,7 +198,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "rounds": [
       {
         "date": "2023-02-16",
@@ -1041,5 +1043,57 @@
     "firstSeen": "2026-12-04",
     "country": "Belgium",
     "alsoIn": []
+  },
+  {
+    "id": "cdl-sealution",
+    "source": "cdl",
+    "name": "Sealution",
+    "description": "Sealution is B2B hardware-enabled software company that provides connectivity infrastructure on board merchant vessels, to enable Internet of Things (IoT) and sensor connectivity, allowing operators to collect and analyze data. The lack of connectivity below deck on large vessels has caused the maritime sector to lag in terms of crew safety, productivity and digital innovation.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Sealution-Logo.png",
+    "website": "https://sealution.io/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/sealution/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Oceans"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Atlantic",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/sealution",
+      "twitter": "https://twitter.com/sealution_io",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/sealution"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Belgium",
+    "alsoIn": [
+      "techstars"
+    ],
+    "rounds": [
+      {
+        "date": "2023-02-16",
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "Angelwise",
+          "Business Angels",
+          "Techstars",
+          "Venture Studio Miles Ahead"
+        ],
+        "url": "https://funding.tech.eu/deals/D8C4FDE6-0879-4761-A969-21B6093AEDBA"
+      }
+    ]
   }
 ]

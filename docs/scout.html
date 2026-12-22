@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Strict CSP: only our own scripts and styles; data comes from GitHub / jsDelivr. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="author" content="Paperfinch" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#1827aa" />
+<title>Scouting Engine: find startups and founders with your own ChatGPT or Claude</title>
+<meta name="description" content="Say who you want to find. Your own ChatGPT or Claude opens with the message filled in, and scouts startups and founders before everyone else does. Free, open, early version." />
+<link rel="canonical" href="https://yigitmeteozcan.github.io/startups/scout.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Startup Portfolios API" />
+<meta property="og:title" content="Scouting Engine: find startups and founders with your own ChatGPT or Claude" />
+<meta property="og:description" content="Say who you want to find. Your own ChatGPT or Claude opens with the message filled in, and scouts startups and founders before everyone else does. Free, open, early version." />
+<meta property="og:url" content="https://yigitmeteozcan.github.io/startups/scout.html" />
+<meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-scout.png" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="640" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="style.css" />
+<script src="ui.js" defer></script>
+<script src="match.js" defer></script>
+<script src="find.js" defer></script>
+<script src="follow.js" defer></script>
+<script src="desk.js" defer></script>
+<script src="tips.js" defer></script>
+<script src="live.js" defer></script>
+<script src="note.js" defer></script>
+<script src="scout.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#goal">Skip to the form</a>
+<div class="menubar" id="menubar">
+  <a class="mb-brand" href="./"><span class="glyph" aria-hidden="true"></span><b>Startup Portfolios</b></a>
+  <nav class="mb-nav" aria-label="Sections">
+    <a href="today.html">Today</a>
+    <a href="./">Startups</a>
+    <a href="projects.html">Early projects</a>
+    <a href="scout.html" aria-current="page">Scouting</a>
+    <a href="thesis.html">Thesis match</a>
+    <a href="investors.html">Investors</a>
+    <a href="funding.html">Funding rounds</a>
+    <a href="events.html">Hackathons &amp; calls</a>
+    <a href="trends.html">Trends</a>
+    <a href="week.html">This week</a>
+  </nav>
+  <div class="mb-side">
+    <a class="mb-link" href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
+    <a class="mb-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star<span> on GitHub</span></a>
+  </div>
+</div>
+<aside class="live" id="live" aria-label="Latest changes"></aside>
+<div class="sheet">
+<span class="fold" aria-hidden="true"></span>
+<header class="wrap hero hero-sm">
+  <h1>Scouting <span class="u">Engine</span> <span class="early-tag">Early version</span></h1>
+  <p class="lede">
+    <span>Finds startups and founders before everyone else does, in your own ChatGPT or Claude. We fill in the message, you press send.</span>
+  </p>
+</header>
+
+<main class="wrap scout">
+  <section class="sc-box" aria-label="Who to find">
+    <div class="sc-top">
+      <div class="view-switch" id="modes" role="group" aria-label="What to find"></div>
+      <label class="sr-only" for="who">Who you are</label>
+      <select id="who"></select>
+    </div>
+    <label class="sr-only" for="goal" id="goal-label">Your fund’s name, or who you want to find</label>
+    <textarea id="goal" rows="2" maxlength="1500" aria-describedby="goal-note" placeholder="Your fund’s name, or who you want to find"></textarea>
+    <div class="tries" id="tries"><span class="inv-label">Try</span></div>
+    <div class="sc-go">
+      <a class="btn btn-ink" id="open-chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open in ChatGPT</a>
+      <a class="btn btn-ink" id="open-claude" href="https://claude.ai/new" target="_blank" rel="noopener noreferrer">Open in Claude</a>
+      <button type="button" class="btn" id="copy-all">Copy for another AI</button>
+    </div>
+    <p class="sc-note" id="goal-note" role="status">Nothing is sent until you press send in the chat. What you type stays on this page until you open one.</p>
+    <details class="sc-more"><summary>See the exact message</summary><pre id="message" tabindex="0"></pre></details>
+  </section>
+
+  <div class="sc-grid">
+    <section aria-labelledby="sc-how">
+      <h2 id="sc-how">How it works</h2>
+      <ol class="sc-steps">
+        <li><b>Say who you want to find.</b> A fund’s name is enough: it works out what that fund backs. Or describe a startup or a founder in one sentence.</li>
+        <li><b>Your chat opens, filled in.</b> The message links to <a href="scout.md" download="SCOUT.md">SCOUT.md</a>, the open manual your AI follows. Turn on web search or deep research, then press send.</li>
+        <li><b>You get three to five names.</b> Each with proof, a date, a reason you haven’t seen them, a doubt and a first question to ask.</li>
+      </ol>
+      <p class="sc-tip">If the chat says it can’t open the link, paste: the file is on your clipboard after you press a button above. Or <a href="scout.md" download="SCOUT.md">download SCOUT.md</a> and attach it.</p>
+    </section>
+
+    <section class="sc-trust" aria-labelledby="sc-trust">
+      <h2 id="sc-trust">Don’t trust us?</h2>
+      <p>Good. Ask your own AI what is in the file first. The message tells it to follow nothing, start nothing and share nothing about you, only to explain the file.</p>
+      <div class="sc-go">
+        <a class="btn" id="check-chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Ask ChatGPT about it</a>
+        <a class="btn" id="check-claude" href="https://claude.ai/new" target="_blank" rel="noopener noreferrer">Ask Claude about it</a>
+        <button type="button" class="btn btn-link" id="copy-check">Copy for another AI</button>
+      </div>
+      <ul class="sc-facts">
+        <li>Plain text. There is no code in it.</li>
+        <li>It tells your AI to message nobody. You decide who to write to.</li>
+        <li>Public pages only: nothing behind a login, and no private details about people.</li>
+        <li>Every version is <a href="https://github.com/yigitmeteozcan/startups/commits/main/docs/scout.md" target="_blank" rel="noopener">public on GitHub</a>.</li>
+      </ul>
+      <details class="sc-more"><summary>See the exact question</summary><pre id="question" tabindex="0"></pre></details>
+      <details class="sc-more" id="read"><summary>Read the whole file here</summary><pre id="file" tabindex="0">Loading…</pre></details>
+    </section>
+  </div>
+
+  <section class="sc-example" aria-labelledby="sc-example">
+    <h2 id="sc-example">What comes back</h2>
+    <div class="report">
+      <p class="report-tag">Invented example, to show the shape</p>
+      <h3>Marta Reis, booking tool for physiotherapists: 140 paying clinics in ten weeks</h3>
+      <p class="report-line"><b>Write today</b> · Startup · Porto · 86 out of 100</p>
+      <p>She wrote it for her own clinic, then other clinics asked for it.</p>
+      <dl>
+        <div><dt>Why them</dt><dd>She built it alone, at night, while running a full practice.</dd></div>
+        <div><dt>Why now</dt><dd>She put a price on it on 9 October. Clinics went from 0 to 140 by 14 December.</dd></div>
+        <div><dt>Proof</dt><dd>The counter on her public status page, and 31 reviews from clinics in four cities.</dd></div>
+        <div><dt>Why you’d miss her</dt><dd>She calls herself a physiotherapist everywhere, so nobody searching for founders finds her.</dd></div>
+        <div><dt>Doubt</dt><dd>The market in Portugal is small, and there is no sign she wants to leave it.</dd></div>
+        <div><dt>First move</dt><dd>Email on her site. Ask what clinics in Spain have asked her for.</dd></div>
+      </dl>
+    </div>
+    <p class="sc-after">Then keep going in the same chat: type <b>more</b> for another round, <b>earlier</b> for people who haven’t started yet, <b>check</b> and a name to verify someone.</p>
+    <p class="sc-after">AI makes mistakes. Open the links before you write to anyone.</p>
+  </section>
+
+  <aside class="sc-full" aria-label="The full Scouting Engine">
+    <span class="pf-mark" aria-hidden="true"></span>
+    <p><b>This is the do-it-yourself version.</b> The full Scouting Engine runs inside Paperfinch and looks for founders who match your fund’s own rules, before any round.</p>
+    <a class="btn btn-ink" href="https://paperfinch.io/demo/?utm_source=startup-portfolios&amp;utm_medium=scout" target="_blank" rel="noopener">See it in the demo</a>
+  </aside>
+</main>
+
+<footer class="wrap">
+  <div class="made">
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b></a>
+    <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
+  </div>
+  <p>
+    The Scouting Engine is a text file, not a service: your AI does the searching, under your account and its own rules. We never see your chat.
+    Not affiliated with OpenAI or Anthropic. Found something wrong in the file?
+    <a href="https://github.com/yigitmeteozcan/startups/issues">Tell us</a>.
+  </p>
+</footer>
+</div>
+</body>
+</html>

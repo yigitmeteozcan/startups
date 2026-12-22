@@ -15,6 +15,7 @@ const { markNew } = require('./newness');
 const { applyYcPages, jobsAndNews, loadPages } = require('./sources/yc-pages');
 const { applyWebsites, loadWebsites } = require('./websites');
 const { writeTrends } = require('./trends');
+const { writeLeads } = require('./leads');
 const { xmlEscape } = require('./xml');
 
 // jsDelivr refuses to serve files larger than 20 MB, so all.json is written
@@ -484,6 +485,7 @@ function writeDataset(
   writeFeed(base, { companies, rounds: funding, events, news });
   writeSearchIndex(base, companies);
   writeTrends(base, { companies, rounds: funding });
+  writeLeads(base);
 
   // Meta — the catalog of every endpoint (like yc-oss/api meta.json).
   const counts = {
@@ -501,6 +503,7 @@ function writeDataset(
     funds: funds.length,
     events: events.length,
     projects: readJson(path.join(base, 'projects.json'), []).length,
+    launches: readJson(path.join(base, 'launches.json'), []).length,
   };
   const status = buildSourceStatus(stats.bySource, sourceStatus, prevMeta, stats.generatedAt);
   const meta = buildMeta({
@@ -556,6 +559,19 @@ const SOURCE_SITES = {
   itucekirdek: 'https://girisimler.itucekirdek.com/',
   sparklabs: 'https://www.sparklabs.co.kr/en/portfolio',
   founderinstitute: 'https://fi.co/graduates',
+  cdl: 'https://creativedestructionlab.com/companies/',
+  startx: 'https://startx.com/companies',
+  parallel18: 'https://parallel18.com/startup-directory/',
+  era: 'https://www.eranyc.com/companies/',
+  seedcamp: 'https://seedcamp.com/our-companies/',
+  startmate: 'https://www.startmate.com/portfolio',
+  startupwiseguys: 'https://startupwiseguys.com/portfolio/',
+  jstartup: 'https://www.j-startup.go.jp/en/startups/',
+  iterative: 'https://www.iterative.vc/companies',
+  surge: 'https://surge.peakxv.com/',
+  astanahub: 'https://astanahub.com/en/',
+  platanus: 'https://platan.us/portafolio',
+  baobab: 'https://thebaobabnetwork.com/portfolio',
 };
 
 const SOURCE_LABELS = {
@@ -571,6 +587,19 @@ const SOURCE_LABELS = {
   itucekirdek: 'İTÜ Çekirdek',
   sparklabs: 'SparkLabs',
   founderinstitute: 'Founder Institute',
+  cdl: 'Creative Destruction Lab',
+  startx: 'StartX',
+  parallel18: 'parallel18',
+  era: 'ERA',
+  seedcamp: 'Seedcamp',
+  startmate: 'Startmate',
+  startupwiseguys: 'Startup Wise Guys',
+  jstartup: 'J-Startup',
+  iterative: 'Iterative',
+  surge: 'Surge (Peak XV)',
+  astanahub: 'Astana Hub',
+  platanus: 'Platanus',
+  baobab: 'Baobab Network',
 };
 
 function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = {}, dataDir = null }) {
@@ -620,6 +649,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),
+      ...(counts.launches ? { launches: { count: counts.launches, api: url('launches.json'), note: 'Products shown on Hacker News that sound like a company, in the makers’ own words' } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
       feed: { days: 30, api: url('feed.json') },
       weekly: { api: url('weekly.json') },

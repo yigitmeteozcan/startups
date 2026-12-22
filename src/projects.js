@@ -29,7 +29,11 @@ const SEARCHES = [
   'hackathon winner', 'hackathon winners', 'hackathon won', 'hackathon champion', 'hackathon "1st place"', 'hackathon "first place"',
   'hackathon "1st prize"', 'hackathon "2nd place"', 'hackathon "second place"', 'hackathon "3rd place"', 'hackathon "third place"',
   'hackathon "runner up"', 'hackathon finalist', 'hackathon finalists', 'buildathon winner', 'hackathon ganador', 'hackathon vencedor', 'hackathon finalista',
+  'devpost winner', 'ethglobal winner', 'ethglobal finalist', '"space apps" winner', '"space apps" "global nominee"', '"space apps" finalist', 'datathon winner', 'datathon "1st place"',
+  '"startup weekend" winner', '"hack the north" winner', 'treehacks winner', 'hackmit winner', 'calhacks winner', 'teknofest birinci', 'teknofest finalist', 'hackathon birincisi', 'hackathon gagnant', 'hackathon vincitore', 'hackathon gewinner',
 ];
+// A topic the team put on its own repository says it as well.
+const TOPICS = { 'hackathon-winner': 'winner', 'hackathon-winning-project': 'winner', 'hackathon-finalist': 'finalist' };
 
 const clean = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 const clip = (s, n) => (s.length <= n ? s : `${s.slice(0, n).replace(/\s+\S*$/, '')}…`);
@@ -50,12 +54,15 @@ const httpUrl = (u) => {
 // ── What the team says ───────────────────────────────────────────────────────
 
 const HACK = /hack|buildathon/i;
+// Contests that don't have "hackathon" in their name.
+const CONTEST = /hack|buildathon|datathon|\bspace apps\b|\bethglobal\b|\bteknofest\b|\bstartup weekend\b|\bdevpost\b/i;
+const NAMED = /\b((?:NASA )?(?:International )?Space Apps(?: Challenge)?(?: [\p{Lu}][\p{L}]+)?(?: 20\d\d)?|ETHGlobal(?: (?:[\p{Lu}][\p{L}]+|HackMoney)){0,2}(?: 20\d\d)?|TEKNOFEST(?: 20\d\d)?|(?:Techstars )?Startup Weekend(?: [\p{Lu}][\p{L}]+)?(?: 20\d\d)?)/iu;
 const FIRST = /🥇|\b(1st|first)[- ]?(place|prize|position)\b|\b(1er|primer|1[ºo]|primeiro) (lugar|premio|prêmio)\b/i;
 const PODIUM = /🥈|🥉|\b(2nd|second|3rd|third)[- ]?(place|prize|position)\b|\brunners?[- ]?up\b|\b(2[ºo]|segundo|3[ºo]|tercer|terceiro) (lugar|premio|prêmio)\b/i;
 // "Winner of…", "hackathon winner", "we won": but not the winner in a game,
 // a raffle or an experiment ("the winner takes the pot").
-const WINNER = /🏆|\bhackathon[- ](winners?|winning|champions?)\b|(?<!\b(?:the|a|an|one|its|each|pick|picks|pays?|past|previous|every)\s)\bwinners?\b(?=\s*(?:of\b|at\b|in the\b|@|,|—|–|-|:|·|\||\(|!|\.|$))|\b(?:we|which|that|project|app)\s+won\b|(?:^|[.:;,—–-]\s*)won\b|\b(ganador|vencedor)(a|es|as)?\b/i;
-const FINALIST = /\b(semi-?|grand )?finalists?\b|\bfinalistas?\b/i;
+const WINNER = /🏆|\bhackathon[- ](winners?|winning|champions?)\b|(?<!\b(?:the|a|an|one|its|each|pick|picks|pays?|past|previous|every)\s)\bwinners?\b(?=\s*(?:of\b|at\b|in the\b|@|,|—|–|-|:|·|\||\(|!|\.|$))|\b(?:we|which|that|project|app)\s+won\b|(?:^|[.:;,—–-]\s*)won\b|\b(ganador|vencedor)(a|es|as)?\b|\bbirinci(si|liği)?\b|\b(gagnant|lauréat)e?s?\b|\bvincitor[ei]\b|\bgewinner\b/i;
+const FINALIST = /\b(semi-?|grand )?finalists?\b|\bfinalistas?\b|\bglobal nominees?\b/i;
 // Things about winners, not by them; and people introducing themselves.
 const ABOUT = /\b(past|previous|predict\w*|browse|explore|curated|dataset|csv|archive of|distilled|inspired by|grounded in|most likely to win|for hackathons and|organi[sz]ers?|submissions?|prize escrow|raffle|parimutuel|prediction market|split the pot|takes? the pot|pays? the winner|awesome)\b/i;
 const PERSON = /\b(passionate|i am|i'm|my (profile|portfolio|projects)|personal (site|website|portfolio)|portfolio (of|site|website)|(software|full[- ]?stack|web|ai|ml|frontend|backend|mobile) (developer|engineer|enthusiast)|undergraduate|(cs|engineering|computer science|data science) (student|graduate)|case study)\b/i;
@@ -64,7 +71,7 @@ const STOPPED = /\b(no longer (maintained|active)|archived|deprecated|abandoned|
 
 function claimOf(text) {
   const t = clean(text);
-  if (!HACK.test(t) || ABOUT.test(t) || PERSON.test(t) || SPAM.test(t)) return '';
+  if (!CONTEST.test(t) || ABOUT.test(t) || PERSON.test(t) || SPAM.test(t)) return '';
   if (/runners?[- ]?up/i.test(t)) return 'podium';
   if (FIRST.test(t)) return 'winner';
   if (PODIUM.test(t)) return 'podium';
@@ -107,7 +114,7 @@ function eventOf(description) {
     if (/^(hackathon|hackathons|buildathon|hack|hackathon project|hackathon \d+|hack day|hackathon ia|\d+[- ]?(hrs?|hours?|h) .*)$/i.test(s) || s.length < 6 || s.length > 70 || !/^[\p{Lu}\d]/u.test(s)) continue;
     if (s.length > best.length) best = s;
   }
-  return best;
+  return best || clean((clean(description).match(NAMED) || [])[1]);
 }
 
 // "e2vc-fal-hackathon" for a project called ZeroShot.
@@ -123,7 +130,8 @@ function siteOf(homepage) {
   const url = httpUrl(homepage);
   if (!url) return { site: '', ownDomain: false };
   const host = new URL(url).hostname.replace(/^www\./, '');
-  if (NOT_A_SITE.test(host)) return { site: '', ownDomain: false };
+  // A bare server address can be anybody's next month.
+  if (NOT_A_SITE.test(host) || /^[\d.]+$|:/.test(host)) return { site: '', ownDomain: false };
   // "flygate.kr" is theirs; a page deep in somebody's site or a subdomain may not be.
   const top = new URL(url).pathname.split('/').filter(Boolean).length <= 1;
   const bare = host.split('.').length - (/\.(co|com|org|net|ai|ac|gov|web|my|biz)\.[a-z]{2}$/.test(host) ? 1 : 0) <= 2;
@@ -138,7 +146,8 @@ function parseRepo(r, { today, extra = '' } = {}) {
   if (owner.toLowerCase() === repo.toLowerCase() || /\.github\.io$|^\.github|awesome|portfolio|^resume$/i.test(repo)) return null;
   const said = clean(r.description);
   if (STOPPED.test(said) || SPAM.test(repo.replace(/[-_]+/g, ' '))) return null;
-  const result = claimOf(HACK.test(said) ? said : `${said} (${repo.replace(/[-_]+/g, ' ')})`);
+  const topic = Object.keys(TOPICS).find((t) => (r.topics || []).includes(t));
+  const result = claimOf(CONTEST.test(said) ? said : `${said} (${repo.replace(/[-_]+/g, ' ')})`) || (topic && said && !ABOUT.test(said) && !PERSON.test(said) ? TOPICS[topic] : '');
   if (!result || isOld(`${said} ${repo.replace(/[-_]+/g, ' ')}`, Number(today.slice(0, 4)))) return null;
   const { site, ownDomain } = siteOf(r.homepage);
   return {
@@ -264,11 +273,12 @@ async function updateProjects({ rootDir, now = new Date(), fetchFn = fetchWithTi
 
   const found = new Map();
   let failed = 0;
-  for (const [i, term] of SEARCHES.entries()) {
+  const queries = [...SEARCHES.map((term) => `${term} in:name,description`), ...Object.keys(TOPICS).map((t) => `topic:${t}`)];
+  for (const [i, term] of queries.entries()) {
     for (let page = 1; page <= 3; page++) {
       if (i || page > 1) await pause(wait);
       try {
-        const q = `${term} in:name,description created:>=${since} fork:false`;
+        const q = `${term} created:>=${since} fork:false`;
         const j = await get(`${API}/search/repositories?q=${encodeURIComponent(q)}&per_page=100&page=${page}`);
         for (const r of (j && j.items) || []) {
           const p = parseRepo(r, { today });

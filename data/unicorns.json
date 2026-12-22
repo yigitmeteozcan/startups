@@ -1020,7 +1020,9 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@kepler.space"
@@ -3118,7 +3120,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "cdl"
+    ]
   },
   {
     "id": "yc-shipbob",
@@ -9250,7 +9254,8 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "surge"
     ]
   },
   {
@@ -11490,7 +11495,8 @@
     },
     "country": "Singapore",
     "alsoIn": [
-      "antler"
+      "antler",
+      "surge"
     ]
   },
   {
@@ -12356,7 +12362,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13186,5 +13194,302 @@
     },
     "country": "United States",
     "alsoIn": []
+  },
+  {
+    "id": "cdl-kepler",
+    "source": "cdl",
+    "name": "Kepler",
+    "description": "Kepler is on a mission to build the internet for space to provide real-time, continuous connectivity for space communications. Incorporated in 2015, the company is vertically integrated, designing and deploying a next-generation hybrid constellation equipped with RF and optical technology to modernize communications to missions in LEO and beyond.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2016/10/kepler-CDL.jpg",
+    "website": "https://kepler.space/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/kepler/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2015,
+    "program": "Creative Destruction Lab Toronto",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/kepler-communications-inc-",
+      "twitter": "https://twitter.com/KeplerComms",
+      "facebook": "https://facebook.com/KeplerCommunications",
+      "crunchbase": "https://crunchbase.com/organization/kepler-communications"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "techstars"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@kepler.space"
+  },
+  {
+    "id": "cdl-rigetti",
+    "source": "cdl",
+    "name": "Rigetti",
+    "description": "",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2018/12/Rigetti.png",
+    "website": "https://www.rigetti.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/rigetti/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Creative Destruction Lab",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/rigetti-computing"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "status": "public"
+  },
+  {
+    "id": "startx-bolt",
+    "source": "startx",
+    "name": "Bolt",
+    "description": "",
+    "logo": "https://startx.com/system/companies/logos/000/000/280/medium/Bolt.png?1548978030",
+    "website": "http://bolt.com",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "startx-gametime",
+    "source": "startx",
+    "name": "Gametime",
+    "description": "",
+    "logo": "",
+    "website": "http://www.gametime.co/",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "startx-sourcegraph",
+    "source": "startx",
+    "name": "Sourcegraph",
+    "description": "",
+    "logo": "https://startx.com/system/companies/logos/000/000/429/medium/Sourcegraph.PNG?1548978094",
+    "website": "https://www.sourcegraph.com",
+    "sourceUrl": "https://startx.com/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "StartX",
+    "programSlugs": [
+      "startx"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/Sourcegraph",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "seedcamp-revolut",
+    "source": "seedcamp",
+    "name": "Revolut",
+    "description": "Revolut is a financial services company that specializes in mobile banking, card payments, money remittance, and foreign exchange.",
+    "logo": "",
+    "website": "http://revolut.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2015,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "seedcamp-wise",
+    "source": "seedcamp",
+    "name": "Wise",
+    "description": "Send money abroad easily and quickly with low-cost transfers",
+    "logo": "",
+    "website": "http://wise.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2011,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "surge-airalo",
+    "source": "surge",
+    "name": "Airalo",
+    "description": "Airalo, the world’s first eSIM store, provides travellers connectivity and freedom through access to over 100 eSIMs from around the world at the most affordable, local rates.",
+    "logo": "https://cdn.prod.website-files.com/69df604ef6621ee4c73bad6c/6aa846faf5cf185f7d70464b_6aa83e0eb3f776640a774f23_airalo-logo-inline-opt-84d8ad03d852.webp",
+    "website": "https://www.airalo.com/",
+    "sourceUrl": "https://surge.peakxv.com/companies/airalo",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Surge 02",
+    "programSlugs": [
+      "surge"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Bahadir Ozdemir",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Singapore",
+    "alsoIn": [
+      "antler",
+      "plugandplay"
+    ]
   }
 ]

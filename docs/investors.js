@@ -82,6 +82,7 @@
         h("div", { class: "fund-links" },
           h("a", { class: "btn btn-sm btn-ink", href: `thesis.html?${new URLSearchParams({ fund: f.name })}`, title: `Accelerator startups that look like what ${f.name} backs` }, "Startups that fit"),
           window.Follow.button("investor", () => f.name, f.name),
+          h("a", { class: "btn btn-sm", href: `scout.html?${new URLSearchParams({ mode: "startups", for: `Startups that fit ${f.name}` })}`, title: `Look for startups nobody lists yet that fit ${f.name}, with your own ChatGPT or Claude` }, "Scout"),
           h("a", { class: "btn btn-sm", href: `funding.html?${new URLSearchParams({ q: f.name })}` }, "Its rounds"))));
   }
 

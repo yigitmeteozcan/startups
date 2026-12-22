@@ -48,6 +48,7 @@ async function main() {
     ...(meta.endpoints.funding ? [['funding.json', meta.endpoints.funding.api]] : []),
     ...(meta.endpoints.events ? [['events.json', meta.endpoints.events.api]] : []),
     ...(meta.endpoints.projects ? [['projects.json', meta.endpoints.projects.api]] : []),
+    ...(meta.endpoints.launches ? [['launches.json', meta.endpoints.launches.api]] : []),
     ...(meta.endpoints.funds ? [['funds.json', meta.endpoints.funds.api]] : []),
     ...(meta.endpoints.weekly ? [['weekly.json', meta.endpoints.weekly.api]] : []),
     ...(meta.endpoints.trends ? [['trends.json', meta.endpoints.trends.api]] : []),

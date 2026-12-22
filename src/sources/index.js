@@ -29,6 +29,7 @@ const { fetchSosv } = require('./sosv');
 const { fetchSpeedrun } = require('./speedrun');
 const { fetchSparkLabs } = require('./sparklabs');
 const { fetchFounderInstitute } = require('./founderinstitute');
+const { WORLDWIDE } = require('./worldwide');
 const { isPlausibleCompany, collapseSpaces } = require('../normalize');
 const { withTimeout } = require('../http');
 const { domainOf } = require('../data/unicorns');
@@ -68,9 +69,12 @@ const SOURCES = {
   itucekirdek: fetchItuCekirdek,
   sparklabs: fetchSparkLabs,
   founderinstitute: fetchFounderInstitute,
+  ...WORLDWIDE,
 };
 
-const DEFAULT_SOURCES = ['techstars', 'yc', 'antler', '500', 'ef', 'alchemist', 'plugandplay', 'sosv', 'speedrun', 'itucekirdek', 'sparklabs', 'founderinstitute'];
+const DEFAULT_SOURCES = ['techstars', 'yc', 'antler', '500', 'ef', 'alchemist', 'plugandplay', 'sosv', 'speedrun', 'itucekirdek', 'sparklabs', 'founderinstitute', ...Object.keys(WORLDWIDE)];
+// How many sources are read at the same time. Each is a different website.
+const PARALLEL = 5;
 
 function readCommitted(file) {
   try {
@@ -295,15 +299,12 @@ async function gatherAll({
   sourceTimeoutMs = SOURCE_TIMEOUT_MS,
 } = {}) {
   const committed = readCommitted(committedFile);
-  const all = [];
-  const summary = {};
-  const statuses = {};
 
-  for (const name of sources) {
+  async function gather(name) {
     const fetcher = fetchers[name];
     if (!fetcher) {
       onLog(`  ⚠️  Unknown source "${name}" — skipping.`);
-      continue;
+      return null;
     }
     const prior = committedFor(name, committed);
     let companies = null;
@@ -342,10 +343,6 @@ async function gatherAll({
       }
     }
 
-    summary[name] = companies.length;
-    statuses[name] = { ...status, count: companies.length, previous: prior.length };
-    all.push(...companies);
-
     if (status.status === 'live') {
       onLog(`    ✓ ${name}: ${companies.length} companies (live)${status.reason ? ` — ${status.reason}` : ''}`);
     } else if (status.status === 'cached') {
@@ -353,7 +350,30 @@ async function gatherAll({
     } else {
       onLog(`    ✗ ${name}: failed and nothing committed to fall back to — ${status.reason}`);
     }
+    return { companies, status: { ...status, count: companies.length, previous: prior.length } };
   }
+
+  // A few at a time, put together in the order they were asked for.
+  const results = new Array(sources.length);
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(PARALLEL, sources.length) }, async () => {
+      while (next < sources.length) {
+        const i = next++;
+        results[i] = await gather(sources[i]);
+      }
+    })
+  );
+
+  const all = [];
+  const summary = {};
+  const statuses = {};
+  sources.forEach((name, i) => {
+    if (!results[i]) return;
+    summary[name] = results[i].companies.length;
+    statuses[name] = results[i].status;
+    for (const c of results[i].companies) all.push(c);
+  });
   return { companies: all, summary, statuses };
 }
 

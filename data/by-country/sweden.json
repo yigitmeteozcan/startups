@@ -2187,7 +2187,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5655,5 +5657,81 @@
     "extra": {},
     "country": "Sweden",
     "alsoIn": []
+  },
+  {
+    "id": "cdl-arkion",
+    "source": "cdl",
+    "name": "Arkion",
+    "description": "Arkion, formerly Skyqraft, was founded in 2019 with a mission of supporting power grid owners in a charge to a net-zero future. Arkion offers an AI-powered software solution that transforms inspection data—including images, thermal, and lidar—into precise insights on the condition and health of power grids ranging from low to high voltage. The platform streamlines access to this data and insights, tailored specifically to the demands of the power grid industry.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2021/06/arkion-CDL.jpg",
+    "website": "https://www.arkion.co/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/skyqraft/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2020,
+    "program": "Creative Destruction Lab Rockies",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/arkionsolutions",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "antler"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-07-11",
+        "stage": "",
+        "amountEur": 3684938,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/DD7246F5-5B5C-4235-AB66-FC2E504F1B23"
+      },
+      {
+        "date": "2023-09-18",
+        "stage": "",
+        "amountEur": 3563725,
+        "investors": [
+          "Antler",
+          "Neptunia Invest",
+          "Subvenio Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/2DBF7859-9EB3-4A09-B584-124C1A0BC6DB"
+      },
+      {
+        "date": "2021-01-20",
+        "stage": "Seed",
+        "amountEur": 1813386,
+        "investors": [
+          "Subvenio Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/316E1C6A-1866-4FD7-FC2B-08D91092C887"
+      },
+      {
+        "date": "2020-01-13",
+        "stage": "Seed",
+        "amountEur": 455324,
+        "investors": [
+          "Antler"
+        ],
+        "url": "https://funding.tech.eu/deals/7A400D5C-D981-49AB-FC2A-08D91092C887"
+      }
+    ]
   }
 ]

@@ -121,6 +121,48 @@ function repairFounders(founders, source, notes = []) {
   });
 }
 
+// A startup's own pages. Portfolio pages sometimes put one link in the field of
+// another ("twitter: notion.so"), a bare "twitter.com", or a LinkedIn page where
+// the website belongs. Each link goes to its own field; one that points to
+// nobody is left out.
+const NETWORKS = {
+  linkedin: /(^|\.)linkedin\.com$/,
+  twitter: /(^|\.)(twitter|x)\.com$/,
+  facebook: /(^|\.)(facebook\.com|fb\.com|fb\.me)$/,
+  crunchbase: /(^|\.)crunchbase\.com$/,
+};
+function readSocial(url) {
+  try {
+    const u = new URL(url);
+    const network = Object.keys(NETWORKS).find((k) => NETWORKS[k].test(u.hostname.toLowerCase()));
+    if (!network || /^\/*(https?:?|home|share|intent|search)?\/*$/i.test(u.pathname)) return null;
+    // A person's profile is not the company's page.
+    return network === 'linkedin' && /^\/(in|pub)\//i.test(u.pathname) ? null : network;
+  } catch (_) {
+    return null;
+  }
+}
+
+function repairSocial(social, website) {
+  const out = { ...social, linkedin: '', twitter: '', facebook: '', crunchbase: '' };
+  const links = Object.keys(NETWORKS).map((k) => [k, addHttps(social[k])]).filter(([, v]) => v);
+  for (const [k, v] of links) if (readSocial(v) === k || (k === 'linkedin' && NETWORKS.linkedin.test(domainOf(v)))) out[k] = v;
+  for (const [, v] of [...links, ['website', website]]) {
+    const network = readSocial(v);
+    if (network && !out[network]) out[network] = v;
+  }
+  return out;
+}
+
+// One link on six startups with different names is the accelerator's own page.
+function dropSharedSocial(companies) {
+  const names = new Map();
+  const each = (fn) => companies.forEach((c) => Object.keys(NETWORKS).forEach((k) => c.social && c.social[k] && fn(c, k, `${k} ${c.social[k].toLowerCase().replace(/^https?:\/\/(www\.)?|\/+$/g, '')}`)));
+  each((c, k, key) => names.set(key, (names.get(key) || new Set()).add(c.name.toLowerCase())));
+  each((c, k, key) => { if (names.get(key).size > 5) c.social = { ...c.social, [k]: '' }; });
+  return companies;
+}
+
 function fixAntlerWebsite(url) {
   const m = String(url || '').match(/^https?:\/\/(?:www\.)?antler\.co\/(.*)$/i);
   if (!m) return url || '';
@@ -170,14 +212,9 @@ function repairCompany(c) {
 
   out.website = cleanWebsite(addHttps(out.source === 'antler' ? out.website : c.website));
   out.logo = fixLogo(c.logo, c.source);
-  const social = c.social || {};
-  out.social = {
-    ...social,
-    linkedin: addHttps(social.linkedin),
-    twitter: addHttps(social.twitter),
-    facebook: addHttps(social.facebook),
-    crunchbase: addHttps(social.crunchbase),
-  };
+  out.social = repairSocial(c.social || {}, out.website);
+  // Its LinkedIn, X or Crunchbase page is not its website.
+  if (['linkedin', 'twitter', 'crunchbase'].includes(readSocial(out.website))) out.website = '';
   const notes = [...(c.teamNotes || [])];
   out.founders = repairFounders(c.founders, c.source, notes);
   if (notes.length) out.teamNotes = notes;
@@ -330,7 +367,7 @@ function shareFacts(companies) {
 }
 
 function finalizeCompanies(companies) {
-  let out = splitGluedTags(companies.map(repairCompany));
+  let out = splitGluedTags(dropSharedSocial(companies.map(repairCompany)));
   out = canonicalizeTags(out);
   out = out.map((c) => ({
     ...c,
@@ -344,6 +381,7 @@ function finalizeCompanies(companies) {
 module.exports = {
   finalizeCompanies,
   repairCompany,
+  dropSharedSocial,
   repairFounders,
   canonicalizeTags,
   splitGluedTags,

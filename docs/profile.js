@@ -63,6 +63,7 @@ window.Profile = (() => {
     }
     return h("div", { class: "note-text", tabindex: "0" }, out);
   }
+  const brief = (s) => (s.length <= 140 ? s : `${s.slice(0, 140).replace(/\s+\S*$/, "")}…`);
   const plainLinks = (t) => t.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
 
   // options: heading ("h1" on its own page), fit (thesis result), onOpen(id),
@@ -151,7 +152,7 @@ window.Profile = (() => {
       if (ix) {
         found.similar = ix.similar(c, 6);
         if (found.similar.length) {
-          similar.replaceChildren(section("Similar startups", null, h("ul", { class: "alike" }, found.similar.map(({ row }) => {
+          similar.replaceChildren(section("Similar startups", h("a", { href: `scout.html?${new URLSearchParams({ mode: "startups", for: `Startups like ${c.name}${c.description ? ` (${brief(c.description)})` : ""}, before they raise. Not ${c.name} itself.` })}`, title: "With your own ChatGPT or Claude" }, "Scout for new ones →"), h("ul", { class: "alike" }, found.similar.map(({ row }) => {
             const a = h("a", { href: url(row.id) }, h("b", {}, row.name), h("span", {}, [N.accelerator(row.source), row.country, row.year].filter(Boolean).join(" · ")), row.description && h("small", {}, row.description));
             if (onOpen) a.addEventListener("click", (e) => { if (!e.metaKey && !e.ctrlKey && !e.shiftKey && onOpen(row.id)) e.preventDefault(); });
             return h("li", {}, a);

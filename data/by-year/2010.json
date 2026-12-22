@@ -2319,7 +2319,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "startx"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5269,7 +5271,8 @@
     },
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "startx"
     ]
   },
   {
@@ -7407,7 +7410,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "seedcamp"
+    ],
     "listed": false,
     "delistedAt": "2026-12-17",
     "websiteStatus": "ok",
@@ -7764,7 +7769,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/memebox-corp/",
-      "twitter": "https://www.notion.so",
+      "twitter": "",
       "facebook": "https://www.facebook.com/memeboxpick",
       "crunchbase": ""
     },
@@ -7810,8 +7815,8 @@
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/sparklabs-accelerator/",
-      "twitter": "https://www.notion.so",
+      "linkedin": "",
+      "twitter": "",
       "facebook": "https://www.facebook.com/channel.korea",
       "crunchbase": ""
     },
@@ -7853,8 +7858,8 @@
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/sparklabs-accelerator/",
-      "twitter": "https://www.notion.so",
+      "linkedin": "",
+      "twitter": "",
       "facebook": "https://www.facebook.com/treeplanet/",
       "crunchbase": ""
     },
@@ -7896,7 +7901,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/pentapress/",
-      "twitter": "https://www.notion.so",
+      "twitter": "",
       "facebook": "https://www.facebook.com/pentapressnewsagency/",
       "crunchbase": ""
     },
@@ -7937,15 +7942,87 @@
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/sparklabs-accelerator/",
-      "twitter": "https://www.notion.so",
-      "facebook": "https://facebook.com/SparkLabsKorea",
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": "Korea"
     },
     "country": "South Korea",
+    "alsoIn": []
+  },
+  {
+    "id": "seedcamp-profitero",
+    "source": "seedcamp",
+    "name": "Profitero",
+    "description": "Global Online Insights for Retailers and Brands",
+    "logo": "",
+    "website": "http://profitero.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise"
+    ],
+    "year": 2010,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "seedcamp-edited",
+    "source": "seedcamp",
+    "name": "EDITED",
+    "description": "The world’s biggest apparel data warehouse.",
+    "logo": "",
+    "website": "http://edited.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise"
+    ],
+    "year": 2010,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
     "alsoIn": []
   }
 ]

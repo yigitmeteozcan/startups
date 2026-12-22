@@ -60,7 +60,9 @@
     "extra": {},
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "era",
+      "startx"
     ]
   },
   {
@@ -640,7 +642,9 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "era"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
     "latestNews": {
@@ -2036,5 +2040,41 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-08"
+  },
+  {
+    "id": "astanahub-pointai",
+    "source": "astanahub",
+    "name": "PointAI",
+    "description": "Customer support and analytics across WhatsApp, Instagram and other channels.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://astanahub.com/en/article/opredeleny-finalisty-programmy-alchemistx-accelerator",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Customer Support"
+    ],
+    "year": 2024,
+    "program": "AlchemistX & Silicon Valley Residency 2024",
+    "programSlugs": [
+      "astanahub"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Uzbekistan"
+    },
+    "country": "Uzbekistan",
+    "alsoIn": []
   }
 ]

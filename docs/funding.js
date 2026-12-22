@@ -10,6 +10,10 @@
   const SOURCE_SHORT = {
     techstars: "Techstars", yc: "YC", antler: "Antler", 500: "500 Global", ef: "EF", alchemist: "Alchemist", plugandplay: "Plug and Play",
     sosv: "SOSV", speedrun: "a16z speedrun", itucekirdek: "İTÜ Çekirdek", sparklabs: "SparkLabs", founderinstitute: "Founder Institute",
+    cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
+    seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
+    iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
+    baobab: "Baobab Network",
   };
   let rounds = [];
   let hay = [];

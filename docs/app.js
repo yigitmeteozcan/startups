@@ -14,12 +14,19 @@
     ef: "Entrepreneur First", alchemist: "Alchemist", plugandplay: "Plug and Play",
     sosv: "SOSV (HAX, IndieBio)", speedrun: "a16z speedrun", itucekirdek: "İTÜ Çekirdek",
     sparklabs: "SparkLabs", founderinstitute: "Founder Institute",
+    cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
+    seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
+    iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
+    baobab: "Baobab Network",
   };
   const SOURCE_SHORT = {
     techstars: "Techstars", yc: "YC", antler: "Antler", 500: "500",
     ef: "EF", alchemist: "Alchemist", plugandplay: "Plug and Play",
     sosv: "SOSV", speedrun: "speedrun", itucekirdek: "İTÜ Çekirdek",
     sparklabs: "SparkLabs", founderinstitute: "FI",
+    cdl: "CDL", startx: "StartX", parallel18: "parallel18", era: "ERA", seedcamp: "Seedcamp", startmate: "Startmate",
+    startupwiseguys: "SWG", jstartup: "J-Startup", iterative: "Iterative", surge: "Surge", astanahub: "Astana Hub", platanus: "Platanus",
+    baobab: "Baobab",
   };
   // 1500000 -> "$1.5M"
   const money = (n) => {

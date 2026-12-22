@@ -16,7 +16,9 @@ var CONFIG = {
   // Leave a filter as '' (or false) to ignore it. Commas mean "or".
   country: 'Turkey',      // e.g. 'Turkey, Germany'
   source: '',             // e.g. 'yc, techstars' (yc, techstars, antler, 500, ef, alchemist,
-                          //   plugandplay, sosv, speedrun, itucekirdek, sparklabs, founderinstitute)
+                          //   plugandplay, sosv, speedrun, itucekirdek, sparklabs, founderinstitute, cdl,
+                          //   startx, parallel18, era, seedcamp, startmate, startupwiseguys, jstartup,
+                          //   iterative, surge, astanahub, platanus, baobab)
   industry: '',           // e.g. 'Fintech'
   status: '',             // e.g. 'active' (active, acquired, public, inactive)
   search: '',             // words in the name, description, founders, ...
@@ -32,7 +34,11 @@ var DATA = 'https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 var SOURCE_LABELS = {
   techstars: 'Techstars', yc: 'Y Combinator', antler: 'Antler', 500: '500 Global', ef: 'Entrepreneur First',
   alchemist: 'Alchemist', plugandplay: 'Plug and Play', sosv: 'SOSV (HAX, IndieBio)', speedrun: 'a16z speedrun',
-  itucekirdek: 'İTÜ Çekirdek', sparklabs: 'SparkLabs', founderinstitute: 'Founder Institute'
+  itucekirdek: 'İTÜ Çekirdek', sparklabs: 'SparkLabs', founderinstitute: 'Founder Institute',
+  cdl: 'Creative Destruction Lab', startx: 'StartX', parallel18: 'parallel18', era: 'ERA',
+  seedcamp: 'Seedcamp', startmate: 'Startmate', startupwiseguys: 'Startup Wise Guys', jstartup: 'J-Startup',
+  iterative: 'Iterative', surge: 'Surge (Peak XV)', astanahub: 'Astana Hub', platanus: 'Platanus',
+  baobab: 'Baobab Network'
 };
 var STATUS_LABELS = { active: 'Active', inactive: 'Inactive', acquired: 'Acquired', public: 'Public' };
 
@@ -112,17 +118,27 @@ function fetchStartups_() {
   return JSON.parse(res.getContentText());
 }
 
-function matches_(c) {
+// "Engineering, Product and Design" is one industry, not two: a value that is an
+// industry as a whole is not split at its comma.
+var industries_ = null;
+function wantedIndustries_(all) {
+  if (industries_) return industries_;
+  var whole = String(CONFIG.industry || '').trim().toLowerCase();
+  var one = whole.indexOf(',') >= 0 && (all || []).some(function (c) { return (c.tags || []).some(function (t) { return t.toLowerCase() === whole; }); });
+  industries_ = one ? [whole] : list_(CONFIG.industry);
+  return industries_;
+}
+
+function matches_(c, i, all) {
   var oneOf = function (filter, value) {
     var wanted = list_(filter);
     return !wanted.length || wanted.indexOf(String(value || '').toLowerCase()) >= 0;
   };
   if (!oneOf(CONFIG.country, c.country) || !oneOf(CONFIG.source, c.source) || !oneOf(CONFIG.status, c.status)) return false;
-  var industries = list_(CONFIG.industry);
+  var industries = wantedIndustries_(all);
   if (industries.length) {
     var tags = (c.tags || []).map(function (t) { return t.toLowerCase(); });
-    var whole = String(CONFIG.industry).trim().toLowerCase();
-    if (tags.indexOf(whole) < 0 && !industries.some(function (t) { return tags.indexOf(t) >= 0; })) return false;
+    if (!industries.some(function (t) { return tags.indexOf(t) >= 0; })) return false;
   }
   var year = parseInt(c.year, 10);
   if (CONFIG.yearFrom && !(year >= Number(CONFIG.yearFrom))) return false;

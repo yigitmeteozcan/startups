@@ -333,10 +333,18 @@ modules["match.js"] = (module, exports, load) => {
   const ACCELERATORS = {
     yc: "y combinator|yc", techstars: "techstars", antler: "antler", 500: "500 global|500 startups", ef: "entrepreneur first", alchemist: "alchemist", plugandplay: "plug (and|&) play",
     sosv: "sosv|hax|indiebio", speedrun: "speedrun", itucekirdek: "itu cekirdek", sparklabs: "sparklabs?", founderinstitute: "founder institute",
+    cdl: "creative destruction lab|cdl", startx: "startx", parallel18: "parallel ?18", era: "era nyc|entrepreneurs roundtable",
+    seedcamp: "seedcamp", startmate: "startmate", startupwiseguys: "startup wise ?guys", jstartup: "j-startup|jstartup",
+    iterative: "iterative(?: vc)", surge: "peak xv|surge accelerator", astanahub: "astana ?hub|silkway accelerator", platanus: "platanus",
+    baobab: "baobab",
   };
   const ACCELERATOR_NAMES = {
     yc: "Y Combinator", techstars: "Techstars", antler: "Antler", 500: "500 Global", ef: "Entrepreneur First", alchemist: "Alchemist", plugandplay: "Plug and Play",
     sosv: "SOSV", speedrun: "a16z speedrun", itucekirdek: "İTÜ Çekirdek", sparklabs: "SparkLabs", founderinstitute: "Founder Institute",
+    cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
+    seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
+    iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
+    baobab: "Baobab Network",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
   // What a startup's year means: these accelerators publish when it was founded,
@@ -614,7 +622,7 @@ modules["find.js"] = (module, exports, load) => {
 
   // ── The index file ──────────────────────────────────────────────────────────
   // Rows are arrays (see FIELDS); sources, countries and themes are positions in
-  // the lists at the top, which keeps 23,000 startups under 1 MB on the wire.
+  // the lists at the top, which keeps 28,000 startups under 1 MB on the wire.
   function build(companies) {
     const lists = { sources: [], countries: [], themes: [] };
     const seen = { sources: new Map(), countries: new Map(), themes: new Map() };
@@ -1046,7 +1054,7 @@ const TOOLS = [
   {
     name: 'search_startups',
     title: 'Search startups',
-    description: 'Search over 23,000 startups backed by Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
+    description: 'Search over 28,000 startups backed by 25 accelerators worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
     input: {
       query: str('Words that must appear in the name, description, tags or founders, e.g. "payroll" or "Collison"'),
       accelerator: str('One or more, comma-separated: "Y Combinator, Antler"'),

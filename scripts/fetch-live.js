@@ -1,17 +1,19 @@
 #!/usr/bin/env node
 // `npm run fetch:live` — the quick update that runs several times a day between
 // the daily full builds: new funding rounds, hackathons and funding calls,
-// hackathon winners on GitHub, and the lines in the live bar. The company files are only read.
+// hackathon winners on GitHub, launches on Hacker News, and the lines in the live bar. The company files are only read.
 
 const path = require('path');
 const { updateFunding, readJson } = require('../src/funding');
 const { updateEvents } = require('../src/events');
 const { updateProjects } = require('../src/projects');
+const { updateLaunches } = require('../src/launches');
 const { writeLive } = require('../src/live');
 const { writeFunds } = require('../src/funds');
 const { writeDigest } = require('../src/digest');
 const { writeFeed } = require('../src/feed');
 const { writeTrends } = require('../src/trends');
+const { writeLeads } = require('../src/leads');
 const { SOURCE_LABELS } = require('../src/dataset');
 
 async function main() {
@@ -22,11 +24,13 @@ async function main() {
   const [events] = await Promise.all([
     updateEvents({ rootDir }),
     updateProjects({ rootDir }).catch((err) => console.log(`::warning::Early projects were not updated: ${err.message}`)),
+    updateLaunches({ rootDir, companies }).catch((err) => console.log(`::warning::Hacker News launches were not updated: ${err.message}`)),
   ]);
   const live = writeLive(path.join(rootDir, 'data'), { companies, rounds, events, labels: SOURCE_LABELS });
   writeDigest(path.join(rootDir, 'data'), { companies, rounds, events });
   writeFeed(path.join(rootDir, 'data'), { companies, rounds, events, news: readJson(path.join(rootDir, 'data', 'news.json'), []) });
   writeTrends(path.join(rootDir, 'data'), { companies, rounds });
+  writeLeads(path.join(rootDir, 'data'));
   const funds = writeFunds(path.join(rootDir, 'data'), rounds);
   console.log(`   Investors: ${funds.length} with three or more rounds.`);
   console.log(`✅ Live feed: ${live.items.length} lines.`);

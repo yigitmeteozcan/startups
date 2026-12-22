@@ -50,6 +50,10 @@ const SOURCE_LABELS = {
   techstars: "Techstars", yc: "Y Combinator", antler: "Antler", 500: "500 Global", ef: "Entrepreneur First",
   alchemist: "Alchemist", plugandplay: "Plug and Play", sosv: "SOSV (HAX, IndieBio)", speedrun: "a16z speedrun",
   itucekirdek: "İTÜ Çekirdek", sparklabs: "SparkLabs", founderinstitute: "Founder Institute",
+  cdl: "Creative Destruction Lab", startx: "StartX", parallel18: "parallel18", era: "ERA",
+  seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
+  iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
+  baobab: "Baobab Network",
 };
 const STATUS = { active: "Active", inactive: "Inactive", acquired: "Acquired", public: "Public" };
 const FIRST_STAGE = "To review";
@@ -142,6 +146,10 @@ function filterStartups(companies, a) {
   const f = Object.fromEntries(["source", "country", "region", "industry", "status", "ids"].map((k) => [k, list(a[k])]));
   const from = a["year-from"] ? Number(a["year-from"]) : null;
   const to = a["year-to"] ? Number(a["year-to"]) : null;
+  // "Engineering, Product and Design" is one industry, not two: a value that is
+  // an industry as a whole is not split at its comma.
+  const whole = String(a.industry || "").trim().toLowerCase();
+  if (whole.includes(",") && companies.some((c) => (c.tags || []).some((t) => t.toLowerCase() === whole))) f.industry = [whole];
   const fits = a.thesis ? thesisFilter(a.thesis).fits : () => true;
   return companies.filter((c) => {
     if (f.ids.length && !f.ids.includes(String(c.id).toLowerCase())) return false;
@@ -153,11 +161,9 @@ function filterStartups(companies, a) {
       if (!terms.every((t) => hay.includes(t))) return false;
     }
     if (!has(f.source, c.source) || !has(f.country, c.country) || !has(f.region, c.region) || !has(f.status, c.status)) return false;
-    // An industry may itself contain a comma: accept the whole value too.
     if (f.industry.length) {
       const tags = (c.tags || []).map((t) => t.toLowerCase());
-      const whole = String(a.industry).trim().toLowerCase();
-      if (!tags.includes(whole) && !f.industry.some((t) => tags.includes(t))) return false;
+      if (!f.industry.some((t) => tags.includes(t))) return false;
     }
     if (from != null || to != null) {
       const y = parseInt(c.year, 10);

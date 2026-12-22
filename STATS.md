@@ -4,11 +4,11 @@ _Auto-generated from the dataset on 2026-12-22._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,400** |
-| 🦄 Unicorns ($1B+) | **221** |
-| 💰 Exits | **2979** |
+| Total companies | **28,948** |
+| 🦄 Unicorns ($1B+) | **229** |
+| 💰 Exits | **3145** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,115** |
+| 👤 Founder profiles | **23,604** |
 | Current session | **0** |
 
 ## By source
@@ -19,14 +19,27 @@ _Auto-generated from the dataset on 2026-12-22._
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | 500 | 2,244 |
+| cdl | 1,923 |
 | antler | 1,119 |
+| startx | 875 |
 | sosv | 793 |
 | ef | 546 |
+| parallel18 | 526 |
 | alchemist | 515 |
+| era | 384 |
+| seedcamp | 326 |
 | speedrun | 323 |
+| startmate | 317 |
+| startupwiseguys | 305 |
+| jstartup | 267 |
 | itucekirdek | 229 |
+| iterative | 199 |
 | sparklabs | 187 |
+| surge | 149 |
+| astanahub | 122 |
 | founderinstitute | 101 |
+| platanus | 93 |
+| baobab | 62 |
 
 ## Companies by first session year
 
@@ -41,45 +54,45 @@ _Auto-generated from the dataset on 2026-12-22._
 2004  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 2005  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 9
 2006  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 19
-2007  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 47
-2008  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 54
-2009  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 65
-2010  ██░░░░░░░░░░░░░░░░░░░░░░░░░░ 160
-2011  ████░░░░░░░░░░░░░░░░░░░░░░░░ 265
-2012  ██████░░░░░░░░░░░░░░░░░░░░░░ 380
-2013  ██████░░░░░░░░░░░░░░░░░░░░░░ 375
-2014  ████████░░░░░░░░░░░░░░░░░░░░ 518
-2015  ███████████░░░░░░░░░░░░░░░░░ 755
-2016  ████████████░░░░░░░░░░░░░░░░ 824
-2017  █████████████░░░░░░░░░░░░░░░ 890
-2018  ██████████████░░░░░░░░░░░░░░ 960
-2019  █████████████████░░░░░░░░░░░ 1149
-2020  ██████████████████░░░░░░░░░░ 1219
-2021  ███████████████████████░░░░░ 1522
-2022  ██████████████████████████░░ 1698
-2023  ███████████████████████████░ 1791
-2024  ████████████████████████████ 1858
-2025  ██████████████████████░░░░░░ 1431
-2026  ███████████████████░░░░░░░░░ 1258
-2027  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 37
+2007  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 49
+2008  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 57
+2009  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 71
+2010  ██░░░░░░░░░░░░░░░░░░░░░░░░░░ 162
+2011  ███░░░░░░░░░░░░░░░░░░░░░░░░░ 278
+2012  █████░░░░░░░░░░░░░░░░░░░░░░░ 416
+2013  █████░░░░░░░░░░░░░░░░░░░░░░░ 411
+2014  ███████░░░░░░░░░░░░░░░░░░░░░ 560
+2015  ██████████░░░░░░░░░░░░░░░░░░ 829
+2016  ███████████░░░░░░░░░░░░░░░░░ 922
+2017  █████████████░░░░░░░░░░░░░░░ 1063
+2018  ███████████████░░░░░░░░░░░░░ 1201
+2019  ██████████████████░░░░░░░░░░ 1425
+2020  ███████████████████░░░░░░░░░ 1532
+2021  ████████████████████████░░░░ 1905
+2022  ███████████████████████████░ 2154
+2023  ████████████████████████████ 2257
+2024  ████████████████████████████ 2248
+2025  ██████████████████████░░░░░░ 1797
+2026  █████████████████░░░░░░░░░░░ 1381
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 37
 ```
 
 ## Top countries
-1. **United States** — 12223
-2. **Japan** — 2851
-3. **United Kingdom** — 1236
-4. **Canada** — 826
-5. **India** — 520
-6. **Singapore** — 487
-7. **Germany** — 390
-8. **France** — 371
-9. **South Korea** — 365
-10. **Turkey** — 272
-11. **Israel** — 247
-12. **Australia** — 237
-13. **Mexico** — 225
-14. **United Arab Emirates** — 171
-15. **Netherlands** — 135
+1. **United States** — 12496
+2. **Japan** — 3123
+3. **United Kingdom** — 1298
+4. **Canada** — 920
+5. **India** — 531
+6. **Singapore** — 509
+7. **Germany** — 399
+8. **France** — 384
+9. **South Korea** — 367
+10. **Turkey** — 280
+11. **Israel** — 249
+12. **Mexico** — 249
+13. **Australia** — 245
+14. **United Arab Emirates** — 172
+15. **Italy** — 159
 
 ## Top cities
 1. **Tokyo** — 2880
@@ -102,40 +115,40 @@ _Auto-generated from the dataset on 2026-12-22._
 1. **Plug and Play** — 5668
 2. **500 Global** — 1403
 3. **Antler** — 1119
-4. **Entrepreneur First** — 546
-5. **YC Winter 2022** — 401
-6. **YC Summer 2021** — 390
-7. **YC Winter 2021** — 337
-8. **Techstars New York City Accelerator** — 279
-9. **YC Winter 2023** — 275
-10. **YC Summer 2024** — 251
-11. **YC Winter 2024** — 250
-12. **YC Fall 2026** — 243
-13. **Techstars Boston Accelerator** — 240
-14. **YC Summer 2022** — 235
-15. **YC Winter 2020** — 229
+4. **StartX** — 875
+5. **Entrepreneur First** — 546
+6. **Creative Destruction Lab Toronto** — 496
+7. **parallel18** — 455
+8. **YC Winter 2022** — 401
+9. **YC Summer 2021** — 390
+10. **YC Winter 2021** — 337
+11. **Seedcamp** — 326
+12. **Techstars New York City Accelerator** — 279
+13. **YC Winter 2023** — 275
+14. **J-Startup** — 267
+15. **Creative Destruction Lab Vancouver** — 264
 
 ## Top industries
-1. **Fintech** — 2968
-2. **AI** — 1991
-3. **SaaS** — 1769
+1. **Fintech** — 3162
+2. **AI** — 2453
+3. **SaaS** — 2028
 4. **Artificial intelligence and machine learning** — 1685
-5. **Mobile** — 1164
-6. **Consumer** — 1139
-7. **Healthcare** — 1024
-8. **Infrastructure** — 787
-9. **Developer Tools** — 763
-10. **Industrials** — 721
-11. **Health & Longevity** — 660
-12. **Engineering, Product and Design** — 641
-13. **Insurtech** — 557
-14. **Climate tech** — 540
-15. **Health** — 537
-16. **Healthtech** — 489
-17. **Deeptech** — 482
-18. **Energy** — 474
-19. **E-commerce** — 473
-20. **Brand & Retail** — 439
+5. **Consumer** — 1293
+6. **Mobile** — 1165
+7. **Healthcare** — 1043
+8. **Health** — 893
+9. **Developer Tools** — 795
+10. **Infrastructure** — 787
+11. **Industrials** — 721
+12. **Health & Longevity** — 660
+13. **Engineering, Product and Design** — 641
+14. **Energy** — 618
+15. **E-commerce** — 583
+16. **Healthtech** — 563
+17. **Insurtech** — 557
+18. **Climate tech** — 540
+19. **Enterprise** — 523
+20. **Deeptech** — 493
 
 ## By region
 1. **Americas** — 5697

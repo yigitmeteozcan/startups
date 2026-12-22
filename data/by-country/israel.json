@@ -1252,7 +1252,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/tutoit",
-      "twitter": "https://twitter.com/",
+      "twitter": "",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/tuto"
     },
@@ -3246,7 +3246,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/vertearth",
-      "twitter": "https://twitter.com/",
+      "twitter": "",
       "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/vert-d62b"
     },
@@ -3422,8 +3422,8 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/silverback.ai",
-      "twitter": "https://twitter.com/",
-      "facebook": "https://facebook.com/profile.php",
+      "twitter": "",
+      "facebook": "",
       "crunchbase": "https://crunchbase.com/organization/silverback-ai"
     },
     "extra": {
@@ -8855,7 +8855,9 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9372,7 +9374,9 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": [],
+    "alsoIn": [
+      "cdl"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10963,5 +10967,85 @@
     "extra": {},
     "country": "Israel",
     "alsoIn": []
+  },
+  {
+    "id": "cdl-gigablue",
+    "source": "cdl",
+    "name": "Gigablue",
+    "description": "Gigablue’s marine carbon dioxide removal (mCDR) technology marks a significant breakthrough in combating climate change. By utilizing geo-targeted particles, Gigablue stimulates phytoplankton growth for effective carbon fixation, while its controlled gravity core ensures responsible deep ocean sequestration. This process ensures that the carbon is sequestered for thousands of years, contributing to global carbon reduction goals in a scalable and environmentally friendly manner.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/01/Gigablue-CDL.jpg",
+    "website": "https://www.gigablue.co/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/gigablue/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Carbon Removal"
+    ],
+    "year": 2024,
+    "program": "Creative Destruction Lab Global",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "cdl-pathkeeper-surgical",
+    "source": "cdl",
+    "name": "PathKeeper Surgical",
+    "description": "PathKeeper Surgical has developed a purpose-built novel spine navigation system for spinal surgeries using AI and proprietary 3D camera technology. The aim of spinal procedures is to place a screw in the pedicle, which required mm-level accuracy. The spinal surgery market is rapidly growing yet spine surgery success rates can be as low as 70% due to the lack of real-time navigation. PathKeeper’s system offers real-time tracking of both patient anatomy and surgical tools with sub-millimetre accuracy, 5-10x the accuracy of the best competitor system.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2021/06/Pathkeeper-CDL-Alumni.jpg",
+    "website": "https://www.path-keeper.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/pathkeeper-surgical/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": 2020,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

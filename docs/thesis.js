@@ -114,6 +114,8 @@
     $("to-explorer").classList.toggle("off", empty);
     $("to-funds").hidden = !t.themes.length && !t.places.length && !t.stages.length;
     $("to-funds").href = `investors.html${q}`;
+    $("to-scout").hidden = $("to-funds").hidden;
+    $("to-scout").href = `scout.html?${new URLSearchParams({ mode: "startups", for: M.describe(t) })}`;
     $("btn-link").disabled = empty;
     follow.disabled = empty;
     follow.draw();
