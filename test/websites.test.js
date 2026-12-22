@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, belongs } = require('../src/websites');
+const { checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, belongs, sameStartup } = require('../src/websites');
 
 const DAY = 86400000;
 const NOW = Date.parse('2026-12-22T00:00:00Z');
@@ -124,6 +124,15 @@ test('on the companies: blanks are filled, nothing is replaced', () => {
   const moved = company({});
   applyWebsites([moved], { 'acme.io': { at: '2026-12-22', s: 'moved', to: 'bigco.com', li: 'https://www.linkedin.com/company/acme' } });
   assert.deepEqual([moved.websiteStatus, moved.websiteMovedTo, moved.social.linkedin, moved.website], ['moved', 'bigco.com', undefined, 'https://acme.io']);
+});
+
+test('a new address of its own is not a sale', () => {
+  const same = (name, website, to) => sameStartup(to, { name, website });
+  for (const [n, w, to] of [['Certa', 'https://getcerta.com', 'certa.ai'], ['Zeno Power Systems', 'https://zenopowersystems.com', 'zenopower.com'], ['EMA', 'https://emaapp.co', 'emahealth.ai'], ['Wunder', 'https://wewunder.com', 'wunderpower.com']]) assert.equal(same(n, w, to), true, to);
+  for (const [n, w, to] of [['Alyne', 'https://alyne.com', 'mitratech.com'], ['Cobalt', 'https://cobalt.pe', 'factset.com'], ['Tred', 'https://tred.com', 'autotrader.com'], ['Nagish', 'https://talknagish.com', 'rylo.com']]) assert.equal(same(n, w, to), false, to);
+  const c = company({ name: 'Certa', website: 'https://getcerta.com' });
+  applyWebsites([c], { 'getcerta.com': { at: '2026-12-22', s: 'moved', to: 'certa.ai', li: 'https://www.linkedin.com/company/certa' } });
+  assert.deepEqual([c.websiteStatus, c.websiteMovedTo, c.social.linkedin], ['ok', 'certa.ai', 'https://www.linkedin.com/company/certa']);
 });
 
 test('names: base domains and whose profile it is', () => {

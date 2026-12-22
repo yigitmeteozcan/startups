@@ -42,6 +42,18 @@ const DOMAINS = new Set(
     // Security
     '1password.com', 'snyk.io', 'wiz.io', 'abnormalsecurity.com', 'material.security',
     'vanta.com', 'drata.com', 'socure.com', 'checkr.com',
+    // Accelerator companies that passed $1B in a round, a sale or on the stock market
+    'algolia.com', 'front.com', 'ironcladapp.com', 'podium.com', 'people.ai', 'gem.com', 'pave.com',
+    'ziphq.com', 'posthog.com', 'go1.com', 'talkdesk.com', 'lucid.co', 'sift.com', 'veriff.com',
+    'snapdocs.com', 'zenefits.com', 'humaninterest.com', 'smartasset.com', 'newfront.com', 'bird.com',
+    'kalshi.com', 'tryjeeves.com', 'groww.in', 'xendit.co', 'ajaib.co.id', 'wave.com', 'opensea.io',
+    'legora.com', 'lovable.dev', 'decagon.ai', 'happyrobot.ai', 'standard.ai', 'mashgin.com',
+    'clipboardworks.com', 'flocksafety.com', 'equipmentshare.com', 'nowports.com', 'zeptonow.com',
+    'goatgroup.com', 'grubmarket.com', 'carousell.sg', 'carousell.com', 'udemy.com', 'getcruise.com',
+    'matterport.com', 'embarktrucks.com', 'relativityspace.com', 'astranis.com', 'boomsupersonic.com',
+    'helionenergy.com', 'oklo.com', 'rigetti.com', 'geckorobotics.com', 'formlabs.com', 'solugen.com',
+    'ginkgobioworks.com', 'billiontoone.com', 'athelas.com', 'opentrons.com', 'upsidefoods.com',
+    'perfectdayfoods.com', 'notco.ai',
     // Other notable
     'rappi.com', 'truebill.com', 'mux.com',
   ].map((d) => d.toLowerCase())

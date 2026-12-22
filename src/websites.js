@@ -210,13 +210,14 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
       out.to = host.replace(/^www\./, '');
       if (brand(host) !== brand(from)) out.s = 'moved';
     }
+    // Kept for a site that moved too: it may be the same startup under a new name.
+    const li = onlyProfile(html, 'linkedin');
+    const x = onlyProfile(html, 'twitter');
+    const mail = mailbox(html, [from, host]);
+    if (li) out.li = li;
+    if (x) out.x = x;
+    if (mail) out.mail = mail;
     if (out.s === 'ok') {
-      const li = onlyProfile(html, 'linkedin');
-      const x = onlyProfile(html, 'twitter');
-      const mail = mailbox(html, [from, host]);
-      if (li) out.li = li;
-      if (x) out.x = x;
-      if (mail) out.mail = mail;
       const text = want.description ? metaDescription(html) : '';
       if (text.length >= 20) out.d = text.slice(0, 400);
     }
@@ -305,6 +306,14 @@ function belongs(url, c) {
 }
 function decodeURIComponentSafe(s) { try { return decodeURIComponent(s); } catch (_) { return s; } }
 
+// getcerta.com -> certa.ai, kiddowear.com -> kiddo.health: the startup's own new
+// address, not a buyer's.
+const plain = (s) => letters(s).replace(/^(get|try|use|join|hey|my|we|go|the|with|hello|wear|on)(?=.{3})/, '').replace(/(?<=.{3})(hq|app|labs?|tech|technologies|systems|inc|io|ai|co|health|team|official|global)$/, '');
+function sameStartup(host, c) {
+  const to = plain(brand(host));
+  return [c.name, brand(domainOf(c.website))].map(plain).some((n) => n.length > 1 && (n === to || (Math.min(n.length, to.length) >= 4 && (n.includes(to) || to.includes(n) || n.slice(0, 5) === to.slice(0, 5)))));
+}
+
 // Changes `companies` in place. Only blanks are filled; what a portfolio says
 // about a startup is never replaced by what we found.
 function applyWebsites(companies, state) {
@@ -314,11 +323,12 @@ function applyWebsites(companies, state) {
     for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
     const r = own.has(c) && state[own.get(c)];
     if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
-    c.websiteStatus = r.s;
+    const status = r.s === 'moved' && sameStartup(r.to, c) ? 'ok' : r.s;
+    c.websiteStatus = status;
     c.websiteCheckedAt = r.at;
     count.status++;
     if (r.to) c.websiteMovedTo = r.to;
-    if (r.s !== 'ok') continue;
+    if (status !== 'ok') continue;
     c.social = c.social || {};
     if (r.li && !c.social.linkedin && belongs(r.li, c)) { c.social.linkedin = r.li; count.linkedin++; }
     if (r.x && !c.social.twitter && belongs(r.x, c)) { c.social.twitter = r.x; count.twitter++; }
@@ -341,4 +351,4 @@ function saveWebsites(rootDir, state) {
   fs.writeFileSync(file, `{\n${Object.keys(state).sort().map((k) => `${JSON.stringify(k)}:${JSON.stringify(state[k])}`).join(',\n')}\n}\n`);
 }
 
-module.exports = { checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, loadWebsites, saveWebsites };
+module.exports = { checkSite, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
