@@ -777,7 +777,26 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-03-01",
+        "stage": "Debt",
+        "amountEur": null,
+        "investors": [
+          "Liberty Global Ventures",
+          "Techstars"
+        ],
+        "url": "https://funding.tech.eu/deals/68E25F1E-39E5-48FD-A823-08D91092C887"
+      },
+      {
+        "date": "2015-04-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B246CD70-B251-4CAD-A824-08D91092C887"
+      }
+    ]
   },
   {
     "id": "techstars-urban-data-eye",
@@ -2897,9 +2916,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Gustaf Alstromer",
-    "newSince": "2026-12-03",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "newSince": "2026-12-03"
   },
   {
     "id": "antler-tint-biotech",
@@ -3309,7 +3328,16 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2015-10-01",
+        "stage": "",
+        "amountEur": 260000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/A368A1E6-9793-4197-B5E4-08D91092C887"
+      }
+    ]
   },
   {
     "id": "alchemist-zapiens",
@@ -4006,7 +4034,44 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 1011000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://funding.tech.eu/deals/A65A8CEB-9DE3-4FED-CF84-08D91092C887"
+      },
+      {
+        "date": "2016-08-01",
+        "stage": "Seed",
+        "amountEur": 900000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://funding.tech.eu/deals/06363E95-B411-47FA-CF82-08D91092C887"
+      },
+      {
+        "date": "2015-01-01",
+        "stage": "Seed",
+        "amountEur": 400000,
+        "investors": [
+          "ENISA",
+          "Plug and Play Spain"
+        ],
+        "url": "https://funding.tech.eu/deals/15D7E344-577F-42BB-CF83-08D91092C887"
+      },
+      {
+        "date": "2014-09-01",
+        "stage": "Seed",
+        "amountEur": 500000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/635AEA03-395F-4E1B-CF81-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-weecover",
@@ -4405,7 +4470,19 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-04-01",
+        "stage": "",
+        "amountEur": 1900000,
+        "investors": [
+          "Encomenda VC",
+          "Lánzame Capital SL"
+        ],
+        "url": "https://funding.tech.eu/deals/446B0E9E-FF67-40FF-DB53-08D91092C887"
+      }
+    ]
   },
   {
     "id": "plugandplay-bildia",
@@ -6155,7 +6232,20 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-07-15",
+        "stage": "",
+        "amountEur": 8201610,
+        "investors": [
+          "AENU",
+          "HAX/SOSV",
+          "Union Square Ventures (USV)"
+        ],
+        "url": "https://funding.tech.eu/deals/4364C954-DE21-4194-859E-D01036DCC870"
+      }
+    ]
   },
   {
     "id": "sosv-moirai-biodesign",
@@ -7927,7 +8017,12 @@
         ],
         "url": "https://funding.tech.eu/deals/A2ABFBBC-F3AE-45CA-943A-A84DE74D01A2"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 2
+    }
   },
   {
     "id": "eic-saalg-geomechanics",
@@ -16309,7 +16404,12 @@
         "investors": [],
         "url": "https://funding.tech.eu/deals/042B4D44-5DF0-483E-BE5A-08D91092C887"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "id": "eic-terrain-technologies",

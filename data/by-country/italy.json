@@ -6612,7 +6612,7 @@
     "programSlugs": [
       "startupwiseguys"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -8446,7 +8446,12 @@
         ],
         "url": "https://funding.tech.eu/deals/05D4530B-6596-4933-B9EE-4C8C05451E0B"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "eic-fluid-wire-robotics",

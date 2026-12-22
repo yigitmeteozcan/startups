@@ -118,7 +118,7 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 7 | 2.1% | 2 | 7 | United Kingdom | 2007–2026 | 0 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | 0 | 0.0% | 0 | 12 | United States | 2018–2026 | 656 |
 | [Startmate](https://www.startmate.com/portfolio) | 317 | 6 | 1.9% | 0 | 4 | United States | 2017–2026 | 387 |
-| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | 25 | 8.2% | 0 | 39 | Estonia | 2012–2023 | 0 |
+| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | 26 | 8.5% | 0 | 39 | Estonia | 2012–2023 | 0 |
 | [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | 25 | 9.4% | 0 | 1 | Japan | — | 0 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | 0 | 0.0% | 0 | 1 | Turkey | — | 0 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | 1 | 0.5% | 0 | 8 | Singapore | 2020–2026 | 0 |
@@ -139,7 +139,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 - **682** accelerator programs / cohorts
 - **708** industry verticals
 - **125** countries · **104** world regions, across **31** cohort years
-- 🦄 **229** unicorns · 💰 **3,147** exits · 🌱 **29** B Corps · 👤 **23,604** founder profiles
+- 🦄 **229** unicorns · 💰 **3,148** exits · 🌱 **29** B Corps · 👤 **23,604** founder profiles
 - 📦 **191** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
@@ -147,10 +147,10 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | Source | Companies | Status | Last live fetch |
 |---|---|---|---|
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | ✅ live | 2026-12-22 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ✅ live | 2026-12-22 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2026-12-22 |
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-22 |
 | [500 Global](https://500.co/portfolio) | 2,244 | ✅ live | 2026-12-22 |
-| [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,213 | ⚠️ cached | unknown |
+| [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,213 | ✅ live | 2026-12-22 |
 | [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2026-12-22 |
 | [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-22 |
 | [StartX](https://startx.com/companies) | 876 | ✅ live | 2026-12-22 |
@@ -159,7 +159,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-22 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | ⚠️ cached | 2026-12-16 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | ✅ live | 2026-12-22 |
-| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ⚠️ cached | 2026-12-22 |
+| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ✅ live | 2026-12-22 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-22 |
 | [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2026-12-22 |
 | [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-22 |
@@ -252,7 +252,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🌱 Early projects: hackathon winners and new launches
 
-[773 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,943 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
+[774 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,943 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
@@ -1813,8 +1813,8 @@ https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/
 | Startup Wise Guys SaaS Milan 2023 | 9 | [`by-program/startup-wise-guys-saas-milan-2023.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/startup-wise-guys-saas-milan-2023.json) |
 | Surge 01 | 9 | [`by-program/surge-01.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/surge-01.json) |
 | Surge 09 | 9 | [`by-program/surge-09.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/surge-09.json) |
-| Platanus 2024-1 | 9 | [`by-program/platanus-2024-1.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/platanus-2024-1.json) |
 | Platanus 2022-2 | 9 | [`by-program/platanus-2022-2.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/platanus-2022-2.json) |
+| Platanus 2024-1 | 9 | [`by-program/platanus-2024-1.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/platanus-2024-1.json) |
 | Nike+ Accelerator, powered by Techstars | 8 | [`by-program/nike-accelerator-powered-by-techstars.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/nike-accelerator-powered-by-techstars.json) |
 | YC Summer 2005 | 8 | [`by-program/yc-summer-2005.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/yc-summer-2005.json) |
 | GA 34 | 8 | [`by-program/ga-34.json`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/by-program/ga-34.json) |

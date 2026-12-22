@@ -2935,7 +2935,18 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "ankra.ai"
+    "websiteMovedTo": "ankra.ai",
+    "rounds": [
+      {
+        "date": "2023-10-19",
+        "stage": "Pre-Seed",
+        "amountEur": 1100000,
+        "investors": [
+          "SuperSeed Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D3C0B933-8E10-4960-AADE-82E846584BEC"
+      }
+    ]
   },
   {
     "id": "techstars-whitebalance",
@@ -55389,7 +55400,19 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "rounds": [
+      {
+        "date": "2022-11-02",
+        "stage": "",
+        "amountEur": 152114,
+        "investors": [
+          "EPFL Startup Unit",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/C4954766-BD14-46C1-8D9B-3E5C165970B7"
+      }
+    ]
   },
   {
     "id": "yc-apply-design",
@@ -86268,7 +86291,20 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-07-15",
+        "stage": "",
+        "amountEur": 8201610,
+        "investors": [
+          "AENU",
+          "HAX/SOSV",
+          "Union Square Ventures (USV)"
+        ],
+        "url": "https://funding.tech.eu/deals/4364C954-DE21-4194-859E-D01036DCC870"
+      }
+    ]
   },
   {
     "id": "sosv-trikl",
@@ -88507,6 +88543,29 @@
     "country": "Estonia",
     "alsoIn": [
       "500"
+    ],
+    "rounds": [
+      {
+        "date": "2022-10-26",
+        "stage": "Seed",
+        "amountEur": 13000000,
+        "investors": [
+          "500 Emerging Europe",
+          "Blockchain Founders Fund",
+          "Circle Ventures",
+          "Coinbase Ventures",
+          "FTX",
+          "Hard Yaka",
+          "Kabbage",
+          "NGC Ventures",
+          "Signum Capital",
+          "Solana Ventures",
+          "Stellar Development Foundation",
+          "United Overseas Bank",
+          "Venture Management"
+        ],
+        "url": "https://funding.tech.eu/deals/9940B05A-FC39-4E4F-BBF5-B1DF7D7ACC90"
+      }
     ]
   },
   {
@@ -99083,7 +99142,26 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-09-27",
+        "stage": "",
+        "amountEur": 3629200,
+        "investors": [
+          "20VC",
+          "Cocoa VC",
+          "Fj Labs",
+          "Flexport",
+          "Giant Ventures",
+          "Oscar Pierre",
+          "Seedcamp",
+          "Sir Richard Branson’s family",
+          "Steve O’Hear"
+        ],
+        "url": "https://funding.tech.eu/deals/4FDBABA3-5EA4-4DDA-BB71-B5034AD5FA4C"
+      }
+    ]
   },
   {
     "id": "seedcamp-autone",
@@ -99118,11 +99196,11 @@
     "extra": {
       "country": ""
     },
+    "status": "acquired",
     "country": "United Kingdom",
     "alsoIn": [
       "yc"
     ],
-    "status": "acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -102250,7 +102328,7 @@
     "programSlugs": [
       "startupwiseguys"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -104943,6 +105021,176 @@
     "alsoIn": []
   },
   {
+    "id": "platanus-lokal",
+    "source": "platanus",
+    "name": "Lokal",
+    "description": "En Lokal estamos convencidos de que el futuro del comercio es local. Nuestro objetivo es potenciar a los emprendedores locales para que persigan sus sueños, simplificando el proceso de venta y compra al por mayor, reuniendo marcas locales y tiendas en un solo lugar. De esta manera, construir un futuro donde todos en Latam puedan consumir productos creados por su comunidad, de manera sustentable y socialmente responsable.",
+    "logo": "",
+    "website": "https://somoslokal.cl",
+    "sourceUrl": "https://platan.us/startups/lokal",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-larnu",
+    "source": "platanus",
+    "name": "LarnU",
+    "description": "LarnU es una aplicación móvil y web en la cual aprenderás a programar de forma fácil y divertida. Esto lo logramos con nuestra metodología gamificada y efectiva de tan solo 5 minutos al día. Además contamos con un Bootcamp gamificado para los estudiantes que quieran convertirse en full stack developers y ser contratados.",
+    "logo": "",
+    "website": "https://www.larnu.com/",
+    "sourceUrl": "https://platan.us/startups/larnu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-carvuk",
+    "source": "platanus",
+    "name": "Carvuk",
+    "description": "Carvuk es una plataforma que le permite a los dueños de los autos hacerse cargo de su mantención, seguro, revisión, choques, lavados y mucho más, con la misma facilidad que piden comida por Rappi.",
+    "logo": "",
+    "website": "https://www.carvuk.com/",
+    "sourceUrl": "https://platan.us/startups/carvuk",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-fraccional",
+    "source": "platanus",
+    "name": "Fraccional",
+    "description": "Fraccional permite entrar al mercado inmobiliario por solo US$ 150, al facilitar que cualquier desarrollador inmobiliario venda por centímetros cuadrados. Creamos una solución Plug-and-play que fracciona propiedades con estructuras legales que la gente conoce, de la forma más simple posible.",
+    "logo": "",
+    "website": "https://fraccional.cl/",
+    "sourceUrl": "https://platan.us/startups/fraccional",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-appio",
+    "source": "platanus",
+    "name": "Appio",
+    "description": "Appio is an all-in-one platform that helps restaurants manage their online presence. We provide unlimited drivers for direct orders, improve WhatsApp sales, and centralize UberEats, Rappi, and Didi for better profits. Our SEO-optimized websites help restaurants rank high on Google. Our goal is to support small restaurants in Latin America by offering the same growth tools used by big chains like Starbucks and Domino's.",
+    "logo": "",
+    "website": "https://www.appio.ai/",
+    "sourceUrl": "https://platan.us/startups/fudata",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
     "id": "platanus-carttera",
     "source": "platanus",
     "name": "Carttera",
@@ -104977,13 +105225,13 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-crema",
+    "id": "platanus-partsflow",
     "source": "platanus",
-    "name": "Crema",
-    "description": "Crema es una cuenta bancaria y productos financieros sin fronteras para empleados y freelancers internacionales. Crema permite el talento recibir pagos internacionales y locales sin comisión directo a su cuenta Crema, hacer cashout en crypto, adelantar nómina y cobros de invoices, y acceder una línea de crédito, todo con una tarjeta en USD respaldada por MasterCard.",
+    "name": "Partsflow",
+    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
     "logo": "",
-    "website": "https://crema.cm",
-    "sourceUrl": "https://platan.us/startups/crema",
+    "website": "https://partsflow.ai",
+    "sourceUrl": "https://platan.us/startups/repartes",
     "location": "",
     "region": "",
     "subregion": "",
@@ -104999,27 +105247,59 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://linkedin.com/company/cremacm",
-      "twitter": "https://twitter.com/crema_latam",
+      "linkedin": "",
+      "twitter": "",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/crema-f067"
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-fiscoclic",
+    "source": "platanus",
+    "name": "Fiscoclic",
+    "description": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
+    "logo": "",
+    "website": "https://www.fiscoclic.mx/",
+    "sourceUrl": "https://platan.us/startups/fiscoclic",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
     },
     "extra": {
       "country": "Mexico"
     },
     "country": "Mexico",
-    "alsoIn": [
-      "techstars"
-    ]
+    "alsoIn": []
   },
   {
-    "id": "platanus-tiki",
+    "id": "platanus-bemmbo",
     "source": "platanus",
-    "name": "Tiki",
-    "description": "Tiki ayuda a las personas a invertir fácilmente en criptomonedas.",
+    "name": "Bemmbo",
+    "description": "Simplificamos los pagos y cobros de medianas y grandes empresas.",
     "logo": "",
-    "website": "https://tiki.cl/",
-    "sourceUrl": "https://platan.us/startups/tiki",
+    "website": "https://bemmbo.com/",
+    "sourceUrl": "https://platan.us/startups/bemmbo",
     "location": "",
     "region": "",
     "subregion": "",
@@ -105047,19 +105327,19 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-watermelon-tools",
+    "id": "platanus-vivvidero",
     "source": "platanus",
-    "name": "Watermelon Tools",
-    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
+    "name": "Vivvidero",
+    "description": "Ofrecemos una solución end to end que conecta productos y servicios para remodelar la vivienda en un plazo fijo y con un precio inamovible",
     "logo": "",
-    "website": "https://www.watermelontools.com/",
-    "sourceUrl": "https://platan.us/startups/watermelon-tools",
+    "website": "https://www.vivvidero.com",
+    "sourceUrl": "https://platan.us/startups/vivvidero",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [],
     "year": 2022,
-    "program": "Platanus 2022-1",
+    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -105081,13 +105361,13 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-divisso",
+    "id": "platanus-bircle",
     "source": "platanus",
-    "name": "Divisso",
-    "description": "Plataforma de inversión que facilita la compra de propiedades conectando personas con inmobiliarias y entidades financieras.",
+    "name": "Bircle",
+    "description": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
     "logo": "",
-    "website": "https://www.divisso.com",
-    "sourceUrl": "https://platan.us/startups/divisso",
+    "website": "https://bircle.ai/",
+    "sourceUrl": "https://platan.us/startups/bircle",
     "location": "",
     "region": "",
     "subregion": "",
@@ -105109,46 +105389,10 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Argentina"
     },
-    "country": "Chile",
+    "country": "Argentina",
     "alsoIn": []
-  },
-  {
-    "id": "platanus-mercately",
-    "source": "platanus",
-    "name": "Mercately",
-    "description": "Ayudamos a los negocios a vender más por aplicaciones de mensajería como WhatsApp.",
-    "logo": "",
-    "website": "https://mercately.com/",
-    "sourceUrl": "https://platan.us/startups/mercately",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/mercately",
-      "twitter": "https://twitter.com/mercately",
-      "facebook": "https://facebook.com/mercately/",
-      "crunchbase": "https://crunchbase.com/organization/mercately"
-    },
-    "extra": {
-      "country": "Ecuador"
-    },
-    "country": "Ecuador",
-    "alsoIn": [
-      "techstars"
-    ]
   },
   {
     "id": "platanus-bree",
@@ -105219,210 +105463,6 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-larnu",
-    "source": "platanus",
-    "name": "LarnU",
-    "description": "LarnU es una aplicación móvil y web en la cual aprenderás a programar de forma fácil y divertida. Esto lo logramos con nuestra metodología gamificada y efectiva de tan solo 5 minutos al día. Además contamos con un Bootcamp gamificado para los estudiantes que quieran convertirse en full stack developers y ser contratados.",
-    "logo": "",
-    "website": "https://www.larnu.com/",
-    "sourceUrl": "https://platan.us/startups/larnu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-partsflow",
-    "source": "platanus",
-    "name": "Partsflow",
-    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
-    "logo": "",
-    "website": "https://partsflow.ai",
-    "sourceUrl": "https://platan.us/startups/repartes",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-appio",
-    "source": "platanus",
-    "name": "Appio",
-    "description": "Appio is an all-in-one platform that helps restaurants manage their online presence. We provide unlimited drivers for direct orders, improve WhatsApp sales, and centralize UberEats, Rappi, and Didi for better profits. Our SEO-optimized websites help restaurants rank high on Google. Our goal is to support small restaurants in Latin America by offering the same growth tools used by big chains like Starbucks and Domino's.",
-    "logo": "",
-    "website": "https://www.appio.ai/",
-    "sourceUrl": "https://platan.us/startups/fudata",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-fraccional",
-    "source": "platanus",
-    "name": "Fraccional",
-    "description": "Fraccional permite entrar al mercado inmobiliario por solo US$ 150, al facilitar que cualquier desarrollador inmobiliario venda por centímetros cuadrados. Creamos una solución Plug-and-play que fracciona propiedades con estructuras legales que la gente conoce, de la forma más simple posible.",
-    "logo": "",
-    "website": "https://fraccional.cl/",
-    "sourceUrl": "https://platan.us/startups/fraccional",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-vivvidero",
-    "source": "platanus",
-    "name": "Vivvidero",
-    "description": "Ofrecemos una solución end to end que conecta productos y servicios para remodelar la vivienda en un plazo fijo y con un precio inamovible",
-    "logo": "",
-    "website": "https://www.vivvidero.com",
-    "sourceUrl": "https://platan.us/startups/vivvidero",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "country": "Colombia",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-wallstate",
-    "source": "platanus",
-    "name": "WallState",
-    "description": "WallState es una plataforma de inversión fácil en un portafolio de propiedades tokenizadas de todo el mundo. Gana por el arriendo y la plusvalía de todas las propiedades. Sin mínimos, sin letra chica y retira cuando quieras.",
-    "logo": "",
-    "website": "https://www.wallstate.cl/",
-    "sourceUrl": "https://platan.us/startups/wallstate",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
     "id": "platanus-pulso-escolar",
     "source": "platanus",
     "name": "Pulso Escolar",
@@ -105457,189 +105497,19 @@
     "alsoIn": []
   },
   {
-    "id": "platanus-trendi",
+    "id": "platanus-tiki",
     "source": "platanus",
-    "name": "Trendi",
-    "description": "El YC para los creadores: aceleramos la carrera de los creadores a través de un programa de educación y una comunidad.",
+    "name": "Tiki",
+    "description": "Tiki ayuda a las personas a invertir fácilmente en criptomonedas.",
     "logo": "",
-    "website": "https://jointrendi.com/",
-    "sourceUrl": "https://platan.us/startups/trendi",
+    "website": "https://tiki.cl/",
+    "sourceUrl": "https://platan.us/startups/tiki",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [],
     "year": 2022,
     "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-carvuk",
-    "source": "platanus",
-    "name": "Carvuk",
-    "description": "Carvuk es una plataforma que le permite a los dueños de los autos hacerse cargo de su mantención, seguro, revisión, choques, lavados y mucho más, con la misma facilidad que piden comida por Rappi.",
-    "logo": "",
-    "website": "https://www.carvuk.com/",
-    "sourceUrl": "https://platan.us/startups/carvuk",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-fiscoclic",
-    "source": "platanus",
-    "name": "Fiscoclic",
-    "description": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
-    "logo": "",
-    "website": "https://www.fiscoclic.mx/",
-    "sourceUrl": "https://platan.us/startups/fiscoclic",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "country": "Mexico",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-bircle",
-    "source": "platanus",
-    "name": "Bircle",
-    "description": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
-    "logo": "",
-    "website": "https://bircle.ai/",
-    "sourceUrl": "https://platan.us/startups/bircle",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "country": "Argentina",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-bemmbo",
-    "source": "platanus",
-    "name": "Bemmbo",
-    "description": "Simplificamos los pagos y cobros de medianas y grandes empresas.",
-    "logo": "",
-    "website": "https://bemmbo.com/",
-    "sourceUrl": "https://platan.us/startups/bemmbo",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "country": "Chile",
-    "alsoIn": []
-  },
-  {
-    "id": "platanus-lokal",
-    "source": "platanus",
-    "name": "Lokal",
-    "description": "En Lokal estamos convencidos de que el futuro del comercio es local. Nuestro objetivo es potenciar a los emprendedores locales para que persigan sus sueños, simplificando el proceso de venta y compra al por mayor, reuniendo marcas locales y tiendas en un solo lugar. De esta manera, construir un futuro donde todos en Latam puedan consumir productos creados por su comunidad, de manera sustentable y socialmente responsable.",
-    "logo": "",
-    "website": "https://somoslokal.cl",
-    "sourceUrl": "https://platan.us/startups/lokal",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": 2022,
-    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -105695,6 +105565,76 @@
     "alsoIn": []
   },
   {
+    "id": "platanus-mercately",
+    "source": "platanus",
+    "name": "Mercately",
+    "description": "Ayudamos a los negocios a vender más por aplicaciones de mensajería como WhatsApp.",
+    "logo": "",
+    "website": "https://mercately.com/",
+    "sourceUrl": "https://platan.us/startups/mercately",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/mercately",
+      "twitter": "https://twitter.com/mercately",
+      "facebook": "https://facebook.com/mercately/",
+      "crunchbase": "https://crunchbase.com/organization/mercately"
+    },
+    "extra": {
+      "country": "Ecuador"
+    },
+    "country": "Ecuador",
+    "alsoIn": [
+      "techstars"
+    ]
+  },
+  {
+    "id": "platanus-watermelon-tools",
+    "source": "platanus",
+    "name": "Watermelon Tools",
+    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
+    "logo": "",
+    "website": "https://www.watermelontools.com/",
+    "sourceUrl": "https://platan.us/startups/watermelon-tools",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "country": "Colombia",
+    "alsoIn": []
+  },
+  {
     "id": "platanus-brolly",
     "source": "platanus",
     "name": "Brolly",
@@ -105726,6 +105666,144 @@
       "country": "Chile"
     },
     "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-crema",
+    "source": "platanus",
+    "name": "Crema",
+    "description": "Crema es una cuenta bancaria y productos financieros sin fronteras para empleados y freelancers internacionales. Crema permite el talento recibir pagos internacionales y locales sin comisión directo a su cuenta Crema, hacer cashout en crypto, adelantar nómina y cobros de invoices, y acceder una línea de crédito, todo con una tarjeta en USD respaldada por MasterCard.",
+    "logo": "",
+    "website": "https://crema.cm",
+    "sourceUrl": "https://platan.us/startups/crema",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/cremacm",
+      "twitter": "https://twitter.com/crema_latam",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/crema-f067"
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": [
+      "techstars"
+    ]
+  },
+  {
+    "id": "platanus-wallstate",
+    "source": "platanus",
+    "name": "WallState",
+    "description": "WallState es una plataforma de inversión fácil en un portafolio de propiedades tokenizadas de todo el mundo. Gana por el arriendo y la plusvalía de todas las propiedades. Sin mínimos, sin letra chica y retira cuando quieras.",
+    "logo": "",
+    "website": "https://www.wallstate.cl/",
+    "sourceUrl": "https://platan.us/startups/wallstate",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-divisso",
+    "source": "platanus",
+    "name": "Divisso",
+    "description": "Plataforma de inversión que facilita la compra de propiedades conectando personas con inmobiliarias y entidades financieras.",
+    "logo": "",
+    "website": "https://www.divisso.com",
+    "sourceUrl": "https://platan.us/startups/divisso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "country": "Chile",
+    "alsoIn": []
+  },
+  {
+    "id": "platanus-trendi",
+    "source": "platanus",
+    "name": "Trendi",
+    "description": "El YC para los creadores: aceleramos la carrera de los creadores a través de un programa de educación y una comunidad.",
+    "logo": "",
+    "website": "https://jointrendi.com/",
+    "sourceUrl": "https://platan.us/startups/trendi",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
     "alsoIn": []
   },
   {
@@ -111119,7 +111197,12 @@
         ],
         "url": "https://funding.tech.eu/deals/D3111E48-150C-4EDD-A2EC-3857F6819B9C"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "id": "eic-aldoria",
@@ -113364,7 +113447,12 @@
         ],
         "url": "https://funding.tech.eu/deals/A2ABFBBC-F3AE-45CA-943A-A84DE74D01A2"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 2
+    }
   },
   {
     "id": "eic-agade",
@@ -117091,7 +117179,99 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-07-28",
+        "stage": "",
+        "amountEur": 19442245,
+        "investors": [
+          "DaVita",
+          "EQT Life Sciences",
+          "European Innovation Council (EIC)",
+          "existing shareholders",
+          "Horizon 3 Healthcare",
+          "Invest-NL",
+          "VI Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/2D23937F-B0A4-4E25-8E05-9095F17D54A9"
+      },
+      {
+        "date": "2023-08-14",
+        "stage": "",
+        "amountEur": 12500000,
+        "investors": [
+          "European Innovation Council (EIC) Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/DD529B72-2338-4A64-899F-F6E386B6DBF8"
+      },
+      {
+        "date": "2023-02-23",
+        "stage": "Series D+",
+        "amountEur": 32000000,
+        "investors": [
+          "DaVita Venture Group",
+          "EQT Life Sciences",
+          "Grand Pharma",
+          "international investors",
+          "Invest-NL"
+        ],
+        "url": "https://funding.tech.eu/deals/00E20B4D-F270-4AE9-8588-5EF43650BD56"
+      },
+      {
+        "date": "2022-08-09",
+        "stage": "Series D+",
+        "amountEur": 15000000,
+        "investors": [
+          "Grand Pharmaceutical Group"
+        ],
+        "url": "https://funding.tech.eu/deals/19BB0CE5-AA3A-4D67-A3C1-7381A297E7CA"
+      },
+      {
+        "date": "2021-11-29",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/BF5DDFB2-098F-40EE-81FE-597786500102"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series D+",
+        "amountEur": 10500000,
+        "investors": [
+          "LSP"
+        ],
+        "url": "https://funding.tech.eu/deals/A978FC86-2147-4B27-E2DE-08D91092C887"
+      },
+      {
+        "date": "2017-11-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/3B86D3C5-71C5-41A3-E2DC-08D91092C887"
+      },
+      {
+        "date": "2017-04-01",
+        "stage": "Series C",
+        "amountEur": 45000000,
+        "investors": [
+          "Ysios Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/D61618C3-9A67-469B-E2DD-08D91092C887"
+      },
+      {
+        "date": "2014-12-01",
+        "stage": "Series B",
+        "amountEur": 27237042,
+        "investors": [
+          "Life Sciences Partners",
+          "VI Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/9A8BEC27-0B15-4068-E2DB-08D91092C887"
+      }
+    ]
   },
   {
     "id": "eic-treble-technologies",
