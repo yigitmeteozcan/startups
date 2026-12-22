@@ -12269,15 +12269,16 @@
     "id": "yc-authologic",
     "source": "yc",
     "name": "Authologic",
-    "description": "Stripe for online identity verification",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c3450b6c428a44cabbdb63fad99fdd8860317192.png",
+    "description": "eID-native identity infrastructure for regulated businesses",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a33654fc79a8d450fc1116e2a0a8b13040c14e60.png",
     "website": "https://authologic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/authologic",
     "location": "Warsaw, Masovian Voivodeship, Poland; Remote",
     "region": "Poland",
     "subregion": "",
     "tags": [
-      "Engineering, Product and Design"
+      "Engineering, Product and Design",
+      "Compliance"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -14360,6 +14361,61 @@
     },
     "extra": {},
     "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "yc-groundbox",
+    "source": "yc",
+    "name": "Groundbox",
+    "description": "GitHub Actions runners: 70% less than GitHub, about twice as fast",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b885e9f1b9ca3d406ceb5c376fe5a3be8001b94d.png",
+    "website": "https://groundbox.dev",
+    "sourceUrl": "https://www.ycombinator.com/companies/groundbox",
+    "location": "San Francisco, CA, USA; Remote",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Developer Tools"
+    ],
+    "year": 2022,
+    "program": "YC Winter 2022",
+    "programSlugs": [
+      "yc-winter-2022"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "EXO Freight",
+      "Super Send",
+      "SuperSend",
+      "Ranla",
+      "Groundmail"
+    ],
+    "founders": [
+      {
+        "name": "Kurtis Tryber",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/kurtistryber",
+        "bio": "Founder of Groundbox (faster, cheaper GitHub Actions runners) and Groundmail (email for apps and agents). Also building SuperSend. Previously founded Power Only Transit in 2013, spent 2.5 years at Parade, then started EXO Freight, a digital marketplace for open deck freight. Began as an Air Traffic Controller in the US Air Force.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4ec480f666ae321352fa6b9f9f73435a2e289155.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2026-12-22",
+    "country": "United States",
     "alsoIn": []
   },
   {
@@ -20405,7 +20461,7 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "active",
+    "status": "inactive",
     "teamSize": 2,
     "isHiring": false,
     "stage": "Early",
@@ -23873,7 +23929,7 @@
     "status": "active",
     "teamSize": 95,
     "isHiring": true,
-    "stage": "Early",
+    "stage": "Growth",
     "founders": [
       {
         "name": "Camila Zancanella",
@@ -30372,7 +30428,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Keystone"

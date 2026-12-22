@@ -1,26 +1,26 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-21._
+_Auto-generated from the dataset on 2026-12-22._
 
 | Metric | Count |
 |---|---|
-| Total companies | **23,398** |
+| Total companies | **23,400** |
 | 🦄 Unicorns ($1B+) | **123** |
 | 💰 Exits | **2952** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **22,125** |
+| 👤 Founder profiles | **22,126** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,466 |
+| yc | 6,467 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | 500 | 2,244 |
 | antler | 1,119 |
-| sosv | 792 |
+| sosv | 793 |
 | ef | 546 |
 | alchemist | 515 |
 | speedrun | 323 |
@@ -35,7 +35,7 @@ _Auto-generated from the dataset on 2026-12-21._
 1995  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 1996  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 4
 1997  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
-1998  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
+1998  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 2
 2000  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 2002  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 2004  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
@@ -56,7 +56,7 @@ _Auto-generated from the dataset on 2026-12-21._
 2019  █████████████████░░░░░░░░░░░ 1149
 2020  ██████████████████░░░░░░░░░░ 1219
 2021  ███████████████████████░░░░░ 1522
-2022  ██████████████████████████░░ 1697
+2022  ██████████████████████████░░ 1698
 2023  ███████████████████████████░ 1791
 2024  ████████████████████████████ 1858
 2025  ██████████████████████░░░░░░ 1431
@@ -70,10 +70,10 @@ _Auto-generated from the dataset on 2026-12-21._
 2. **Japan** — 2851
 3. **United Kingdom** — 1237
 4. **Canada** — 826
-5. **India** — 519
+5. **India** — 520
 6. **Singapore** — 484
 7. **Germany** — 390
-8. **France** — 370
+8. **France** — 371
 9. **South Korea** — 364
 10. **Turkey** — 272
 11. **Israel** — 247
@@ -94,8 +94,8 @@ _Auto-generated from the dataset on 2026-12-21._
 9. **Paris** — 116
 10. **Chicago** — 114
 11. **Austin** — 111
-12. **Toronto** — 99
-13. **Alberta** — 96
+12. **Calgary** — 107
+13. **Toronto** — 99
 14. **Brooklyn** — 85
 15. **Boulder** — 81
 
@@ -104,7 +104,7 @@ _Auto-generated from the dataset on 2026-12-21._
 2. **500 Global** — 1403
 3. **Antler** — 1119
 4. **Entrepreneur First** — 546
-5. **YC Winter 2022** — 400
+5. **YC Winter 2022** — 401
 6. **YC Summer 2021** — 390
 7. **YC Winter 2021** — 337
 8. **Techstars New York City Accelerator** — 279
@@ -125,14 +125,14 @@ _Auto-generated from the dataset on 2026-12-21._
 6. **Consumer** — 1139
 7. **Healthcare** — 1024
 8. **Infrastructure** — 787
-9. **Developer Tools** — 762
+9. **Developer Tools** — 763
 10. **Industrials** — 721
 11. **Health & Longevity** — 660
-12. **Engineering, Product and Design** — 640
+12. **Engineering, Product and Design** — 641
 13. **Insurtech** — 557
 14. **Climate tech** — 540
 15. **Health** — 537
-16. **Healthtech** — 488
+16. **Healthtech** — 489
 17. **Deeptech** — 482
 18. **Energy** — 474
 19. **E-commerce** — 473
@@ -140,7 +140,7 @@ _Auto-generated from the dataset on 2026-12-21._
 
 ## By region
 1. **Americas** — 5696
-2. **United States of America** — 4830
+2. **United States of America** — 4829
 3. **Asia** — 3112
 4. **Europe** — 1028
 5. **North America** — 902
@@ -149,14 +149,14 @@ _Auto-generated from the dataset on 2026-12-21._
 8. **South Asia** — 264
 9. **United Kingdom** — 227
 10. **Canada** — 218
-11. **India** — 217
+11. **India** — 218
 12. **Latin America** — 163
 13. **Middle East** — 157
 14. **Unspecified** — 118
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
-18. **France** — 82
+18. **France** — 83
 19. **Mexico** — 77
 20. **Oceania** — 74
 21. **Remote** — 74
