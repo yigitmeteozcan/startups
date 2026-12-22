@@ -1,6 +1,6 @@
 "use strict";
-// The desk around every page: the menu bar at the top, the dock (on phones it
-// is the way around the site) and the command box, opened with ⌘K, Ctrl+K or
+// The desk around every page: the menu bar at the top, the dock that stays in
+// view at the bottom, and the command box, opened with ⌘K, Ctrl+K or
 // "/", which finds startups and investors by name and reads plain words like
 // "seed fintech in Turkey" as a thesis. Nothing typed here is sent anywhere.
 
@@ -40,6 +40,9 @@
     const [label, cls, pic] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon()];
     return h("a", { href: a.getAttribute("href"), class: "app", "aria-current": a.getAttribute("aria-current"), title: a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
   }));
+  // Next to the sections, as on a real dock: who makes this.
+  dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", href: "https://paperfinch.io/demo/?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", title: "Paperfinch, the makers of this site: AI analysts for investment teams" },
+    h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Paperfinch")));
   document.body.append(dock);
   document.documentElement.classList.add("has-dock");
   const here = links.find((a) => a.hasAttribute("aria-current"));
@@ -76,6 +79,7 @@
     ["This week, ready to post", "week.html", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],
     ["Connect Claude, Cursor or VS Code", `${GITHUB}/blob/main/integrations/README.md#ai-assistants`, "ai assistant mcp server claude cursor chatgpt agent connect"],
+    ["Paperfinch: AI analysts for your fund", "https://paperfinch.io/demo/?utm_source=startup-portfolios&utm_medium=find", "paperfinch ai analyst agent due diligence notes demo"],
     ["Star it on GitHub", GITHUB, "star github source code repository"],
   ].filter(([, url]) => url.includes("?") || /^http/.test(url) || APPS[url] && links.some((a) => a.getAttribute("href") === url));
   const TRY = [

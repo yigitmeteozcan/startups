@@ -84,7 +84,7 @@ window.Profile = (() => {
       toast("Passed", `${c.name} won’t show in your lists, on this device only.`, { label: "Undo", run: () => { marks.set("passed", c.id, false); drawPass(); } });
       if (onPass) onPass(c);
     });
-    const noteBtn = h("button", { type: "button", class: "btn btn-sm btn-ink", "aria-expanded": "false" }, "Analyst note");
+    const noteBtn = h("button", { type: "button", class: "btn btn-sm btn-ink", "aria-expanded": "false", "data-tip": "note" }, "Analyst note");
     const sheet = h("section", { class: "note", hidden: true, "aria-label": `Analyst note on ${c.name}` });
     const drawNote = () => {
       const text = N.note(c, found);
@@ -109,7 +109,7 @@ window.Profile = (() => {
     const soc = c.social || {};
     const share = h("button", { type: "button", class: "link-btn" }, "Copy link");
     share.addEventListener("click", () => copy(share, `${SITE}${url(c.id)}`));
-    const pipe = onPipe && h("button", { type: "button", class: "link-btn" }, "Add to pipeline");
+    const pipe = onPipe && h("button", { type: "button", class: "link-btn", "data-tip": "pipeline" }, "Add to pipeline");
     if (pipe) pipe.addEventListener("click", () => onPipe(c));
     const links = [
       extLink(c.website, "Website"), extLink(soc.linkedin, "LinkedIn"), extLink(soc.twitter, "X"), extLink(soc.crunchbase, "Crunchbase"),

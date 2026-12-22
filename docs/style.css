@@ -106,11 +106,16 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .mb-star { font-weight: 500; }
 .mb-star:hover, .mb-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-/* ── Dock: the way around the site on a phone, a last stop elsewhere ── */
+/* ── Dock: always in view, like on a Mac ── */
 .dock {
-  display: flex; gap: 10px; width: max-content; max-width: calc(100% - 16px); margin: 4px auto 22px; padding: 9px 12px 6px;
-  background: rgba(154, 163, 255, .24); border: 1px solid rgba(255, 255, 255, .28); border-radius: 22px;
+  position: fixed; z-index: 35; left: 50%; bottom: max(8px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+  display: flex; gap: 8px; width: max-content; max-width: calc(100% - 16px); padding: 8px 12px 4px;
+  background: rgba(38, 52, 190, .97); border: 1px solid rgba(255, 255, 255, .28); border-radius: 22px; box-shadow: 0 14px 40px rgba(8, 12, 70, .35);
 }
+@supports (backdrop-filter: blur(1px)) { .dock { background: rgba(52, 66, 205, .9); backdrop-filter: blur(20px); } }
+.has-dock body { padding-bottom: 100px; }
+.dock-line { width: 1px; margin: 3px 2px 20px; background: rgba(255, 255, 255, .3); }
+.tile-pf .pf-mark { width: 20px; height: 23px; margin: 0; }
 .app { display: grid; justify-items: center; gap: 3px; width: 56px; color: #fff; text-decoration: none; }
 .app:focus-visible { outline-color: #fff; }
 .tile { position: relative; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px; background: var(--paper); color: var(--ink); box-shadow: 0 4px 12px rgba(8, 12, 70, .35), inset 0 0 0 1px rgba(255, 255, 255, .22); transition: transform .25s var(--ease); }
@@ -157,6 +162,25 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .notice-text b { display: block; font-weight: 600; }
 .notice-act { border: 0; background: none; color: var(--accent-ink); font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; white-space: nowrap; padding: 6px; }
 .notice-act:hover { text-decoration: underline; }
+
+/* ── From the makers of this site ── */
+.nudge { position: relative; padding: 14px 16px 13px; background: #fcfcfa; border: 1px solid var(--line2); font-size: 13.5px; line-height: 1.42; }
+.nudge-pop { position: fixed; z-index: 36; right: 14px; bottom: 104px; width: min(330px, calc(100vw - 16px)); border-radius: 14px; border-color: rgba(17, 19, 24, .1); box-shadow: 0 22px 60px rgba(6, 10, 60, .38); animation: nudge .45s var(--ease); }
+@keyframes nudge { from { opacity: 0; transform: translateY(22px); } }
+@media (prefers-reduced-motion: reduce) { .nudge-pop { animation: none; } }
+.nudge-in { background: linear-gradient(100deg, var(--tint2), var(--card) 70%); }
+.nudge-from { display: flex; align-items: center; gap: 6px; padding-right: 26px; font-size: 12px; color: var(--label); }
+.nudge-from b { font-weight: 600; color: var(--ink); }
+.nudge-from .pf-mark { margin: 0 1px 0 0; }
+.nudge-title { display: block; margin: 9px 0 3px; font-size: 16px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; }
+.nudge p { max-width: 62ch; color: var(--text2); }
+.nudge-acts { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; margin-top: 11px; }
+.nudge-acts .btn { border-radius: 7px; }
+.nudge-off { padding: 4px 0; border: 0; background: none; color: var(--label); font: inherit; font-size: 12.5px; cursor: pointer; }
+.nudge-off:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.nudge-x { position: absolute; top: 5px; right: 6px; width: 32px; height: 32px; border: 0; background: none; color: var(--label); font: 400 20px/1 var(--sans); cursor: pointer; }
+.nudge-x:hover { color: var(--ink); }
+@media print { .dock, .nudge, .menubar, .live { display: none !important; } }
 
 /* ── Hero ── */
 .hero { padding-top: clamp(26px, 4.4vh, 48px); }
@@ -651,7 +675,8 @@ textarea::placeholder { color: var(--quiet); }
 }
 
 /* ── Inbox ── */
-.toolbar .keys { gap: 5px; font-size: 13px; color: var(--label); white-space: nowrap; }
+/* Takes its full width and moves to its own line rather than run into the count. */
+.toolbar .keys { flex: 1 0 auto; gap: 5px; font-size: 13px; color: var(--label); white-space: nowrap; }
 .keys kbd:not(:first-child, :nth-child(2)) { margin-left: 7px; }
 @media (max-width: 1240px) { .toolbar .keys { display: none; } }
 .keys kbd { background: var(--card); }
@@ -661,8 +686,8 @@ textarea::placeholder { color: var(--quiet); }
 .save-btn[aria-pressed="true"] .star { color: #b77b00; }
 .card-acts { float: right; display: flex; gap: 14px; margin-left: 14px; font-size: 13px; }
 .window, #results, .view-row { scroll-margin-top: 48px; }
-.window { display: flex; flex-direction: column; height: clamp(520px, calc(100vh - 90px), 900px); background: var(--card); border: 1px solid var(--line2); border-radius: 12px; overflow: hidden; box-shadow: 0 18px 50px rgba(17, 19, 24, .13); margin-bottom: 8px; }
-.window.is-full { position: fixed; z-index: 40; inset: 46px 10px 10px; height: auto; margin: 0; box-shadow: 0 0 0 100vmax rgba(13, 22, 112, .55), 0 30px 80px rgba(6, 10, 60, .5); }
+.window { display: flex; flex-direction: column; height: clamp(430px, calc(100vh - 156px), 900px); background: var(--card); border: 1px solid var(--line2); border-radius: 12px; overflow: hidden; box-shadow: 0 18px 50px rgba(17, 19, 24, .13); margin-bottom: 8px; }
+.window.is-full { position: fixed; z-index: 32; inset: 46px 10px 100px; height: auto; margin: 0; box-shadow: 0 0 0 100vmax rgba(13, 22, 112, .55), 0 30px 80px rgba(6, 10, 60, .5); }
 .win-bar { position: relative; display: flex; align-items: center; justify-content: flex-end; flex: none; min-height: 40px; padding: 0 10px; background: #f1f0ec; border-bottom: 1px solid var(--line); }
 .win-title { position: absolute; left: 50%; transform: translateX(-50%); font-size: 13px; font-weight: 600; white-space: nowrap; }
 .win-btn { background: none; border: 1px solid transparent; border-radius: 6px; padding: 5px 9px; font: inherit; font-size: 12.5px; color: var(--label); cursor: pointer; }
@@ -764,9 +789,6 @@ textarea::placeholder { color: var(--quiet); }
   html:not(.has-dock) .mb-nav { display: flex; overflow-x: auto; }
   .mb-here { display: inline; color: rgba(17, 19, 24, .7); }
   .mb-here::before { content: "/"; margin-right: 9px; color: rgba(17, 19, 24, .35); }
-  .dock { position: fixed; z-index: 35; left: 50%; bottom: max(8px, env(safe-area-inset-bottom)); transform: translateX(-50%); margin: 0; background: rgba(38, 52, 190, .97); }
-  @supports (backdrop-filter: blur(1px)) { .dock { background: rgba(52, 66, 205, .92); backdrop-filter: blur(20px); } }
-  body { padding-bottom: 104px; }
   .win-body { grid-template-columns: 150px minmax(230px, 280px) minmax(0, 1fr); }
 }
 @media (max-width: 900px) {
@@ -778,10 +800,9 @@ textarea::placeholder { color: var(--quiet); }
   .pane { display: none; }
   .win-btn:not(.win-back) { display: none; }
   .window.is-reading { position: fixed; z-index: 25; inset: 44px 0 0; height: auto; border: 0; border-radius: 0; margin: 0; }
-  html:has(.window.is-reading) .dock { display: none; }
   .is-reading .win-back { display: block; }
   .is-reading .boxes, .is-reading .mails { display: none; }
-  .is-reading .pane { display: block; flex: 1; padding-bottom: 20px; }
+  .is-reading .pane { display: block; flex: 1; padding-bottom: 96px; }
   .keys { display: none; }
 }
 @media (max-width: 640px) {
@@ -793,6 +814,7 @@ textarea::placeholder { color: var(--quiet); }
   .mb-find { padding: 7px 9px; border-color: transparent; background: none; }
   .mb-find svg { width: 20px; height: 20px; }
   .dock { gap: 1px; padding: 7px 6px 4px; border-radius: 20px; }
+  .dock-line, .app-pf { display: none; }
   .app { width: calc((100vw - 34px) / 7); max-width: 54px; }
   .tile { width: 38px; height: 38px; border-radius: 10px; }
   .tile svg { width: 23px; height: 23px; }
@@ -804,6 +826,7 @@ textarea::placeholder { color: var(--quiet); }
   .ask-hint { padding-left: 18px; }
   .ask-note { padding-left: 12px; }
   .window { height: calc(100dvh - 170px); }
+  .nudge-pop { right: 8px; bottom: 92px; }
   .p-body { padding: 18px 16px 26px; }
   .strip { padding: 11px 16px; }
   .strip-acts { width: 100%; }

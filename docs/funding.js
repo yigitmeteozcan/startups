@@ -69,7 +69,7 @@
     $("investors").replaceChildren(h("span", { class: "inv-label" }, "Most active investors"), ...top.map(([name, n]) => investorButton(name, n)));
 
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
-    $("results").replaceChildren(...(slice.length ? slice.map(row) : [h("div", { class: "loading" }, "No rounds match.", h("small", {}, "Try a longer period or remove a filter."))]));
+    $("results").replaceChildren(...(slice.length ? window.Tips.between("news", slice.map(row), 8) : [h("div", { class: "loading" }, "No rounds match.", h("small", {}, "Try a longer period or remove a filter."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(pages); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
   }
 

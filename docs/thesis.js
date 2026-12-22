@@ -132,7 +132,7 @@
     $("count").textContent = ranked.length ? `${shown.length.toLocaleString()} ${shown.length === 1 ? "startup" : "startups"}` : "";
     $("btn-csv").disabled = !shown.length;
     const slice = shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
-    $("results").replaceChildren(...(slice.length ? slice.map(row) : [M.isEmpty(t)
+    $("results").replaceChildren(...(slice.length ? window.Tips.between("scout", slice.map(row)) : [M.isEmpty(t)
       ? h("div", { class: "loading" }, "Write what you back above, or pick a sector, place or stage.", h("small", {}, `${companies.length.toLocaleString()} startups are ready to be matched.`))
       : h("div", { class: "loading" }, "No startup here fits all of that.", h("small", {}, "Remove a filter, or widen the stage or the places."))]));
     pager($("pager"), page, pages, (p) => { page = p; show(); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
