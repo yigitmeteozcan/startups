@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 21:43 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -40,7 +40,7 @@ Nothing new.
 - **BagiPanen**: 🌾 BagiPanen — 🏆 Grand Champion Indonesia Web3 Hackathon 2026. Tanpa ijon, tanpa tengkulak. Pendanaan modal tanam petani Indonesia di BNB Chain: escrow per musim, pencairan dua kunci (agen AI ERC-8004 + koperasi), bagi… [website](https://bagipanen.ai.id/) · [project](https://github.com/MrPrinceAli/bagipanen)
 - **Payung**: Payung: Weather insurance prototype for hawkers. FinTech and InsurTech track winner, Singapore-India Hackathon 2026. [project](https://github.com/ImNuza/sih-fin-4)
 - **ProcureAI**: ProcureAI — one-sentence bulk buying; Kora verifies vendors, holds the money, pays in two stages. [website](https://procureai-six.vercel.app/) · [project](https://github.com/Jae3y/procureai)
-- **X402 Health Oracle**: Execution oracle for AI agents: will your tx or payment land on time? 12 networks measured every 2 s, signed evidence (BLAKE3+Ed25519, EIP-191), kernel-level TLS round trip via eBPF. x402 pay-per-call: USDC on Base,… [website](https://rtt.phoenix-ai.work/) · [project](https://github.com/kant19801201behax5/x402-health-oracle)
+- **X402 Health Oracle**: Execution oracle for AI agents: is it safe to send now? Signed safe/unsafe verdicts with a reason code; 12 monitored chains polled every ~2 s by RPC probes (live count: chains_in_service). Signed evidence… [website](https://rtt.phoenix-ai.work/) · [project](https://github.com/kant19801201behax5/x402-health-oracle)
 - **Aftercall**: Private meeting notes that do the follow-ups. NEAR AI TEEs, proof on NEAR, capped USDC payments. 🥈 2nd place, Privacy & Private AI, NEAR Hackathon 2026. [website](https://getaftercall.vercel.app/) · [project](https://github.com/Don-Vicks/aftercall)
 - And 4 more: https://yigitmeteozcan.github.io/startups/projects.html
 

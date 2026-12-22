@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-22 21:35 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 21:43 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -68,7 +68,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Maverick**: Hands-free, camera-checked step guidance on smart glasses. 1st place, Worn hackathon. [project](https://github.com/jordanmahmood/Maverick)
 - **Lunar landing site nav**: NASA Space Apps 2026 Local Winner (Best Use of Data) — Interactive 3D lunar landing site evaluator with LRO LOLA DEM analysis, JPL Horizons ephemeris, rover route optimization, and Gemini AI. [website](https://theo7c.github.io/Lunar-landing-site-nav/) · [project](https://github.com/Theo7c/Lunar-landing-site-nav)
 - **Pursestrings**: 🏆 3rd place, AI Agents track, NEAR HACKATHON. AI agents that run a shop and a DAO bounty board on NEAR, where money only moves by rules a contract enforces. Chain Signatures, NEAR Intents, Sputnik DAO. Live on testnet. [website](https://www.pursestrings.site/) · [project](https://github.com/Abdul-Jimoh/pursestrings)
-- And 142 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 143 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

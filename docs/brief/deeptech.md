@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-22 21:33 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-22 21:43 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search.
 
 ## New funding rounds in Europe
@@ -46,7 +46,7 @@ Nothing new.
 - **Sightline**: Finds missing people in search-and-rescue drone photos, ranks the photos for human review, and keeps a Bayesian map of where to search next. Won Best Use of Technology for Social Good at BCS Hackathon 2026. [website](https://sightline-iota-sandy.vercel.app/) · [project](https://github.com/Drivera0/sightline)
 - **Qscope**: Qiskit simulator that locates drift in a four-qubit chain using Bayesian experiment selection. Georgia Tech Quantum Hackathon winner. [website](https://dobromiriiliev.github.io/#project-qscope) · [project](https://github.com/dobromiriiliev/qscope)
 - **Nightwatch Web**: Streamlit dashboard that flags highway streetlight outages from NASA nighttime satellite data · 1st Place CDG CONNEX Hackathon 2026 [project](https://github.com/phasintech/nightwatch-web)
-- And 19 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 18 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 
