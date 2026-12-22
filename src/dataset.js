@@ -7,6 +7,8 @@ const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
 const { applyFunding, loadFunding, readJson } = require('./funding');
 const { writeLive } = require('./live');
+const { writeFunds } = require('./funds');
+const { writeDigest } = require('./digest');
 const { xmlEscape } = require('./xml');
 
 // jsDelivr refuses to serve files larger than 20 MB, so all.json is written
@@ -447,6 +449,9 @@ function writeDataset(
   const funding = readJson(path.join(base, 'funding.json'), []);
   const events = readJson(path.join(base, 'events.json'), []);
   writeLive(base, { companies, rounds: funding, events, labels: SOURCE_LABELS });
+  // What each investor has backed, counted from those rounds.
+  const funds = writeFunds(base, funding);
+  writeDigest(base, { companies, rounds: funding, events });
 
   // Meta — the catalog of every endpoint (like yc-oss/api meta.json).
   const counts = {
@@ -459,6 +464,7 @@ function writeDataset(
     recent: recent.length,
     founders: founders.length,
     funding: funding.length,
+    funds: funds.length,
     events: events.length,
   };
   const status = buildSourceStatus(stats.bySource, sourceStatus, prevMeta, stats.generatedAt);
@@ -576,6 +582,8 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       founders: { count: counts.founders || 0, api: url('founders.json') },
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
+      ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
+      weekly: { api: url('weekly.json') },
       live: { api: url('live.json') },
       leaderboard: { api: url('leaderboard.json') },
       stats: { api: url('stats.json') },

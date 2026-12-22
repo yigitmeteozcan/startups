@@ -95,8 +95,17 @@ window.UI = (() => {
   };
   const csv = (rows) => rows.map((r) => r.map(csvCell).join(",")).join("\r\n");
 
+  // On a phone the tabs scroll sideways: start with the current one in view.
+  const tab = document.querySelector(".tabs [aria-current]");
+  if (tab) tab.parentElement.scrollLeft = Math.max(0, tab.offsetLeft - 24);
+
   // Lower case without accents, so "istanbul" finds "İstanbul".
   const fold = (s) => String(s || "").replace(/ı/g, "i").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+  // Why a startup fits a fund thesis: ✓ matches, ≈ probably, ? the data doesn't say.
+  const FIT_MARK = { yes: ["✓", "Matches"], likely: ["≈", "Probably"], unknown: ["?", "Not known"] };
+  const fitReasons = (reasons) => reasons.length > 0 && h("div", { class: "why" }, reasons.map((r) =>
+    h("span", { class: `why-${r.state}`, title: `${FIT_MARK[r.state][1]}: ${r.text}` }, h("i", { "aria-hidden": "true" }, FIT_MARK[r.state][0]), r.text)));
 
   // "Page 2 of 9" with previous / next buttons.
   function pager(el, page, pages, go) {
@@ -109,5 +118,5 @@ window.UI = (() => {
     el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString()}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
-  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, DAY };
 })();

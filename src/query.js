@@ -1,7 +1,10 @@
 // Filtering, sorting and pagination for the REST API. Pure functions over the
 // company list so they are easy to test.
 
+const { readThesis, isEmpty } = require('../docs/match');
+
 const MAX_PARAM_LENGTH = 200;
+const MAX_THESIS_LENGTH = 2000;
 const MAX_LIMIT = 500;
 const DEFAULT_LIMIT = 50;
 
@@ -10,6 +13,22 @@ function str(v) {
   if (Array.isArray(v)) v = v[0];
   if (v == null || typeof v === 'object') return '';
   return String(v).trim().slice(0, MAX_PARAM_LENGTH);
+}
+
+// thesis=Seed-stage fintech in Turkey, no crypto   (or the short form the
+// website puts in its links). null when absent; a 400 when nothing in it can be
+// used as a filter, so a typo never returns the whole dataset.
+function thesisOf(v) {
+  if (Array.isArray(v)) v = v[0];
+  const s = typeof v === 'string' ? v.trim().slice(0, MAX_THESIS_LENGTH) : '';
+  if (!s) return null;
+  const read = readThesis(s);
+  if (isEmpty(read.thesis)) {
+    const err = new Error('Could not find a sector, country, stage or other filter in "thesis". Try: thesis=Seed-stage fintech in Turkey');
+    err.status = 400;
+    throw err;
+  }
+  return read;
 }
 
 function list(v) {
@@ -80,6 +99,7 @@ function parseFilters(q = {}) {
     since: str(q.since).match(/^\d{4}-\d{2}-\d{2}$/) ? str(q.since) : '',
     fundedSince: str(q.fundedSince).match(/^\d{4}-\d{2}-\d{2}$/) ? str(q.fundedSince) : '',
     sort: str(q.sort),
+    thesis: thesisOf(q.thesis),
   };
 }
 

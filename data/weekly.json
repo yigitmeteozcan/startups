@@ -1,0 +1,1373 @@
+{
+ "week": {
+  "from": "2026-12-16",
+  "to": "2026-12-22",
+  "label": "16–22 Dec 2026",
+  "startups": {
+   "count": 25,
+   "countries": [
+    [
+     "United States",
+     18
+    ],
+    [
+     "Singapore",
+     1
+    ],
+    [
+     "Switzerland",
+     1
+    ],
+    [
+     "United Kingdom",
+     1
+    ]
+   ],
+   "accelerators": [
+    [
+     "yc",
+     18
+    ],
+    [
+     "antler",
+     3
+    ],
+    [
+     "techstars",
+     2
+    ],
+    [
+     "sosv",
+     1
+    ],
+    [
+     "speedrun",
+     1
+    ]
+   ],
+   "list": [
+    {
+     "id": "sosv-decisionpoint-technologies",
+     "name": "DecisionPoint Technologies",
+     "country": "United States",
+     "source": "sosv",
+     "description": "Simplifying Complexity. Powering Possibility.",
+     "firstSeen": "2026-12-22"
+    },
+    {
+     "id": "yc-groundbox",
+     "name": "Groundbox",
+     "country": "United States",
+     "source": "yc",
+     "description": "GitHub Actions runners: 70% less than GitHub, about twice as fast",
+     "firstSeen": "2026-12-22"
+    },
+    {
+     "id": "yc-wye-power",
+     "name": "Wye Power",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI-Enabled Power Equipment Manufacturer",
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "yc-microsandbox",
+     "name": "microsandbox",
+     "country": "",
+     "source": "yc",
+     "description": "a computer for AI agents, wherever you need it.",
+     "firstSeen": "2026-12-20"
+    },
+    {
+     "id": "yc-brookset",
+     "name": "Brookset",
+     "country": "United States",
+     "source": "yc",
+     "description": "Infrastructure for Business Hedging on Regulated Exchanges",
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "yc-taskhorse",
+     "name": "Taskhorse",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI employees for construction",
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "yc-shapescale",
+     "name": "ShapeScale",
+     "country": "United States",
+     "source": "yc",
+     "description": "3D body scanner for clinics, med spas, and gyms.",
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "antler-zofiq",
+     "name": "zofiQ",
+     "country": "",
+     "source": "antler",
+     "description": "AI agent for MSP's.",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-pancake",
+     "name": "Pancake",
+     "country": "United States",
+     "source": "yc",
+     "description": "The GTM data warehouse for agents",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-phase-robotics",
+     "name": "Phase Robotics",
+     "country": "United States",
+     "source": "yc",
+     "description": "Small precision actuators for robot hands",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-protent",
+     "name": "Protent",
+     "country": "United States",
+     "source": "yc",
+     "description": "Making the physical world legible to software",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-bindwell",
+     "name": "Bindwell",
+     "country": "United States",
+     "source": "yc",
+     "description": "Solving molecular discovery",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-shoparoo-ai",
+     "name": "Shoparoo AI",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI Personal Shopper",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-calmea",
+     "name": "calmea",
+     "country": "Switzerland",
+     "source": "yc",
+     "description": "Making every bed on earth monitor your health.",
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "yc-forfeit",
+     "name": "Forfeit",
+     "country": "United States",
+     "source": "yc",
+     "description": "App that takes your money if you don't complete your habits",
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "techstars-vortex-iq",
+     "name": "Vortex IQ",
+     "country": "United Kingdom",
+     "source": "techstars",
+     "description": "SaaS platforms for rapid deployment and test solutions on Adobe Commerce, Magento 2 and BigCommerce",
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "techstars-knowrx-health",
+     "name": "KnowRx Health",
+     "country": "United States",
+     "source": "techstars",
+     "description": "Our platform empowers individuals to navigate life's most personal health transitions--starting with menopause--through a personalized, AI-guided menopause care",
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "speedrun-graph-robotics",
+     "name": "Graph Robotics",
+     "country": "United States",
+     "source": "speedrun",
+     "description": "The agentic robotics deployment company.",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "antler-quantus-labs",
+     "name": "Quantus Labs",
+     "country": "",
+     "source": "antler",
+     "description": "We build the infra to make products agent-ready and run commerce in the new agentic era.",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "antler-a-gos",
+     "name": "A-GOS",
+     "country": "",
+     "source": "antler",
+     "description": "Autonomous procurement agent for maritime industry",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-jevonian",
+     "name": "Jevonian",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI deployment for regulated industries",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-macbox",
+     "name": "Macbox",
+     "country": "United States",
+     "source": "yc",
+     "description": "A Mac cloud for coding agents",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-tensorfuse",
+     "name": "Tensorfuse",
+     "country": "United States",
+     "source": "yc",
+     "description": "Agent swarms for hill-climbing science and R&D problems",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-docket",
+     "name": "Docket",
+     "country": "United States",
+     "source": "yc",
+     "description": "",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-flowmingo",
+     "name": "Flowmingo",
+     "country": "Singapore",
+     "source": "yc",
+     "description": "Free yet powerful AI interviewer & ATS that comes with free candidates",
+     "firstSeen": "2026-12-16"
+    }
+   ]
+  },
+  "rounds": {
+   "count": 61,
+   "raisedEur": 922024770,
+   "undisclosed": 7,
+   "top": [
+    {
+     "company": "Powerdot",
+     "country": "Portugal",
+     "stage": "Debt",
+     "amountEur": 357500000,
+     "date": "2026-12-16",
+     "investors": [
+      "European banks"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/8F50728A-3761-4EEF-B5D3-4D28495C4339"
+    },
+    {
+     "company": "Enmacc",
+     "country": "Germany",
+     "stage": "",
+     "amountEur": 75000000,
+     "date": "2026-12-18",
+     "investors": [
+      "Illuminate Financial",
+      "Sixth Street"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/4C24D676-88B9-472B-BFC7-63EE61271C32"
+    },
+    {
+     "company": "Yonder",
+     "country": "United Kingdom",
+     "stage": "",
+     "amountEur": 46711510,
+     "date": "2026-12-16",
+     "investors": [
+      "Seedcamp",
+      "Natwest",
+      "RTP Global",
+      "Northzone",
+      "Prosus Ventures"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/05D62B3D-87EA-4D54-A04F-48A9F8C026C0"
+    },
+    {
+     "company": "BEO",
+     "country": "Germany",
+     "stage": "Series A",
+     "amountEur": 44000000,
+     "date": "2026-12-16",
+     "investors": [
+      "Cherry Ventures",
+      "European industrial family offices",
+      "QED Investors"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/4218CDB0-5B9A-4990-95E4-20428464203C"
+    },
+    {
+     "company": "ORCA Computing",
+     "country": "United Kingdom",
+     "stage": "Series B",
+     "amountEur": 38164297,
+     "date": "2026-12-17",
+     "investors": [
+      "TISI",
+      "Verve Ventures",
+      "the National Security Strategic Investment Fund (NSSIF)",
+      "Moulton Goodies Limited",
+      "Quantonation"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/94204BF6-B20C-40CF-9355-23DAAB952551"
+    },
+    {
+     "company": "Qvantum",
+     "country": "Sweden",
+     "stage": "Series D+",
+     "amountEur": 30000000,
+     "date": "2026-12-16",
+     "investors": [
+      "IMAS Foundation",
+      "Thomas Von Koch"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/9F7305B6-B6DC-44E6-9C29-6E31AF9E475C"
+    },
+    {
+     "company": "AI Clearing",
+     "country": "Poland",
+     "stage": "Series B",
+     "amountEur": 29895366,
+     "date": "2026-12-16",
+     "investors": [
+      "Prudence Ventures",
+      "Future Energy Ventures",
+      "Movens VC",
+      "Vinci",
+      "ORLEN VC"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/2CC78BCD-7228-4B8B-BC06-EF33DED9F0EB"
+    },
+    {
+     "company": "Candela",
+     "country": "Sweden",
+     "stage": "",
+     "amountEur": 25207730,
+     "date": "2026-12-17",
+     "investors": [],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/9DF23E8A-4592-433F-B62A-E3D32E5C47EC"
+    },
+    {
+     "company": "QphoX",
+     "country": "Netherlands",
+     "stage": "Series A",
+     "amountEur": 25000000,
+     "date": "2026-12-16",
+     "investors": [
+      "QAI Ventures",
+      "Santander Climate Fund",
+      "Wind Capital",
+      "European Innovation Council (EIC)",
+      "Quantonation"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/3B89E4E9-7D5B-4E25-AFB1-999C634C7AFA"
+    },
+    {
+     "company": "Earendil",
+     "country": "Austria",
+     "stage": "Seed",
+     "amountEur": 23349211,
+     "date": "2026-12-21",
+     "investors": [
+      "Accel",
+      "Union Square Ventures (USV)",
+      "Balderton Capital"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/3163B44D-53EF-4F69-ACBB-3F7A048066AB"
+    }
+   ],
+   "accelerated": [
+    {
+     "company": "Anorit Medical",
+     "country": "Denmark",
+     "stage": "",
+     "amountEur": 160518,
+     "date": "2026-12-17",
+     "investors": [
+      "Gitte Stausholm",
+      "Gudrid Mohr Bisgaard",
+      "Dorte Iben Toftegaard",
+      "Marie-Louise Bjerg"
+     ],
+     "accelerators": [
+      "plugandplay"
+     ],
+     "url": "https://funding.tech.eu/deals/FD9C16FB-F300-4FFC-8E4B-725EBD885985"
+    }
+   ],
+   "countries": [
+    [
+     "Germany",
+     11
+    ],
+    [
+     "United Kingdom",
+     11
+    ],
+    [
+     "Netherlands",
+     8
+    ],
+    [
+     "Switzerland",
+     7
+    ],
+    [
+     "Sweden",
+     5
+    ],
+    [
+     "Denmark",
+     4
+    ],
+    [
+     "Austria",
+     2
+    ],
+    [
+     "Finland",
+     2
+    ],
+    [
+     "Italy",
+     2
+    ],
+    [
+     "Spain",
+     2
+    ]
+   ],
+   "investors": [
+    [
+     "Balderton Capital",
+     2
+    ],
+    [
+     "PSV Hafnium",
+     2
+    ],
+    [
+     "QAI Ventures",
+     2
+    ],
+    [
+     "Quantonation",
+     2
+    ],
+    [
+     "Riccardo Zacconi",
+     2
+    ],
+    [
+     "Seedcamp",
+     2
+    ]
+   ]
+  },
+  "deadlines": [
+   {
+    "name": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
+    "deadline": "2026-12-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840"
+   },
+   {
+    "name": "BOOST Call for Proposals",
+    "deadline": "2027-01-11",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46664623"
+   },
+   {
+    "name": "D-STORM FSTP Call 1 - Loitering Munitions & UCAS: Use Cases, Scenarios and CONOPS",
+    "deadline": "2027-01-11",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47790029"
+   },
+   {
+    "name": "Women TechEU Open Call",
+    "deadline": "2027-01-14",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
+   },
+   {
+    "name": "EIT INNOBC: FACTORYX",
+    "deadline": "2027-01-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939740"
+   },
+   {
+    "name": "PhotonQBoost Open Call 2-2026 for Solutions, Pilots, Missions, Trainings and Services",
+    "deadline": "2027-01-19",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45705096"
+   }
+  ],
+  "post": "This week in startups, 16–22 Dec 2026\n\n61 funding rounds in Europe, €922M disclosed. The biggest:\n• Powerdot (Portugal): €358M, Debt\n• Enmacc (Germany): €75M\n• Yonder (United Kingdom): €46.7M\n• BEO (Germany): €44M, Series A\n• ORCA Computing (United Kingdom): €38.2M, Series B\n\nMost active investors: Balderton Capital (2), PSV Hafnium (2), QAI Ventures (2), Quantonation (2), Riccardo Zacconi (2)\n\n25 startups new in accelerator portfolios: 18 from the United States, 1 from Singapore, 1 from Switzerland\n\nApply soon:\n• BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2): by 31 Dec\n• BOOST Call for Proposals: by 11 Jan\n• Women TechEU Open Call: by 14 Jan\n\nAll of it, free and open: https://yigitmeteozcan.github.io/startups/week.html\nFunding data: Tech.eu Funding Explorer (CC BY 4.0)"
+ },
+ "month": {
+  "from": "2026-11-23",
+  "to": "2026-12-22",
+  "label": "23 Nov – 22 Dec 2026",
+  "startups": {
+   "count": 175,
+   "countries": [
+    [
+     "United States",
+     71
+    ],
+    [
+     "Japan",
+     26
+    ],
+    [
+     "Canada",
+     6
+    ],
+    [
+     "South Korea",
+     6
+    ],
+    [
+     "Germany",
+     5
+    ],
+    [
+     "Singapore",
+     5
+    ],
+    [
+     "Netherlands",
+     3
+    ],
+    [
+     "Spain",
+     3
+    ],
+    [
+     "Switzerland",
+     3
+    ],
+    [
+     "United Kingdom",
+     3
+    ],
+    [
+     "New Zealand",
+     2
+    ],
+    [
+     "Australia",
+     1
+    ]
+   ],
+   "accelerators": [
+    [
+     "plugandplay",
+     80
+    ],
+    [
+     "yc",
+     50
+    ],
+    [
+     "antler",
+     30
+    ],
+    [
+     "techstars",
+     7
+    ],
+    [
+     "sosv",
+     2
+    ],
+    [
+     "speedrun",
+     2
+    ],
+    [
+     "500",
+     1
+    ],
+    [
+     "alchemist",
+     1
+    ],
+    [
+     "ef",
+     1
+    ],
+    [
+     "sparklabs",
+     1
+    ]
+   ],
+   "list": [
+    {
+     "id": "sosv-decisionpoint-technologies",
+     "name": "DecisionPoint Technologies",
+     "country": "United States",
+     "source": "sosv",
+     "description": "Simplifying Complexity. Powering Possibility.",
+     "firstSeen": "2026-12-22"
+    },
+    {
+     "id": "yc-groundbox",
+     "name": "Groundbox",
+     "country": "United States",
+     "source": "yc",
+     "description": "GitHub Actions runners: 70% less than GitHub, about twice as fast",
+     "firstSeen": "2026-12-22"
+    },
+    {
+     "id": "yc-wye-power",
+     "name": "Wye Power",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI-Enabled Power Equipment Manufacturer",
+     "firstSeen": "2026-12-21"
+    },
+    {
+     "id": "yc-microsandbox",
+     "name": "microsandbox",
+     "country": "",
+     "source": "yc",
+     "description": "a computer for AI agents, wherever you need it.",
+     "firstSeen": "2026-12-20"
+    },
+    {
+     "id": "yc-brookset",
+     "name": "Brookset",
+     "country": "United States",
+     "source": "yc",
+     "description": "Infrastructure for Business Hedging on Regulated Exchanges",
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "yc-taskhorse",
+     "name": "Taskhorse",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI employees for construction",
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "yc-shapescale",
+     "name": "ShapeScale",
+     "country": "United States",
+     "source": "yc",
+     "description": "3D body scanner for clinics, med spas, and gyms.",
+     "firstSeen": "2026-12-19"
+    },
+    {
+     "id": "antler-zofiq",
+     "name": "zofiQ",
+     "country": "",
+     "source": "antler",
+     "description": "AI agent for MSP's.",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-pancake",
+     "name": "Pancake",
+     "country": "United States",
+     "source": "yc",
+     "description": "The GTM data warehouse for agents",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-phase-robotics",
+     "name": "Phase Robotics",
+     "country": "United States",
+     "source": "yc",
+     "description": "Small precision actuators for robot hands",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-protent",
+     "name": "Protent",
+     "country": "United States",
+     "source": "yc",
+     "description": "Making the physical world legible to software",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-bindwell",
+     "name": "Bindwell",
+     "country": "United States",
+     "source": "yc",
+     "description": "Solving molecular discovery",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-shoparoo-ai",
+     "name": "Shoparoo AI",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI Personal Shopper",
+     "firstSeen": "2026-12-18"
+    },
+    {
+     "id": "yc-calmea",
+     "name": "calmea",
+     "country": "Switzerland",
+     "source": "yc",
+     "description": "Making every bed on earth monitor your health.",
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "yc-forfeit",
+     "name": "Forfeit",
+     "country": "United States",
+     "source": "yc",
+     "description": "App that takes your money if you don't complete your habits",
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "techstars-vortex-iq",
+     "name": "Vortex IQ",
+     "country": "United Kingdom",
+     "source": "techstars",
+     "description": "SaaS platforms for rapid deployment and test solutions on Adobe Commerce, Magento 2 and BigCommerce",
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "techstars-knowrx-health",
+     "name": "KnowRx Health",
+     "country": "United States",
+     "source": "techstars",
+     "description": "Our platform empowers individuals to navigate life's most personal health transitions--starting with menopause--through a personalized, AI-guided menopause care",
+     "firstSeen": "2026-12-17"
+    },
+    {
+     "id": "speedrun-graph-robotics",
+     "name": "Graph Robotics",
+     "country": "United States",
+     "source": "speedrun",
+     "description": "The agentic robotics deployment company.",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "antler-quantus-labs",
+     "name": "Quantus Labs",
+     "country": "",
+     "source": "antler",
+     "description": "We build the infra to make products agent-ready and run commerce in the new agentic era.",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "antler-a-gos",
+     "name": "A-GOS",
+     "country": "",
+     "source": "antler",
+     "description": "Autonomous procurement agent for maritime industry",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-jevonian",
+     "name": "Jevonian",
+     "country": "United States",
+     "source": "yc",
+     "description": "AI deployment for regulated industries",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-macbox",
+     "name": "Macbox",
+     "country": "United States",
+     "source": "yc",
+     "description": "A Mac cloud for coding agents",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-tensorfuse",
+     "name": "Tensorfuse",
+     "country": "United States",
+     "source": "yc",
+     "description": "Agent swarms for hill-climbing science and R&D problems",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-docket",
+     "name": "Docket",
+     "country": "United States",
+     "source": "yc",
+     "description": "",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "yc-flowmingo",
+     "name": "Flowmingo",
+     "country": "Singapore",
+     "source": "yc",
+     "description": "Free yet powerful AI interviewer & ATS that comes with free candidates",
+     "firstSeen": "2026-12-16"
+    },
+    {
+     "id": "sparklabs-moongclelabs-sellerking",
+     "name": "Moongclelabs (SellerKing)",
+     "country": "South Korea",
+     "source": "sparklabs",
+     "description": "Moongclelabs' SellerKing integrates dispersed data from multiple shopping platforms into the SellerKing platform, allowing online sellers to view all of their s",
+     "firstSeen": "2026-12-15"
+    },
+    {
+     "id": "yc-sculpta",
+     "name": "Sculpta",
+     "country": "United States",
+     "source": "yc",
+     "description": "Ground truth biological training data",
+     "firstSeen": "2026-12-15"
+    },
+    {
+     "id": "yc-before-health",
+     "name": "Before Health",
+     "country": "United States",
+     "source": "yc",
+     "description": "Building the last wearable.",
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "yc-intelligence",
+     "name": "Intelligence",
+     "country": "United States",
+     "source": "yc",
+     "description": "Bringing humanity to intelligence. Creators of DesignArena.",
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "antler-whisperr",
+     "name": "Whisperr",
+     "country": "",
+     "source": "antler",
+     "description": "Autonomous Customer Engagement Platform",
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "antler-unchain-biotechnologies",
+     "name": "Unchain Biotechnologies",
+     "country": "",
+     "source": "antler",
+     "description": "Biotech Go-To-Market under 1y",
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "antler-slick",
+     "name": "Slick",
+     "country": "",
+     "source": "antler",
+     "description": "Slick provides expert AI teams that start working for a business on day one.",
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "antler-hinoki-technologies",
+     "name": "Hinoki Technologies",
+     "country": "",
+     "source": "antler",
+     "description": "Building Arc, the reaction intelligence architecture that couples sensor input directly to actuation, giving robotic systems a \"biological\" reflex.  Our first v",
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "antler-antitech",
+     "name": "Antitech",
+     "country": "",
+     "source": "antler",
+     "description": "Self-Improving AI Agents that Attack & Defend AI Agents",
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "alchemist-goodtalent-corporation",
+     "name": "Goodtalent Corporation",
+     "country": "United Kingdom",
+     "source": "alchemist",
+     "description": "Fintech-enabled hiring platform marketplace to hire and compliantly pay remote  talents",
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "antler-sanii",
+     "name": "Sanii",
+     "country": "",
+     "source": "antler",
+     "description": "elderly care technologies",
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "yc-sotto",
+     "name": "sotto",
+     "country": "China",
+     "source": "yc",
+     "description": "A ring you whisper to. It types wherever your cursor is.",
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "yc-valkai",
+     "name": "Valkai",
+     "country": "United States",
+     "source": "yc",
+     "description": "Agent systems for life sciences",
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "yc-saffron-saffron-sh",
+     "name": "Saffron",
+     "country": "United States",
+     "source": "yc",
+     "description": "The code host for your team & agents",
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "yc-substrate-substrateco-xyz",
+     "name": "Substrate",
+     "country": "Canada",
+     "source": "yc",
+     "description": "Open-source agentic Slack: a workspace for you and your agents",
+     "firstSeen": "2026-12-10"
+    }
+   ]
+  },
+  "rounds": {
+   "count": 310,
+   "raisedEur": 5860539052,
+   "undisclosed": 44,
+   "top": [
+    {
+     "company": "Monzo",
+     "country": "United Kingdom",
+     "stage": "",
+     "amountEur": 464943277,
+     "date": "2026-12-14",
+     "investors": [
+      "ICONIQ Capital",
+      "DE Shaw Ventures",
+      "GIC",
+      "Amex Ventures"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/BD472EF2-A6FF-48B7-81DF-B3452105057F"
+    },
+    {
+     "company": "Aries Global",
+     "country": "United Kingdom",
+     "stage": "",
+     "amountEur": 458421197,
+     "date": "2026-12-01",
+     "investors": [
+      "General Catalyst’s Customer Value Fund"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/3E1EDD01-4520-4FBB-9D73-661833B71115"
+    },
+    {
+     "company": "Powerdot",
+     "country": "Portugal",
+     "stage": "Debt",
+     "amountEur": 357500000,
+     "date": "2026-12-16",
+     "investors": [
+      "European banks"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/8F50728A-3761-4EEF-B5D3-4D28495C4339"
+    },
+    {
+     "company": "Aikido Security",
+     "country": "Belgium",
+     "stage": "Series C",
+     "amountEur": 341738247,
+     "date": "2026-12-03",
+     "investors": [
+      "PSG Equity",
+      "Macquarie Capital Venture Capital",
+      "Headline",
+      "Abu Dhabi Investment Authority",
+      "Teachers’ Venture Growth (TVG)"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/BA0F22CB-D345-447A-A9BE-1B6AF31F9B2F"
+    },
+    {
+     "company": "Mistral AI",
+     "country": "France",
+     "stage": "Debt",
+     "amountEur": 229000000,
+     "date": "2026-12-15",
+     "investors": [
+      "BNP Paribas",
+      "Crédit Agricole CIB",
+      "HSBC",
+      "Bpifrance",
+      "La Banque Postale"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/F66ABA95-CAFA-4DCE-86E2-4F2DC7BB7CEE"
+    },
+    {
+     "company": "Pliant",
+     "country": "Germany",
+     "stage": "Debt",
+     "amountEur": 200000000,
+     "date": "2026-11-24",
+     "investors": [
+      "Ascory Bank AG",
+      "Viola Credit"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/EA2A525D-B341-4DFF-971B-DBF544D75BF6"
+    },
+    {
+     "company": "Finom",
+     "country": "Netherlands",
+     "stage": "Debt",
+     "amountEur": 179640719,
+     "date": "2026-12-10",
+     "investors": [
+      "General Catalyst"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/809A50C0-76AB-4F90-857A-D35A3A6D4CD1"
+    },
+    {
+     "company": "ChainCraft",
+     "country": "Netherlands",
+     "stage": "",
+     "amountEur": 158000000,
+     "date": "2026-12-10",
+     "investors": [
+      "Invest-NL",
+      "NV NOM",
+      "SHIFT Invest",
+      "Convent Capital",
+      "Horizon 3"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/1CD6CF73-2E21-4048-B9CE-F978C8BCC50F"
+    },
+    {
+     "company": "Gain",
+     "country": "Netherlands",
+     "stage": "",
+     "amountEur": 139482983,
+     "date": "2026-12-14",
+     "investors": [
+      "Great Hill Partners"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/8F2C8458-63FE-4AD5-950D-E392225524B4"
+    },
+    {
+     "company": "Auterion",
+     "country": "Switzerland",
+     "stage": "Series C",
+     "amountEur": 138185168,
+     "date": "2026-12-10",
+     "investors": [
+      "Valor Equity Partners",
+      "137 Ventures"
+     ],
+     "accelerators": [],
+     "url": "https://funding.tech.eu/deals/66B15943-32E1-47B4-8284-EB45BDD85BB8"
+    }
+   ],
+   "accelerated": [
+    {
+     "company": "Sibill",
+     "country": "Italy",
+     "stage": "Series B",
+     "amountEur": 26500000,
+     "date": "2026-12-15",
+     "investors": [
+      "KFund",
+      "Keen Venture Partners",
+      "CDP Venture Capital Sgr",
+      "Creandum"
+     ],
+     "accelerators": [
+      "plugandplay"
+     ],
+     "url": "https://funding.tech.eu/deals/8D38C8B7-E2AE-4825-A622-A728F3625764"
+    },
+    {
+     "company": "Bcomp",
+     "country": "Switzerland",
+     "stage": "Debt",
+     "amountEur": 20000000,
+     "date": "2026-11-24",
+     "investors": [
+      "European Investment Bank (EIB)"
+     ],
+     "accelerators": [
+      "plugandplay"
+     ],
+     "url": "https://funding.tech.eu/deals/27AEA0BE-2F34-4F65-A211-641FDF4D28E4"
+    },
+    {
+     "company": "FoodMarble",
+     "country": "Ireland",
+     "stage": "Series A",
+     "amountEur": 7900000,
+     "date": "2026-12-03",
+     "investors": [
+      "Pixel Perfect Ventures",
+      "SOSV",
+      "Delta Partners",
+      "Kharis Capital",
+      "Enterprise Ireland"
+     ],
+     "accelerators": [
+      "sosv"
+     ],
+     "url": "https://funding.tech.eu/deals/457DE795-2E7C-49BA-BB3F-AC9C54EAC34B"
+    },
+    {
+     "company": "NEWTWEN",
+     "country": "Italy",
+     "stage": "",
+     "amountEur": 7500000,
+     "date": "2026-12-01",
+     "investors": [
+      "Supernova",
+      "CDP Venture Capital’s Fondo Acceleratori",
+      "Future Energy Ventures",
+      "Join Capital",
+      "The Orano Venture Fund"
+     ],
+     "accelerators": [
+      "plugandplay"
+     ],
+     "url": "https://funding.tech.eu/deals/02DC5D0D-2F9A-4191-BB77-8535A0E76F25"
+    },
+    {
+     "company": "Signatur Biosciences",
+     "country": "United Kingdom",
+     "stage": "",
+     "amountEur": 4589682,
+     "date": "2026-11-30",
+     "investors": [
+      "Invest.BW",
+      "existing shareholders",
+      "Noshaq",
+      "IBA (Ion Beam Applications)",
+      "Walloon Region"
+     ],
+     "accelerators": [
+      "yc"
+     ],
+     "url": "https://funding.tech.eu/deals/067A59E3-A573-492F-9DCC-4B2EDE13C728"
+    },
+    {
+     "company": "Gojiberry AI -",
+     "country": "France",
+     "stage": "Seed",
+     "amountEur": 3684938,
+     "date": "2026-12-10",
+     "investors": [
+      "Blast.club",
+      "Kima Ventures"
+     ],
+     "accelerators": [
+      "yc"
+     ],
+     "url": "https://funding.tech.eu/deals/15EB9BD0-D824-43EF-B429-61F2DAAF12A7"
+    },
+    {
+     "company": "BugBiome",
+     "country": "United Kingdom",
+     "stage": "Seed",
+     "amountEur": 2994371,
+     "date": "2026-11-30",
+     "investors": [
+      "Cambridge Angels",
+      "SOSV",
+      "Rockstart",
+      "South East Angels",
+      "AgVentures Alliance"
+     ],
+     "accelerators": [
+      "sosv"
+     ],
+     "url": "https://funding.tech.eu/deals/FF786057-D20A-446E-8FA9-FF70CE2950E4"
+    },
+    {
+     "company": "elbic (formerly KugelAudio)",
+     "country": "Germany",
+     "stage": "Pre-Seed",
+     "amountEur": 2743484,
+     "date": "2026-11-25",
+     "investors": [
+      "Rebel Fund",
+      "Repeat Ventures",
+      "Maik Mahlkow",
+      "Erik Ziegler",
+      "David Nordhausen"
+     ],
+     "accelerators": [
+      "yc"
+     ],
+     "url": "https://funding.tech.eu/deals/59740183-FD1F-45DB-8F30-32DADF09D346"
+    },
+    {
+     "company": "Audun",
+     "country": "Norway",
+     "stage": "",
+     "amountEur": 2733485,
+     "date": "2026-11-26",
+     "investors": [
+      "Y Combinator",
+      "Skyfall",
+      "First Degree",
+      "Alliance VC",
+      "Robinhood Ventures"
+     ],
+     "accelerators": [
+      "yc"
+     ],
+     "url": "https://funding.tech.eu/deals/75271495-2069-4B3C-AF0B-38F7FADB2038"
+    },
+    {
+     "company": "Amorphous",
+     "country": "United Kingdom",
+     "stage": "Pre-Seed",
+     "amountEur": 2142924,
+     "date": "2026-12-15",
+     "investors": [
+      "Specialist VC",
+      "Calm Storm Ventures"
+     ],
+     "accelerators": [
+      "plugandplay"
+     ],
+     "url": "https://funding.tech.eu/deals/E1B61BBF-13B1-4830-917A-DAEE03640362"
+    }
+   ],
+   "countries": [
+    [
+     "United Kingdom",
+     66
+    ],
+    [
+     "Germany",
+     56
+    ],
+    [
+     "Switzerland",
+     35
+    ],
+    [
+     "Netherlands",
+     25
+    ],
+    [
+     "France",
+     23
+    ],
+    [
+     "Sweden",
+     13
+    ],
+    [
+     "Denmark",
+     11
+    ],
+    [
+     "Spain",
+     10
+    ],
+    [
+     "Italy",
+     9
+    ],
+    [
+     "Poland",
+     9
+    ]
+   ],
+   "investors": [
+    [
+     "Bpifrance",
+     6
+    ],
+    [
+     "Balderton Capital",
+     5
+    ],
+    [
+     "General Catalyst",
+     5
+    ],
+    [
+     "Plural",
+     5
+    ],
+    [
+     "Venture Kick",
+     5
+    ],
+    [
+     "Y Combinator",
+     5
+    ],
+    [
+     "Concept Ventures",
+     4
+    ],
+    [
+     "InvestBW",
+     4
+    ],
+    [
+     "Kima Ventures",
+     4
+    ],
+    [
+     "NRW.BANK",
+     4
+    ]
+   ]
+  },
+  "deadlines": [
+   {
+    "name": "BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2)",
+    "deadline": "2026-12-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46908840"
+   },
+   {
+    "name": "BOOST Call for Proposals",
+    "deadline": "2027-01-11",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46664623"
+   },
+   {
+    "name": "D-STORM FSTP Call 1 - Loitering Munitions & UCAS: Use Cases, Scenarios and CONOPS",
+    "deadline": "2027-01-11",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47790029"
+   },
+   {
+    "name": "Women TechEU Open Call",
+    "deadline": "2027-01-14",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48106227"
+   },
+   {
+    "name": "EIT INNOBC: FACTORYX",
+    "deadline": "2027-01-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939740"
+   },
+   {
+    "name": "PhotonQBoost Open Call 2-2026 for Solutions, Pilots, Missions, Trainings and Services",
+    "deadline": "2027-01-19",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45705096"
+   }
+  ],
+  "post": "The last 30 days in startups, 23 Nov – 22 Dec 2026\n\n310 funding rounds in Europe, €5.9B disclosed. The biggest:\n• Monzo (United Kingdom): €465M\n• Aries Global (United Kingdom): €458M\n• Powerdot (Portugal): €358M, Debt\n• Aikido Security (Belgium): €342M, Series C\n• Mistral AI (France): €229M, Debt\n\nMost active investors: Bpifrance (6), Balderton Capital (5), General Catalyst (5), Plural (5), Venture Kick (5)\n\n175 startups new in accelerator portfolios: 71 from the United States, 26 from Japan, 6 from Canada\n\nApply soon:\n• BIOECONOMY GIANTS Open Call for Scaling-up & Piloting (OC2): by 31 Dec\n• BOOST Call for Proposals: by 11 Jan\n• Women TechEU Open Call: by 14 Jan\n\nAll of it, free and open: https://yigitmeteozcan.github.io/startups/week.html\nFunding data: Tech.eu Funding Explorer (CC BY 4.0)"
+ }
+}

@@ -1,0 +1,97 @@
+// data/funds.json: what each investor has actually backed in Europe since 2024,
+// counted from the rounds in data/funding.json (Tech.eu, CC BY 4.0). It powers
+// "start from a real fund" on the thesis page and the investor directory.
+//
+// This is a fund's track record in one public source, not its stated strategy.
+
+const fs = require('fs');
+const path = require('path');
+const { fold, themesOf, STAGE_OF } = require('../docs/match');
+
+const MIN_ROUNDS = 3;
+
+// "existing shareholders", "undisclosed investors", "family offices"…: any
+// number of these adjectives followed by one of these nouns, and nothing else.
+const GENERIC = new RegExp(
+  '^(?:(?:an?|the|its|all|our|some|several|various|numerous|other|undisclosed|unnamed|unknown|existing|new|previous|current|prior|early|strategic|individual|institutional|international|local|global|foreign|european|german|french|british|swiss|private|professional|industry|company|industrial|leading|prominent|notable|public|corporate|experienced|high net worth|and|of|from) )*' +
+  '(?:investors?|shareholders?|backers?|angels?|angel investors?|business angels?|family offices?|vcs?|funds?|entrepreneurs?|founders?|employees|management(?: team)?|partners?|banks|individuals?|crowd|crowdfunding|private equity|friends(?: and family)?|grants?|others?|undisclosed|unknown|n a)$',
+);
+// Real funds whose names happen to read like that.
+const NOT_GENERIC = new Set(['anothervc']);
+// Short forms that appear next to the full name.
+const ALIAS = { eicfund: 'europeaninnovationcouncilfund', eic: 'europeaninnovationcouncil', eib: 'europeaninvestmentbank', ebrd: 'europeanbankforreconstructionanddevelopment', htgf: 'hightechgrunderfonds', a16z: 'andreessenhorowitz', zkb: 'zurcherkantonalbank' };
+
+// One key per investor: "The British Business Bank" = "British Business Bank",
+// "NRW.Bank" = "NRW.BANK", "CDP Venture Capital Sgr" = "CDP Venture Capital".
+const investorKey = (name) => {
+  const key = fold(name)
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/^\s*the\s+/, '')
+    .replace(/&/g, 'and')
+    .replace(/\b(sgr|s\.?p\.?a|ltd|llp|gmbh|limited|inc)\b\.?/g, ' ')
+    .replace(/[^\p{L}\p{N}]+/gu, '');
+  return ALIAS[key] || key || fold(name).trim();
+};
+const isGeneric = (name) => {
+  const words = fold(name).replace(/[^\p{L}\p{N}+]+/gu, ' ').trim();
+  return GENERIC.test(words) && !NOT_GENERIC.has(investorKey(name));
+};
+
+const tally = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+const top = (m, n) => [...m].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, n);
+
+function buildFunds(rounds, { min = MIN_ROUNDS } = {}) {
+  const funds = new Map();
+  for (const r of rounds) {
+    const seen = new Set();
+    for (const name of r.investors || []) {
+      if (isGeneric(name)) continue;
+      const key = investorKey(name);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      if (!funds.has(key)) funds.set(key, { names: new Map(), rounds: [] });
+      const f = funds.get(key);
+      tally(f.names, name);
+      f.rounds.push(r);
+    }
+  }
+  const nameOf = (key) => top(funds.get(key).names, 1)[0][0];
+  const out = [];
+  for (const [key, f] of funds) {
+    if (f.rounds.length < min) continue;
+    const themes = new Map(), countries = new Map(), stages = new Map(), others = new Map();
+    for (const r of f.rounds) {
+      for (const id of themesOf(r.sectors)) tally(themes, id);
+      if (r.country) tally(countries, r.country);
+      const s = STAGE_OF[fold(r.stage)];
+      if (s) tally(stages, s[0]);
+      for (const k of new Set((r.investors || []).filter((n) => !isGeneric(n)).map(investorKey))) if (k !== key) tally(others, k);
+    }
+    const sizes = f.rounds.map((r) => r.amountEur).filter((x) => x > 0).sort((a, b) => a - b);
+    const names = top(f.names, 20).map((x) => x[0]);
+    const newest = [...f.rounds].sort((a, b) => (a.date < b.date ? 1 : -1));
+    out.push({
+      name: names[0],
+      ...(names.length > 1 ? { alsoWritten: names.slice(1) } : {}),
+      rounds: f.rounds.length,
+      last: newest[0].date,
+      medianEur: sizes.length ? sizes[Math.floor((sizes.length - 1) / 2)] : null,
+      themes: top(themes, 8),
+      countries: top(countries, 12),
+      stages: top(stages, 5),
+      accelerated: f.rounds.filter((r) => (r.portfolio || []).length).length,
+      with: top(others, 40).filter((x) => x[1] > 1).slice(0, 5).map(([k, n]) => [nameOf(k), n]),
+      recent: newest.slice(0, 3).map((r) => ({ company: r.company, date: r.date, url: r.url })),
+    });
+  }
+  return out.sort((a, b) => b.rounds - a.rounds || (a.name < b.name ? -1 : 1));
+}
+
+function writeFunds(dataDir, rounds) {
+  if (!(rounds || []).length) return [];
+  const funds = buildFunds(rounds);
+  fs.writeFileSync(path.join(dataDir, 'funds.json'), `[\n${funds.map((f) => JSON.stringify(f)).join(',\n')}\n]\n`);
+  return funds;
+}
+
+module.exports = { buildFunds, writeFunds, investorKey, isGeneric };

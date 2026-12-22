@@ -68,7 +68,7 @@ function createClient({ fetchFn = fetchWithTimeout, sleep = (ms) => new Promise(
 }
 
 // Country names as the rest of the dataset writes them.
-const COUNTRY = { UK: 'United Kingdom', 'Türkiye': 'Turkey', 'Czech Republic': 'Czech Republic', US: 'United States', USA: 'United States' };
+const COUNTRY = { UK: 'United Kingdom', 'Türkiye': 'Turkey', 'Czech Republic': 'Czechia', US: 'United States', USA: 'United States' };
 const country = (c) => (c ? COUNTRY[c] || c : '');
 
 const httpUrl = (u) => (/^https?:\/\//i.test(String(u || '')) ? String(u) : '');

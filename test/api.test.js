@@ -87,6 +87,28 @@ test('GET /portfolio serves every source with filters', async (t) => {
   assert.equal(body.pagination.page, 1);
 });
 
+test('GET /portfolio?thesis= ranks what fits, with reasons, in every format', async (t) => {
+  const { server, get } = await start();
+  t.after(() => server.close());
+
+  let { res, body } = await get(`/portfolio?thesis=${encodeURIComponent('Fintech in the US, no crypto')}`);
+  assert.equal(res.status, 200);
+  assert.deepEqual(body.companies.map((c) => [c.name, c.thesisFit.fit]), [['Stripe', 'strong'], ['Cleo', 'possible']]);
+  assert.deepEqual(body.companies[0].thesisFit.reasons.map((r) => r.text), ['United States', 'Fintech']);
+  assert.equal(body.filters.thesis.short, 'sector.fintech_not.crypto_in.United States');
+
+  // Together with the other filters, and as the short form from a website link.
+  ({ body } = await get('/portfolio?thesis=sector.fintech&source=ef'));
+  assert.deepEqual(body.companies.map((c) => c.name), ['Cleo']);
+  ({ body } = await get('/portfolio?source=ef'));
+  assert.equal(body.companies[0].thesisFit, undefined);
+
+  for (const f of ['csv', 'xlsx']) assert.equal((await get(`/portfolio.${f}?thesis=sector.fintech`)).res.status, 200, f);
+  ({ res, body } = await get('/portfolio?thesis=asdf'));
+  assert.equal(res.status, 400);
+  assert.match(body.message, /Try: thesis=/);
+});
+
 test('GET /portfolio/:idOrName', async (t) => {
   const { server, get } = await start();
   t.after(() => server.close());

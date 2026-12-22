@@ -79,6 +79,7 @@ function renderReadme(meta, stats) {
   const SITE = 'https://yigitmeteozcan.github.io/startups/';
   const nFunding = (E.funding && E.funding.count) || 0;
   const nEvents = (E.events && E.events.count) || 0;
+  const nFunds = (E.funds && E.funds.count) || 0;
   const badge = (label, query, color) =>
     `<img alt="${label}" src="https://img.shields.io/badge/dynamic/json?url=${encodeURIComponent(`${B}/stats.json`)}&query=${encodeURIComponent(query)}&label=${encodeURIComponent(label)}&color=${color}">`;
 
@@ -101,8 +102,11 @@ function renderReadme(meta, stats) {
 
 <p align="center">
   <a href="${SITE}"><b>🔎 Open the live explorer</b></a> ·
-  <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a> ·
-  <a href="${SITE}events.html"><b>🏁 Hackathons &amp; calls</b></a><br>
+  <a href="${SITE}thesis.html"><b>🎯 Match your thesis</b></a> ·
+  <a href="${SITE}investors.html"><b>🏦 Investors</b></a> ·
+  <a href="${SITE}funding.html"><b>💶 Funding rounds</b></a><br>
+  <a href="${SITE}events.html"><b>🏁 Hackathons &amp; calls</b></a> ·
+  <a href="${SITE}week.html"><b>🗞️ This week</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
   <a href="#-schema">Schema</a> ·
@@ -125,6 +129,23 @@ Accelerator portfolios are scattered across a dozen different websites, each wit
 - **Train and evaluate models** — a labelled dataset of real companies with descriptions, industries and outcomes (companies in several portfolios are linked via \`alsoIn\`).
 
 **Sources:** ${sourceLine || 'Techstars · Y Combinator · Antler'}
+
+### 🎯 Match a fund thesis
+
+Write what a fund backs in plain words and get [the startups that fit](${SITE}thesis.html), best first, with the reasons shown:
+
+> *We back pre-seed and seed fintech and AI startups in Turkey and MENA. No crypto.*
+
+- **It shows its work.** Each startup says what matches (✓), what is probable (≈) and what the data doesn't know (?). Exited, acquired and closed companies are left out.
+- **Start from a real fund.** Pick one of ${nFunds ? n(nFunds) : 'thousands of'} investors and the filters fill in from the sectors, countries and stages it has backed in Europe since 2024.
+- **Use it anywhere.** Every thesis is a link you can share, a CSV, a list in your [pipeline](#-push-startups-into-your-pipeline), \`--thesis="…"\` in [push.js](integrations/README.md) or \`?thesis=\` on the [REST server](#rest-api-server).
+- **It stays with you.** Matching runs in your browser with [plain rules](docs/match.js), no AI service: what you type isn't sent anywhere.
+
+<p align="center">
+  <a href="${SITE}thesis.html"><img src="docs/screenshot-thesis.png" alt="Thesis match: a fund thesis written in plain words, the filters read from it, and the startups that fit with the reasons shown" width="760"></a>
+</p>
+
+Raising instead? [Investors](${SITE}investors.html) works the other way round: choose your sector, country and stage to see who already backs startups like yours.
 
 ### 🌍 See where they are
 
@@ -214,6 +235,8 @@ ${nFunding ? `## 💶 Funding rounds
 
 - **Browse** them on the [funding page](${SITE}funding.html): search by investor, filter by country, sector, stage and size, download the CSV.
 - **Get them in Slack or a feed reader:** subscribe to [\`funding.xml\`](${E.funding.atom}) (in Slack with the RSS app: \`/feed subscribe ${E.funding.atom}\`).
+- **Per investor:** the [investor pages](${SITE}investors.html) ([\`funds.json\`](${(E.funds && E.funds.api) || `${B}/funds.json`})) count sectors, countries, stages, usual round size and co-investors for everyone with three or more rounds.
+- **As a weekly summary:** [This week](${SITE}week.html) has the biggest rounds, new startups and deadlines, with a text ready to post.
 - **Per company:** \`rounds\` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no \`rounds\`, which does not mean they never raised.
 
@@ -268,7 +291,8 @@ ${B}/
 | Current accelerator session | [\`current.json\`](${B}/current.json) |
 | YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) · [CSV](${B}/hiring.csv) |
 | New — companies added to a portfolio in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
-${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}| What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
+${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}| Digest of the last 7 and 30 days, with a text ready to post | [\`weekly.json\`](${(E.weekly && E.weekly.api) || `${B}/weekly.json`}) |
+| What changed in the last 7 days, as shown in the live bar | [\`live.json\`](${(E.live && E.live.api) || `${B}/live.json`}) |
 | Founder directory — every founder profile with company, role and links | [\`founders.json\`](${(E.founders && E.founders.api) || `${B}/founders.json`}) |
 | Accelerator scoreboard (exits, unicorns, countries per accelerator) | [\`leaderboard.json\`](${(E.leaderboard && E.leaderboard.api) || `${B}/leaderboard.json`}) |
 | Aggregate stats | [\`stats.json\`](${B}/stats.json) |
@@ -446,7 +470,7 @@ Serves the full multi-source dataset from \`data/all.json\` (or from \`DATA_URL\
 
 | Endpoint | Description |
 |---|---|
-| \`GET /portfolio\` | Companies, paginated (\`page\`, \`limit\` ≤ 500) and filterable: \`search\`, \`source\`, \`industry\`, \`tag\`, \`country\`, \`region\`, \`location\`, \`program\`, \`year\`, \`yearFrom\`, \`yearTo\`, \`unicorn\`, \`exit\`, \`bcorp\`, \`current\`, \`hasFounders\`, \`status\` (e.g. \`acquired,public\`), \`hiring\`, \`since\` (\`YYYY-MM-DD\`, first seen on/after), \`fundedSince\` (latest known round on/after), \`sort\` (\`name-asc\`, \`name-desc\`, \`year-asc\`, \`year-desc\`) |
+| \`GET /portfolio\` | Companies, paginated (\`page\`, \`limit\` ≤ 500) and filterable: \`search\`, \`source\`, \`industry\`, \`tag\`, \`country\`, \`region\`, \`location\`, \`program\`, \`year\`, \`yearFrom\`, \`yearTo\`, \`unicorn\`, \`exit\`, \`bcorp\`, \`current\`, \`hasFounders\`, \`status\` (e.g. \`acquired,public\`), \`hiring\`, \`since\` (\`YYYY-MM-DD\`, first seen on/after), \`fundedSince\` (latest known round on/after), \`thesis\` (plain English, e.g. \`Seed-stage fintech in Turkey, no crypto\`: best fit first, each company with its \`thesisFit\`), \`sort\` (\`name-asc\`, \`name-desc\`, \`year-asc\`, \`year-desc\`) |
 | \`GET /portfolio.csv\` / \`GET /portfolio.xlsx\` | Same filters, as a download |
 | \`GET /portfolio/:idOrName\` | One company by id (\`yc-airbnb\`) or name |
 | \`GET /facets\` | Every filter value with counts |

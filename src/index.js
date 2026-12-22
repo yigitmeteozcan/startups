@@ -13,6 +13,7 @@ const { DataStore } = require('./store');
 const { buildWorkbook } = require('./excel');
 const { toCsv } = require('./dataset');
 const q = require('./query');
+const match = require('../docs/match');
 
 const ROOT = path.resolve(__dirname, '..');
 const LOOPBACK = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);
@@ -88,6 +89,12 @@ function createApp({
   function select(data, query) {
     const filters = q.parseFilters(query);
     const filtered = q.filterCompanies(data.companies, filters, data.haystacks);
+    // A fund thesis ranks best fit first, unless another sort is asked for.
+    if (filters.thesis) {
+      const ranked = match.rank(filtered, filters.thesis.thesis);
+      const fits = new Map(ranked.map((r) => [r.company, { fit: r.fit, reasons: r.reasons }]));
+      return { filters, fits, companies: q.sortCompanies(ranked.map((r) => r.company), filters.sort) };
+    }
     return { filters, companies: q.sortCompanies(filtered, filters.sort) };
   }
 
@@ -95,7 +102,7 @@ function createApp({
     const out = {};
     for (const [k, v] of Object.entries(filters)) {
       if (v == null || v === '' || (Array.isArray(v) && v.length === 0)) continue;
-      out[k] = v;
+      out[k] = k === 'thesis' ? { readAs: match.describe(v.thesis), short: match.toParam(v.thesis), notes: v.notes } : v;
     }
     return out;
   }
@@ -120,7 +127,7 @@ function createApp({
       filters: [
         'search', 'source', 'industry', 'tag', 'country', 'region', 'location', 'program', 'year',
         'yearFrom', 'yearTo', 'unicorn', 'exit', 'bcorp', 'current', 'hasFounders', 'status', 'hiring',
-        'since', 'fundedSince', 'sort',
+        'since', 'fundedSince', 'thesis', 'sort',
         'page', 'limit',
       ],
     });
@@ -128,7 +135,7 @@ function createApp({
 
   app.get('/portfolio', wrap(async (req, res) => {
     const { data, cached } = await load(req);
-    const { filters, companies } = select(data, req.query);
+    const { filters, companies, fits } = select(data, req.query);
     const { pagination, items } = q.paginate(companies, req.query);
     res.setHeader('Cache-Control', 'public, max-age=60');
     res.json({
@@ -139,7 +146,7 @@ function createApp({
       dataGeneratedAt: data.generatedAt,
       pagination,
       filters: appliedFilters(filters),
-      companies: items,
+      companies: fits ? items.map((c) => ({ ...c, thesisFit: fits.get(c) })) : items,
     });
   }));
 
@@ -252,6 +259,7 @@ function createApp({
   // Never leak internals (paths, upstream errors) to clients.
   // eslint-disable-next-line no-unused-vars
   app.use((err, req, res, next) => {
+    if (err.status === 400 && !res.headersSent) return res.status(400).json({ status: 'bad_request', message: err.message });
     console.error(`[${req.method} ${req.path}]`, err);
     if (res.headersSent) return res.end();
     res.status(500).json({ status: 'error', message: 'Internal server error.' });

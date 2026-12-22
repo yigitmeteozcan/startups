@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:34:23.265Z",
+  "generatedAt": "2026-12-22T15:10:31.340Z",
   "sources": [
     {
       "name": "500",
@@ -163,6 +163,14 @@
       "count": 37,
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
+    },
+    "funds": {
+      "count": 2502,
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json",
+      "credit": "Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu"
+    },
+    "weekly": {
+      "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/weekly.json"
     },
     "live": {
       "api": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/live.json"

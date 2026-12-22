@@ -220,7 +220,7 @@ const FILES = (rootDir) => ({
   state: path.join(rootDir, 'data', '_state', 'funding.json'),
 });
 
-const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []), state: readJson(FILES(rootDir).state, emptyState()) });
+const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => ({ ...r, country: country(r.country) })), state: readJson(FILES(rootDir).state, emptyState()) });
 
 const CSV_COLUMNS = [
   ['Date', (r) => r.date],

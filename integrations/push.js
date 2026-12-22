@@ -18,6 +18,7 @@
 
 const DATA_URL = "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json";
 const SITE = "https://yigitmeteozcan.github.io/startups/";
+const MATCH_URL = "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/docs/match.js";
 const DEFAULT_LIMIT = 500;
 // monday.com releases a version every quarter and will reject requests without one.
 const MONDAY_API_VERSION = "2026-10";
@@ -32,6 +33,7 @@ Filters (combine freely; commas mean "or"):
   --search=  --source=yc,sosv  --country=Turkey,Germany  --region=  --industry=Fintech
   --status=active,acquired,public,inactive  --year-from=  --year-to=  --since=YYYY-MM-DD
   --funded-since=YYYY-MM-DD
+  --thesis="Seed-stage fintech in Turkey, no crypto"   (needs match.js next to this file)
   --hiring  --unicorn  --exit  --bcorp  --has-founders  --ids=yc-airbnb,yc-stripe
 
 Options:
@@ -116,7 +118,7 @@ function parseArgs(argv) {
   }
   const known = new Set([
     "to", "base", "table", "page", "database", "board", "board-name", "search", "source", "country", "region", "industry",
-    "status", "year-from", "year-to", "since", "funded-since", "hiring", "unicorn", "exit", "bcorp", "has-founders", "ids", "dry-run",
+    "status", "year-from", "year-to", "since", "funded-since", "thesis", "hiring", "unicorn", "exit", "bcorp", "has-founders", "ids", "dry-run",
     "update", "limit", "data", "help",
   ]);
   // A mistyped filter must not silently push everything.
@@ -140,6 +142,7 @@ function filterStartups(companies, a) {
   const f = Object.fromEntries(["source", "country", "region", "industry", "status", "ids"].map((k) => [k, list(a[k])]));
   const from = a["year-from"] ? Number(a["year-from"]) : null;
   const to = a["year-to"] ? Number(a["year-to"]) : null;
+  const fits = a.thesis ? thesisFilter(a.thesis).fits : () => true;
   return companies.filter((c) => {
     if (f.ids.length && !f.ids.includes(String(c.id).toLowerCase())) return false;
     if (terms.length) {
@@ -167,8 +170,27 @@ function filterStartups(companies, a) {
     if (a["has-founders"] && !(c.founders || []).length) return false;
     if (a.since && !(c.firstSeen && c.firstSeen >= a.since)) return false;
     if (a["funded-since"] && !((c.rounds || [])[0] && c.rounds[0].date >= a["funded-since"])) return false;
-    return true;
+    return fits(c);
   });
+}
+
+// --thesis uses the same matching as the website. It is read from a file on
+// your disk, never downloaded and run behind your back.
+function thesisFilter(thesis) {
+  const M = ["./match.js", "../docs/match.js"].reduce((found, file) => {
+    if (found) return found;
+    try {
+      return require(file);
+    } catch (err) {
+      if (err.code === "MODULE_NOT_FOUND") return null;
+      throw err;
+    }
+  }, null);
+  if (!M) throw new Error(`--thesis needs one more file next to push.js:\n  curl -O ${MATCH_URL}`);
+  const read = M.readThesis(thesis);
+  if (M.isEmpty(read.thesis)) throw new Error("Could not find a sector, country, stage or other filter in --thesis.");
+  const fit = M.matcher(read.thesis);
+  return { fits: (c) => !!fit(c), readAs: M.describe(read.thesis), notes: read.notes };
 }
 
 // ── HTTP with polite retries ────────────────────────────────────────────────
@@ -555,6 +577,11 @@ async function run(argv, { env = process.env, fetchFn = fetch, log = console.log
     companies = await res.json();
   }
 
+  if (args.thesis) {
+    const { readAs, notes } = thesisFilter(args.thesis);
+    log(`Thesis read as: ${readAs}`);
+    for (const n of notes) log(`  Note: ${n}.`);
+  }
   const rows = filterStartups(companies, args).map(toRow).filter((r) => r.Company && r[ID_COLUMN]);
   log(`${rows.length.toLocaleString("en-US")} startups match.`);
   if (!rows.length) return { added: 0, updated: 0, skipped: 0 };

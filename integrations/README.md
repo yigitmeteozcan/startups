@@ -100,6 +100,7 @@ The columns it needs are added next to the ones you have; your own columns (incl
 | `--status=` | `active`, `acquired`, `public`, `inactive` (where the source says) |
 | `--year-from=`, `--year-to=`, `--since=2026-12-01` | Year range; first seen in a portfolio on or after a date |
 | `--funded-since=2026-01-01` | Latest known funding round on or after a date (European companies, from Tech.eu) |
+| `--thesis="Seed-stage fintech in Turkey, no crypto"` | Startups that fit a fund thesis, in plain words or copied from a [Thesis match](https://yigitmeteozcan.github.io/startups/thesis.html) link. Needs [`match.js`](../docs/match.js) next to `push.js` |
 | `--hiring`, `--unicorn`, `--exit`, `--bcorp`, `--has-founders` | Only companies with that signal |
 | `--ids=yc-airbnb,yc-stripe` | Exact companies |
 | `--dry-run` | Show what matches; send nothing |
@@ -112,7 +113,7 @@ The easiest way to build a command: filter the explorer, click **Add to pipeline
 
 In any GitHub repository of yours (it can be private):
 
-1. Add [`push.js`](push.js) to the root of the repository.
+1. Add [`push.js`](push.js) to the root of the repository (and [`match.js`](../docs/match.js) if you use `--thesis`).
 2. Add [`daily-sync.yml`](daily-sync.yml) as `.github/workflows/daily-sync.yml` and set your filters in it.
 3. In **Settings → Secrets and variables → Actions**, add your token as a secret (`AIRTABLE_TOKEN`, `NOTION_TOKEN` or `MONDAY_TOKEN`).
 

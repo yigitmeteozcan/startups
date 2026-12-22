@@ -31,6 +31,8 @@ src/
   finalize.js       Last clean-up pass: repairs, tags, country, id, alsoIn
   funding.js        Funding rounds (Tech.eu) and their links to our companies
   events.js         Hackathons, competitions and funding calls
+  funds.js          What each investor has backed (data/funds.json)
+  digest.js         Last 7 and 30 days (data/weekly.json)
   live.js           Live bar lines (data/live.json) and the funding feed
   dataset.js        Writes every output file + regenerates README/STATS
   readme.js         README template (generated from meta.json + stats.json)
@@ -42,14 +44,16 @@ src/
 
 scripts/
   fetch-direct.js   npm run fetch:data / build:data — full live build
-  fetch-live.js     npm run fetch:live — funding rounds, events and live bar only
+  fetch-live.js     npm run fetch:live — funding, investors, events, digest and live bar
   rebuild.js        npm run rebuild — re-render data/ offline
   restore-source.js npm run restore -- <source> <commit>
   build-readme.js   npm run build:readme
   export.js         npm run export — one-off Excel export
   get-key.js        npm run get-key — print the Techstars Typesense key
 
-docs/               Website (GitHub Pages): index (explorer), funding and events pages
+docs/               Website (GitHub Pages): index (explorer), thesis, investors, funding,
+                    events and week pages
+  match.js          Fund thesis matching, shared by the site, the REST API and push.js
 community/          Events added by people (see community/README.md)
 data/               Generated dataset (all.json/csv/xlsx, slices, stats, meta)
 test/               node:test suite (npm test)

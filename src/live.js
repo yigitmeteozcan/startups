@@ -153,4 +153,4 @@ function writeLive(dataDir, input) {
   return live;
 }
 
-module.exports = { buildLive, writeLive, toFundingFeed, euros };
+module.exports = { buildLive, writeLive, toFundingFeed, euros, from };

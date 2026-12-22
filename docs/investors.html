@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Strict CSP: only our own scripts and styles; data comes from GitHub / jsDelivr. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com https://cdn.jsdelivr.net; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="author" content="Paperfinch" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#1827aa" />
+<title>Startup investors in Europe and what they back</title>
+<meta name="description" content="2,500 investors by what they have backed in Europe since 2024: sectors, countries, stages, usual round size and who they invest with. Find funds that fit your startup. Free JSON." />
+<link rel="canonical" href="https://yigitmeteozcan.github.io/startups/investors.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Startup Portfolios API" />
+<meta property="og:title" content="Startup investors in Europe and what they back" />
+<meta property="og:description" content="2,500 investors by what they have backed in Europe since 2024: sectors, countries, stages, usual round size and who they invest with. Find funds that fit your startup. Free JSON." />
+<meta property="og:url" content="https://yigitmeteozcan.github.io/startups/investors.html" />
+<meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-investors.png" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="640" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="vendor/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="style.css" />
+<script src="ui.js" defer></script>
+<script src="live.js" defer></script>
+<script src="match.js" defer></script>
+<script src="investors.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<aside class="live" id="live" aria-label="Latest changes"></aside>
+<div class="sheet">
+<span class="fold" aria-hidden="true"></span>
+<nav class="topbar wrap" aria-label="Site">
+  <a class="brand" href="./"><span class="glyph" aria-hidden="true"></span>Startup Portfolios</a>
+  <div class="topnav">
+    <a href="https://github.com/yigitmeteozcan/startups#-quick-start">API</a>
+    <a class="btn btn-star" href="https://github.com/yigitmeteozcan/startups" target="_blank" rel="noopener">★ Star on GitHub</a>
+  </div>
+</nav>
+<nav class="tabs wrap" aria-label="Sections">
+  <a href="./">Startups</a>
+  <a href="thesis.html">Thesis match</a>
+  <a href="investors.html" aria-current="page">Investors</a>
+  <a href="funding.html">Funding rounds</a>
+  <a href="events.html">Hackathons &amp; calls</a>
+  <a href="week.html">This week</a>
+</nav>
+<header class="wrap hero hero-sm">
+  <h1>Who backs <span class="u">what.</span></h1>
+  <p class="lede">
+    <span>Investors by the deals they have done in Europe since 2024: sectors, countries, stages, usual round size and who they invest with.</span>
+    <span class="quiet">Raising? Pick your sector, country and stage to see who already backs startups like yours.</span>
+  </p>
+  <div class="search-row">
+    <label class="sr-only" for="q">Search investors</label>
+    <input type="search" id="q" placeholder="Search investors…" autocomplete="off" />
+    <button type="button" class="btn filters-btn" id="filters-btn" aria-expanded="false" aria-controls="filters">Filters</button>
+  </div>
+  <div class="filters" id="filters">
+    <div class="field"><label for="sector">Sector</label><select id="sector"><option value="">All sectors</option></select></div>
+    <div class="field"><label for="country">Country</label><select id="country"><option value="">All countries</option></select></div>
+    <div class="field"><label for="stage">Stage</label><select id="stage"><option value="">All stages</option></select></div>
+    <div class="field"><label for="active">Last deal</label>
+      <select id="active">
+        <option value="">Any time</option>
+        <option value="90">Last 3 months</option>
+        <option value="180">Last 6 months</option>
+        <option value="365">Last 12 months</option>
+      </select></div>
+    <div class="field"><label for="sort">Sort</label>
+      <select id="sort"><option value="">Best fit</option><option value="rounds">Most deals</option><option value="last">Latest deal</option><option value="name">Name: A → Z</option></select></div>
+    <div class="toggles"><button type="button" class="btn btn-link" id="reset">Reset filters</button></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="view-row" id="brief-row" hidden><button type="button" class="place-pill" id="brief-pill" aria-label="Clear thesis"></button></div>
+  <div class="toolbar">
+    <span class="count toolbar-left" id="count" role="status" aria-live="polite"></span>
+    <div class="toolbar-actions"><button type="button" class="btn" id="btn-csv" disabled>Download CSV</button></div>
+  </div>
+  <div class="list" id="results" tabindex="-1"><div class="loading">Loading investors…</div></div>
+  <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
+</main>
+
+<footer class="wrap">
+  <div class="made">
+    <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b></a>
+    <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
+  </div>
+  <p>
+    Counted from public rounds in the <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), for investors with three or more.
+    It is a track record in Europe since 2024, not the fund’s own words: deals elsewhere, or never announced, are missing. “Usual round” is the median size of the whole round, not the fund’s ticket. ·
+    <a href="https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funds.json">JSON</a>
+  </p>
+</footer>
+</div>
+</body>
+</html>

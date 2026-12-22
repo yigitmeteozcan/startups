@@ -35,6 +35,8 @@
 
   let companies = [];
   let view = "list";      // "list" | "globe"
+  let thesis = "";        // fund thesis in its link form, see match.js
+  let fits = null;        // company -> { fit, reasons } while a thesis is on
   let place = "";         // geo.json point key, e.g. "us/san-francisco"
   let geo = null;         // data/geo.json
   let idToPoint = null;   // company id -> geo point
@@ -127,6 +129,12 @@
       if (place || view === "globe") await ensureGeo().catch(() => {});
       apply({ keepPage: true });
       showView(view);
+      if (thesis) document.querySelector(".view-row").scrollIntoView({ block: "start" });
+      // "Add to pipeline" on the thesis page lands here with ?pipe=1.
+      if (new URLSearchParams(location.search).get("pipe") === "1") {
+        writeUrl(false);
+        if (filtered.length) $("btn-pipe").click();
+      }
     } catch (err) {
       const list = $("results");
       list.replaceChildren(
@@ -201,6 +209,9 @@
     const terms = s.q.toLowerCase().split(/\s+/).filter(Boolean);
     const from = parseInt(s.yearFrom, 10);
     const to = parseInt(s.yearTo, 10);
+    const brief = ThesisMatch.fromParam(thesis);
+    const fit = thesis ? ThesisMatch.matcher(brief) : null;
+    fits = fit ? new Map() : null;
     filtered = companies.filter((c, i) => {
       if (terms.length && !terms.every((t) => haystacks[i].includes(t))) return false;
       if (s.source && c.source !== s.source) return false;
@@ -225,9 +236,18 @@
         const pt = idToPoint.get(c.id);
         if (!pt || pt.key !== place) return false;
       }
+      if (fit) {
+        const r = fit(c);
+        if (!r) return false;
+        fits.set(c, r);
+      }
       return true;
     });
+    if (fit && !s.sort) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
     sortFiltered(s.sort);
+    $("thesis-pill").hidden = !thesis;
+    $("thesis-text").textContent = thesis ? `Thesis: ${ThesisMatch.describe(brief)}` : "";
+    $("thesis-text").href = `thesis.html?${new URLSearchParams({ thesis })}`;
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     if (!keepPage) page = 0;
     page = Math.min(Math.max(0, page), pages - 1);
@@ -272,6 +292,7 @@
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
     view = p.get("view") === "globe" ? "globe" : "list";
     place = (p.get("place") || "").slice(0, 120);
+    thesis = ThesisMatch.toParam(ThesisMatch.fromParam(p.get("thesis")));
   }
 
   function writeUrl(push) {
@@ -281,6 +302,7 @@
     for (const id of SELECTS) if (s[id]) p.set(id, s[id]);
     for (const f of FLAGS) if (s[f]) p.set(f, "1");
     if (place) p.set("place", place);
+    if (thesis) p.set("thesis", thesis);
     if (view === "globe") p.set("view", "globe");
     if (page > 0) p.set("page", String(page + 1));
     const qs = p.toString();
@@ -295,6 +317,8 @@
     apply({ keepPage: true });
     showView(view);
   });
+
+  $("thesis-clear").addEventListener("click", () => { thesis = ""; apply(); writeUrl(true); });
 
   function setFlag(f, on) {
     flags[f] = on;
@@ -375,6 +399,7 @@
       c.isHiring && hiringBadge(c),
       c.topCompany && h("span", { class: "badge b-top", title: "On Y Combinator's list of top companies" }, "Top YC"),
       c.isBCorp && h("span", { class: "badge b-bcorp" }, "B Corp"),
+      fits && fits.get(c) && h("span", { class: `badge fit fit-${fits.get(c).fit}` }, { strong: "Strong fit", good: "Good fit", possible: "Possible fit" }[fits.get(c).fit]),
       c.listed === false && h("span", { class: "badge b-delisted", title: `No longer on the ${sourceLabel(c.source)} portfolio page${c.delistedAt ? ` (since ${c.delistedAt})` : ""}` }, "No longer listed"),
     ];
 
@@ -432,6 +457,7 @@
       h("div", { class: "body" },
         h("div", { class: "name" }, title, (c.formerNames || []).length > 0 && h("span", { class: "formerly" }, `formerly ${c.formerNames.join(", ")}`), badges),
         c.description && h("div", { class: "desc" }, c.description),
+        fits && fits.get(c) && UI.fitReasons(fits.get(c).reasons),
         founderLine,
         meta,
       ),
@@ -615,6 +641,7 @@
   // import steps. integrations/push.js does the direct, repeatable sync.
   const GUIDE = "https://github.com/yigitmeteozcan/startups/tree/main/integrations";
   const PUSH_JS = "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/integrations/push.js";
+  const MATCH_JS = "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/docs/match.js";
   const SHEETS_PASTE_MAX = 5000;
 
   const pipeFile = (ext) => `startup-pipeline-${fileLabel()}.${ext}`;
@@ -649,6 +676,7 @@
     for (const [f, name] of [["isHiring", "hiring"], ["isUnicorn", "unicorn"], ["isExit", "exit"], ["isBCorp", "bcorp"], ["hasFounders", "has-founders"]]) {
       if (s[f]) out.push(`--${name}`);
     }
+    if (thesis) out.push(`--thesis=${quote(thesis)}`);
     if (s.isNew) out.push(`--since=${newCutoff}`);
     if (s.isFunded) out.push(`--funded-since=${fundedCutoff}`);
     // push.js refuses more than 500 by default; leave room to grow.
@@ -738,7 +766,7 @@
     if (!options) {
       return h("p", { class: "pipe-more" }, `To push straight into ${tool.name} without files, `, ext(GUIDE, "see the sync script"), ".");
     }
-    const code = `curl -O ${PUSH_JS}\n${tool.command[0]} node push.js ${[tool.command[1], ...options].join(" ")}`;
+    const code = `curl -O ${PUSH_JS}\n${options.some((o) => o.startsWith("--thesis=")) ? `curl -O ${MATCH_JS}\n` : ""}${tool.command[0]} node push.js ${[tool.command[1], ...options].join(" ")}`;
     const copy = h("button", { type: "button", class: "btn" }, "Copy");
     copy.addEventListener("click", async () => {
       try {
@@ -1234,6 +1262,7 @@
   }));
   $("reset").addEventListener("click", () => {
     place = "";
+    thesis = "";
     $("q").value = "";
     for (const id of SELECTS) $(id).value = "";
     for (const f of FLAGS) setFlag(f, false);
