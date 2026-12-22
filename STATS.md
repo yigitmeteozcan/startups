@@ -66,9 +66,9 @@ _Auto-generated from the dataset on 2026-12-22._
 ```
 
 ## Top countries
-1. **United States** — 12220
+1. **United States** — 12221
 2. **Japan** — 2851
-3. **United Kingdom** — 1237
+3. **United Kingdom** — 1236
 4. **Canada** — 826
 5. **India** — 520
 6. **Singapore** — 484
@@ -86,7 +86,7 @@ _Auto-generated from the dataset on 2026-12-22._
 1. **Tokyo** — 2880
 2. **Silicon Valley** — 1600
 3. **New York City** — 410
-4. **London** — 316
+4. **London** — 315
 5. **San Francisco** — 184
 6. **Los Angeles** — 139
 7. **Boston** — 123
@@ -139,10 +139,10 @@ _Auto-generated from the dataset on 2026-12-22._
 20. **Brand & Retail** — 439
 
 ## By region
-1. **Americas** — 5696
+1. **Americas** — 5697
 2. **United States of America** — 4829
 3. **Asia** — 3112
-4. **Europe** — 1028
+4. **Europe** — 1027
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
