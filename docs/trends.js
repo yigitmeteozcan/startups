@@ -341,7 +341,7 @@
   }
 
   // ── Page ────────────────────────────────────────────────────────────────────
-  function drawCohorts() { year = null; hideTip(); $("cohorts").replaceChildren(sectors(), countries(), outcomes()); }
+  function drawCohorts() { year = null; hideTip(); $("cohorts").replaceChildren(...[sectors(), window.Tips.inline(["hours", "scout"]), countries(), outcomes()].filter(Boolean)); }
   function drawEurope() { hideTip(); $("europe").replaceChildren(months(), stages()); }
   function readUrl() {
     const p = new URLSearchParams(location.search);

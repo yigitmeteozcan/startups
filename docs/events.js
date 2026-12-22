@@ -30,7 +30,7 @@
     document.querySelectorAll("[data-type]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.type === type)));
     $("past").setAttribute("aria-pressed", String(past));
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
-    $("results").replaceChildren(...(slice.length ? window.Tips.between("event", slice.map(card)) : [h("div", { class: "loading" }, past ? "No past events here yet." : "Nothing upcoming matches.", h("small", {}, "Know one? Add it with the button above."))]));
+    $("results").replaceChildren(...(slice.length ? window.Tips.between(["event", "screen"], slice.map(card)) : [h("div", { class: "loading" }, past ? "No past events here yet." : "Nothing upcoming matches.", h("small", {}, "Know one? Add it with the button above."))]));
     pager($("pager"), page, pages, (p) => { page = p; apply(true); $("results").scrollIntoView({ block: "start" }); });
     writeUrl();
   }

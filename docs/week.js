@@ -35,6 +35,7 @@
       h("div", { class: "wk-col" },
       section("Biggest rounds", link("funding.html", { period: period === "week" ? 7 : 30, sort: "amount" }, "All rounds →"),
         d.rounds.top.length ? h("ol", { class: "wk-list" }, d.rounds.top.map(roundRow)) : empty("No round with a public amount yet.")),
+      window.Tips.inline(["news", "scout", "lp"]),
       section("Apply soon", h("a", { href: "events.html" }, "All hackathons & calls →"),
         d.deadlines.length ? h("ul", { class: "wk-list" }, d.deadlines.map((e) => h("li", {}, h("div", {}, h("div", { class: "wk-name" }, extLink(e.url, e.name) || e.name), h("small", {}, `Apply by ${fmt(e.deadline)}`))))) : empty("No deadline in the next four weeks."))),
       h("div", { class: "wk-col" },

@@ -46,7 +46,7 @@
     $("count").textContent = `${shown.length.toLocaleString()} ${shown.length === 1 ? "investor" : "investors"}`;
     $("btn-csv").disabled = !shown.length;
     const slice = shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
-    $("results").replaceChildren(...(slice.length ? window.Tips.between("lp", slice.map((x) => row(x, t))) : [h("div", { class: "loading" }, "No investor matches.", h("small", {}, "Only investors with three or more public European rounds since 2024 are listed."))]));
+    $("results").replaceChildren(...(slice.length ? window.Tips.between(["lp", "scout"], slice.map((x) => row(x, t))) : [h("div", { class: "loading" }, "No investor matches.", h("small", {}, "Only investors with three or more public European rounds since 2024 are listed."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(t); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
     writeUrl();
   }

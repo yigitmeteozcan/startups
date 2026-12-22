@@ -71,23 +71,18 @@
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero">
   <h1>Every startup from the world’s top <span class="u">accelerators.</span></h1>
-  <p class="lede">
-    <span>Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, Alchemist, SOSV (HAX, IndieBio), a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek — in one place.</span>
-    <span class="quiet">Founders, industries, countries and exits for every company.</span>
-    <span>Free and open — <a href="https://github.com/yigitmeteozcan/startups">JSON, CSV and Excel API</a>, updated daily.</span>
-  </p>
   <div class="stats" id="stats" aria-label="Dataset totals"></div>
 
   <div class="search-row">
     <label class="sr-only" for="q">Search companies</label>
     <input type="search" id="q" placeholder="Search names, descriptions, founders, industries…" autocomplete="off" />
-    <button type="button" class="btn filters-btn" id="filters-btn" aria-expanded="false" aria-controls="filters">
+    <button type="button" class="btn filters-btn on-all" id="filters-btn" aria-expanded="false" aria-controls="filters">
       Filters <span class="pill" id="filters-count" hidden></span>
     </button>
     <a class="btn thesis-btn" href="thesis.html" title="Describe what your fund backs and see which startups fit">Match my thesis</a>
   </div>
 
-  <div class="filters" id="filters">
+  <div class="filters fold-up" id="filters">
     <div class="field">
       <label for="source">Source</label>
       <select id="source"><option value="">All sources</option></select>
@@ -118,7 +113,7 @@
     <div class="field">
       <label for="sort">Sort</label>
       <select id="sort">
-        <option value="">Default</option>
+        <option value="">Sort: default</option>
         <option value="year-desc">Year: newest first</option>
         <option value="year-asc">Year: oldest first</option>
         <option value="name-asc">Name: A → Z</option>
@@ -140,6 +135,7 @@
 </header>
 
 <main class="wrap">
+  <div class="bar">
   <div class="view-row">
     <div class="view-switch" role="group" aria-label="View">
       <button type="button" class="seg" id="view-inbox" aria-pressed="false">Inbox</button>
@@ -163,7 +159,6 @@
       <input type="checkbox" class="cb" id="cb-all" />
       <label class="sel-label" id="sel-label" for="cb-all">Select all on page</label>
     </div>
-    <div class="toolbar-left keys" id="inbox-keys" hidden><kbd>J</kbd><kbd>K</kbd> next, previous <kbd>S</kbd> save <kbd>E</kbd> pass <kbd>M</kbd> email <kbd>O</kbd> website</div>
     <span class="count" id="count" role="status" aria-live="polite"></span>
     <div class="toolbar-actions">
       <button type="button" class="btn" id="btn-share" hidden>Copy link to this list</button>
@@ -173,6 +168,7 @@
       <button type="button" class="btn btn-xl" id="btn-xl" disabled><span class="hide-sm">Download</span>Excel</button>
       <button type="button" class="btn" id="btn-clear" disabled>✕ Clear<span class="hide-sm">selection</span></button>
     </div>
+  </div>
   </div>
 
   <section class="globe-view" id="globe-view" hidden aria-label="Globe of startup locations">
@@ -232,6 +228,10 @@
 </dialog>
 
 <footer class="wrap">
+  <div class="about">
+    <p>Startups from Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, Alchemist, SOSV (HAX, IndieBio), a16z speedrun, SparkLabs, Founder Institute and İTÜ Çekirdek, in one place, with founders, industries, countries and exits.</p>
+    <p>Free and open: <a href="https://github.com/yigitmeteozcan/startups">JSON, CSV and Excel API</a>, updated daily.</p>
+  </div>
   <div class="made">
     <a class="pf" href="https://paperfinch.io/" target="_blank" rel="noopener">Made by <span class="pf-mark" aria-hidden="true"></span><b>Paperfinch</b></a>
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>

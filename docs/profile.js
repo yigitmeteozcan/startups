@@ -138,6 +138,7 @@ window.Profile = (() => {
           ? h("ul", { class: "people" }, team.people.map(founder))
           : h("p", { class: "p-note" }, `${team.people.length} names, without saying who founded it: ${team.people.map((f) => f.name).join(", ")}.`)),
         (c.rounds || []).length > 0 && section("Known rounds", extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0"), h("ul", { class: "wk-list" }, c.rounds.map(round))),
+        window.Tips && window.Tips.sometimes(["note", "founder", "mail", "pipeline"]),
         similar, investors,
         ask.length > 0 && section("Ask the founders", null, h("p", { class: "p-note" }, "The data doesn’t say:"), h("ul", { class: "asks" }, ask.map((q) => h("li", {}, q)))),
         more));

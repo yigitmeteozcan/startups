@@ -19,7 +19,9 @@ window.Inbox = (() => {
     const title = h("span", { class: "win-title", role: "status", "aria-live": "polite" });
     const full = h("button", { type: "button", class: "win-btn", "aria-pressed": "false" }, "Full window");
     const back = h("button", { type: "button", class: "win-btn win-back" }, "← Back");
-    root.append(h("div", { class: "win-bar" }, back, title, full), h("div", { class: "win-body" }, boxes, list, pane));
+    const key = (k) => h("kbd", {}, k);
+    const keys = h("div", { class: "keys" }, key("J"), key("K"), " move ", key("S"), " save ", key("E"), " pass ", key("M"), " email ", key("O"), " site");
+    root.append(h("div", { class: "win-bar" }, back, keys, title, full), h("div", { class: "win-body" }, boxes, list, pane));
     const more = h("div", { class: "mails-more", "aria-hidden": "true" });
 
     let items = [];
@@ -31,7 +33,7 @@ window.Inbox = (() => {
     function drawBoxes() {
       let group = "";
       boxes.replaceChildren(...hooks.boxes().flatMap((b) => {
-        const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.on) }, h("span", {}, b.label), b.count != null && h("small", {}, b.count.toLocaleString()));
+        const btn = h("button", { type: "button", class: "box", "aria-pressed": String(b.on), dataset: { box: b.id || "all" } }, h("span", {}, b.label), b.count != null && h("small", {}, b.count.toLocaleString()));
         btn.addEventListener("click", () => hooks.onBox(b.id));
         const head = b.group && b.group !== group ? [h("span", { class: "boxes-label" }, b.group)] : [];
         group = b.group || group;

@@ -163,7 +163,7 @@
       stat(s?.unicorns ?? count((c) => c.isUnicorn), "unicorns"),
       stat(s?.exits ?? count((c) => c.isExit), "exits"),
       stat(s?.founders ?? companies.reduce((n, c) => n + (c.founders || []).length, 0), "founder profiles"),
-      stat(Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "sources"),
+      stat(Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators"),
     );
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
     const asOf = Date.parse(s?.generatedAt || "") || Date.now();
@@ -400,7 +400,7 @@
     if (view !== "list") {
       list.replaceChildren();
     } else if (slice.length) {
-      list.replaceChildren(...slice.map(card));
+      list.replaceChildren(...window.Tips.between(["scout", "note", "sheet"], slice.map(card)));
     } else {
       list.replaceChildren(h("div", { class: "loading" }, "No matches.", h("small", {}, emptyText())));
     }
@@ -1284,7 +1284,6 @@
     $("results").hidden = view !== "list";
     $("inbox").hidden = view !== "inbox";
     $("list-tools").hidden = view !== "list";
-    $("inbox-keys").hidden = view !== "inbox";
     if (view !== "inbox" && inbox) inbox.leave();
     if (view !== was) render(); else renderPager();
     if (view === "globe") {
@@ -1375,10 +1374,8 @@
     apply();
     writeUrl(true);
   });
-  $("filters-btn").addEventListener("click", () => {
-    const open = $("filters").classList.toggle("open");
-    $("filters-btn").setAttribute("aria-expanded", open ? "true" : "false");
-  });
+  const showFilters = (open) => { $("filters").classList.toggle("open", open); $("filters-btn").setAttribute("aria-expanded", String(open)); };
+  $("filters-btn").addEventListener("click", () => showFilters(!$("filters").classList.contains("open")));
 
   load();
 })();
