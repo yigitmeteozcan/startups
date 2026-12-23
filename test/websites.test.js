@@ -148,3 +148,9 @@ test('names: base domains and whose profile it is', () => {
   const c = { name: 'Acme Robotics', website: 'https://acmebots.com' };
   for (const [slug, yes] of [['acme', true], ['acmerobotics', true], ['acme-bots', true], ['webflow', false], ['studio-nine', false]]) assert.equal(belongs(`https://www.linkedin.com/company/${slug}`, c), yes, slug);
 });
+
+test('sites of startups without a text are visited first', () => {
+  const co = (name, description) => ({ name, website: `https://${name}.com`, description, tags: [] });
+  const { pickSites } = require('../src/websites');
+  assert.deepEqual(pickSites([co('aaa', 'Makes things for people'), co('bbb', ''), co('ccc', 'Sells other things'), co('ddd', '')], {}, { batch: 3 }).map((s) => s.domain), ['bbb.com', 'ddd.com', 'aaa.com']);
+});

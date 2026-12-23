@@ -258,7 +258,8 @@ function sitesOf(companies) {
 function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDays = REFRESH_DAYS } = {}) {
   const age = (d) => (now - Date.parse(state[d].at)) / 86400000;
   const sites = sitesOf(companies);
-  const never = sites.filter((s) => !state[s.domain]);
+  // Startups we know next to nothing about first: their page describes them.
+  const never = sites.filter((s) => !state[s.domain]).sort((a, b) => Number(b.want.description) - Number(a.want.description));
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
   const old = sites.filter((s) => state[s.domain] && !failing.includes(s) && age(s.domain) >= refreshDays).sort((a, b) => age(b.domain) - age(a.domain));
   return [...failing, ...never, ...old].slice(0, batch);
