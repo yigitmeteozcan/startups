@@ -4948,7 +4948,7 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -5520,7 +5520,23 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "emblematic.ai"
+    "websiteMovedTo": "emblematic.ai",
+    "rounds": [
+      {
+        "date": "2025-10-02",
+        "stage": "Pre-Seed",
+        "amountEur": 1701548,
+        "investors": [
+          "Business Angels",
+          "Caesar VC",
+          "Chris Adelsbach",
+          "K Fund",
+          "Passion Capital",
+          "Plug and Play"
+        ],
+        "url": "https://funding.tech.eu/deals/3F8444E6-EF59-4C8C-8AC6-6AF2B61E85D5"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -6138,9 +6154,17 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mario Sanchez",
+        "role": "Co-founder & CTO",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973967/ttkjlzqeakorfkbee4dg.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/yplasma/about/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -6156,6 +6180,11 @@
     "alsoIn": [
       "sosv"
     ],
+    "sameAs": [
+      "plugandplay-yplasma",
+      "sosv-yplasma"
+    ],
+    "foundersFrom": "sosv-yplasma",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -6207,6 +6236,7 @@
       "sosv"
     ],
     "sameAs": [
+      "plugandplay-yplasma-actuators-inc",
       "sosv-yplasma"
     ],
     "foundersFrom": "sosv-yplasma",
@@ -6304,7 +6334,42 @@
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-12-04",
+        "stage": "Seed",
+        "amountEur": 6428939,
+        "investors": [
+          "Mouro Capital",
+          "Precursor Ventures",
+          "Raise Ventures",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/F0B751CD-BAF2-475E-96C2-F5593E8141B8"
+      },
+      {
+        "date": "2024-06-05",
+        "stage": "Pre-Seed",
+        "amountEur": 2207506,
+        "investors": [
+          "Clem Délangue",
+          "KFund",
+          "Oriol Vinyals",
+          "Precursor",
+          "Speedinvest",
+          "Thom Wolf",
+          "Tom Preston",
+          "Xavier Amatriain"
+        ],
+        "url": "https://funding.tech.eu/deals/F9FD8BD8-4314-4541-9065-666C5B2925FD"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "plugandplay",
@@ -6344,7 +6409,32 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "orbioai.co"
+    "websiteMovedTo": "orbioai.co",
+    "rounds": [
+      {
+        "date": "2026-06-15",
+        "stage": "Series A",
+        "amountEur": 18092530,
+        "investors": [
+          "Dawn Capital",
+          "Existing investors",
+          "Visionaries Club"
+        ],
+        "url": "https://funding.tech.eu/deals/74880B85-B12F-4BAE-A36E-EC71E3816EA7"
+      },
+      {
+        "date": "2025-09-25",
+        "stage": "",
+        "amountEur": 6474146,
+        "investors": [
+          "2100 Ventures",
+          "Enzo Ventures",
+          "Plus Partners",
+          "Visionaries Club"
+        ],
+        "url": "https://funding.tech.eu/deals/807B219E-A386-4871-A38C-3638875E16E5"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -7234,6 +7324,46 @@
     }
   },
   {
+    "source": "cdl",
+    "name": "Venturalitica",
+    "description": "Venturalítica has built the assurance layer for the EU AI Act. Most tools help teams document AI governance — policies and reports written after the fact; Venturalítica does the opposite, generating the technical evidence of compliance directly from the development process, so conformity is proven, not promised. It extends that proof all the way into the AI supply chain: a signed, verifiable bill of materials of the models, datasets and components a system is built from, so assurance travels with the system as it changes hands.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/07/venturalitica-cdl.jpg",
+    "website": "https://www.venturalitica.ai",
+    "sourceUrl": "https://creativedestructionlab.com/companies/venturalitica/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab San Sebastian",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/venturalitica",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-venturalitica",
+    "country": "Spain",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@venturalitica.ai"
+  },
+  {
     "source": "parallel18",
     "name": "Entrenar.me",
     "description": "Entrenarme helps people find the perfect coach in any sport",
@@ -7274,6 +7404,46 @@
     "sameAs": [
       "plugandplay-entrenarme"
     ]
+  },
+  {
+    "source": "parallel18",
+    "name": "Sales Layer",
+    "description": "Agentic AI PIM software to centralize, optimize, enrich and distribute product data for leading manufacturers, retailers and distributors. Get started today.",
+    "logo": "",
+    "website": "https://saleslayer.com/",
+    "sourceUrl": "https://parallel18.com/startup-directory/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Enterprise Software"
+    ],
+    "year": "",
+    "program": "parallel18",
+    "programSlugs": [
+      "parallel18"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sales-layer",
+      "twitter": "https://x.com/SalesLayer",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "parallel18-sales-layer",
+    "country": "Spain",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "seedcamp",
@@ -7426,7 +7596,63 @@
     },
     "id": "startupwiseguys-nymiz-software-company",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-10-09",
+        "stage": "Series A",
+        "amountEur": 2000000,
+        "investors": [
+          "Auriga Cyber Ventures",
+          "CDTI",
+          "Swanlaab Venture Factory",
+          "SWG Cyber & Defence Fund",
+          "TIN Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E5D1B6C0-3D1A-4926-8449-039C5DBB5B9A"
+      },
+      {
+        "date": "2024-04-09",
+        "stage": "",
+        "amountEur": 2800000,
+        "investors": [
+          "Archipelago Next",
+          "Auriga Cyber Ventures",
+          "CDTI Innovación",
+          "GO HUB",
+          "Kalonia Venture Partners",
+          "Startup Wise Guys",
+          "Swanlaab Venture Factory"
+        ],
+        "url": "https://funding.tech.eu/deals/3166E1AB-407C-4978-8E46-5441125CFA37"
+      },
+      {
+        "date": "2022-01-11",
+        "stage": "Seed",
+        "amountEur": 850000,
+        "investors": [
+          "Archipelago Next",
+          "ENISA",
+          "ESADE BAN",
+          "Kalonia Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/337AC069-2AD6-4BB9-8CC2-7C6408F5214C"
+      },
+      {
+        "date": "2021-11-24",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Kalonia Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/DE31DDB6-634E-426E-B847-B56D02B2B08F"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.6
+    }
   },
   {
     "source": "startupwiseguys",
@@ -8237,8 +8463,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bound4blue",
+      "twitter": "https://x.com/bound4blue",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8260,6 +8486,9 @@
     "alsoIn": [],
     "id": "eic-bound4blue",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "enquiries@bound4blue.com",
     "rounds": [
       {
         "date": "2025-12-10",
@@ -8368,7 +8597,7 @@
     "name": "Novameat Tech",
     "description": "New Micro-extrusion Advanced Technology for plant-based whole-cut meat substitutes",
     "logo": "",
-    "website": "",
+    "website": "https://www.novameat.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190112238",
     "location": "Barcelona, Spain",
     "region": "",
@@ -8411,7 +8640,37 @@
     ],
     "country": "Spain",
     "alsoIn": [],
-    "id": "eic-novameat-tech"
+    "id": "eic-novameat-tech",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-09-13",
+        "stage": "Series A",
+        "amountEur": 17400000,
+        "investors": [
+          "Forbion",
+          "Praesidium",
+          "Rubio Impact Ventures",
+          "Sofinnova Partners",
+          "Unovis Asset Management"
+        ],
+        "url": "https://funding.tech.eu/deals/1C6BAE19-8620-49B9-A85A-081E5251C2D8"
+      },
+      {
+        "date": "2022-02-21",
+        "stage": "Seed",
+        "amountEur": 5270000,
+        "investors": [
+          "Ataraxia",
+          "Praesidium",
+          "Rubio Impact Ventures",
+          "Unovis Asset Management",
+          "Volta Circle",
+          "VU Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/0F2087E3-A7A7-4632-A08B-EB2A556A32C3"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -8844,8 +9103,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sequentiabiotech",
+      "twitter": "https://x.com/SequentiaBio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8867,6 +9126,8 @@
     "alsoIn": [],
     "id": "eic-sequentia-biotech",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-10-08",
@@ -9706,7 +9967,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/alcyonphotonics",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9729,6 +9990,8 @@
     "alsoIn": [],
     "id": "eic-alcyon-photonics",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-02-18",
@@ -9767,8 +10030,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/arthex-pharma",
+      "twitter": "https://x.com/Arthexbiotech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9790,6 +10053,9 @@
     "alsoIn": [],
     "id": "eic-arthex-biotech",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@arthexbiotech.com",
     "rounds": [
       {
         "date": "2025-09-22",
@@ -9910,6 +10176,9 @@
     "alsoIn": [],
     "id": "eic-gate2brain",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@gate2brain.com",
     "rounds": [
       {
         "date": "2026-06-18",
@@ -10055,7 +10324,7 @@
     "name": "Methinks Software",
     "description": "Paradigm shift in stroke: accurate diagnosis and evaluation of all treatment options in any hospital, at any time",
     "logo": "",
-    "website": "",
+    "website": "https://www.methinks.ai/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190136266",
     "location": "Barcelona, Spain",
     "region": "",
@@ -10097,6 +10366,28 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-methinks-software",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2026-04-13",
+        "stage": "Grant",
+        "amountEur": 2190000,
+        "investors": [
+          "State Research Agency (AEI)"
+        ],
+        "url": "https://funding.tech.eu/deals/F0B70B5C-5D75-4A6E-AD48-6E58A6659942"
+      },
+      {
+        "date": "2023-11-15",
+        "stage": "",
+        "amountEur": 2500000,
+        "investors": [
+          "European Innovation Council Fund (EIC)",
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/C34B14FB-45FC-401C-B3C9-0A3FD9CC6368"
+      }
+    ],
     "milestones": [
       {
         "kind": "fda",
@@ -10968,6 +11259,8 @@
     "alsoIn": [],
     "id": "eic-peptomyc",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-04-09",
@@ -11236,7 +11529,7 @@
     "name": "Luxquanta Technologies",
     "description": "Scalable Quantum Cryptography for Ultra-secure Communications in Metropolitan Networks",
     "logo": "",
-    "website": "",
+    "website": "https://www.luxquanta.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101161539",
     "location": "L Hospitalet de Llobregat, Spain",
     "region": "",
@@ -11277,6 +11570,33 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-luxquanta-technologies",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-10-15",
+        "stage": "Series A",
+        "amountEur": 8000000,
+        "investors": [
+          "A&G",
+          "Big Sur Ventures",
+          "Corning",
+          "EIC Fund",
+          "GMV",
+          "GTD",
+          "Wayra"
+        ],
+        "url": "https://funding.tech.eu/deals/273B24C1-6422-4EC2-9869-D98B79F83F0B"
+      },
+      {
+        "date": "2024-03-05",
+        "stage": "Grant",
+        "amountEur": 2500000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/E7F8FCD3-D024-47F5-896F-002816726518"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -11301,7 +11621,12 @@
         "step": "Horizon Europe",
         "url": "https://cordis.europa.eu/project/id/101081441"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 2
+    }
   },
   {
     "source": "eic",
@@ -11602,7 +11927,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/vaxdyn",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -11625,6 +11950,8 @@
     "alsoIn": [],
     "id": "eic-vaxdyn",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-10",
@@ -11778,8 +12105,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/integra-therapeutics",
+      "twitter": "https://x.com/Integra_Tx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -11801,6 +12128,8 @@
     "alsoIn": [],
     "id": "eic-integra-therapeutics",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-09-09",
@@ -12127,6 +12456,8 @@
     "alsoIn": [],
     "id": "eic-connecta-therapeutics",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-10",
@@ -12792,7 +13123,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mitigasolutions",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12822,6 +13153,8 @@
     "alsoIn": [],
     "id": "eic-mitiga-solutions",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-20",
@@ -12943,7 +13276,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/floatech",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12966,6 +13299,9 @@
     "alsoIn": [],
     "id": "eic-floatech",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@floatech.eu",
     "rounds": [
       {
         "date": "2025-05-30",
@@ -19483,7 +19819,7 @@
     "name": "Busup Technologies",
     "description": "BusUp: Multi-platform On-demand Crowdsourced Bus Transportation for Smart City Mobility",
     "logo": "",
-    "website": "",
+    "website": "https://www.busup.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/757004",
     "location": "Sant Boi De Llobregat, Spain",
     "region": "",
@@ -19524,6 +19860,50 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-busup-technologies",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2025-07-04",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Bonsai Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/2CD32608-17D6-4F00-A11B-D2C97389C72E"
+      },
+      {
+        "date": "2025-05-10",
+        "stage": "",
+        "amountEur": 2840000,
+        "investors": [
+          "True Global Ventures (TGV)"
+        ],
+        "url": "https://funding.tech.eu/deals/FEFC55CF-71C7-4ED6-A894-5EC6748FC93D"
+      },
+      {
+        "date": "2024-10-30",
+        "stage": "",
+        "amountEur": 13000000,
+        "investors": [
+          "Autotec Ventures",
+          "Finaccess",
+          "Finaves",
+          "Liil Ventures",
+          "Proeza Ventures",
+          "Sabadell Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/BDC7E89C-631A-49E0-A60D-9E8F6690712C"
+      },
+      {
+        "date": "2021-02-11",
+        "stage": "Series A",
+        "amountEur": 4947638,
+        "investors": [
+          "Proeza Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/22AA5700-8EA8-46E3-F6FC-08D91092C887"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -19541,7 +19921,12 @@
         "amountEur": 92923,
         "url": "https://cordis.europa.eu/project/id/770115"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6
+    }
   },
   {
     "source": "eic",
@@ -22417,7 +22802,7 @@
     "name": "Submer Technologies",
     "description": "Highly Efficient, Eco-friendly Immersion Cooling for Data Centres",
     "logo": "",
-    "website": "",
+    "website": "https://submer.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/806817",
     "location": "Barcelona, Spain",
     "region": "",
@@ -22458,6 +22843,41 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-submer-technologies",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-12-26",
+        "stage": "",
+        "amountEur": 20000000,
+        "investors": [
+          "Banco Santander"
+        ],
+        "url": "https://funding.tech.eu/deals/BE77DD1D-97A3-404A-9061-D304A782F0CB"
+      },
+      {
+        "date": "2024-10-03",
+        "stage": "",
+        "amountEur": 50276293,
+        "investors": [
+          "M&G",
+          "Mundi Ventures",
+          "Norrsken VC",
+          "Planet First Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/E92B8B8D-1BEE-4697-AD5B-7C2CD0C4216E"
+      },
+      {
+        "date": "2022-01-25",
+        "stage": "",
+        "amountEur": 30173944,
+        "investors": [
+          "Mundi Ventures",
+          "Norrsken",
+          "Planet First Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/3FCEDBE1-9038-4845-AE9C-15F0C3A33F70"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -22467,7 +22887,12 @@
         "amountEur": 426188,
         "url": "https://cordis.europa.eu/project/id/101034126"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.9
+    }
   },
   {
     "source": "eic",
@@ -26729,7 +27154,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/deneb-medical",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26752,6 +27177,9 @@
     "alsoIn": [],
     "id": "eic-deneb-medical",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@denebmedical.com",
     "rounds": [
       {
         "date": "2026-09-10",
@@ -27826,8 +28254,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pharmacelera",
+      "twitter": "https://x.com/pharmacelera",
       "facebook": "",
       "crunchbase": ""
     },
@@ -27849,6 +28277,8 @@
     "alsoIn": [],
     "id": "eic-pharmacelera",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-18",

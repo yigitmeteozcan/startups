@@ -13,7 +13,9 @@ const fs = require('fs');
 const path = require('path');
 const { fetchWithTimeout } = require('./http');
 const { collapseSpaces } = require('./normalize');
-const { toLines, readJson, indexPortfolio, nameKey, START } = require('./funding');
+const { toLines, readJson, looseKey, nameKey, telling, START } = require('./funding');
+const { domainOf } = require('./data/unicorns');
+const { SHARED_HOSTS } = require('./shared-hosts');
 const { nameOf } = require('./sources/eic');
 const { inMedicine } = require('./milestones');
 const M = require('../docs/match.js');
@@ -141,6 +143,37 @@ async function readNih(from, to, fetchFn, pause = PAUSE) {
   return out;
 }
 
+// The startups of the portfolios a grant's company can be.
+function matcher(companies) {
+  const byName = new Map();
+  const put = (k, c) => { if (k.length > 3) byName.set(k, (byName.get(k) || new Set()).add(c)); };
+  for (const c of companies) {
+    if (c.listed === false || c.notStartup) continue;
+    put(nameKey(bare(c.name)), c);
+    put(looseKey(c.name), c);
+    const d = domainOf(c.website); // circumventpharmaceuticals.com of "Circumvent"
+    if (d && !SHARED_HOSTS.has(d)) put(nameKey(d.split('.')[0]), c);
+  }
+  return (x) => {
+    const key = nameKey(bare(x.company)), site = domainOf(x.site);
+    return [...new Set([...(byName.get(key) || []), ...(byName.get(looseKey(x.company)) || [])])].filter((c) => {
+      if (c.country && c.country !== 'United States' && !(c.country === 'Puerto Rico' && x.state === 'Puerto Rico')) return false;
+      const d = domainOf(c.website);
+      if (site && d === site) return true;
+      if (d && key.length >= 10 && nameKey(d.split('.')[0]) === key) return true;
+      if (nameKey(bare(c.name)) !== key) return false;
+      const words = telling(c.description, ...(c.tags || []));
+      const shared = [...telling(x.summary, ...(x.sectors || []))].filter((w) => words.has(w) && !key.includes(w)).length;
+      const medical = x.source === 'NIH RePORTER' && inMedicine(c);
+      // A rare name, "Cellular Vehicles", when the portfolio says nothing else about it.
+      const rare = key.length >= 10 && /\S[\s-]+\S{2}/.test(bare(c.name));
+      if (c.country && !c.countryVia) return x.source !== 'NIH RePORTER' || medical || (shared > 0 && key.length >= 5);
+      // Nobody says the country: then what it does has to agree as well.
+      return c.description ? shared > (key.length >= 7 ? 0 : 1) : rare;
+    });
+  };
+}
+
 async function updateGrants({ rootDir, companies = [], now = new Date(), fetchFn = fetchWithTimeout, pause = PAUSE, log = console.log } = {}) {
   const file = path.join(rootDir, 'data', 'grants.json');
   const before = readJson(file, []);
@@ -162,10 +195,9 @@ async function updateGrants({ rootDir, companies = [], now = new Date(), fetchFn
   }
   // A startup that is also in one of the portfolios: the same name in the US,
   // and for a grant in medicine one that works in it.
-  const { byName, byDomain } = indexPortfolio(companies);
+  const oursOf = matcher(companies);
   const all = [...rows.values()].map(({ portfolio, accelerators, ...x }) => {
-    const ours = [...(byName.get(nameKey(x.company)) || [])].flatMap((d) => byDomain.get(d))
-      .filter((c) => c.country === 'United States' && nameKey(c.name) === nameKey(x.company) && c.listed !== false && (x.source !== 'NIH RePORTER' || inMedicine(c)));
+    const ours = oursOf(x);
     return ours.length ? { ...x, company: bare(ours[0].name), portfolio: ours.map((c) => c.id), accelerators: [...new Set(ours.map((c) => c.source))] } : x;
   }).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id < b.id ? 1 : -1));
   fs.writeFileSync(file, toLines(all));
@@ -173,4 +205,4 @@ async function updateGrants({ rootDir, companies = [], now = new Date(), fetchFn
   return all;
 }
 
-module.exports = { updateGrants, parseAward, parseNih };
+module.exports = { updateGrants, matcher, parseAward, parseNih };

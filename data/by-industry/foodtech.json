@@ -488,7 +488,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -1299,7 +1299,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cooklist.com"
   },
   {
@@ -1678,7 +1678,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@kensai.ai"
   },
   {
@@ -2175,7 +2175,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "grant",
@@ -3945,7 +3945,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -5678,10 +5678,29 @@
       "country": ""
     },
     "id": "cdl-en-solucion",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-28",
+        "title": "Innovative Continuous Sanitization of Fresh Produce Harvesting Equipment",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1022906,
+        "url": "https://reporter.nih.gov/project-details/11253920"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-25",
+        "title": "Ozone Nanobubble Treatment of Open Water Irrigation Sources for Improved Food Safety and Plant Health",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1022907,
+        "url": "https://reporter.nih.gov/project-details/11063768"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -6717,7 +6736,7 @@
       "country": ""
     },
     "id": "parallel18-cultimar-technologies",
-    "country": "",
+    "country": "Puerto Rico",
     "alsoIn": [
       "cdl"
     ],
@@ -6725,7 +6744,18 @@
       "cdl-cultimar-technologies-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-06-17",
+        "title": "Introduction of a Novel Chemical Protein Filtration Method for Aquaculture Production",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 304645,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537706"
+      }
+    ]
   },
   {
     "source": "parallel18",
@@ -7406,10 +7436,11 @@
       "country": ""
     },
     "id": "parallel18-produce",
-    "country": "",
+    "country": "Puerto Rico",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "parallel18",
@@ -8198,7 +8229,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/orbisk",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8221,6 +8252,8 @@
     "alsoIn": [],
     "id": "eic-orbisk",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-12-10",
@@ -8350,7 +8383,7 @@
     "name": "Novameat Tech",
     "description": "New Micro-extrusion Advanced Technology for plant-based whole-cut meat substitutes",
     "logo": "",
-    "website": "",
+    "website": "https://www.novameat.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190112238",
     "location": "Barcelona, Spain",
     "region": "",
@@ -8393,7 +8426,37 @@
     ],
     "country": "Spain",
     "alsoIn": [],
-    "id": "eic-novameat-tech"
+    "id": "eic-novameat-tech",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-09-13",
+        "stage": "Series A",
+        "amountEur": 17400000,
+        "investors": [
+          "Forbion",
+          "Praesidium",
+          "Rubio Impact Ventures",
+          "Sofinnova Partners",
+          "Unovis Asset Management"
+        ],
+        "url": "https://funding.tech.eu/deals/1C6BAE19-8620-49B9-A85A-081E5251C2D8"
+      },
+      {
+        "date": "2022-02-21",
+        "stage": "Seed",
+        "amountEur": 5270000,
+        "investors": [
+          "Ataraxia",
+          "Praesidium",
+          "Rubio Impact Ventures",
+          "Unovis Asset Management",
+          "Volta Circle",
+          "VU Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/0F2087E3-A7A7-4632-A08B-EB2A556A32C3"
+      }
+    ]
   },
   {
     "source": "eic",
@@ -8786,7 +8849,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/constellr",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8809,6 +8872,8 @@
     "alsoIn": [],
     "id": "eic-constellr",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-11",
@@ -9554,7 +9619,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/skytree",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9577,6 +9642,9 @@
     "alsoIn": [],
     "id": "eic-skytree",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "skytree.tech",
     "rounds": [
       {
         "date": "2025-04-11",
@@ -9633,7 +9701,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/millow-co",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9656,6 +9724,9 @@
     "alsoIn": [],
     "id": "eic-millow",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@millow.co",
     "rounds": [
       {
         "date": "2026-08-13",
@@ -9737,6 +9808,8 @@
     "alsoIn": [],
     "id": "eic-onego-bio",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-07-18",
@@ -9879,7 +9952,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nopalm-ingredients",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9902,6 +9975,9 @@
     "alsoIn": [],
     "id": "eic-nopalm-ingredients",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nopalm-ingredients.com",
     "rounds": [
       {
         "date": "2024-07-24",
@@ -10071,7 +10147,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/saveggy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -10094,6 +10170,8 @@
     "alsoIn": [],
     "id": "eic-saveggy",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-04-15",
@@ -10239,7 +10317,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/pfx-biotech-lda",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -10262,6 +10340,9 @@
     "alsoIn": [],
     "id": "eic-pfx-biotech",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@pfxbiotech.com",
     "rounds": [
       {
         "date": "2026-05-11",
@@ -10335,6 +10416,8 @@
     "alsoIn": [],
     "id": "eic-agrobiomics",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-07-24",
@@ -10672,7 +10755,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/viviciprotein",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -10695,6 +10778,8 @@
     "alsoIn": [],
     "id": "eic-vivici",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-06-18",
@@ -10937,7 +11022,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/solynta",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -10960,6 +11045,8 @@
     "alsoIn": [],
     "id": "eic-solynta",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-07-18",
@@ -15926,7 +16013,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mimbly",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15949,6 +16036,8 @@
     "alsoIn": [],
     "id": "eic-mimbly",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-11-07",

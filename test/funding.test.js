@@ -243,3 +243,25 @@ test('names: all that a startup goes by', () => {
   assert.deepEqual(n('Playpath fka Segue', ['Segue']), ['Playpath fka Segue', 'Playpath', 'Segue']);
   for (const same of ['EX-IQ', 'Ex-Human', 'EX-Fusion', 'Akasa', 'Omnea', 'BAM (New York)']) assert.deepEqual(n(same), [same]);
 });
+
+test('"Acme" and "Acme AI": one on the same website or the same work, never by the name alone', () => {
+  const { sameWork, applyFunding } = require('../src/funding');
+  const list = [
+    { id: 'sosv-zenithon', source: 'sosv', name: 'Zenithon', website: 'https://zenithon.ai', country: 'United Kingdom' },
+    { id: 'plugandplay-lovys-fr', source: 'plugandplay', name: 'Lovys', website: 'https://lovys.fr', websiteMovedTo: 'lovys.com', country: 'France', sameAs: ['techstars-lovys'] },
+    { id: 'techstars-lovys', source: 'techstars', name: 'Lovys', website: 'https://lovys-insurance.com', country: 'France', sameAs: ['plugandplay-lovys-fr'] },
+  ];
+  const index = indexPortfolio(list);
+  assert.equal(confirm({ name: 'Zenithon AI', website: 'https://www.zenithon.ai/', country: 'United Kingdom' }, index), 'zenithon.ai');
+  assert.equal(confirm({ name: 'Zenithon AI', website: 'https://zenithon-games.com', country: 'United Kingdom' }, index), '');
+  assert.equal(confirm({ name: 'Lovys', website: 'https://lovys.com', country: 'Portugal' }, index), 'lovys.fr', 'the address it moved to');
+  assert.equal(confirm({ name: 'Other', website: 'https://lovys.com', country: 'France' }, index), '');
+
+  const eic = { source: 'eic', name: 'Defacto Technologies', country: 'France', description: 'A paradigm change for system-on-chip design', tags: [] };
+  assert.equal(sameWork({ name: 'Defacto', country: 'France', city: 'Paris', description: 'Working capital loans for shops', sectors: ['Fintech'] }, eic), false);
+  assert.equal(sameWork({ name: 'Defacto', country: 'France', city: 'Paris', description: 'Tools for chip design', sectors: [] }, eic), true);
+
+  const round = { id: '1', date: '2026-01-05', stage: 'Seed', amountEur: 1e6, investors: [], url: 'https://funding.tech.eu/deals/1' };
+  assert.equal(applyFunding(list, { linked: { 'lovys.fr': { rounds: [round] } } }), 2);
+  assert.deepEqual(list.map((c) => (c.rounds || []).length), [0, 1, 1], 'also on the same startup at another accelerator');
+});

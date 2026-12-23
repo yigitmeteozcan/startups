@@ -71,10 +71,11 @@
       "country": ""
     },
     "id": "cdl-atheraxon",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -256,10 +257,11 @@
       "country": ""
     },
     "id": "cdl-bubo-ai",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "hello@bubo.ai"
   },
   {
@@ -335,13 +337,24 @@
       "country": ""
     },
     "id": "cdl-endeavor-composites-inc-endeavorcomposites-com-2",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "sameAs": [
       "cdl-endeavor-composites-inc-endeavorcomposites-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-06-13",
+        "title": "Innovative Dispersion Technology for the Sustainable Repurposing of Off-spec and Recycled Carbon Fiber into Low-cost, Defect-free, Nonwoven Fabrics",
+        "step": "STTR Phase II, NSF",
+        "amountUsd": 1249998,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2444438"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -637,11 +650,22 @@
       "country": ""
     },
     "id": "cdl-omnispeech",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "partnerships@omni-speech.com"
+    "countryVia": "website",
+    "contactEmail": "partnerships@omni-speech.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-08-21",
+        "title": "AI-Based Speech Enhancement for Hearing Aids",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 292543,
+        "url": "https://reporter.nih.gov/project-details/11256282"
+      }
+    ]
   },
   {
     "source": "cdl",

@@ -1738,7 +1738,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2023-03-31",
@@ -2450,7 +2450,7 @@
       "techstars-modicus-prime"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -6919,7 +6919,7 @@
     "country": "Egypt",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -8625,7 +8625,7 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -9192,7 +9192,7 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -15873,6 +15873,9 @@
     "country": "Japan",
     "descriptionOriginal": "独自のウェアラブルシステムと機械学習技術で、てんかん発作を事前に予測し、患者にアラートする",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-quadlytics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -21804,6 +21807,9 @@
     "country": "Japan",
     "descriptionOriginal": "中性子線とAIによる高速品種改良技術を提供し、非遺伝子組換えでの食料増産と脱炭素社会を推進",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-quantum-flowers-foods"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -22472,7 +22478,73 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@automata.tech"
+    "contactEmail": "hello@automata.tech",
+    "rounds": [
+      {
+        "date": "2026-01-30",
+        "stage": "Series C",
+        "amountEur": 37754845,
+        "investors": [
+          "Danaher Ventures",
+          "Dimension Ventures",
+          "Entrepreneurs First",
+          "Octopus Ventures",
+          "other investors",
+          "Tru Arrow Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/3246376D-E5F0-4E13-BCCC-4FB4C4833E15"
+      },
+      {
+        "date": "2023-10-05",
+        "stage": "",
+        "amountEur": 38104036,
+        "investors": [
+          "A.P. Moller Holding",
+          "Aldea Ventures",
+          "Dimension Ventures",
+          "Hummingbird",
+          "Isomer Capital",
+          "Octopus Ventures",
+          "Possible Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/AB6DB797-5A5A-466A-9AFA-D15084623356"
+      },
+      {
+        "date": "2022-02-22",
+        "stage": "Series B",
+        "amountEur": 44083936,
+        "investors": [
+          "ABB Technology Ventures",
+          "Hummingbird",
+          "In-Q-Tel",
+          "Isomer Capital",
+          "Latitude Ventures",
+          "Octopus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5AFA84B6-9CFC-4105-A8E8-594624A7F6B6"
+      },
+      {
+        "date": "2020-11-03",
+        "stage": "Series A",
+        "amountEur": 2000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/22A90A39-6B64-4B1F-F106-08D91092C887"
+      },
+      {
+        "date": "2019-01-01",
+        "stage": "Series A",
+        "amountEur": 6462882,
+        "investors": [
+          "Hummingbird Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D2C5B179-3E9B-475D-F105-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "plugandplay",
@@ -23195,6 +23267,9 @@
     "country": "Japan",
     "descriptionOriginal": "ヒトiPS細胞由来の肝前駆細胞を活用した急性肝不全に対する細胞治療の開発",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-senno-therapeutics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@sennotx.com"
@@ -23309,10 +23384,11 @@
       "country": ""
     },
     "id": "cdl-6degrees",
-    "country": "",
+    "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -24743,10 +24819,29 @@
       "country": ""
     },
     "id": "cdl-cellfe",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-17",
+        "title": "High throughput, high efficiency, rapid mechanical transfection for CAR T-cell therapeutics",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1052108,
+        "url": "https://reporter.nih.gov/project-details/11314137"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-20",
+        "title": "Accelerated, scalable same-day microfluidic sequential gene editing for allogeneic cell therapy",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 314000,
+        "url": "https://reporter.nih.gov/project-details/11254211"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -24941,6 +25036,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -25094,11 +25190,22 @@
       "country": ""
     },
     "id": "cdl-covira-surgical",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "32biosciences.com"
+    "websiteMovedTo": "32biosciences.com",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-18",
+        "title": "Preventing chemotherapy-related toxicities and infections with a novel phosphorylated triblock copolymer",
+        "step": "STTR Phase I, NIH",
+        "amountUsd": 400000,
+        "url": "https://reporter.nih.gov/project-details/10821023"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -25211,6 +25318,7 @@
     "id": "cdl-cytoswim",
     "country": "United Kingdom",
     "alsoIn": [],
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -25579,6 +25687,7 @@
     "id": "cdl-epineuron-technologies",
     "country": "Canada",
     "alsoIn": [],
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -25896,10 +26005,11 @@
       "country": ""
     },
     "id": "cdl-front-line-medical-technologies",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -26088,10 +26198,11 @@
       "country": ""
     },
     "id": "cdl-heart-input-output",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "milestones": [
       {
         "kind": "trial",
@@ -26422,10 +26533,11 @@
       "country": ""
     },
     "id": "cdl-implant-genius",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -26460,10 +26572,21 @@
       "country": ""
     },
     "id": "cdl-inia-biosciences",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-03-13",
+        "title": "Non-invasive focused ultrasound treatment to modulate the immune system for acute and chronic kidney rejection",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2312694"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -26777,10 +26900,11 @@
       "country": ""
     },
     "id": "cdl-juvena-therapeutics",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "info@juvenatherapeutics.com",
     "milestones": [
       {
@@ -27298,10 +27422,37 @@
       "country": ""
     },
     "id": "cdl-limax-biosciences",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-09-09",
+        "title": "Advanced Hemostatic Adhesive Hydrogel System for Postpartum Hemorrhage Control",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1047908,
+        "url": "https://reporter.nih.gov/project-details/11315884"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-08-18",
+        "title": "Tough Adhesive Sealants for Vascular Surgery",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 464229,
+        "url": "https://reporter.nih.gov/project-details/11068592"
+      },
+      {
+        "kind": "grant",
+        "date": "2025-07-25",
+        "title": "Hemostatic Tough Adhesive Hydrogels for Advanced Biosurgery",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2528115"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -27825,10 +27976,21 @@
       "country": ""
     },
     "id": "cdl-navega-therapeutics",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-18",
+        "title": "Reformulating NT-Z001 and its delivery route to treat rheumatoid arthritis",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 297327,
+        "url": "https://reporter.nih.gov/project-details/11253777"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -28697,10 +28859,11 @@
       "country": ""
     },
     "id": "cdl-orpyx-medical-technologies",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -28792,6 +28955,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -29144,10 +29308,11 @@
       "country": ""
     },
     "id": "cdl-peakprofiling",
-    "country": "",
+    "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -29182,10 +29347,11 @@
       "country": ""
     },
     "id": "cdl-phenotips",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -29916,10 +30082,11 @@
       "country": ""
     },
     "id": "cdl-see2cure",
-    "country": "",
+    "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -29996,6 +30163,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -31478,10 +31646,11 @@
       "country": ""
     },
     "id": "startx-bempu-health",
-    "country": "",
+    "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "hello@bempu.com"
   },
   {
@@ -32002,6 +32171,7 @@
     "id": "startx-elidah",
     "country": "United States",
     "alsoIn": [],
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -32084,11 +32254,22 @@
       "country": ""
     },
     "id": "startx-empo-health",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "empohealth.com"
+    "websiteMovedTo": "empohealth.com",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-05",
+        "title": "Productization, Clinical Validation, and Quality & Regulatory Activities for In-Home Diabetic Foot Imaging Bathroom Scale System",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1699999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335289"
+      }
+    ]
   },
   {
     "source": "startx",
@@ -32479,10 +32660,21 @@
       "country": ""
     },
     "id": "startx-glyphic-biotechnologies",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-07-24",
+        "title": "Single-molecule protein sequencing: resolving individual amino acids via commercially accessible nanopores",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1599463,
+        "url": "https://reporter.nih.gov/project-details/11406864"
+      }
+    ]
   },
   {
     "source": "startx",
@@ -32807,6 +32999,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@imvaria.com",
+    "countryVia": "grant",
     "milestones": [
       {
         "kind": "fda",
@@ -33478,8 +33671,19 @@
       "country": ""
     },
     "id": "startx-nasus-medical",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-02",
+        "title": "Development of a Novel Miniature Spray Mechanism for Nasal Drug Delivery",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1198807,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2410803"
+      }
+    ]
   },
   {
     "source": "startx",
@@ -33550,10 +33754,11 @@
       "country": ""
     },
     "id": "startx-neurovalens",
-    "country": "Ireland",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2025-08-20",
@@ -33862,6 +34067,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -34218,6 +34424,7 @@
     "id": "startx-prenuvo-inc",
     "country": "United States",
     "alsoIn": [],
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -34763,10 +34970,29 @@
       "country": ""
     },
     "id": "startx-resvita-bio",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-07-30",
+        "title": "Skin probiotics to treat atopic dermatitis",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 999988,
+        "url": "https://reporter.nih.gov/project-details/11186606"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-20",
+        "title": "Skin probiotics to treat Netherton Syndrome",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 1330533,
+        "url": "https://reporter.nih.gov/project-details/11008785"
+      }
+    ]
   },
   {
     "source": "startx",
@@ -35161,10 +35387,11 @@
       "country": ""
     },
     "id": "startx-spiral-therapeutics",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "info@spiraltx.com"
   },
   {
@@ -35312,6 +35539,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -35398,10 +35626,21 @@
       "country": ""
     },
     "id": "startx-sylvatica-biotech-inc",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-09-16",
+        "title": "Enhanced supercooling for extending non-freezing preservation in preclinical porcine and human donor livers",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 965379,
+        "url": "https://reporter.nih.gov/project-details/11008882"
+      }
+    ]
   },
   {
     "source": "startx",
@@ -36331,10 +36570,11 @@
       "country": ""
     },
     "id": "seedcamp-dalton",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "info@daltontx.com"
   },
   {
@@ -36504,10 +36744,11 @@
       "country": ""
     },
     "id": "seedcamp-verisian",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "seedcamp",
@@ -36658,10 +36899,11 @@
       "country": ""
     },
     "id": "seedcamp-lindus-therapeutics",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "hello@lindustx.com"
   },
   {
@@ -37023,10 +37265,11 @@
       "country": ""
     },
     "id": "seedcamp-peppy",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "seedcamp",
@@ -37669,10 +37912,11 @@
       "country": ""
     },
     "id": "seedcamp-medefer",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "seedcamp",
@@ -39035,10 +39279,11 @@
       "country": ""
     },
     "id": "villageglobal-enveda-biosciences",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "villageglobal",
@@ -39111,10 +39356,11 @@
       "country": ""
     },
     "id": "villageglobal-blossom-health",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "hello@joinblossomhealth.com"
   },
   {

@@ -394,6 +394,12 @@ function complete(companies, rootDir = '.') {
     for (const c of out) if (!c.country && land.has(c.id)) c.country = land.get(c.id);
   }
   const file = (name) => readJson(path.join(rootDir, 'data', name), []);
+  // Or its grant: America's Seed Fund only pays companies in the US.
+  const won = new Map(file('grants.json').flatMap((g) => (g.portfolio || []).map((id) => [id, g.state === 'Puerto Rico' ? 'Puerto Rico' : 'United States'])));
+  for (const c of out) if (!c.country && won.has(c.id)) { c.country = won.get(c.id); c.countryVia = 'grant'; }
+  // Or the address on its device's clearance.
+  const cleared = new Map(file('milestones.json').flatMap((m) => (m.kind === 'fda' && m.country ? [[m.startup, m.country]] : [])));
+  for (const c of out) if (!c.country && cleared.has(c.id)) { c.country = cleared.get(c.id); c.countryVia = 'fda'; }
   applyMilestones(out, file('milestones.json'), file('grants.json'), file('eu-projects.json'));
   return markNew(out);
 }

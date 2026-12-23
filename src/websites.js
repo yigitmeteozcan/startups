@@ -233,7 +233,7 @@ async function checkSite(start, { want = {}, ...opts } = {}) {
       out.to = host.replace(/^www\./, '');
       if (brand(host) !== brand(from)) out.s = 'moved';
     }
-    const place = placeOf(html);
+    const place = placeOf(html, host);
     if (place) Object.assign(out, place);
     else if (want.place) out.c = '';
     // Kept for a site that moved too: it may be the same startup under a new name.
@@ -382,7 +382,13 @@ function applyWebsites(companies, state) {
     if (status !== 'ok') continue;
     if (!c.country && r.c) { c.country = r.c; c.countryVia = 'website'; count.country++; }
     c.social = c.social || {};
-    if (r.li && !c.social.linkedin && belongs(r.li, c)) { c.social.linkedin = r.li; count.linkedin++; }
+    // A person's profile in its place moves over.
+    const person = /linkedin\.com\/(in|pub)\//i.test(c.social.linkedin || '');
+    if (r.li && (!c.social.linkedin || person) && !/linkedin\.com\/(in|pub)\//i.test(r.li) && belongs(r.li, c)) {
+      if (person) c.social.person = c.social.linkedin;
+      c.social.linkedin = r.li;
+      count.linkedin++;
+    }
     if (r.x && !c.social.twitter && belongs(r.x, c)) { c.social.twitter = r.x; count.twitter++; }
     if (r.mail) { c.contactEmail = r.mail; count.contact++; }
     if (r.d && wantsText(c) && !UNSURE_SITES.has(own.get(c)) && !EMPTY_TEXT.test(r.d.trim()) && !NEWS_PAGE.test(c.website)) {

@@ -2267,7 +2267,27 @@
     "foundersFrom": "yc-moritz",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "moritzlegal.com"
+    "websiteMovedTo": "moritzlegal.com",
+    "rounds": [
+      {
+        "date": "2026-05-05",
+        "stage": "",
+        "amountEur": 7701523,
+        "investors": [
+          "20VC",
+          "group of 20 unicorn founders",
+          "Inception Capital",
+          "Urban Innovation Fund",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/859BE2CB-5417-4650-930C-172418C6D2D0"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "source": "antler",
@@ -4273,6 +4293,46 @@
   },
   {
     "source": "cdl",
+    "name": "Pascal Technologies AS",
+    "description": "Pascal Technologies AS (Pascal) is developing AirHull, an energy efficient technology for maritime vessels using pressurized air in a novel hull design to separate the vessel from the water, thereby reducing resistance by up to 50%. Pascal’s AirHull technology allows vessels to realize greater range and has been proven in multiple sizes of boats from 8 meters to 20 meters. Pascal also delivers software solutions for Air Lubrication Systems (ALS) in ships, ensuring optimal control and performance across various operational conditions.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Pascal-Technologies-AS-CDL.jpg",
+    "website": "https://pascaltech.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/pascal-technologies-as/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Oceans"
+    ],
+    "year": 2024,
+    "program": "Creative Destruction Lab Atlantic",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pascaltech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-pascal-technologies-as",
+    "country": "Norway",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "hello@pascaltech.com"
+  },
+  {
+    "source": "cdl",
     "name": "Spoor",
     "description": "Spoor is a software company building a fully automated biodiversity monitoring data platform that enables industry to monitor bird activity pre- and post-construction in a wind farm. The company is replacing the need for manual species identification of birds, which is time-consuming and expensive, resulting in delays to the adoption of wind energy. Spoor’s proprietary AI works on a greater range than currently existing systems, which makes its product hardware agnostic, and allows its solution to be retrofitted on existing infrastructure, reducing CapEx and OpEx requirements.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Spoor-Logo.png",
@@ -4334,6 +4394,45 @@
       "chance": 9,
       "times": 1.6
     }
+  },
+  {
+    "source": "parallel18",
+    "name": "Dealer App Center",
+    "description": "Digital sales and marketing tools for generating leads, selling more and making better gross, built specifically for automotive sales.",
+    "logo": "",
+    "website": "https://dealerappcenter.com/en/",
+    "sourceUrl": "https://parallel18.com/startup-directory/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Social Impact"
+    ],
+    "year": "",
+    "program": "parallel18",
+    "programSlugs": [
+      "parallel18"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/dealerappcenter",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "parallel18-dealer-app-center",
+    "country": "Norway",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "seedcamp",
@@ -5333,7 +5432,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nanopower-as",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5356,6 +5455,9 @@
     "alsoIn": [],
     "id": "eic-nanopower-semiconductor",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nanopowersemi.com",
     "rounds": [
       {
         "date": "2025-10-15",
@@ -6927,8 +7029,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/retyre",
+      "twitter": "https://x.com/re_tyre",
       "facebook": "",
       "crunchbase": ""
     },
@@ -6950,6 +7052,9 @@
     "alsoIn": [],
     "id": "eic-retyre",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "retyre.eco",
     "rounds": [
       {
         "date": "2026-01-14",
@@ -7730,8 +7835,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/alva-industries",
+      "twitter": "https://x.com/alvaindustries",
       "facebook": "",
       "crunchbase": ""
     },
@@ -7753,6 +7858,8 @@
     "alsoIn": [],
     "id": "eic-alva-industries",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-07-02",
@@ -8148,7 +8255,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sensibel",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8171,6 +8278,9 @@
     "alsoIn": [],
     "id": "eic-sensibel",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@sensibel.com",
     "rounds": [
       {
         "date": "2024-02-22",
@@ -8240,8 +8350,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/oniohq",
+      "twitter": "https://x.com/oniohq",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8263,6 +8373,8 @@
     "alsoIn": [],
     "id": "eic-onio",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-06-20",

@@ -112,7 +112,7 @@
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@getalchemystai.com"
   },
   {
@@ -607,7 +607,22 @@
     "country": "Denmark",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-08-25",
+        "stage": "Pre-Seed",
+        "amountEur": 2000000,
+        "investors": [
+          "Ada Ventures",
+          "Antler",
+          "Export and Investment Fund of Denmark (EIFO)",
+          "PSV Tech",
+          "Yope Foundation"
+        ],
+        "url": "https://funding.tech.eu/deals/0DA8E13D-DF6B-4C1D-9627-D4707C81B8A5"
+      }
+    ]
   },
   {
     "source": "antler",
@@ -1101,7 +1116,21 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@opper.ai"
+    "contactEmail": "hello@opper.ai",
+    "rounds": [
+      {
+        "date": "2025-07-14",
+        "stage": "Pre-Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "Angel Investors",
+          "Emblem Venture Capital",
+          "Greens Capital",
+          "Luminar Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/14CCEA4C-876D-4D13-8261-5BECF14844AD"
+      }
+    ]
   },
   {
     "source": "antler",
@@ -1388,6 +1417,10 @@
     "country": "Japan",
     "alsoIn": [
       "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-refined-robotics-pte-ltd",
+      "plugandplay-refinedrobotics-com"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -2319,7 +2352,7 @@
     ],
     "foundersFrom": "sosv-rxall-inc",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -4672,7 +4705,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -5433,7 +5466,7 @@
     ],
     "foundersFrom": "ef-circuit-mind",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-10-28",
@@ -6178,7 +6211,7 @@
       "antler-industrialmind-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -19173,6 +19206,10 @@
     "alsoIn": [
       "eic"
     ],
+    "sameAs": [
+      "plugandplay-swave-photonics",
+      "eic-swave"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -19254,9 +19291,17 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mario Sanchez",
+        "role": "Co-founder & CTO",
+        "linkedin": "https://www.linkedin.com/company/sosv",
+        "twitter": "https://twitter.com/sosv",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973967/ttkjlzqeakorfkbee4dg.jpg?_a=BACMTiGT"
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/yplasma/about/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -19272,6 +19317,11 @@
     "alsoIn": [
       "sosv"
     ],
+    "sameAs": [
+      "plugandplay-yplasma",
+      "sosv-yplasma"
+    ],
+    "foundersFrom": "sosv-yplasma",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19395,6 +19445,9 @@
     "country": "Netherlands",
     "descriptionOriginal": "AIデータセンター向けに、多波長レーザーを統合した光源PICを設計するファブレス企業",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-photon-bridge"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -19585,6 +19638,9 @@
     "firstSeen": "2026-12-04",
     "country": "Japan",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-unknown-quadlytics-com"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19624,6 +19680,9 @@
     "id": "plugandplay-foundation-egi",
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-foundation-llm-technologies-inc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foundationegi.com"
@@ -20822,10 +20881,11 @@
       "country": ""
     },
     "id": "startmate-nucleotrace",
-    "country": "",
+    "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "enquiries@nucleotrace.tech"
   },
   {

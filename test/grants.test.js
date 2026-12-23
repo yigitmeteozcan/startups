@@ -95,3 +95,24 @@ test('the committed grants: ids once, amounts, links, no email addresses', () =>
   assert.ok(!/[\w.]@[\w-]+\./.test(text));
   for (const x of all) assert.ok(x.company && x.summary && x.amountUsd > 0 && /^https:\/\/(www\.nsf\.gov|reporter\.nih\.gov)\//.test(x.url) && /^\d{4}-\d\d-\d\d$/.test(x.date), x.id);
 });
+
+test('whose grant it is: by site, by name and work, and never by a namesake', () => {
+  const { matcher } = require('../src/grants');
+  const of = matcher([
+    { id: 'yc-vest', source: 'yc', name: 'Vest', website: 'http://www.vestfin.com', country: 'United States', description: 'Bringing wider access to financial derivatives.' },
+    { id: 'iterative-onward-health', source: 'iterative', name: 'Onward Health', website: '', country: '', description: 'Accelerating clinical research in Southeast Asia' },
+    { id: 'cdl-craniosure', source: 'cdl', name: 'CranioSure', website: 'http://www.craniosure.com', country: '', description: 'Uses its app to screen the head shapes of infants' },
+    { id: 'yc-circumvent', source: 'yc', name: 'Circumvent', website: 'https://www.circumventpharmaceuticals.com/', country: 'United States', description: 'Monogenic disorders' },
+    { id: 'cdl-genassist-inc', source: 'cdl', name: 'GenAssist Inc', website: 'https://genassist.co/', country: '', description: 'A regenerative implant' },
+    { id: 'startx-cellular-vehicles', source: 'startx', name: 'Cellular Vehicles', website: '', country: '', description: '' },
+    { id: 'ef-labby', source: 'ef', name: 'Labby', website: 'https://labby.co.uk', country: 'United Kingdom', description: 'Milk for cats' },
+  ]);
+  const ids = (company, summary, more = {}) => of({ company, summary, sectors: [], source: 'NIH RePORTER', state: 'Ohio', ...more }).map((c) => c.id);
+  assert.deepEqual(ids('Vest', 'Mobius Accessibility Mounting System'), []);
+  assert.deepEqual(ids('Onward Health', 'Companion rideshare for older adults'), []);
+  assert.deepEqual(ids('CranioSure', 'Mobile platform for early head shape screening'), ['cdl-craniosure']);
+  assert.deepEqual(ids('Circumvent Pharmaceuticals', 'A therapeutic agent for treating CLN1'), ['yc-circumvent']);
+  assert.deepEqual(ids('Genassist', 'Clinic-ready product', { site: 'https://genassist.co', source: 'NSF Award Search' }), ['cdl-genassist-inc']);
+  assert.deepEqual(ids('Cellular Vehicles', 'A tool that automates cell-laden gels'), ['startx-cellular-vehicles']);
+  assert.deepEqual(ids('Labby', 'Milk analyzing technology'), [], 'another country is another company');
+});

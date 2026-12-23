@@ -2408,6 +2408,9 @@
     "id": "plugandplay-phononic-vibes",
     "country": "Italy",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-phononic-vibes-srl"
+    ],
     "rounds": [
       {
         "date": "2026-10-23",
@@ -5793,6 +5796,9 @@
     "country": "Italy",
     "descriptionOriginal": "メタマテリアル技術を活用した、振動と騒音の制御および遮断のための新しい特許取得済み技術を開発",
     "alsoIn": [],
+    "sameAs": [
+      "plugandplay-phononic-vibes"
+    ],
     "rounds": [
       {
         "date": "2026-10-23",
@@ -5821,6 +5827,62 @@
         "amountEur": 2300000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/8501394E-56F1-485C-EFBF-08D91092C887"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-04-15",
+        "title": "Tunable Resonant and Iridescent Transmission-control for Oceanic Noise",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101277098"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-07-05",
+        "title": "Vibro-Acoustic Model Order Reduction",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101119903"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-11-29",
+        "title": "Materials for a next-generation (nano-)opto-electro-mechanical systems",
+        "step": "Horizon Europe",
+        "amountEur": 202684,
+        "url": "https://cordis.europa.eu/project/id/101091968"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-07-06",
+        "title": "METAmaterials for VIbration and Sound reductION",
+        "step": "Horizon Europe",
+        "amountEur": 259438,
+        "url": "https://cordis.europa.eu/project/id/101072415"
+      },
+      {
+        "kind": "eu",
+        "date": "2021-03-02",
+        "title": "Bioinspired Hierarchical MetaMaterials for Railways",
+        "step": "Horizon 2020",
+        "amountEur": 68410,
+        "url": "https://cordis.europa.eu/project/id/101034634"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-11-13",
+        "title": "PHOMETAPAN- Meta-materials for Green High-Performance Soundproofing",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/888798"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-08-30",
+        "title": "Bio-Inspired Hierarchical MetaMaterials",
+        "step": "Horizon 2020",
+        "amountEur": 97500,
+        "url": "https://cordis.europa.eu/project/id/863179"
       }
     ]
   },
@@ -6571,6 +6633,46 @@
         "url": "https://funding.tech.eu/deals/C6336A03-C004-4748-8B7C-79639B7DE9EA"
       }
     ]
+  },
+  {
+    "source": "cdl",
+    "name": "Intella",
+    "description": "Intella has developed Mercury, a cloud-based satellite health monitoring platform that provides automated early anomaly detection and instantaneous root-cause analysis using unsupervised machine learning. The platform addresses the challenge of managing increasingly large satellite constellations where manual monitoring leads to high false alarm rates and expensive downtimes. Mercury reduces anomaly investigation time by up to 75%, cuts human-made false alarms by 60%, and saves an estimated €167k per satellite annually.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/08/INTELLA-CDL.jpg",
+    "website": "https://www.intella.tech/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/intella/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2025,
+    "program": "Creative Destruction Lab Global",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/intellatech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-intella",
+    "country": "Italy",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@intella.tech"
   },
   {
     "source": "cdl",
@@ -8051,7 +8153,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/circular-materials-srl",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8074,6 +8176,8 @@
     "alsoIn": [],
     "id": "eic-circular-materials",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-07-21",
@@ -8516,7 +8620,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/newronika",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8539,6 +8643,10 @@
     "alsoIn": [],
     "id": "eic-newronika",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "newronika.com",
+    "contactEmail": "info@newronika.com",
     "rounds": [
       {
         "date": "2025-02-13",
@@ -8896,8 +9004,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/d-orbit",
+      "twitter": "https://x.com/D_Orbit",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8926,6 +9034,9 @@
     "alsoIn": [],
     "id": "eic-d-orbit",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "dorbit.space",
     "rounds": [
       {
         "date": "2026-01-22",
@@ -9367,7 +9478,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nanophoria",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9390,6 +9501,8 @@
     "alsoIn": [],
     "id": "eic-nanophoria",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-10-07",
@@ -9778,7 +9891,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/rarearth",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9801,6 +9914,9 @@
     "alsoIn": [],
     "id": "eic-rarearth",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@rarearth.it",
     "rounds": [
       {
         "date": "2025-07-11",
@@ -14743,7 +14859,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sqim-mycofoundry",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -14766,6 +14882,8 @@
     "alsoIn": [],
     "id": "eic-sqim",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-01-09",
@@ -14941,8 +15059,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cellply",
+      "twitter": "https://x.com/cellply",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14964,6 +15082,8 @@
     "alsoIn": [],
     "id": "eic-cellply",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-13",
@@ -15063,7 +15183,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/blubrake",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15086,6 +15206,8 @@
     "alsoIn": [],
     "id": "eic-blubrake",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-11-28",
@@ -15873,8 +15995,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/upsurgeon",
+      "twitter": "https://x.com/upsurgeon",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15896,6 +16018,9 @@
     "alsoIn": [],
     "id": "eic-upsurgeon",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@upsurgeon.com",
     "rounds": [
       {
         "date": "2026-03-23",

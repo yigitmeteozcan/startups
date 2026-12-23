@@ -167,9 +167,17 @@ function xLink(url) {
   return path.replace(/^\/+/, '').startsWith(m[1]) && !login && !/\s/.test(s) ? url : `https://twitter.com/${m[1]}`;
 }
 
+const PERSON = /^https?:\/\/(?:[a-z]+\.)?linkedin\.com\/(?:in|pub)\/([^/?#]+)/i;
+const foldName = (s) => { let t = String(s || ''); try { t = decodeURIComponent(t); } catch (_) { /* as typed */ } return t.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, ''); };
+
+// A post about the startup (often its launch) is not its page either.
+const POST = /linkedin\.com\/(?:posts|feed)\/|(?:twitter|x)\.com\/\w+\/status\/\d+/i;
+
 function repairSocial(social, website) {
   const out = { ...social, linkedin: '', twitter: '', facebook: '', crunchbase: '' };
-  const links = Object.keys(NETWORKS).map((k) => [k, addHttps(social[k])]).filter(([, v]) => v);
+  let links = Object.keys(NETWORKS).map((k) => [k, addHttps(social[k])]).filter(([, v]) => v);
+  const post = links.find(([, v]) => POST.test(v));
+  if (post) { out.post = post[1].replace(/\?.*$/, ''); links = links.filter(([, v]) => !POST.test(v)); }
   for (const [k, v] of links) if (readSocial(v) === k || (k === 'linkedin' && NETWORKS.linkedin.test(domainOf(v)))) out[k] = v;
   for (const [, v] of [...links, ['website', website]]) {
     const network = readSocial(v);
@@ -247,6 +255,13 @@ function repairCompany(c) {
   const notes = [...(c.teamNotes || [])];
   out.founders = repairFounders(c.founders, c.source, notes);
   if (notes.length) out.teamNotes = notes;
+  // The portfolio links to a founder's LinkedIn profile where the startup's belongs.
+  const owner = PERSON.exec(out.social.linkedin || out.social.person || '') || PERSON.exec(out.social.person || '');
+  if (owner) {
+    const slug = foldName(owner[1]);
+    const is = (out.founders || []).filter((f) => { const n = String(f.name || '').split(/\s+/).map(foldName).filter((w) => w.length > 1); return n.length > 1 && n.every((w) => slug.includes(w)); });
+    if (is.length === 1 && !is[0].linkedin) is[0].linkedin = owner.input;
+  }
   // Left the portfolio or closed: an old "hiring" flag says nothing any more.
   if (out.isHiring && (out.listed === false || out.status === 'inactive')) out.isHiring = false;
   out.extra = slimExtra(c.extra);

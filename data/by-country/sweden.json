@@ -3631,7 +3631,7 @@
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "antler",
@@ -3756,7 +3756,21 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@opper.ai"
+    "contactEmail": "hello@opper.ai",
+    "rounds": [
+      {
+        "date": "2025-07-14",
+        "stage": "Pre-Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "Angel Investors",
+          "Emblem Venture Capital",
+          "Greens Capital",
+          "Luminar Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/14CCEA4C-876D-4D13-8261-5BECF14844AD"
+      }
+    ]
   },
   {
     "source": "antler",
@@ -6489,6 +6503,46 @@
   },
   {
     "source": "cdl",
+    "name": "Arctic Space Technologies",
+    "description": "Arctic Space Technologies is building worldwide satellite data exchange points (SXPs) to provide the network backbone for enhanced satellite communications services. The venture offers solutions for high-traffic communication between ground stations and satellites operating in the low Earth orbit (LEO) and EMEA-based geostationary orbits (GEO).",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/07/arctic-space.jpg",
+    "website": "http://www.arcticspace.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/arctic-space-technologies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Space"
+    ],
+    "year": 2023,
+    "program": "Creative Destruction Lab",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/arctic-space-technologies",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-arctic-space-technologies",
+    "country": "Sweden",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@arcticspace.com"
+  },
+  {
+    "source": "cdl",
     "name": "Arkion",
     "description": "Arkion, formerly Skyqraft, was founded in 2019 with a mission of supporting power grid owners in a charge to a net-zero future. Arkion offers an AI-powered software solution that transforms inspection data—including images, thermal, and lidar—into precise insights on the condition and health of power grids ranging from low to high voltage. The platform streamlines access to this data and insights, tailored specifically to the demands of the power grid industry.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2021/06/arkion-CDL.jpg",
@@ -6563,6 +6617,104 @@
           "Antler"
         ],
         "url": "https://funding.tech.eu/deals/7A400D5C-D981-49AB-FC2A-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "cdl",
+    "name": "Deep Forestry AB",
+    "description": "Deep Forestry AB has developed an autonomous survey drone using 3D AI to measure biodiversity in forests and agricultural plantations (800 trees/20 min). The venture also has a full-stack 3DAI data analysis, which turns the data into meaningful deliverables for the clients. The data can then be used for optimization (more accurate predictions, higher yields, increased profits). The 3D maps can also be leveraged for future autonomous harvesting.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Deep-Forestry-Logo.png",
+    "website": "https://www.deepforestry.com/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/deep-forestry-ab/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Digital Society"
+    ],
+    "year": 2022,
+    "program": "Creative Destruction Lab Estonia",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/deep-forestry",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-deep-forestry-ab",
+    "country": "Sweden",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "source": "cdl",
+    "name": "IPercept Technology",
+    "description": "IPercept offers industrial companies an automated plug-and-play, secure, hardware and software. The product can be refitted to industrial machines for predictive maintenance, diagnostic and monitoring at machine, sub-system and component levels down to micrometer accuracy, enabling true predictive maintenance without months of training.IPercept focuses on metal cutting, metal forming, iIndustrial robots, hoists, cranes and monorails, general industry and special industry machinery.",
+    "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/IPercept-Technologies-Logo.png",
+    "website": "http://ipercept.io/",
+    "sourceUrl": "https://creativedestructionlab.com/companies/ipercept-technology/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2021,
+    "program": "Creative Destruction Lab Oxford",
+    "programSlugs": [
+      "cdl"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "cdl-ipercept-technology",
+    "country": "Sweden",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-29",
+        "stage": "Series A",
+        "amountEur": 14531044,
+        "investors": [
+          "2150 VC",
+          "AI.FUND",
+          "Isogon Ventures",
+          "J12 Ventures",
+          "Luminar Ventures",
+          "RunwayFBU"
+        ],
+        "url": "https://funding.tech.eu/deals/20D4A0F2-E786-4929-A9D2-7803EBABF1EC"
+      },
+      {
+        "date": "2025-05-05",
+        "stage": "Seed",
+        "amountEur": 5000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/F92500B5-9189-48B0-8BE8-9689C04F3870"
       }
     ]
   },
@@ -7264,6 +7416,9 @@
     "alsoIn": [],
     "id": "eic-alignedbio",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@alignedbio.com",
     "rounds": [
       {
         "date": "2024-11-04",
@@ -8701,7 +8856,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/millow-co",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8724,6 +8879,9 @@
     "alsoIn": [],
     "id": "eic-millow",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@millow.co",
     "rounds": [
       {
         "date": "2026-08-13",
@@ -8872,7 +9030,7 @@
     "name": "Blixt Tech",
     "description": "X-Verter®: Cell-level Controlled Battery System enabling software defined power",
     "logo": "",
-    "website": "",
+    "website": "https://blixt.tech/",
     "sourceUrl": "https://cordis.europa.eu/project/id/101188740",
     "location": "Kista, Sweden",
     "region": "",
@@ -8913,6 +9071,19 @@
     "country": "Sweden",
     "alsoIn": [],
     "id": "eic-blixt-tech",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-03-21",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Energy Revolution Ventures (ERV)",
+          "Union Square Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/ABEAFAFA-CB1B-4848-8334-BE0D0F7DE963"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -8979,6 +9150,8 @@
     "alsoIn": [],
     "id": "eic-melt-marble",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-10",
@@ -9075,7 +9248,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/saveggy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9098,6 +9271,8 @@
     "alsoIn": [],
     "id": "eic-saveggy",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-04-15",
@@ -9145,7 +9320,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/blykalla",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9168,6 +9343,8 @@
     "alsoIn": [],
     "id": "eic-blykalla",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-12-19",
@@ -9261,7 +9438,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/corpower-ocean-ab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9284,6 +9461,8 @@
     "alsoIn": [],
     "id": "eic-corpower-ocean",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-10-18",
@@ -9634,6 +9813,8 @@
     "alsoIn": [],
     "id": "eic-pixelgen-technologies",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-08-20",
@@ -9695,7 +9876,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/zparq-ab",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9718,6 +9899,8 @@
     "alsoIn": [],
     "id": "eic-zparq",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-10-23",
@@ -9866,7 +10049,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/arguseye",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -9889,6 +10072,10 @@
     "alsoIn": [],
     "id": "eic-arguseye",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "arguseyesensors.com",
+    "contactEmail": "info@arguseyesensors.com",
     "rounds": [
       {
         "date": "2024-05-13",
@@ -9949,6 +10136,8 @@
     "alsoIn": [],
     "id": "eic-altris",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-10-09",
@@ -10264,6 +10453,9 @@
     "alsoIn": [],
     "id": "eic-radar-reticence",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@radarreticence.com",
     "rounds": [
       {
         "date": "2026-07-01",
@@ -11769,6 +11961,9 @@
     "alsoIn": [],
     "id": "eic-verigraft",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@verigraft.com",
     "rounds": [
       {
         "date": "2025-02-14",
@@ -12398,7 +12593,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/swegan",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12421,6 +12616,8 @@
     "alsoIn": [],
     "id": "eic-swegan",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-08-18",
@@ -13478,8 +13675,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/zeropoint-technologies-ab",
+      "twitter": "https://x.com/ZeroPointTechno",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13501,6 +13698,10 @@
     "alsoIn": [],
     "id": "eic-zeropoint-technologies",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "zeropoint-tech.com",
+    "contactEmail": "info@zptcorp.com",
     "rounds": [
       {
         "date": "2024-05-23",
@@ -13821,8 +14022,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/epishine",
+      "twitter": "https://x.com/epishine",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13844,6 +14045,10 @@
     "alsoIn": [],
     "id": "eic-epishine",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "epishine.com",
+    "contactEmail": "info@epishine.com",
     "rounds": [
       {
         "date": "2024-05-06",
@@ -14400,7 +14605,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mimbly",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -14423,6 +14628,8 @@
     "alsoIn": [],
     "id": "eic-mimbly",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-11-07",

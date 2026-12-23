@@ -5,7 +5,9 @@
 // Linking is strict, because a wrong round on a company page is worse than a
 // missing one: the names must match AND the company's website on Tech.eu must be
 // the one we have, or the same name and country with only another domain
-// ending (acme.io / acme.com) or the same work. Each candidate costs one API request, so
+// ending (acme.io / acme.com) or the same work. "Acme" and "Acme AI" are looked at
+// too, and count as one only on the very same website (or, for a portfolio
+// without websites, with the same country, work and town). Each candidate costs one API request, so
 // they are checked in batches; progress is kept in data/_state/funding.json.
 //
 // Some portfolios name no website (Entrepreneur First, the EIC, Alchemist). For
@@ -47,6 +49,15 @@ const nameKey = (s) =>
     .replace(/&/g, 'and')
     .replace(/[^\p{L}\p{N}]+/gu, '');
 
+// "Zenithon AI" -> "zenithon", "HyImpulse Technologies" -> "hyimpulse"
+const EXTRA_WORD = /[\s.-]+(technolog(y|ies)|tech|ai|labs?|group|holdings?|solutions|software|systems|io|app|hq|company|co)\.?$/i;
+function looseKey(s) {
+  let name = String(s || '').replace(LEGAL, '').trim();
+  while (EXTRA_WORD.test(name)) name = name.replace(EXTRA_WORD, '').trim();
+  const k = nameKey(name);
+  return k.length >= 4 ? k : nameKey(s);
+}
+
 // "https://www.acme.io/x" -> "acme"
 const domainLabel = (d) => (d.split('.').length > 1 ? d.split('.').slice(0, -1).join('.').replace(/\.(co|com|org)$/, '') : d);
 
@@ -61,7 +72,7 @@ function indexPortfolio(companies) {
   }
   // A "website" many companies share says nothing about which one it is.
   for (const [d, list] of byDomain) if (new Set(list.map((c) => nameKey(c.name))).size > 3) byDomain.delete(d);
-  const byName = new Map();
+  const byName = new Map(), byLoose = new Map(), moved = new Map();
   for (const [d, list] of byDomain) {
     for (const c of list) {
       for (const n of namesOf(c)) {
@@ -69,10 +80,14 @@ function indexPortfolio(companies) {
         if (k.length < 2) continue;
         if (!byName.has(k)) byName.set(k, new Set());
         byName.get(k).add(d);
+        const loose = looseKey(n);
+        byLoose.set(loose, (byLoose.get(loose) || new Set()).add(d));
       }
+      // The address it has moved to since, or its buyer's: Tech.eu may know that one.
+      if (c.websiteMovedTo) moved.set(c.websiteMovedTo, (moved.get(c.websiteMovedTo) || new Set()).add(d));
     }
   }
-  return { byDomain, byName };
+  return { byDomain, byName, byLoose, moved };
 }
 
 // The portfolio domain a Tech.eu company record belongs to, or "".
@@ -82,6 +97,10 @@ function confirm(detail, index) {
   const named = [...(index.byName.get(key) || [])];
   if (!d || SHARED_HOSTS.has(d)) return '';
   if (named.includes(d)) return d;
+  const alike = [...(index.byLoose.get(looseKey(detail.name)) || [])];
+  if (alike.includes(d)) return d;
+  const left = [...(index.moved.get(d) || [])].filter((x) => alike.includes(x));
+  if (left.length === 1) return left[0];
   const land = country(detail.country);
   const twins = named.filter((x) => domainLabel(x) === domainLabel(d) && index.byDomain.get(x).some((c) => c.country && c.country === land));
   if (twins.length === 1) return twins[0];
@@ -90,12 +109,20 @@ function confirm(detail, index) {
   return moved.length === 1 ? moved[0] : '';
 }
 
+// The startups at a domain, and the records of the same startups elsewhere (a
+// second accelerator can have an older address).
+function withTwins(list, byId) {
+  const out = new Set(list);
+  for (const c of list) for (const id of c.sameAs || []) if (byId.has(id)) out.add(byId.get(id));
+  return [...out];
+}
+
 // Portfolio companies without a website of their own, by name.
 function indexSiteless(companies) {
   const out = new Map();
   for (const c of companies) {
     if (c.website && !c.websiteVia) continue;
-    for (const k of new Set(namesOf(c).map(nameKey))) if (k.length > 1) out.set(k, [...(out.get(k) || []), c]);
+    for (const k of new Set(namesOf(c).map(looseKey))) if (k.length > 1) out.set(k, [...(out.get(k) || []), c]);
   }
   return out;
 }
@@ -108,13 +135,16 @@ const telling = (...texts) => new Set((texts.join(' ').normalize('NFKD').replace
 // running coach in one list and software for vets in the other.
 function sameWork(detail, c) {
   const key = nameKey(detail.name);
-  if (!namesOf(c).some((n) => nameKey(n) === key) || !c.country || c.country !== country(detail.country)) return false;
+  const exact = namesOf(c).some((n) => nameKey(n) === key);
+  if (!exact && !namesOf(c).some((n) => looseKey(n) === looseKey(detail.name))) return false;
+  if (!c.country || c.country !== country(detail.country)) return false;
   const ours = telling(c.description, ...(c.tags || []));
   const shared = [...telling(detail.description, ...(detail.sectors || []))].filter((w) => ours.has(w) && !key.includes(w)).length;
   const town = !!detail.city && nameKey(c.location).includes(nameKey(detail.city));
-  const twoWords = /\S[\s-]+\S{2}/.test(c.name.trim());
-  // The EU's own record has the registered company, so a rare name is enough.
-  if (c.source === 'eic') return shared > 0 || town || key.length >= 7;
+  const twoWords = exact && /\S[\s-]+\S{2}/.test(c.name.trim());
+  // The EU's own record has the registered company, so a rare name is enough,
+  // when it is the whole name: Defacto lends money, Defacto Technologies designs chips.
+  if (c.source === 'eic') return shared > 0 || town || (exact && key.length >= 7);
   return shared > 1 || (shared > 0 && (town || twoWords)) || (town && twoWords);
 }
 
@@ -179,7 +209,7 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
   // checked yet: newest rounds first, then what an earlier run left over.
   const index = indexPortfolio(companies);
   const siteless = indexSiteless(companies);
-  const candidate = (r) => index.byName.has(nameKey(r.company)) || (siteless.get(nameKey(r.company)) || []).some((c) => c.country && c.country === country(r.country));
+  const candidate = (r) => index.byName.has(nameKey(r.company)) || index.byLoose.has(looseKey(r.company)) || (siteless.get(looseKey(r.company)) || []).some((c) => c.country && c.country === country(r.country));
   const list = [...known.values()].sort(newestFirst);
   const queue = new Set();
   for (const r of list) if (r.companyId && !(r.companyId in state.lookups) && candidate(r)) queue.add(r.companyId);
@@ -200,7 +230,7 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
       }
       stats.checked++;
       const site = domainOf(detail.website);
-      const found = site && !SHARED_HOSTS.has(site) ? (siteless.get(nameKey(detail.name)) || []).filter((c) => c.id && !c.website && sameWork(detail, c)) : [];
+      const found = site && !SHARED_HOSTS.has(site) ? (siteless.get(looseKey(detail.name)) || []).filter((c) => c.id && !c.website && sameWork(detail, c)) : [];
       for (const c of found) state.sites[c.id] = detail.website;
       if (found.length) index.byDomain.set(site, [...(index.byDomain.get(site) || []), ...found]);
       const domain = found.length ? site : confirm(detail, index);
@@ -219,9 +249,10 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
   state.pending = todo.filter((id) => !(id in state.lookups));
 
   // New rounds of companies already linked, and portfolio ids on every round.
+  const byId = new Map(companies.map((c) => [c.id, c]));
   for (const r of list) {
     const domain = state.lookups[r.companyId];
-    const ours = (domain && index.byDomain.get(domain)) || [];
+    const ours = withTwins((domain && index.byDomain.get(domain)) || [], byId);
     const link = domain && state.linked[domain];
     if (link && !link.rounds.some((x) => x.id === r.id)) {
       link.rounds.push({ id: r.id, ...slim(r) });
@@ -244,15 +275,21 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
 function applyFunding(companies, state) {
   const linked = (state && state.linked) || {};
   const { byDomain } = indexPortfolio(companies);
+  const byId = new Map(companies.map((c) => [c.id, c]));
   let n = 0;
   for (const c of companies) delete c.rounds;
   for (const [domain, l] of Object.entries(linked)) {
     if (!l.rounds.length) continue;
-    for (const c of byDomain.get(domain) || []) {
+    for (const c of withTwins(byDomain.get(domain) || [], byId)) {
       // Money raised years before the startup existed went to the domain's
       // earlier owner (sift.com, 1998).
       const own = l.rounds.filter((r) => !(c.founded > 0) || +r.date.slice(0, 4) >= c.founded - 2);
       if (!own.length) continue;
+      if (c.rounds) { // known at Tech.eu under two names
+        const seen = new Set(c.rounds.map((r) => r.url));
+        c.rounds = [...c.rounds, ...own.map(slim).filter((r) => !seen.has(r.url))].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+        continue;
+      }
       c.rounds = own.map(slim);
       n++;
     }
@@ -321,4 +358,4 @@ async function updateFunding(companies, { rootDir, ...opts } = {}) {
 // Startup id -> the website found with its funding round.
 const loadSites = (rootDir) => loadFunding(rootDir).state.sites || {};
 
-module.exports = { sameWork, loadSites, detailRounds, syncFunding, applyFunding, updateFunding, loadFunding, saveFunding, toFundingCsv, indexPortfolio, confirm, nameKey, toLines, readJson, START };
+module.exports = { looseKey, telling, sameWork, loadSites, detailRounds, syncFunding, applyFunding, updateFunding, loadFunding, saveFunding, toFundingCsv, indexPortfolio, confirm, nameKey, toLines, readJson, START };

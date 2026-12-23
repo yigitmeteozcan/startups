@@ -675,7 +675,7 @@
     "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -4364,7 +4364,20 @@
       "plugandplay-intelligent-implants"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-10-26",
+        "stage": "Seed",
+        "amountEur": 7500000,
+        "investors": [
+          "Angel Investors",
+          "EIC Accelerator",
+          "SOSV"
+        ],
+        "url": "https://funding.tech.eu/deals/C30D7707-7044-4731-AF03-90376CD590B4"
+      }
+    ]
   },
   {
     "source": "sosv",
@@ -4673,22 +4686,22 @@
     ]
   },
   {
-    "source": "startx",
-    "name": "Neurovalens",
-    "description": "Non-invasive, FDA-authorized neurostimulation worn at home: Modius Sleep for chronic insomnia, Modius Spero for PTSD symptoms and Modius Calm for anxiety.",
-    "logo": "https://startx.com/system/companies/logos/000/001/425/medium/Neurovalens-Logo.jpg?1734349092",
-    "website": "http://neurovalens.com",
-    "sourceUrl": "https://startx.com/companies",
+    "source": "seedcamp",
+    "name": "Boundless",
+    "description": "Making it easy to employ anyone, anywhere",
+    "logo": "",
+    "website": "http://boundlesshq.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Health"
+      "Enterprise"
     ],
-    "year": "",
-    "program": "StartX",
+    "year": 2019,
+    "program": "Seedcamp",
     "programSlugs": [
-      "startx"
+      "seedcamp"
     ],
     "isExit": false,
     "isUnicorn": false,
@@ -4696,103 +4709,61 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/neurovalens",
-      "twitter": "https://x.com/neurovalens",
+      "linkedin": "https://www.linkedin.com/company/boundless-hq",
+      "twitter": "https://x.com/boundless_HQ",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "id": "startx-neurovalens",
+    "id": "seedcamp-boundless",
     "country": "Ireland",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "rounds": [
-      {
-        "date": "2025-08-20",
-        "stage": "",
-        "amountEur": 6940428,
-        "investors": [
-          "Angel Co-Fund",
-          "Innovation Ulster",
-          "Investment Fund for Northern Ireland (IFNI)",
-          "IQ Capital",
-          "Whiterock"
-        ],
-        "url": "https://funding.tech.eu/deals/6F2AA507-4F4C-4C67-B534-7CF9C879E632"
-      },
-      {
-        "date": "2024-04-08",
-        "stage": "",
-        "amountEur": 2447695,
-        "investors": [
-          "Existing investors"
-        ],
-        "url": "https://funding.tech.eu/deals/414633AA-5264-449B-876F-FB19B9AE715B"
-      },
-      {
-        "date": "2020-07-20",
-        "stage": "",
-        "amountEur": 5599596,
-        "investors": [
-          "IQ Capital"
-        ],
-        "url": "https://funding.tech.eu/deals/C17AAF17-0283-44AA-EC8A-08D91092C887"
-      },
-      {
-        "date": "2019-01-01",
-        "stage": "Series A",
-        "amountEur": 5400000,
-        "investors": [
-          "Wharton Asset Management"
-        ],
-        "url": "https://funding.tech.eu/deals/CC14E364-05BC-4118-EC89-08D91092C887"
-      },
-      {
-        "date": "2017-06-20",
-        "stage": "Seed",
-        "amountEur": 1256884,
-        "investors": [
-          "Angel CoFund",
-          "Beltrae Partners",
-          "techstart NI"
-        ],
-        "url": "https://funding.tech.eu/deals/C3ED5A6C-8DED-493A-EC88-08D91092C887"
-      }
+    "countryVia": "website",
+    "contactEmail": "info@boundlesshq.com"
+  },
+  {
+    "source": "seedcamp",
+    "name": "TalkPush",
+    "description": "Building solutions to facilitate conversations with large talent pools via chat, messaging, and voice.",
+    "logo": "",
+    "website": "http://talkpush.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise"
     ],
-    "milestones": [
-      {
-        "kind": "trial",
-        "date": "2025-05-02",
-        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Anxiety in Adolescents",
-        "step": "Study",
-        "status": "completed",
-        "url": "https://clinicaltrials.gov/study/NCT06956105"
-      },
-      {
-        "kind": "trial",
-        "date": "2025-05-02",
-        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Improving Sleep in Visually Impaired Patients",
-        "step": "Study",
-        "status": "completed",
-        "url": "https://clinicaltrials.gov/study/NCT06956118"
-      },
-      {
-        "kind": "trial",
-        "date": "2024-06-24",
-        "title": "Electrical Vestibular Nerve Stimulation (VeNS) as a Treatment for Major Depressive Disorder (MDD)",
-        "step": "Study",
-        "status": "withdrawn",
-        "url": "https://clinicaltrials.gov/study/NCT06470035"
-      }
+    "year": 2015,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
     ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 10,
-      "times": 1.7
-    }
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/talkpush",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "seedcamp-talkpush",
+    "country": "Ireland",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "hello@talkpush.com"
   },
   {
     "source": "eic",

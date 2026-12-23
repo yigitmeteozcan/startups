@@ -2547,7 +2547,7 @@
     "programSlugs": [
       "500"
     ],
-    "isExit": false,
+    "isExit": true,
     "stage": "Seed",
     "isUnicorn": false,
     "isBCorp": false,
@@ -2570,7 +2570,10 @@
     },
     "id": "500-mightyvoice",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "500-openphone"
+    ]
   },
   {
     "source": "500",
@@ -4256,10 +4259,11 @@
       "country": ""
     },
     "id": "parallel18-arvada-corporation",
-    "country": "",
+    "country": "Puerto Rico",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "parallel18",
@@ -4406,10 +4410,11 @@
       "country": ""
     },
     "id": "parallel18-dealer-app-center",
-    "country": "",
+    "country": "Norway",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "parallel18",

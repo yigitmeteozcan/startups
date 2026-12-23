@@ -32,10 +32,11 @@
       "country": ""
     },
     "id": "cdl-5-prime-sciences",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "contactEmail": "contact@5primesciences.com"
   },
   {
@@ -497,10 +498,11 @@
       "country": ""
     },
     "id": "cdl-diagen-ai",
-    "country": "",
+    "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -759,10 +761,29 @@
       "country": ""
     },
     "id": "cdl-informuta",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-24",
+        "title": "Leveraging Sequencing to Identify and Predict Multidrug Resistance",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1250000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2604976"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-13",
+        "title": "Leveraging Sequencing to Identify and Predict Multidrug Resistance",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2421262"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -911,10 +932,11 @@
       "country": ""
     },
     "id": "cdl-modernvivo",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -1532,6 +1554,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@virasoft.com",
+    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",

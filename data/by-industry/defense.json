@@ -421,7 +421,7 @@
       "date": "2021-10-01"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2021-09-15",
@@ -3866,13 +3866,24 @@
       "country": ""
     },
     "id": "cdl-endeavor-composites-inc-endeavorcomposites-com",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "sameAs": [
       "cdl-endeavor-composites-inc-endeavorcomposites-com-2"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-06-13",
+        "title": "Innovative Dispersion Technology for the Sustainable Repurposing of Off-spec and Recycled Carbon Fiber into Low-cost, Defect-free, Nonwoven Fabrics",
+        "step": "STTR Phase II, NSF",
+        "amountUsd": 1249998,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2444438"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -4064,13 +4075,14 @@
       "country": ""
     },
     "id": "cdl-neurobus-neurobus-ai",
-    "country": "",
+    "country": "France",
     "alsoIn": [],
     "sameAs": [
       "cdl-neurobus-neurobus-space"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -4527,10 +4539,11 @@
       "country": ""
     },
     "id": "villageglobal-integrate",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "villageglobal",
@@ -4815,7 +4828,7 @@
     "name": "Apolitical Group",
     "description": "The first global peer-to-peer platform for government, to help public servants find the ideas, experts and partners they need to solve today’s hardest challenges",
     "logo": "",
-    "website": "",
+    "website": "https://apolitical.co/home/",
     "sourceUrl": "https://cordis.europa.eu/project/id/946233",
     "location": "London, United Kingdom",
     "region": "",
@@ -4857,6 +4870,27 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "id": "eic-apolitical-group",
+    "websiteVia": "Tech.eu",
+    "rounds": [
+      {
+        "date": "2024-09-23",
+        "stage": "Grant",
+        "amountEur": 1798723,
+        "investors": [
+          "Bezos Earth Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/9C04F8DD-DA53-4A7E-A367-8FD942E114CF"
+      },
+      {
+        "date": "2024-06-18",
+        "stage": "Grant",
+        "amountEur": 4666356,
+        "investors": [
+          "Google.org"
+        ],
+        "url": "https://funding.tech.eu/deals/A97BF41C-0EE9-40F6-B050-33E3C2194A01"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -5033,6 +5067,8 @@
     "alsoIn": [],
     "id": "eic-wingtra",
     "websiteVia": "Tech.eu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2024-08-16",

@@ -77,15 +77,35 @@ const ADDRESS = [
 const PHONE = { 44: 'United Kingdom', 61: 'Australia', 65: 'Singapore', 91: 'India', 49: 'Germany', 33: 'France', 34: 'Spain', 39: 'Italy', 31: 'Netherlands', 46: 'Sweden', 45: 'Denmark', 47: 'Norway', 41: 'Switzerland', 43: 'Austria', 32: 'Belgium', 48: 'Poland', 90: 'Turkey', 81: 'Japan', 82: 'South Korea', 60: 'Malaysia', 62: 'Indonesia', 63: 'Philippines', 66: 'Thailand', 84: 'Vietnam', 52: 'Mexico', 54: 'Argentina', 55: 'Brazil', 56: 'Chile', 57: 'Colombia', 51: 'Peru', 27: 'South Africa', 20: 'Egypt', 64: 'New Zealand', 351: 'Portugal', 353: 'Ireland', 358: 'Finland', 372: 'Estonia', 371: 'Latvia', 370: 'Lithuania', 972: 'Israel', 971: 'United Arab Emirates', 966: 'Saudi Arabia', 852: 'Hong Kong', 886: 'Taiwan', 234: 'Nigeria', 254: 'Kenya', 233: 'Ghana', 1787: 'Puerto Rico', 1939: 'Puerto Rico' };
 const PREFIXES = Object.keys(PHONE).sort((a, b) => b.length - a.length);
 
-// -> { c: 'Canada', cf: 'addr' }, or null.
-function placeOf(html) {
+// An address alone can be the branch office. It only counts when nothing on the
+// page speaks for another country: no other country in its short lines, no other
+// country's phone number, language or web ending.
+const ENDING = { uk: 'United Kingdom', de: 'Germany', fr: 'France', es: 'Spain', it: 'Italy', nl: 'Netherlands', be: 'Belgium', ch: 'Switzerland', at: 'Austria', se: 'Sweden', no: 'Norway', dk: 'Denmark', fi: 'Finland', ee: 'Estonia', lt: 'Lithuania', lv: 'Latvia', pl: 'Poland', cz: 'Czechia', pt: 'Portugal', ie: 'Ireland', gr: 'Greece', tr: 'Turkey', ca: 'Canada', mx: 'Mexico', br: 'Brazil', cl: 'Chile', ar: 'Argentina', pe: 'Peru', au: 'Australia', nz: 'New Zealand', jp: 'Japan', kr: 'South Korea', cn: 'China', sg: 'Singapore', my: 'Malaysia', id: 'Indonesia', vn: 'Vietnam', th: 'Thailand', ph: 'Philippines', in: 'India', pk: 'Pakistan', ae: 'United Arab Emirates', sa: 'Saudi Arabia', eg: 'Egypt', ng: 'Nigeria', ke: 'Kenya', za: 'South Africa', gh: 'Ghana', kz: 'Kazakhstan', uz: 'Uzbekistan', hk: 'Hong Kong', tw: 'Taiwan' };
+const ANY_COUNTRY = new RegExp(`(?<![\\p{L}])(${COUNTRY})(?![\\p{L}])`, 'gu');
+const SPOKEN = { fr: ['France', 'Canada', 'Belgium', 'Switzerland', 'Luxembourg'], de: ['Germany', 'Austria', 'Switzerland'], es: ['Spain', 'Mexico', 'Argentina', 'Chile', 'Colombia', 'Peru', 'Puerto Rico'], it: ['Italy', 'Switzerland'], ja: ['Japan'], ko: ['South Korea'], pt: ['Portugal', 'Brazil'], tr: ['Turkey'], he: ['Israel'], sv: ['Sweden', 'Finland'], nl: ['Netherlands', 'Belgium'], pl: ['Poland'], da: ['Denmark'], fi: ['Finland'], zh: ['China', 'Taiwan', 'Hong Kong', 'Singapore'] };
+function speaksForAnother(c, html, all, host) {
+  const end = ENDING[String(host || '').split('.').pop()];
+  if (end && end !== c) return true;
+  const lang = (/<html[^>]*\slang\s*=\s*["']?([a-z]{2})/i.exec(html) || [])[1];
+  if (lang && SPOKEN[lang.toLowerCase()] && !SPOKEN[lang.toLowerCase()].includes(c)) return true;
+  const numbers = [...html.matchAll(/(?:tel:|>|\s)\+(\d[\d\s().-]{7,18}\d)/g)].map((m) => m[1].replace(/\D/g, ''));
+  for (const n of numbers) { const p = PREFIXES.find((x) => n.startsWith(x)); if (p ? PHONE[p] !== c : n[0] === '1' && !['United States', 'Canada', 'Puerto Rico'].includes(c)) return true; }
+  return all.split('\n').some((line) => line.length <= 160 && [...line.matchAll(ANY_COUNTRY)].some((m) => (normalizeCountry(m[1]) || c) !== c));
+}
+
+// -> { c: 'Canada', cf: 'addr' }, or null. `host`: the website's address.
+function placeOf(html, host = '') {
   const card = fromCards(html);
   if (card.length) { const c = only(card); return c ? { c, cf: 'ld' } : null; }
   const all = textOf(html);
   const foot = all.length > 9000 ? all.slice(-6000) : all;
   const reg = REGISTERED.filter(([, re]) => re.test(foot)).map(([c]) => c);
   const addr = ADDRESS.flatMap(([name, re]) => [...foot.matchAll(re)].map(name)).filter(Boolean);
-  if (reg.length || addr.length) { const c = only([...reg, ...addr]); return c ? { c, cf: reg.length ? 'reg' : 'addr' } : null; }
+  if (reg.length || addr.length) {
+    const c = only([...reg, ...addr]);
+    if (!c || (!reg.length && speaksForAnother(c, html, all, host))) return null;
+    return { c, cf: reg.length ? 'reg' : 'addr' };
+  }
   const codes = new Set([...html.matchAll(/href\s*=\s*["']tel:([^"']+)/gi)].map((m) => { let t = m[1]; try { t = decodeURIComponent(t); } catch (_) { /* as typed */ } return t.replace(/[^\d+]/g, ''); }).filter((t) => t.startsWith('+')).map((t) => PREFIXES.find((p) => t.slice(1).startsWith(p)) || t.slice(0, 2)));
   const c = codes.size === 1 ? PHONE[[...codes][0]] : '';
   return c ? { c, cf: 'tel' } : null;

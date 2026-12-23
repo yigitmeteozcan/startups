@@ -4,10 +4,10 @@ _Auto-generated from the dataset on 2026-12-23._
 
 | Metric | Count |
 |---|---|
-| Startups | **29,479** |
+| Startups | **29,454** |
 | Portfolio entries (a startup in two accelerators has two) | **31,266** |
 | 🦄 Unicorns ($1B+) | **239** |
-| 💰 Exits | **3206** |
+| 💰 Exits | **3208** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **23,938** |
 | Current session | **0** |
@@ -83,20 +83,20 @@ _Auto-generated from the dataset on 2026-12-23._
 ```
 
 ## Top countries
-1. **United States** — 12561
-2. **Japan** — 3123
-3. **United Kingdom** — 1512
-4. **Canada** — 1047
-5. **Germany** — 676
-6. **France** — 649
-7. **India** — 533
-8. **Singapore** — 513
-9. **Spain** — 445
-10. **Israel** — 377
+1. **United States** — 12722
+2. **Japan** — 3124
+3. **United Kingdom** — 1552
+4. **Canada** — 1085
+5. **Germany** — 689
+6. **France** — 661
+7. **India** — 562
+8. **Singapore** — 526
+9. **Spain** — 447
+10. **Israel** — 381
 11. **South Korea** — 369
-12. **Netherlands** — 311
-13. **Italy** — 306
-14. **Australia** — 300
+12. **Australia** — 324
+13. **Netherlands** — 315
+14. **Italy** — 307
 15. **Turkey** — 288
 
 ## Top cities

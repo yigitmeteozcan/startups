@@ -170,6 +170,12 @@ test('the country a startup gives on its own page, and only a clear one', () => 
   assert.equal(c('<p>Toronto, Canada</p>'), 'Canada/addr');
   assert.equal(c('<p>Toronto, Canada</p><p>Berlin, Germany</p>'), '');
   assert.equal(c('<p>San Juan, PR 00907</p>'), 'Puerto Rico/addr');
+  const us = '<p>12 Main St, Boston, MA 02110</p>';
+  assert.equal(c(us), 'United States/addr');
+  for (const [more, why] of [['<p>Headquarters: Munich, Bavaria in Germany</p>', 'another country named'], ['<a href="tel:+33612345678">+33 6 12 34 56 78</a>', 'a French number']]) assert.equal(c(us + more), '', why);
+  assert.equal(placeOf(us, 'acme.fr'), null, 'a French address on the web');
+  assert.equal(placeOf(`<html lang="fr">${us}`), null);
+  assert.equal(c(`${us}<p>${'We work with shops in Germany and make their returns easy, whatever they sell. '.repeat(3)}</p>`), 'United States/addr', 'a sentence about customers is no address');
   assert.equal(c('<p>We help farmers in Kenya, Canada and India grow more.</p>'), '');
   assert.equal(c('<p>Atlanta, Georgia</p>'), '');
   assert.equal(c('<p>Santa Fe, New Mexico</p>'), '');

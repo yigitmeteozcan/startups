@@ -135,8 +135,18 @@ test('X links lead to an account or are left out', () => {
     ['https://twitter.com/@acme', 'https://twitter.com/acme'], ['https://twitter.com/ acme_hq', 'https://twitter.com/acme_hq'], ['https://twitter.com/acme_ (same on Instagram)', 'https://twitter.com/acme_'],
     ['https://twitter.com/1295476419212918784', 'https://twitter.com/i/user/1295476419212918784'], ['https://twitter.com/i/flow/login?redirect_after_login=%2Facme', 'https://twitter.com/acme'],
     ['https://twitter.com/We don\'t have a website.', ''], ['https://twitter.com/acme.com', ''], ['https://x.com/not-available', ''],
-    ['https://x.com/acme', 'https://x.com/acme'], ['https://x.com/acme/status/12', 'https://x.com/acme/status/12'], ['https://twitter.com/acme?s=20', 'https://twitter.com/acme?s=20'],
+    ['https://x.com/acme', 'https://x.com/acme'], ['https://x.com/acme/status/12', ''], ['https://twitter.com/acme?s=20', 'https://twitter.com/acme?s=20'],
   ]) assert.equal(x(from) || '', to, from);
+});
+
+test('a post is kept as a post, and a profile goes to the founder whose name it has', () => {
+  const run = (social, founders = []) => finalizeCompanies([{ source: 'speedrun', name: 'Acme', website: 'https://acme.com', description: 'Makes things', tags: [], founders, social }])[0];
+  const c = run({ twitter: 'https://x.com/ada/status/12?s=20', linkedin: 'https://www.linkedin.com/company/acme' });
+  assert.deepEqual([c.social.twitter, c.social.post, c.social.linkedin], ['', 'https://x.com/ada/status/12', 'https://www.linkedin.com/company/acme']);
+  assert.deepEqual(finalizeCompanies([c]), [c], 'a second run changes nothing');
+  const d = run({ linkedin: 'https://www.linkedin.com/in/ada-lovelace-1815/' }, [{ name: 'Ada Lovelace' }, { name: 'Charles Babbage' }]);
+  assert.deepEqual(d.founders.map((f) => f.linkedin || ''), ['https://www.linkedin.com/in/ada-lovelace-1815/', '']);
+  assert.deepEqual(run({ linkedin: 'https://www.linkedin.com/in/somebody/' }, [{ name: 'Ada Lovelace' }]).founders.map((f) => f.linkedin || ''), ['']);
 });
 
 test('a text cut out of a longer one starts with the startup', () => {

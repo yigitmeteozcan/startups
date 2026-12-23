@@ -537,7 +537,7 @@
     "country": "Malaysia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "antler",
@@ -1787,7 +1787,7 @@
     "programSlugs": [
       "500"
     ],
-    "isExit": false,
+    "isExit": true,
     "stage": "Series A",
     "isUnicorn": false,
     "isBCorp": false,
@@ -1811,6 +1811,9 @@
     "id": "500-qapital-os",
     "country": "Malaysia",
     "alsoIn": [],
+    "sameAs": [
+      "500-billplz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2242,7 +2245,7 @@
     "country": "Malaysia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -3261,7 +3264,7 @@
     "country": "Malaysia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -4341,6 +4344,9 @@
     "id": "500-billplz",
     "country": "Malaysia",
     "alsoIn": [],
+    "sameAs": [
+      "500-qapital-os"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4835,6 +4841,44 @@
   },
   {
     "source": "iterative",
+    "name": "Okapi Solar",
+    "description": "Solar financing solutions for homeowners and contractors",
+    "logo": "https://cdn.prod.website-files.com/60b1bd0542d31f694712f8ec/66c875a56cb1c8fe5f818b57_Okapi%20Solar.png",
+    "website": "https://okapisolar.com/",
+    "sourceUrl": "https://www.iterative.vc/companies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Iterative Summer 2024",
+    "programSlugs": [
+      "iterative"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "iterative-okapi-solar",
+    "country": "Malaysia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "sales@okapisolar.com"
+  },
+  {
+    "source": "iterative",
     "name": "Supa",
     "description": "Data-labeling platform",
     "logo": "https://cdn.prod.website-files.com/60b1bd0542d31f694712f8ec/642ffb64fc25db2278b825ae_Supa.png",
@@ -4900,5 +4944,53 @@
     "foundersFrom": "500-supa",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "surge",
+    "name": "IIMMPACT",
+    "description": "IIMMPACT is a one-stop platform for payments and data aggregation for Southeast Asian companies.",
+    "logo": "https://cdn.prod.website-files.com/69df604ef6621ee4c73bad6c/6aa846f1dd6fdc14cf74e3db_6aa83de24b7d133921ad0a38_iimmpact-logo-inline-opt-63236e1f0f0f.webp",
+    "website": "https://www.iimmpact.com/",
+    "sourceUrl": "https://surge.peakxv.com/companies/iimmpact",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Surge 06",
+    "programSlugs": [
+      "surge"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Alex Tan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kelvin Lee",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "surge-iimmpact",
+    "country": "Malaysia",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   }
 ]

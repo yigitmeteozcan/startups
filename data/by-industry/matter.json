@@ -801,10 +801,11 @@
       "country": ""
     },
     "id": "cdl-thermulon",
-    "country": "",
+    "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "source": "cdl",
@@ -878,9 +879,28 @@
       "country": ""
     },
     "id": "cdl-z-polymers",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-24",
+        "title": "Durable High-Performance Polymers for Consumer 3D Printing of Engineering-Grade Products",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1249805,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537897"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-08-30",
+        "title": "Conquering 3D FDM Printing's Achilles Heel, Inter-Layer Adhesion, to Print Engineering Grade Products on Consumer 3D Printers",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2421903"
+      }
+    ]
   }
 ]
