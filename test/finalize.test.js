@@ -72,8 +72,9 @@ test('a logo link that has run out, or a placeholder, is no logo', () => {
   assert.equal(logo('https://cdn.a.test/x.png'), 'https://cdn.a.test/x.png');
 });
 
-test('YC relative placeholder logo becomes absolute', () => {
-  assert.equal(repairCompany(base({ logo: '/company/thumb/missing.png' })).logo, 'https://www.ycombinator.com/company/thumb/missing.png');
+test('a relative YC logo becomes absolute, the placeholder is no logo', () => {
+  assert.equal(repairCompany(base({ logo: '/company/thumb/acme.png' })).logo, 'https://www.ycombinator.com/company/thumb/acme.png');
+  assert.equal(repairCompany(base({ logo: '/company/thumb/missing.png' })).logo, '');
 });
 
 test('finalize: canonical tags, unique ids, country, alsoIn, idempotent', () => {
@@ -176,4 +177,24 @@ test('founder links that lead to nobody go, addresses without "in" are put right
   for (const url of ['https://www.linkedin.com/in/ada', 'https://uk.linkedin.com/in/ada', 'https://www.linkedin.com/profile/view?id=38400550', 'https://www.linkedin.com/company/ada-lovelace', 'https://www.linkedin.com/pub/ada/1/2/3']) assert.equal(fix(url).linkedin, url, 'stays as it is');
   const g = fix('https://github.com/in/ada', { github: 'https://github.com/in/ada' });
   assert.deepEqual([g.linkedin, g.github], ['', 'https://github.com/ada']);
+});
+
+test('one founder listed twice is one founder, and the other spelling stays', () => {
+  const li = (s) => `https://www.linkedin.com/in/${s}`;
+  const people = (founders) => finalizeCompanies([{ source: 'yc', name: 'X Co', slug: 'x', founders }])[0].founders;
+  let f = people([{ name: 'Khanh Lê' }, { name: 'Khanh Le', bio: 'Builds things.' }]);
+  assert.deepEqual(f.map((x) => [x.name, x.bio, x.otherNames]), [['Khanh Lê', 'Builds things.', ['Khanh Le']]]);
+  f = people([{ name: 'Sam Stallings', linkedin: li('samantha12345') }, { name: 'Samantha Stallings', linkedin: `${li('samantha12345')}/` }]);
+  assert.deepEqual(f.map((x) => [x.name, x.otherNames]), [['Sam Stallings', ['Samantha Stallings']]]);
+  // Two people, one page: it stays with the one it is named after.
+  f = people([{ name: 'Subhadeep Das', linkedin: li('subhadeep-das') }, { name: 'Amrutraj Zade', linkedin: li('subhadeep-das') }]);
+  assert.deepEqual(f.map((x) => [x.name, x.linkedin]), [['Subhadeep Das', li('subhadeep-das')], ['Amrutraj Zade', '']]);
+  // Same name, two pages: two people.
+  assert.equal(people([{ name: 'Wei Li', linkedin: li('wei-li-1') }, { name: 'Wei Li', linkedin: li('wei-li-2') }]).length, 2);
+});
+
+test('the accelerator\'s own account is not a founder\'s, and a "no picture" file is no logo', () => {
+  const [c] = finalizeCompanies([{ source: 'sosv', name: 'Y Co', slug: 'y', logo: 'https://www.ycombinator.com/company/thumb/missing.png', founders: [{ name: 'Ada Lovelace', twitter: 'https://twitter.com/sosv', avatar: 'https:///avatars/thumb/missing.png' }, { name: 'Bo Diaz', twitter: 'https://twitter.com/sosvbo' }] }]);
+  assert.equal(c.logo, '');
+  assert.deepEqual(c.founders.map((f) => [f.twitter, f.avatar || '']), [['', ''], ['https://twitter.com/sosvbo', '']]);
 });

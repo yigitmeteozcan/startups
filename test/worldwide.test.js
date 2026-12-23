@@ -93,6 +93,10 @@ test('a link in the wrong field moves to the right one; a link everybody has is 
   const few = many.slice(0, 3).map((x) => ({ ...x, social: { linkedin: 'https://www.linkedin.com/company/one' } }));
   dropSharedSocial(few);
   assert.ok(few.every((x) => x.social.linkedin));
+  // Three startups, one account, and one of them is called like it: it is that one's.
+  const three = ['24Seven', 'DemystData', '1Trolley'].map((name) => ({ name, social: { twitter: 'https://twitter.com/demystdata' } }));
+  dropSharedSocial(three);
+  assert.deepEqual(three.map((x) => Boolean(x.social.twitter)), [false, true, false]);
 });
 
 test('Start-Up Chile, Village Global, Founders Factory', () => {

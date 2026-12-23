@@ -107,6 +107,36 @@ function repairFounderLinks(f) {
 }
 
 // `notes`, when given, collects lines that turned out not to be a person.
+// The accelerator's own account in the place of a founder's, or an address with nobody behind it.
+const NOT_A_PERSON = /^https?:\/\/(?:www\.)?(?:twitter|x)\.com\/(?:sosv|indiebio|hax|techstars|ycombinator|500startups|500globalvc|antler\w*|\w)\/?(?:[?#].*)?$/i;
+// The picture a portfolio shows when it has none.
+const NO_PICTURE = /\/missing\.png|logo-placeholder|assets\/api\/default\/|default-company-avatar|\/dots2-1\.png/i;
+
+// One founder listed twice: "Khanh Lê" and "Khanh Le", or two spellings with one LinkedIn
+// page ("Sam Stallings", "Samantha Stallings"). The first entry stays and keeps the other
+// spelling. Two people with one page: it belongs to the one whose name is in the address.
+function onePerson(list) {
+  const page = (f) => { const m = PERSON.exec(f.linkedin || ''); return m ? foldName(m[1]) : ''; };
+  const words = (name) => String(name).split(/[\s(),.]+/).map(foldName).filter((w) => w.length > 1);
+  const alike = (a, b) => words(a).some((x) => words(b).some((y) => x === y || (x.length > 2 && y.length > 2 && (x.startsWith(y) || y.startsWith(x)))));
+  for (let i = 0; i < list.length; i++) {
+    for (let j = i + 1; j < list.length; j++) {
+      const a = list[i], b = list[j], pa = page(a), pb = page(b), same = pa && pa === pb;
+      const spelt = foldName(a.name) === foldName(b.name) && !(pa && pb && !same);
+      if (!spelt && !(same && alike(a.name, b.name))) {
+        if (!same) continue;
+        const its = [a, b].filter((f) => words(f.name).some((w) => pa.includes(w)));
+        if (its.length === 1) (its[0] === a ? b : a).linkedin = '';
+        continue;
+      }
+      if (a.name !== b.name) a.otherNames = [...new Set([...(a.otherNames || []), b.name, ...(b.otherNames || [])])].filter((n) => n !== a.name);
+      if (a.active === false && b.active !== false) { if (b.active == null) delete a.active; else a.active = b.active; }
+      for (const [k, v] of Object.entries(b)) if (v && k !== 'name' && (a[k] == null || a[k] === '')) a[k] = v;
+      list.splice(j--, 1);
+    }
+  }
+}
+
 function repairFounders(founders, source, notes = []) {
   const out = [];
   const byName = new Map();
@@ -125,6 +155,8 @@ function repairFounders(founders, source, notes = []) {
         linkedin: names.length === 1 ? addHttps(base.linkedin) : '',
       });
       if (entry.twitter) entry.twitter = xLink(entry.twitter);
+      if (NOT_A_PERSON.test(entry.twitter || '')) entry.twitter = '';
+      if (NO_PICTURE.test(entry.avatar || '')) entry.avatar = '';
       if (entry.github) entry.github = entry.github.replace(GITHUB_IN, '$1');
       if (entry.avatar) entry.avatar = stripUrlSignature(entry.avatar);
       if (entry.bio) entry.bio = cleanText(entry.bio);
@@ -141,6 +173,7 @@ function repairFounders(founders, source, notes = []) {
       out.push(entry);
     }
   }
+  onePerson(out);
   // "Georges" next to "Georges De Feu": the same line, read twice.
   return out.filter((f) => {
     const again = !/\s/.test(f.name) && !f.linkedin && !f.bio && out.some((o) => o !== f && o.name.startsWith(`${f.name} `));
@@ -203,15 +236,25 @@ function repairSocial(social, website) {
     if (network && !out[network]) out[network] = v;
   }
   if (out.twitter) out.twitter = xLink(out.twitter);
+  // A list of organisations or a search is nobody's page.
+  if (/github\.com\/(?:organizations|orgs|settings|login)?\/?$/i.test(out.github || '')) delete out.github;
+  if (/facebook\.com\/search\//i.test(out.facebook)) out.facebook = '';
   return out;
 }
 
-// One link on six startups with different names is the accelerator's own page.
+// One link on six startups with different names is the accelerator's own page. One on three
+// belongs to the startup it is named after (twitter.com/demystdata), or to nobody (twitter.com/a).
 function dropSharedSocial(companies) {
   const names = new Map();
   const each = (fn) => companies.forEach((c) => Object.keys(NETWORKS).forEach((k) => c.social && c.social[k] && fn(c, k, `${k} ${c.social[k].toLowerCase().replace(/^https?:\/\/(www\.)?|\/+$/g, '')}`)));
   each((c, k, key) => names.set(key, (names.get(key) || new Set()).add(c.name.toLowerCase())));
-  each((c, k, key) => { if (names.get(key).size > 5) c.social = { ...c.social, [k]: '' }; });
+  const its = (key, name) => { const n = foldName(name); return n.length > 2 && foldName(key.split('/').slice(1).join('/')).includes(n); };
+  each((c, k, key) => {
+    const all = names.get(key);
+    const firms = new Set([...all].map((name) => foldName(name).slice(0, 5))).size; // "Synervoz" and "Synervoz Communications" are one
+    const owned = firms > 2 && !its(key, c.name) && [...all].some((name) => its(key, name));
+    if (all.size > 5 || owned || /^twitter (?:twitter|x)\.com\/\w$/.test(key)) c.social = { ...c.social, [k]: '' };
+  });
   return companies;
 }
 
@@ -273,6 +316,7 @@ function repairCompany(c) {
 
   out.website = cleanWebsite(addHttps(out.source === 'antler' ? out.website : c.website));
   out.logo = fixLogo(c.logo, c.source);
+  if (NO_PICTURE.test(out.logo || '')) out.logo = '';
   out.social = repairSocial(c.social || {}, out.website);
   // Its LinkedIn, X or Crunchbase page is not its website.
   if (['linkedin', 'twitter', 'crunchbase'].includes(readSocial(out.website)) || /^https?:\/\/(?:www\.)?(?:x|twitter|facebook|linkedin|instagram|google)\.com\/?$/i.test(out.website)) out.website = '';
@@ -280,6 +324,8 @@ function repairCompany(c) {
   if (PERSON.test(out.website)) { if (!out.social.person && !(c.founders || []).some((f) => PERSON.test(f.linkedin || ''))) out.social.person = out.website; out.website = ''; }
   const notes = [...(c.teamNotes || [])];
   out.founders = repairFounders(c.founders, c.source, notes);
+  // The firm's own name in the list of its founders.
+  if (/\b(labs?|inc|studios?|group|company)$/i.test(c.name || '')) out.founders = out.founders.filter((f) => { const firm = foldName(f.name) === foldName(c.name); if (firm && !notes.includes(f.name)) notes.push(f.name); return !firm; });
   if (notes.length) out.teamNotes = notes;
   // The portfolio links to a founder's LinkedIn profile where the startup's belongs: it stays, under its name.
   if (PERSON.test(out.social.linkedin || '')) { if (!out.social.person) out.social.person = out.social.linkedin; out.social.linkedin = ''; }

@@ -17837,7 +17837,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/joinplayroom",
-      "twitter": "",
+      "twitter": "https://x.com/joinplayroom",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17846,7 +17846,12 @@
     },
     "id": "500-playroom",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-little-umbrella"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -47273,12 +47278,10 @@
       {
         "name": "Gastón Ricard",
         "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Gaston Ricard",
-        "role": "",
-        "linkedin": ""
+        "linkedin": "",
+        "otherNames": [
+          "Gaston Ricard"
+        ]
       }
     ],
     "social": {
