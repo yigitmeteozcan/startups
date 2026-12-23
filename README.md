@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 29,549 startups funded by the world's top accelerators.</b><br>
+  <b>The free, open API for 29,548 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · Alibaba Entrepreneurs Fund · ZhenFund · MiraclePlus · EIC Accelerator<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. New startups and rounds all through the day. No sign-up, no key.
@@ -163,11 +163,11 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-23**
 
-- **29,549** startups across **32** portfolio sources, in 31,397 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **29,548** startups across **32** portfolio sources, in 31,397 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **691** accelerator programs / cohorts
 - **708** industry verticals
 - **126** countries · **104** world regions, across **31** cohort years
-- 🦄 **200** unicorns · 💰 **2,986** exits · 🌱 **29** B Corps · 👤 **24,123** founder profiles
+- 🦄 **200** unicorns · 💰 **2,985** exits · 🌱 **29** B Corps · 👤 **24,123** founder profiles
 - 📦 **194** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
@@ -2223,7 +2223,7 @@ Each company is an object with the following fields:
 | `acquiredYear`, `acquiredSource` | number, string | When it was bought and the page that says so, for sales the portfolio doesn't mention |
 | `websiteStatus` | string | What the last visit to its website found: `ok`, `moved` (leads to another company, see `websiteMovedTo`), `parked` (for sale, unused or taken over by somebody else), `down` (failed twice, days apart) or `unknown`; `websiteCheckedAt` is a day it was seen that way, at most four weeks before the last visit |
 | `contactEmail` | string | General address (`info@`, `hello@` …) the company links on its own homepage. Never a person’s address |
-| `nameOriginal` | string | The name in Japanese, Korean or Chinese letters, where `name` is how the company writes itself in Latin ones |
+| `nameOriginal` | string | The name in the portfolio, where `name` is another one: how the company writes itself in Latin letters, or the name it goes by today (`Lready` is Life360) |
 | `descriptionOriginal` | string | What the source wrote, where the description is our translation or only its English half |
 | `foundersFrom` | string | Id of the startup’s other record that lists its founders; they are repeated here and counted once |
 | `websiteFrom` | string | Id of the startup’s other record that lists its website; it is repeated here |
@@ -2337,6 +2337,7 @@ Spotted a wrong or missing company? [Open a data issue](https://github.com/yigit
 - **Each startup once.** One that went through two accelerators has two records, linked by `sameAs`. Totals, trends and lists count it once. Records are linked by website, or by name when a founder, the text or the country and trade fit too, and a startup that took a new name keeps its old record and is not called new ([`twins.json`](src/data/twins.json) lists the ones we looked up).
 - **Ids never change.** A startup keeps its `id` when it is renamed or a namesake joins, so what you saved keeps working.
 - **Wrong at the source, right here.** Portfolio pages carry mistakes too, such as the text of another company. What we found is in [`corrections.json`](src/data/corrections.json), each with its reason; when the source repairs its page, the source counts again.
+- **The name people know.** Some portfolios list a startup under an old name or the one on its papers. Where its own website says otherwise, that name is shown and the listed one stays in `nameOriginal` ([`own-names.json`](src/data/own-names.json)).
 - **In English.** Texts a source has only in another language are translated ([`translations.json`](src/data/translations.json)); the original stays in `descriptionOriginal`.
 - **Websites are visited.** `websiteStatus` says whether a site opens, moved or is for sale.
 - **Names are not enough.** An FDA clearance, a study or a grant is linked only when name, field and country fit.

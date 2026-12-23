@@ -12964,7 +12964,7 @@
   },
   {
     "source": "500",
-    "name": "QLC",
+    "name": "NewCampus",
     "description": "Developer of a live learning platform designed for business education and management training. The company's portal connects talented, well-trained professionals with short-term projects as per their preferences to gain experiences, collaborate with people outside of their network and upgrade their skills, enabling users to get informed about new career and lifestyle opportunities.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/551f4b10-1d8d-461d-94b2-1703d80f3f7d.png",
     "website": "https://www.newcampus.com",
@@ -13004,18 +13004,24 @@
     "social": {
       "linkedin": "https://www.linkedin.com/school/newcampushq",
       "twitter": "https://x.com/newcampushq",
-      "facebook": "",
-      "crunchbase": ""
+      "facebook": "https://facebook.com/newcampushq",
+      "crunchbase": "https://www.crunchbase.com/organization/newcampushq"
     },
     "extra": {
       "country": "Singapore"
     },
     "id": "500-qlc",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-newcampus"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hey@newcampus.com"
+    "contactEmail": "hey@newcampus.com",
+    "nameOriginal": "QLC"
   },
   {
     "source": "500",
@@ -13578,8 +13584,8 @@
     "id": "500-blocto",
     "country": "Singapore",
     "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "500",
@@ -14343,7 +14349,7 @@
   },
   {
     "source": "500",
-    "name": "TrustIQ",
+    "name": "Trusting Social",
     "description": "Developer of an artificial intelligence-powered credit risk, identity and acquisition solutions platform designed to help lenders better serve underbanked consumers. The company's platform offers consumer credit score and traditional credit score checks based on social, web and mobile data, enabling lenders to detect identity fraud, verify application data and evaluate credit risk and confidently lend to financially invisible consumers who are not covered by credit bureaus.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/5de6d069-82ac-4e36-8b39-e8a7cbbc8e59.png",
     "website": "https://trustingsocial.com",
@@ -14384,7 +14390,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@trustingsocial.com"
+    "contactEmail": "contact@trustingsocial.com",
+    "nameOriginal": "TrustIQ"
   },
   {
     "source": "500",
@@ -14921,7 +14928,7 @@
   },
   {
     "source": "500",
-    "name": "Japan",
+    "name": "Fullcourt",
     "description": "Provider of cloud telephony tools. The company offers cloud telephony and SMS API tools used to connect calls and messages through the cloud.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/1bcfed8c-4a6a-44b0-9ba6-97ecedc822f7.png",
     "website": "https://fullcourt.co",
@@ -14961,7 +14968,8 @@
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Japan"
   },
   {
     "source": "500",
@@ -23114,7 +23122,12 @@
     },
     "id": "sosv-newcampus",
     "country": "Singapore",
-    "alsoIn": []
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-qlc"
+    ]
   },
   {
     "source": "sosv",
