@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 21:56 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -50,17 +50,17 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 - **Parallel** (France): started hiring on 2026-12-10, 11 open jobs. AI agents that run hospitals' hardest workflows [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
-- **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
-- **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
 - **Parallel** (France): grew from 15 to 40 people (about 1 in 143 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-parallel)
 - **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
-- **Raidium** (France): #515 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
+- **Morphik** (United States): 27 points on Hacker News for [How we moved 80% of our AI workload to a 4B model](https://news.ycombinator.com/item?id=50955200) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
+- **Forithmus** (Switzerland): #183 on Hugging Face’s trending datasets: [Forithmus/MR-RATE](https://huggingface.co/datasets/Forithmus/MR-RATE) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=pointnine-forithmus)
+- **Raidium** (France): #501 on Hugging Face’s trending datasets: [raidium/LesionLoc-BodyCT](https://huggingface.co/datasets/raidium/LesionLoc-BodyCT) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-raidium)
 - **Rovi Health** (United States): grew from 3 to 10 people (about 1 in 315 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rovi-health)
-- **Morphik** (United States): is on Hacker News, 27 points: How we moved 80% of our AI workload to a 4B model (about 1 in 312 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-morphik)
 - **Prana** (United States): grew from 4 to 7 people (about 1 in 87 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
 - **Novelcare** (United States): grew from 5 to 12 people (about 1 in 121 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-novelcare)
 - **Healia** (United States): grew from 15 to 50 people (about 1 in 286 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-healia)
-- And 13 more: https://yigitmeteozcan.github.io/startups/movers.html
+- **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
+- And 14 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -73,8 +73,8 @@ Nothing new.
 - **ACL Co-pilot**: ACL Co-pilot: AI rehab co-pilot for ACL knee surgery recovery. 1st prize, Speedrun buildathon at Product (Un)Conference '26 (Bengaluru). Claude vision + rule-based safety. [website](https://unconference-ruby.vercel.app/?demo=1) · [project](https://github.com/visvir/unconference)
 - **Anima**: 1st place, OpenAI × Anima hackathon. An AI agent that ranks NHS patients by clinical need, gets a clinician's sign-off, then phones them to book overdue care. [website](https://mustafa-os.github.io/anima/) · [project](https://github.com/Mustafa-OS/anima)
 - **Sherpas Pulse**: Hackathon project that got us 3rd place. An interactive, mobile-first financial diagnostic and joint decision platform for wealth advisors and modern households. [project](https://github.com/abdelachbani/Sherpas-Pulse)
-- **ClauseWise**: AI decoder for Indian health insurance: risk-scores policy PDFs, recommends plans and drafts Ombudsman petitions for rejected claims, with PII redaction before every LLM call. Runner-up, MVPM Hackathon 2026. [project](https://github.com/r-utuja/ClauseWise)
-- And 3 more: https://yigitmeteozcan.github.io/startups/projects.html
+- **MVA Hackathon 2026**: 3rd place, MVA Hackathon 2026 (Track 2): gene-agnostic drug repurposing engine + variant prioritization for BUB1B mosaic variegated aneuploidy. [website](https://nikhilpravinpise.github.io/MVA-Hackathon-2026/) · [project](https://github.com/nikhilpravinpise/MVA-Hackathon-2026)
+- And 4 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

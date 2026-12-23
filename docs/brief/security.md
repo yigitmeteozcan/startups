@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-23 20:58 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -36,9 +36,11 @@ Nothing new.
 - **AICE** (France): grew from 2 to 10 people (about 1 in 504 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aice)
 - **Kairox Systems** (United States): started hiring on 2026-12-10, 2 open jobs. Autonomous drones that fly and swim [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kairox-systems)
 - **Applied Electrodynamics, Inc.** (United States): started hiring on 2026-12-18, 1 open jobs. A new kind of camera that can see through walls. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-applied-electrodynamics-inc)
+- **Probo** (United States): +5 GitHub stars in 1 days for [getprobo/probo](https://github.com/getprobo/probo): Open source solutions for SOC2, GDPR, and ISO27001 [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-probo)
 - **Quindar** (United States): grew from 57 to 91 people (about 1 in 175 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-quindar)
 - **Silmaril** (United States): started hiring on 2026-12-11, 1 open jobs. AI security that self-improves [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-silmaril)
 - **Silmaril** (United States): grew from 2 to 4 people (about 1 in 72 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-silmaril)
+- **Tracecat** (United States): +3 GitHub stars in 1 days for [TracecatHQ/tracecat](https://github.com/TracecatHQ/tracecat): Open-source agentic security automation platform. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-tracecat)
 
 ## Launched on Hacker News
 
