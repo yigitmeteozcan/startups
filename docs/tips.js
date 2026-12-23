@@ -230,7 +230,7 @@ window.Tips = (() => {
     const tick = setInterval(() => { if (document.hidden) return; left -= 1000; if (left <= 0 && run()) clearInterval(tick); }, 1000);
   }
   read();
-  if (!got()) after(READ, () => { give(); if (!Object.keys(state.seen).length) soon(here === "index.html" ? "lite" : (POOLS[here] || POOL)[0], 0); return true; });
+  if (!got()) after(READ, () => { give(); if (due === Infinity && !Object.keys(state.seen).length) soon(here === "index.html" ? "lite" : (POOLS[here] || POOL)[0], 0); return true; });
   setInterval(() => { // time in front of a page counts as well as clicks
     if (document.hidden || !got() || less() || Date.now() - touched < 8000) return; // reading, not busy
     const times = Object.values(state.seen).filter(Number);
