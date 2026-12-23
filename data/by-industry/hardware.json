@@ -140,7 +140,12 @@
         ],
         "url": "https://funding.tech.eu/deals/FC873453-D74D-48C4-BF4B-DD86DCCAD290"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.9
+    }
   },
   {
     "source": "yc",
@@ -9248,7 +9253,8 @@
       "linkedin": "https://www.linkedin.com/company/icarusindustries",
       "twitter": "https://x.com/henicarus",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "person": "https://www.linkedin.com/in/kwan-henry/"
     },
     "extra": {},
     "id": "yc-icarus",
@@ -14482,6 +14488,86 @@
   },
   {
     "source": "plugandplay",
+    "name": "Tovnet",
+    "description": "Energy-independent solar camera provider for climate response",
+    "logo": "",
+    "website": "https://tovnet.co.kr/",
+    "location": "South Korea",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Hardware",
+      "Climate"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "",
+      "state_province": "",
+      "country": "South Korea"
+    },
+    "id": "plugandplay-tovnet",
+    "country": "South Korea",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "plugandplay",
+    "name": "Biodata bank",
+    "description": "Biodata bank offers Smartband, a wearable device that protects the user from heatstroke.",
+    "logo": "",
+    "website": "https://biodatabank.co.jp/en",
+    "location": "Japan",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/biodata-bank",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tokyo",
+      "state_province": "Japan",
+      "country": "Japan"
+    },
+    "id": "plugandplay-biodata-bank",
+    "country": "Japan",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "plugandplay",
     "name": "Mui",
     "description": "MuiLab is a technology firm that specializes in creating calm IoT interfaces for digital living.",
     "logo": "",
@@ -14560,6 +14646,52 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q1881288"
+  },
+  {
+    "source": "plugandplay",
+    "name": "Ashirase,Inc.",
+    "description": "Ashirase : pioneering navigation technology for accessibility and beyond",
+    "logo": "",
+    "website": "https://www.ashirase.com/",
+    "location": "Japan",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "Japan"
+    },
+    "id": "plugandplay-ashirase-inc",
+    "country": "Japan",
+    "alsoIn": [
+      "jstartup"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "jstartup-ashirase-inc"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -14761,6 +14893,45 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "plugandplay",
+    "name": "JiMED",
+    "description": "Developing wireless implantable BCI devices enabling communication and mobility for patients through brain signal-based control.",
+    "logo": "",
+    "website": "https://jimed.jp",
+    "location": "Japan",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Hardware"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "Japan"
+    },
+    "id": "plugandplay-jimed",
+    "country": "Japan",
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "sosv",
@@ -15529,10 +15700,11 @@
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/in/ki-bum-kim-054349b9/",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "person": "https://www.linkedin.com/in/ki-bum-kim-054349b9/"
     },
     "extra": {
       "country": "USA"

@@ -58,7 +58,7 @@ const isGeneric = (name) => {
 };
 // "existing shareholders" is no investor to look up: it moves to a field of its own.
 function named(r) {
-  const all = (r.investors || []).map((x) => String(x).trim().replace(/^the (?=\p{Lu})/u, '')).filter(Boolean);
+  const all = (r.investors || []).map((x) => String(x).trim().replace(/^the (?=\p{Lu})/u, '').replace(/^Moon Ac:ve$/, 'Moon Active')).filter(Boolean);
   const others = [...new Set([...(r.unnamedInvestors || []), ...all.filter(isGeneric)])];
   const { unnamedInvestors, ...rest } = r;
   return { ...rest, investors: [...new Set(all.filter((x) => !isGeneric(x)))], ...(others.length ? { unnamedInvestors: others } : {}) };
@@ -67,8 +67,44 @@ function named(r) {
 const tally = (m, k) => m.set(k, (m.get(k) || 0) + 1);
 const top = (m, n) => [...m].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, n);
 
+// Home, founding year and website, for those Wikidata knows.
+const HOME = new Map(require('./data/investor-facts.json').investors.map((x) => [investorKey(x.name), x]));
+const factsOf = (keys) => {
+  const x = keys.map((k) => HOME.get(k)).find(Boolean);
+  if (!x) return {};
+  const { name, ...rest } = x;
+  return { home: rest };
+};
+
+const daysBefore = (day, n) => new Date(Date.parse(day) - n * 864e5).toISOString().slice(0, 10);
+const part = (sorted, q) => sorted[Math.floor((sorted.length - 1) * q)];
+
+// How a fund behaves, only counted: this year against the year before, the usual
+// size, whom it backs again, and how many of its startups raised another round.
+function habits(rounds, later, day) {
+  const year = daysBefore(day, 365), before = daysBefore(day, 730);
+  const sizes = rounds.map((r) => r.amountEur).filter((x) => x > 0).sort((a, b) => a - b);
+  const startups = new Map();
+  for (const r of rounds) { const k = whose(r); startups.set(k, [...(startups.get(k) || []), r.date].sort()); }
+  // A year must have passed, so that the next round could happen.
+  const old = [...startups].filter(([, d]) => d[0] <= year);
+  const next = old.filter(([k, d]) => later.get(k) >= daysBefore(d[0], -90));
+  return {
+    lastYear: rounds.filter((r) => r.date > year).length,
+    yearBefore: rounds.filter((r) => r.date > before && r.date <= year).length,
+    ...(sizes.length > 4 ? { sizesEur: [part(sizes, 0.25), part(sizes, 0.75)] } : {}),
+    startups: startups.size,
+    again: [...startups.values()].filter((d) => d.length > 1).length,
+    ...(old.length > 4 ? { raisedNext: [next.length, old.length] } : {}),
+  };
+}
+const whose = (r) => r.companyId || `${fold(r.company)}|${r.country || ''}`;
+
 function buildFunds(rounds, { min = MIN_ROUNDS } = {}) {
   const funds = new Map();
+  const day = rounds.reduce((d, r) => (r.date > d ? r.date : d), '');
+  const later = new Map(); // the last round of each startup, whoever paid
+  for (const r of rounds) if (!(later.get(whose(r)) > r.date)) later.set(whose(r), r.date);
   for (const r of rounds) {
     const seen = new Set();
     for (const name of r.investors || []) {
@@ -100,7 +136,9 @@ function buildFunds(rounds, { min = MIN_ROUNDS } = {}) {
     out.push({
       name: names[0],
       ...(names.length > 1 ? { alsoWritten: names.slice(1) } : {}),
+      ...factsOf([key]),
       rounds: f.rounds.length,
+      ...habits(f.rounds, later, day),
       last: newest[0].date,
       medianEur: sizes.length ? sizes[Math.floor((sizes.length - 1) / 2)] : null,
       themes: top(themes, 8),

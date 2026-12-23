@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-23 14:38 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 16:31 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -29,12 +29,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Iceye** (Espoo, Finland): 40% chance of a new round within 6 months, 6.8 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
-- **THEKER** (Barcelona, Spain): 35% chance of a new round within 6 months, 5.9 times the usual. Last: Series A, €74M, 2026-06-11. [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
-- **Axelera AI** (Eindhoven, Netherlands): 33% chance of a new round within 6 months, 5.6 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
-- **Isar Aerospace** (Munich, Germany): 29% chance of a new round within 6 months, 4.9 times the usual. Last: Series D+, €270M, 2026-06-09. [source](https://funding.tech.eu/deals/E392A5CA-6DB4-4E54-97C5-90D5C04CC1D4)
-- **Atmos Space Cargo** (Lichtenau, Germany): 29% chance of a new round within 6 months, 4.9 times the usual. Last: Series A, €28M, 2026-04-21. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-atmos-space-cargo) · [source](https://funding.tech.eu/deals/2D39A5EA-2984-4472-B786-D69CEEF2FCF4)
-- And 90 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Iceye** (Espoo, Finland): 43% chance of a new round within 6 months, 7.5 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
+- **Axelera AI** (Eindhoven, Netherlands): 33% chance of a new round within 6 months, 5.7 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
+- **Isar Aerospace** (Munich, Germany): 32% chance of a new round within 6 months, 5.6 times the usual. Last: Series D+, €270M, 2026-06-09. [source](https://funding.tech.eu/deals/E392A5CA-6DB4-4E54-97C5-90D5C04CC1D4)
+- **THEKER** (Barcelona, Spain): 30% chance of a new round within 6 months, 5.1 times the usual. Last: Series A, €74M, 2026-06-11. [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
+- **D-Orbit** (Milano, Italy): 27% chance of a new round within 6 months, 4.7 times the usual. Last: a round, €110M, 2026-01-22. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-d-orbit) · [source](https://funding.tech.eu/deals/D43DAB5B-D27E-464D-B42D-B996160F9BED)
+- And 78 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

@@ -23,6 +23,7 @@ const { toLines, readJson } = require('./funding');
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
 const { applyWebsites } = require('./websites');
+const { PARKS_ABROAD, abroad, shortEnglish } = require('./parks-abroad');
 
 const HEADERS = { 'User-Agent': 'open-dataset-sync/1.0', Accept: 'text/html,application/json;q=0.9,*/*;q=0.5' };
 const DAYS = 6; // the lists change slowly
@@ -307,6 +308,7 @@ const PARKS = [
     return out;
   } },
   { id: 'ulutek', name: 'Ulutek Teknopark', city: 'Bursa', url: 'https://ulutekpartnerim.com/firmalar', read: async (get) => (await pages(get, (n) => `https://ulutekpartnerim.com/firmalar${n ? `?page=${n + 1}` : ''}`, parse.ulutek)).filter((c) => !/\/firma\/(butad-teknoloji|teknosab-lojistik)/.test(c.page)), page: (c) => c.page, detail: parse.ulutekPage },
+  ...PARKS_ABROAD,
 ];
 
 // The server of CYBERPARK forgets to send the certificate between its own and the
@@ -394,6 +396,16 @@ function together(entries) {
 
 // Two firms of one group come out as the same short name: those keep the longer one,
 // "Drampa Görsel" beside "Drampa AI".
+// The rules for names above are for Turkish. A list in English is taken as it is.
+function entryAbroad(parkId, raw, seenAt) {
+  const legalName = clean(raw.legal);
+  return legalName ? { name: shortEnglish(legalName), legalName, sector: raw.sector || '', sectorFrom: raw.sector ? 'park' : 'name', website: siteOf(raw.site), founded: null, team: null, incubator: Boolean(raw.incubator), ...(raw.startup ? { startup: true } : {}), ...(raw.corporate ? { corporate: true } : {}), parks: [parkId], addedAt: seenAt } : null;
+}
+// The same name in two countries is two companies.
+const bySide = (list, make) => {
+  const [here, there] = [list.filter((c) => !abroad(c)), list.filter(abroad)].map(make);
+  return { find: (c) => (abroad(c) ? there : here).find(c) };
+};
 function apart(list) {
   const same = new Map();
   for (const c of list) same.set(bare(c.name), [...(same.get(bare(c.name)) || []), c]);
@@ -403,7 +415,7 @@ function apart(list) {
 
 const YOUNG_YEARS = 6;
 // A firm of 1992 that sits in the incubator is not young; without a year the incubator counts.
-const isYoung = (c, now) => (c.founded ? c.founded >= new Date(now).getUTCFullYear() - YOUNG_YEARS : c.incubator);
+const isYoung = (c, now) => (c.founded ? c.founded >= new Date(now).getUTCFullYear() - YOUNG_YEARS : c.incubator || Boolean(c.startup));
 
 // A park that cannot be read keeps what it had; a company that left its park
 // stays in the file with the day it was gone.
@@ -421,8 +433,8 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   if (!force && before.checkedAt && Date.parse(today) - Date.parse(before.checkedAt) < DAYS * 86400000) return before;
   if (fetchFn === fetchWithTimeout) addMissingLink();
   const old = new Map(before.companies.map((c) => [c.id, c]));
-  const earlier = finder(before.companies.filter((c) => !c.mergedInto));
-  const pause = (url) => new Promise((r) => setTimeout(r, /technoscope/.test(url) ? wait * 3 : wait)); // a small server
+  const earlier = bySide(before.companies.filter((c) => !c.mergedInto), finder);
+  const pause = (url) => new Promise((r) => setTimeout(r, /technoscope/.test(url) ? wait * 3 : /cummingsresearchpark|researchparkfau/.test(url) ? wait * 10 : wait)); // a small server; what a robots.txt asks for
   const get = async (url, form) => {
     const res = await fetchFn(url, form ? { method: 'POST', body: new URLSearchParams(form), headers: HEADERS } : { headers: HEADERS });
     if (!res.ok) throw new Error(`HTTP ${res.status} for ${new URL(url).pathname}`);
@@ -440,17 +452,18 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
       const entries = [];
       let left = DETAILS;
       for (const raw of list) {
-        const e = entry(park.id, raw, today);
+        const foreign = abroad({ parks: [park.id] });
+        const e = (foreign ? entryAbroad : entry)(park.id, raw, today);
         if (!e) continue;
         const known = earlier.find(e);
         if (park.detail && known) merge(e, { ...known, parks: [], incubator: false });
         // The website we know from before shortens the name as it did then.
-        if (known && !raw.short) e.name = shortName(e.legalName, e.website || known.website);
+        if (known && !raw.short && !foreign) e.name = shortName(e.legalName, e.website || known.website);
         // One page a company, once: new ones, and those another park gave no website for.
         if (park.detail && (!known || (!known.website && !known.parks.includes(park.id))) && left-- > 0) {
           const more = await get(park.page(raw), park.form && park.form(raw)).then(park.detail).catch(() => ({}));
           Object.assign(e, { website: e.website || siteOf(more.site), founded: e.founded || more.founded || null, team: e.team || more.team || null });
-          if (!raw.short) e.name = shortName(e.legalName, e.website); // now that the website is known
+          if (!raw.short && !foreign) e.name = shortName(e.legalName, e.website); // now that the website is known
           const field = sectorOf(clean(more.sector));
           if (field) Object.assign(e, { sector: field, sectorFrom: 'park' });
         }
@@ -468,7 +481,8 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   const byDomain = new Map();
   for (const c of companies) { const d = domainOf(c.website); if (d && !SHARED_HOSTS.has(d) && !byDomain.has(d)) byDomain.set(d, c.id); }
   const taken = new Set();
-  const list = apart(together(read.flat())).map((e) => {
+  const found = read.flat();
+  const list = [...apart(together(found.filter((e) => !abroad(e)))), ...together(found.filter(abroad))].map((e) => {
     let was = earlier.find(e);
     if (was && taken.has(was.id)) was = null;
     let id = was ? was.id : `tp-${slugify(e.name) || slugify(domainOf(e.website))}`;
@@ -476,12 +490,12 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     taken.add(id);
     const companyId = byDomain.get(domainOf(e.website)) || '';
     // The same letters: how the company itself writes them (AirTies) was found out before.
-    const out = { id, name: was && bare(was.name) === bare(e.name) && !/\p{Lu}{5}/u.test(was.name) ? was.name : e.name, legalName: e.legalName, parks: e.parks, sector: e.sector, sectorFrom: e.sector ? e.sectorFrom : '', website: e.website || (was && was.website) || '', founded: e.founded || (was && was.founded) || null, team: e.team || (was && was.team) || null, incubator: e.incubator, young: false, companyId, addedAt: (was && was.addedAt) || today };
+    const out = { id, name: was && bare(was.name) === bare(e.name) && !/\p{Lu}{5}/u.test(was.name) ? was.name : e.name, legalName: e.legalName, parks: e.parks, sector: e.sector, sectorFrom: e.sector ? e.sectorFrom : '', website: e.website || (was && was.website) || '', founded: e.founded || (was && was.founded) || null, team: e.team || (was && was.team) || null, incubator: e.incubator, ...(e.startup ? { startup: true } : {}), ...(e.corporate ? { corporate: true } : {}), young: false, companyId, addedAt: (was && was.addedAt) || today };
     out.young = Boolean(isYoung(out, now));
     return out;
   });
   // Not gone: two lines that turned out to be one firm. The old id says where it is now.
-  const now1 = finder(list);
+  const now1 = bySide(list, finder);
   const gone = before.companies.filter((c) => !taken.has(c.id)).map((c) => {
     const same = now1.find(c);
     const into = c.mergedInto || (same && c.parks.every((p) => same.parks.includes(p)) && same.id);
@@ -490,7 +504,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   });
   const out = {
     checkedAt: today,
-    parks: parks.map((p) => ({ id: p.id, name: p.name, city: p.city, country: p.country || 'Turkey', url: p.url, companies: list.filter((c) => c.parks.includes(p.id)).length })),
+    parks: parks.map((p) => ({ id: p.id, name: p.name, city: p.city, ...(p.region ? { region: p.region } : {}), country: p.country || 'Turkey', url: p.url, companies: list.filter((c) => c.parks.includes(p.id)).length })),
     companies: [...list, ...gone].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)),
   };
   saveTechnoparks(rootDir, out);
@@ -502,7 +516,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
 // check opens these websites too.
 const KIND = /^(yazilim|teknoloji|bilisim|bilgi|muhendislik|arge|danismanlik|sistem|elektronik|bilgisayar|otomasyon|enerji|saglik|savunma|makin|medya|oyun|dijital|digital|biyo)/;
 const coreOf = (c) => { const [a, b] = plain(c.name).split(/[^a-z0-9]+/).filter(Boolean); return a && !KIND.test(a) && (!b || KIND.test(b)) ? a : ''; };
-const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInto).map((c) => ({ id: c.id, name: c.name, core: coreOf(c), website: c.website, description: '', country: 'Turkey', atPark: true, social: {} }));
+const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInto).map((c) => ({ id: c.id, name: c.name, core: coreOf(c), website: c.website, description: '', country: abroad(c) || 'Turkey', atPark: true, social: {} }));
 
 // Websites the parks don't give, found by the name and proven on the page
 // (src/find-sites.js). A park's own answer always comes first.
@@ -510,7 +524,7 @@ function withFound(data, found) {
   for (const c of data.companies) {
     const hit = found[c.id];
     if (c.websiteFrom && !(hit && hit.url)) { c.website = ''; delete c.websiteFrom; } // taken back
-    if (!c.website && hit && hit.url && !c.mergedInto) Object.assign(c, { website: hit.url, websiteFrom: 'search', name: shortName(c.legalName, hit.url) });
+    if (!c.website && hit && hit.url && !c.mergedInto) Object.assign(c, { website: hit.url, websiteFrom: 'search', ...(abroad(c) ? {} : { name: shortName(c.legalName, hit.url) }) });
   }
   return data;
 }
@@ -520,7 +534,7 @@ function withFound(data, found) {
 function joinSame(data) {
   const active = data.companies.filter((c) => !c.mergedInto && !c.leftAt);
   const same = new Map();
-  for (const c of active) same.set(longKey(c), [...(same.get(longKey(c)) || []), c]);
+  for (const c of active) if (!abroad(c)) same.set(longKey(c), [...(same.get(longKey(c)) || []), c]);
   for (const [key, group] of same) {
     if (group.length < 2) continue;
     const own = (c) => (bare(withoutForm(c.legalName)) === key ? 1 : 0);
@@ -535,7 +549,7 @@ function joinSame(data) {
   return data;
 }
 
-// The newest funding round of a company: a round in Turkey under the same name.
+// The newest funding round of a company: a round in its country under the same name.
 // "Apollo" is not "Apollo IOT", and a short name with a generic word cut off
 // ("Turan Teknoloji") could be anybody, so those stay unmatched.
 const COMMON = /\b(yazilim|teknolojileri|teknoloji|bilisim|technologies|technology|software|games?|ai|inc)\b/g;
@@ -543,15 +557,17 @@ function matchRounds(companies, rounds) {
   const core = (name) => bare(plain(name).replace(/[^a-z0-9]+/g, ' ').replace(COMMON, ' '));
   const byName = new Map();
   const add = (key, c) => key && byName.set(key, new Set([...(byName.get(key) || []), c]));
+  const land = (c) => abroad(c) || 'Turkey';
+  const lands = new Set(companies.map(land));
   for (const c of companies) {
-    add(bare(c.name), c);
-    if (core(c.name).length > 5) add(`~${core(c.name)}`, c);
+    add(`${land(c)}|${bare(c.name)}`, c);
+    if (core(c.name).length > 5) add(`${land(c)}|~${core(c.name)}`, c);
   }
   const only = (key) => { const hit = byName.get(key); return hit && hit.size === 1 ? [...hit][0] : null; };
   const out = new Map();
   for (const r of rounds) {
-    if (r.country !== 'Turkey' || !r.date || bare(r.company).length < 4) continue;
-    const c = only(bare(r.company)) || only(`~${core(r.company)}`);
+    if (!lands.has(r.country) || !r.date || bare(r.company).length < 4) continue;
+    const c = only(`${r.country}|${bare(r.company)}`) || only(`${r.country}|~${core(r.company)}`);
     if (c) out.set(c.id, [...(out.get(c.id) || []), r]);
   }
   for (const list of out.values()) list.sort((a, b) => b.date.localeCompare(a.date));
@@ -642,13 +658,13 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
     return {
       ...c,
       // Known by another name than the registered one: "Param", not "Turk Elektronik".
-      name: (TEXTS[c.id] || {}).name || spelled(shout(withoutForm(c.legalName)) ? c.name.split(' ').map((w) => (KNOWN.has(bare(w)) && w === w.toUpperCase() ? KNOWN.get(bare(w)) : latin(w))).join(' ') : c.name, [twin && twin.name, s.description, last && last.company]),
+      name: (TEXTS[c.id] || {}).name || (abroad(c) && c.name) || spelled(shout(withoutForm(c.legalName)) ? c.name.split(' ').map((w) => (KNOWN.has(bare(w)) && w === w.toUpperCase() ? KNOWN.get(bare(w)) : latin(w))).join(' ') : c.name, [twin && twin.name, s.description, last && last.company]),
       // A university, an association, a café: in the park's list, but no company to back.
       ...((TEXTS[c.id] || {}).kind ? { kind: TEXTS[c.id].kind } : {}),
       companyId: twin ? twin.id : '',
       young: Boolean(isYoung(c, data.checkedAt)),
-      ...sectorToday({ ...c, described: Boolean(about) }),
-      ...sectorOfRound(sectorToday({ ...c, described: Boolean(about) }), c, last),
+      ...(abroad(c) && !(TEXTS[c.id] || {}).sector ? {} : sectorToday({ ...c, described: Boolean(about) })),
+      ...sectorOfRound(abroad(c) ? {} : sectorToday({ ...c, described: Boolean(about) }), c, last),
       ...told(c.id, about),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),

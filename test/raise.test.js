@@ -77,3 +77,22 @@ test('committed radar: chances are honest percentages with a reason and a source
   }
   assert.ok(data.test.rate > data.test.usual);
 });
+
+test('a round that is reported again months later is one round', () => {
+  const r = (date, amountEur, investors, stage = 'Seed') => ({ company: 'A', companyId: 'a', date, stage, amountEur, investors });
+  const dates = (...l) => R.group(l).get('a').map((x) => x.date);
+  assert.deepEqual(dates(r('2026-05-18', 7500000, ['xdeck', 'Motive Partners', 'Ralph Müller']), r('2026-09-10', 7500000, ['xdeck', 'Motive Partners', 'SIVentures'])), ['2026-05-18']);
+  assert.deepEqual(dates(r('2025-01-15', 174757282, ['NEA']), r('2025-10-30', 173160173, ['Google Ventures'])), ['2025-01-15', '2025-10-30']); // other investors: a new one
+  assert.deepEqual(dates(r('2025-01-15', 1e6, ['NEA']), r('2025-10-30', 5e6, ['NEA'])), ['2025-01-15', '2025-10-30']);
+});
+
+test('the learned model: a startup is not part of the averages it is judged by', () => {
+  const { model } = require('../src/odds');
+  const by = R.group(market());
+  const m = model(by, Date.parse(`${day(1080)}T00:00:00Z`));
+  assert.ok(m.share('sector', 'Space', -1) > 0.3 && m.share('sector', 'Fintech', -1) < -0.3);
+  // Only this startup is in its city, and it did raise again: that must not count for itself.
+  const own = market().map((r) => (r.company === 'Co 0' ? { ...r, city: 'Alone' } : r));
+  const s = model(R.group(own), Date.parse(`${day(1080)}T00:00:00Z`));
+  assert.equal(s.share('city', 'Alone, France', s.spells.find((x) => x.key === 'c0').fold), 0);
+});

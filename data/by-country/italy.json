@@ -1243,10 +1243,11 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://linkedin.com/in/martellafrancesco",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "person": "https://linkedin.com/in/martellafrancesco"
     },
     "extra": {
       "city": "Roma",
@@ -2286,7 +2287,6 @@
     "region": "",
     "subregion": "",
     "tags": [
-      "Continental Europe (Amsterdam/Berlin)",
       "Enterprise Software & SaaS"
     ],
     "year": 2024,
@@ -4437,6 +4437,94 @@
   },
   {
     "source": "plugandplay",
+    "name": "Vitesy",
+    "description": "We’re Vitesy, producer of IoT devices that improve your daily life.",
+    "logo": "",
+    "website": "https://vitesy.com",
+    "location": "Italy",
+    "region": "Americas",
+    "subregion": "",
+    "tags": [
+      "Health & Longevity",
+      "Health"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vitesy",
+      "twitter": "https://x.com/vitesy_tw",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "id": "plugandplay-vitesy",
+    "country": "Italy",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-09-26",
+        "stage": "",
+        "amountEur": 4000000,
+        "investors": [
+          "Mediaset",
+          "Rilancio Startup Fund"
+        ],
+        "unnamedInvestors": [
+          "Existing owners"
+        ],
+        "url": "https://funding.tech.eu/deals/1902417C-74B4-4180-80C9-742404E41628"
+      },
+      {
+        "date": "2023-12-21",
+        "stage": "",
+        "amountEur": 3200000,
+        "investors": [
+          "Doorway"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors",
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/C878281C-6398-49CE-9E92-618758C8E924"
+      },
+      {
+        "date": "2022-02-24",
+        "stage": "",
+        "amountEur": 2329123,
+        "investors": [
+          "CDP Venture Capital",
+          "Doorway platform",
+          "Fondo Rilancio Startup"
+        ],
+        "url": "https://funding.tech.eu/deals/AF88B028-C155-4841-B072-4FA54AD9FECA"
+      },
+      {
+        "date": "2021-01-04",
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Doorway platform"
+        ],
+        "url": "https://funding.tech.eu/deals/39B3FB6C-44D4-4F88-FD37-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "plugandplay",
     "name": "Jet HR",
     "description": "We make managing people and payroll incredibly simple.",
     "logo": "",
@@ -4523,7 +4611,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 1.8
+      "times": 1.9
     }
   },
   {
@@ -6311,6 +6399,66 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@spacefrontier.eu"
+  },
+  {
+    "source": "itucekirdek",
+    "name": "Develhope",
+    "description": "Learn now, pay later coding school to fight youth unemployment.",
+    "logo": "https://girisimler.itucekirdek.com/storage/startup-logos/develhope.png",
+    "website": "https://www.develhope.co",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education Technologies"
+    ],
+    "year": "",
+    "program": "İTÜ Çekirdek",
+    "programSlugs": [
+      "itucekirdek"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/school/develhope",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "itucekirdek-develhope",
+    "country": "Italy",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-06-15",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "CDP Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/B33B1F7E-E2E3-4F1F-B0C9-CB1234FAAD32"
+      },
+      {
+        "date": "2021-07-29",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "CDP Venture Capital",
+          "HU Investment LTD",
+          "ISI Holding Srl",
+          "Italia Venture II Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/B35DD1B8-0177-4E2C-A592-E47ABA277BA2"
+      }
+    ]
   },
   {
     "source": "sparklabs",
@@ -9257,7 +9405,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 28,
+      "chance": 27,
       "times": 4.7
     }
   },
@@ -9638,8 +9786,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.6
+      "chance": 9,
+      "times": 1.5
     }
   },
   {

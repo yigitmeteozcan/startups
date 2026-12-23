@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-23 14:38 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 16:31 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -59,11 +59,11 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Iceye** (Espoo, Finland): 40% chance of a new round within 6 months, 6.8 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
-- **Lexroom.ai** (Milan, Italy): 35% chance of a new round within 6 months, 5.9 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
-- **THEKER** (Barcelona, Spain): 35% chance of a new round within 6 months, 5.9 times the usual. Last: Series A, €74M, 2026-06-11. [source](https://funding.tech.eu/deals/11CF0383-EF52-4743-B583-5CEF8A50EE4C)
-- **Axelera AI** (Eindhoven, Netherlands): 33% chance of a new round within 6 months, 5.6 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
-- **Definely** (London, United Kingdom): 32% chance of a new round within 6 months, 5.4 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
+- **Iceye** (Espoo, Finland): 43% chance of a new round within 6 months, 7.5 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
+- **Helsing** (Munich, Germany): 43% chance of a new round within 6 months, 7.4 times the usual. Last: Series D+, €1.6B, 2026-07-13. [source](https://funding.tech.eu/deals/BB783C67-AEE0-43A1-8333-CFFD8A64C701)
+- **Stark** (Berlin, Germany): 40% chance of a new round within 6 months, 6.9 times the usual. Last: a round, €500M, 2026-06-23. [source](https://funding.tech.eu/deals/D6B7D52B-A9F9-46DF-B2F3-053DA1142570)
+- **PhysicsX** (London, United Kingdom): 39% chance of a new round within 6 months, 6.7 times the usual. Last: a round, €260M, 2026-06-08. [source](https://funding.tech.eu/deals/F0A2BBE3-F199-4B03-A07D-D1FFB8800BF5)
+- **Mistral AI** (paris, France): 36% chance of a new round within 6 months, 6.2 times the usual. Last: Series D+, €3B, 2026-09-08. [source](https://funding.tech.eu/deals/B2577001-7D87-4B7F-AB31-FF4FE7C48E1A)
 - And 395 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)

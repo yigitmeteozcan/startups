@@ -3642,7 +3642,12 @@
         ],
         "url": "https://funding.tech.eu/deals/D56ADA71-0075-42E9-BD24-B050936A278F"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.5
+    }
   },
   {
     "source": "yc",
@@ -6524,8 +6529,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 17,
-      "times": 2.9
+      "chance": 20,
+      "times": 3.4
     }
   },
   {
@@ -9002,14 +9007,9 @@
     "extra": {},
     "id": "yc-spott",
     "country": "Belgium",
-    "alsoIn": [
-      "eic"
-    ],
+    "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
-    "sameAs": [
-      "eic-spott"
-    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",

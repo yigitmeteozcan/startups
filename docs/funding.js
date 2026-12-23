@@ -155,7 +155,7 @@
   $("lists").append(...Object.entries(LISTS).map(([k, x]) => h("button", { type: "button", class: "seg", "data-list": k, "aria-pressed": "false" }, x.tab)));
   $("lists").addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-list]");
-    if (b && b.dataset.list !== list) { pick.clear(); show(b.dataset.list); }
+    if (b && b.dataset.list !== list) show(b.dataset.list);
   });
   const backers = (r) => (r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", ");
   const GRANTS = [
@@ -167,7 +167,8 @@
     ["Amount (EUR)", (r) => r.amountEur], ["Investors", (r) => r.investors.join(", ")], ["Accelerators", backers], ["Link", (r) => r.url], ["Source", (r) => r.source],
   ];
   const pick = window.Export.list({
-    page: "funding", noun: () => L.noun, file: () => `${list === "us" ? "us-startup-grants" : "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`,
+    page: "funding", noun: () => L.noun, file: () => `${list === "us" ? "us-startup-grants" : "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`, all: () => rounds,
+    card: (r) => ({ name: r.company, about: r.summary || [r.stage, (r.investors || []).length ? `from ${r.investors.join(", ")}` : ""].filter(Boolean).join(" "), website: r.companyUrl || r.site, country: r.country || (r.state ? "United States" : ""), city: r.city, sector: r.sectors, raised: r.date, amountEur: r.amountEur, from: r.source, link: r.url, id: (r.portfolio || [])[0] }),
     list: () => filtered, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => (list === "us" ? GRANTS : ROUNDS),
     line: (r) => `${r.company}: ${[r.amount && L.money(r.amount), r.stage, fmt(r.date)].filter(Boolean).join(", ")}${(r.investors || []).length ? `, from ${r.investors.join(", ")}` : ""}`,
     links: [["Only the company names", (r) => [r.company]]],

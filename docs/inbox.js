@@ -50,8 +50,17 @@ window.Inbox = (() => {
     const head = h("div", { class: "mails-head" }); // and its "Select all" here, right above the boxes
     const back = h("button", { type: "button", class: "win-btn win-back" }, "← Back");
     const key = (k) => h("kbd", {}, k);
-    const keys = h("div", { class: "keys" }, key("J"), key("K"), " move ", key("S"), " save ", key("E"), " pass ", key("X"), " tick ", key("M"), " email ", key("O"), " site");
-    root.append(h("div", { class: "win-bar" }, back, h("div", { class: "win-left" }, h("div", { class: "lights", role: "group", "aria-label": "Window" }, red, yellow, green), keys), title, acts, full), h("div", { class: "win-body" }, boxes, h("div", { class: "mid" }, head, list), pane));
+    const keys = h("div", { class: "keys", id: "win-keys" }, key("J"), key("K"), " move ", key("S"), " save ", key("E"), " pass ", key("X"), " tick ", key("M"), " email ", key("O"), " site");
+    // Six keys at once is noise for somebody new: they show for those who press one, or ask.
+    const KEYS = "startups:keys";
+    const keysBtn = h("button", { type: "button", class: "win-keys", "aria-controls": "win-keys", "aria-expanded": "false" }, "Keys");
+    const showKeys = (on) => { keys.hidden = !on; keysBtn.hidden = on; keysBtn.setAttribute("aria-expanded", String(on)); };
+    let knowsKeys = false;
+    try { knowsKeys = localStorage.getItem(KEYS) === "1"; } catch (_) { /* private window */ }
+    showKeys(knowsKeys);
+    const useKeys = () => { if (knowsKeys) return; knowsKeys = true; showKeys(true); try { localStorage.setItem(KEYS, "1"); } catch (_) { /* asks again next time */ } };
+    keysBtn.addEventListener("click", useKeys);
+    root.append(h("div", { class: "win-bar" }, back, h("div", { class: "win-left" }, h("div", { class: "lights", role: "group", "aria-label": "Window" }, red, yellow, green), keysBtn, keys), title, acts, full), h("div", { class: "win-body" }, boxes, h("div", { class: "mid" }, head, list), pane));
     const more = h("div", { class: "mails-more", "aria-hidden": "true" });
 
     let items = [];
@@ -193,6 +202,7 @@ window.Inbox = (() => {
       else if (k === "o" && current && safeUrl(current.website)) window.open(safeUrl(current.website), "_blank", "noopener");
       else if (k === "f") setFull(!isFull());
       else return;
+      if (!inList || !k.startsWith("arrow")) useKeys();
       e.preventDefault();
     });
     function setFull(on) {
@@ -213,6 +223,6 @@ window.Inbox = (() => {
     // The next list starts at its first startup, whatever is open now.
     const restart = () => { current = null; items = []; };
 
-    return { show, close, restart, head, acts, get current() { return current; }, leave: () => { setFull(false); root.classList.remove("is-reading"); }, narrow };
+    return { show, close, restart, boxes: drawBoxes, head, acts, get current() { return current; }, leave: () => { setFull(false); root.classList.remove("is-reading"); }, narrow };
   };
 })();

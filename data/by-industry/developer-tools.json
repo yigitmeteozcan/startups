@@ -7993,12 +7993,7 @@
         ],
         "url": "https://funding.tech.eu/deals/5520CFFE-A556-43C9-9266-7EC0885EF292"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6
-    }
+    ]
   },
   {
     "source": "yc",
@@ -13399,7 +13394,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6
+      "times": 1.5
     }
   },
   {
@@ -21248,8 +21243,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.6
+      "chance": 11,
+      "times": 1.9
     }
   },
   {
@@ -41585,7 +41580,7 @@
     "description": "Testing Agent for busy developers",
     "logo": "https://founder-hub-public.s3.amazonaws.com/ce2fe8c3-93e2-4fb2-a434-b7a47a53d05a.png",
     "website": "https://www.bugster.dev",
-    "location": "UNITED STATES",
+    "location": "United States",
     "region": "",
     "subregion": "",
     "tags": [
@@ -42115,7 +42110,7 @@
     "description": "One API to enable locally compliant invoicing for your software, globally.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/6bcd5893-54cc-4715-a2c4-2b796a013312.png",
     "website": "https://dddinvoices.com/",
-    "location": "UNITED KINGDOM",
+    "location": "United Kingdom",
     "region": "",
     "subregion": "",
     "tags": [
@@ -44036,7 +44031,7 @@
     "description": "Prompt-Driven Development (PDD) turns natural language (The Last Programming Language™) into running software. Your agent writes the spec in natural language. You run it and try it, and then the code comes.",
     "logo": "",
     "website": "https://promptdriven.ai/",
-    "location": "UNITED STATES",
+    "location": "United States",
     "region": "",
     "subregion": "",
     "tags": [
@@ -44486,7 +44481,7 @@
     "description": "Streamlining Product Security & Compliance",
     "logo": "https://founder-hub-public.s3.amazonaws.com/2adc06b3-8943-417e-8846-01d9f90c3220.png",
     "website": "https://www.sparkle.security",
-    "location": "UNITED STATES",
+    "location": "United States",
     "region": "",
     "subregion": "",
     "tags": [
@@ -44512,10 +44507,11 @@
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/in/pankajdubey84/",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "person": "https://www.linkedin.com/in/pankajdubey84/"
     },
     "extra": {
       "country": "UNITED STATES"
@@ -45514,7 +45510,7 @@
     "description": "Zavu gives developers one API with smart routing to power every customer message across channels.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/6c082568-391f-4552-a597-59b997195181.png",
     "website": "https://www.zavu.dev",
-    "location": "UNITED STATES",
+    "location": "United States",
     "region": "",
     "subregion": "",
     "tags": [
@@ -52365,6 +52361,94 @@
   },
   {
     "source": "plugandplay",
+    "name": "clix",
+    "description": "Developer-first push notification tool that makes it easy to send, track, and manage mobile push.",
+    "logo": "",
+    "website": "https://clix.so",
+    "location": "United States",
+    "region": "Americas",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "id": "plugandplay-clix",
+    "country": "United States",
+    "alsoIn": [
+      "startx"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "startx-clix"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "notifly.tech"
+  },
+  {
+    "source": "plugandplay",
+    "name": "Grumatic",
+    "description": "Grumatic is an AI intelligence platform that measures prompt quality, detects cost waste, and optimizes developer productivity for AI coding agents (Claude Code, Codex CLI and so on).",
+    "logo": "",
+    "website": "https://grumatic.com",
+    "location": "United States",
+    "region": "Americas",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "id": "plugandplay-grumatic",
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@grumatic.com"
+  },
+  {
+    "source": "plugandplay",
     "name": "YK-Robotics",
     "description": "We are developing a NoCode application aimed to help SMEs in their process of aumatization. Companies who'll use our software will be able to configure, program and control a robotic cell without write a single line of code, working in a user-friendly and easy-to-understand environment.",
     "logo": "",
@@ -54028,8 +54112,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.7
+      "chance": 9,
+      "times": 1.5
     }
   },
   {

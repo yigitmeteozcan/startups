@@ -1,133 +1,1101 @@
 [
- {"id":"plugandplay-endiatx","field":"description","was":"商業施設向けトイレ清掃ロボットを開発する企業","now":"","why":"The source shows the text of Hivebotics"},
- {"id":"plugandplay-diagvoice-diagvoice-com-2","field":"description","was":"熟練者の判断や声を現場空間に残し、作業継承を支援する。","now":"","why":"The source shows the text of LOOVIC"},
- {"id":"plugandplay-unknown-chioremedical-com","field":"description","was":"3Dプリントされたバイオプラスチック燃料による次世代ハイブリッドロケット推進システムを開発","now":"","why":"The source shows the text of Space Frontier"},
- {"id":"plugandplay-visban","field":"description","was":"工場現場をデジタルツイン化するソフトウェアを提供する企業","now":"","why":"The source shows the text of RIIICO"},
- {"id":"plugandplay-field-ai-inc","field":"description","was":"デジタルツインと予測モデルにより、再エネ発電所の発電損失と故障予兆を検知し、運用判断まで支援する。","now":"","why":"The source shows the text of Delfos Energy"},
- {"id":"plugandplay-first-recon-ai-firstrecon-ai","field":"description","was":"NASA由来のフィルター技術による後付け除湿ユニットで、既存の業務用空調の電力消費を半減する。","now":"Understands how AI is used on each device and controls it in real time.","why":"The source shows the text of Helix Earth; its other entry has the right one"},
- {"id":"jstartup-homura-heavy-industries-corporation","field":"description","was":"PeptiDream is","now":"","why":"The source shows the text of PeptiDream"},
- {"id":"jstartup-rapyuta-robotics","field":"description","was":"Raksul aims","now":"","why":"The source shows the text of Raksul"},
- {"id":"jstartup-wota-corp","field":"description","was":"We are a water deep-tech company. We have acquired patents for certain parts of the desalination plant","now":"","why":"The source shows the text of Waqua"},
- {"id":"plugandplay-elevationspace-elevation-space-com","field":"description","was":"ElevationSpace offers high quality & well equipped workspaces","now":"","why":"The text of an office company with a similar name; this one builds satellites"},
- {"id":"plugandplay-kernel","field":"country","was":"Argentina","now":"United States","why":"Kernel (kernel.com) sits in Los Angeles"},
- {"id":"plugandplay-space-frontier-spacefrontier-eu-2","field":"country","was":"Japan","now":"Italy","why":"Its other entry and its city, Turin, say Italy"},
- {"id":"astanahub-speechsense-ai","field":"description","was":"Raised money during the 2024 program.","now":"","why":"Not what the startup does"},
- {"id":"astanahub-most-finance","field":"description","was":"Raised money during the 2024 program.","now":"","why":"Not what the startup does"},
- {"id":"eic-iaroca","field":"website","was":"","now":"https://acorai.com/","why":"Legal name of Acorai, whose monitor the project is about"},
- {"id":"eic-equal-1-laboratories-ireland","field":"website","was":"","now":"https://www.equal1.com/","why":"Legal name of Equal1"},
- {"id":"eic-amsimcel","field":"website","was":"","now":"https://hyperpv.com/","why":"The company behind HyperPV"},
- {"id":"eic-lingvist-technologies","field":"website","was":"","now":"https://lingvist.com","why":"Legal name of Lingvist"},
- {"id":"500-paro","field":"website","was":"https://www.plateiq.com","now":"","why":"The address of Plate IQ, another startup"},
- {"id":"eic-alocalo","field":"description","was":"Amazon, and opens a product site","now":"When somebody looks at a product on a shop such as Amazon, alocalo’s search algorithm identifies it and suggests local retailers who have it.","why":"The source’s sentence starts in the middle"},
- {"id":"sosv-habitaware","field":"social.linkedin","was":"https://linkedin.com/company/liv","now":"","why":"The page of LIV, another startup"},
- {"id":"techstars-beermkr","field":"social.linkedin","was":"https://linkedin.com/company/the-elite-sweets","now":"","why":"The page of Elite Sweets, another startup"},
- {"id":"techstars-embrace","field":"social.linkedin","was":"https://linkedin.com/company/embrace.io","now":"","why":"The page of Embrace (embrace.io), founded years later"},
- {"id":"yc-pana","field":"social.linkedin","was":"https://www.linkedin.com/company/panaapp","now":"","why":"The page of Pana, the travel startup"},
- {"id":"cdl-comcast","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: a telecom group, without a cohort or a stream on its page"},
- {"id":"cdl-mastercard","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: a payments group, without a cohort or a stream on its page"},
- {"id":"cdl-rbc","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: a bank, without a cohort or a stream on its page"},
- {"id":"cdl-honda","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: a car maker, without a cohort or a stream on its page"},
- {"id":"cdl-naspers","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: an investment group, without a cohort or a stream on its page"},
- {"id":"cdl-vanguard","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: an investment company, without a cohort or a stream on its page"},
- {"id":"cdl-quebec-government","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: a government, without a cohort or a stream on its page"},
- {"id":"cdl-the-canadian-special-operation-forces-command","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: part of the armed forces, without a cohort or a stream on its page"},
- {"id":"cdl-great-west-life","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: an insurer, without a cohort or a stream on its page"},
- {"id":"cdl-greenberg-traurig","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: a law firm, without a cohort or a stream on its page"},
- {"id":"cdl-sid-lee","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: an agency, without a cohort or a stream on its page"},
- {"id":"cdl-pilot-pmr","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: an agency, without a cohort or a stream on its page"},
- {"id":"cdl-georgian-partners","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: an investor, without a cohort or a stream on its page"},
- {"id":"cdl-sri-capital","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: an investor, without a cohort or a stream on its page"},
- {"id":"cdl-saltagen-ventures","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: an investor, without a cohort or a stream on its page"},
- {"id":"cdl-biom","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: the Munich biotech cluster, without a cohort or a stream on its page"},
- {"id":"cdl-praxis-spinal-cord-institute","field":"notStartup","was":"","now":"partner","why":"Supports Creative Destruction Lab: a research institute, without a cohort or a stream on its page"},
- {"id":"yc-plate-iq","field":"social.linkedin","was":"https://www.linkedin.com/company/paro-ai","now":"","why":"The page of Paro, another startup"},
- {"id":"500-paro","field":"social.twitter","was":"https://x.com/plateiq","now":"","why":"The account of Plate IQ, another startup"},
- {"id":"500-paro","field":"social.crunchbase","was":"https://www.crunchbase.com/organization/plate-iq","now":"","why":"The page of Plate IQ, another startup"},
- {"id":"techstars-enso","field":"website","was":"https://enso.de","now":"","why":"The address of a German power company; this ENSO made a pain relief wearable at Techstars Healthcare"},
- {"id":"techstars-enso","field":"social.linkedin","was":"https://linkedin.com/company/enso-energie-sachsen-ost-ag","now":"","why":"The page of a German power company"},
- {"id":"techstars-enso","field":"social.facebook","was":"https://facebook.com/ensotyres/","now":"","why":"The page of Enso Tyres, another startup"},
- {"id":"techstars-enso","field":"description","was":"ENSO provides electricity, natural gas, water, heat and energy related services.","now":"Wearable device that relieves back and joint pain with electrical nerve stimulation.","why":"The text of a German power company"},
- {"id":"techstars-noah","field":"social.linkedin","was":"https://linkedin.com/company/noah-education-holdings-ltd","now":"","why":"The page of a Chinese education company"},
- {"id":"techstars-smack","field":"social.linkedin","was":"https://linkedin.com/company/fam-gmbh","now":"","why":"The page of a German machine builder"},
- {"id":"techstars-smack","field":"social.facebook","was":"https://facebook.com/FAMMAGDEBURG","now":"","why":"The page of a German machine builder"},
- {"id":"techstars-smack","field":"social.crunchbase","was":"https://crunchbase.com/organization/fam-gmbh","now":"","why":"The page of a German machine builder"},
- {"id":"500-stripe","field":"country","was":"Singapore","now":"United States","why":"Y Combinator and Wikidata say San Francisco"},
- {"id":"plugandplay-whill","field":"country","was":"United States","now":"Japan","why":"500, J-Startup and Wikidata say Japan"},
- {"id":"500-gengo","field":"country","was":"United States","now":"Japan","why":"Plug and Play and Wikidata say Japan"},
- {"id":"500-cabify","field":"country","was":"Mexico","now":"Spain","why":"A Madrid company, so says Wikidata; Mexico was an early market"},
- {"id":"500-fullcontact","field":"country","was":"Canada","now":"United States","why":"A Denver company, so says Wikidata"},
- {"id":"500-snips","field":"country","was":"United States","now":"France","why":"A Paris company, so says Wikidata"},
- {"id":"500-grana","field":"country","was":"United Kingdom","now":"Hong Kong","why":"A Hong Kong company, so says Wikidata"},
- {"id":"500-fazwaz","field":"country","was":"Singapore","now":"Thailand","why":"A Thai property site, so says Wikidata"},
- {"id":"500-famebit","field":"country","was":"Canada","now":"United States","why":"A Santa Monica company, so says Wikidata"},
- {"id":"plugandplay-innoviz-technologies","field":"country","was":"United States","now":"Israel","why":"An Israeli company, so says Wikidata"},
- {"id":"500-nabfly","field":"country","was":"Slovenia","now":"United States","why":"Bespoke Post is a New York company of the ERA accelerator"},
- {"id":"500-cty","field":"country","was":"United Arab Emirates","now":"United States","why":"Numina is a New York company; SOSV says the United States"},
- {"id":"500-doodle-mobile","field":"country","was":"Cayman Islands","now":"China","why":"The Caymans are where its holding is registered; Wikidata says China"},
- {"id":"500-exco","field":"country","was":"Cayman Islands","now":"Japan","why":"The Caymans are where its holding is registered; Paidy works in Tokyo, so says Plug and Play"},
- {"id":"500-erad","field":"country","was":"Cayman Islands","now":"Saudi Arabia","why":"The Caymans are where its holding is registered; Y Combinator says Saudi Arabia"},
- {"id":"500-brkz","field":"country","was":"Cayman Islands","now":"Saudi Arabia","why":"The Caymans are where its holding is registered; it sells in Saudi Arabia, by its own words"},
- {"id":"500-happy-world","field":"country","was":"Cayman Islands","now":"Saudi Arabia","why":"The Caymans are where its holding is registered; its app is for restaurants across Saudi Arabia, by its own words"},
- {"id":"500-vivareal","field":"country","was":"Cayman Islands","now":"Brazil","why":"The Caymans are where its holding is registered; a Brazilian property site (.com.br)"},
- {"id":"500-magnetis","field":"country","was":"Cayman Islands","now":"Brazil","why":"The Caymans are where its holding is registered; a Brazilian investment service (.com.br)"},
- {"id":"500-ajar-online","field":"country","was":"British Virgin Islands","now":"Kuwait","why":"The islands are where its holding is registered; a Kuwaiti rent service (.com.kw)"},
- {"id":"cdl-marine-performance-systems","field":"country","was":"","now":"Netherlands","why":"Its description says it is a Dutch company"},
- {"id":"cdl-dhruva-space-private-limited","field":"country","was":"","now":"India","why":"Its description says Hyderabad"},
- {"id":"cdl-eigen-innovations","field":"country","was":"","now":"Canada","why":"Its description says Fredericton"},
- {"id":"cdl-ideon","field":"country","was":"","now":"Canada","why":"Its description says Richmond, BC"},
- {"id":"cdl-immuneadvice-gmbh","field":"country","was":"","now":"Germany","why":"Its description says Reutlingen"},
- {"id":"cdl-interaptix","field":"country","was":"","now":"Canada","why":"Its description says Toronto"},
- {"id":"cdl-loopx","field":"country","was":"","now":"Canada","why":"Its description says Waterloo"},
- {"id":"cdl-optimus-technologies","field":"country","was":"","now":"United States","why":"Its description says Pittsburgh"},
- {"id":"cdl-zeitdice","field":"country","was":"","now":"Canada","why":"Its description says Toronto"},
- {"id":"cdl-zymewire","field":"country","was":"","now":"Canada","why":"Its description says Toronto"},
- {"id":"parallel18-islenas","field":"country","was":"","now":"Puerto Rico","why":"Its description says Puerto Rico"},
- {"id":"era-flourish-fi","field":"country","was":"","now":"United States","why":"Its description says San Francisco"},
- {"id":"surge-classplus","field":"country","was":"","now":"India","why":"Its description says India"},
- {"id":"cdl-amphitrite-sas","field":"country","was":"","now":"France","why":"A SAS, the French form of a company"},
- {"id":"cdl-grasp-sas","field":"country","was":"","now":"France","why":"A SAS, the French form of a company"},
- {"id":"startx-raidium-sas","field":"country","was":"","now":"France","why":"A SAS, the French form of a company"},
- {"id":"cdl-epitome-therapeutics-flexco","field":"country","was":"","now":"Austria","why":"A FlexCo, a form of company only Austria has"},
- {"id":"cdl-ecohoist-economical-energy-pty-ltd","field":"country","was":"","now":"Australia","why":"A Pty Ltd, the Australian form of a company"},
- {"id":"startx-contagious-online-media-network-pvt-ltd","field":"country","was":"","now":"India","why":"A Pvt Ltd, the Indian form of a company"},
- {"id":"parallel18-timokids-timolico-produtos-customizados-ltda","field":"country","was":"","now":"Brazil","why":"A Ltda with a Portuguese name"},
- {"id":"jstartup-ininstitute-for-q-shu-pioneers-of-space-inc-iqps-inc","field":"name","was":"InInstitute for Q-shu","now":"Institute for Q-shu Pioneers of Space, Inc. (iQPS Inc.)","why":"A typing error on the J-Startup page"},
- {"id":"itucekirdek-intenseye","field":"country","was":"Turkey","now":"United States","why":"Headquartered in New York City, says its Series B release (Business Wire, 27 February 2024)"},
- {"id":"era-intenseye","field":"country","was":"Turkey","now":"United States","why":"Headquartered in New York City, says its Series B release (Business Wire, 27 February 2024)"},
- {"id":"cdl-intrinsic-powers-inc","field":"description","was":"Intrinsic Powers has developed a non-invasive Transcranial Magnetic Stimulation Electroencephalography (TMS-EEG) device, called Presence, that detects consciousness in unresponsive patients following severe brain injuries, such as those caused by traumatic brain injury (TBI), cardiac arrest, and stroke. This provides reliable prognostic insights for ICU and post-acute care settings with unprecedented sensitivity, faces limited competition, and benefits from strong IP protection. For inquiries, reach out to Zeinab Barati, CEO at","now":"Intrinsic Powers has developed a non-invasive Transcranial Magnetic Stimulation Electroencephalography (TMS-EEG) device, called Presence, that detects consciousness in unresponsive patients following severe brain injuries, such as those caused by traumatic brain injury (TBI), cardiac arrest, and stroke. This provides reliable prognostic insights for ICU and post-acute care settings with unprecedented sensitivity, faces limited competition, and benefits from strong IP protection.","why":"Left out: a person's e-mail address"},
- {"id":"500-precursor-ventures","field":"notStartup","was":"","now":"fund","why":"A venture fund: stands in the portfolio as an investment of 500 Global, precursorvc.com"},
- {"id":"500-trucks-venture-fund-i","field":"notStartup","was":"","now":"fund","why":"A venture fund: trucks.vc, stands in the portfolio as an investment of 500 Global"},
- {"id":"500-ulu-ventures","field":"notStartup","was":"","now":"fund","why":"A venture fund: \"a seed stage venture capital firm\", as its own entry says"},
- {"id":"500-unshackled-ventures-i","field":"notStartup","was":"","now":"fund","why":"A venture fund: \"angel and early stage venture capital funding\", as its own entry says"},
- {"id":"500-init-6","field":"notStartup","was":"","now":"fund","why":"A venture fund: \"an early-stage venture capital firm\", as its own entry says"},
- {"id":"plugandplay-future-venture-capital","field":"notStartup","was":"","now":"fund","why":"A venture fund: \"a venture capital firm specializing in early-stage investment\", as its own entry says"},
- {"id":"plugandplay-monozukuri-ventures","field":"notStartup","was":"","now":"fund","why":"A venture fund: \"an early stage VC for hardtech\", as its own entry says"},
- {"id":"plugandplay-fisco-capitals","field":"notStartup","was":"","now":"fund","why":"An investment firm: \"a principal investment firm in Japan\", as its own entry says"},
- {"id":"plugandplay-animoca-brands","field":"country","was":"China","now":"Hong Kong","why":"Alibaba's Hong Kong fund and its own site say Hong Kong"},
- {"id":"plugandplay-great-bay-bio","field":"country","was":"China","now":"Hong Kong","why":"Alibaba's Hong Kong fund: \"headquartered in Hong Kong\""},
- {"id":"500-shopline","field":"country","was":"Cayman Islands","now":"Hong Kong","why":"Its other entry says Hong Kong; the Cayman Islands are where it is registered"},
- {"id":"500-shopgo","field":"country","was":"British Virgin Islands","now":"Jordan","why":"Works from Amman; the islands are where it is registered"},
- {"id":"500-jeeran","field":"country","was":"British Virgin Islands","now":"Jordan","why":"Works from Amman; the islands are where it is registered"},
- {"id":"sosv-piktochart","field":"country","was":"Cayman Islands","now":"Malaysia","why":"Works from Penang; the islands are where it is registered"},
- {"id":"500-widgera-inc","field":"description","was":"Widgera is under construction. We’ll be back soon.","now":"","why":"A notice of its website, not what it does"},
- {"id":"plugandplay-icare","field":"description","was":"Big-Data without Data Scientists. Our product is toorPIA that lets anyone analyze big data without help of data scientists.","now":"","why":"The source shows the text of Toor, the maker of toorPIA"},
- {"id":"jstartup-smartnews","field":"description","was":"Welcome to the official corporate website of SmartNews","now":"News app that brings quality information from around the world to the people who need it.","why":"The greeting of its website, not what it does"},
- {"id":"plugandplay-unknown-coconala-co-jp","field":"description","was":"coconala Skill Partners is a venture capital firm","now":"Marketplace where people sell their skills online, from design to advice.","why":"The source shows the text of its venture capital arm"},
- {"id":"plugandplay-unknown-samurai-incubate-asia","field":"description","was":"where2.0 provides a profitable plan","now":"Early-stage venture capital firm in Tokyo.","why":"The source shows the text of another company"},
- {"id":"plugandplay-unknown-samurai-incubate-asia","field":"notStartup","was":"","now":"fund","why":"A venture capital firm"},
- {"id":"yc-protonet","field":"country","was":"","now":"Germany","why":"Built its servers in Hamburg; its old address now leads to a site with a US address"},
- {"id":"cdl-brilliant-matters-organic-electronics","field":"country","was":"","now":"Canada","why":"Works from Quebec City"},
- {"id":"cdl-paul-tech","field":"country","was":"","now":"Estonia","why":"Works from Tartu"},
- {"id":"surge-bobobox","field":"country","was":"","now":"Indonesia","why":"Its description says it is an Indonesian brand"},
- {"id":"techstars-sundar","field":"description","was":"Vertru: where Google meets Bloomberg for ESG data","now":"","why":"The source shows the text of Vertru"},
- {"id":"500-beautydate","field":"country","was":"Vietnam","now":"Brazil","why":"BeautyDate (beautydate.com.br) is Brazilian"},
- {"id":"500-hokan","field":"country","was":"United States","now":"Japan","why":"hokan, software for Japanese insurance agents, works from Tokyo"},
- {"id":"500-makeleaps","field":"country","was":"United States","now":"Japan","why":"MakeLeaps, invoices for Japanese companies, works from Tokyo"},
- {"id":"500-lummo","field":"country","was":"United States","now":"Indonesia","why":"Lummo (before: BukuKas) works from Jakarta"},
- {"id":"500-kudo","field":"country","was":"Singapore","now":"Indonesia","why":"Kudo worked from Jakarta until Grab bought it"},
- {"id":"plugandplay-repla","field":"country","was":"Japan","now":"South Korea","why":"RePla (repla.co.kr) is a Korean company"},
- {"id":"plugandplay-kh-strategy","field":"country","was":"United States","now":"Japan","why":"A .jp address is only given to companies in Japan"},
- {"id":"plugandplay-kh-consulting-group","field":"country","was":"United States","now":"Japan","why":"A .jp address is only given to companies in Japan"},
- {"id":"plugandplay-kh-consulting-group","field":"description","was":"KH Consulting Group offers leadership development, strategic planning, HR planning and organizational change management services.","now":"","why":"The source shows the text of a consulting firm in Los Angeles; the website is a Japanese company"},
- {"id":"cdl-extend-ai","field":"website","was":"https://extend.ai/","now":"","why":"extend.ai belongs to another startup by now: Extend (YC), which reads documents"}
+ {
+  "id": "plugandplay-endiatx",
+  "field": "description",
+  "was": "商業施設向けトイレ清掃ロボットを開発する企業",
+  "now": "",
+  "why": "The source shows the text of Hivebotics"
+ },
+ {
+  "id": "plugandplay-diagvoice-diagvoice-com-2",
+  "field": "description",
+  "was": "熟練者の判断や声を現場空間に残し、作業継承を支援する。",
+  "now": "",
+  "why": "The source shows the text of LOOVIC"
+ },
+ {
+  "id": "plugandplay-unknown-chioremedical-com",
+  "field": "description",
+  "was": "3Dプリントされたバイオプラスチック燃料による次世代ハイブリッドロケット推進システムを開発",
+  "now": "",
+  "why": "The source shows the text of Space Frontier"
+ },
+ {
+  "id": "plugandplay-visban",
+  "field": "description",
+  "was": "工場現場をデジタルツイン化するソフトウェアを提供する企業",
+  "now": "",
+  "why": "The source shows the text of RIIICO"
+ },
+ {
+  "id": "plugandplay-field-ai-inc",
+  "field": "description",
+  "was": "デジタルツインと予測モデルにより、再エネ発電所の発電損失と故障予兆を検知し、運用判断まで支援する。",
+  "now": "",
+  "why": "The source shows the text of Delfos Energy"
+ },
+ {
+  "id": "plugandplay-first-recon-ai-firstrecon-ai",
+  "field": "description",
+  "was": "NASA由来のフィルター技術による後付け除湿ユニットで、既存の業務用空調の電力消費を半減する。",
+  "now": "Understands how AI is used on each device and controls it in real time.",
+  "why": "The source shows the text of Helix Earth; its other entry has the right one"
+ },
+ {
+  "id": "jstartup-homura-heavy-industries-corporation",
+  "field": "description",
+  "was": "PeptiDream is",
+  "now": "",
+  "why": "The source shows the text of PeptiDream"
+ },
+ {
+  "id": "jstartup-rapyuta-robotics",
+  "field": "description",
+  "was": "Raksul aims",
+  "now": "",
+  "why": "The source shows the text of Raksul"
+ },
+ {
+  "id": "jstartup-wota-corp",
+  "field": "description",
+  "was": "We are a water deep-tech company. We have acquired patents for certain parts of the desalination plant",
+  "now": "",
+  "why": "The source shows the text of Waqua"
+ },
+ {
+  "id": "plugandplay-elevationspace-elevation-space-com",
+  "field": "description",
+  "was": "ElevationSpace offers high quality & well equipped workspaces",
+  "now": "",
+  "why": "The text of an office company with a similar name; this one builds satellites"
+ },
+ {
+  "id": "plugandplay-kernel",
+  "field": "country",
+  "was": "Argentina",
+  "now": "United States",
+  "why": "Kernel (kernel.com) sits in Los Angeles"
+ },
+ {
+  "id": "plugandplay-space-frontier-spacefrontier-eu-2",
+  "field": "country",
+  "was": "Japan",
+  "now": "Italy",
+  "why": "Its other entry and its city, Turin, say Italy"
+ },
+ {
+  "id": "astanahub-speechsense-ai",
+  "field": "description",
+  "was": "Raised money during the 2024 program.",
+  "now": "",
+  "why": "Not what the startup does"
+ },
+ {
+  "id": "astanahub-most-finance",
+  "field": "description",
+  "was": "Raised money during the 2024 program.",
+  "now": "",
+  "why": "Not what the startup does"
+ },
+ {
+  "id": "eic-iaroca",
+  "field": "website",
+  "was": "",
+  "now": "https://acorai.com/",
+  "why": "Legal name of Acorai, whose monitor the project is about"
+ },
+ {
+  "id": "eic-equal-1-laboratories-ireland",
+  "field": "website",
+  "was": "",
+  "now": "https://www.equal1.com/",
+  "why": "Legal name of Equal1"
+ },
+ {
+  "id": "eic-amsimcel",
+  "field": "website",
+  "was": "",
+  "now": "https://hyperpv.com/",
+  "why": "The company behind HyperPV"
+ },
+ {
+  "id": "eic-lingvist-technologies",
+  "field": "website",
+  "was": "",
+  "now": "https://lingvist.com",
+  "why": "Legal name of Lingvist"
+ },
+ {
+  "id": "500-paro",
+  "field": "website",
+  "was": "https://www.plateiq.com",
+  "now": "",
+  "why": "The address of Plate IQ, another startup"
+ },
+ {
+  "id": "eic-alocalo",
+  "field": "description",
+  "was": "Amazon, and opens a product site",
+  "now": "When somebody looks at a product on a shop such as Amazon, alocalo’s search algorithm identifies it and suggests local retailers who have it.",
+  "why": "The source’s sentence starts in the middle"
+ },
+ {
+  "id": "sosv-habitaware",
+  "field": "social.linkedin",
+  "was": "https://linkedin.com/company/liv",
+  "now": "",
+  "why": "The page of LIV, another startup"
+ },
+ {
+  "id": "techstars-beermkr",
+  "field": "social.linkedin",
+  "was": "https://linkedin.com/company/the-elite-sweets",
+  "now": "",
+  "why": "The page of Elite Sweets, another startup"
+ },
+ {
+  "id": "techstars-embrace",
+  "field": "social.linkedin",
+  "was": "https://linkedin.com/company/embrace.io",
+  "now": "",
+  "why": "The page of Embrace (embrace.io), founded years later"
+ },
+ {
+  "id": "yc-pana",
+  "field": "social.linkedin",
+  "was": "https://www.linkedin.com/company/panaapp",
+  "now": "",
+  "why": "The page of Pana, the travel startup"
+ },
+ {
+  "id": "cdl-comcast",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: a telecom group, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-mastercard",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: a payments group, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-rbc",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: a bank, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-honda",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: a car maker, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-naspers",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: an investment group, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-vanguard",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: an investment company, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-quebec-government",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: a government, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-the-canadian-special-operation-forces-command",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: part of the armed forces, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-great-west-life",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: an insurer, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-greenberg-traurig",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: a law firm, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-sid-lee",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: an agency, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-pilot-pmr",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: an agency, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-georgian-partners",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: an investor, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-sri-capital",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: an investor, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-saltagen-ventures",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: an investor, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-biom",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: the Munich biotech cluster, without a cohort or a stream on its page"
+ },
+ {
+  "id": "cdl-praxis-spinal-cord-institute",
+  "field": "notStartup",
+  "was": "",
+  "now": "partner",
+  "why": "Supports Creative Destruction Lab: a research institute, without a cohort or a stream on its page"
+ },
+ {
+  "id": "yc-plate-iq",
+  "field": "social.linkedin",
+  "was": "https://www.linkedin.com/company/paro-ai",
+  "now": "",
+  "why": "The page of Paro, another startup"
+ },
+ {
+  "id": "500-paro",
+  "field": "social.twitter",
+  "was": "https://x.com/plateiq",
+  "now": "",
+  "why": "The account of Plate IQ, another startup"
+ },
+ {
+  "id": "500-paro",
+  "field": "social.crunchbase",
+  "was": "https://www.crunchbase.com/organization/plate-iq",
+  "now": "",
+  "why": "The page of Plate IQ, another startup"
+ },
+ {
+  "id": "techstars-enso",
+  "field": "website",
+  "was": "https://enso.de",
+  "now": "",
+  "why": "The address of a German power company; this ENSO made a pain relief wearable at Techstars Healthcare"
+ },
+ {
+  "id": "techstars-enso",
+  "field": "social.linkedin",
+  "was": "https://linkedin.com/company/enso-energie-sachsen-ost-ag",
+  "now": "",
+  "why": "The page of a German power company"
+ },
+ {
+  "id": "techstars-enso",
+  "field": "social.facebook",
+  "was": "https://facebook.com/ensotyres/",
+  "now": "",
+  "why": "The page of Enso Tyres, another startup"
+ },
+ {
+  "id": "techstars-enso",
+  "field": "description",
+  "was": "ENSO provides electricity, natural gas, water, heat and energy related services.",
+  "now": "Wearable device that relieves back and joint pain with electrical nerve stimulation.",
+  "why": "The text of a German power company"
+ },
+ {
+  "id": "techstars-noah",
+  "field": "social.linkedin",
+  "was": "https://linkedin.com/company/noah-education-holdings-ltd",
+  "now": "",
+  "why": "The page of a Chinese education company"
+ },
+ {
+  "id": "techstars-smack",
+  "field": "social.linkedin",
+  "was": "https://linkedin.com/company/fam-gmbh",
+  "now": "",
+  "why": "The page of a German machine builder"
+ },
+ {
+  "id": "techstars-smack",
+  "field": "social.facebook",
+  "was": "https://facebook.com/FAMMAGDEBURG",
+  "now": "",
+  "why": "The page of a German machine builder"
+ },
+ {
+  "id": "techstars-smack",
+  "field": "social.crunchbase",
+  "was": "https://crunchbase.com/organization/fam-gmbh",
+  "now": "",
+  "why": "The page of a German machine builder"
+ },
+ {
+  "id": "500-stripe",
+  "field": "country",
+  "was": "Singapore",
+  "now": "United States",
+  "why": "Y Combinator and Wikidata say San Francisco"
+ },
+ {
+  "id": "plugandplay-whill",
+  "field": "country",
+  "was": "United States",
+  "now": "Japan",
+  "why": "500, J-Startup and Wikidata say Japan"
+ },
+ {
+  "id": "500-gengo",
+  "field": "country",
+  "was": "United States",
+  "now": "Japan",
+  "why": "Plug and Play and Wikidata say Japan"
+ },
+ {
+  "id": "500-cabify",
+  "field": "country",
+  "was": "Mexico",
+  "now": "Spain",
+  "why": "A Madrid company, so says Wikidata; Mexico was an early market"
+ },
+ {
+  "id": "500-fullcontact",
+  "field": "country",
+  "was": "Canada",
+  "now": "United States",
+  "why": "A Denver company, so says Wikidata"
+ },
+ {
+  "id": "500-snips",
+  "field": "country",
+  "was": "United States",
+  "now": "France",
+  "why": "A Paris company, so says Wikidata"
+ },
+ {
+  "id": "500-grana",
+  "field": "country",
+  "was": "United Kingdom",
+  "now": "Hong Kong",
+  "why": "A Hong Kong company, so says Wikidata"
+ },
+ {
+  "id": "500-fazwaz",
+  "field": "country",
+  "was": "Singapore",
+  "now": "Thailand",
+  "why": "A Thai property site, so says Wikidata"
+ },
+ {
+  "id": "500-famebit",
+  "field": "country",
+  "was": "Canada",
+  "now": "United States",
+  "why": "A Santa Monica company, so says Wikidata"
+ },
+ {
+  "id": "plugandplay-innoviz-technologies",
+  "field": "country",
+  "was": "United States",
+  "now": "Israel",
+  "why": "An Israeli company, so says Wikidata"
+ },
+ {
+  "id": "500-nabfly",
+  "field": "country",
+  "was": "Slovenia",
+  "now": "United States",
+  "why": "Bespoke Post is a New York company of the ERA accelerator"
+ },
+ {
+  "id": "500-cty",
+  "field": "country",
+  "was": "United Arab Emirates",
+  "now": "United States",
+  "why": "Numina is a New York company; SOSV says the United States"
+ },
+ {
+  "id": "500-doodle-mobile",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "China",
+  "why": "The Caymans are where its holding is registered; Wikidata says China"
+ },
+ {
+  "id": "500-exco",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "Japan",
+  "why": "The Caymans are where its holding is registered; Paidy works in Tokyo, so says Plug and Play"
+ },
+ {
+  "id": "500-erad",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "Saudi Arabia",
+  "why": "The Caymans are where its holding is registered; Y Combinator says Saudi Arabia"
+ },
+ {
+  "id": "500-brkz",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "Saudi Arabia",
+  "why": "The Caymans are where its holding is registered; it sells in Saudi Arabia, by its own words"
+ },
+ {
+  "id": "500-happy-world",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "Saudi Arabia",
+  "why": "The Caymans are where its holding is registered; its app is for restaurants across Saudi Arabia, by its own words"
+ },
+ {
+  "id": "500-vivareal",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "Brazil",
+  "why": "The Caymans are where its holding is registered; a Brazilian property site (.com.br)"
+ },
+ {
+  "id": "500-magnetis",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "Brazil",
+  "why": "The Caymans are where its holding is registered; a Brazilian investment service (.com.br)"
+ },
+ {
+  "id": "500-ajar-online",
+  "field": "country",
+  "was": "British Virgin Islands",
+  "now": "Kuwait",
+  "why": "The islands are where its holding is registered; a Kuwaiti rent service (.com.kw)"
+ },
+ {
+  "id": "cdl-marine-performance-systems",
+  "field": "country",
+  "was": "",
+  "now": "Netherlands",
+  "why": "Its description says it is a Dutch company"
+ },
+ {
+  "id": "cdl-dhruva-space-private-limited",
+  "field": "country",
+  "was": "",
+  "now": "India",
+  "why": "Its description says Hyderabad"
+ },
+ {
+  "id": "cdl-eigen-innovations",
+  "field": "country",
+  "was": "",
+  "now": "Canada",
+  "why": "Its description says Fredericton"
+ },
+ {
+  "id": "cdl-ideon",
+  "field": "country",
+  "was": "",
+  "now": "Canada",
+  "why": "Its description says Richmond, BC"
+ },
+ {
+  "id": "cdl-immuneadvice-gmbh",
+  "field": "country",
+  "was": "",
+  "now": "Germany",
+  "why": "Its description says Reutlingen"
+ },
+ {
+  "id": "cdl-interaptix",
+  "field": "country",
+  "was": "",
+  "now": "Canada",
+  "why": "Its description says Toronto"
+ },
+ {
+  "id": "cdl-loopx",
+  "field": "country",
+  "was": "",
+  "now": "Canada",
+  "why": "Its description says Waterloo"
+ },
+ {
+  "id": "cdl-optimus-technologies",
+  "field": "country",
+  "was": "",
+  "now": "United States",
+  "why": "Its description says Pittsburgh"
+ },
+ {
+  "id": "cdl-zeitdice",
+  "field": "country",
+  "was": "",
+  "now": "Canada",
+  "why": "Its description says Toronto"
+ },
+ {
+  "id": "cdl-zymewire",
+  "field": "country",
+  "was": "",
+  "now": "Canada",
+  "why": "Its description says Toronto"
+ },
+ {
+  "id": "parallel18-islenas",
+  "field": "country",
+  "was": "",
+  "now": "Puerto Rico",
+  "why": "Its description says Puerto Rico"
+ },
+ {
+  "id": "era-flourish-fi",
+  "field": "country",
+  "was": "",
+  "now": "United States",
+  "why": "Its description says San Francisco"
+ },
+ {
+  "id": "surge-classplus",
+  "field": "country",
+  "was": "",
+  "now": "India",
+  "why": "Its description says India"
+ },
+ {
+  "id": "cdl-amphitrite-sas",
+  "field": "country",
+  "was": "",
+  "now": "France",
+  "why": "A SAS, the French form of a company"
+ },
+ {
+  "id": "cdl-grasp-sas",
+  "field": "country",
+  "was": "",
+  "now": "France",
+  "why": "A SAS, the French form of a company"
+ },
+ {
+  "id": "startx-raidium-sas",
+  "field": "country",
+  "was": "",
+  "now": "France",
+  "why": "A SAS, the French form of a company"
+ },
+ {
+  "id": "cdl-epitome-therapeutics-flexco",
+  "field": "country",
+  "was": "",
+  "now": "Austria",
+  "why": "A FlexCo, a form of company only Austria has"
+ },
+ {
+  "id": "cdl-ecohoist-economical-energy-pty-ltd",
+  "field": "country",
+  "was": "",
+  "now": "Australia",
+  "why": "A Pty Ltd, the Australian form of a company"
+ },
+ {
+  "id": "startx-contagious-online-media-network-pvt-ltd",
+  "field": "country",
+  "was": "",
+  "now": "India",
+  "why": "A Pvt Ltd, the Indian form of a company"
+ },
+ {
+  "id": "parallel18-timokids-timolico-produtos-customizados-ltda",
+  "field": "country",
+  "was": "",
+  "now": "Brazil",
+  "why": "A Ltda with a Portuguese name"
+ },
+ {
+  "id": "jstartup-ininstitute-for-q-shu-pioneers-of-space-inc-iqps-inc",
+  "field": "name",
+  "was": "InInstitute for Q-shu",
+  "now": "Institute for Q-shu Pioneers of Space, Inc. (iQPS Inc.)",
+  "why": "A typing error on the J-Startup page"
+ },
+ {
+  "id": "itucekirdek-intenseye",
+  "field": "country",
+  "was": "Turkey",
+  "now": "United States",
+  "why": "Headquartered in New York City, says its Series B release (Business Wire, 27 February 2024)"
+ },
+ {
+  "id": "era-intenseye",
+  "field": "country",
+  "was": "Turkey",
+  "now": "United States",
+  "why": "Headquartered in New York City, says its Series B release (Business Wire, 27 February 2024)"
+ },
+ {
+  "id": "cdl-intrinsic-powers-inc",
+  "field": "description",
+  "was": "Intrinsic Powers has developed a non-invasive Transcranial Magnetic Stimulation Electroencephalography (TMS-EEG) device, called Presence, that detects consciousness in unresponsive patients following severe brain injuries, such as those caused by traumatic brain injury (TBI), cardiac arrest, and stroke. This provides reliable prognostic insights for ICU and post-acute care settings with unprecedented sensitivity, faces limited competition, and benefits from strong IP protection. For inquiries, reach out to Zeinab Barati, CEO at",
+  "now": "Intrinsic Powers has developed a non-invasive Transcranial Magnetic Stimulation Electroencephalography (TMS-EEG) device, called Presence, that detects consciousness in unresponsive patients following severe brain injuries, such as those caused by traumatic brain injury (TBI), cardiac arrest, and stroke. This provides reliable prognostic insights for ICU and post-acute care settings with unprecedented sensitivity, faces limited competition, and benefits from strong IP protection.",
+  "why": "Left out: a person's e-mail address"
+ },
+ {
+  "id": "500-precursor-ventures",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "A venture fund: stands in the portfolio as an investment of 500 Global, precursorvc.com"
+ },
+ {
+  "id": "500-trucks-venture-fund-i",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "A venture fund: trucks.vc, stands in the portfolio as an investment of 500 Global"
+ },
+ {
+  "id": "500-ulu-ventures",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "A venture fund: \"a seed stage venture capital firm\", as its own entry says"
+ },
+ {
+  "id": "500-unshackled-ventures-i",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "A venture fund: \"angel and early stage venture capital funding\", as its own entry says"
+ },
+ {
+  "id": "500-init-6",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "A venture fund: \"an early-stage venture capital firm\", as its own entry says"
+ },
+ {
+  "id": "plugandplay-future-venture-capital",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "A venture fund: \"a venture capital firm specializing in early-stage investment\", as its own entry says"
+ },
+ {
+  "id": "plugandplay-monozukuri-ventures",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "A venture fund: \"an early stage VC for hardtech\", as its own entry says"
+ },
+ {
+  "id": "plugandplay-fisco-capitals",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "An investment firm: \"a principal investment firm in Japan\", as its own entry says"
+ },
+ {
+  "id": "plugandplay-animoca-brands",
+  "field": "country",
+  "was": "China",
+  "now": "Hong Kong",
+  "why": "Alibaba's Hong Kong fund and its own site say Hong Kong"
+ },
+ {
+  "id": "plugandplay-great-bay-bio",
+  "field": "country",
+  "was": "China",
+  "now": "Hong Kong",
+  "why": "Alibaba's Hong Kong fund: \"headquartered in Hong Kong\""
+ },
+ {
+  "id": "500-shopline",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "Hong Kong",
+  "why": "Its other entry says Hong Kong; the Cayman Islands are where it is registered"
+ },
+ {
+  "id": "500-shopgo",
+  "field": "country",
+  "was": "British Virgin Islands",
+  "now": "Jordan",
+  "why": "Works from Amman; the islands are where it is registered"
+ },
+ {
+  "id": "500-jeeran",
+  "field": "country",
+  "was": "British Virgin Islands",
+  "now": "Jordan",
+  "why": "Works from Amman; the islands are where it is registered"
+ },
+ {
+  "id": "sosv-piktochart",
+  "field": "country",
+  "was": "Cayman Islands",
+  "now": "Malaysia",
+  "why": "Works from Penang; the islands are where it is registered"
+ },
+ {
+  "id": "500-widgera-inc",
+  "field": "description",
+  "was": "Widgera is under construction. We’ll be back soon.",
+  "now": "",
+  "why": "A notice of its website, not what it does"
+ },
+ {
+  "id": "plugandplay-icare",
+  "field": "description",
+  "was": "Big-Data without Data Scientists. Our product is toorPIA that lets anyone analyze big data without help of data scientists.",
+  "now": "",
+  "why": "The source shows the text of Toor, the maker of toorPIA"
+ },
+ {
+  "id": "jstartup-smartnews",
+  "field": "description",
+  "was": "Welcome to the official corporate website of SmartNews",
+  "now": "News app that brings quality information from around the world to the people who need it.",
+  "why": "The greeting of its website, not what it does"
+ },
+ {
+  "id": "plugandplay-unknown-coconala-co-jp",
+  "field": "description",
+  "was": "coconala Skill Partners is a venture capital firm",
+  "now": "Marketplace where people sell their skills online, from design to advice.",
+  "why": "The source shows the text of its venture capital arm"
+ },
+ {
+  "id": "plugandplay-unknown-samurai-incubate-asia",
+  "field": "description",
+  "was": "where2.0 provides a profitable plan",
+  "now": "Early-stage venture capital firm in Tokyo.",
+  "why": "The source shows the text of another company"
+ },
+ {
+  "id": "plugandplay-unknown-samurai-incubate-asia",
+  "field": "notStartup",
+  "was": "",
+  "now": "fund",
+  "why": "A venture capital firm"
+ },
+ {
+  "id": "yc-protonet",
+  "field": "country",
+  "was": "",
+  "now": "Germany",
+  "why": "Built its servers in Hamburg; its old address now leads to a site with a US address"
+ },
+ {
+  "id": "cdl-brilliant-matters-organic-electronics",
+  "field": "country",
+  "was": "",
+  "now": "Canada",
+  "why": "Works from Quebec City"
+ },
+ {
+  "id": "cdl-paul-tech",
+  "field": "country",
+  "was": "",
+  "now": "Estonia",
+  "why": "Works from Tartu"
+ },
+ {
+  "id": "surge-bobobox",
+  "field": "country",
+  "was": "",
+  "now": "Indonesia",
+  "why": "Its description says it is an Indonesian brand"
+ },
+ {
+  "id": "techstars-sundar",
+  "field": "description",
+  "was": "Vertru: where Google meets Bloomberg for ESG data",
+  "now": "",
+  "why": "The source shows the text of Vertru"
+ },
+ {
+  "id": "500-beautydate",
+  "field": "country",
+  "was": "Vietnam",
+  "now": "Brazil",
+  "why": "BeautyDate (beautydate.com.br) is Brazilian"
+ },
+ {
+  "id": "500-hokan",
+  "field": "country",
+  "was": "United States",
+  "now": "Japan",
+  "why": "hokan, software for Japanese insurance agents, works from Tokyo"
+ },
+ {
+  "id": "500-makeleaps",
+  "field": "country",
+  "was": "United States",
+  "now": "Japan",
+  "why": "MakeLeaps, invoices for Japanese companies, works from Tokyo"
+ },
+ {
+  "id": "500-lummo",
+  "field": "country",
+  "was": "United States",
+  "now": "Indonesia",
+  "why": "Lummo (before: BukuKas) works from Jakarta"
+ },
+ {
+  "id": "500-kudo",
+  "field": "country",
+  "was": "Singapore",
+  "now": "Indonesia",
+  "why": "Kudo worked from Jakarta until Grab bought it"
+ },
+ {
+  "id": "plugandplay-repla",
+  "field": "country",
+  "was": "Japan",
+  "now": "South Korea",
+  "why": "RePla (repla.co.kr) is a Korean company"
+ },
+ {
+  "id": "plugandplay-kh-strategy",
+  "field": "country",
+  "was": "United States",
+  "now": "Japan",
+  "why": "A .jp address is only given to companies in Japan"
+ },
+ {
+  "id": "plugandplay-kh-consulting-group",
+  "field": "country",
+  "was": "United States",
+  "now": "Japan",
+  "why": "A .jp address is only given to companies in Japan"
+ },
+ {
+  "id": "plugandplay-kh-consulting-group",
+  "field": "description",
+  "was": "KH Consulting Group offers leadership development, strategic planning, HR planning and organizational change management services.",
+  "now": "",
+  "why": "The source shows the text of a consulting firm in Los Angeles; the website is a Japanese company"
+ },
+ {
+  "id": "cdl-extend-ai",
+  "field": "website",
+  "was": "https://extend.ai/",
+  "now": "",
+  "why": "extend.ai belongs to another startup by now: Extend (YC), which reads documents"
+ },
+ {
+  "id": "plugandplay-vitesy",
+  "field": "country",
+  "was": "United States",
+  "now": "Italy",
+  "why": "Funding news places Vitesy in Italy (Tech.eu); its programme city was taken for its country"
+ },
+ {
+  "id": "plugandplay-contextsdk",
+  "field": "country",
+  "was": "United States",
+  "now": "Austria",
+  "why": "Funding news places ContextSDK in Vienna (Tech.eu)"
+ },
+ {
+  "id": "plugandplay-riiico-riiico-com",
+  "field": "country",
+  "was": "United States",
+  "now": "Germany",
+  "why": "Funding news places riiico in Aachen (Tech.eu)"
+ },
+ {
+  "id": "plugandplay-riiico-riiico-com-2",
+  "field": "country",
+  "was": "United States",
+  "now": "Germany",
+  "why": "Funding news places riiico in Aachen (Tech.eu)"
+ },
+ {
+  "id": "plugandplay-essence-app",
+  "field": "country",
+  "was": "United States",
+  "now": "France",
+  "why": "Funding news places Essence in Paris (Tech.eu, FinSMEs)"
+ },
+ {
+  "id": "plugandplay-sic-systems",
+  "field": "country",
+  "was": "United States",
+  "now": "Denmark",
+  "why": "Funding news places SiC Systems in Copenhagen (Tech.eu)"
+ },
+ {
+  "id": "plugandplay-perfat",
+  "field": "country",
+  "was": "Iceland",
+  "now": "Finland",
+  "why": "Funding news places Perfat in Helsinki (Tech.eu)"
+ },
+ {
+  "id": "plugandplay-biorce",
+  "field": "country",
+  "was": "Portugal",
+  "now": "Spain",
+  "why": "Funding news places Biorce in Barcelona (Tech.eu)"
+ },
+ {
+  "id": "plugandplay-kalipso",
+  "field": "country",
+  "was": "France",
+  "now": "Spain",
+  "why": "Funding news places Kalipso in Barcelona (Tech.eu); Paris is its programme"
+ },
+ {
+  "id": "plugandplay-inspeq-ai",
+  "field": "country",
+  "was": "United Kingdom",
+  "now": "Ireland",
+  "why": "Funding news places Inspeq AI in Dublin (Tech.eu)"
+ },
+ {
+  "id": "plugandplay-tanken",
+  "field": "country",
+  "was": "United States",
+  "now": "Mexico",
+  "why": "Its own site names a Mexican company, and the address is a .mx"
+ },
+ {
+  "id": "plugandplay-ambulis",
+  "field": "country",
+  "was": "United States",
+  "now": "Brazil",
+  "why": "Its address is a .com.br, which only firms in Brazil get, and its programme is in São Paulo"
+ },
+ {
+  "id": "plugandplay-medinexus-inc-fka-care-circles",
+  "field": "country",
+  "was": "United States",
+  "now": "Australia",
+  "why": "Its address is a .com.au, which only firms in Australia get"
+ },
+ {
+  "id": "plugandplay-jobo-interim",
+  "field": "country",
+  "was": "France",
+  "now": "Ivory Coast",
+  "why": "Its own site and description say Ivory Coast; Paris is its programme"
+ },
+ {
+  "id": "itucekirdek-bitloops",
+  "field": "country",
+  "was": "Turkey",
+  "now": "Greece",
+  "why": "Funding news places Bitloops in Athens (Tech.eu)"
+ },
+ {
+  "id": "itucekirdek-pulsetto",
+  "field": "country",
+  "was": "Turkey",
+  "now": "Lithuania",
+  "why": "Funding news places Pulsetto in Vilnius (Tech.eu)"
+ },
+ {
+  "id": "itucekirdek-develhope",
+  "field": "country",
+  "was": "Turkey",
+  "now": "Italy",
+  "why": "Its own site names an Italian company"
+ },
+ {
+  "id": "itucekirdek-ender-turing",
+  "field": "country",
+  "was": "Turkey",
+  "now": "Estonia",
+  "why": "Its own site names an Estonian company"
+ },
+ {
+  "id": "antler-creem",
+  "field": "country",
+  "was": "Sweden",
+  "now": "Estonia",
+  "why": "Funding news places Creem in Tallinn (Tech.eu); Sweden is the programme"
+ },
+ {
+  "id": "antler-traxlo",
+  "field": "country",
+  "was": "Sweden",
+  "now": "Lithuania",
+  "why": "Funding news places Traxlo in Vilnius (Tech.eu); Sweden is the programme"
+ },
+ {
+  "id": "antler-alchemyst-ai",
+  "field": "country",
+  "was": "Singapore",
+  "now": "India",
+  "why": "The address on its own site is in India; Singapore is the programme"
+ },
+ {
+  "id": "sosv-samphire-neuroscience",
+  "field": "country",
+  "was": "United States",
+  "now": "United Kingdom",
+  "why": "Its place is London, UK"
+ },
+ {
+  "id": "500-homegp",
+  "field": "country",
+  "was": "Egypt",
+  "now": "Malaysia",
+  "why": "Its own site names a Malaysian company"
+ },
+ {
+  "id": "500-plotbox",
+  "field": "country",
+  "was": "Ireland",
+  "now": "United Kingdom",
+  "why": "Its own site gives an address in Northern Ireland"
+ },
+ {
+  "id": "500-careguide",
+  "field": "country",
+  "was": "United States",
+  "now": "Canada",
+  "why": "The address on its own site is in Canada"
+ },
+ {
+  "id": "500-venzee",
+  "field": "country",
+  "was": "Mexico",
+  "now": "Canada",
+  "why": "The address on its own site is in Canada"
+ }
 ]

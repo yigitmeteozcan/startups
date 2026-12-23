@@ -1030,10 +1030,11 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://linkedin.com/in/johne-murphy",
+      "linkedin": "",
       "twitter": "https://twitter.com/tsyndicates",
       "facebook": "https://facebook.com/@tsyndicates",
-      "crunchbase": ""
+      "crunchbase": "",
+      "person": "https://linkedin.com/in/johne-murphy"
     },
     "extra": {
       "city": "Dublin",
@@ -2359,67 +2360,6 @@
   },
   {
     "source": "500",
-    "name": "PlotBox",
-    "description": "Developer of cemetery management software designed to facilitate cemetery operation services. The company's software offers records management that brings all deceased records together into a quickly searchable database that includes images of headstones and paper records, generates pre and at-need contracts with ease, interprets financial data as well as manages all the administration related to burials, and cremations including finance and reporting, enabling clients to generate leads and revenue for cemeteries and improves service levels for families.",
-    "logo": "https://founder-hub-public.s3.amazonaws.com/53355a9b-2c57-4fb0-87cf-5d65f2bbffd9.png",
-    "website": "https://plotbox.com",
-    "location": "Ireland",
-    "region": "Europe",
-    "subregion": "",
-    "tags": [
-      "SaaS",
-      "GovTech"
-    ],
-    "year": 2015,
-    "program": "GA 11",
-    "programSlugs": [
-      "500"
-    ],
-    "isExit": false,
-    "stage": "Series A",
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Leona McAllister",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Sean McAllister",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Mark Nolan",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Stephen Hardy",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/plotbox",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Ireland"
-    },
-    "id": "500-plotbox",
-    "country": "Ireland",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@plotbox.com"
-  },
-  {
-    "source": "500",
     "name": "Qualio",
     "description": "Developer of a quality management platform designed to assist companies that develop and distribute life-saving products and services. The company's platform focuses on quality to empower company growth, crushing audits, and eliminating defects with full visibility and control, enabling businesses to increase efficiency, identify issues and fix crucial problems to achieve their growth objectives.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/9016b607-c0e2-4694-a5b7-6a1f0e70370d.png",
@@ -2673,6 +2613,66 @@
   },
   {
     "source": "plugandplay",
+    "name": "Inspeq AI",
+    "description": "Inspeq AI is building a testing and evaluation framework for LLMs to let enterprises and developers to build reliable applications.",
+    "logo": "",
+    "website": "https://www.inspeq.ai",
+    "location": "Ireland",
+    "region": "EMEA",
+    "subregion": "",
+    "tags": [
+      "Mobility & Physical AI"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Stuttgart",
+      "state_province": "Germany",
+      "country": "United Kingdom"
+    },
+    "id": "plugandplay-inspeq-ai",
+    "country": "Ireland",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-05-28",
+        "stage": "",
+        "amountEur": 1010844,
+        "investors": [
+          "Bill and Leonard Lynch",
+          "Debjani Roy",
+          "Delta Partners",
+          "Gaurav Singh Kushwaha",
+          "Plug and Play",
+          "Prateek Dixit",
+          "Rick Kelly",
+          "Shantanu Shekhar",
+          "Sure Valley Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors",
+          "Founders"
+        ],
+        "url": "https://funding.tech.eu/deals/B6D38434-8A9F-4512-9BF3-D306815F46BF"
+      }
+    ]
+  },
+  {
+    "source": "plugandplay",
     "name": "Kota",
     "description": "Kota is building the operating system for global employee benefits, enabling companies and platforms to instantly embed and manage health, pension, and insurance products across markets through a fully integrated, API-driven infrastructure.",
     "logo": "",
@@ -2755,8 +2755,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.5
+      "chance": 10,
+      "times": 1.6
     }
   },
   {
@@ -4629,8 +4629,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
-      "times": 3.9
+      "chance": 19,
+      "times": 3.2
     }
   },
   {
@@ -5147,8 +5147,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
-      "times": 3.9
+      "chance": 19,
+      "times": 3.2
     }
   },
   {

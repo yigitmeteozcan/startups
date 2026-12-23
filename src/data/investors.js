@@ -9,12 +9,44 @@ const SAME = `kima mercia plugandplay 360 heartfelt haatch projecta firstpick re
 cambridgeenterprise natwest ascension axon caesar frontline fortino base10 bonsai primo axeleo eoniq inventure episode1 firstmomentum imecistart xdeck
 moonfire ngl shilling techshop azimut dstglobal faraday goldeneggcheck innovationquarter maxis newfund abacnest blackwood encomenda expeditions firstmark kaya
 backed blueyard bynd graduateentrepreneur push skyfall sondo techstart masia trind armilar dozen launchub merantix profounders gradient icos mandg
-otium pact qbic zinc farvatn gi21 sebgreentech zeroprime ff 1818 cocoa hetch repeat starquest`.split(/\s+/);
+otium pact qbic zinc farvatn gi21 sebgreentech zeroprime ff 1818 cocoa hetch repeat starquest
+antler lakestar notion octopus singular pitchdrive entourage jme revent byfounders molten aenu motier 10xfounders iberis endeavorcatalyst twinpath
+superangels quantonation acton faber kvanted gohub kompas helloworld seedplusspeed emblem equitypitcher expansion inovia shapers redpoint meritech crane
+elkstone swen arya itnig blackfin 4impact asabys ship2b nordicninja elbowbeach quantumlight booom seedx venrex oxford portfolion scalewolf oprtrs lookai
+onepeak invest101 coatue flashpoint hummingbird 3xpglobal buenavista explorer salica ahren gapminder mangrove boost kinnevik`.split(/\s+/);
 
 // Public funds and firms with a short name, a long one and a translated one.
 // Read against the name in small letters without accents.
 const KNOWN_AS = [
   [/\beifo\b|^(the )?export and investment fund of denmark/, 'eifo'],
+  [/^entrepreneurs? first\b/, 'entrepreneurfirst'],
+  [/^plug ?(and|&) ?play\b/, 'plugandplay'],
+  [/^e2\.?vc\b|^500 (emerging europe|istanbul)/, 'e2vc'], // renamed
+  [/^ecapital( entrepreneurial partners)?$/, 'ecapital'],
+  [/^accel( partners| fund)?$/, 'accel'], // not Accel-KKR
+  [/^partech( ventures| impact)?$/, 'partech'],
+  [/^forbion( growth| ventures)?$/, 'forbion'],
+  [/^serena( capital)?$/, 'serena'], // not Serena Ventures, the tennis player's fund
+  [/^rubio( impact ventures)?$/, 'rubio'],
+  [/^maxis\b/, 'maxis'],
+  [/^iq capital\b/, 'iqcapital'],
+  [/^angel ?invest( ventures)?$/, 'angelinvest'],
+  [/^blast([. ]?club)?$/, 'blastclub'],
+  [/^peak( capital)?$/, 'peakcapital'],
+  [/^calm ?\/? ?storm\b/, 'calmstorm'],
+  [/^b2ventures?$/, 'b2venture'],
+  [/^bayern [ck]apital$/, 'bayernkapital'],
+  [/^z(ue|u)rcher kantonalbank/, 'zurcherkantonalbank'],
+  [/^oxford sciences? enterprises/, 'oxfordscienceenterprises'],
+  [/^indico capital/, 'indico'],
+  [/^(jp ?|j\.p\. ?)morgan( growth equity partners)?$/, 'jpmorgan'],
+  [/^archipi?(e|i)lago next/, 'archipelagonext'],
+  [/^a16z.{0,2} speedrun/, 'a16zspeedrun'],
+  [/^(the )?uk.{0,2} sovereign ai fund/, 'uksovereignai'],
+  [/^banc(o)? sabadell$/, 'bancosabadell'],
+  [/^moon ac:ve$/, 'moonactive'],
+  [/^(the )?european innovation council.{0,2} (\(eic\) )?fund\b|^eic fund/, 'eicfund'],
+  [/^(the )?european innovation council \(eic\) accelerator|^eic accelerator/, 'eicaccelerator'],
   [/^bpi$/, 'bpifrance'], // all of its rounds are French; "(BPI)" can also be Burda's fund
   [/\(bom\)|^bom\b|^brabant development agency|^brabantse ontwikkelings/, 'bom'],
   [/^bgf$|^business growth fund/, 'bgf'],

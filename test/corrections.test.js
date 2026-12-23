@@ -73,3 +73,23 @@ test('a name in other letters is written the way the company writes it; its own 
     assert.doesNotMatch(name, /[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/, id);
   }
 });
+
+test('a misspelled town gets its name, a programme in the place of a sector moves aside', () => {
+  const [a, b, c] = correct([
+    { id: 'x-1', name: 'A', location: 'Okmoes, Michigan, United States', tags: ['Climate tech'] },
+    { id: 'x-2', name: 'B', location: 'Tel-Aviv, Israel', tags: ['Global Overseas Acceleration & Learning (GOAL)'], extra: { city: 'x' } },
+    { id: 'x-3', name: 'C', location: 'Tustin, California, United States', tags: [] },
+  ]);
+  assert.equal(a.location, 'Okemos, Michigan, United States');
+  assert.equal(b.location, 'Tel Aviv, Israel');
+  assert.deepEqual([b.tags, b.extra], [[], { city: 'x', track: 'Global Overseas Acceleration & Learning (GOAL)' }]);
+  assert.equal(c.location, 'Tustin, California, United States', 'a real town, however rare');
+});
+
+test('a place in capitals is written like the others, a short name stays', () => {
+  const at = (location) => correct([{ id: 'x-1', name: 'X', location }])[0].location;
+  assert.equal(at('GREAT BARRINGTON, Massachusetts, United States'), 'Great Barrington, Massachusetts, United States');
+  assert.equal(at('UNITED KINGDOM'), 'United Kingdom');
+  assert.equal(at('HIPODROMO-CUAUHTEMOC, Federal District, Mexico'), 'Hipodromo-Cuauhtemoc, Federal District, Mexico');
+  for (const as of ['USA', 'NYC, USA', 'San Francisco, CA, USA']) assert.equal(at(as), as);
+});

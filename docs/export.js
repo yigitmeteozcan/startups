@@ -95,6 +95,7 @@
   const everyone = (items, people) => items.flatMap((x) => { const list = people(x); return list.length ? list.map((p) => [x, p]) : [[x, null]]; });
 
   // open({ page, file, noun, picked, all, columns, presets, people, ready, line, links, pickThem, send })
+  // `also`: [[label, run]], other lists to go to. `parts`: [[label, items]], instead of "All in this list". `note`: a line under them.
   function open(o) {
     const { h, download, menu } = root.UI;
     const [one, many] = o.noun || ["startup", "startups"];
@@ -102,7 +103,7 @@
     const last = kept()[o.page] || {};
     const presets = [["all", "Everything", o.columns.map((c) => c[0])], ...(o.presets || [])];
     const names = o.columns.map((c) => c[0]);
-    let which = o.picked && o.picked.length ? "picked" : "all";
+    let which = o.parts ? "0" : o.picked && o.picked.length ? "picked" : "all";
     let first = 0;
     let preset = last.preset === "own" || presets.some(([id]) => id === last.preset) ? last.preset : "all";
     let own = new Set((last.own || []).filter((x) => names.includes(x)));
@@ -110,7 +111,7 @@
     let perPerson = Boolean(o.people && last.perPerson);
 
     const chosen = () => { const on = preset === "own" ? own : new Set(presets.find(([id]) => id === preset)[2]); return o.columns.filter(([name, , , only]) => on.has(name) && (perPerson || !only)); };
-    const items = () => { const list = which === "picked" ? o.picked : o.all; return which === "all" && first ? list.slice(0, first) : list; };
+    const items = () => { const list = o.parts ? o.parts[Number(which)][1] : which === "picked" ? o.picked : o.all; return which === "all" && first ? list.slice(0, first) : list; };
     const rows = (list) => (perPerson ? everyone(list, o.people) : list.map((x) => [x, null]));
 
     const press = (b, on) => b.setAttribute("aria-pressed", String(on));
@@ -118,7 +119,7 @@
     const seg = (id, label) => button(label, "seg", () => { which = id; first = 0; some.value = "0"; draw(); }, { dataset: { which: id } });
     const some3 = o.picked && o.picked.length;
     const step = (n, text) => h("h3", { class: "exp-step" }, h("i", { "aria-hidden": "true" }, String(n)), text);
-    const some = h("select", { class: "place-select", "aria-label": "How many" }, h("option", { value: "0" }, "or only the first…"), FIRST.filter((n) => n < o.all.length).map((n) => h("option", { value: String(n) }, `The first ${nf(n)}`)));
+    const some = h("select", { class: "place-select", "aria-label": "How many" }, h("option", { value: "0" }, "or only the first…"), FIRST.filter((n) => !o.parts && n < o.all.length).map((n) => h("option", { value: String(n) }, `The first ${nf(n)}`)));
     some.addEventListener("change", () => { first = Number(some.value); if (first) which = "all"; draw(); });
     const chips = [...presets.map(([id, label]) => button(label, "toggle", () => { preset = id; draw(); }, { dataset: { preset: id } })), button("My own", "toggle", () => { if (!own.size) own = new Set(chosen().map((c) => c[0])); preset = "own"; cols.open = true; draw(); }, { dataset: { preset: "own" } })];
     const boxes = new Map(o.columns.map(([name]) => {
@@ -211,10 +212,13 @@
       step(1, `Which ${many}?`),
       h("div", { class: "exp-row" },
         h("div", { class: "view-switch", role: "group", "aria-label": `Which ${many}` },
-          some3 ? seg("picked", `The ${nf(o.picked.length)} you selected`) : null,
-          seg("all", `All ${nf(o.all.length)} in this list`),
+          ...(o.parts ? o.parts.map(([label], i) => seg(String(i), label)) : [
+            some3 ? seg("picked", `The ${nf(o.picked.length)} you selected${o.also ? " here" : ""}`) : null,
+            o.all.length ? seg("all", `All ${nf(o.all.length)} in this list`) : null]),
+          ...(o.also || []).map(([label, go]) => button(label, "seg", () => { dialog.close(); go(); }, { dataset: { also: "1" } })),
           o.pickThem ? button(some3 ? "Select more" : "Let me pick", "seg", () => { dialog.close(); o.pickThem(); }, { dataset: { pick: "1" }, title: "Back to the list, to tick the ones you want" }) : null),
         h("label", { class: "exp-some" }, some)),
+      o.note && h("p", { class: "exp-note" }, o.note),
       step(2, "Which columns?"),
       h("div", { class: "exp-row", role: "group", "aria-label": "Columns" }, chips),
       cols,
@@ -234,10 +238,13 @@
 
   // ── Ticking ─────────────────────────────────────────────────────────────────
   // Boxes on the cards of a list, and a bar at the bottom while something is ticked.
-  // picker({ page, results, list, shown, shownAs, key, noun, actions, more, changed, waiting })
+  // What is ticked is kept for the whole site (basket.js): `card(item)` is what the
+  // other pages show and export of it.
+  // picker({ page, results, list, shown, shownAs, key, noun, actions, more, changed, waiting, card })
   const ROW = "article, .mail-row";
   function picker(o) {
-    const { h, menu } = root.UI;
+    const { h, menu, toast, today, iso } = root.UI;
+    const Basket = root.Basket;
     const names = () => (typeof o.noun === "function" ? o.noun() : o.noun) || ["startup", "startups"];
     const KEY = `startups:ticked:${o.page}`;
     const keyOf = o.key || ((x) => x.id);
@@ -264,7 +271,24 @@
     function sync() {
       paint();
       try { if (set.size) sessionStorage.setItem(KEY, JSON.stringify([...set])); else sessionStorage.removeItem(KEY); } catch (_) { /* full or private: lasts for this page */ }
+      carry();
       drawBar();
+    }
+    // Hands what is ticked here to the selection of the whole site.
+    function carry() {
+      const items = new Map();
+      if (set.size && set.size <= Basket.MOST) for (const x of [...o.list(), ...(o.all ? o.all() : [])]) { const k = keyOf(x); if (set.has(k) && !items.has(k)) items.set(k, x); }
+      Basket.set(o.page, [...set], items, o.card);
+    }
+    const others = () => Basket.total(Basket.get(), o.page);
+    const reload = () => { let had = []; try { had = JSON.parse(sessionStorage.getItem(KEY)) || []; } catch (_) { /* private window */ } set.clear(); for (const k of had) set.add(k); from = ""; asked = false; changed(); };
+    addEventListener("basket", reload);
+    // ✕ empties the selection of the whole site; a click brings it back.
+    function wipe() {
+      const n = set.size + others();
+      const back = Basket.clear();
+      clear();
+      if (n > 1) toast("Selection cleared", `${nf(n)} were selected.`, { label: "Undo", run: () => { back(); reload(); } });
     }
     const changed = () => { sync(); if (o.changed) o.changed(set.size); };
     const add = (items, on = true) => { for (const x of items) if (on) set.add(keyOf(x)); else set.delete(keyOf(x)); changed(); };
@@ -309,41 +333,64 @@
     }
     const chooser = (b) => b.addEventListener("click", () => menu(b, choices()));
 
+    // Everything selected on the site in one window. `here` opens the page's own.
+    function everything(here) {
+      const state = Basket.get(), counts = Basket.counts(state), rows = Basket.rows(state), lost = counts.filter((x) => x.carried < x.n);
+      const per = counts.filter((x) => x.carried).map((x) => [Basket.words([x])[0], rows.filter((r) => r.section.split("; ").includes(Basket.SECTIONS[x.page][0]))]);
+      open({
+        page: "selection", file: `my-selection-${iso(today())}`, noun: ["row", "rows"], picked: rows, all: rows, ready: Basket.ready,
+        parts: [[`Everything you selected (${nf(rows.length)})`, rows], ...(per.length > 1 ? per : [])],
+        also: here && picked().length ? [[`Only the ${count(picked().length)} here, with all columns`, here]] : null,
+        note: lost.length ? `${Basket.words(lost).join(" and ")} ${lost.length === 1 && lost[0].n === 1 ? "is" : "are"} too many to carry along: export ${lost.length > 1 ? "them on their own pages" : "them on their own page"}.` : "",
+        columns: Basket.COLUMNS.filter(([name, get]) => ["Website", "LinkedIn", "Founders"].includes(name) || rows.some((r) => { const v = get(r); return v !== undefined && v !== ""; })),
+        presets: [["short", "Short list", ["Section", "Name", "Description", "Website", "Country"]]],
+        line: (x) => [x.name, [x.about, x.website].filter(Boolean).join(" ")].filter(Boolean).join(": "),
+        links: [["Only the websites", (x) => [x.website]], ["Only the LinkedIn pages", (x) => String(x.linkedin || "").split(" ")]],
+      });
+    }
+    // The bar's "Export": with something selected on another page too, all of it.
+    const exportAll = (here) => (others() || picked().length < set.size ? everything(here) : here());
+    const pages = () => Basket.counts(Basket.get()).map((x) => ({ label: Basket.words([x])[0], note: x.page === o.page ? "On this page" : `Go to ${Basket.SECTIONS[x.page][0]}`, ...(x.page === o.page ? { run: () => {} } : { href: Basket.SECTIONS[x.page][3], here: true }) }));
+
     function drawBar() {
-      const picking = asked && !set.size;
-      document.documentElement.classList.toggle("has-tray", set.size > 0 || picking);
+      const more = others(), picking = asked && !set.size;
+      const on = set.size > 0 || picking || more > 0;
+      document.documentElement.classList.toggle("has-tray", on);
       document.documentElement.classList.toggle("is-picking", picking);
-      if (!(set.size || picking) || (o.waiting && o.waiting())) { if (bar) bar.remove(); bar = null; return; }
+      if (!on || (o.waiting && o.waiting())) { if (bar) bar.remove(); bar = null; return; }
       const rest = o.list().filter((x) => !set.has(keyOf(x))).length;
       const act = ({ label, run, cls }) => { const b = h("button", { type: "button", class: `btn btn-sm ${cls || ""}`, dataset: { act: label } }, label); b.addEventListener("click", () => run(b)); return b; };
       const away = set.size - o.list().filter((x) => set.has(keyOf(x))).length;
+      const what = more > 0 && !picking ? act({ label: Basket.words(Basket.counts(Basket.get())).join(" · "), cls: "btn-link tray-what", run: (b) => menu(b, pages()) }) : null;
       const next = picking ? h("div", { class: "tray tray-how", role: "region", "aria-label": "Selected" },
-        h("p", { role: "status" }, h("b", {}, `Tick the ${names()[1]} you want`), h("small", {}, "They stay ticked when you search or change lists.", h("span", { class: "with-keys" }, " Shift takes all in between."))),
-        h("div", { class: "tray-acts" }, act({ label: "✕", cls: "tray-x", run: clear }))) : h("div", { class: "tray", role: "region", "aria-label": "Selected" },
-        h("p", { role: "status" }, h("b", {}, nf(set.size)), " selected", away > 0 ? h("small", {}, `${nf(away)} from other lists`) : set.size < 4 && rest > 0 && h("small", { class: "tray-tip" }, "they stay while you search")),
-        rest > 0 && h("span", { class: "tray-all" }, act({ label: `Select all ${said(o.list().length)}`, cls: "btn-link", run: () => add(o.list()) })),
-        h("div", { class: "tray-acts" }, (o.actions || []).map(act), o.more && act({ label: "More", run: (b) => menu(b, o.more()) }), act({ label: "✕", cls: "tray-x", run: clear })));
+        h("p", { role: "status" }, h("b", {}, `Tick the ${names()[1]} you want`), h("small", {}, more ? `They join the ${nf(more)} you selected on other pages.` : "They stay ticked when you search or change lists.", h("span", { class: "with-keys" }, " Shift takes all in between."))),
+        h("div", { class: "tray-acts" }, act({ label: "✕", cls: "tray-x", run: clear }))) : h("div", { class: `tray${more ? " tray-mixed" : ""}`, role: "region", "aria-label": "Selected" },
+        h("p", { role: "status" }, h("b", {}, nf(set.size + more)), " selected", what || (away > 0 ? h("small", {}, `${nf(away)} from other lists`) : set.size < 4 && rest > 0 && h("small", { class: "tray-tip" }, "they stay while you look around"))),
+        !more && rest > 0 && h("span", { class: "tray-all" }, act({ label: `Select all ${said(o.list().length)}`, cls: "btn-link", run: () => add(o.list()) })),
+        h("div", { class: "tray-acts" }, (o.actions || []).filter((x) => set.size || x.label === "Export").map(act), set.size && o.more ? act({ label: "More", run: (b) => menu(b, o.more()) }) : null, act({ label: "✕", cls: "tray-x", run: wipe })));
       next.querySelector(".tray-x").setAttribute("aria-label", picking ? "Stop selecting" : "Clear the selection");
       if (bar) bar.replaceWith(next); else document.body.append(next);
       bar = next;
     }
-    return { set, box, sync, add, clear, start, toggle, choices, chooser, keyOf, picked };
+    return { set, box, sync, add, clear, start, toggle, choices, chooser, keyOf, picked, others, everything, exportAll };
   }
 
   // A page with one list: its tick boxes, "Select" and "Export".
   // list({ page, results, list, all, shown, key, noun, file, columns, ready, line, save, ... })
   function list(o) {
     const { $, toast } = root.UI;
-    const go = () => open({ ...o, noun: typeof o.noun === "function" ? o.noun() : o.noun, file: o.file(), columns: typeof o.columns === "function" ? o.columns() : o.columns, picked: pick.set.size ? pick.picked() : null, all: o.list(), pickThem: () => pick.start() });
+    const also = () => (pick.others() ? [[`Everything you selected (${nf(pick.set.size + pick.others())})`, () => pick.everything(here)]] : null);
+    const here = () => open({ ...o, also: also(), noun: typeof o.noun === "function" ? o.noun() : o.noun, file: o.file(), columns: typeof o.columns === "function" ? o.columns() : o.columns, picked: pick.set.size ? pick.picked() : null, all: o.list(), pickThem: () => pick.start() });
+    const go = () => (pick.set.size ? pick.exportAll(here) : here());
     const pick = picker({ ...o, results: $("results"), changed: (n) => { name(); if (o.changed) o.changed(n); }, actions: [
       ...(o.save ? [{ label: "Save", run: () => { const n = o.save(pick.picked()); toast("Saved", `${nf(n)} on this device.`); } }] : []),
-      { label: "Export", cls: "btn-ink", run: go },
+      { label: "Export", cls: "btn-ink", run: () => pick.exportAll(here) },
     ] });
     $("btn-export").addEventListener("click", go);
     if ($("btn-select")) pick.chooser($("btn-select"));
     const sync = pick.sync;
     // The button says what it takes: the whole list, or what is ticked.
-    function name() { const n = o.list().length, t = pick.set.size; $("btn-export").textContent = t ? `Export ${nf(t)} selected` : n > 1 ? `Export all ${nf(n)}` : "Export"; }
+    function name() { const n = o.list().length, t = pick.set.size && pick.set.size + pick.others(); $("btn-export").textContent = t ? `Export ${nf(t)} selected` : n > 1 ? `Export all ${nf(n)}` : "Export"; }
     return { ...pick, sync() { for (const id of ["btn-export", "btn-select"]) if ($(id)) $(id).disabled = !o.list().length && !pick.set.size; name(); sync(); } };
   }
 

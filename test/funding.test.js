@@ -293,3 +293,35 @@ test('one investor written in several ways is one investor, look-alikes stay apa
   assert.deepEqual(list.map((x) => x.investors), [['Point Nine'], ['Point Nine'], ['Point Nine', 'Else']]);
   assert.equal(buildFunds(list, { min: 1 })[0].rounds, 3);
 });
+
+test('a new firm on an old address: its rounds are not put on the older startup', () => {
+  const { applyFunding, syncFunding } = require('../src/funding');
+  const spott = [
+    { id: 'eic-spott', source: 'eic', name: 'Spott', website: 'https://spott.io', country: 'Belgium', description: '' },
+    { id: 'yc-spott', source: 'yc', name: 'Spott', website: 'https://spott.io', country: 'Belgium', description: '' },
+  ];
+  const state = { linked: { 'spott.io': { url: 'https://funding.tech.eu/companies/spott-bb3a8e5c', rounds: [{ id: 'a', date: '2026-09-22', stage: 'Series A', amountEur: 1, investors: [], url: 'u' }] } } };
+  applyFunding(spott, state);
+  assert.deepEqual(spott.map((c) => (c.rounds || []).length), [0, 1]);
+  assert.equal(typeof syncFunding, 'function');
+});
+
+test('two startups looked up as different ones are not joined by their address', () => {
+  const { finalizeCompanies } = require('../src/finalize');
+  const out = finalizeCompanies(['eic', 'yc'].map((source) => ({ id: `${source}-spott`, source, name: 'Spott', website: 'https://spott.io', country: 'Belgium', description: source === 'eic' ? 'Videos you can shop in' : 'Software for recruiters', founders: [], tags: [], year: source === 'eic' ? 2018 : 2025 })));
+  assert.deepEqual(out.map((c) => [c.alsoIn, c.sameAs]), [[[], undefined], [[], undefined]]);
+});
+
+test('an investor card: habits counted from its rounds', () => {
+  const { buildFunds } = require('../src/funds');
+  const r = (company, date, stage, amountEur, investors, country = 'Turkey') => ({ id: company + date, company, companyId: company, country, city: '', sectors: ['Gaming'], stage, amountEur, investors, date, url: 'u' });
+  const rounds = [
+    r('A', '2024-02-01', 'Seed', 1e6, ['e2vc', 'Moon Active']), r('A', '2025-06-01', 'Series A', 9e6, ['Accel']),
+    r('B', '2024-03-01', 'Seed', 2e6, ['e2vc']), r('C', '2024-04-01', 'Seed', 3e6, ['e2vc']), r('D', '2026-11-01', 'Seed', 4e6, ['500 Emerging Europe']),
+  ];
+  const funds = buildFunds(rounds, { min: 1 });
+  const f = funds.find((x) => /e2vc|500 Emerging/i.test(x.name));
+  assert.equal(f.rounds, 4, 'e2vc under both its names');
+  assert.equal(f.startups, 4);
+  assert.equal(funds.find((x) => x.name === 'Accel').home.country, 'United States');
+});

@@ -266,6 +266,7 @@
   const people = ({ company: c }) => (c.founders || []).filter((f) => f && f.name);
   const pick = window.Export.list({
     page: "thesis", file: () => `thesis-match-${iso(today())}`, key: (x) => x.company.id || x.company.name,
+    card: (x) => ({ ...window.Basket.startup(x.company), from: M.ACCELERATOR_NAMES[x.company.source] || x.company.source }),
     list: () => shown, all: () => ranked, shown: () => shown.slice(page * PER_PAGE, (page + 1) * PER_PAGE), ready: (items) => window.Whole.whole(items.map((x) => x.company)), people,
     save: (items) => { marks.setMany("saved", items.map((x) => x.company.id), true); show(); return items.length; },
     columns: [

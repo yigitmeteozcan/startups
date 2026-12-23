@@ -1,9 +1,9 @@
 "use strict";
 // Founder mafias: data/alumni.json, made by src/alumni.js. Founders by where they
-// worked before, with the words it was read from.
+// worked before, with the words or the article it was read from.
 
 (() => {
-  const { $, h, extLink, getJson, iso, today, fold, pager, shareMenu, marks, SITE } = window.UI;
+  const { $, h, extLink, getJson, iso, today, fmt, euros, fold, pager, shareMenu, marks, here, SITE } = window.UI;
   const PER_PAGE = 25;
   // The names VCs ask for first; all others are in the list next to the search.
   const PICKS = ["palantir", "stripe", "spacex", "openai", "google", "tesla", "airbnb", "uber", "nvidia", "mckinsey"];
@@ -13,12 +13,15 @@
   const nameOf = (slug) => (placeOf.get(slug) || {}).name || slug;
   const brief = (slug) => nameOf(slug).replace(/ \(.*/, ""); // "Meta (Facebook)"
   const n = (x) => x.toLocaleString("en");
-  const profile = (x) => `startup.html?${new URLSearchParams({ id: x.id })}`;
+  // A startup from the news has a page here only if an accelerator backed it.
+  const profile = (x) => (x.id ? `startup.html?${new URLSearchParams({ id: x.id })}` : "");
+  const link = (x) => (x.id ? `${SITE}${profile(x)}` : x.website || (x.by && x.by.url) || "");
 
   function apply(keep) {
     const terms = fold($("q").value).split(/\s+/).filter(Boolean);
     // The number on a button is who had a job there; interns come behind them.
-    list = data.people.filter((x) => (!from || x.at.some((a) => a.slug === from)) && (!when || x.year >= LATELY) &&
+    const land = $("country").value;
+    list = data.people.filter((x) => (!land || x.country === land) && (!from || x.at.some((a) => a.slug === from)) && (!when || x.year >= LATELY) &&
       (!terms.length || ((hay) => terms.every((t) => hay.includes(t)))(fold([x.name, x.startup, ...(x.also || []).map((y) => y.startup), x.what, x.country, ...x.at.flatMap((a) => [a.said, nameOf(a.slug)])].join("\n")))));
     if (from) list = [...list.filter((x) => !internAt(x)), ...list.filter(internAt)];
     const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
@@ -31,22 +34,28 @@
   function row(x) {
     // One line of proof: about the company that was asked for, else about the first one.
     const proof = x.at.find((a) => a.slug === from) || x.at[0];
+    const own = (y) => (y.id ? h("a", { href: profile(y) }, y.startup) : y.website ? extLink(y.website, y.startup) : h("b", {}, y.startup));
+    const r = x.round;
+    const facts = [x.country, x.size && `${n(x.size)} ${x.size === 1 ? "person" : "people"}`, x.hiring && h("span", { class: "al-hire" }, "hiring"),
+      r && h("span", {}, r.url ? extLink(r.url, r.eur ? `raised ${euros(r.eur)}` : "new round") : r.eur ? `raised ${euros(r.eur)}` : "new round", `, ${fmt(r.date, { day: undefined })}`)].filter(Boolean);
     return h("article", { class: "rr rr-new al" },
       h("div", { class: "rr-main" },
         h("div", { class: "al-who" }, h("div", { class: "name" }, pick.box(x, x.name), h("span", {}, x.name), extLink(x.linkedin, "LinkedIn", { class: "al-in", "aria-label": `${x.name} on LinkedIn` })),
-        h("p", { class: "al-co" }, h("a", { href: profile(x) }, x.startup), x.year && h("span", {}, String(x.year)), x.over && h("span", { class: "badge b-exit" }, x.over), x.what && h("span", { class: "al-what" }, x.what)),
-          x.also && h("p", { class: "al-also" }, "Before: ", x.also.flatMap((y, i) => [i ? ", " : "", h("a", { href: profile(y) }, y.startup), y.year ? ` (${y.year})` : ""]))),
-        h("div", {}, h("blockquote", { class: "al-said" }, proof.said),
-        h("div", { class: "meta" }, x.at.map((a) => h("button", { type: "button", class: "chip chip-btn", "data-from": a.slug, title: `Everybody who worked at ${brief(a.slug)}` }, `${a.intern ? "Intern at " : "ex-"}${brief(a.slug)}`))))));
+        h("p", { class: "al-co" }, own(x), x.year && h("span", {}, String(x.year)), x.over && h("span", { class: "badge b-exit" }, x.over), x.what && h("span", { class: "al-what" }, x.what)),
+          x.also && h("p", { class: "al-also" }, "Before: ", x.also.flatMap((y, i) => [i ? ", " : "", own(y), y.year ? ` (${y.year})` : ""])),
+          facts.length > 0 && h("p", { class: "al-facts" }, facts.flatMap((f, i) => (i ? [" · ", f] : [f])))),
+        h("div", {}, x.by && proof.said ? h("p", { class: "al-said" }, proof.said, " ", extLink(x.by.url, x.by.name)) : h("blockquote", { class: "al-said" }, proof.said),
+        h("div", { class: "meta" }, x.at.map((a) => h("button", { type: "button", class: "chip chip-btn", "data-from": a.slug, title: `Everybody who worked at ${brief(a.slug)}` }, `${a.intern ? "Intern at " : a.team ? "Team ex-" : "ex-"}${brief(a.slug)}`))))));
   }
 
   function render(pages) {
     $("who").textContent = from ? brief(from) : "a big name";
-    for (const b of document.querySelectorAll("#picks [data-from]")) b.setAttribute("aria-pressed", String(b.dataset.from === from));
+    for (const b of document.querySelectorAll(".picks [data-from]")) b.setAttribute("aria-pressed", String(b.dataset.from === from));
     for (const b of document.querySelectorAll("[data-when]")) b.setAttribute("aria-pressed", String(b.dataset.when === when));
     $("from").value = from;
-    const interns = from ? list.filter(internAt).length : 0;
-    $("count").textContent = `${n(list.length - interns)} ${list.length - interns === 1 ? "founder" : "founders"}${interns ? ` + ${interns} ${interns === 1 ? "intern" : "interns"}` : ""}`;
+    const interns = from ? list.filter(internAt).length : 0, all = list.length - interns;
+    about();
+    $("count").textContent = `${n(all)} ${all === 1 ? "founder" : "founders"}${interns ? ` + ${interns} ${interns === 1 ? "intern" : "interns"}` : ""}`;
     $("btn-share").disabled = !list.length;
     const slice = list.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length
@@ -54,6 +63,20 @@
       : [h("div", { class: "loading" }, "Nobody matches.", h("small", {}, "Try another company, or all years."))]));
     pager($("pager"), page, pages, (p) => { page = p; render(pages); writeUrl(true); $("results").scrollIntoView({ block: "start" }); });
     pick.sync();
+  }
+
+  // The company itself in a line, and what its people did since.
+  function about() {
+    const p = placeOf.get(from), el = $("place");
+    el.hidden = !p;
+    if (!p) return;
+    const known = [...new Map(data.people.filter((x) => x.round && x.round.eur && x.at.some((a) => a.slug === from && !a.intern)).map((x) => [x.startup, x])).values()].sort((a, b) => b.round.eur - a.round.eur);
+    const figure = (v, what) => h("span", {}, h("b", {}, n(v)), ` ${what}`);
+    el.replaceChildren(...[
+      h("p", { class: "al-nums" }, figure(p.founders, p.founders === 1 ? "founder" : "founders"), figure(p.startups, p.startups === 1 ? "startup" : "startups"), p.hiring > 0 && figure(p.hiring, "hiring now"), p.over > 0 && figure(p.over, "sold, public or closed")),
+      p.about && h("p", {}, p.about, " ", extLink(p.url, p.source)),
+      known.length > 1 && h("p", {}, "Largest last rounds: ", known.slice(0, 3).flatMap((x, i) => [i ? ", " : "", `${x.startup} ${euros(x.round.eur)}`]), "."),
+    ].filter(Boolean));
   }
 
   function ranking() {
@@ -65,7 +88,7 @@
       svg.append(rect);
       return h("div", { class: "rr-bar" }, h("button", { type: "button", class: "al-place", "data-from": p.slug }, brief(p.slug)), svg, h("b", {}, n(p.founders)));
     }));
-    $("read").textContent = `${n(data.read)} founders wrote a line about themselves on their accelerator’s page, almost all of them at Y Combinator. ${n(data.people.length)} name one of these ${data.places.length} companies as a place they worked.`;
+    $("read").textContent = `${n(data.read)} founders wrote a line about themselves on their accelerator’s page, almost all of them at Y Combinator. ${n(data.people.filter((x) => !x.by).length)} name one of these ${data.places.length} companies as a place they worked. ${n(data.people.filter((x) => x.by).length)} more come from startup news.`;
   }
 
   // ── Address, buttons ────────────────────────────────────────────────────────
@@ -74,12 +97,15 @@
     $("q").value = p.get("q") || "";
     from = placeOf.has(p.get("from")) ? p.get("from") : "";
     when = p.get("when") === "new" ? "new" : "";
+    const c = p.get("country") || "";
+    $("country").value = [...$("country").options].some((o) => o.value === c) ? c : "";
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
   }
   function params() {
     const p = new URLSearchParams();
     if (from) p.set("from", from);
     if (when) p.set("when", when);
+    if ($("country").value) p.set("country", $("country").value);
     if ($("q").value.trim()) p.set("q", $("q").value.trim());
     return p;
   }
@@ -98,25 +124,27 @@
     });
   });
   const pick = window.Export.list({
-    page: "alumni", noun: ["founder", "founders"], file: () => `founders-${from || "by-company"}-${iso(today())}`, key: (x) => `${x.id}|${x.name}`,
+    page: "alumni", noun: ["founder", "founders"], file: () => `founders-${from || "by-company"}-${iso(today())}`, key: (x) => `${x.id || x.startup}|${x.name}`, all: () => (data ? data.people : []),
+    card: (x) => ({ name: x.name, about: `${x.startup}: ${x.what || ""}`.replace(/: $/, ""), country: x.country, since: x.year, people: x.name, linkedin: x.linkedin, from: `ex-${x.at.map((a) => brief(a.slug)).join(", ex-")}`, link: link(x), website: x.website, id: x.id }),
     list: () => list, shown: () => list.slice(page * PER_PAGE, (page + 1) * PER_PAGE),
     columns: () => [
-      ["Founder", (x) => x.name, "Founder"], ["Worked at", (x) => x.at.map((a) => `${brief(a.slug)}${a.intern ? " (intern)" : ""}`).join(", "), "Founder"], ["In their words", (x) => x.at.map((a) => a.said).filter((s, i, l) => l.indexOf(s) === i).join(" / "), "Founder"], ["LinkedIn", (x) => x.linkedin || "", "Founder"],
-      ["Startup", (x) => x.startup, "Startup"], ["What it does", (x) => x.what, "Startup"], ["Year", (x) => x.year, "Startup"], ["Country", (x) => x.country || "", "Startup"], ["Today", (x) => x.over || "", "Startup"], ["Earlier startups", (x) => (x.also || []).map((y) => `${y.startup}${y.year ? ` (${y.year})` : ""}`).join(", "), "Startup"], ["Profile", (x) => `${SITE}${profile(x)}`, "Startup"],
+      ["Founder", (x) => x.name, "Founder"], ["Worked at", (x) => x.at.map((a) => `${brief(a.slug)}${a.intern ? " (intern)" : ""}`).join(", "), "Founder"], ["Proof", (x) => x.at.map((a) => a.said).filter((s, i, l) => l.indexOf(s) === i).join(" / "), "Founder"], ["Source", (x) => (x.by ? x.by.url : link(x)), "Founder"], ["LinkedIn", (x) => x.linkedin || "", "Founder"],
+      ["Startup", (x) => x.startup, "Startup"], ["What it does", (x) => x.what, "Startup"], ["Year", (x) => x.year, "Startup"], ["Country", (x) => x.country || "", "Startup"], ["Website", (x) => x.website || "", "Startup"], ["People", (x) => x.size || "", "Startup"], ["Hiring", (x) => (x.hiring ? "yes" : ""), "Startup"], ["Last round", (x) => (x.round ? x.round.date : ""), "Startup"], ["Last round (EUR)", (x) => (x.round && x.round.eur) || "", "Startup"], ["Today", (x) => x.over || "", "Startup"], ["Earlier startups", (x) => (x.also || []).map((y) => `${y.startup}${y.year ? ` (${y.year})` : ""}`).join(", "), "Startup"], ["Profile", (x) => (x.id ? link(x) : ""), "Startup"],
     ],
-    save: (items) => { const ids = [...new Set(items.map((x) => x.id))]; marks.setMany("saved", ids, true); return ids.length; },
+    save: (items) => { const ids = [...new Set(items.map((x) => x.id).filter(Boolean))]; marks.setMany("saved", ids, true); return ids.length; },
     line: (x) => `${x.name}, ${x.startup}${x.year ? ` (${x.year})` : ""}: ex-${x.at.map((a) => brief(a.slug)).join(", ex-")}`,
   });
   let t;
   $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(apply, 150); });
   $("from").addEventListener("change", () => { from = $("from").value; apply(); });
+  $("country").addEventListener("change", () => apply());
   document.addEventListener("click", (e) => {
     const b = e.target instanceof Element && e.target.closest("[data-from], [data-when]");
     if (!b || !data) return;
     if ("when" in b.dataset) when = b.dataset.when;
     else {
-      from = b.closest("#picks") && from === b.dataset.from ? "" : b.dataset.from;
-      if (!b.closest("#picks")) scrollTo({ top: 0 });
+      from = b.closest(".picks") && from === b.dataset.from ? "" : b.dataset.from;
+      if (!b.closest(".picks")) scrollTo({ top: 0 });
     }
     apply();
   });
@@ -125,8 +153,18 @@
   getJson("alumni.json").then((d) => {
     data = d;
     for (const p of d.places) placeOf.set(p.slug, p);
-    $("lede").replaceChildren(h("span", {}, h("b", {}, n(d.people.length)), ` founders by where they worked before, in their own words. `, h("a", { href: "#how" }, "How it is read")));
-    $("picks").replaceChildren(h("b", {}, "Ex-"), ...PICKS.filter((s) => placeOf.has(s)).map((s) => h("button", { type: "button", class: "toggle", "data-from": s, "aria-pressed": "false" }, `${brief(s)} `, h("small", {}, n(placeOf.get(s).founders)))));
+    $("lede").replaceChildren(h("span", {}, h("b", {}, n(d.people.length)), ` founders by where they worked before, each with the proof. `, h("a", { href: "#how" }, "How it is read")));
+    const button = (s) => h("button", { type: "button", class: "toggle", "data-from": s, "aria-pressed": "false" }, `${brief(s)} `, h("small", {}, n(placeOf.get(s).founders)));
+    $("picks").replaceChildren(h("b", {}, "Ex-"), ...PICKS.filter((s) => placeOf.has(s)).map(button));
+    // Local names: first for a visitor from there, second for everybody else.
+    const lands = [...new Set(d.places.map((p) => p.country).filter(Boolean))], land = lands.includes(here) ? here : lands[0];
+    if (land) {
+      $("local").replaceChildren(h("b", {}, land), ...d.places.filter((p) => p.country === land).slice(0, 8).map((p) => button(p.slug)));
+      if (land === here) $("picks").before($("local"));
+    }
+    const per = new Map();
+    for (const x of d.people) if (x.country) per.set(x.country, (per.get(x.country) || 0) + 1);
+    $("country").append(...[...per].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([c, k]) => h("option", { value: c }, `${c} (${n(k)})`)));
     $("from").append(...[...d.places].sort((a, b) => (a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1)).map((p) => h("option", { value: p.slug }, `${p.name} (${p.founders})`)));
     $("when-new").textContent = `Since ${LATELY}`;
     readUrl();

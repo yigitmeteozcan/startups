@@ -1479,11 +1479,12 @@ const TOOLS = [
       const top = (pairs, name = (x) => x) => (pairs || []).slice(0, 5).map(([k, v]) => `${name(k)} ${v}`).join(', ');
       const theme = (id) => (M.THEMES.find((t) => t.id === id) || { label: id }).label;
       const full = (f) => [
-        `- **${f.name}**: ${f.rounds} rounds since 2024, last ${f.last}${f.medianEur ? `, typical round ${eur(f.medianEur)}` : ''}`,
+        `- **${f.name}**${f.home ? ` (${[f.home.city, f.home.country, f.home.since && `since ${f.home.since}`, f.home.website].filter(Boolean).join(', ')})` : ''}: ${f.rounds} rounds since 2024, ${f.lastYear} in the last 12 months (${f.yearBefore} the year before), last ${f.last}${f.medianEur ? `, typical round ${eur(f.medianEur)}` : ''}${f.sizesEur ? ` (half of them ${eur(f.sizesEur[0])} to ${eur(f.sizesEur[1])})` : ''}`,
         `  Sectors: ${top(f.themes, theme) || 'not known'}`,
         `  Countries: ${top(f.countries)}`,
         (f.stages || []).length > 0 && `  Stages: ${top(f.stages, (s) => M.stageLabel(s) || s)}`,
         (f.with || []).length > 0 && `  Often with: ${f.with.slice(0, 4).map((x) => x[0]).join(', ')}`,
+        f.raisedNext && `  ${f.raisedNext[0]} of the ${f.raisedNext[1]} startups it first backed over a year ago raised another round since; it came back for ${f.again} of its ${f.startups} startups`,
         (f.recent || []).length > 0 && `  Recent: ${f.recent.slice(0, 4).map((x) => `${x.company} (${x.date.slice(0, 7)})`).join(', ')}`,
       ].filter(Boolean).join('\n');
       if (text(a.name)) {
@@ -1538,7 +1539,7 @@ const TOOLS = [
       if (!hits.length) return `Nobody on the radar matches. ${TECH_EU}`;
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = hits.slice(skip, skip + n);
-      return [shown(skip, part.length, hits.length), `How good it is: of the 100 best placed at five dates in the past, ${d.test.rate}% did raise within six months; usually it is ${d.test.usual}%.`, '',
+      return [shown(skip, part.length, hits.length), `How good it is: of the 100 best placed at ${d.test.days.length} dates in the past, ${d.test.rate}% did raise within six months; usually it is ${d.test.usual}%. The odds are the middle of a count and a small learned model (logistic regression).`, '',
         ...part.map((x) => `- **${x.company}** (${[x.city, x.country].filter(Boolean).join(', ')}; ${x.sectors.join('/')}): ${x.chance}%, ${x.times} times the usual. ${x.why.join('; ')}.${x.id ? ` id: ${x.id}` : ''}`),
         '', TECH_EU, `See them: ${siteLink('raise.html', { country: places.size === 1 ? [...places][0] : '' })}`].join('\n');
     },
@@ -1546,22 +1547,22 @@ const TOOLS = [
   {
     name: 'founders_from',
     title: 'Founders by former employer',
-    description: 'Founders who say in their public bio that they worked at a company before ("ex-Stripe founders in fintech"), with the startup they run and their own words. Leave company out for the list of companies.',
-    input: { company: str('Former employer: "Google", "Stripe", "Palantir"'), country: str('Country or region of the startup'), what: str('Words in what the startup does: "fintech", "robots"'), year_from: int('Accelerator year from', 2005, 2100), limit: LIMIT, offset: OFFSET },
+    description: 'Founders who worked at a company before ("ex-Stripe founders in fintech", "who left Peak Games to start up"), with the startup they run, its last known round and the proof: their own bio, or for Turkish companies (Peak, Trendyol, Yemeksepeti…) the news article. Leave company out for the list of companies.',
+    input: { company: str('Former employer: "Google", "Stripe", "Peak"'), country: str('Country or region of the startup'), what: str('Words in what the startup does: "fintech", "robots"'), year_from: int('Accelerator year from', 2005, 2100), limit: LIMIT, offset: OFFSET },
     async run(a, load) {
       const d = await load('alumni.json');
       const q = M.fold(text(a.company));
-      const all = () => d.places.slice(0, 63).map((p) => `${p.name} ${p.founders}`).join(', ');
-      if (!q) return `Founders per former employer, from ${num(d.read)} bios:\n${all()}`;
-      const place = d.places.find((p) => M.fold(p.name) === q || p.slug === q) || d.places.find((p) => M.fold(p.name).includes(q));
+      const all = () => d.places.map((p) => `${p.name} ${p.founders}`).join(', ');
+      if (!q) return `Founders per former employer, from ${num(d.read)} bios and startup news:\n${all()}`;
+      const place = d.places.find((p) => M.fold(p.name) === q || p.slug === q) || d.places.find((p) => M.fold(p.name).includes(q)) || d.places.find((p) => q.startsWith(`${M.fold(p.name)} `)); // "Peak Games"
       if (!place) throw new ToolError(`No list for "${text(a.company)}". There is one for: ${all()}.`);
       const places = placesOf(a.country), words = M.fold(text(a.what)).split(' ').filter(Boolean), from = whole(a.year_from, 0, 2100, 0);
       const hits = d.people.filter((p) => p.at.some((x) => x.slug === place.slug) && (!places.size || places.has(p.country)) && (!from || p.year >= from) && words.every((w) => M.fold(`${p.what} ${p.startup}`).includes(w)));
       if (!hits.length) return `No founder from ${place.name} matches.`;
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = hits.slice(skip, skip + n);
-      return [shown(skip, part.length, hits.length), '', ...part.map((p) => `- **${p.name}**, ${p.startup} (id: ${p.id}; ${[p.country, p.year].filter(Boolean).join(', ')}): ${p.what}\n  In their bio: "${p.at.find((x) => x.slug === place.slug).said}"${p.linkedin ? `\n  ${p.linkedin}` : ''}`),
-        '', 'From bios the founders or their accelerators published. Only those who say so are counted.', `See them: ${siteLink('alumni.html', { from: place.slug })}`].join('\n');
+      return [shown(skip, part.length, hits.length), ...(place.about ? [`${place.name}: ${place.about} (${place.url})`] : []), '', ...part.map((p) => `- **${p.name}**, ${p.startup} (${[p.id && `id: ${p.id}`, p.country, p.year, p.over, p.hiring && 'hiring'].filter(Boolean).join('; ')}): ${p.what}\n  ${p.by ? `${p.by.name}: ${p.at.find((x) => x.slug === place.slug).said} ${p.by.url}` : `In their bio: "${p.at.find((x) => x.slug === place.slug).said}"`}${p.round ? `\n  Last known round: ${[p.round.date, p.round.stage, p.round.eur && eur(p.round.eur)].filter(Boolean).join(', ')}` : ''}${p.linkedin ? `\n  ${p.linkedin}` : ''}`),
+        '', 'From bios the founders or their accelerators published, and from the articles linked above. Only proven ones are counted, so the real number is higher.', `See them: ${siteLink('alumni.html', { from: place.slug })}`].join('\n');
     },
   },
   {

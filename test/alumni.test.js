@@ -41,8 +41,40 @@ test('founder mafias: each founder once, newest first, with what became of the s
   assert.deepEqual(d.people.map((p) => p.id), ['new', 'new', 'intern'], 'one row for each person');
   assert.deepEqual(d.people[0].also, [{ id: 'old', startup: 'old', year: 2015 }]);
   assert.deepEqual(d.people[1].at.map((a) => a.slug), ['stripe', 'google']);
-  assert.deepEqual(d.places, [{ slug: 'stripe', name: 'Stripe', founders: 2, startups: 1, interns: 1 }, { slug: 'google', name: 'Google', founders: 1, startups: 1, interns: 0 }]);
+  assert.deepEqual(d.places, [{ slug: 'stripe', name: 'Stripe', founders: 2, startups: 1, interns: 1, hiring: 0, over: 0 }, { slug: 'google', name: 'Google', founders: 1, startups: 1, interns: 0, hiring: 0, over: 0 }]);
   assert.equal(alumni([co('sold', { status: 'acquired' })]).people[0].over, 'Acquired');
   assert.equal(d.read, 5);
   assert.equal(new Set(PLACES.map((p) => p.slug)).size, PLACES.length);
+});
+
+test('founders from the news: each with its article, matched with our records and rounds', () => {
+  const press = { places: { peak: { about: 'Games.', source: 'News', url: 'https://news.example/peak' } }, startups: [
+    { startup: 'New Games', year: 2024, country: 'Turkey', what: 'Games', source: 'News', url: 'https://news.example/new', people: [{ name: 'Yankı Akpek' }], at: ['peak'], said: 'Worked at Peak.' },
+    { startup: 'Old Games', year: 2019, country: 'Turkey', what: 'Games', source: 'News', url: 'https://news.example/old', people: [{ name: 'Yankı Akpek' }], at: ['peak'], said: 'Worked at Peak.' },
+    { startup: 'Tale', id: 's-tale', year: 2023, country: 'Turkey', what: 'Games', source: 'News', url: 'https://news.example/tale', team: true, at: ['peak'], said: 'The team is from Peak.' },
+  ] };
+  const companies = [{ id: 's-tale', name: 'Tale', description: 'x', teamSize: 8, isHiring: true, founders: [{ name: 'Irem', linkedin: 'https://linkedin.com/in/irem' }], rounds: [{ date: '2025-01-01', stage: 'Seed', amountEur: 5 }, { date: '2026-01-01', stage: 'Series A', amountEur: 9 }] }];
+  const d = alumni(companies, { press, funding: [{ company: 'New Games', country: 'Turkey', date: '2024-02-01', amountEur: 7 }, { company: 'New Games', country: 'France', date: '2026-02-01', amountEur: 70 }] });
+  assert.deepEqual(d.people.map((p) => p.startup), ['New Games', 'Tale'], 'one line per person, the newest startup first');
+  assert.deepEqual(d.people[0].also, [{ startup: 'Old Games', year: 2019 }]);
+  assert.equal(d.people[0].round.eur, 7, 'the round of the same name in another country is somebody else');
+  assert.deepEqual(d.people[1].at, [{ slug: 'peak', said: 'The team is from Peak.', team: true }]);
+  assert.equal(d.people[1].round.eur, 9);
+  assert.equal(d.people[1].linkedin, 'https://linkedin.com/in/irem');
+  assert.deepEqual([d.places[0].founders, d.places[0].startups, d.places[0].hiring, d.places[0].country, d.places[0].source], [2, 2, 1, 'Turkey', 'News']);
+});
+
+test('the list from the news: every place is known, every startup has its article', () => {
+  const press = require('../src/data/mafias.json');
+  const slugs = new Set(PLACES.map((p) => p.slug));
+  const hosts = new Set(['webrazzi.com', 'egirisim.com', 'mobidictum.com', 'turkishtechnews.com']);
+  for (const slug of Object.keys(press.places)) assert.ok(slugs.has(slug), slug);
+  for (const s of press.startups) {
+    assert.ok(hosts.has(new URL(s.url).host), s.startup);
+    assert.ok(s.what && s.source && (s.team || s.people.length), s.startup);
+    for (const p of s.people || [{}]) {
+      assert.ok((p.at || s.at).length && (p.at || s.at).every((x) => slugs.has(x)), `${s.startup}: ${p.name}`);
+      assert.ok(p.said || s.said, `${s.startup}: ${p.name}`);
+    }
+  }
 });

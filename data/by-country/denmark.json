@@ -1127,7 +1127,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2.1
+      "times": 2
     }
   },
   {
@@ -1503,8 +1503,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.6
+      "chance": 12,
+      "times": 2.1
     }
   },
   {
@@ -2985,7 +2985,7 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Healthcare"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -3011,6 +3011,7 @@
     "id": "plugandplay-ventriject",
     "country": "Denmark",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -3081,7 +3082,7 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Biotech"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -3106,7 +3107,8 @@
     },
     "id": "plugandplay-bioinnovation-institute",
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "plugandplay",
@@ -3118,7 +3120,7 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Healthcare"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -3144,6 +3146,7 @@
     "id": "plugandplay-darerl-aps",
     "country": "Denmark",
     "alsoIn": [],
+    "tagsVia": "description",
     "rounds": [
       {
         "date": "2026-03-03",
@@ -3166,7 +3169,7 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Healthcare"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -3191,7 +3194,8 @@
     },
     "id": "plugandplay-pharmista-technologies",
     "country": "Denmark",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "plugandplay",
@@ -3203,7 +3207,7 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Healthcare"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -3229,6 +3233,7 @@
     "id": "plugandplay-anorit-medical",
     "country": "Denmark",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@anoritmedical.com",
@@ -3266,7 +3271,7 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Healthcare"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -3292,6 +3297,7 @@
     "id": "plugandplay-biomodics",
     "country": "Denmark",
     "alsoIn": [],
+    "tagsVia": "description",
     "rounds": [
       {
         "date": "2016-10-01",
@@ -3450,6 +3456,64 @@
   },
   {
     "source": "plugandplay",
+    "name": "SiC Systems",
+    "description": "SiC Systems delivers a quantum-native, agentic AI platform for industrial process optimization.",
+    "logo": "",
+    "website": "https://si-c.io/",
+    "location": "Denmark",
+    "region": "Americas",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sic-systems-inc-a-sensor-intelligence-company",
+      "twitter": "https://x.com/SiCSystems",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Silicon Valley",
+      "state_province": "California",
+      "country": "United States"
+    },
+    "id": "plugandplay-sic-systems",
+    "country": "Denmark",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-10-17",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Plug and Play",
+          "Propagator Ventures",
+          "QDNL Participations",
+          "Wavepeak Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/76023A1E-6377-4FC4-B0AC-7C97CBBEF828"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
+  },
+  {
+    "source": "plugandplay",
     "name": "Complir",
     "description": "Complir consolidates scattered product data to ensure compliance with EU-regulations.",
     "logo": "",
@@ -3550,8 +3614,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.6
+      "chance": 12,
+      "times": 2.1
     }
   },
   {
@@ -4123,8 +4187,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 1.9
+      "chance": 13,
+      "times": 2.2
     }
   },
   {
@@ -4903,8 +4967,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.3
+      "chance": 10,
+      "times": 1.7
     }
   },
   {
@@ -5029,8 +5093,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.7
+      "chance": 9,
+      "times": 1.5
     }
   },
   {
@@ -5529,8 +5593,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6
+      "chance": 10,
+      "times": 1.7
     }
   },
   {
@@ -7629,7 +7693,7 @@
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/756288",
-    "location": "Horshholm, Denmark",
+    "location": "Horsholm, Denmark",
     "region": "",
     "subregion": "",
     "tags": [
@@ -9831,7 +9895,7 @@
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/849296",
-    "location": "EGA, Denmark",
+    "location": "Ega, Denmark",
     "region": "",
     "subregion": "",
     "tags": [

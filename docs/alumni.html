@@ -31,6 +31,8 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="whole.js" defer></script>
+<script src="basket.js" defer></script>
 <script src="export.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="regions.js" defer></script>
@@ -69,13 +71,16 @@
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero hero-sm">
   <h1>Who left <span class="u" id="who">a big name</span> to start up?</h1>
-  <p class="lede" id="lede"><span>Founders by where they worked before, in their own words.</span></p>
+  <p class="lede" id="lede"><span>Founders by where they worked before, each with the proof.</span></p>
   <div class="picks" id="picks" role="group" aria-label="Where did they work?"></div>
+  <div class="picks" id="local" role="group" aria-label="Companies from one country"></div>
   <div class="search-row">
     <label class="sr-only" for="q">Search founders and startups</label>
     <input type="search" id="q" placeholder="Search founders, startups, jobs…" autocomplete="off" />
     <label class="sr-only" for="from">Worked at</label>
     <select id="from"><option value="">All companies</option></select>
+    <label class="sr-only" for="country">Country of the startup</label>
+    <select id="country"><option value="">All countries</option></select>
   </div>
 </header>
 
@@ -89,6 +94,7 @@
     <button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button>
     <div class="toolbar-actions"><button type="button" class="btn btn-ink" id="btn-share" aria-haspopup="menu" disabled>Share</button><button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button></div>
   </div>
+  <div class="al-place-card" id="place" hidden></div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading the founders…</div></div>
   <nav class="pager" id="pager" aria-label="Pagination" hidden></nav>
 
@@ -102,6 +108,7 @@
       <h2>How it is read</h2>
       <p id="read"></p>
       <p>Only a sentence that says they worked there counts. “Sold to Apple”, “turned down Google” or “backed by the founders of Stripe” do not, and interns are marked. The line under each name is the proof.</p>
+      <p>Hardly anybody writes “ex-Peak” on an American accelerator’s page. Founders from Turkey’s best known companies come from startup news instead: each one is linked to the article that says so. “Team” means the article says it of the founders together, not of one person.</p>
       <p>Many founders never write where they worked, so the real numbers are higher. Some joined the company after their startup, not before.</p>
     </div>
   </section>
@@ -114,7 +121,7 @@
     <span>Open data, free to use — <a href="https://github.com/yigitmeteozcan/startups">star it on GitHub</a> if it helps.</span>
   </div>
   <p>
-    Read from what founders write about themselves on their accelerator’s page, almost all of them <a href="https://www.ycombinator.com/companies">Y Combinator</a>. ·
+    Read from what founders write about themselves on their accelerator’s page, almost all of them <a href="https://www.ycombinator.com/companies">Y Combinator</a>, and from news by <a href="https://mobidictum.com/">Mobidictum</a>, <a href="https://egirisim.com/">egirişim</a>, <a href="https://webrazzi.com/">Webrazzi</a> and <a href="https://turkishtechnews.com/">Turkish Tech News</a>. Rounds: <a href="https://funding.tech.eu/">Tech.eu</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). ·
     <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json">JSON</a> · <a href="https://github.com/yigitmeteozcan/startups/blob/main/src/alumni.js">How it is read</a> ·
     <a href="https://github.com/yigitmeteozcan/startups/issues/new?template=data-issue.md">Is it you, and is it wrong? Tell us</a>
   </p>

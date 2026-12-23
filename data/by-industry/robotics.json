@@ -109,7 +109,12 @@
         ],
         "url": "https://funding.tech.eu/deals/FC873453-D74D-48C4-BF4B-DD86DCCAD290"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.9
+    }
   },
   {
     "source": "yc",
@@ -1406,8 +1411,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.1
+      "chance": 10,
+      "times": 1.8
     }
   },
   {
@@ -2863,8 +2868,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 17,
-      "times": 2.9
+      "chance": 16,
+      "times": 2.7
     }
   },
   {
@@ -12213,7 +12218,7 @@
     "description": "Cameras and scheduled uplink for off-device inference and training. Explore Mono, Stereo, and Node for human and robotic data collection and deployments.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/cb2baad7-43d8-4999-994a-16e69af17d97.png",
     "website": "https://efference.ai",
-    "location": "UNITED STATES",
+    "location": "United States",
     "region": "",
     "subregion": "",
     "tags": [
@@ -14184,6 +14189,46 @@
   },
   {
     "source": "plugandplay",
+    "name": "Prodrone",
+    "description": "Prodrone is an industrial and commercial drone system manufacturer and retailer.",
+    "logo": "",
+    "website": "https://www.prodrone.com",
+    "location": "Japan",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/prodronejp",
+      "twitter": "https://x.com/prodronejp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tokyo",
+      "state_province": "Japan",
+      "country": "Japan"
+    },
+    "id": "plugandplay-prodrone",
+    "country": "Japan",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "plugandplay",
     "name": "UsideU",
     "description": "UsideU is developing and providing service robots in which people and robots collaborate.",
     "logo": "",
@@ -14216,6 +14261,47 @@
       "country": "Japan"
     },
     "id": "plugandplay-usideu",
+    "country": "Japan",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "plugandplay",
+    "name": "Eight Knot",
+    "description": "Eight Knot designs and develops autonomous navigation system for water mobility using robotics and AI.",
+    "logo": "",
+    "website": "https://8kt.jp/",
+    "location": "Japan",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Robotics"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/8kt",
+      "twitter": "https://x.com/8ktjp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tokyo",
+      "state_province": "Japan",
+      "country": "Japan"
+    },
+    "id": "plugandplay-eight-knot",
     "country": "Japan",
     "alsoIn": [],
     "tagsVia": "description",
@@ -14437,6 +14523,95 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "plugandplay",
+    "name": "Hivebotics Pte Ltd",
+    "description": "Autonomous commercial bathroom cleaning robots",
+    "logo": "",
+    "website": "https://www.hivebotics.tech",
+    "location": "Singapore",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Singapore",
+      "state_province": "",
+      "country": "Singapore"
+    },
+    "id": "plugandplay-hivebotics-pte-ltd-hivebotics-tech",
+    "firstSeen": "2026-12-04",
+    "country": "Singapore",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "sameAs": [
+      "plugandplay-hivebotics-pte-ltd-hivebotics-tech-2"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "plugandplay",
+    "name": "Hivebotics Pte Ltd",
+    "description": "Develops robots that clean toilets in commercial buildings.",
+    "logo": "",
+    "website": "https://www.hivebotics.tech",
+    "location": "Singapore",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tokyo",
+      "state_province": "Japan",
+      "country": "Singapore"
+    },
+    "id": "plugandplay-hivebotics-pte-ltd-hivebotics-tech-2",
+    "firstSeen": "2026-12-04",
+    "country": "Singapore",
+    "descriptionOriginal": "商業施設向けトイレ清掃ロボットを開発する企業",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "sameAs": [
+      "plugandplay-hivebotics-pte-ltd-hivebotics-tech"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15110,10 +15285,11 @@
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/in/harpreetwalia/",
+      "linkedin": "",
       "twitter": "https://twitter.com/preemadonna",
       "facebook": "https://facebook.com/hello.preemadonna",
-      "crunchbase": "https://www.crunchbase.com/organization/preemadonna"
+      "crunchbase": "https://www.crunchbase.com/organization/preemadonna",
+      "person": "https://www.linkedin.com/in/harpreetwalia/"
     },
     "extra": {
       "country": "United States"
@@ -24602,8 +24778,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 24,
-      "times": 4
+      "chance": 23,
+      "times": 3.9
     }
   },
   {
@@ -24949,8 +25125,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8
+      "chance": 9,
+      "times": 1.6
     }
   },
   {
@@ -25277,8 +25453,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 24,
-      "times": 4
+      "chance": 21,
+      "times": 3.7
     }
   },
   {
@@ -25764,8 +25940,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
-      "times": 2.3
+      "chance": 15,
+      "times": 2.5
     }
   },
   {
@@ -26234,7 +26410,7 @@
     "logo": "",
     "website": "https://www.saia.tech/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190101308",
-    "location": "EDE, Netherlands",
+    "location": "Ede, Netherlands",
     "region": "",
     "subregion": "",
     "tags": [
@@ -26305,8 +26481,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 1.8
+      "chance": 9,
+      "times": 1.6
     }
   },
   {
@@ -27053,7 +27229,7 @@
     "logo": "",
     "website": "https://www.curifylabs.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/190157849",
-    "location": "Helsinski, Finland",
+    "location": "Helsinki, Finland",
     "region": "",
     "subregion": "",
     "tags": [
@@ -27250,8 +27426,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 18,
-      "times": 3
+      "chance": 15,
+      "times": 2.6
     }
   },
   {
@@ -27711,7 +27887,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 28,
+      "chance": 27,
       "times": 4.7
     }
   },
@@ -28009,7 +28185,12 @@
         "amountEur": 205322,
         "url": "https://cordis.europa.eu/project/id/826276"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.5
+    }
   },
   {
     "source": "eic",
@@ -28246,7 +28427,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 33,
-      "times": 5.6
+      "times": 5.7
     }
   },
   {
@@ -28909,8 +29090,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 1.9
+      "chance": 10,
+      "times": 1.8
     }
   },
   {
@@ -30165,7 +30346,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
+      "chance": 10,
       "times": 1.8
     }
   },
@@ -32064,7 +32245,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 17,
-      "times": 2.8
+      "times": 2.9
     }
   },
   {
@@ -34829,7 +35010,7 @@
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/829983",
-    "location": "SKI, Norway",
+    "location": "Ski, Norway",
     "region": "",
     "subregion": "",
     "tags": [
@@ -36061,7 +36242,7 @@
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/849921",
-    "location": "Tel-Aviv, Israel",
+    "location": "Tel Aviv, Israel",
     "region": "",
     "subregion": "",
     "tags": [
@@ -36409,7 +36590,7 @@
     "logo": "",
     "website": "",
     "sourceUrl": "https://cordis.europa.eu/project/id/849296",
-    "location": "EGA, Denmark",
+    "location": "Ega, Denmark",
     "region": "",
     "subregion": "",
     "tags": [
@@ -37053,8 +37234,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.1
+      "chance": 11,
+      "times": 1.9
     }
   },
   {
@@ -40393,7 +40574,12 @@
         "amountEur": 344850,
         "url": "https://cordis.europa.eu/project/id/101007322"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.7
+    }
   },
   {
     "source": "eic",
@@ -40876,7 +41062,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.6
+      "times": 1.7
     }
   },
   {

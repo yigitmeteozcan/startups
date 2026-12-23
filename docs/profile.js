@@ -130,7 +130,7 @@ window.Profile = (() => {
     const pipe = onPipe && h("button", { type: "button", class: "link-btn", "data-tip": "pipeline" }, "Add to pipeline");
     if (pipe) pipe.addEventListener("click", () => onPipe(c));
     const links = [
-      extLink(N.site(c).url, N.site(c).label, { title: N.site(c).about || null }), extLink(soc.linkedin, /\/in\//.test(soc.linkedin) ? "LinkedIn (a person)" : "LinkedIn"), extLink(soc.twitter, "X"), extLink(soc.post, "A post about it"), extLink(soc.crunchbase, "Crunchbase"), extLink(soc.github, "GitHub"),
+      extLink(N.site(c).url, N.site(c).label, { title: N.site(c).about || null }), extLink(soc.linkedin, "LinkedIn"), extLink(soc.person, "LinkedIn (a person)"), extLink(soc.twitter, "X"), extLink(soc.post, "A post about it"), extLink(soc.crunchbase, "Crunchbase"), extLink(soc.github, "GitHub"),
       N.hello(c) && emailButton(`Write to ${c.contactEmail}`, () => N.hello(c), "link-btn", { title: "The general address on its own website" }),
       extLink(c.sourceUrl, `${N.accelerator(c.source)} page`), share, pipe || h("a", { href: `./?${new URLSearchParams({ ids: c.id, pipe: 1 })}` }, "Add to pipeline"),
     ].filter(Boolean);

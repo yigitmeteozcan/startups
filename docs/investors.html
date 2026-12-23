@@ -31,6 +31,8 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="whole.js" defer></script>
+<script src="basket.js" defer></script>
 <script src="export.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="regions.js" defer></script>
@@ -91,7 +93,7 @@
         <option value="365">Last 12 months</option>
       </select></div>
     <div class="field"><label for="sort">Sort</label>
-      <select id="sort"><option value="">Sort: best fit</option><option value="rounds">Most deals</option><option value="last">Latest deal</option><option value="name">Name: A → Z</option></select></div>
+      <select id="sort"><option value="">Sort: best fit</option><option value="active">Busiest, last 12 months</option><option value="next">Startups raise again most</option><option value="rounds">Most deals</option><option value="last">Latest deal</option><option value="name">Name: A → Z</option></select></div>
     <div class="toggles"><button type="button" class="btn btn-link" id="reset">Reset filters</button></div>
   </div>
 </header>
@@ -99,7 +101,7 @@
 <main class="wrap">
   <div class="view-row" id="brief-row" hidden><button type="button" class="place-pill" id="brief-pill" aria-label="Clear thesis"></button></div>
   <div class="toolbar">
-    <div class="toolbar-left"><span class="count" id="count" role="status" aria-live="polite"></span><button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button></div>
+    <div class="toolbar-left"><span id="near"></span><span class="count" id="count" role="status" aria-live="polite"></span><button type="button" class="btn-more" id="btn-select" aria-haspopup="menu" aria-expanded="false" disabled>Select</button></div>
     <div class="toolbar-actions"><button type="button" class="btn btn-ink" id="btn-card" aria-haspopup="dialog" disabled>Get your fund’s card</button><button type="button" class="btn" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button></div>
   </div>
   <div class="list" id="results" tabindex="-1"><div class="loading">Loading investors…</div></div>
@@ -114,7 +116,7 @@
   </div>
   <p>
     Counted from public rounds in the <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), for investors with three or more.
-    It is a track record in Europe since 2024, not the fund’s own words: deals elsewhere, or never announced, are missing. “Usual round” is the median size of the whole round, not the fund’s ticket. ·
+    It is a track record in Europe since 2024, not the fund’s own words: deals elsewhere, or never announced, are missing. “Usual round” is the median size of the whole round, not the fund’s ticket. “Raised another round” counts the startups it first backed over a year ago: a round abroad or in silence is not seen. Home, founding year and website of the best known ones: <a href="https://www.wikidata.org/">Wikidata</a> (CC0). ·
     <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funds.json">JSON</a>
   </p>
 </footer>

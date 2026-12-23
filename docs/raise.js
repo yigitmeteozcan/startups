@@ -99,6 +99,7 @@
   function how() {
     const t = data.test;
     bars($("test"), [...t.days.map((d) => [fmt(d.date, { day: undefined }), d.hits, `${d.hits} of ${d.of}`]), ["All startups", t.usual, `${t.usual} of 100`, true]], Math.max(...t.days.map((d) => d.hits)));
+    $("pairs").textContent = t.pairs ? `Take one startup that raised and one that did not: the list has the right one higher up ${Math.round(t.pairs)} times out of 100. A coin gets 50. So it is a hint where to look first, not a promise.` : "";
     bars($("sectors"), data.sectors.slice(0, 12).map((s) => [s.sector, s.within18Months, `${Math.round(s.within18Months)}%`]), data.sectors[0].within18Months);
     const rec = data.record.at(-1);
     const hits = data.record.flatMap((x) => x.hits);
@@ -155,6 +156,7 @@
   const NEWEST = [["Company", (x) => x.name], ["Description", (x) => x.description], ["Program", (x) => x.program], ["Country", (x) => x.country], ["Sectors", (x) => x.themes.join(", ")], ["Link", page_]];
   const pick = window.Export.list({
     page: "raise", file: () => `raise-radar-${iso(today())}`, key: (x) => x.id || x.company,
+    card: (x) => (x.company ? { name: x.company, about: `${x.chance}% chance of a new round within six months (our estimate)`, country: x.country, city: x.city, sector: x.sectors, raised: x.last.date, amountEur: x.last.amountEur, from: "Raise radar", link: page_(x) || x.url, id: x.id } : { name: x.name, about: x.description, country: x.country, sector: x.themes, from: x.program, link: page_(x), id: x.id }),
     list: () => list, shown: () => list.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => (tab === "next" ? NEXT : NEWEST),
     save: (items) => { const ids = items.map((x) => x.id).filter(Boolean); marks.setMany("saved", ids, true); return ids.length; },
     line: (x) => (x.company ? `${x.company}${x.country ? ` (${x.country})` : ""}: ${x.chance}% chance of a new round within six months` : `${x.name}: ${x.description}`),
@@ -165,7 +167,7 @@
   document.addEventListener("click", (e) => {
     const b = e.target instanceof Element && e.target.closest("[data-tab], [data-sector], [data-phase]");
     if (!b || !data) return;
-    if ("tab" in b.dataset) { if (tab !== b.dataset.tab) pick.clear(); tab = b.dataset.tab; }
+    if ("tab" in b.dataset) { tab = b.dataset.tab; }
     else if ("sector" in b.dataset) sector = sector === b.dataset.sector ? "" : b.dataset.sector;
     else phase = b.dataset.phase;
     apply();

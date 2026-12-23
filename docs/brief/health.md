@@ -1,6 +1,6 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 14:38 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 16:31 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -39,12 +39,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **Biorce** (Barcelona, Spain): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
-- **Vitestro** (Utrecht, Netherlands): 18% chance of a new round within 6 months, 3 times the usual. Last: Series B, €60M, 2026-03-10. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-vitestro) · [source](https://funding.tech.eu/deals/C8465AC2-820F-46BF-8236-C9B45D403461)
-- **Basecamp Research** (London, United Kingdom): 17% chance of a new round within 6 months, 3 times the usual. Last: Series C, €123M, 2026-09-23. [source](https://funding.tech.eu/deals/D01E5DE7-E725-430E-A08F-0AEAD777D627)
-- **NUCLIDIUM** (Zurich, Switzerland): 16% chance of a new round within 6 months, 2.8 times the usual. Last: Series B, €29M, 2026-05-29. [source](https://funding.tech.eu/deals/90011673-D293-4C16-8F46-1A60C7369BD9)
-- **Leyden Labs** (Amsterdam, Netherlands): 14% chance of a new round within 6 months, 2.4 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
-- And 12 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Biorce** (Barcelona, Spain): 21% chance of a new round within 6 months, 3.6 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
+- **Isomorphic Labs** (London, United Kingdom): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series C, €4.6B, 2026-11-17. [source](https://funding.tech.eu/deals/3937DF6E-16CF-402E-A4C6-BF2B3B35A60E)
+- **Neko Health** (Stockholm, Sweden): 20% chance of a new round within 6 months, 3.4 times the usual. Last: Series C, €614M, 2026-07-15. [source](https://funding.tech.eu/deals/524ACCA2-21E7-4C23-81B0-FBCCF5DACFEC)
+- **Basecamp Research** (London, United Kingdom): 18% chance of a new round within 6 months, 3 times the usual. Last: Series C, €123M, 2026-09-23. [source](https://funding.tech.eu/deals/D01E5DE7-E725-430E-A08F-0AEAD777D627)
+- **Leyden Labs** (Amsterdam, Netherlands): 15% chance of a new round within 6 months, 2.7 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
+- And 14 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

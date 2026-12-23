@@ -65,9 +65,24 @@ function latinName(c, names = NAMES) {
   if (c.formerNames && !c.formerNames.length) delete c.formerNames;
 }
 
+// Towns the portfolios misspell, or spell in two ways: one name, so they are found together.
+const TOWNS = new Map(Object.entries({
+  'San Fransisco': 'San Francisco', Sunnvale: 'Sunnyvale', Okmoes: 'Okemos', Helsinski: 'Helsinki', Tallinna: 'Tallinn', Guijon: 'Gijon', Horshholm: 'Horsholm',
+  'Kefar Saba': 'Kfar Saba', 'Kfar Sava': 'Kfar Saba', Herzeliya: 'Herzliya', Misgrav: 'Misgav', 'Tel-Aviv': 'Tel Aviv', Rechovot: 'Rehovot', 'Ramat Gam': 'Ramat Gan',
+}));
+// A place in capitals (GREAT BARRINGTON, UNITED KINGDOM), but not a short name (USA, NYC).
+const LOUD = /^[A-Z][A-Z0-9 -]{2,}$/, SHORT = /^(USA|UAE|NYC|UWI|UBC|MIT|[A-Z]{2,3} [A-Z]{2,3})$/;
+// A programme or a region in the place of a sector: it stays on the record as `extra.track`.
+const TRACK = /^(Global Overseas Acceleration & Learning \(GOAL\)|Continental Europe \(Amsterdam\/Berlin\))$/;
+
 function correct(companies) {
   for (const c of companies) {
     latinName(c);
+    const town = String(c.location || '').split(',')[0];
+    if (LOUD.test(town) && !SHORT.test(town)) c.location = town.toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()) + c.location.slice(town.length);
+    if (TOWNS.has(town)) c.location = TOWNS.get(town) + c.location.slice(town.length);
+    const track = (c.tags || []).find((t) => TRACK.test(t));
+    if (track) { c.tags = c.tags.filter((t) => t !== track); c.extra = { ...c.extra, track }; }
     for (const x of byId.get(c.id) || []) {
       const [social, k] = x.field.split('.'); // "social.linkedin"
       const at = k ? (c[social] = { ...c[social] }) : c, field = k || x.field;

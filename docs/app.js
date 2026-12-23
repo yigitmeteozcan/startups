@@ -65,12 +65,12 @@
   // Ticked startups, with the bar at the bottom.
   const pick = window.Export.picker({
     page: "startups", results: [$("results"), $("inbox")], key: (c) => c.__uid,
-    list: () => filtered, shown: () => shownNow(), shownAs: () => (view === "list" ? "This page" : `The first ${PER_PAGE}`), waiting: () => Boolean(partial), said: (n) => amountText(n, passedHidden),
+    list: () => filtered, all: () => companies, shown: () => shownNow(), card: (c) => ({ ...window.Basket.startup(c), from: [c.source, ...(c.alsoIn || [])].map(sourceLabel).join("; ") }), shownAs: () => (view === "list" ? "This page" : `The first ${PER_PAGE}`), waiting: () => Boolean(partial), said: (n) => amountText(n, passedHidden),
     changed: () => { syncPageCheckbox(); updateToolbar(); if (onlyTicked && !selected.size) apply(); },
     actions: [
       { label: "Save", run: () => markAll("saved") },
       { label: "Add to pipeline", run: () => $("btn-pipe").click() },
-      { label: "Export", cls: "btn-ink", run: () => $("btn-export").click() },
+      { label: "Export", cls: "btn-ink", run: () => pick.exportAll(exportHere) },
     ],
     more: () => {
       const list = exportData();
@@ -643,7 +643,13 @@
   // ── Inbox ───────────────────────────────────────────────────────────────────
   let pushed = false; // on a phone, "Back" closes the open startup
   const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isRaising", "May raise soon"], ["isFunded", "Raised past year"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
+  // The visitor's own country, as a folder of its own.
+  let nearCount = 0;
+  if (UI.here) UI.near().then((n) => { nearCount = n ? n.startups : 0; if (nearCount && inbox && view === "inbox") inbox.boxes(); });
+  const atHome = () => !!UI.here && $("country").value === UI.here;
   function setBox(id) {
+    if (id === "near") { UI.visit(`./?${new URLSearchParams({ country: UI.here })}`); return; }
+    if (atHome()) $("country").value = "";
     for (const f of FLAGS) setFlag(f, f === id);
     mine = id === "saved" || id === "passed" ? id : "";
     ids = null;
@@ -654,9 +660,10 @@
     const byId = (id) => companies.find((c) => c.id === id) || null;
     inbox ||= window.Inbox($("inbox"), {
       boxes: () => {
-        const on = FLAGS.filter((f) => flags[f]);
+        const on = FLAGS.filter((f) => flags[f]), home = atHome();
         return [
-          ...BOXES.filter(([id]) => !id || boxCounts[id]).map(([id, label]) => ({ id, label, count: id ? boxCounts[id] : partial ? partial.startups : boxCounts[""], on: !mine && !ids && (id ? on.length === 1 && on[0] === id : !on.length) })),
+          ...BOXES.filter(([id]) => !id || boxCounts[id]).map(([id, label]) => ({ id, label, count: id ? boxCounts[id] : partial ? partial.startups : boxCounts[""], on: !mine && !ids && !home && (id ? on.length === 1 && on[0] === id : !on.length) })),
+          ...(nearCount > 9 ? [{ id: "near", label: UI.here, count: nearCount, on: home && !mine && !ids && !on.length, group: "Near you" }] : []),
           { id: "saved", label: "Saved", count: UI.marks.count("saved"), on: mine === "saved", group: "Yours" },
           { id: "passed", label: "Passed", count: UI.marks.count("passed"), on: mine === "passed", group: "Yours" },
         ];
@@ -760,7 +767,7 @@
     const soc = c.social || {};
     const socialLinks = [
       extLink(StartupNote.site(c).url, StartupNote.site(c).label, StartupNote.site(c).about || `${c.name}: website`),
-      extLink(soc.linkedin, /\/in\//.test(soc.linkedin) ? "LinkedIn (a person)" : "LinkedIn", `${c.name} on LinkedIn`),
+      extLink(soc.linkedin, "LinkedIn", `${c.name} on LinkedIn`), extLink(soc.person, "LinkedIn (a person)", `A person at ${c.name} on LinkedIn`),
       extLink(soc.twitter, "X", `${c.name} on X (Twitter)`),
       extLink(soc.crunchbase, "Crunchbase", `${c.name} on Crunchbase`),
     ].filter(Boolean);
@@ -851,7 +858,7 @@
     $("btn-pipe").disabled = !hasData;
     $("btn-export").disabled = $("btn-tools").disabled = !hasData;
     $("btn-tools").textContent = view !== "inbox" ? "Select, export" : n > 0 ? `Export ${n.toLocaleString("en")}` : "Export"; // the inbox has its boxes in the window
-    $("btn-export").replaceChildren(h("span", {}, "Export", ...(!hasData ? [] : n > 0 ? [` ${n.toLocaleString("en")} selected`] : filtered.length > 1 ? [" all ", amount(filtered.length, passedHidden)] : [])));
+    $("btn-export").replaceChildren(h("span", {}, "Export", ...(!hasData ? [] : n > 0 ? [` ${(n + pick.others()).toLocaleString("en")} selected`] : filtered.length > 1 ? [" all ", amount(filtered.length, passedHidden)] : [])));
     const scope = n > 0 ? `${n.toLocaleString("en")} selected` : `all ${filtered.length.toLocaleString("en")} shown`;
     $("btn-pipe").title = `Send ${scope} to Google Sheets, Airtable, Notion or monday.com`;
     $("btn-export").title = `Excel, CSV, JSON or copy: ${scope}, with the columns you want`;
@@ -974,13 +981,14 @@
     ["money", "Money", ["Name", "Website", "Country", "Stage", "Last Round", "Last Round Date", "Last Round (EUR)", "Round Investors", "Total Raised (USD)", "Team Size", "Status"]],
   ];
   const firstLine = (s) => { const t = String(s || "").replace(/\s+/g, " ").trim(), m = /^.{20,160}?[.!?](?=\s|$)/.exec(t); return m ? m[0] : t.length > 160 ? `${t.slice(0, 157).replace(/\s+\S*$/, "")}…` : t; };
-  $("btn-export").addEventListener("click", () => window.Export.open({
-    page: "startups", file: `startups-${fileLabel()}`, columns: COLUMNS, presets: PRESETS, people, ready: Whole.whole,
+  $("btn-export").addEventListener("click", () => (selected.size ? pick.exportAll(exportHere) : exportHere()));
+  const exportHere = () => window.Export.open({
+    page: "startups", also: pick.others() ? [[`Everything you selected (${(selected.size + pick.others()).toLocaleString("en")})`, () => pick.everything(exportHere)]] : null, file: `startups-${fileLabel()}`, columns: COLUMNS, presets: PRESETS, people, ready: Whole.whole,
     picked: selected.size ? exportData() : null, all: filtered, pickThem: () => pick.start(),
     send: { label: "send them to Google Sheets, Airtable, Notion or monday", run: (list) => sendThese(list, `${plural(list.length, "startup", "startups")}, one row each`) },
     line: (c) => [`${c.name}${c.country ? ` (${c.country})` : ""}`, [firstLine(c.description), c.website].filter(Boolean).join(" ")].filter(Boolean).join(": "),
     links: [["Only the websites", (c) => [c.website]], ["Only the founders’ LinkedIn pages", (c) => people(c).map((f) => f.linkedin)], ["Only the companies’ LinkedIn pages", (c) => [c.social?.linkedin]]],
-  }));
+  });
 
   function fileLabel() {
     const s = state();

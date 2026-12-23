@@ -5,12 +5,19 @@
 // counts: "sold to Apple", "turned down Google" and "backed by the founders of
 // Stripe" name the same companies and mean something else. What was read is kept
 // next to each name, so everybody can check it.
+//
+// Accelerator pages say little about Turkey: nobody there writes "ex-Peak". Those
+// founders come from startup news, one by one, in src/data/mafias.json: who, from
+// where, and the article that says so.
 
 const fs = require('fs');
 const path = require('path');
+const PRESS = require('./data/mafias.json');
 
-// slug, name shown, and how it is written. Names that are also everyday words
-// (Square, Notion, Ramp) only count in a sentence about work, like all others.
+// slug, name shown, how it is written, and its country if it is not a world-wide
+// name. Names that are also everyday words (Square, Notion, Ramp) only count in a
+// sentence about work, like all others; without a spelling ("King", "Insider") a
+// name is not looked for in the bios at all, only taken from the news.
 const PLACES = [
   ['google', 'Google', 'Google(?! DeepMind)(?:X| X| Brain| Research| Cloud| Maps| Search| Ads| Assistant| AI)?|YouTube|Alphabet'],
   ['meta', 'Meta (Facebook)', 'Meta(?: AI)?|Facebook(?: AI)?|Instagram|WhatsApp|Oculus'],
@@ -75,7 +82,61 @@ const PLACES = [
   ['citadel', 'Citadel', 'Citadel'],
   ['jane-street', 'Jane Street', 'Jane Street'],
   ['two-sigma', 'Two Sigma', 'Two Sigma'],
-].map(([slug, name, written]) => ({ slug, name, re: new RegExp(`(?<![\\w.&]|\\bNot )(?<!(?<!\\b[Ee][Xx])-)(?:${written})(?![\\w-]|\\.(?:com|org|io|ai)\\b|['’]s?\\s+(?:founders?|investors?|former|competitors?)|\\s(?:for|of)\\s(?!\\d))`, 'g') }));
+  ['deloitte', 'Deloitte', 'Deloitte'],
+  ['accenture', 'Accenture', 'Accenture'],
+  ['pwc', 'PwC', 'PwC|PWC'],
+  ['ey', 'EY', 'EY|Ernst (?:&|and) Young'],
+  ['kpmg', 'KPMG', 'KPMG'],
+  ['blackrock', 'BlackRock', 'BlackRock|Blackrock'],
+  ['blackstone', 'Blackstone', 'Blackstone'],
+  ['barclays', 'Barclays', 'Barclays'],
+  ['citi', 'Citi', 'Citi(?:bank|group)?'],
+  ['ubs', 'UBS', 'UBS'],
+  ['adobe', 'Adobe', 'Adobe(?: Research)?'],
+  ['twitch', 'Twitch', 'Twitch'],
+  ['roblox', 'Roblox', 'Roblox'],
+  ['datadog', 'Datadog', 'Datadog'],
+  ['cloudflare', 'Cloudflare', 'Cloudflare'],
+  ['confluent', 'Confluent', 'Confluent'],
+  ['atlassian', 'Atlassian', 'Atlassian'],
+  ['slack', 'Slack', 'Slack'],
+  ['asana', 'Asana', 'Asana'],
+  ['hubspot', 'HubSpot', 'HubSpot|Hubspot'],
+  ['github', 'GitHub', 'GitHub|Github'],
+  ['retool', 'Retool', 'Retool'],
+  ['gusto', 'Gusto', 'Gusto'],
+  ['affirm', 'Affirm', 'Affirm'],
+  ['flexport', 'Flexport', 'Flexport'],
+  ['yelp', 'Yelp', 'Yelp'],
+  ['walmart', 'Walmart', 'Walmart'],
+  ['revolut', 'Revolut', 'Revolut'],
+  ['n26', 'N26', 'N26'],
+  ['rappi', 'Rappi', 'Rappi'],
+  ['delivery-hero', 'Delivery Hero', 'Delivery Hero'],
+  ['cern', 'CERN', 'CERN'],
+  ['lockheed-martin', 'Lockheed Martin', 'Lockheed(?: Martin)?'],
+  ['zynga', 'Zynga', 'Zynga'],
+  ['king', 'King (Candy Crush)', ''],
+  ['applovin', 'AppLovin', 'AppLovin'],
+  ['peak', 'Peak', 'Peak Games', 'Turkey'],
+  ['dream-games', 'Dream Games', 'Dream Games', 'Turkey'],
+  ['gram-games', 'Gram Games', 'Gram Games', 'Turkey'],
+  ['good-job-games', 'Good Job Games', 'Good Job Games', 'Turkey'],
+  ['rollic', 'Rollic', 'Rollic', 'Turkey'],
+  ['codeway', 'Codeway', 'Codeway', 'Turkey'],
+  ['ace-games', 'Ace Games', 'Ace Games', 'Turkey'],
+  ['bigger-games', 'Bigger Games', 'Bigger Games', 'Turkey'],
+  ['agave-games', 'Agave Games', 'Agave Games', 'Turkey'],
+  ['fugo', 'Fugo', 'Fugo Games', 'Turkey'],
+  ['yemeksepeti', 'Yemeksepeti', 'Yemek ?[Ss]epeti', 'Turkey'],
+  ['trendyol', 'Trendyol', 'Trendyol', 'Turkey'],
+  ['getir', 'Getir', 'Getir', 'Turkey'],
+  ['hepsiburada', 'Hepsiburada', 'Hepsiburada', 'Turkey'],
+  ['insider', 'Insider', '', 'Turkey'],
+  ['iyzico', 'iyzico', '[iI]yzico', 'Turkey'],
+  ['bitaksi', 'BiTaksi', 'BiTaksi', 'Turkey'],
+  ['udemy', 'Udemy', 'Udemy'],
+].map(([slug, name, written, country]) => ({ slug, name, country, re: !written ? null : new RegExp(`(?<![\\w.&]|\\bNot )(?<!(?<!\\b[Ee][Xx])-)(?:${written})(?![\\w-]|\\.(?:com|org|io|ai)\\b|['’]s?\\s+(?:founders?|investors?|former|competitors?)|\\s(?:for|of)\\s(?!\\d))`, 'g') }));
 
 // Between "at" and the name stand only other names, places and joining words:
 // "at Convoy, Google and Stripe", "at companies like Tesla".
@@ -100,6 +161,7 @@ function workedAt(bio, startup = '') {
   const out = new Map();
   for (const line of sentences(bio)) {
     for (const { slug, name, re } of PLACES) {
+      if (!re) continue;
       if (out.has(slug) && !out.get(slug).intern) continue;
       if (startup && [plain(name), slug].includes(plain(startup))) continue; // the startup itself
       for (const m of line.matchAll(re)) {
@@ -128,23 +190,59 @@ const over = (c) => (c.status === 'inactive' ? 'Closed' : c.status === 'public' 
 function onePerPerson(people) {
   const by = new Map();
   for (const p of people) {
-    const key = p.linkedin ? plain(p.linkedin.replace(/^.*\/in\//i, '')) : `${plain(p.name)}|${p.id}`;
+    // From the news the name has to do: two articles mean the same person by it.
+    const key = p.linkedin ? plain(p.linkedin.replace(/^.*\/in\//i, '')) : `${plain(p.name)}|${p.by ? 'news' : p.id}`;
     const first = by.get(key);
     if (!first) { by.set(key, p); continue; }
-    if (first.id !== p.id && !(first.also || []).some((x) => x.id === p.id)) (first.also ||= []).push({ id: p.id, startup: p.startup, year: p.year });
+    const same = (x) => (x.id && p.id ? x.id === p.id : plain(x.startup) === plain(p.startup));
+    if (!same(first) && !(first.also || []).some(same)) (first.also ||= []).push({ ...(p.id ? { id: p.id } : {}), startup: p.startup, year: p.year });
     for (const a of p.at) {
       const i = first.at.findIndex((x) => x.slug === a.slug);
       if (i < 0) first.at.push(a);
-      else if (first.at[i].intern && !a.intern) first.at[i] = a;
+      else if ((first.at[i].intern && !a.intern) || (first.at[i].team && !a.team)) first.at[i] = a;
     }
   }
   // Their own earlier startup is no place they worked at.
   return [...by.values()].map((p) => (p.also ? { ...p, at: p.at.filter((a) => !p.also.some((x) => plain(x.startup) === a.slug)) } : p)).filter((p) => p.at.length);
 }
 
+const newest = (rounds) => (rounds || []).filter((r) => r.date).sort((a, b) => (a.date < b.date ? 1 : -1));
+// The last round we know, and what became of the startup: for a first look.
+function facts(c, rounds) {
+  const last = newest(rounds)[0];
+  return {
+    ...(c && c.website ? { website: c.website } : {}),
+    ...(c && c.teamSize ? { size: Number(c.teamSize) } : {}),
+    ...(c && c.isHiring && !over(c) ? { hiring: true } : {}),
+    ...(last ? { round: { date: last.date, ...(last.stage ? { stage: last.stage } : {}), ...(last.amountEur ? { eur: last.amountEur } : {}), ...(last.url ? { url: last.url } : {}) } } : {}),
+  };
+}
+
+const fold = (s) => cleaned(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/[^a-z0-9]/g, '');
+
+// Founders from the news, one line for each. `team`: the article says it of the
+// founders together, not of this one.
+function fromNews(companies, funding, press) {
+  const byId = new Map(companies.map((c) => [c.id, c]));
+  const out = [];
+  for (const s of press.startups) {
+    const c = s.id && byId.get(s.id);
+    const rounds = c && c.rounds && c.rounds.length ? c.rounds : funding.filter((r) => fold(r.company) === fold(s.funding || s.startup) && (!r.country || r.country === s.country));
+    const row = { startup: c ? c.name : s.startup, ...(c ? { id: c.id } : {}), what: s.what, year: s.year || null, ...(s.country ? { country: s.country } : {}), ...(c && over(c) ? { over: over(c) } : {}) };
+    const more = { ...facts({ ...(c || {}), website: s.website || (c && c.website) }, rounds), by: { name: s.source, url: s.url } };
+    const known = c ? c.founders || [] : [];
+    const team = (Array.isArray(s.team) ? s.team : s.team ? known.map((f) => f.name) : []).map((name) => ({ name, team: true }));
+    for (const p of [...(s.people || []), ...team]) {
+      const f = known.find((x) => fold(x.name) === fold(p.name));
+      out.push({ name: p.name, ...(f && f.linkedin ? { linkedin: f.linkedin } : {}), ...row, at: (p.at || s.at).map((slug) => ({ slug, said: p.said || s.said, ...(p.team ? { team: true } : {}) })), ...more });
+    }
+  }
+  return out;
+}
+
 // Everybody of whom it is known, newest startups first.
-function alumni(companies) {
-  const found = [];
+function alumni(companies, { funding = [], press = { startups: [], places: {} } } = {}) {
+  const found = fromNews(companies, funding, press);
   const seen = new Set();
   let read = 0;
   for (const c of companies) {
@@ -156,20 +254,27 @@ function alumni(companies) {
       seen.add(key);
       read++;
       const at = workedAt(f.bio, c.name);
-      if (at.length) found.push({ name: f.name, ...(f.linkedin ? { linkedin: f.linkedin } : {}), id: c.id, startup: c.name, what: short(c.description), year: Number(c.year) || null, ...(c.country ? { country: c.country } : {}), ...(over(c) ? { over: over(c) } : {}), at });
+      if (at.length) found.push({ name: f.name, ...(f.linkedin ? { linkedin: f.linkedin } : {}), id: c.id, startup: c.name, what: short(c.description), year: Number(c.year) || null, ...(c.country ? { country: c.country } : {}), ...(over(c) ? { over: over(c) } : {}), at, ...facts(c, c.rounds) });
     }
   }
   found.sort((a, b) => (b.year || 0) - (a.year || 0) || (a.startup < b.startup ? -1 : a.startup > b.startup ? 1 : 0));
   const people = onePerPerson(found);
-  const places = PLACES.map(({ slug, name }) => {
-    const them = people.filter((p) => p.at.some((x) => x.slug === slug && !x.intern));
-    return { slug, name, founders: them.length, startups: new Set(them.map((p) => p.id)).size, interns: people.filter((p) => p.at.some((x) => x.slug === slug && x.intern)).length };
+  const places = PLACES.map(({ slug, name, country }) => {
+    const from = (test) => people.filter((p) => p.at.some((x) => x.slug === slug && test(x)));
+    const them = from((x) => !x.intern), startups = new Map(them.map((p) => [p.id || plain(p.startup), p]));
+    const said = press.places[slug] || {};
+    return {
+      slug, name, ...(country ? { country } : {}),
+      founders: them.length, startups: startups.size, interns: from((x) => x.intern).length,
+      hiring: [...startups.values()].filter((p) => p.hiring).length, over: [...startups.values()].filter((p) => p.over).length,
+      ...(said.about ? { about: said.about, source: said.source, url: said.url } : {}),
+    };
   }).filter((p) => p.founders).sort((a, b) => b.founders - a.founders || (a.name < b.name ? -1 : 1));
   return { read, places, people };
 }
 
-function writeAlumni(dir, companies) {
-  const data = alumni(companies);
+function writeAlumni(dir, companies, funding = []) {
+  const data = alumni(companies, { funding, press: PRESS });
   const text = `{"read":${data.read},\n"places":${JSON.stringify(data.places)},\n"people":[\n${data.people.map((p) => JSON.stringify(p)).join(',\n')}\n]}\n`;
   fs.writeFileSync(path.join(dir, 'alumni.json'), text);
   return data;

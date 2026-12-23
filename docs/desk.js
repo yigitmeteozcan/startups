@@ -28,36 +28,66 @@
   const date = new Date();
   const calendar = h("span", { class: "cal", "aria-hidden": "true" }, h("i", {}, date.toLocaleDateString("en-GB", { weekday: "short" })), h("b", {}, String(date.getDate())));
   const APPS = {
-    "today.html": ["Today", "today", calendar],
-    "./": ["Startups", "startups", icon("M3.5 13.5 6.6 5h10.8l3.1 8.5V19h-17z", "M3.5 13.5h5l1.4 2.4h4.2l1.4-2.4h5")],
-    "check.html": ["Check", "check", icon("M9.5 6h11M9.5 12h11M9.5 18h11", "m3.2 6 1.3 1.3L7 4.8", "m3.2 12 1.3 1.3L7 10.8", "m3.2 18 1.3 1.3L7 16.8")],
-    "raise.html": ["Radar", "raise", icon("M12 20.5a8.5 8.5 0 1 1 8.5-8.5", "M12 16a4 4 0 1 1 4-4", "M12 12 19 5")],
-    "movers.html": ["Movers", "movers", icon("M4 17.5 10 11l3.6 3.6L20 7.5", "M14.8 7H20.5v5.7")],
-    "projects.html": ["Early", "early", icon("M12 20.5v-9", "M12 13.5c0-3.6-2.4-5.8-7-6 .1 4.2 2.7 6.2 7 6z", "M12 11c0-4 2.5-6.6 7.2-7 .1 4.8-2.6 7.2-7.2 7z")],
-    "scout.html": ["Scout", "scout", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3z")],
-    "thesis.html": ["Thesis", "thesis", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z", "M12 12h.01")],
-    "alumni.html": ["Mafias", "alumni", icon("M9 11.5a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z", "M3 19.5c.4-3.4 2.6-5.2 6-5.2s5.6 1.8 6 5.2", "M15.5 5.4a3 3 0 0 1 0 5.8", "M17.6 14.6c2 .7 3.2 2.3 3.4 4.9")],
-    "investors.html": ["Investors", "investors", icon("M3.5 9.5 12 4l8.5 5.5z", "M6 10v7M10 10v7M14 10v7M18 10v7", "M3.5 20h17")],
-    "funding.html": ["Rounds", "funding", icon("M17 6.8a7 7 0 1 0 0 10.4", "M4 10.5h9.5M4 13.5h8.5")],
-    "events.html": ["Events", "events", icon("M6 21V4", "M6 5h11.5l-2.6 4 2.6 4H6")],
-    "parks.html": ["Parks", "parks", icon("M5 20.5V7l7-3.5V20.5", "M12 9h7v11.5", "M3 20.5h18", "M8 10.5h1M8 14h1M15 12.5h1M15 16h1")],
-    "play.html": ["Play", "play", icon("M5 5h14v14H5z", "m9 12.2 2.2 2.2L15.2 9.8")],
-    "trends.html": ["Trends", "trends", icon("M4 4v16h16", "m7.5 15 3.8-4.8 3 2.8L20 6.5")],
+    "today.html": ["Today", "today", calendar, "What is new about the things you follow"],
+    "./": ["Startups", "startups", icon("M3.5 13.5 6.6 5h10.8l3.1 8.5V19h-17z", "M3.5 13.5h5l1.4 2.4h4.2l1.4-2.4h5"), "Startups from Y Combinator, Techstars and more. Search, filter, export"],
+    "check.html": ["Check", "check", icon("M9.5 6h11M9.5 12h11M9.5 18h11", "m3.2 6 1.3 1.3L7 4.8", "m3.2 12 1.3 1.3L7 10.8", "m3.2 18 1.3 1.3L7 16.8"), "Paste your pipeline: who raised, who closed, who was bought"],
+    "raise.html": ["Radar", "raise", icon("M12 20.5a8.5 8.5 0 1 1 8.5-8.5", "M12 16a4 4 0 1 1 4-4", "M12 12 19 5"), "Who may raise in the next 6 months, with the odds"],
+    "movers.html": ["Movers", "movers", icon("M4 17.5 10 11l3.6 3.6L20 7.5", "M14.8 7H20.5v5.7"), "Who grows this week: GitHub, Hacker News, hiring, FDA"],
+    "projects.html": ["Early", "early", icon("M12 20.5v-9", "M12 13.5c0-3.6-2.4-5.8-7-6 .1 4.2 2.7 6.2 7 6z", "M12 11c0-4 2.5-6.6 7.2-7 .1 4.8-2.6 7.2-7.2 7z"), "Hackathon winners and new launches, before anybody funds them"],
+    "scout.html": ["Scout", "scout", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3z"), "Turn your own ChatGPT or Claude into a scout"],
+    "thesis.html": ["Thesis", "thesis", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z", "M12 12h.01"), "Describe your fund, see the startups that fit"],
+    "alumni.html": ["Mafias", "alumni", icon("M9 11.5a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z", "M3 19.5c.4-3.4 2.6-5.2 6-5.2s5.6 1.8 6 5.2", "M15.5 5.4a3 3 0 0 1 0 5.8", "M17.6 14.6c2 .7 3.2 2.3 3.4 4.9"), "Founders who worked at Palantir, Stripe, Peak and others"],
+    "investors.html": ["Investors", "investors", icon("M3.5 9.5 12 4l8.5 5.5z", "M6 10v7M10 10v7M14 10v7M18 10v7", "M3.5 20h17"), "What each investor backs, how often and at what size"],
+    "funding.html": ["Rounds", "funding", icon("M17 6.8a7 7 0 1 0 0 10.4", "M4 10.5h9.5M4 13.5h8.5"), "Who just raised, how much and from whom"],
+    "events.html": ["Events", "events", icon("M6 21V4", "M6 5h11.5l-2.6 4 2.6 4H6"), "Dates and deadlines, one click to your calendar"],
+    "parks.html": ["Parks", "parks", icon("M5 20.5V7l7-3.5V20.5", "M12 9h7v11.5", "M3 20.5h18", "M8 10.5h1M8 14h1M15 12.5h1M15 16h1"), "Companies inside technoparks in Turkey and the US"],
+    "play.html": ["Play", "play", icon("M5 5h14v14H5z", "m9 12.2 2.2 2.2L15.2 9.8"), "Five startups a day: would you have backed them?"],
+    "trends.html": ["Trends", "trends", icon("M4 4v16h16", "m7.5 15 3.8-4.8 3 2.8L20 6.5"), "Which fields grow and which shrink"],
   };
 
   // ── Dock ────────────────────────────────────────────────────────────────────
   const links = [...bar.querySelectorAll(".mb-nav a")];
-  // The technoparks are in Turkey: near the front for people there, further back for others.
+  // Most of the technoparks are in Turkey: near the front for people there, further back for others.
   const parks = links.findIndex((a) => a.getAttribute("href") === "parks.html");
   if (parks > 2 && window.UI.clock === "Turkey") links.splice(2, 0, ...links.splice(parks, 1));
   const dock = h("nav", { class: "dock", "aria-label": "Sections, as icons" }, links.map((a) => {
-    const [label, cls, pic] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon()];
-    return h("a", { href: a.getAttribute("href"), class: "app", "aria-current": a.getAttribute("aria-current"), title: a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
+    const [label, cls, pic, what] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon(), ""];
+    return h("a", { href: a.getAttribute("href"), class: "app", "aria-current": a.getAttribute("aria-current"), title: what ? `${a.textContent}: ${what}` : a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
   }));
   // Next to the sections, as on a real dock: who makes this.
   dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", "data-full": "", href: "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", "aria-haspopup": "dialog", title: "This is Lite. See what the full Paperfinch does" },
     h("span", { class: "tile tile-pf" }, h("span", { class: "pf-mark", "aria-hidden": "true" })), h("span", { class: "app-name" }, "Full one")));
   document.body.append(dock);
+
+  // Fifteen sections are a lot for somebody new: one window says what each is for.
+  const GROUPS = [
+    ["Find startups", ["./", "projects.html", "alumni.html", "parks.html", "thesis.html"]],
+    ["See what moves", ["today.html", "raise.html", "funding.html", "movers.html", "investors.html", "trends.html"]],
+    ["Save time", ["check.html", "scout.html", "events.html", "play.html"]],
+  ];
+  let inside = null;
+  function showInside() {
+    if (!inside) {
+      const x = h("button", { type: "button", class: "pipe-x", "aria-label": "Close" }, "✕");
+      const tile = (href) => {
+        const a = links.find((l) => l.getAttribute("href") === href), [, cls, pic, what] = APPS[href];
+        return h("a", { class: "in-app", href, "aria-current": a.getAttribute("aria-current") }, h("span", { class: `tile tile-${cls}`, "aria-hidden": "true" }, pic.cloneNode(true)), h("span", {}, h("b", {}, a.textContent), h("small", {}, what)));
+      };
+      inside = h("dialog", { class: "pipe inside", "aria-labelledby": "inside-title" }, x, h("h2", { id: "inside-title" }, "What’s inside"),
+        h("div", { class: "in-groups" }, GROUPS.map(([title, list]) => h("section", {}, h("h3", {}, title), list.map(tile)))));
+      x.addEventListener("click", () => inside.close());
+      inside.addEventListener("click", (e) => { if (e.target === inside || e.target.closest("a")) inside.close(); });
+      document.body.append(inside);
+    }
+    inside.showModal();
+  }
+  const allBtn = h("button", { type: "button", class: "mb-all", "aria-haspopup": "dialog" }, "What’s inside");
+  allBtn.addEventListener("click", showInside);
+  bar.querySelector(".mb-nav").after(allBtn);
+  // On a phone the menu is gone and the row of icons is cut off: all of them behind one, near the front.
+  const allApp = h("button", { type: "button", class: "app app-all", "aria-haspopup": "dialog", title: "What’s inside: every section in one sentence" }, h("span", { class: "tile tile-all" }, icon("M5 5h4.5v4.5H5zM14.5 5H19v4.5h-4.5zM5 14.5h4.5V19H5zM14.5 14.5H19V19h-4.5z")), h("span", { class: "app-name" }, "All"));
+  allApp.addEventListener("click", showInside);
+  dock.children[1].after(allApp);
 
   // How much is new about what somebody follows; nothing is loaded for others.
   const todayApp = dock.querySelector('a[href="today.html"]');
@@ -120,7 +150,9 @@
     ["Hacker News launches", "projects.html?list=launches", "hacker news hn show launches launch products new"],
     ["Early projects: hackathon winners and finalists", "projects.html", "early projects hackathon winners finalists underrated hidden leads github builders side projects"],
     ["Match a fund thesis", "thesis.html", "thesis match fit fund"],
-    ["Founder mafias: ex-Palantir, ex-Stripe, ex-SpaceX", "alumni.html", "founder mafias mafia alumni ex former worked at left palantir stripe spacex google meta facebook amazon apple uber tesla openai deepmind anthropic mckinsey goldman nvidia airbnb coinbase founders background"],
+    ["Founder mafias: ex-Palantir, ex-Stripe, ex-SpaceX, ex-Peak", "alumni.html", "founder mafias mafia alumni ex former worked at left palantir stripe spacex google meta facebook amazon apple uber tesla openai deepmind anthropic mckinsey goldman nvidia airbnb coinbase founders background"],
+    ["Founders who worked at Peak", "alumni.html?from=peak", "ex peak games mafia founders alumni turkey turkish istanbul gaming oyun"],
+    ["Founders who worked at Dream Games", "alumni.html?from=dream-games", "ex dream games royal match mafia founders alumni turkey turkish istanbul"],
     ["Founders who worked at Palantir", "alumni.html?from=palantir", "ex palantir mafia founders alumni"],
     ["Founders who worked at Stripe", "alumni.html?from=stripe", "ex stripe mafia founders alumni"],
     ["Founders who worked at SpaceX", "alumni.html?from=spacex", "ex spacex mafia founders alumni"],
@@ -129,8 +161,9 @@
     ["Funding rounds in Europe", "funding.html", "funding rounds deals raised europe"],
     ["US startups with a new grant", "funding.html?in=us", "us usa america grants sbir sttr nsf seed fund deep tech raised"],
     ["Hackathons, competitions and calls", "events.html", "hackathons events competitions grants calls deadlines apply"],
-    ["Companies in Turkey’s technoparks", "parks.html", "technoparks teknopark teknokent technopark turkey turkish companies odtü itü arı yıldız bilişim vadisi gosb erciyes izmir r&d"],
-    ["Young companies in Turkey’s technoparks", "parks.html?young=1", "teknopark teknokent incubator kuluçka young startups turkey"],
+    ["Companies in technoparks", "parks.html", "technoparks teknopark teknokent technopark turkey turkish companies odtü itü arı yıldız bilişim vadisi gosb erciyes izmir r&d"],
+    ["Research parks in the US", "parks.html?country=United+States", "technoparks usa america illinois cummings huntsville florida research park incubator companies"],
+    ["Young companies in Turkey’s technoparks", "parks.html?country=Turkey&young=1", "teknopark teknokent incubator kuluçka young startups turkey"],
     ["Trends", "trends.html", "trends charts statistics numbers insights share"],
     ["This week, ready to post", "today.html?post=1", "week digest newsletter linkedin post"],
     ["The free API and downloads", `${GITHUB}#-apis`, "api json csv excel download data developers"],

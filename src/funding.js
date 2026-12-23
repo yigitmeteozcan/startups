@@ -27,6 +27,12 @@ const { writeRounds } = require('./lean');
 
 const START = '2024-01-01';
 const LOOKUPS = Number(process.env.FUNDING_LOOKUPS || 150);
+
+// A new firm can take over the address or the name of an older one. Looked up one
+// by one: the rounds of this company at Tech.eu are not those of these startups.
+const NOT_THEIRS = require('./data/not-their-rounds.json').flatMap((x) => x.ids.map((id) => [x.company.slice(0, 8).toLowerCase(), id]));
+// company: its id at Tech.eu, or the address of its page there, which ends in the id's first part.
+const theirs = (company, id) => !NOT_THEIRS.some(([c, i]) => i === id && (String(company).toLowerCase().startsWith(c) || String(company).toLowerCase().endsWith(`-${c}`)));
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 
 function readJson(file, fallback) {
@@ -254,7 +260,7 @@ async function syncFunding(companies, { rounds = [], state = emptyState(), clien
   const byId = new Map(companies.map((c) => [c.id, c]));
   for (const r of list) {
     const domain = state.lookups[r.companyId];
-    const ours = withTwins((domain && index.byDomain.get(domain)) || [], byId);
+    const ours = withTwins((domain && index.byDomain.get(domain)) || [], byId).filter((c) => theirs(r.companyId, c.id));
     const link = domain && state.linked[domain];
     if (link && !link.rounds.some((x) => x.id === r.id)) {
       link.rounds.push({ id: r.id, ...slim(r) });
@@ -283,6 +289,7 @@ function applyFunding(companies, state) {
   for (const [domain, l] of Object.entries(linked)) {
     if (!l.rounds.length) continue;
     for (const c of withTwins(byDomain.get(domain) || [], byId)) {
+      if (!theirs(l.url, c.id)) continue;
       // Money raised years before the startup existed went to the domain's
       // earlier owner (sift.com, 1998).
       const own = l.rounds.filter((r) => !(c.founded > 0) || +r.date.slice(0, 4) >= c.founded - 2);
@@ -318,12 +325,20 @@ function seated(raw) {
   return s && r.country === s.listed && (!r.city || r.city === s.city) ? { ...r, country: s.country, city: r.city || s.city, listedCountry: s.listed } : r;
 }
 
+// A round put on the wrong startup before it was looked up.
+function owned(r) {
+  const ids = (r.portfolio || []).filter((id) => theirs(r.companyId, id));
+  if (ids.length === (r.portfolio || []).length) return r;
+  const { portfolio, accelerators, ...own } = r;
+  return ids.length ? { ...own, portfolio: ids, accelerators: accelerators.filter((a) => ids.some((id) => id.startsWith(`${a}-`))) } : own;
+}
+
 // The rounds kept with each startup of ours get the same split.
 function tidyLinked(state) {
   for (const l of Object.values(state.linked || {})) l.rounds = (l.rounds || []).map(named);
   return state;
 }
-const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => seated({ ...r, country: country(r.country) })), state: tidyLinked(readJson(FILES(rootDir).state, emptyState())) });
+const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => owned(seated({ ...r, country: country(r.country) }))), state: tidyLinked(readJson(FILES(rootDir).state, emptyState())) });
 
 const CSV_COLUMNS = [
   ['Date', (r) => r.date],

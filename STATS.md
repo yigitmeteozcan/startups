@@ -4,7 +4,7 @@ _Auto-generated from the dataset on 2026-12-23._
 
 | Metric | Count |
 |---|---|
-| Startups | **29,549** |
+| Startups | **29,550** |
 | Portfolio entries (a startup in two accelerators has two) | **31,397** |
 | 🦄 Unicorns ($1B+) | **242** |
 | 💰 Exits | **3230** |
@@ -86,21 +86,21 @@ _Auto-generated from the dataset on 2026-12-23._
 ```
 
 ## Top countries
-1. **United States** — 12975
+1. **United States** — 12964
 2. **Japan** — 3132
-3. **United Kingdom** — 1584
-4. **Canada** — 1202
-5. **Germany** — 703
-6. **France** — 672
-7. **India** — 571
-8. **Singapore** — 522
-9. **Spain** — 451
+3. **United Kingdom** — 1585
+4. **Canada** — 1204
+5. **Germany** — 705
+6. **France** — 671
+7. **India** — 572
+8. **Singapore** — 521
+9. **Spain** — 453
 10. **Israel** — 383
 11. **South Korea** — 371
-12. **Australia** — 340
+12. **Australia** — 341
 13. **Netherlands** — 316
-14. **Italy** — 307
-15. **Turkey** — 286
+14. **Italy** — 309
+15. **Turkey** — 282
 
 ## Top cities
 1. **Tokyo** — 2880
@@ -137,25 +137,25 @@ _Auto-generated from the dataset on 2026-12-23._
 15. **Techstars New York City Accelerator** — 279
 
 ## Top industries
-1. **Fintech** — 3404
-2. **AI** — 3314
-3. **SaaS** — 2147
-4. **Healthcare** — 1867
+1. **Fintech** — 3408
+2. **AI** — 3334
+3. **SaaS** — 2152
+4. **Healthcare** — 1881
 5. **Artificial intelligence and machine learning** — 1686
-6. **Consumer** — 1342
+6. **Consumer** — 1343
 7. **Mobile** — 1165
-8. **Climate** — 1018
-9. **Developer Tools** — 924
+8. **Climate** — 1028
+9. **Developer Tools** — 926
 10. **Health** — 907
-11. **Industrials** — 865
+11. **Industrials** — 873
 12. **Infrastructure** — 790
 13. **Manufacturing** — 768
-14. **Energy** — 724
-15. **E-commerce** — 710
-16. **Robotics** — 672
+14. **Energy** — 728
+15. **E-commerce** — 712
+16. **Robotics** — 676
 17. **Health & Longevity** — 660
 18. **Engineering, Product and Design** — 641
-19. **Biotech** — 610
+19. **Biotech** — 617
 20. **Insurtech** — 577
 
 ## By region

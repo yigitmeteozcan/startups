@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:46:20.392Z",
+  "generatedAt": "2026-12-23T16:41:21.225Z",
   "sources": [
     {
       "name": "500",
@@ -293,7 +293,7 @@
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
   "total": 31397,
-  "startups": 29549,
+  "startups": 29550,
   "endpoints": {
     "all": {
       "count": 31397,
@@ -396,7 +396,7 @@
       "count": 4236,
       "parks": 18,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",
-      "note": "Companies with an office in Turkey’s technoparks, from the parks’ own lists. Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in Turkey (Tech.eu Funding Explorer, CC BY 4.0)"
+      "note": "Companies with an office in technoparks in Turkey and the US, from the parks’ own lists (`parks[].country`). Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in the same country (Tech.eu Funding Explorer, CC BY 4.0)"
     },
     "launches": {
       "count": 112,
@@ -404,7 +404,7 @@
       "note": "Products shown on Hacker News that sound like a company, in the makers’ own words"
     },
     "funds": {
-      "count": 2380,
+      "count": 2372,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funds.json",
       "credit": "Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu"
     },
@@ -415,19 +415,19 @@
       "tested": {
         "ranked": 8608,
         "months": 6,
-        "days": 5,
+        "days": 7,
         "top": 100,
-        "rate": 19.4,
-        "usual": 5.9
+        "rate": 19.3,
+        "usual": 5.8
       },
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
     "alumni": {
-      "count": 1690,
-      "places": 63,
-      "read": 9033,
+      "count": 1972,
+      "places": 114,
+      "read": 9036,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json",
-      "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from"
+      "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from; for Turkish companies like Peak also from startup news, with the article (`by`)"
     },
     "feed": {
       "days": 30,
@@ -5617,7 +5617,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 12975,
+        "count": 12964,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json"
       },
       {
@@ -5629,43 +5629,43 @@
       {
         "name": "United Kingdom",
         "slug": "united-kingdom",
-        "count": 1584,
+        "count": 1585,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-kingdom.json"
       },
       {
         "name": "Canada",
         "slug": "canada",
-        "count": 1202,
+        "count": 1204,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/canada.json"
       },
       {
         "name": "Germany",
         "slug": "germany",
-        "count": 703,
+        "count": 705,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/germany.json"
       },
       {
         "name": "France",
         "slug": "france",
-        "count": 672,
+        "count": 671,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/france.json"
       },
       {
         "name": "India",
         "slug": "india",
-        "count": 571,
+        "count": 572,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/india.json"
       },
       {
         "name": "Singapore",
         "slug": "singapore",
-        "count": 522,
+        "count": 521,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/singapore.json"
       },
       {
         "name": "Spain",
         "slug": "spain",
-        "count": 451,
+        "count": 453,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/spain.json"
       },
       {
@@ -5683,7 +5683,7 @@
       {
         "name": "Australia",
         "slug": "australia",
-        "count": 340,
+        "count": 341,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/australia.json"
       },
       {
@@ -5695,13 +5695,13 @@
       {
         "name": "Italy",
         "slug": "italy",
-        "count": 307,
+        "count": 309,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/italy.json"
       },
       {
         "name": "Turkey",
         "slug": "turkey",
-        "count": 286,
+        "count": 282,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/turkey.json"
       },
       {
@@ -5713,13 +5713,13 @@
       {
         "name": "Sweden",
         "slug": "sweden",
-        "count": 248,
+        "count": 246,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/sweden.json"
       },
       {
         "name": "Denmark",
         "slug": "denmark",
-        "count": 199,
+        "count": 200,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/denmark.json"
       },
       {
@@ -5743,7 +5743,7 @@
       {
         "name": "Finland",
         "slug": "finland",
-        "count": 162,
+        "count": 163,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/finland.json"
       },
       {
@@ -5761,7 +5761,7 @@
       {
         "name": "Estonia",
         "slug": "estonia",
-        "count": 144,
+        "count": 146,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/estonia.json"
       },
       {
@@ -5771,16 +5771,16 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/indonesia.json"
       },
       {
+        "name": "Brazil",
+        "slug": "brazil",
+        "count": 136,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/brazil.json"
+      },
+      {
         "name": "Switzerland",
         "slug": "switzerland",
         "count": 136,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/switzerland.json"
-      },
-      {
-        "name": "Brazil",
-        "slug": "brazil",
-        "count": 135,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/brazil.json"
       },
       {
         "name": "Hong Kong",
@@ -5803,7 +5803,7 @@
       {
         "name": "Malaysia",
         "slug": "malaysia",
-        "count": 104,
+        "count": 105,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/malaysia.json"
       },
       {
@@ -5815,7 +5815,7 @@
       {
         "name": "Portugal",
         "slug": "portugal",
-        "count": 89,
+        "count": 88,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/portugal.json"
       },
       {
@@ -5827,7 +5827,7 @@
       {
         "name": "Austria",
         "slug": "austria",
-        "count": 86,
+        "count": 87,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/austria.json"
       },
       {
@@ -5839,7 +5839,7 @@
       {
         "name": "Egypt",
         "slug": "egypt",
-        "count": 79,
+        "count": 78,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/egypt.json"
       },
       {
@@ -5857,7 +5857,7 @@
       {
         "name": "Lithuania",
         "slug": "lithuania",
-        "count": 61,
+        "count": 63,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/lithuania.json"
       },
       {
@@ -5941,7 +5941,7 @@
       {
         "name": "Greece",
         "slug": "greece",
-        "count": 22,
+        "count": 23,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/greece.json"
       },
       {
@@ -5957,16 +5957,16 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/latvia.json"
       },
       {
-        "name": "Iceland",
-        "slug": "iceland",
-        "count": 20,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/iceland.json"
-      },
-      {
         "name": "Ghana",
         "slug": "ghana",
         "count": 19,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ghana.json"
+      },
+      {
+        "name": "Iceland",
+        "slug": "iceland",
+        "count": 19,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/iceland.json"
       },
       {
         "name": "Jordan",
@@ -6131,6 +6131,12 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/senegal.json"
       },
       {
+        "name": "Ivory Coast",
+        "slug": "ivory-coast",
+        "count": 5,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ivory-coast.json"
+      },
+      {
         "name": "British Virgin Islands",
         "slug": "british-virgin-islands",
         "count": 5,
@@ -6147,12 +6153,6 @@
         "slug": "russia",
         "count": 4,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/russia.json"
-      },
-      {
-        "name": "Ivory Coast",
-        "slug": "ivory-coast",
-        "count": 4,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ivory-coast.json"
       },
       {
         "name": "Serbia",
@@ -6375,25 +6375,25 @@
       {
         "name": "Fintech",
         "slug": "fintech",
-        "count": 3404,
+        "count": 3408,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/fintech.json"
       },
       {
         "name": "AI",
         "slug": "ai",
-        "count": 3314,
+        "count": 3334,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai.json"
       },
       {
         "name": "SaaS",
         "slug": "saas",
-        "count": 2147,
+        "count": 2152,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/saas.json"
       },
       {
         "name": "Healthcare",
         "slug": "healthcare",
-        "count": 1867,
+        "count": 1881,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthcare.json"
       },
       {
@@ -6405,7 +6405,7 @@
       {
         "name": "Consumer",
         "slug": "consumer",
-        "count": 1342,
+        "count": 1343,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/consumer.json"
       },
       {
@@ -6417,13 +6417,13 @@
       {
         "name": "Climate",
         "slug": "climate",
-        "count": 1018,
+        "count": 1028,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/climate.json"
       },
       {
         "name": "Developer Tools",
         "slug": "developer-tools",
-        "count": 924,
+        "count": 926,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/developer-tools.json"
       },
       {
@@ -6435,7 +6435,7 @@
       {
         "name": "Industrials",
         "slug": "industrials",
-        "count": 865,
+        "count": 873,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/industrials.json"
       },
       {
@@ -6453,19 +6453,19 @@
       {
         "name": "Energy",
         "slug": "energy",
-        "count": 724,
+        "count": 728,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/energy.json"
       },
       {
         "name": "E-commerce",
         "slug": "e-commerce",
-        "count": 710,
+        "count": 712,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/e-commerce.json"
       },
       {
         "name": "Robotics",
         "slug": "robotics",
-        "count": 672,
+        "count": 676,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/robotics.json"
       },
       {
@@ -6483,7 +6483,7 @@
       {
         "name": "Biotech",
         "slug": "biotech",
-        "count": 610,
+        "count": 617,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/biotech.json"
       },
       {
@@ -6513,25 +6513,25 @@
       {
         "name": "Deeptech",
         "slug": "deeptech",
-        "count": 529,
+        "count": 532,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/deeptech.json"
       },
       {
         "name": "Marketplace",
         "slug": "marketplace",
-        "count": 501,
+        "count": 502,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/marketplace.json"
       },
       {
         "name": "Gaming",
         "slug": "gaming",
-        "count": 492,
+        "count": 493,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/gaming.json"
       },
       {
         "name": "HRtech",
         "slug": "hrtech",
-        "count": 477,
+        "count": 480,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hrtech.json"
       },
       {
@@ -6543,7 +6543,7 @@
       {
         "name": "Education",
         "slug": "education",
-        "count": 457,
+        "count": 458,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/education.json"
       },
       {
@@ -6567,8 +6567,14 @@
       {
         "name": "Cybersecurity",
         "slug": "cybersecurity",
-        "count": 405,
+        "count": 407,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/cybersecurity.json"
+      },
+      {
+        "name": "Foodtech",
+        "slug": "foodtech",
+        "count": 407,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/foodtech.json"
       },
       {
         "name": "Internet of Things",
@@ -6577,16 +6583,16 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/internet-of-things.json"
       },
       {
-        "name": "Foodtech",
-        "slug": "foodtech",
-        "count": 402,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/foodtech.json"
-      },
-      {
         "name": "Productivity",
         "slug": "productivity",
         "count": 402,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/productivity.json"
+      },
+      {
+        "name": "Mobility",
+        "slug": "mobility",
+        "count": 398,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility.json"
       },
       {
         "name": "Cleantech",
@@ -6607,21 +6613,15 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/digital-health.json"
       },
       {
-        "name": "Mobility",
-        "slug": "mobility",
-        "count": 389,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/mobility.json"
-      },
-      {
         "name": "Marketing",
         "slug": "marketing",
-        "count": 375,
+        "count": 377,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/marketing.json"
       },
       {
         "name": "Logistics",
         "slug": "logistics",
-        "count": 364,
+        "count": 371,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/logistics.json"
       },
       {
@@ -6633,7 +6633,7 @@
       {
         "name": "Analytics",
         "slug": "analytics",
-        "count": 356,
+        "count": 359,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/analytics.json"
       },
       {
@@ -6651,7 +6651,7 @@
       {
         "name": "Hardware",
         "slug": "hardware",
-        "count": 333,
+        "count": 337,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/hardware.json"
       },
       {
@@ -6667,21 +6667,21 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/edtech.json"
       },
       {
+        "name": "Real Estate",
+        "slug": "real-estate",
+        "count": 308,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/real-estate.json"
+      },
+      {
         "name": "Enterprise Software",
         "slug": "enterprise-software",
         "count": 307,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/enterprise-software.json"
       },
       {
-        "name": "Real Estate",
-        "slug": "real-estate",
-        "count": 306,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/real-estate.json"
-      },
-      {
         "name": "Agriculture",
         "slug": "agriculture",
-        "count": 282,
+        "count": 283,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/agriculture.json"
       },
       {
@@ -6771,7 +6771,7 @@
       {
         "name": "Media",
         "slug": "media",
-        "count": 216,
+        "count": 220,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/media.json"
       },
       {
@@ -6883,16 +6883,16 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai-agents.json"
       },
       {
+        "name": "Blockchain",
+        "slug": "blockchain",
+        "count": 155,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/blockchain.json"
+      },
+      {
         "name": "API",
         "slug": "api",
         "count": 153,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/api.json"
-      },
-      {
-        "name": "Blockchain",
-        "slug": "blockchain",
-        "count": 151,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/blockchain.json"
       },
       {
         "name": "Virtual reality",
@@ -6991,28 +6991,28 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthtech-biotech.json"
       },
       {
+        "name": "Travel",
+        "slug": "travel",
+        "count": 120,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/travel.json"
+      },
+      {
         "name": "Impact investing",
         "slug": "impact-investing",
         "count": 119,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/impact-investing.json"
       },
       {
-        "name": "Travel",
-        "slug": "travel",
-        "count": 118,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/travel.json"
+        "name": "Social Impact",
+        "slug": "social-impact",
+        "count": 117,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/social-impact.json"
       },
       {
         "name": "Proptech",
         "slug": "proptech",
         "count": 117,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/proptech.json"
-      },
-      {
-        "name": "Social Impact",
-        "slug": "social-impact",
-        "count": 116,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/social-impact.json"
       },
       {
         "name": "Space tech",
@@ -7159,12 +7159,6 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/crypto-web3.json"
       },
       {
-        "name": "Global Overseas Acceleration & Learning (GOAL)",
-        "slug": "global-overseas-acceleration-learning-goal",
-        "count": 91,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/global-overseas-acceleration-learning-goal.json"
-      },
-      {
         "name": "Aerospace",
         "slug": "aerospace",
         "count": 90,
@@ -7203,7 +7197,7 @@
       {
         "name": "Beauty",
         "slug": "beauty",
-        "count": 81,
+        "count": 83,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/beauty.json"
       },
       {
@@ -7507,6 +7501,18 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/creator-economy.json"
       },
       {
+        "name": "AR/VR",
+        "slug": "ar-vr",
+        "count": 50,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ar-vr.json"
+      },
+      {
+        "name": "Sports Tech",
+        "slug": "sports-tech",
+        "count": 49,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sports-tech.json"
+      },
+      {
         "name": "Collaboration",
         "slug": "collaboration",
         "count": 49,
@@ -7525,12 +7531,6 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/deep-learning.json"
       },
       {
-        "name": "Sports Tech",
-        "slug": "sports-tech",
-        "count": 48,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/sports-tech.json"
-      },
-      {
         "name": "Advanced Manufacturing",
         "slug": "advanced-manufacturing",
         "count": 48,
@@ -7547,12 +7547,6 @@
         "slug": "ai-enhanced-learning",
         "count": 47,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ai-enhanced-learning.json"
-      },
-      {
-        "name": "AR/VR",
-        "slug": "ar-vr",
-        "count": 47,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/ar-vr.json"
       },
       {
         "name": "Manufacturing & Energy",
@@ -8711,12 +8705,6 @@
         "slug": "call-center",
         "count": 9,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/call-center.json"
-      },
-      {
-        "name": "Continental Europe (Amsterdam/Berlin)",
-        "slug": "continental-europe-amsterdam-berlin",
-        "count": 9,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/continental-europe-amsterdam-berlin.json"
       },
       {
         "name": "Agnostic (all)",

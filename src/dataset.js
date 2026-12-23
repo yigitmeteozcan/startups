@@ -143,6 +143,8 @@ const CSV_COLUMNS = [
   ['website_moved_to', (c) => c.websiteMovedTo || ''],
   ['new_since', (c) => c.newSince || ''],
   ['raise_chance_6m', (c) => c.raiseSoon?.chance ?? ''],
+  // The portfolio gave a person's profile in the place of the company's page.
+  ['person_linkedin', (c) => c.social?.person || ''],
 ];
 
 function toCsv(companies) {
@@ -540,7 +542,7 @@ function writeDataset(
   writeSearchIndex(base, companies);
   writeTrends(base, { companies, rounds: funding });
   writeLeads(base);
-  const alumni = writeAlumni(base, companies);
+  const alumni = writeAlumni(base, companies, funding);
   // Only for the dataset the site reads, not for one written elsewhere.
   if (base === path.resolve(rootDir, 'data')) {
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly);
@@ -745,11 +747,11 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.movers ? { movers: { count: counts.movers, api: url('movers.json'), note: 'Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day' } } : {}),
       ...(counts.game ? { game: { count: counts.game, api: url('game.json'), note: 'Would you have backed it? Five old startups a day, with the answers' } } : {}),
       ...(counts.indie ? { indie: { count: counts.indie, api: url('indie.json'), note: 'Independent AI startups from the open list awesome-ai-startups (CC0), newest first.' } } : {}),
-      ...(counts.technoparks && counts.technoparks.count ? { technoparks: { ...counts.technoparks, api: url('technoparks.json'), note: 'Companies with an office in Turkey’s technoparks, from the parks’ own lists. Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in Turkey (Tech.eu Funding Explorer, CC BY 4.0)' } } : {}),
+      ...(counts.technoparks && counts.technoparks.count ? { technoparks: { ...counts.technoparks, api: url('technoparks.json'), note: 'Companies with an office in technoparks in Turkey and the US, from the parks’ own lists (`parks[].country`). Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in the same country (Tech.eu Funding Explorer, CC BY 4.0)' } } : {}),
       ...(counts.launches ? { launches: { count: counts.launches, api: url('launches.json'), note: 'Products shown on Hacker News that sound like a company, in the makers’ own words' } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.raise ? { raise: { count: counts.raise.count, api: url('raise.json'), log: url('raise-log.json'), tested: (({ count, ...rest }) => rest)(counts.raise), note: 'Our estimate of who raises next, with how earlier ones did. Not investment advice' } } : {}),
-      ...(counts.alumni && counts.alumni.count ? { alumni: { ...counts.alumni, api: url('alumni.json'), note: 'Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from' } } : {}),
+      ...(counts.alumni && counts.alumni.count ? { alumni: { ...counts.alumni, api: url('alumni.json'), note: 'Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from; for Turkish companies like Peak also from startup news, with the article (`by`)' } } : {}),
       feed: { days: 30, api: url('feed.json') },
       weekly: { api: url('weekly.json') },
       trends: { api: url('trends.json') },

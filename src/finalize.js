@@ -281,8 +281,9 @@ function repairCompany(c) {
   const notes = [...(c.teamNotes || [])];
   out.founders = repairFounders(c.founders, c.source, notes);
   if (notes.length) out.teamNotes = notes;
-  // The portfolio links to a founder's LinkedIn profile where the startup's belongs.
-  const owner = PERSON.exec(out.social.linkedin || out.social.person || '') || PERSON.exec(out.social.person || '');
+  // The portfolio links to a founder's LinkedIn profile where the startup's belongs: it stays, under its name.
+  if (PERSON.test(out.social.linkedin || '')) { if (!out.social.person) out.social.person = out.social.linkedin; out.social.linkedin = ''; }
+  const owner = PERSON.exec(out.social.person || '');
   if (owner) {
     const slug = foldName(owner[1]);
     const is = (out.founders || []).filter((f) => { const n = String(f.name || '').split(/\s+/).map(foldName).filter((w) => w.length > 1); return n.length > 1 && n.every((w) => slug.includes(w)); });
@@ -432,7 +433,7 @@ function assignAlsoIn(companies, opens = () => '') {
     const mixed = list.some((c) => list.some((o) => o.source === c.source && plain(o) !== plain(c)));
     for (const c of list) {
       if (unicorn) unicorns.add(c);
-      alsoIn.set(c, [...sources].filter((s) => s !== c.source).sort());
+      alsoIn.set(c, [...new Set(list.filter((o) => !apart(o, c)).map((o) => o.source))].filter((s) => s !== c.source).sort());
       const same = list.filter((o) => o !== c && (!mixed || plain(o) === plain(c)) && !apart(o, c)).map((o) => o.id);
       if (same.length) sameAs.set(c, same);
     }

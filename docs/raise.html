@@ -31,6 +31,8 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="whole.js" defer></script>
+<script src="basket.js" defer></script>
 <script src="export.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="regions.js" defer></script>
@@ -97,8 +99,9 @@
   <section class="rr-how" id="how">
     <div>
       <h2>Did it work before?</h2>
-      <p>We went back to five days in the past, made the list with only what was known that day, and counted who raised within the next six months.</p>
+      <p>We went back to seven days in the past, made the list with only what was known that day, and counted who raised within the next six months.</p>
       <div id="test"></div>
+      <p id="pairs"></p>
     </div>
     <div>
       <h2>Who comes back soonest?</h2>
@@ -109,7 +112,7 @@
       <h2>Hold us to it</h2>
       <div id="record"></div>
       <h3>How the guess is made</h3>
-      <p>Take every startup that was at the same point after a round and count how many raised again. Then adjust for five things: how many rounds it had, how large the last one was, its sector, how many investors came in and how active they are. Nothing else goes in: no rumours, no tips from founders. It only knows announced rounds in Europe since 2024, so quiet rounds and other continents are missing. A guess, not investment advice.</p>
+      <p>Two methods look at every announced round, and the guess is the middle of the two. The first one counts: of all startups at the same point after a round, how many raised again, adjusted for the number of rounds, the size of the last one, the sector and the investors. The second one is a small machine learning model (logistic regression) that learned from the same rounds, month by month, and also knows the country, the city and how soon other startups of the same investors came back. Nothing else goes in: no rumours, no tips from founders. It only knows announced rounds in Europe since 2024, so quiet rounds and other continents are missing. A guess, not investment advice.</p>
     </div>
   </section>
 </main>
@@ -122,7 +125,7 @@
   </div>
   <p>
     Rounds: <a href="https://funding.tech.eu/">Tech.eu Funding Explorer</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The guesses are ours, not theirs. ·
-    <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json">JSON</a> · <a href="https://github.com/yigitmeteozcan/startups/blob/main/src/raise.js">How it is computed</a>
+    <a href="https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json">JSON</a> · <a href="https://github.com/yigitmeteozcan/startups/blob/main/src/raise.js">How it is computed</a> · <a href="https://github.com/yigitmeteozcan/startups/blob/main/src/odds.js">The model</a>
   </p>
 </footer>
 </div>

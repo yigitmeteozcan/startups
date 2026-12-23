@@ -16,6 +16,8 @@
     const [country, inCountry] = f.countries[0] || ["", 0];
     const staged = f.stages.reduce((n, s) => n + s[1], 0);
     const stage = (...ids) => f.stages.reduce((n, s) => n + (ids.includes(s[0]) ? s[1] : 0), 0);
+    const [again, old] = f.raisedNext || [0, 0];
+    if (old >= 10 && again / old >= 0.45) return ["The kingmaker", `${again} of the ${old} startups it backed over a year ago have raised another round since.`];
     if (f.rounds >= 60) return ["The marathon runner", `${f.rounds} rounds in Europe since 2024. That is one every ${Math.max(1, Math.round(days / f.rounds))} days.`];
     if (f.accelerated / f.rounds >= 0.4) return ["The accelerator’s friend", `${f.accelerated} of its ${f.rounds} rounds went to startups from an accelerator.`];
     if (f.countries.length >= 8 && inCountry / f.rounds < 0.4) return ["The traveller", `Rounds in ${f.countries.length} countries, and no country has more than ${percent(inCountry, f.rounds)}%.`];

@@ -9,13 +9,13 @@
 <meta name="author" content="Paperfinch" />
 <meta name="color-scheme" content="light" />
 <meta name="theme-color" content="#1827aa" />
-<title>Turkey’s technoparks: the companies inside</title>
-<meta name="description" content="Companies with an office in Turkey’s technoparks: ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi and more. Search by park and sector, download as CSV, free JSON." />
+<title>Technoparks in Turkey and the US: the companies inside</title>
+<meta name="description" content="Companies with an office in a technopark, by country: Turkey’s parks from ODTÜ to Bilişim Vadisi, and research parks in the US. Search by park and sector, download as CSV, free JSON." />
 <link rel="canonical" href="https://yigitmeteozcan.github.io/startups/parks.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Paperfinch Lite" />
-<meta property="og:title" content="Turkey’s technoparks: the companies inside" />
-<meta property="og:description" content="Companies with an office in Turkey’s technoparks: ODTÜ, İTÜ ARI, Yıldız, Bilişim Vadisi and more. Search by park and sector, download as CSV, free JSON." />
+<meta property="og:title" content="Technoparks in Turkey and the US: the companies inside" />
+<meta property="og:description" content="Companies with an office in a technopark, by country: Turkey’s parks from ODTÜ to Bilişim Vadisi, and research parks in the US. Search by park and sector, download as CSV, free JSON." />
 <meta property="og:url" content="https://yigitmeteozcan.github.io/startups/parks.html" />
 <meta property="og:image" content="https://yigitmeteozcan.github.io/startups/social-parks.png" />
 <meta property="og:image:width" content="1280" />
@@ -31,6 +31,8 @@
 <script src="follow.js" defer></script>
 <script src="desk.js" defer></script>
 <script src="tips.js" defer></script>
+<script src="whole.js" defer></script>
+<script src="basket.js" defer></script>
 <script src="export.js" defer></script>
 <script src="morning.js" defer></script>
 <script src="regions.js" defer></script>
@@ -69,8 +71,9 @@
 <div class="sheet">
 <span class="fold" aria-hidden="true"></span>
 <header class="wrap hero hero-sm">
-  <h1>Inside Turkey’s <span class="u">technoparks.</span></h1>
-  <p class="lede">Companies with an office in a technopark, big firms too, from the parks’ own lists. A park gives a tax break for R&amp;D, it does not pick or fund anybody. Young and funded ones first.</p>
+  <h1>Inside <span id="where">the</span> <span class="u" id="noun">technoparks.</span></h1>
+  <p class="lede">Companies with an office in a technopark, big firms too, from the parks’ own lists. A park rents offices, it does not pick or fund anybody. Young and funded ones first.</p>
+  <div class="picks" id="lands" role="group" aria-label="Country of the park"></div>
   <div class="stats" id="stats" aria-label="Technoparks"></div>
   <div class="search-row">
     <label class="sr-only" for="q">Search companies</label>
@@ -112,7 +115,7 @@
     <a href="https://www.teknoparkistanbul.com.tr/en/r&amp;d-companies">Teknopark İstanbul</a>, <a href="https://www.teknoparkizmir.com.tr/en/companies">Teknopark İzmir</a>,
     <a href="https://gosbteknopark.com/firmalar">GOSB Teknopark</a>, <a href="https://erciyesteknopark.com/firmalarimiz/">Erciyes Teknopark</a>,
     <a href="https://www.ankarateknokent.com/firmalar">Ankara Üniversitesi Teknokent</a>, <a href="https://entertech.com.tr/firmalarimiz/">Entertech</a>, <a href="https://www.hacettepeteknokent.com.tr/tr/firma_rehberi">Hacettepe Teknokent</a>,
-    <a href="https://www.antalyateknokent.com.tr/tr/firmalar">Antalya Teknokent</a> and <a href="https://ulutekpartnerim.com/firmalar">Ulutek Teknopark</a>. Teknopark İstanbul’s was read once, on 23 December 2026. Other parks are not here yet, or don’t allow their list to be read.
+    <a href="https://www.antalyateknokent.com.tr/tr/firmalar">Antalya Teknokent</a> and <a href="https://ulutekpartnerim.com/firmalar">Ulutek Teknopark</a>. Teknopark İstanbul’s was read once, on 23 December 2026. In the US: <a href="https://researchpark.illinois.edu/tenant-directory/">University of Illinois Research Park</a>, <a href="https://cummingsresearchpark.com/directory/">Cummings Research Park</a> and the incubator of the <a href="https://researchparkfau.com/global-ventures/global-ventures-companies/">Research Park at Florida Atlantic</a>, without the hotels, schools and public offices there. Other parks are not here yet, or don’t allow their list to be read.
     Names are shortened by fixed rules, with the registered name in the file. Only İTÜ ARI and Entertech give the year a company was founded, only İTÜ ARI its team size.
     Descriptions come from the companies’ own websites. Rounds: <a href="https://funding.tech.eu">Tech.eu Funding Explorer</a> (CC BY 4.0), matched by name. Company facts only: no people, no e-mail addresses, no phone numbers.
     Something wrong? <a href="https://github.com/yigitmeteozcan/startups/issues">Tell us</a>. ·

@@ -1716,7 +1716,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.6
+      "times": 1.7
     }
   },
   {
@@ -2056,7 +2056,8 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Biotech",
+      "Agriculture"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -2084,6 +2085,7 @@
     "alsoIn": [
       "itucekirdek"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "itucekirdek-nanomik"
     ],
@@ -2190,7 +2192,8 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Logistics",
+      "E-commerce"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -2216,6 +2219,7 @@
     "id": "plugandplay-navlungo",
     "country": "Turkey",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -2246,7 +2250,7 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Foodtech"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -2272,6 +2276,7 @@
     "id": "plugandplay-malty-snacks",
     "country": "Turkey",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2285,7 +2290,8 @@
     "region": "EMEA",
     "subregion": "",
     "tags": [
-      "Global Overseas Acceleration & Learning (GOAL)"
+      "Logistics",
+      "SaaS"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -2311,6 +2317,7 @@
     "id": "plugandplay-qdelivery",
     "country": "Turkey",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -2533,8 +2540,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 1.9
+      "chance": 13,
+      "times": 2.3
     }
   },
   {
@@ -3859,58 +3866,6 @@
   },
   {
     "source": "itucekirdek",
-    "name": "Bitloops",
-    "description": "Frontend Copilot that transforms Figma designs into professional responsive react code, handling images, fonts, and styles automatically—so you can skip the busywork and focus on building great products.",
-    "logo": "https://girisimler.itucekirdek.com/storage/startup-logos/bitloops.png",
-    "website": "https://bitloops.com/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Enterprise Solutions"
-    ],
-    "year": "",
-    "program": "İTÜ Çekirdek",
-    "programSlugs": [
-      "itucekirdek"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/bitloops",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Turkey"
-    },
-    "id": "itucekirdek-bitloops",
-    "country": "Turkey",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "rounds": [
-      {
-        "date": "2025-06-18",
-        "stage": "Pre-Seed",
-        "amountEur": 1000000,
-        "investors": [
-          "Corallia Ventures",
-          "Eleven Ventures"
-        ],
-        "unnamedInvestors": [
-          "Angel Investors"
-        ],
-        "url": "https://funding.tech.eu/deals/D67FF865-A98C-4E06-ACE4-A69A725F4500"
-      }
-    ]
-  },
-  {
-    "source": "itucekirdek",
     "name": "BlindLook",
     "description": "BlindLook empowers the visually impaired in social life and the digital world, building an accessible world without barriers.",
     "logo": "https://girisimler.itucekirdek.com/storage/startup-logos/blindlook.png",
@@ -5005,66 +4960,6 @@
   },
   {
     "source": "itucekirdek",
-    "name": "Develhope",
-    "description": "Learn now, pay later coding school to fight youth unemployment.",
-    "logo": "https://girisimler.itucekirdek.com/storage/startup-logos/develhope.png",
-    "website": "https://www.develhope.co",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education Technologies"
-    ],
-    "year": "",
-    "program": "İTÜ Çekirdek",
-    "programSlugs": [
-      "itucekirdek"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/school/develhope",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Turkey"
-    },
-    "id": "itucekirdek-develhope",
-    "country": "Turkey",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "rounds": [
-      {
-        "date": "2023-06-15",
-        "stage": "",
-        "amountEur": 6000000,
-        "investors": [
-          "CDP Venture Capital"
-        ],
-        "url": "https://funding.tech.eu/deals/B33B1F7E-E2E3-4F1F-B0C9-CB1234FAAD32"
-      },
-      {
-        "date": "2021-07-29",
-        "stage": "",
-        "amountEur": 2000000,
-        "investors": [
-          "CDP Venture Capital",
-          "HU Investment LTD",
-          "ISI Holding Srl",
-          "Italia Venture II Fund"
-        ],
-        "url": "https://funding.tech.eu/deals/B35DD1B8-0177-4E2C-A592-E47ABA277BA2"
-      }
-    ]
-  },
-  {
-    "source": "itucekirdek",
     "name": "DexterGPT",
     "description": "Enables you to do your own SEO and Digital Marketing with its artificial intelligence infrastructure without requiring any technical knowledge, allowing you to save $500 - $2,000 per month.",
     "logo": "https://girisimler.itucekirdek.com/storage/startups/logos/lFaPsElkgOYgGLE4v5nN6UgeEQTn1ANdh7IE9sHi.png",
@@ -5282,44 +5177,6 @@
     "id": "itucekirdek-elaves",
     "country": "Turkey",
     "alsoIn": []
-  },
-  {
-    "source": "itucekirdek",
-    "name": "Ender Turing",
-    "description": "Behavior analytics from calls, chats, and emails for B2C enterprises to boost revenue and customer satisfaction.",
-    "logo": "https://girisimler.itucekirdek.com/storage/startups/logos/3cfNxJnTUA29Vbl96G9eMr7xW7BHMUwhc2fSkCjQ.png",
-    "website": "https://enderturing.com",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Information Technologies"
-    ],
-    "year": "",
-    "program": "İTÜ Çekirdek",
-    "programSlugs": [
-      "itucekirdek"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/enderturing",
-      "twitter": "https://x.com/EnderTuringHQ",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Turkey"
-    },
-    "id": "itucekirdek-ender-turing",
-    "country": "Turkey",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@enderturing.com"
   },
   {
     "source": "itucekirdek",
@@ -9165,54 +9022,6 @@
   },
   {
     "source": "itucekirdek",
-    "name": "Pulsetto",
-    "description": "Vagus nerve stimulator (wearable and app) for a fast and effortless way to reduce stress, anxiety and improve sleep.",
-    "logo": "https://girisimler.itucekirdek.com/storage/startup-logos/pulsetto.png",
-    "website": "https://pulsetto.tech/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Health Technologies"
-    ],
-    "year": "",
-    "program": "İTÜ Çekirdek",
-    "programSlugs": [
-      "itucekirdek"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Turkey"
-    },
-    "id": "itucekirdek-pulsetto",
-    "country": "Turkey",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "rounds": [
-      {
-        "date": "2025-02-21",
-        "stage": "",
-        "amountEur": 2000000,
-        "investors": [
-          "ScaleWolf"
-        ],
-        "url": "https://funding.tech.eu/deals/A0826F1D-5D22-49A4-A766-03067EDCD48B"
-      }
-    ]
-  },
-  {
-    "source": "itucekirdek",
     "name": "PUSHOUSE",
     "description": "Pushouse is a next-generation WhatsApp marketing system that provides e-commerce companies with solutions to increase profit and circulation.",
     "logo": "https://girisimler.itucekirdek.com/storage/startup-logos/pushouse.png",
@@ -10045,12 +9854,7 @@
         ],
         "url": "https://funding.tech.eu/deals/EF5FF04A-1037-4CBE-89E6-D8BDA40E4A71"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.5
-    }
+    ]
   },
   {
     "source": "itucekirdek",
