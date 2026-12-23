@@ -28,6 +28,7 @@ const { completeTechnoparks } = require('./technoparks');
 const { loadParkSites } = require('./find-sites');
 const { writeLean, writeRounds } = require('./lean');
 const { writeRaise } = require('./raise');
+const { writeAlumni } = require('./alumni');
 const { writeCalendars } = require('./calendar');
 const { updateBriefs } = require('./brief');
 const { xmlEscape } = require('./xml');
@@ -539,6 +540,7 @@ function writeDataset(
   writeSearchIndex(base, companies);
   writeTrends(base, { companies, rounds: funding });
   writeLeads(base);
+  const alumni = writeAlumni(base, companies);
   // Only for the dataset the site reads, not for one written elsewhere.
   if (base === path.resolve(rootDir, 'data')) {
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly);
@@ -563,6 +565,7 @@ function writeDataset(
     funding: funding.length,
     funds: funds.length,
     raise: raise ? { count: raise.startups.length, ranked: raise.companies, months: raise.months, days: raise.test.days.length, top: raise.test.top, rate: raise.test.rate, usual: raise.test.usual } : null,
+    alumni: { count: alumni.people.length, places: alumni.places.length, read: alumni.read },
     events: events.length,
     projects: readJson(path.join(base, 'projects.json'), []).length,
     launches: readJson(path.join(base, 'launches.json'), []).length,
@@ -746,6 +749,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.launches ? { launches: { count: counts.launches, api: url('launches.json'), note: 'Products shown on Hacker News that sound like a company, in the makers’ own words' } } : {}),
       ...(counts.funds ? { funds: { count: counts.funds, api: url('funds.json'), credit: 'Counted from Tech.eu Funding Explorer rounds (CC BY 4.0), https://funding.tech.eu' } } : {}),
       ...(counts.raise ? { raise: { count: counts.raise.count, api: url('raise.json'), log: url('raise-log.json'), tested: (({ count, ...rest }) => rest)(counts.raise), note: 'Our estimate of who raises next, with how earlier ones did. Not investment advice' } } : {}),
+      ...(counts.alumni && counts.alumni.count ? { alumni: { ...counts.alumni, api: url('alumni.json'), note: 'Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from' } } : {}),
       feed: { days: 30, api: url('feed.json') },
       weekly: { api: url('weekly.json') },
       trends: { api: url('trends.json') },

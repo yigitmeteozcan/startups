@@ -29,6 +29,7 @@
   <a href="https://yigitmeteozcan.github.io/startups/trends.html"><b>📈 Trends</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/movers.html"><b>🚀 Movers</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/play.html"><b>🎲 Would you have backed it?</b></a> ·
+  <a href="https://yigitmeteozcan.github.io/startups/alumni.html"><b>🕴️ Founder mafias</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/raise.html"><b>📡 Raise radar</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
@@ -91,6 +92,10 @@ Write what a fund backs in plain words and get [the startups that fit](https://y
 </p>
 
 Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors.html) works the other way round: choose your sector, country and stage to see who already backs startups like yours.
+
+### 🕴️ Find founders by where they worked before
+
+[Founder mafias](https://yigitmeteozcan.github.io/startups/alumni.html) lists 1,690 founders who worked at companies like [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir), [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe), [SpaceX](https://yigitmeteozcan.github.io/startups/alumni.html?from=spacex) or [Google](https://yigitmeteozcan.github.io/startups/alumni.html?from=google), with their startup, their LinkedIn and the sentence it was read from. It is read from what founders write about themselves, almost all of them at Y Combinator, so the real numbers are higher. Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
 
 ### 📡 See who may raise next
 
@@ -402,6 +407,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | EU projects these startups take part in since 2014, with the money each one gets (CORDIS) | [`eu-projects.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/eu-projects.json) |
 | Five old startups a day and what became of them | [`game.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/game.json) |
 | Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [`funds.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funds.json) |
+| Founders who worked at companies like Palantir, Stripe or Google, with the words it was read from | [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json) |
 | Open jobs at YC companies: title, place, salary, link | [`jobs.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/jobs.json) |
 | Press coverage of YC companies, newest first | [`news.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/news.json) |
 | Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [`feed.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/feed.json) |

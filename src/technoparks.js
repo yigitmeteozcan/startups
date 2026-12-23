@@ -184,6 +184,20 @@ function sectorFromName(legal) {
   return new Set(hits).size < 4 ? hits[0] || '' : ''; // "software, medical, food, construction" says nothing
 }
 
+// "Epati Siber Güvenlik", which its park files under "Software" like most of them:
+// one clear field right behind the name says more. Engineering, automation and
+// electronics are left out, software firms carry them as well.
+const CLEAR = /siber|cyber|savunma|havacılık|uzay|enerji|finansal|tarım|gıda|oyun|games?$|animasyon|sağlık|medikal|biyo|^robot|mekatronik|telekom|haberleşme|mikrodalga|lojistik|eğitim|^akademi|reklam/;
+function clearField(legal) {
+  const words = withoutForm(legal).split(/[\s,]+/).slice(1).map((w) => low(w));
+  const at = words.findIndex((w) => CLEAR.test(w));
+  // "Meditek Yazılım Eğitim" is software first.
+  if (at < 0 || at > 2 || words.slice(0, at).some((w) => SECTORS.at(-1)[1].test(`${w} `))) return '';
+  const field = (w, i) => (/^eğitim/.test(w) && words.slice(i + 1, i + 3).some((x) => /^danışman/.test(x)) ? '' : (SECTORS.concat(WORDS).find(([name, re]) => !['Software', 'Research'].includes(name) && (i < 2 || name !== 'Consulting & Agencies') && re.test(`${w} `)) || [''])[0]);
+  const fields = new Set(words.map(field).filter(Boolean));
+  return fields.size === 1 ? [...fields][0] : ''; // "energy, construction, food" says nothing
+}
+
 // Only a site of its own says something about the company.
 function siteOf(value) {
   const text = clean(value).replace(/^https?:\/\/(?=https?:?\/\/)/i, '');
@@ -583,6 +597,8 @@ function sectorToday(c, texts = TEXTS) {
   const read = texts[c.id] && texts[c.id].sector;
   if (read) return { sector: read, sectorFrom: 'website' };
   if (c.sectorFrom === 'name' || !c.sector) { const sector = sectorFromName(c.legalName); return { sector, sectorFrom: sector && 'name' }; }
+  const own = c.sector === 'Software' && !c.described && clearField(c.legalName);
+  if (own) return { sector: own, sectorFrom: 'name' };
   return c.sector === 'Energy' ? { sector: 'Energy & Climate' } : {};
 }
 
@@ -621,7 +637,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
       ...((TEXTS[c.id] || {}).kind ? { kind: TEXTS[c.id].kind } : {}),
       companyId: twin ? twin.id : '',
       young: Boolean(isYoung(c, data.checkedAt)),
-      ...sectorToday(c),
+      ...sectorToday({ ...c, described: Boolean(about) }),
       ...told(c.id, about),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),
@@ -639,4 +655,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { told, sectorToday, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { told, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

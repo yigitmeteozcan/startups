@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:43:36.769Z",
+  "generatedAt": "2026-12-23T13:53:37.972Z",
   "sources": [
     {
       "name": "500",
@@ -421,6 +421,13 @@
         "usual": 5.9
       },
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
+    },
+    "alumni": {
+      "count": 1690,
+      "places": 63,
+      "read": 9033,
+      "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json",
+      "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from"
     },
     "feed": {
       "days": 30,

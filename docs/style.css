@@ -148,6 +148,7 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .tile-scout { background: linear-gradient(#b79bff, #6a45e8); color: #fff; }
 .tile-events { background: linear-gradient(#ffcb5c, #f0a40a); }
 .tile-trends { color: var(--accent-ink); }
+.tile-alumni { background: linear-gradient(#5b6070, #23262f); color: #fff; }
 .tile-movers { background: linear-gradient(#5cc9f5, #1583c7); color: #fff; }
 .tile-check { background: linear-gradient(#8fd18a, #2f8a3c); color: #fff; }
 .tile-parks { background: linear-gradient(#6fd6c5, #128577); color: #fff; }
@@ -236,6 +237,21 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .rr-proof { margin: 0 0 12px; font-size: 14px; color: var(--text2); }
 .rr-proof b { font-weight: 500; color: var(--ink); }
 .lede b { font-weight: 500; }
+/* Founder mafias: who, which startup, and the words it was read from. */
+.al .rr-main { display: grid; gap: 9px 28px; }
+@media (min-width: 900px) { .al .rr-main { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.al .name > span { min-width: 0; }
+.al-in { margin-left: 2px; font-size: 13px; font-weight: 400; color: var(--accent-ink); }
+.al-co { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin-top: 3px; font-size: 14px; color: var(--text2); }
+.al-co a { font-weight: 500; color: var(--ink); text-underline-offset: 3px; }
+.al-also { margin-top: 3px; font-size: 13px; color: var(--text2); }
+.al-what { flex: 1 1 260px; min-width: 0; }
+.al-said { margin: 0 0 8px; padding-left: 11px; border-left: 2px solid var(--line2); font-size: 13.5px; color: var(--ink); overflow-wrap: anywhere; }
+.chip-btn { border: 0; font: inherit; font-size: 12.5px; cursor: pointer; }
+.chip-btn:hover, .al-place:hover { color: var(--accent-ink); }
+.al-place { padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.rr-how p + p { margin-top: 10px; }
+.picks .toggle small { font: 400 11.5px/1 var(--mono); opacity: .65; }
 .rr-how { display: grid; grid-template-columns: 1fr 1fr; gap: 34px 48px; margin-top: 44px; padding-top: 30px; border-top: 1px solid var(--line2); font-size: 14px; color: var(--text2); }
 .rr-how h2 { margin-bottom: 6px; font-size: 20px; font-weight: 500; letter-spacing: -0.03em; color: var(--ink); }
 .rr-how h3 { margin: 18px 0 4px; font-size: 14.5px; font-weight: 500; color: var(--ink); }

@@ -168,6 +168,15 @@ test('technoparks: a line in English for a Turkish page, nothing for an empty on
   assert.deepEqual(T.sectorToday({ id: 'a', sector: 'Software', sectorFrom: 'park' }, texts), { sector: 'Food & Agriculture', sectorFrom: 'website' });
   assert.deepEqual(T.sectorToday({ id: 'x', sector: 'Defence', sectorFrom: 'park' }, texts), {});
   assert.deepEqual(T.sectorToday({ id: 'x', legalName: 'ACME SİBER GÜVENLİK A.Ş.', sector: 'Software', sectorFrom: 'name' }, texts), { sector: 'Cyber Security', sectorFrom: 'name' });
+  // The park files nearly everybody under "Software"; a clear field in the name says more.
+  for (const [name, want] of [
+    ['EPATİ SİBER GÜVENLİK TEKNOLOJİLERİ SAN. VE TİC. A.Ş.', 'Cyber Security'], ['LAVA LABS OYUN YAZILIM VE PAZARLAMA ANONİM ŞİRKETİ', 'Games & Media'], ['ASNAK LOJİSTİK TEKNOLOJİLERİ A.Ş.', 'Transport & Logistics'],
+    ['ALTINOK ARGE AKILLI TARIM TEKNOLOJİLERİ LİMİTED ŞİRKETİ', 'Food & Agriculture'],
+    ['MEDİTEK YAZILIM EĞİTİM VE DANIŞMANLIK LİMİTED ŞİRKETİ', ''], ['ÖZBİLEN SOLUTION EĞİTİM VE DANIŞMANLIK LTD. ŞTİ.', ''], ['MERİDYA MÜHENDİSLİK YAZILIM LTD. ŞTİ.', ''],
+    ['LODOS YATIRIM ENERJİ İNŞAAT GIDA ANONİM ŞİRKETİ', ''], ['ZİRVE BİLGİ TEKNOLOJİLERİ MEDİKAL TURİZM LTD. ŞTİ.', ''],
+  ]) assert.equal(T.clearField(name), want, name);
+  assert.deepEqual(T.sectorToday({ id: 'x', legalName: 'ACME OYUN A.Ş.', sector: 'Software', sectorFrom: 'park' }, texts), { sector: 'Games & Media', sectorFrom: 'name' });
+  assert.deepEqual(T.sectorToday({ id: 'x', legalName: 'ACME OYUN A.Ş.', sector: 'Software', sectorFrom: 'park', described: true }, texts), {}, 'its own page is read already');
 });
 
 test('technoparks: the lines written by hand are complete and carry no contact details', () => {
