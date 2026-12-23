@@ -1,10 +1,11 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 14:18 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
+- 2026-12-23: **Davant** (Girona, Spain, Fintech) raised €205K, Pre-Seed. [source](https://funding.tech.eu/deals/4366AB70-72C0-443E-803D-0286096FE64E)
 - 2026-12-22: **Kintai** (Barcelo, Spain, Fintech) raised €250M, Debt, from Pollen Street Capital. [source](https://funding.tech.eu/deals/40363CFB-1FDE-497B-8213-7E3B3A01E0DB)
 - 2026-12-22: **Friday** (Berlin, Germany, Fintech) raised an undisclosed amount, from KMSD Holding. [source](https://funding.tech.eu/deals/4BA5855E-4E7E-4883-AE86-2DC2DB7871A2)
 - 2026-12-18: **Turnleaf Analytics** (London, United Kingdom, Fintech) raised €4.8M, Seed, from BrightCap Ventures, Fuel Ventures. [source](https://funding.tech.eu/deals/C1B603D6-0E5D-40F9-B478-DD373A8F6ABB)
@@ -35,18 +36,18 @@ Nothing new.
 
 ## On the move this week (attention, not quality)
 
-- **Freya** (Turkey): #301 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
+- **Freya** (Turkey): #388 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
 - **Routable** (United States): npm downloads up 61% in a week, to 144,817: [jest-scss-transform](https://www.npmjs.com/package/jest-scss-transform) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-routable)
-- **fal**: #912 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
 - **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
 - **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)
+- **Alpaca** (United States): +6 GitHub stars in 1 days for [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server): Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-alpaca)
 - **Metal** (United States): npm downloads up 49% in a week, to 10,537: [@getmetal/metal-sdk](https://www.npmjs.com/package/@getmetal/metal-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-metal-metal-ai)
 - **Rainbow** (United States): npm downloads up 8% in a week, to 230,068: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
-- **Alpaca** (United States): +3 GitHub stars in 1 days for [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server): Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-alpaca)
 - **Avout** (United States): started hiring on 2026-12-11, 1 open jobs. Financing the physical buildout of the American frontier [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-avout)
 - **Florin** (United States): started hiring on 2026-12-23. Florin is an AI-native insurance company that runs autonomously [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-florin)
 - **Notte** (United States): npm downloads up 24% in a week, to 10,964: [notte-sdk](https://www.npmjs.com/package/notte-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-notte)
 - **Gusto** (United States): npm downloads up 18% in a week, to 15,520: [@gusto/embedded-react-sdk](https://www.npmjs.com/package/@gusto/embedded-react-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gusto)
+- **Stripe** (United States): +3 GitHub stars in 1 days for [stripe/ai](https://github.com/stripe/ai): One-stop shop for building AI-powered products and businesses with Stripe. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-stripe)
 - And 3 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
