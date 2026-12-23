@@ -1,6 +1,6 @@
 # Startup brief: Software
 
-Updated 2026-12-23 17:52 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 18:34 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -34,18 +34,18 @@ Nothing new.
 ## On the move this week (attention, not quality)
 
 - **Coval** (United States): grew from 10 to 25 people (about 1 in 395 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-coval)
-- **OpenCode** (Canada): +6,433 GitHub stars in 11 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **OpenCode** (Canada): +6,542 GitHub stars in 11 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **Unsloth AI** (United States): #8 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Dexto** (United States): npm downloads up 1515% in a week, to 40,363: [@dexto/agent-management](https://www.npmjs.com/package/@dexto/agent-management) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-dexto)
 - **Paper Instruments** (United States): grew from 3 to 5 people (about 1 in 65 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-paper-instruments)
-- **PostHog** (United States): +767 GitHub stars in 14 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
+- **PostHog** (United States): +768 GitHub stars in 14 days for [PostHog/tastelab](https://github.com/PostHog/tastelab): Interactive design, motion, and UI copy calibration server for humans and AI coding agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-posthog)
 - **GitLab** (United States): 330 points on Hacker News for [Gitlab.com now supports post-quantum SSH keys](https://news.ycombinator.com/item?id=50961089) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-gitlab)
 - **RevenueCat** (United States): npm downloads up 27% in a week, to 2,290,923: [@revenuecat/purchases-js](https://www.npmjs.com/package/@revenuecat/purchases-js) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-revenuecat)
 - **Swif.ai UEM** (United States): started hiring on 2026-12-16, 9 open jobs. Manage every device. Govern every AI agent. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-swif-ai-uem)
 - **Firecrawl** (United States): +700 GitHub stars in 26 days for [firecrawl/yoji](https://github.com/firecrawl/yoji): yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-firecrawl)
 - **Magnitude** (United States): #122 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
-- And 187 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 188 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -64,8 +64,8 @@ Nothing new.
 - **GAMBIT**: Winner of Best Use of the Voxtral API at the Mistral Vibe Hackathon. GAMBIT is a voice-driven grand strategy game with five AI leaders, a real-time War Room, and crisis replays that show what would have happened if you… [project](https://github.com/Infosuii/Mistral-Hackathon)
 - **Wolf Day Damage**: Messy free-text German car-damage notes → reliable structured data: schema-validated DeepSeek extraction + deterministic repair logic, feeding a data-driven 2D/3D car dashboard and corpus analytics. 🥇 1st place — Wolf… [website](https://wolf-day-damage.vercel.app/dashboard) · [project](https://github.com/fruitsamurai97/wolf-day-damage)
 - **Antigravity Agent Tracer Plugin**: 1st Place, Google AI Agent Lab Hackathon 2026. Real-time visual step timeline and three-lane architecture explorer for AI agents. [project](https://github.com/elim316/Antigravity-Agent-Tracer-Plugin)
-- **Chainlink CRE**: Chainlink CRE: verify court orders vs CourtListener, freeze named wallets on-chain, auto-lift on dissolve/Rule 65(b). Winner — Best CRE workflow, BLI Legal Tech Hackathon 2026. [project](https://github.com/emarc99/writ-dockett)
-- And 6 more: https://yigitmeteozcan.github.io/startups/projects.html
+- **Ai Saas Software Showcase**: Commercial AI, React.js, MERN & MEAN Stack, Cybersecurity, SaaS & Enterprise Software Showcase by Syed Amir Hayat Kakakhel (LogicGigs) — SQLGuard AI, OmniCart MERN, CoreAxis MEAN ERP, MediPulse HMS, Tailor SaaS & Exam… [website](https://logicgigs.com/) · [project](https://github.com/ITSAAMI/ai-saas-software-showcase)
+- And 7 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

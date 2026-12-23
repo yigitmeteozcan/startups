@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 17:52 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 18:34 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -37,8 +37,9 @@ Nothing new.
 ## On the move this week (attention, not quality)
 
 - **Salient** (United States): grew from 40 to 90 people (about 1 in 698 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-salient)
-- **Freya** (Turkey): #388 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
+- **Freya** (Turkey): #419 on Hugging Face’s trending models: [freyavoice/miskal-en](https://huggingface.co/freyavoice/miskal-en) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freya)
 - **Routable** (United States): npm downloads up 61% in a week, to 144,817: [jest-scss-transform](https://www.npmjs.com/package/jest-scss-transform) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-routable)
+- **fal**: #891 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
 - **Atomic** (United States): grew from 25 to 70 people (about 1 in 429 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-atomic)
 - **Finku** (Indonesia): started hiring on 2026-12-16, 3 open jobs. AI powered personal finance app for Indonesia [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-finku)
 - **Fernstone** (United States): started hiring on 2026-12-19, 2 open jobs. AI-native insurance brokerage. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-fernstone)
@@ -47,8 +48,7 @@ Nothing new.
 - **Healia** (United States): grew from 15 to 50 people (about 1 in 286 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-healia)
 - **Alpaca** (United States): +6 GitHub stars in 1 days for [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server): Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-alpaca)
 - **Metal** (United States): npm downloads up 49% in a week, to 10,537: [@getmetal/metal-sdk](https://www.npmjs.com/package/@getmetal/metal-sdk) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-metal-metal-ai)
-- **Domu Technology Inc.** (United States): grew from 50 to 95 people (about 1 in 233 startups of its size did as much) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-domu-technology-inc)
-- And 17 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 18 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 

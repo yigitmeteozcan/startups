@@ -47,6 +47,7 @@ test('founder links: address typos fixed, other links moved to their own field, 
   assert.deepEqual(fix('https://x.com/ada'), ['', 'https://x.com/ada']);
   assert.deepEqual(fix('https://ada.dev'), ['', 'https://ada.dev']);
   assert.deepEqual(fix('https://null'), ['', '']);
+  assert.deepEqual(fix('http://www.linkedin.com/in/ada'), ['https://www.linkedin.com/in/ada', '']);
   for (const ok of ['https://linkedin.com/in/ada', 'https://pk.linkedin.com/in/ada', 'http://lnkd.in/k69']) assert.equal(fix(ok)[0], ok);
   assert.equal(repairFounders([{ name: 'Ada', linkedin: 'https://ada.dev', website: 'https://ada.org' }], 'yc')[0].linkedin, 'https://ada.dev', 'never overwrites a link');
 });

@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 18:34 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -46,6 +46,7 @@ Nothing new.
 
 ## Hackathon projects still being built
 
+- **Ai Saas Software Showcase**: Commercial AI, React.js, MERN & MEAN Stack, Cybersecurity, SaaS & Enterprise Software Showcase by Syed Amir Hayat Kakakhel (LogicGigs) — SQLGuard AI, OmniCart MERN, CoreAxis MEAN ERP, MediPulse HMS, Tailor SaaS & Exam… [website](https://logicgigs.com/) · [project](https://github.com/ITSAAMI/ai-saas-software-showcase)
 - **Claus For Alarm**: Claus for Alarm - a Connecticut College hackathon 1st place, "Best Game," for a winter-sports tower defense made in Godot 4.7. [project](https://github.com/quentin-drucker/claus-for-alarm)
 - **ADIS**: AI Disaster Intelligence System. Turns drone photos into a ranked road-clearing order, with human review. 2nd place, Public Sector track, 2026 SAS Hackathon. [project](https://github.com/Dave-Domingo/ADIS)
 - **TwinProof**: Wi-Fi evil-twin detector on the Arduino UNO Q with three receivers, an explainable evidence engine and a certificate-checking canary. Team project; Top 25 finalist, Qualcomm Arduino UNO Q National Hackathon 2026. [project](https://github.com/singh-2512/TwinProof)

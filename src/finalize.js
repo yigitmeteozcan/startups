@@ -87,7 +87,9 @@ function fixLogo(logo, source) {
 const NOBODY = /^https?:\/\/(?:[a-z0-9-]+\.)*linkedin\.com\/*(?:$|\?|in\/*$|(?:feed|hp|home|messaging|mynetwork|na|jobs|company\/sosv|mwlite\/me|public-profile\/settings|profile\/(?:preview|public-profile-settings))(?:[/?]|$))/i;
 const GITHUB_IN = /^(https?:\/\/github\.com\/)in\//i; // GitHub has no "in"
 function repairFounderLinks(f) {
-  const url = String(f.linkedin || '').replace(/^(https?:\/\/)www\.([a-z]{2}\.linkedin\.com)/i, '$1$2');
+  if (/^http:\/\/(www\.)?(twitter|x)\.com\//i.test(f.twitter || '')) f = { ...f, twitter: f.twitter.replace(/^http:/i, 'https:') };
+  const url = String(f.linkedin || '').replace(/^(https?:\/\/)www\.([a-z]{2}\.linkedin\.com)/i, '$1$2')
+    .replace(/^http:\/\/((?:[a-z0-9-]+\.)*linkedin\.com\/)/i, 'https://$1');
   if (NOBODY.test(url)) return { ...f, linkedin: '' };
   // The address of the phone site, the settings or a search result, or the name without "in".
   const own = /^https?:\/\/(?:[a-z0-9-]+\.)*linkedin\.com(?:\/mwlite(?:\/profile)?\/in\/|\/public-profile\/in\/|\s*›\s*|\/(?!(?:in|pub|profile|company|school|showcase|posts|sales|mwlite|public-profile)(?:[/?]|$)))([\p{L}\p{N}%_.-]{4,})\/?(?:\?.*)?$/iu.exec(url);
