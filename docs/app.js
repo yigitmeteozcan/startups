@@ -678,7 +678,7 @@
     const soc = c.social || {};
     const socialLinks = [
       extLink(c.website, "Website", `${c.name}: website`),
-      extLink(soc.linkedin, "LinkedIn", `${c.name} on LinkedIn`),
+      extLink(soc.linkedin, /\/in\//.test(soc.linkedin) ? "LinkedIn (a person)" : "LinkedIn", `${c.name} on LinkedIn`),
       extLink(soc.twitter, "X", `${c.name} on X (Twitter)`),
       extLink(soc.crunchbase, "Crunchbase", `${c.name} on Crunchbase`),
     ].filter(Boolean);

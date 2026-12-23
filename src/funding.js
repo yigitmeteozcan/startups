@@ -19,6 +19,7 @@ const path = require('path');
 const { createClient, toRound, country, LimitReached, CREDIT, LICENSE } = require('./sources/techeu');
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./finalize');
+const { namesOf } = require('./clean');
 
 const START = '2024-01-01';
 const LOOKUPS = Number(process.env.FUNDING_LOOKUPS || 150);
@@ -63,7 +64,7 @@ function indexPortfolio(companies) {
   const byName = new Map();
   for (const [d, list] of byDomain) {
     for (const c of list) {
-      for (const n of [c.name, ...(c.formerNames || [])]) {
+      for (const n of namesOf(c)) {
         const k = nameKey(n);
         if (k.length < 2) continue;
         if (!byName.has(k)) byName.set(k, new Set());
@@ -93,8 +94,8 @@ function confirm(detail, index) {
 function indexSiteless(companies) {
   const out = new Map();
   for (const c of companies) {
-    const k = nameKey(c.name);
-    if (k.length > 1 && (!c.website || c.websiteVia)) out.set(k, [...(out.get(k) || []), c]);
+    if (c.website && !c.websiteVia) continue;
+    for (const k of new Set(namesOf(c).map(nameKey))) if (k.length > 1) out.set(k, [...(out.get(k) || []), c]);
   }
   return out;
 }
@@ -106,8 +107,8 @@ const telling = (...texts) => new Set((texts.join(' ').normalize('NFKD').replace
 // Is the Tech.eu company of the same name this startup? "Lupa" in London is a
 // running coach in one list and software for vets in the other.
 function sameWork(detail, c) {
-  const key = nameKey(c.name);
-  if (nameKey(detail.name) !== key || !c.country || c.country !== country(detail.country)) return false;
+  const key = nameKey(detail.name);
+  if (!namesOf(c).some((n) => nameKey(n) === key) || !c.country || c.country !== country(detail.country)) return false;
   const ours = telling(c.description, ...(c.tags || []));
   const shared = [...telling(detail.description, ...(detail.sectors || []))].filter((w) => ours.has(w) && !key.includes(w)).length;
   const town = !!detail.city && nameKey(c.location).includes(nameKey(detail.city));
@@ -248,7 +249,11 @@ function applyFunding(companies, state) {
   for (const [domain, l] of Object.entries(linked)) {
     if (!l.rounds.length) continue;
     for (const c of byDomain.get(domain) || []) {
-      c.rounds = l.rounds.map(slim);
+      // Money raised years before the startup existed went to the domain's
+      // earlier owner (sift.com, 1998).
+      const own = l.rounds.filter((r) => !(c.founded > 0) || +r.date.slice(0, 4) >= c.founded - 2);
+      if (!own.length) continue;
+      c.rounds = own.map(slim);
       n++;
     }
   }

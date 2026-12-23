@@ -19,6 +19,7 @@ const { collapseSpaces } = require('./normalize');
 const { normalizeCountry } = require('./data/countries');
 const { domainOf } = require('./data/unicorns');
 const { readJson, toLines, nameKey, START } = require('./funding');
+const { namesOf } = require('./clean');
 const { once } = require('../docs/find.js');
 const M = require('../docs/match.js');
 
@@ -57,7 +58,7 @@ function ownersOf(companies) {
   const by = new Map();
   for (const c of companies) {
     if (!inMedicine(c)) continue;
-    for (const n of [c.name, ...(c.formerNames || [])]) {
+    for (const n of namesOf(c)) {
       const k = nameKey(bare(n));
       if (k.length < 3) continue;
       if (!by.has(k)) by.set(k, []);

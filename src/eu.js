@@ -17,6 +17,7 @@ const { fetchWithTimeout } = require('./http');
 const { collapseSpaces } = require('./normalize');
 const { domainOf } = require('./data/unicorns');
 const { readJson, toLines, nameKey } = require('./funding');
+const { namesOf } = require('./clean');
 const { bare, countryOf } = require('./milestones');
 const { weigher } = require('./twins');
 
@@ -100,7 +101,7 @@ function matchOrganisations(orgs, projects, companies) {
   for (const c of companies) {
     // One that is in the EIC Accelerator too has its projects from there.
     if ((c.extra || {}).eicId || !c.country || (c.sameAs || []).some((id) => id.startsWith('eic-'))) continue;
-    for (const n of [c.name, ...(c.formerNames || [])]) {
+    for (const n of namesOf(c)) {
       const k = nameKey(bare(n));
       if (k.length < 4) continue;
       const key = `${k}|${c.country}`;

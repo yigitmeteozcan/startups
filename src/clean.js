@@ -110,6 +110,15 @@ function cleanWebsite(value) {
   return s;
 }
 
+// Every name a startup goes by: "Luciq (formerly Instabug)" is Luciq and
+// Instabug, "Fermyon (dba ShoppinPal)" is also ShoppinPal.
+function namesOf(c) {
+  const full = String(c.name || '').trim();
+  const bare = full.replace(/\s*\((?:f\/?k\/?a|formerly|previously|a\.?k\.?a|d\/?b\/?a|ex-|acq)\b[^)]*\)?.*$/i, '').replace(/\s+(?:-|–)?\s*(?:fka|f\/k\/a|dba|aka)\s+\S.*$/i, '').trim();
+  const [, also] = /(?:^|[\s(])(?:a\.?k\.?a\.?|d\/?b\/?a)\s+([^)]+)/i.exec(full) || [];
+  return [...new Set([full, bare, (also || '').trim(), ...(c.formerNames || [])])].filter((n) => n && n.length > 1);
+}
+
 // ── Founders ──────────────────────────────────────────────────────────────────
 const TITLE = '(?:co-?\\s?founders?|founders?(?: (?:and|&) c[a-z]o)?|c[eotpfmbirsd]o|cco|chairman|president|advis[oe]rs?|investors?|team|head of [\\w &]+|director(?: of [\\w &]+)?|vp(?: of)? [\\w &]+)';
 const RE_TITLE_FIRST = new RegExp(`^(${TITLE}|ex-[\\w&.]+)\\s*:\\s*(.+)$`, 'i');
@@ -190,4 +199,4 @@ function readFounder(rawName, rawRole = '') {
   return { name: nameCase(name), role };
 }
 
-module.exports = { cleanText, realText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };
+module.exports = { namesOf, cleanText, realText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };

@@ -226,3 +226,20 @@ test('websites: no mail filters, no advertising tags, one address', () => {
   assert.equal(cleanWebsite('https://play.google.com/store/apps/details?id=com.a&hl=en'), 'https://play.google.com/store/apps/details?id=com.a&hl=en');
   assert.equal(cleanWebsite('https://www.kawadarobot.co.jp/\n\nhttps://monoist.jp/a'), 'https://www.kawadarobot.co.jp/');
 });
+
+test('funding: rounds of the domain\'s earlier owner are left out', () => {
+  const c = [{ id: 'yc-sift', source: 'yc', name: 'Sift', website: 'https://sift.com', founded: 2011 }];
+  const r = (date) => ({ id: date, date, stage: 'Seed', amountEur: 1, investors: [], url: 'https://funding.tech.eu/deals/x' });
+  assert.equal(applyFunding(c, { linked: { 'sift.com': { url: '', rounds: [r('2013-01-01'), r('1999-10-01'), r('1998-01-01')] } } }), 1);
+  assert.deepEqual(c[0].rounds.map((x) => x.date), ['2013-01-01']);
+});
+
+test('names: all that a startup goes by', () => {
+  const { namesOf } = require('../src/clean');
+  const n = (name, formerNames) => namesOf({ name, formerNames });
+  assert.deepEqual(n('Luciq (formerly Instabug)', ['Instabug']), ['Luciq (formerly Instabug)', 'Luciq', 'Instabug']);
+  assert.deepEqual(n('Fermyon (dba ShoppinPal)'), ['Fermyon (dba ShoppinPal)', 'Fermyon', 'ShoppinPal']);
+  assert.deepEqual(n('Tressed DBA The Weave Outlet'), ['Tressed DBA The Weave Outlet', 'Tressed', 'The Weave Outlet']);
+  assert.deepEqual(n('Playpath fka Segue', ['Segue']), ['Playpath fka Segue', 'Playpath', 'Segue']);
+  for (const same of ['EX-IQ', 'Ex-Human', 'EX-Fusion', 'Akasa', 'Omnea', 'BAM (New York)']) assert.deepEqual(n(same), [same]);
+});

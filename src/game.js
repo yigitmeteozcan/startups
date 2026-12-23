@@ -10,6 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const { namesOf } = require('./clean');
 const { once } = require('../docs/find.js');
 const M = require('../docs/match.js');
 
@@ -33,7 +34,7 @@ function line(c) {
   const text = String(c.description || '').replace(/\s+/g, ' ').trim().replace(/[.!\s]+$/, '');
   if (text.length < 18 || text.length > 110 || TELLS.test(text) || /[^\x20-\x7e’‘“”–—é]/.test(text)) return '';
   const said = ` ${plain(text)} `;
-  for (const n of [c.name, ...(c.formerNames || [])]) {
+  for (const n of namesOf(c)) {
     const name = plain(n);
     if (said.replace(/ /g, '').includes(name.replace(/ /g, '')) || name.split(' ').some((w) => w.length > 3 && said.includes(` ${w} `))) return '';
   }
