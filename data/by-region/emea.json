@@ -899,7 +899,36 @@
       "catalonia-rawdata"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2023-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Startupxplore",
+          "Fondo Bolsa Social",
+          "Archipelago Next"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/rawdata/5062",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "SeedRocket",
+          "Startupxplore",
+          "StartLabs",
+          "Archipelago Next"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/rawdata/5062",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -1751,7 +1780,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Miss Moneypenny Technologies GmbH",
+    "name": "Miss Moneypenny Technologies",
     "description": "Transforming touchpoints: Miss Moneypenny's Wallet Studio unlocks the potential of digital wallets for seamless customer interaction and streamlined, cost-effective enterprise solutions.",
     "logo": "",
     "website": "https://en.walletstudio.com/",
@@ -1785,6 +1814,7 @@
     "id": "plugandplay-miss-moneypenny-technologies-gmbh",
     "country": "Germany",
     "alsoIn": [],
+    "nameOriginal": "Miss Moneypenny Technologies GmbH",
     "rounds": [
       {
         "date": "2025-04-07",
@@ -2911,7 +2941,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "CAMSENS GmbH",
+    "name": "CAMSENS",
     "description": "CAMSENS GmbH helps veterinarians and laboratories double the speed of pathogen detection using automation and AI.",
     "logo": "",
     "website": "https://camsens.de/",
@@ -2947,7 +2977,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@camsens.de"
+    "contactEmail": "info@camsens.de",
+    "nameOriginal": "CAMSENS GmbH"
   },
   {
     "source": "plugandplay",
@@ -3842,7 +3873,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "GuardKnox Cyber Technology Ltd.",
+    "name": "GuardKnox Cyber Technology",
     "description": "Computing and Cyber Security for Software Defined Vehicles",
     "logo": "",
     "website": "http://www.guardknox.com",
@@ -3875,7 +3906,8 @@
     },
     "id": "plugandplay-guardknox-cyber-technology-ltd",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "GuardKnox Cyber Technology Ltd."
   },
   {
     "source": "plugandplay",
@@ -4273,7 +4305,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "nyris GmbH",
+    "name": "nyris",
     "description": "We give search the power of sight.",
     "logo": "",
     "website": "http://nyris.io",
@@ -4306,10 +4338,16 @@
     },
     "id": "plugandplay-nyris-gmbh",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-nyris"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hi@nyris.io",
+    "nameOriginal": "nyris GmbH",
     "rounds": [
       {
         "date": "2023-03-30",
@@ -4345,7 +4383,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "AKINOVA Limited",
+    "name": "AKINOVA",
     "description": "AkinovA has built an independent and regulated electronic marketplace for the transfer and trading of (re)insurance risks.",
     "logo": "",
     "website": "https://www.akinova.com",
@@ -4380,7 +4418,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "AKINOVA Limited"
   },
   {
     "source": "plugandplay",
@@ -6852,7 +6891,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Ownest SAS",
+    "name": "Ownest",
     "description": "Ownest is the Blockchain solution bringing 100% traceability through proof of Ownership across any supply chain.",
     "logo": "",
     "website": "http://ownest.io",
@@ -6887,7 +6926,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Ownest SAS"
   },
   {
     "source": "plugandplay",
@@ -10530,11 +10570,42 @@
     "contactEmail": "info@polaroo.com",
     "rounds": [
       {
+        "date": "2023-01-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "Didac Lee",
+          "Carlos Pierre",
+          "Plug and Play",
+          "Bar Lab by Mahou San Miguel",
+          "Chris Bouwer",
+          "Miguel Sanz Sanchez",
+          "Juanjo Mostazo",
+          "Scale Lab Andorra",
+          "ENISA",
+          "IGNIA"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/polaroo/4372",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2020-04-15",
         "stage": "Seed",
         "amountEur": 1000000,
         "investors": [],
         "url": "https://funding.tech.eu/deals/7F3AD383-6EB8-4E5A-E90F-08D91092C887"
+      },
+      {
+        "date": "2019-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Chris Bouwer"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/polaroo/4372",
+        "by": "Barcelona & Catalonia Startup Hub"
       },
       {
         "date": "2019-07-01",
@@ -11303,6 +11374,24 @@
           "Telegraph Hill Capital"
         ],
         "url": "https://funding.tech.eu/deals/AA38F989-9B17-4136-F6EE-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/brickbro/4410",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2018-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/brickbro/4410",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -11721,6 +11810,17 @@
           "Mundi Ventures"
         ],
         "url": "https://funding.tech.eu/deals/5F8B9F53-033E-4098-92AB-7DCF80F0BEF5"
+      },
+      {
+        "date": "2020-08-01",
+        "month": true,
+        "stage": "Grant",
+        "amountEur": 300000,
+        "investors": [
+          "EIT Food"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/consentio/4902",
+        "by": "Barcelona & Catalonia Startup Hub"
       },
       {
         "date": "2020-02-13",
@@ -14327,6 +14427,23 @@
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
+        "date": "2020-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2600000,
+        "investors": [
+          "Antai Venture Builder",
+          "Bankia Fintech Venture",
+          "Encomenda VC",
+          "Innocells",
+          "Lánzame Capital SL",
+          "Plug and Play SPAIN",
+          "Scale Lab Andorra"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nemuru/4720",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2019-04-01",
         "stage": "",
         "amountEur": 1900000,
@@ -14335,12 +14452,21 @@
           "Lánzame Capital SL"
         ],
         "url": "https://funding.tech.eu/deals/446B0E9E-FF67-40FF-DB53-08D91092C887"
+      },
+      {
+        "date": "2018-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 900000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nemuru/4720",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
   {
     "source": "plugandplay",
-    "name": "InStaff & Jobs GmbH",
+    "name": "InStaff & Jobs",
     "description": "Online Marketplace for Temporary Staff",
     "logo": "",
     "website": "http://instaff.jobs",
@@ -14375,7 +14501,8 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "InStaff & Jobs GmbH"
   },
   {
     "source": "plugandplay",
@@ -16197,6 +16324,19 @@
           "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/7541FACB-C7D1-4A39-A1A9-2D6E349F1E03"
+      },
+      {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2500000,
+        "investors": [
+          "Plug and Play",
+          "Nordstar",
+          "Picus Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/zazume/6548",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -16518,6 +16658,32 @@
           "Leonardo DiCaprio"
         ],
         "url": "https://funding.tech.eu/deals/43DD4757-03C0-44CB-9C6C-4E798F4DED08"
+      },
+      {
+        "date": "2021-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1800000,
+        "investors": [
+          "Global Founders Capital",
+          "Revolut",
+          "Linkedin)",
+          "Y Combinator",
+          "Soma Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/solarmente/4753",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/solarmente/4753",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -19178,7 +19344,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Kennek Solutions Ltd",
+    "name": "Kennek Solutions",
     "description": "Vertical SaaS for lenders / originators; a plug n play lending infrastructure",
     "logo": "",
     "website": "https://www.kennek.io",
@@ -19215,7 +19381,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "kennek.ai",
-    "contactEmail": "hello@kennek.io"
+    "contactEmail": "hello@kennek.io",
+    "nameOriginal": "Kennek Solutions Ltd"
   },
   {
     "source": "plugandplay",
@@ -19668,7 +19835,20 @@
       "catalonia-esencia-foods"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2023-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Big Idea Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/esencia-foods/6368",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -19984,7 +20164,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -22575,7 +22755,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "early"
     }
   },
@@ -23839,7 +24019,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Capsule Corporation",
+    "name": "Capsule",
     "description": "Capsule corporation is an innovative start-up aiming at solving the in-space propulsion problem for Cubesats and Smallsats by offering a new water-based propulsion unit, called \"WaterCube\".",
     "logo": "",
     "website": "https://www.capsule-corp.biz",
@@ -23875,7 +24055,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "capsule-space.com"
+    "websiteMovedTo": "capsule-space.com",
+    "nameOriginal": "Capsule Corporation"
   },
   {
     "source": "plugandplay",
@@ -25186,7 +25367,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Scanovate Ltd.",
+    "name": "Scanovate",
     "description": "An onboarding platform that seamlessly integrates multiple services, to offer a comprehensive and validated onboarding process",
     "logo": "",
     "website": "http://www.scanovate.com",
@@ -25221,7 +25402,8 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Scanovate Ltd."
   },
   {
     "source": "plugandplay",
@@ -25824,7 +26006,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "voraus robotik GmbH",
+    "name": "voraus robotik",
     "description": "voraus. the automation ecosystem.",
     "logo": "",
     "website": "https://vorausrobotik.com/",
@@ -25859,7 +26041,8 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "voraus robotik GmbH"
   },
   {
     "source": "plugandplay",
@@ -26689,8 +26872,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 19,
-      "times": 3.7,
+      "chance": 17,
+      "times": 3.2,
       "phase": "later"
     }
   },
@@ -26872,8 +27055,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 11,
+      "times": 2.2,
       "phase": "a"
     }
   },
@@ -27624,7 +27807,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "HT VET LTD",
+    "name": "HT VET",
     "description": "HT VET is a medical startup that developed an AI-driven non-invasive screening tool, that allows vets & nurses to rule out cancer of dermal & subcutaneous masses in dogs.",
     "logo": "",
     "website": "https://www.ht-vet.com/",
@@ -27660,11 +27843,12 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "HT VET LTD"
   },
   {
     "source": "plugandplay",
-    "name": "MicroHarvest GmbH",
+    "name": "MicroHarvest",
     "description": "Delivering BETTER protein ingredients, today.",
     "logo": "",
     "website": "https://microharvest.com",
@@ -27700,6 +27884,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "MicroHarvest GmbH",
     "rounds": [
       {
         "date": "2023-05-05",
@@ -30421,6 +30606,41 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@onalabs.com",
+    "rounds": [
+      {
+        "date": "2026-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 9300000,
+        "investors": [
+          "Nprime Partners",
+          "WA4Steam",
+          "Ninteen Twenty-one",
+          "SETT",
+          "Reig Patrimonia"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/onalabs-inno-hub-sl/4518",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1800000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/onalabs-inno-hub-sl/4518",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/onalabs-inno-hub-sl/4518",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -30945,7 +31165,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 16,
-      "times": 3,
+      "times": 3.1,
       "phase": "later"
     }
   },
@@ -31040,7 +31260,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Sustanix Materialtech BV",
+    "name": "Sustanix Materialtech",
     "description": "We are a deep-tech chemistry startup that develops novel bio-based polymers as a sustainable alternative to Microplastics and PFAS in paper packaging, personal care, and textiles.",
     "logo": "",
     "website": "https://sustanix.com/",
@@ -31075,7 +31295,8 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Sustanix Materialtech BV"
   },
   {
     "source": "plugandplay",
@@ -31970,7 +32191,26 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "gobano.ai"
+    "websiteMovedTo": "gobano.ai",
+    "rounds": [
+      {
+        "date": "2025-09-09",
+        "stage": "Pre-Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Axeleo Capital",
+          "Bpifrance",
+          "Kima Ventures",
+          "Motier Ventures",
+          "Plug and Play Ventures",
+          "Polytechnique Ventures"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/676A39CA-1531-459F-B37A-6BAD01F22F1F"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -32032,7 +32272,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.9,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -33032,7 +33272,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Loomi SAS",
+    "name": "Loomi",
     "description": "Loomi is an outdoor adventure service company that offers equipment rentals and curated itineraries for outdoor activities.",
     "logo": "",
     "website": "https://getloomi.com",
@@ -33067,11 +33307,12 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Loomi SAS"
   },
   {
     "source": "plugandplay",
-    "name": "Omnispirant Limited",
+    "name": "Omnispirant",
     "description": "OmniSpirant develops regenerative gene therapies with game changing innovation in respiratory medicine and oncology.",
     "logo": "",
     "website": "https://www.omnispirant.com/",
@@ -33107,6 +33348,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Omnispirant Limited",
     "milestones": [
       {
         "kind": "eu",
@@ -34053,7 +34295,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 17,
-      "times": 3.3,
+      "times": 3.2,
       "phase": "later"
     }
   },
@@ -34345,8 +34587,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 11,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -36381,7 +36623,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "GLOphotonics SAS",
+    "name": "GLOphotonics",
     "description": "GLOphotonics is set up to commercialize hollow-core photonic crystal fiber (HC-PCF) and their functionalised form Photonic Microcells™.",
     "logo": "",
     "website": "https://glophotonics.fr/",
@@ -36417,6 +36659,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "GLOphotonics SAS",
     "wikidata": "Q108293649",
     "milestones": [
       {
@@ -36446,7 +36689,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Transdermal Diagnostics Ltd",
+    "name": "Transdermal Diagnostics",
     "description": "Transdermal Diagnostics is a technology platform to improve the prevention, diagnosis, and management of chronic conditions with diabetes.",
     "logo": "",
     "website": "https://www.transdermal-diagnostics.com/",
@@ -36482,7 +36725,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "enquiries@transdermal-diagnostics.com"
+    "contactEmail": "enquiries@transdermal-diagnostics.com",
+    "nameOriginal": "Transdermal Diagnostics Ltd"
   },
   {
     "source": "plugandplay",
@@ -37611,7 +37855,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Nuspec Oil Ltd",
+    "name": "Nuspec Oil",
     "description": "Nuspec Oil produce biodegradable and thermo-stable base oils for lubricants.",
     "logo": "",
     "website": "https://nuspec-oil.com/",
@@ -37646,7 +37890,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Nuspec Oil Ltd"
   },
   {
     "source": "plugandplay",
@@ -37833,7 +38078,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Orthox Ltd.",
+    "name": "Orthox",
     "description": "Orthox develops tissue regenerative implants that address large injuries to cartilage tissues in which early osteoarthritis may be present.",
     "logo": "",
     "website": "https://orthox.com/",
@@ -37874,6 +38119,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Orthox Ltd.",
     "rounds": [
       {
         "date": "2022-02-09",
@@ -39270,7 +39516,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Auki Labs Inc.",
+    "name": "Auki Labs",
     "description": "Auki Labs turns any phone into a collaborative AR tool that maps stores, optimizes click-and-collect routes, and streamlines in-store tasks with AI-driven spatial computing.",
     "logo": "",
     "website": "http://www.aukilabs.com",
@@ -39306,7 +39552,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "auki.com"
+    "websiteMovedTo": "auki.com",
+    "nameOriginal": "Auki Labs Inc."
   },
   {
     "source": "plugandplay",
@@ -40249,7 +40496,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Swave B.V.",
+    "name": "Swave",
     "description": "Chips for spatial computing that use holographic displays.",
     "logo": "",
     "website": "https://swave.io",
@@ -40292,6 +40539,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Swave B.V.",
     "rounds": [
       {
         "date": "2025-06-26",
@@ -40346,14 +40594,14 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },
   {
     "source": "plugandplay",
-    "name": "Yplasma Actuators Inc.",
+    "name": "Yplasma Actuators",
     "description": "Fanless, silent cooling that moves air by ionizing it with plasma.",
     "logo": "",
     "website": "https://www.yplasma.tech/",
@@ -40406,11 +40654,12 @@
     ],
     "foundersFrom": "sosv-yplasma",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Yplasma Actuators Inc."
   },
   {
     "source": "plugandplay",
-    "name": "Ascension Earth Resources Ltd",
+    "name": "Ascension Earth Resources",
     "description": "The company focuses on extracting critical minerals from volcanic sources, which are essential for applications in renewable energy, aerospace, electronics, and medical devices. These minerals are utilized in the production of components such as magnets, alloys, and imaging technologies.",
     "logo": "",
     "website": "https://www.ascension.global",
@@ -40446,11 +40695,12 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@ascension.global"
+    "contactEmail": "contact@ascension.global",
+    "nameOriginal": "Ascension Earth Resources Ltd"
   },
   {
     "source": "plugandplay",
-    "name": "Photon Bridge BV",
+    "name": "Photon Bridge",
     "description": "Fabless company that designs light source chips with integrated multi-wavelength lasers for AI data centers.",
     "logo": "",
     "website": "https://photonbridge.com",
@@ -40490,6 +40740,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Photon Bridge BV",
     "rounds": [
       {
         "date": "2026-10-21",
@@ -40653,7 +40904,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "FloatSync Ltd",
+    "name": "FloatSync",
     "description": "Recycles plastics to high purity on site, with its own machine design and a special liquid.",
     "logo": "",
     "website": "http://floatsync.org",
@@ -40694,7 +40945,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "floatsync.com",
-    "contactEmail": "info@floatsync.org"
+    "contactEmail": "info@floatsync.org",
+    "nameOriginal": "FloatSync Ltd"
   },
   {
     "source": "plugandplay",
@@ -40882,8 +41134,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },
@@ -42714,13 +42966,7 @@
         ],
         "url": "https://funding.tech.eu/deals/807B219E-A386-4871-A38C-3638875E16E5"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -43058,6 +43304,41 @@
           "Headline"
         ],
         "url": "https://funding.tech.eu/deals/B09D5840-7DDF-40F4-802D-E0F48C3A4313"
+      },
+      {
+        "date": "2021-04-01",
+        "month": true,
+        "stage": "Early VC",
+        "amountEur": 5000000,
+        "investors": [
+          "Bossa Nova Investiments",
+          "DOMO Invest",
+          "BMG UpTech"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/delfos-energy-sl/6495",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-07-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Google for Startups Accelerator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/delfos-energy-sl/6495",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2019-02-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "EDP Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/delfos-energy-sl/6495",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -43153,7 +43434,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "ENEIDA Grid Intelligence, S.A.",
+    "name": "ENEIDA Grid Intelligence",
     "description": "Sensors for existing low-voltage grids and AI analysis, so they can take more renewables and EVs without new lines.",
     "logo": "",
     "website": "https://eneida.io/",
@@ -43190,7 +43471,8 @@
     "descriptionOriginal": "低圧配電網の後付けセンサーとAI解析により、設備増強なしの再エネ・EV受入拡大を実現する。",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "ENEIDA Grid Intelligence, S.A."
   },
   {
     "source": "plugandplay",

@@ -53,7 +53,8 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services"
   },
   {
     "id": "catalonia-bia",
@@ -101,7 +102,9 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-biohome",
@@ -226,7 +229,11 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@cactusiot.com"
   },
   {
     "id": "catalonia-cobovoltaica",
@@ -273,7 +280,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-datision",
@@ -331,7 +340,10 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@datision.com"
   },
   {
     "id": "catalonia-eriainnohub",
@@ -378,7 +390,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-escena-4-0",
@@ -435,7 +449,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-fremmenn-dynamics",
@@ -496,7 +512,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-graphenicalab",
@@ -551,7 +569,10 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@graphenicalab.com"
   },
   {
     "id": "catalonia-instadrone",
@@ -607,7 +628,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-magnetika",
@@ -648,16 +671,42 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/magnetika-tech/",
-      "twitter": "",
+      "twitter": "https://x.com/magnetika_tech",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-08",
+          "stage": "",
+          "amountEur": 200000,
+          "investors": [
+            "Crowdcube"
+          ]
+        }
+      ]
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@magnetika.tech",
+    "rounds": [
+      {
+        "date": "2023-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/magnetika/6108",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-mettrical-360",
@@ -712,7 +761,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-onesolar",
@@ -751,7 +802,10 @@
     },
     "teamSize": 16,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "onehub.energy"
   },
   {
     "id": "catalonia-optigen",
@@ -792,7 +846,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@optigen.org"
   },
   {
     "id": "catalonia-paradox",
@@ -840,7 +897,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@paradoxenergy.tech"
   },
   {
     "id": "catalonia-ploatech",
@@ -889,7 +949,10 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ploatech.com"
   },
   {
     "id": "catalonia-powar-steam",
@@ -942,11 +1005,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-01",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "EIT Food"
+          ]
+        }
+      ]
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "EIT Food"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/powar-steam/7222",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-solfy",
@@ -983,11 +1071,103 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-09",
+          "stage": "",
+          "amountEur": 4000000,
+          "investors": [
+            "Bonsai Partners",
+            "Ona Capital"
+          ]
+        },
+        {
+          "date": "2025-09",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Bonsai Partners",
+            "Ona capital"
+          ]
+        },
+        {
+          "date": "2023-09",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Ona Capital"
+          ]
+        },
+        {
+          "date": "2022-01",
+          "stage": "",
+          "amountEur": 400000,
+          "investors": [
+            "Albert Ribera",
+            "François Derbaix",
+            "Ruben Ferreiro",
+            "David Tomás",
+            "Bonsai Venture Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 82,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@solfy.net",
+    "rounds": [
+      {
+        "date": "2025-09-09",
+        "stage": "",
+        "amountEur": 4000000,
+        "investors": [
+          "Bonsai Partners",
+          "Ona Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/DC138516-94C8-486A-9190-93346CE9168D"
+      },
+      {
+        "date": "2023-09-20",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Ona Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/47C4BB2E-3CAC-4158-9CD7-2B5FBC1C5F19"
+      },
+      {
+        "date": "2022-09-22",
+        "stage": "",
+        "amountEur": 415000,
+        "investors": [
+          "Albert Ribera",
+          "Bonsai Venture Capital",
+          "David Tomás",
+          "François Derbaix",
+          "Rubén Ferreiro"
+        ],
+        "url": "https://funding.tech.eu/deals/744B42DE-3225-46E5-B60E-B5C1AA44DA08"
+      },
+      {
+        "date": "2022-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Albert Ribera",
+          "François Derbaix",
+          "Ruben Ferreiro",
+          "David Tomás",
+          "Bonsai Venture Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/solfy/6048",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-sustonica",
@@ -1174,10 +1354,33 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-10",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "Crowdcube"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/wattium/7712",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   }
 ]

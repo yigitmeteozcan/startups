@@ -3922,12 +3922,12 @@
       },
       {
         "date": "2025-01-28",
-        "stage": "Series D+",
+        "stage": "",
         "amountEur": 368000000,
         "amountUsd": 425000000,
         "investors": [],
-        "url": "https://www.axios.com/pro/climate-deals/2025/01/28/helion-fusion-lightspeed-softbank-altman-openai",
-        "by": "axios.com"
+        "url": "https://techcrunch.com/2025/01/28/helion-raises-425m-to-help-build-a-fusion-reactor-for-microsoft/",
+        "by": "techcrunch.com"
       }
     ],
     "wikidata": "Q18125525"
@@ -6167,12 +6167,12 @@
     "rounds": [
       {
         "date": "2024-05-21",
-        "stage": "Series D+",
+        "stage": "",
         "amountEur": 865000000,
         "amountUsd": 1000000000,
         "investors": [],
-        "url": "https://scale.com/blog/scale-ai-series-f",
-        "by": "scale.com"
+        "url": "https://techcrunch.com/2024/05/21/data-labeling-startup-scale-ai-raises-1b-as-valuation-doubles-to-13-8b/",
+        "by": "techcrunch.com"
       }
     ]
   },
@@ -9551,15 +9551,6 @@
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
-        "date": "2026-12-10",
-        "stage": "",
-        "amountEur": 432000000,
-        "amountUsd": 500000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-        "by": "techcrunch.com"
-      },
-      {
         "date": "2026-06-26",
         "stage": "Series C",
         "amountEur": 216000000,
@@ -9794,8 +9785,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
-      "times": 4.4,
+      "chance": 20,
+      "times": 3.9,
       "phase": "later"
     }
   },
@@ -10433,12 +10424,12 @@
     "rounds": [
       {
         "date": "2026-03-30",
-        "stage": "Series A",
+        "stage": "",
         "amountEur": 147000000,
         "amountUsd": 170000000,
         "investors": [],
-        "url": "https://techcrunch.com/2026/03/30/starcloud-raises-170-million-series-ato-build-data-centers-in-space/",
-        "by": "techcrunch.com"
+        "url": "https://www.geekwire.com/2026/orbital-ai-seattle-area-startup-starcloud-hits-1-1b-valuation-to-build-space-based-data-centers/",
+        "by": "geekwire.com"
       },
       {
         "date": "2025-02-26",
@@ -14719,12 +14710,12 @@
     "rounds": [
       {
         "date": "2026-03-30",
-        "stage": "Series A",
+        "stage": "",
         "amountEur": 147000000,
         "amountUsd": 170000000,
         "investors": [],
-        "url": "https://techcrunch.com/2026/03/30/starcloud-raises-170-million-series-ato-build-data-centers-in-space/",
-        "by": "techcrunch.com"
+        "url": "https://www.geekwire.com/2026/orbital-ai-seattle-area-startup-starcloud-hits-1-1b-valuation-to-build-space-based-data-centers/",
+        "by": "geekwire.com"
       },
       {
         "date": "2025-02-26",
@@ -15029,8 +15020,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
-      "times": 4.4,
+      "chance": 20,
+      "times": 3.9,
       "phase": "later"
     }
   },
@@ -15198,7 +15189,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 16,
-      "times": 3,
+      "times": 3.1,
       "phase": "later"
     }
   },
@@ -17758,7 +17749,7 @@
     "id": "a16z-asana",
     "source": "a16z",
     "name": "Asana",
-    "description": "",
+    "description": "Asana is a work and project management platform where humans + agents work together. Plan projects, complete tasks, automate workflows, and govern AI actions.",
     "logo": "",
     "website": "https://asana.com",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -17802,7 +17793,9 @@
     ],
     "sameAs": [
       "svangel-asana"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-astranis",
@@ -17930,7 +17923,7 @@
     "id": "a16z-cedar",
     "source": "a16z",
     "name": "Cedar",
-    "description": "",
+    "description": "Cedar unifies billing, payments, coverage, and support through one intelligent platform driving stronger margins for providers and simpler patient experiences.",
     "logo": "",
     "website": "https://cedar.com",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -17969,13 +17962,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "svangel"
     ],
     "sameAs": [
       "svangel-cedar"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "a16z-character-ai",
@@ -18032,7 +18028,7 @@
     "id": "a16z-clickup",
     "source": "a16z",
     "name": "ClickUp",
-    "description": "",
+    "description": "Our mission is to make the world more productive. To do this, we built the everything app for work - Tasks, Docs, Goals, and Chat.",
     "logo": "",
     "website": "https://clickup.com/",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -18072,7 +18068,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-coinbase",
@@ -18134,7 +18132,7 @@
     "id": "a16z-databricks",
     "source": "a16z",
     "name": "Databricks",
-    "description": "",
+    "description": "Databricks offers a unified platform for data, analytics and AI. Build better AI with a data-centric approach. Simplify ETL, data warehousing, governance and AI on the Data + AI Platform.",
     "logo": "",
     "website": "https://databricks.com",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -18204,13 +18202,15 @@
     ],
     "sameAs": [
       "svangel-databricks"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-dbt-labs",
     "source": "a16z",
     "name": "dbt Labs",
-    "description": "",
+    "description": "dbt Labs empowers data teams to build reliable, governed data pipelines—accelerating analytics and AI initiatives with speed and confidence.",
     "logo": "",
     "website": "https://www.getdbt.com/",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -18246,7 +18246,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-decagon",
@@ -18357,7 +18359,7 @@
     "id": "a16z-devoted-health",
     "source": "a16z",
     "name": "Devoted Health",
-    "description": "",
+    "description": "Compare Medicare Advantage plans built for your health goals, with rich benefits and top-rated care. Devoted is devoted to its members. Find your plan!",
     "logo": "",
     "website": "https://www.devoted.com/",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -18384,8 +18386,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "a16z-digitalocean",
@@ -18508,15 +18513,6 @@
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
-        "date": "2026-12-10",
-        "stage": "",
-        "amountEur": 432000000,
-        "amountUsd": 500000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-        "by": "techcrunch.com"
-      },
-      {
         "date": "2026-06-26",
         "stage": "Series C",
         "amountEur": 216000000,
@@ -18540,7 +18536,7 @@
     "id": "a16z-figma",
     "source": "a16z",
     "name": "Figma",
-    "description": "",
+    "description": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place.",
     "logo": "",
     "website": "https://figma.com",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -18586,7 +18582,9 @@
     ],
     "sameAs": [
       "indexventures-figma"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-fivetran",
@@ -18947,8 +18945,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
-      "times": 4.4,
+      "chance": 20,
+      "times": 3.9,
       "phase": "later"
     }
   },
@@ -19160,7 +19158,7 @@
     "id": "a16z-kavak",
     "source": "a16z",
     "name": "Kavak",
-    "description": "",
+    "description": "KAVAK is an innovative company in the automotive industry that helps people acquire their own car, offering a wide range of guaranteed and certified cars.",
     "logo": "",
     "website": "https://kavak.com",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -19188,7 +19186,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-loom",
@@ -19251,7 +19251,7 @@
     "id": "a16z-material-security",
     "source": "a16z",
     "name": "Material Security",
-    "description": "",
+    "description": "Material protects Google Workspace and Microsoft 365 across the full attack lifecycle, from hardening defenses to controlling agentic access.",
     "logo": "",
     "website": "https://material.security",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -19296,7 +19296,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-mercury",
@@ -19359,7 +19361,7 @@
     "id": "a16z-mistral",
     "source": "a16z",
     "name": "Mistral",
-    "description": "",
+    "description": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
     "logo": "",
     "website": "https://www.mistral.ai",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -19395,6 +19397,8 @@
       "indexventures-mistral",
       "svangel-mistral-ai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-15",
@@ -19663,7 +19667,7 @@
     "id": "a16z-netlify",
     "source": "a16z",
     "name": "Netlify",
-    "description": "",
+    "description": "Start with a prompt, agent, or code. Netlify gives you everything you need to create, share, and run your app at any scale.",
     "logo": "",
     "website": "https://netlify.com",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -19701,8 +19705,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "a16z-openai",
@@ -19744,6 +19751,8 @@
       "svangel-openai",
       "khosla-openai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-27",
@@ -19958,7 +19967,7 @@
     "id": "a16z-plaid",
     "source": "a16z",
     "name": "Plaid",
-    "description": "",
+    "description": "Plaid helps all companies build fintech solutions by making it easy, safe and reliable for people to connect their financial data to apps and services.",
     "logo": "",
     "website": "https://plaid.com",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -20003,13 +20012,15 @@
     ],
     "sameAs": [
       "indexventures-plaid"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-planetscale",
     "source": "a16z",
     "name": "PlanetScale",
-    "description": "",
+    "description": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
     "logo": "",
     "website": "https://planetscale.com/",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -20036,8 +20047,11 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "a16z-rappi",
@@ -20585,7 +20599,7 @@
     "id": "a16z-temporal",
     "source": "a16z",
     "name": "Temporal",
-    "description": "",
+    "description": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
     "logo": "",
     "website": "https://temporal.io",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -20612,7 +20626,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "indexventures",
       "svangel"
@@ -20621,6 +20635,9 @@
       "indexventures-temporal",
       "svangel-temporal"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2026-09-14",
@@ -20779,7 +20796,7 @@
     "id": "a16z-wiz",
     "source": "a16z",
     "name": "Wiz",
-    "description": "",
+    "description": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
     "logo": "",
     "website": "https://wiz.io",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -20813,7 +20830,9 @@
     ],
     "sameAs": [
       "indexventures-wiz"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-zenefits",
@@ -21003,7 +21022,7 @@
   {
     "id": "indexventures-applyboard-inc",
     "source": "indexventures",
-    "name": "ApplyBoard Inc.",
+    "name": "ApplyBoard",
     "description": "Provider of online education services intended to empower students around the world to access education. The company's platform automates and streamlines the educational application process by connecting students and recruitment agencies with post-secondary institutions, enabling students from all around the world to apply to universities in North America without any hassles.",
     "logo": "",
     "website": "https://www.applyboard.com/",
@@ -21051,13 +21070,14 @@
     "foundersFrom": "500-applyboard",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "ApplyBoard Inc.",
     "wikidata": "Q107241954"
   },
   {
     "id": "indexventures-cockroach-labs",
     "source": "indexventures",
     "name": "Cockroach Labs",
-    "description": "",
+    "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
     "logo": "",
     "website": "http://cockroachlabs.com",
     "sourceUrl": "https://www.indexventures.com/companies/cockroach-labs/",
@@ -21097,13 +21117,15 @@
     ],
     "sameAs": [
       "svangel-cockroach-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-cohere",
     "source": "indexventures",
     "name": "Cohere",
-    "description": "",
+    "description": "Cohere builds powerful models and AI solutions enabling enterprises to automate processes, empower employees, and turn fragmented data into actionable insights.",
     "logo": "",
     "website": "https://cohere.com/",
     "sourceUrl": "https://www.indexventures.com/companies/cohere-inc/",
@@ -21124,8 +21146,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cohere-ai",
+      "twitter": "https://x.com/cohere",
       "facebook": "",
       "crunchbase": ""
     },
@@ -21133,13 +21155,15 @@
       "country": "Canada"
     },
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-confluent",
     "source": "indexventures",
     "name": "Confluent",
-    "description": "",
+    "description": "Stream, connect, process, govern, and query real-time data with one unified, resilient, and open data streaming platform.",
     "logo": "",
     "website": "http://confluent.io",
     "sourceUrl": "https://www.indexventures.com/companies/confluent/",
@@ -21163,8 +21187,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/confluent",
+      "twitter": "https://x.com/ConfluentInc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -21172,7 +21196,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-decagon",
@@ -21223,7 +21249,7 @@
     "id": "indexventures-figma",
     "source": "indexventures",
     "name": "Figma",
-    "description": "",
+    "description": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place.",
     "logo": "",
     "website": "http://figma.com",
     "sourceUrl": "https://www.indexventures.com/companies/figma/",
@@ -21277,7 +21303,9 @@
     "sameAs": [
       "a16z-figma"
     ],
-    "foundersFrom": "a16z-figma"
+    "foundersFrom": "a16z-figma",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-glossier",
@@ -21313,13 +21341,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-gong",
     "source": "indexventures",
     "name": "Gong",
-    "description": "",
+    "description": "Gong Revenue AI helps your entire GTM organization win. Drive growth with multimodal revenue signal processing, specialized AI agents, and purpose-built applications.",
     "logo": "",
     "website": "http://gong.io",
     "sourceUrl": "https://www.indexventures.com/companies/gong/",
@@ -21341,8 +21371,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/gong-io",
+      "twitter": "https://x.com/gong_io",
       "facebook": "",
       "crunchbase": ""
     },
@@ -21350,7 +21380,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-intercom",
@@ -21440,7 +21472,7 @@
     "id": "indexventures-mistral",
     "source": "indexventures",
     "name": "Mistral",
-    "description": "",
+    "description": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
     "logo": "",
     "website": "https://mistral.ai/",
     "sourceUrl": "https://www.indexventures.com/companies/mistral/",
@@ -21478,6 +21510,8 @@
       "a16z-mistral",
       "svangel-mistral-ai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-15",
@@ -21611,7 +21645,13 @@
         ],
         "url": "https://funding.tech.eu/deals/D92F2EB1-EAB0-40D7-9F3F-6E3C9F355B8C"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 24,
+      "times": 4.6,
+      "phase": "later"
+    }
   },
   {
     "id": "indexventures-notion",
@@ -21716,7 +21756,7 @@
     "id": "indexventures-plaid",
     "source": "indexventures",
     "name": "Plaid",
-    "description": "",
+    "description": "Plaid helps all companies build fintech solutions by making it easy, safe and reliable for people to connect their financial data to apps and services.",
     "logo": "",
     "website": "http://plaid.com",
     "sourceUrl": "https://www.indexventures.com/companies/plaid/",
@@ -21763,7 +21803,9 @@
     "sameAs": [
       "a16z-plaid"
     ],
-    "foundersFrom": "a16z-plaid"
+    "foundersFrom": "a16z-plaid",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-revolut",
@@ -21986,12 +22028,12 @@
     "rounds": [
       {
         "date": "2024-05-21",
-        "stage": "Series D+",
+        "stage": "",
         "amountEur": 865000000,
         "amountUsd": 1000000000,
         "investors": [],
-        "url": "https://scale.com/blog/scale-ai-series-f",
-        "by": "scale.com"
+        "url": "https://techcrunch.com/2024/05/21/data-labeling-startup-scale-ai-raises-1b-as-valuation-doubles-to-13-8b/",
+        "by": "techcrunch.com"
       }
     ]
   },
@@ -21999,7 +22041,7 @@
     "id": "indexventures-temporal",
     "source": "indexventures",
     "name": "Temporal",
-    "description": "",
+    "description": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
     "logo": "",
     "website": "http://temporal.io",
     "sourceUrl": "https://www.indexventures.com/companies/temporal/",
@@ -22028,7 +22070,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "svangel"
@@ -22037,6 +22079,9 @@
       "a16z-temporal",
       "svangel-temporal"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2026-09-14",
@@ -22136,7 +22181,7 @@
     "id": "indexventures-wiz",
     "source": "indexventures",
     "name": "Wiz",
-    "description": "",
+    "description": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
     "logo": "",
     "website": "https://wiz.io",
     "sourceUrl": "https://www.indexventures.com/companies/wizio/",
@@ -22172,7 +22217,9 @@
     "status": "acquired",
     "sameAs": [
       "a16z-wiz"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-einride",
@@ -22334,7 +22381,7 @@
     "id": "northzone-klarna",
     "source": "northzone",
     "name": "Klarna",
-    "description": "",
+    "description": "Manage everyday payments securely with Klarna - online, in store, or with the Klarna Card. Flexible and interest-free options in the United States.",
     "logo": "",
     "website": "https://www.klarna.com/",
     "sourceUrl": "https://northzone.com/portfolio/klarna",
@@ -22365,7 +22412,9 @@
       "country": "Sweden"
     },
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-affirm",
@@ -22795,7 +22844,7 @@
     "id": "svangel-asana",
     "source": "svangel",
     "name": "Asana",
-    "description": "",
+    "description": "Asana is a work and project management platform where humans + agents work together. Plan projects, complete tasks, automate workflows, and govern AI actions.",
     "logo": "",
     "website": "https://asana.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -22842,7 +22891,9 @@
     "sameAs": [
       "a16z-asana"
     ],
-    "foundersFrom": "a16z-asana"
+    "foundersFrom": "a16z-asana",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-astranis",
@@ -23100,7 +23151,7 @@
     "id": "svangel-cedar",
     "source": "svangel",
     "name": "Cedar",
-    "description": "",
+    "description": "Cedar unifies billing, payments, coverage, and support through one intelligent platform driving stronger margins for providers and simpler patient experiences.",
     "logo": "",
     "website": "https://www.cedar.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -23140,20 +23191,23 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
     "sameAs": [
       "a16z-cedar"
     ],
-    "foundersFrom": "a16z-cedar"
+    "foundersFrom": "a16z-cedar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "svangel-cerebras",
     "source": "svangel",
     "name": "Cerebras",
-    "description": "",
+    "description": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
     "logo": "",
     "website": "https://www.cerebras.net/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -23175,16 +23229,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cerebras-systems",
+      "twitter": "https://x.com/Cerebras",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cerebras.ai",
+    "countryVia": "website",
+    "contactEmail": "info@cerebras.ai"
   },
   {
     "id": "svangel-chainalysis",
@@ -23360,7 +23419,7 @@
     "id": "svangel-cockroach-labs",
     "source": "svangel",
     "name": "Cockroach Labs",
-    "description": "",
+    "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
     "logo": "",
     "website": "https://www.cockroachlabs.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -23395,7 +23454,9 @@
     ],
     "sameAs": [
       "indexventures-cockroach-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-coinbase",
@@ -23634,7 +23695,7 @@
     "id": "svangel-databricks",
     "source": "svangel",
     "name": "Databricks",
-    "description": "",
+    "description": "Databricks offers a unified platform for data, analytics and AI. Build better AI with a data-centric approach. Simplify ETL, data warehousing, governance and AI on the Data + AI Platform.",
     "logo": "",
     "website": "https://www.databricks.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -23707,7 +23768,9 @@
     "sameAs": [
       "a16z-databricks"
     ],
-    "foundersFrom": "a16z-databricks"
+    "foundersFrom": "a16z-databricks",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-decagon",
@@ -24330,7 +24393,7 @@
     "id": "svangel-hugging-face",
     "source": "svangel",
     "name": "Hugging Face",
-    "description": "",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
     "logo": "",
     "website": "https://huggingface.co/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -24351,8 +24414,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/huggingface",
+      "twitter": "https://x.com/huggingface",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24360,7 +24423,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-human-interest",
@@ -24510,7 +24575,7 @@
     "id": "svangel-io",
     "source": "svangel",
     "name": "IO",
-    "description": "",
+    "description": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.",
     "logo": "",
     "website": "https://openai.com/sam-and-jony/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -24531,8 +24596,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/openai",
+      "twitter": "https://x.com/OpenAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24543,7 +24608,9 @@
     "alsoIn": [
       "a16z",
       "khosla"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-ironclad",
@@ -24969,7 +25036,7 @@
     "id": "svangel-mistral-ai",
     "source": "svangel",
     "name": "Mistral AI",
-    "description": "",
+    "description": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
     "logo": "",
     "website": "https://mistral.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -25008,6 +25075,8 @@
       "a16z-mistral",
       "indexventures-mistral"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-15",
@@ -25377,6 +25446,8 @@
       "a16z-openai",
       "khosla-openai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-27",
@@ -26319,7 +26390,7 @@
     "id": "svangel-temporal",
     "source": "svangel",
     "name": "Temporal",
-    "description": "",
+    "description": "Build invincible apps with Temporal's open source durable execution platform. Eliminate complexity and ship features faster. Talk to an expert today!",
     "logo": "",
     "website": "https://temporal.io/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -26348,7 +26419,7 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z",
       "indexventures"
@@ -26357,6 +26428,9 @@
       "a16z-temporal",
       "indexventures-temporal"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2026-09-14",
@@ -26391,7 +26465,7 @@
     "id": "svangel-together-ai",
     "source": "svangel",
     "name": "Together AI",
-    "description": "",
+    "description": "Build what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters — powered by cutting-edge research.",
     "logo": "",
     "website": "https://www.together.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -26422,7 +26496,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-twilio",
@@ -27857,6 +27933,8 @@
       "a16z-openai",
       "svangel-openai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-27",

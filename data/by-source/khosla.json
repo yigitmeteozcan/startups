@@ -793,6 +793,8 @@
       "a16z-openai",
       "svangel-openai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-27",
@@ -1005,8 +1007,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/clickhouseinc",
+      "twitter": "https://x.com/ClickhouseDB",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1014,7 +1016,12 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-clickhouse"
+    ],
     "rounds": [
       {
         "date": "2026-12-14",
@@ -2341,8 +2348,49 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-genesis-ai"
+    ],
+    "rounds": [
+      {
+        "date": "2026-11-18",
+        "stage": "Series A",
+        "amountEur": 455871627,
+        "investors": [
+          "Eclipse",
+          "Khosla Ventures",
+          "Premji Invest"
+        ],
+        "url": "https://funding.tech.eu/deals/FE1D4DB6-FF6B-4445-B748-094E71D3F7E6"
+      },
+      {
+        "date": "2026-10-14",
+        "stage": "Growth/Late",
+        "amountEur": null,
+        "investors": [
+          "Nvidia"
+        ],
+        "url": "https://funding.tech.eu/deals/DD51F34D-CD9B-4866-BDFD-9B25D6FE7279"
+      },
+      {
+        "date": "2025-07-01",
+        "stage": "Seed",
+        "amountEur": 88907705,
+        "investors": [
+          "Bpifrance",
+          "Eclipse",
+          "Eric Schmidt",
+          "HongShan Capital Group (HSG)",
+          "Khosla Ventures",
+          "Xavier Niel"
+        ],
+        "url": "https://funding.tech.eu/deals/64913863-47A8-451F-8821-07B56A6B63B1"
+      }
+    ]
   },
   {
     "id": "khosla-mach-industries",
@@ -2367,16 +2415,22 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/machindustries",
+      "twitter": "https://x.com/Mach_Industries",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-mach-industries"
+    ],
+    "countryVia": "website"
   },
   {
     "id": "khosla-monumental",
@@ -2757,7 +2811,7 @@
   {
     "id": "khosla-commonwealth-fusion-systems-cfs",
     "source": "khosla",
-    "name": "Commonwealth Fusion Systems (CFS)",
+    "name": "Commonwealth Fusion Systems",
     "description": "Limitless clean fusion energy",
     "logo": "",
     "website": "https://cfs.energy/",
@@ -2786,7 +2840,8 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Commonwealth Fusion Systems (CFS)"
   },
   {
     "id": "khosla-fortera",
@@ -2921,8 +2976,19 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-22",
+        "title": "AI Systems and Methods for Critical Natural Resource Development",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274361,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2415734"
+      }
+    ]
   },
   {
     "id": "khosla-blue-river-technology",
@@ -4368,8 +4434,32 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Spain",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-11-05",
+        "stage": "Debt",
+        "amountEur": 20000000,
+        "investors": [
+          "The European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/FF5050EA-85A0-4647-9780-8B0AC21FAC56"
+      },
+      {
+        "date": "2021-05-26",
+        "stage": "Series B",
+        "amountEur": 12265925,
+        "investors": [
+          "Felicis Ventures",
+          "Google Ventures",
+          "Khosla Ventures",
+          "Marc Benioff",
+          "Octopus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/ED3F8F23-A941-4581-8274-225454B66FE4"
+      }
+    ]
   },
   {
     "id": "khosla-science",
@@ -4856,8 +4946,27 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "countryVia": "grant",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-05-29",
+        "title": "Development of Programmable Nanobodies for Multi-functionalized Biologics",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 295259,
+        "url": "https://reporter.nih.gov/project-details/10921861"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-02-23",
+        "title": "Development of next-generation biologics programmed with multifunctional synthetic chemistries",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 274692,
+        "url": "https://reporter.nih.gov/project-details/10823892"
+      }
+    ]
   },
   {
     "id": "khosla-rubedo",

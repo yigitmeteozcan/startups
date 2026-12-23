@@ -16,13 +16,18 @@ const hash = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 1
 // Empty values are left out: the file is loaded on every visit.
 const slim = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== '' && v != null && !(Array.isArray(v) && !v.length)));
 
-function buildFeed({ companies = [], rounds = [], events = [], news = [], previous = null, now = new Date() }) {
+// The address of a story without what is added to follow its readers.
+const story = (url) => String(url || '').split(/[?#]/)[0];
+
+function buildFeed({ companies = [], rounds = [], events = [], news = [], raises = [], previous = null, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - (DAYS - 1) * 86400000);
   const recent = (d) => d >= since && d <= today;
   const byId = new Map(companies.map((c) => [c.id, c]));
   // Somebody who follows "Point Nine" also gets the rounds of "Point Nine Capital".
   const spelled = new Map(oneSpelling(rounds).map((r, i) => [rounds[i], r.investors || []]));
+
+  const told = new Set(raises.filter((r) => !r.month && recent(r.date) && r.title).flatMap((r) => (r.portfolio || []).map((id) => `${id}|${story(r.url)}`)));
 
   const items = [
     ...companies.filter((c) => c.newSince && recent(c.newSince) && c.listed !== false).map((c) => slim({
@@ -33,7 +38,12 @@ function buildFeed({ companies = [], rounds = [], events = [], news = [], previo
       id: `r-${r.id}`, kind: 'round', date: r.date, title: r.company, startup: (r.portfolio || [])[0], sources: r.accelerators, country: r.country,
       tags: (r.sectors || []).slice(0, 6), stage: r.stage, amountEur: r.amountEur, investors: spelled.get(r).filter((x) => !isGeneric(x)), alsoWritten: (r.investors || []).filter((x) => !isGeneric(x) && !spelled.get(r).includes(x)), url: r.url,
     })),
-    ...news.filter((n) => recent(n.date)).map((n) => {
+    // Rounds from headlines, in dollars. The press line about the same story is left out.
+    ...raises.filter((r) => !r.month && recent(r.date)).map((r) => slim({
+      id: `r-${r.id}`, kind: 'round', date: r.date, title: r.company, startup: (r.portfolio || [])[0], sources: r.accelerators, country: r.country,
+      tags: (r.sectors || []).slice(0, 6), stage: r.stage, amountEur: r.amountEur, amountUsd: r.amountUsd, text: r.title, investors: r.investors, url: r.url,
+    })),
+    ...news.filter((n) => recent(n.date) && !told.has(`${n.startup}|${story(n.url)}`)).map((n) => {
       const c = byId.get(n.startup) || {};
       return slim({ id: `n-${hash(`${n.startup}|${n.url}`)}`, kind: 'news', date: n.date, title: n.company, text: cut(n.title, 200), startup: n.startup, source: c.source, country: c.country, tags: (c.tags || []).slice(0, 6), url: n.url });
     }),
@@ -65,7 +75,7 @@ const readJson = (file, fallback) => { try { return JSON.parse(fs.readFileSync(f
 // One line per item, so the daily change in git is only what is new.
 function writeFeed(dataDir, input) {
   const file = path.join(dataDir, 'feed.json');
-  const feed = buildFeed({ previous: readJson(file, null), ...input });
+  const feed = buildFeed({ previous: readJson(file, null), raises: readJson(path.join(dataDir, 'raises.json'), []), ...input });
   fs.writeFileSync(file, `{"days":${feed.days},"items":[\n${feed.items.map((i) => JSON.stringify(i)).join(',\n')}\n]}\n`);
   return feed;
 }

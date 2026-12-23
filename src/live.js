@@ -8,7 +8,9 @@ const { oneRoundEach } = require('./unique');
 const { lastDay } = require('./events');
 const { lately } = require('./growth');
 const { xmlEscape } = require('./xml');
+const { REGIONS } = require('../docs/match');
 
+const EUROPE = new Set(REGIONS.Europe);
 const DAYS = 7;
 const MAX_ITEMS = 40;
 const day = (d) => new Date(d).toISOString().slice(0, 10);
@@ -35,6 +37,12 @@ const LINE = {
     text: `${r.company}${r.country ? ` from ${from(r.country)}` : ''} raised ${[r.amountEur ? euros(r.amountEur) : 'a new round', r.stage && `(${r.stage})`].filter(Boolean).join(' ')}`,
     url: `funding.html?q=${encodeURIComponent(r.company)}`,
   }),
+  // From a headline: in dollars, and often without a country.
+  told: (r) => ({
+    type: 'round', date: r.date, country: r.country || '', count: 1,
+    text: `${r.company}${r.country ? ` from ${from(r.country)}` : ''} raised ${[euros(r.amountUsd).replace('€', '$'), r.stage && `(${r.stage})`].filter(Boolean).join(' ')}`,
+    url: `funding.html?${EUROPE.has(r.country) ? '' : 'in=world&'}q=${encodeURIComponent(r.company)}`,
+  }),
   grant: (g) => ({
     type: 'grant', date: g.date, country: 'United States', count: 1,
     text: `${g.company} from ${g.state === 'Washington, D.C.' ? g.state : g.state || 'the United States'} won ${euros(g.amountUsd).replace('€', '$')} from the US government`,
@@ -56,6 +64,8 @@ const LINE = {
     url: `startup.html?id=${encodeURIComponent(x.id)}`,
   }),
 };
+// The rounds of data/raises.json with a day and a sum.
+const headlines = (raises, since, today) => raises.filter((r) => !r.month && r.amountUsd && r.date > since && r.date <= today);
 // Hackathons for school pupils are on the events page; no investor waits for them.
 const forSchool = (e) => /high school/i.test(e.audience || '');
 const starred = (x) => ({ id: x.id, country: x.country, text: `${x.company}’s “${x.repo.split('/')[1]}” got ${n(x.gain)} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} ${x.days === 1 ? 'day' : 'days'}`}` });
@@ -75,7 +85,7 @@ const RISE = {
 const rises = (x) => ({ id: x.id, country: x.country, text: line(`${x.company}${x.country ? ` from ${from(x.country)}` : ''} ${RISE[x.signals[0].kind](x.signals[0])}`) });
 const mover = (today) => (x) => ({ type: 'mover', date: today, country: '', count: 1, text: x.text, url: `startup.html?id=${encodeURIComponent(x.id)}` });
 
-function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, growth = null, labels = {}, now = new Date() }) {
+function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raises = [], raise = null, movers = null, growth = null, labels = {}, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - DAYS * 86400000);
   const label = (s) => labels[s] || s;
@@ -112,6 +122,11 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     .sort((a, b) => ((b.portfolio || []).length > 0) - ((a.portfolio || []).length > 0) || (b.amountEur || 0) - (a.amountEur || 0))
     .slice(0, 10)
     .map(LINE.round);
+
+  // Rounds elsewhere, from headlines: a paper is a few days later than the money.
+  const abroad = headlines(raises, day(now.getTime() - 14 * 86400000), today)
+    .sort((a, b) => ((b.portfolio || []).length > 0) - ((a.portfolio || []).length > 0) || b.amountUsd - a.amountUsd).slice(0, 8)
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).map(LINE.told);
 
   // US startups with a new grant; the NSF enters them in batches, so two weeks.
   const granted = grants.filter((g) => g.date > day(now.getTime() - 14 * 86400000) && g.date <= today && g.amountUsd)
@@ -157,10 +172,10 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
   // comes first, the freshest kind leading; what may happen follows. With
   // nothing new there is no bar, whatever else there is to say.
   const newest = (q) => (q[0] ? q[0].date : '');
-  const happened = [moving, funded, added.slice(0, 10), granted, launched, health].sort((a, b) => (newest(a) < newest(b) ? 1 : newest(a) > newest(b) ? -1 : 0));
+  const happened = [moving, funded, abroad, added.slice(0, 10), granted, launched, health].sort((a, b) => (newest(a) < newest(b) ? 1 : newest(a) > newest(b) ? -1 : 0));
   const queues = [...happened, watch, upcoming, building];
   const items = [];
-  if (added.length || funded.length || upcoming.length) {
+  if (added.length || funded.length || abroad.length || upcoming.length) {
     while (items.length < MAX_ITEMS && queues.some((q) => q.length)) for (const q of queues) if (q.length) items.push(q.shift());
     items.splice(5, 0, ...total);
     items.splice(8, 0, ...morning);
@@ -190,7 +205,7 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
 // visitor's own country first, then the countries around it (docs/regions.js).
 // Without a time of its own, so an unchanged list is an unchanged file.
 const PLACE_DAYS = 45;
-function buildPlaces({ companies = [], rounds = [], events = [], grants = [], raise = null, movers = null, now = new Date() }) {
+function buildPlaces({ companies = [], rounds = [], events = [], grants = [], raises = [], raise = null, movers = null, now = new Date() }) {
   const today = day(now);
   const ago = (days) => day(now.getTime() - days * 86400000);
   const soon = day(now.getTime() + 75 * 86400000);
@@ -217,6 +232,7 @@ function buildPlaces({ companies = [], rounds = [], events = [], grants = [], ra
   }).filter(Boolean);
   const items = [
     ...newest([...new Set([...big, ...few(newest(late, 'date'), 5, (r) => r)])], 'date').map(LINE.round),
+    ...few(newest(headlines(raises, ago(PLACE_DAYS), today), 'date'), 6, LINE.told),
     ...few(newest(companies.filter((c) => c.newSince && c.newSince > ago(PLACE_DAYS) && c.newSince <= today && c.listed !== false), 'newSince'), 4, (c) => ({
       type: 'added', date: c.newSince, country: c.country, count: 1, text: `${c.name} from ${from(c.country)}${c.description ? `: ${line(c.description, 70)}` : ' added'}`, url: `startup.html?id=${encodeURIComponent(c.id)}`,
     })),
@@ -278,7 +294,7 @@ function writeLive(dataDir, input) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')); } catch (_) { return fallback; } };
   const stats = input.growth ? null : read('stats.json', null); // between two builds
   if (stats && stats.growth) input = { ...input, growth: lately(stats.growth, stats.startups) };
-  input = { launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), movers: read('movers.json', null), ...input };
+  input = { launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raises: read('raises.json', []), raise: read('raise.json', null), movers: read('movers.json', null), ...input };
   const live = buildLive(input);
   if ((input.rounds || []).length) fs.writeFileSync(path.join(dataDir, 'funding.xml'), toFundingFeed(input.rounds, input));
   fs.writeFileSync(path.join(dataDir, 'live.json'), `${JSON.stringify(live, null, 1)}\n`);

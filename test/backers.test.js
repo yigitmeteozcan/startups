@@ -55,3 +55,17 @@ test('funds that ask not to copy their texts: facts only', () => {
   assert.deepEqual([c.name, c.website, c.twitter, c.stage, c.founders.length], ['Boltz', 'https://boltz.com', 'https://x.com/boltz_bio', 'Seed', 2]);
   assert.ok(!JSON.stringify(c).includes('Their'));
 });
+
+test('rounds on a page of the Catalan directory: sum, month, round and who', () => {
+  const at = (head, kind, who) => `<span><h3>${head}</h3><p class="percent"><strong>${kind}</strong></p><p><strong>Investors:</strong> ${who}</p></span>`;
+  const { raised } = B.parseCataloniaPage(`<div id="content-frame"><div class="container funding"><h2>Funding</h2><div>${[
+    at('<strong>9.4M €</strong> (March 2022)', 'Minority stake unknown %', 'Runa capital, Plug and Play, Kibo VenturesK Fund, Business angels, ALBERT ARMENGOL'),
+    at('(October 2026)', 'Early VC', 'Cdti; Pablo MartinDemium Capital and other small investors'),
+    at('<strong>0.3M €</strong> (July 2020)', 'Capital', 'n.a.'), at('(May 2019)', 'Capital', 'N/A'),
+  ].join('')}<p class="small-letter">Source</p></div></div></div>`);
+  assert.deepEqual(raised, [
+    { date: '2026-10', stage: 'Early VC', amountEur: null, investors: ['CDTI', 'Pablo Martin', 'Demium Capital'] },
+    { date: '2022-03', stage: '', amountEur: 9400000, investors: ['Runa capital', 'Plug and Play', 'Kibo Ventures', 'K Fund', 'Albert Armengol'] },
+    { date: '2020-07', stage: '', amountEur: 300000, investors: [] },
+  ]);
+});

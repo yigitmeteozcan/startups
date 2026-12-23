@@ -3580,7 +3580,7 @@
     "rounds": [
       {
         "date": "2024-06-27",
-        "stage": "Series A",
+        "stage": "",
         "amountEur": 10400000,
         "amountUsd": 12000000,
         "investors": [],
@@ -4272,7 +4272,7 @@
   },
   {
     "source": "yc",
-    "name": "Malloc Inc",
+    "name": "Malloc",
     "description": "AI-driven mobile cybersecurity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f9e51a7bd166fd06ac233b1bc31a81d599db773.png",
     "website": "https://mallocprivacy.com/",
@@ -4301,8 +4301,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Malloc, LTD.",
-      "Malloc"
+      "Malloc, LTD."
     ],
     "founders": [
       {
@@ -4340,6 +4339,7 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Malloc Inc",
     "rounds": [
       {
         "date": "2021-09-15",
@@ -5016,7 +5016,7 @@
   },
   {
     "source": "yc",
-    "name": "Palitronica Inc",
+    "name": "Palitronica",
     "description": "Detect cyber attacks on critical physical infrastructure",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f4754ff74fb207d2ef16e60bc4582800b2583251.png",
     "website": "https://palitronica.com",
@@ -5076,7 +5076,8 @@
       "date": "2022-03-13"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Palitronica Inc"
   },
   {
     "source": "yc",
@@ -5283,7 +5284,7 @@
   },
   {
     "source": "yc",
-    "name": "Argument Computer Corporation",
+    "name": "Argument Computer",
     "description": "Accelerate verifiable computing",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b018aec0c7e89471028397fc469f207047365435.png",
     "website": "https://argument.xyz",
@@ -5350,7 +5351,8 @@
     "partner": "Harj Taggar",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@argument.xyz"
+    "contactEmail": "contact@argument.xyz",
+    "nameOriginal": "Argument Computer Corporation"
   },
   {
     "source": "yc",
@@ -5833,11 +5835,9 @@
         "stage": "Series B",
         "amountEur": 34600000,
         "amountUsd": 40000000,
-        "investors": [
-          "Elad Gil"
-        ],
-        "url": "https://infisical.com/blog/series-b",
-        "by": "infisical.com"
+        "investors": [],
+        "url": "https://www.citybiz.co/article/925037/infisical-raises-40-million-series-b-at-600-million-valuation-to-expand-ai-agent-security-platform/",
+        "by": "citybiz.co"
       },
       {
         "date": "2025-06-06",
@@ -12373,7 +12373,9 @@
     },
     "teamSize": 17,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-acceleralia",
@@ -12464,7 +12466,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@accessibles.es"
   },
   {
     "id": "catalonia-acrelia-news",
@@ -12700,7 +12705,9 @@
     "alsoIn": [],
     "sameAs": [
       "catalonia-aima-aima-chat"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-akalta",
@@ -12751,7 +12758,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@akalta.com"
   },
   {
     "id": "catalonia-akiles",
@@ -12795,11 +12805,58 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2020-05",
+          "stage": "",
+          "amountEur": 600000,
+          "investors": [
+            "Mnext Ventures",
+            "Kabil Capital"
+          ]
+        },
+        {
+          "date": "2019-02",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "The Crowd Angel"
+          ]
+        }
+      ]
     },
     "teamSize": 20,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@akiles.app",
+    "rounds": [
+      {
+        "date": "2020-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [
+          "Mnext Ventures",
+          "Kabil Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/akiles/4433",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2019-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "The Crowd Angel"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/akiles/4433",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-aldoratech",
@@ -12849,7 +12906,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-altipla",
@@ -12892,7 +12951,10 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-alumniverse",
@@ -12979,7 +13041,9 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-apambu",
@@ -13020,7 +13084,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-apolo-analytics",
@@ -13061,13 +13127,41 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-05",
+          "stage": "",
+          "amountEur": 800000,
+          "investors": [
+            "Namarel Ventures",
+            "Braincats"
+          ]
+        }
+      ]
     },
     "teamSize": 9,
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
       "catalonia-apoloanalytics"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@apolocybersecurity.com",
+    "rounds": [
+      {
+        "date": "2025-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [
+          "Namarel Ventures",
+          "Braincats"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/apolo-analytics/5655",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
     ]
   },
   {
@@ -13113,6 +13207,23 @@
     "alsoIn": [],
     "sameAs": [
       "catalonia-apolo-analytics"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@apolocybersecurity.com",
+    "rounds": [
+      {
+        "date": "2025-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [
+          "Namarel Ventures",
+          "Braincats"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/apolo-analytics/5655",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
     ]
   },
   {
@@ -13197,7 +13308,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-atm-media",
@@ -13240,7 +13353,9 @@
     },
     "teamSize": 19,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-attendo",
@@ -13293,7 +13408,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@attendo.me"
   },
   {
     "id": "catalonia-b-resol",
@@ -13332,7 +13450,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/bcnresol",
       "twitter": "https://twitter.com/b_resol",
       "facebook": "",
       "crunchbase": "",
@@ -13343,7 +13461,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-banaina",
@@ -13388,7 +13508,9 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-beamagine",
@@ -13437,7 +13559,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamagine",
       "twitter": "https://twitter.com/beamagine",
       "facebook": "",
       "crunchbase": "",
@@ -13448,7 +13570,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@beamagine.com"
   },
   {
     "id": "catalonia-bechallenge",
@@ -13490,7 +13615,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-beesafe",
@@ -13530,7 +13657,9 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-bia",
@@ -13578,7 +13707,9 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-bim-6d",
@@ -13611,7 +13742,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/bim6d/",
-      "twitter": "",
+      "twitter": "https://x.com/bim6d",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13620,7 +13751,9 @@
     },
     "teamSize": 19,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-bitmatria",
@@ -13661,7 +13794,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-blackcycle",
@@ -13751,7 +13886,10 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@blackdogs.io"
   },
   {
     "id": "catalonia-blackfishid",
@@ -13848,7 +13986,7 @@
   {
     "id": "catalonia-bluegreen-vision-s-l",
     "source": "catalonia",
-    "name": "Bluegreen Vision S.L.",
+    "name": "Bluegreen Vision",
     "description": "BlueGreen Vision develops environmental biotechnology and digital solutions to regenerate marine ecosystems in port environments. Through BlueGreen Regeneration, we restore sediment quality, biodiversity and ecosystem health. BlueGreen Data provides real-time environmental monitoring and data intelligence. Together, these solutions help ports and maritime operators improve water quality, reduce pollution, demonstrate measurable impact and meet ESG requirements.",
     "logo": "",
     "website": "https://www.bluegreenv.com/",
@@ -13892,7 +14030,8 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Bluegreen Vision S.L."
   },
   {
     "id": "catalonia-coeli",
@@ -14168,7 +14307,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://es.linkedin.com/company/controlcat-seguretat-intel%C2%B7ligent",
-      "twitter": "",
+      "twitter": "https://x.com/controlcat_cat",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14177,7 +14316,10 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@controlcat.cat"
   },
   {
     "id": "catalonia-corelixia",
@@ -14258,7 +14400,10 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-datavanza",
@@ -14302,7 +14447,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-datision",
@@ -14360,7 +14507,10 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@datision.com"
   },
   {
     "id": "catalonia-daysk",
@@ -14410,7 +14560,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-deep-factory",
@@ -14453,7 +14605,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-deepsea-numerical",
@@ -14541,7 +14695,11 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@dinamostudio.io"
   },
   {
     "id": "catalonia-dipro",
@@ -14623,7 +14781,10 @@
     },
     "teamSize": 32,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-dltcode",
@@ -14669,7 +14830,11 @@
     },
     "teamSize": 62,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dltcode.es"
   },
   {
     "id": "catalonia-doctomatic",
@@ -14711,11 +14876,39 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-06",
+          "stage": "",
+          "amountEur": 400000,
+          "investors": [
+            "Encomenda Smart Capital",
+            "Ship2b"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@doctomatic.com",
+    "rounds": [
+      {
+        "date": "2022-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Encomenda Smart Capital",
+          "Ship2b"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/doctomatic/5871",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-dpp-textile-clovalue",
@@ -14825,7 +15018,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dupla-lab.com"
   },
   {
     "id": "catalonia-dynamo-video",
@@ -14869,7 +15065,10 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dynamo.video"
   },
   {
     "id": "catalonia-eagora",
@@ -14916,11 +15115,32 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-03",
+          "stage": "",
+          "amountEur": 200000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/tarragona/eagora/5330",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-ecityclic",
@@ -14953,7 +15173,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://es.linkedin.com/company/ecityclic",
-      "twitter": "",
+      "twitter": "https://x.com/ecityclic",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14962,7 +15182,9 @@
     },
     "teamSize": 71,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-emogg-analytics",
@@ -15013,7 +15235,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@emogg.com"
   },
   {
     "id": "catalonia-enginy-automatica",
@@ -15095,7 +15320,11 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@entorna3.com"
   },
   {
     "id": "catalonia-envjoy",
@@ -15181,7 +15410,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-findspo",
@@ -15233,7 +15464,9 @@
     },
     "teamSize": 18,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-flamaid",
@@ -15270,10 +15503,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-10",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "José Avillez"
+          ]
+        },
+        {
+          "date": "2024-11",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": []
+        },
+        {
+          "date": "2024-07",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "ONA Capital"
+          ]
+        }
+      ]
     },
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-10-20",
@@ -15285,6 +15544,15 @@
           "new investors"
         ],
         "url": "https://funding.tech.eu/deals/7E915B0F-C3BD-4EC0-9A1A-2701BA8C0A79"
+      },
+      {
+        "date": "2024-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/flamaid/7137",
+        "by": "Barcelona & Catalonia Startup Hub"
       },
       {
         "date": "2024-07-09",
@@ -15359,7 +15627,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-fvd-systems",
@@ -15449,7 +15719,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "wollongonghandmade.com.au"
   },
   {
     "id": "catalonia-ikusa",
@@ -15488,7 +15761,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-inmersia",
@@ -15596,7 +15871,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-interbel",
@@ -15731,7 +16008,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-kimedes",
@@ -15772,7 +16051,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kimedes/",
-      "twitter": "",
+      "twitter": "https://x.com/kimedesai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -15781,7 +16060,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kimedes.ai"
   },
   {
     "id": "catalonia-lambdaloopers",
@@ -15869,7 +16151,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lane-patrol",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -15882,7 +16164,9 @@
     "alsoIn": [],
     "sameAs": [
       "catalonia-lane-patrol-lanepatrol-com"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-leanspots",
@@ -15926,7 +16210,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-llamalitica",
@@ -15971,7 +16257,9 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-loop-dx",
@@ -16012,11 +16300,55 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-09",
+          "stage": "",
+          "amountEur": 5000000,
+          "investors": []
+        },
+        {
+          "date": "2023-03",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Capital Cell",
+            "Cardiolink Group",
+            "NextGenerationEU"
+          ]
+        }
+      ]
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/loop-dx/5123",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Capital Cell",
+          "Cardiolink Group",
+          "NextGenerationEU"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/loop-dx/5123",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-loop-machines",
@@ -16056,7 +16388,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/loop-machines",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -16066,7 +16398,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@loop-machines.com"
   },
   {
     "id": "catalonia-lovelymaps",
@@ -16109,7 +16444,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-luxquanta",
@@ -16148,7 +16485,22 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-10",
+          "stage": "",
+          "amountEur": 8000000,
+          "investors": [
+            "Wayra",
+            "Corning",
+            "GMV",
+            "Big Sur Ventures",
+            "EIC Fund",
+            "GTD"
+          ]
+        }
+      ]
     },
     "teamSize": 24,
     "country": "Spain",
@@ -16215,7 +16567,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "a"
     }
   },
@@ -16260,7 +16612,10 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@manzaning.com"
   },
   {
     "id": "catalonia-mathew",
@@ -16298,11 +16653,24 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-04",
+          "stage": "",
+          "amountEur": 1200000,
+          "investors": [
+            "Encomenda Capital Partners",
+            "Decelera"
+          ]
+        }
+      ]
     },
     "teamSize": 22,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-05-28",
@@ -16346,7 +16714,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/2229387/",
-      "twitter": "",
+      "twitter": "https://x.com/iskraTIC",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16355,7 +16723,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-mindora-technologies",
@@ -16399,7 +16769,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@mindoratechnologies.com"
   },
   {
     "id": "catalonia-mitiga",
@@ -16437,7 +16810,34 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-06",
+          "stage": "",
+          "amountEur": 8000000,
+          "investors": []
+        },
+        {
+          "date": "2024-02",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Telefónica Ventures",
+            "Íope Ventures"
+          ]
+        },
+        {
+          "date": "2023-05",
+          "stage": "",
+          "amountEur": 13300000,
+          "investors": [
+            "Faber",
+            "Microsoft Climate Innovation Fund",
+            "Nationwide Ventures"
+          ]
+        }
+      ]
     },
     "teamSize": 66,
     "country": "Spain",
@@ -16594,7 +16994,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nasapp.org"
   },
   {
     "id": "catalonia-navozyme",
@@ -16647,7 +17050,10 @@
     },
     "teamSize": 12,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@navozyme.com"
   },
   {
     "id": "catalonia-nectios",
@@ -16684,11 +17090,60 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-01",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Styx"
+          ]
+        },
+        {
+          "date": "2021-06",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "4Founders",
+            "K Fund",
+            "SeedRocket"
+          ]
+        }
+      ]
     },
     "teamSize": 26,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@nectios.com",
+    "rounds": [
+      {
+        "date": "2025-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Styx"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nectios/4696",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "4Founders",
+          "K Fund",
+          "SeedRocket"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nectios/4696",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-neurekalab",
@@ -16729,11 +17184,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-07",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "The Cellnex Foundation"
+          ]
+        }
+      ]
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "The Cellnex Foundation"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/neurekalab/5959",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-neutroon",
@@ -16774,11 +17254,61 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-10",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Jordi Vallejo",
+            "Ferrovial",
+            "5GVentures SharedAccess",
+            "Oriol Relats"
+          ]
+        },
+        {
+          "date": "2020-10",
+          "stage": "",
+          "amountEur": 200000,
+          "investors": [
+            "5GVEntures"
+          ]
+        }
+      ]
     },
     "teamSize": 12,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Jordi Vallejo",
+          "Ferrovial",
+          "5GVentures SharedAccess",
+          "Oriol Relats"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/neutroon/5187",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "5GVEntures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/neutroon/5187",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-nextec-pro",
@@ -16822,7 +17352,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-nixi-for-children",
@@ -16863,7 +17396,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@nixiforchildren.com"
   },
   {
     "id": "catalonia-nodo48",
@@ -16913,7 +17449,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-nuvathings",
@@ -16963,12 +17501,14 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-oko",
     "source": "catalonia",
-    "name": "OKO",
+    "name": "Oktics",
     "description": "Oktics ATZ is a company that designs, develops and markets software and hardware for the intelligent management of digital content. Focused on the digital transformation of its clients, it develops, on the one hand, solutions and tools for the centralized management and distribution of audiovisual content and, on the other hand, the connection of physical products with digital content and services.",
     "logo": "",
     "website": "https://oktics.com/",
@@ -17019,7 +17559,10 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "OKO"
   },
   {
     "id": "catalonia-omnios",
@@ -17066,7 +17609,10 @@
     },
     "teamSize": 50,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-onbranding",
@@ -17098,7 +17644,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://es.linkedin.com/company/onbranding",
-      "twitter": "",
+      "twitter": "https://x.com/onbranding",
       "facebook": "https://www.facebook.com/onbranding",
       "crunchbase": ""
     },
@@ -17107,7 +17653,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-pangea-propulsion",
@@ -17147,11 +17695,128 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-04",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Avançsa"
+          ]
+        },
+        {
+          "date": "2025-03",
+          "stage": "Series A",
+          "amountEur": 23000000,
+          "investors": [
+            "The Crowd Angel",
+            "European Innovation Council",
+            "Inveready",
+            "Dozen Investments",
+            "E2MC Ventures",
+            "Primo Capital",
+            "SpaceFounders",
+            "Astropreneurs",
+            "EUSPA",
+            "CASSINI Initiative",
+            "Cassini Business Accelerator",
+            "CDTI Innvierte",
+            "André-Hubert Roussel",
+            "Hyperion Fund"
+          ]
+        },
+        {
+          "date": "2021-05",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Inveready",
+            "Primo Space",
+            "Dozen Investments",
+            "E2MC",
+            "CDTI"
+          ]
+        },
+        {
+          "date": "2020-01",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "The Crowd Angel"
+          ]
+        }
+      ]
     },
     "teamSize": 102,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pangeapropulsion.com",
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Avançsa"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pangea-propulsion/4344",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2025-03-01",
+        "month": true,
+        "stage": "Series A",
+        "amountEur": 23000000,
+        "investors": [
+          "The Crowd Angel",
+          "European Innovation Council",
+          "Inveready",
+          "Dozen Investments",
+          "E2MC Ventures",
+          "Primo Capital",
+          "SpaceFounders",
+          "Astropreneurs",
+          "EUSPA",
+          "CASSINI Initiative",
+          "Cassini Business Accelerator",
+          "CDTI Innvierte",
+          "André-Hubert Roussel",
+          "Hyperion Fund"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pangea-propulsion/4344",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Inveready",
+          "Primo Space",
+          "Dozen Investments",
+          "E2MC",
+          "CDTI"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pangea-propulsion/4344",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "The Crowd Angel"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pangea-propulsion/4344",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-paradox",
@@ -17199,7 +17864,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@paradoxenergy.tech"
   },
   {
     "id": "catalonia-peersyst",
@@ -17240,7 +17908,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@peersyst.com"
   },
   {
     "id": "catalonia-pixeldreams",
@@ -17308,7 +17979,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-placenet",
@@ -17358,7 +18032,9 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-process-talks",
@@ -17398,11 +18074,41 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-07",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "Brain VC Fund",
+            "Grow Venture Partners",
+            "Iterem"
+          ]
+        }
+      ]
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@processtalks.com",
+    "rounds": [
+      {
+        "date": "2022-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "Brain VC Fund",
+          "Grow Venture Partners",
+          "Iterem"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/process-talks/5390",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-qalea-cybersecurity",
@@ -17435,16 +18141,43 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qalea-ai/",
-      "twitter": "",
+      "twitter": "https://x.com/qalea_ai",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-04",
+          "stage": "",
+          "amountEur": 900000,
+          "investors": [
+            "Pedro Tortosa",
+            "Jorge Dobón"
+          ]
+        }
+      ]
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 900000,
+        "investors": [
+          "Pedro Tortosa",
+          "Jorge Dobón"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qalea-cybersecurity/6212",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-qida",
@@ -17481,11 +18214,64 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-11",
+          "stage": "",
+          "amountEur": 37000000,
+          "investors": [
+            "Quadrille Capital",
+            "Asabys",
+            "Endeavor Catalyst",
+            "Institut Català de Finances",
+            "Kibo Ventures"
+          ]
+        },
+        {
+          "date": "2023-01",
+          "stage": "",
+          "amountEur": 18000000,
+          "investors": [
+            "Kibo Ventures",
+            "Ship2B Foundation",
+            "Creas",
+            "Fondo Bolsa Social"
+          ]
+        },
+        {
+          "date": "2020-07",
+          "stage": "",
+          "amountEur": 3600000,
+          "investors": [
+            "Ship2B Foundation",
+            "Creas",
+            "Fondo Bolsa Social"
+          ]
+        },
+        {
+          "date": "2018-11",
+          "stage": "",
+          "amountEur": 1200000,
+          "investors": [
+            "Sabadell BStartup"
+          ]
+        },
+        {
+          "date": "2018-01",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Sabadell BStartup"
+          ]
+        }
+      ]
     },
     "teamSize": 1198,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-07-08",
@@ -17524,6 +18310,19 @@
         "url": "https://funding.tech.eu/deals/484DDE4B-C04D-44D5-880F-600A3972E741"
       },
       {
+        "date": "2020-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3600000,
+        "investors": [
+          "Ship2B Foundation",
+          "Creas",
+          "Fondo Bolsa Social"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qida/5117",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2020-02-07",
         "stage": "Series A",
         "amountEur": 3600000,
@@ -17540,12 +18339,34 @@
           "BStartup"
         ],
         "url": "https://funding.tech.eu/deals/EE806EFB-B02F-4AF2-E942-08D91092C887"
+      },
+      {
+        "date": "2018-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Sabadell BStartup"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qida/5117",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2018-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Sabadell BStartup"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qida/5117",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 9,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -17588,11 +18409,61 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-11",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "SETT"
+          ]
+        },
+        {
+          "date": "2025-03",
+          "stage": "Seed",
+          "amountEur": 10300000,
+          "investors": [
+            "Axon Partners Group",
+            "Axis",
+            "Repsol Energy Ventures",
+            "SETT"
+          ]
+        }
+      ]
     },
     "teamSize": 75,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "SETT"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2025-03-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 10300000,
+        "investors": [
+          "Axon Partners Group",
+          "Axis",
+          "Repsol Energy Ventures",
+          "SETT"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-qualud",
@@ -17632,7 +18503,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qualud/",
-      "twitter": "",
+      "twitter": "https://x.com/Qualud_Health",
       "facebook": "",
       "crunchbase": ""
     },
@@ -17641,7 +18512,9 @@
     },
     "teamSize": 25,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-quside",
@@ -17684,11 +18557,44 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-12",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "TRUMPF Venture",
+            "Bullnet Capital",
+            "Demium Capital",
+            "Tech",
+            "Vision Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 46,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "TRUMPF Venture",
+          "Bullnet Capital",
+          "Demium Capital",
+          "Tech",
+          "Vision Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/quside/4689",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-replexica",
@@ -17732,10 +18638,61 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-02",
+          "stage": "",
+          "amountEur": 3800000,
+          "investors": [
+            "Y Combinator",
+            "Initialized Capital",
+            "Paul Copplestone",
+            "Grey Baker",
+            "Harry Marr",
+            "Jake Mintz",
+            "Kulveer Taggar",
+            "Richard Aberman",
+            "JJ Fliegelman",
+            "Ooshma Garg",
+            "Bernard Slede",
+            "David Capon Chiedo",
+            "James Ulan",
+            "Caroline Shoemaker",
+            "Tai Alegbe"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3800000,
+        "investors": [
+          "Y Combinator",
+          "Initialized Capital",
+          "Paul Copplestone",
+          "Grey Baker",
+          "Harry Marr",
+          "Jake Mintz",
+          "Kulveer Taggar",
+          "Richard Aberman",
+          "JJ Fliegelman",
+          "Ooshma Garg",
+          "Bernard Slede",
+          "David Capon Chiedo",
+          "James Ulan",
+          "Caroline Shoemaker",
+          "Tai Alegbe"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/replexica/6594",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-rohu-innovations",
@@ -17824,11 +18781,146 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-04",
+          "stage": "",
+          "amountEur": 100000000,
+          "investors": []
+        },
+        {
+          "date": "2025-03",
+          "stage": "",
+          "amountEur": 70000000,
+          "investors": [
+            "Hyperion Fund",
+            "SETT"
+          ]
+        },
+        {
+          "date": "2024-09",
+          "stage": "",
+          "amountEur": 30000000,
+          "investors": [
+            "Global Porfolio Investments"
+          ]
+        },
+        {
+          "date": "2022-11",
+          "stage": "",
+          "amountEur": 10000000,
+          "investors": []
+        },
+        {
+          "date": "2022-04",
+          "stage": "",
+          "amountEur": 1500000,
+          "investors": [
+            "SEPIDES Gestión"
+          ]
+        },
+        {
+          "date": "2020-03",
+          "stage": "",
+          "amountEur": 1400000,
+          "investors": [
+            "Capitana Venture Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 37,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/sateliot/4620",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2025-03-26",
+        "stage": "Series B",
+        "amountEur": 70000000,
+        "investors": [
+          "Cellnex Telecom",
+          "European Investment Bank (EIB)",
+          "Global Portfolio Investments",
+          "Hyperion Fund",
+          "Indra",
+          "Sepides",
+          "Sociedad Española de Transformación Tecnológica (SETT)"
+        ],
+        "url": "https://funding.tech.eu/deals/55BF76F5-07E7-4789-8A6F-CEEC9865BE0D"
+      },
+      {
+        "date": "2024-12-04",
+        "stage": "Debt",
+        "amountEur": 30000000,
+        "investors": [
+          "European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/A964B99B-1326-436C-83E4-3293CD7B9E1D"
+      },
+      {
+        "date": "2024-09-23",
+        "stage": "Series B",
+        "amountEur": 10000000,
+        "investors": [
+          "Global Portfolio Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/DC5C76C1-F2F6-4FEB-888C-A5D877243B51"
+      },
+      {
+        "date": "2024-01-11",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Banco Santander"
+        ],
+        "url": "https://funding.tech.eu/deals/E3174C30-526A-4F9A-9621-9ABFC3CB8799"
+      },
+      {
+        "date": "2022-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/sateliot/4620",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "SEPIDES Gestión"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/sateliot/4620",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-03-30",
+        "stage": "",
+        "amountEur": 1400000,
+        "investors": [
+          "Capitana Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/432F85E5-CD29-4BB5-E9A5-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 16,
+      "times": 3.1,
+      "phase": "later"
+    }
   },
   {
     "id": "catalonia-scai-engineering",
@@ -17965,11 +19057,23 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-01",
+          "stage": "",
+          "amountEur": 400000,
+          "investors": [
+            "Bcombinator VC II"
+          ]
+        }
+      ]
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-sectotal",
@@ -18008,7 +19112,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-seven-sector-technologies",
@@ -18061,11 +19167,39 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-05",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "Encomenda Capital Partners",
+            "IRIS Venture Builder"
+          ]
+        }
+      ]
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-05-22",
+        "stage": "",
+        "amountEur": 315000,
+        "investors": [
+          "Encomenda Smart Capital",
+          "Iris Venture Builder"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/AEF60A41-64CD-4DE1-BA6C-473A5C67F8F5"
+      }
+    ]
   },
   {
     "id": "catalonia-slimop-space",
@@ -18098,8 +19232,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/slimop",
+      "twitter": "https://x.com/SlimopSpace",
       "facebook": "",
       "crunchbase": "",
       "person": "https://www.linkedin.com/in/eduardoferrerpuig/"
@@ -18109,7 +19243,10 @@
     },
     "teamSize": 12,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@slimop.space"
   },
   {
     "id": "catalonia-softneos",
@@ -18141,7 +19278,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://es.linkedin.com/company/softneos",
-      "twitter": "",
+      "twitter": "https://x.com/softneoscom",
       "facebook": "https://www.facebook.com/softneosinformatica",
       "crunchbase": ""
     },
@@ -18150,7 +19287,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-somia",
@@ -18243,7 +19382,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@spascat.com"
   },
   {
     "id": "catalonia-stockcrowd",
@@ -18282,11 +19424,60 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2019-09",
+          "stage": "",
+          "amountEur": 10000000,
+          "investors": []
+        },
+        {
+          "date": "2017-05",
+          "stage": "",
+          "amountEur": 3500000,
+          "investors": []
+        },
+        {
+          "date": "2016-06",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 19,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/stockcrowd/4262",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2017-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3500000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/stockcrowd/4262",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2016-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/stockcrowd/4262",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-storydata",
@@ -18332,7 +19523,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-sttok",
@@ -18376,7 +19570,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-talaya",
@@ -18992,11 +20188,50 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-01",
+          "stage": "",
+          "amountEur": 5700000,
+          "investors": [
+            "Kibo Ventures",
+            "K Fund"
+          ]
+        }
+      ]
     },
     "teamSize": 38,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-12-10",
+        "stage": "Seed",
+        "amountEur": 6000000,
+        "investors": [
+          "KFund",
+          "Kibo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8F59E364-BC8A-458C-9DDA-9EF5129FD1EA"
+      },
+      {
+        "date": "2025-01-21",
+        "stage": "",
+        "amountEur": 5700000,
+        "investors": [
+          "KFund",
+          "Kibo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C7B05520-A41F-4F70-A1C3-B38BD51DE4A8"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "id": "kima-ageospatial",
@@ -19090,7 +20325,24 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-04",
+        "stage": "Pre-Seed",
+        "amountEur": 5151541,
+        "investors": [
+          "Drysdale Ventures",
+          "Galion.exe",
+          "Irregular Expressions",
+          "K5 Global",
+          "Kima Ventures",
+          "Partech",
+          "Yellow"
+        ],
+        "url": "https://funding.tech.eu/deals/4C5D9989-2CEF-4CCE-9C7B-2562F170A996"
+      }
+    ]
   },
   {
     "id": "kima-filigran",
@@ -19127,7 +20379,62 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-10-07",
+        "stage": "Series C",
+        "amountEur": 49717127,
+        "investors": [
+          "Accel",
+          "Deutsche Telekom",
+          "Eurazeo",
+          "Insight Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/630927D6-D4E5-40BD-94B7-13B67391B07A"
+      },
+      {
+        "date": "2024-10-28",
+        "stage": "Series B",
+        "amountEur": 32353485,
+        "investors": [
+          "Accel",
+          "Insight Partners",
+          "Moonfire VC"
+        ],
+        "url": "https://funding.tech.eu/deals/4B068CAC-9264-4F2F-B0D7-B9D290F31D95"
+      },
+      {
+        "date": "2024-02-29",
+        "stage": "",
+        "amountEur": 14779235,
+        "investors": [
+          "Accel",
+          "Moonfire Ventures",
+          "Motier Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/649586E2-E1BA-4F3A-9CE9-D56DE9DB665A"
+      },
+      {
+        "date": "2023-06-13",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Kima Ventures",
+          "Moonfire Ventures",
+          "Motier Ventures",
+          "RAISE Sherpas",
+          "Zebox Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EE418319-3A36-4AC8-8AF8-1271D3D4F3CB"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 12,
+      "times": 2.3,
+      "phase": "later"
+    }
   },
   {
     "id": "kima-gens-de-confiance",
@@ -19203,7 +20510,18 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-12",
+        "stage": "Series B",
+        "amountEur": 171057133,
+        "investors": [
+          "Dassault Aviation"
+        ],
+        "url": "https://funding.tech.eu/deals/0D6545F4-26AE-4D5A-87B7-C1E02193005A"
+      }
+    ]
   },
   {
     "id": "kima-humanis",
@@ -19777,7 +21095,79 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-20",
+        "stage": "Series C",
+        "amountEur": 20000000,
+        "investors": [
+          "Alven",
+          "Andreessen Horowitz",
+          "Impala",
+          "Opera Tech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/00FFDC85-09AB-4E34-A828-2388C6230AA5"
+      },
+      {
+        "date": "2024-10-15",
+        "stage": "Series B",
+        "amountEur": 25000000,
+        "investors": [
+          "Alven",
+          "Andreessen Horowitz",
+          "Anthemis",
+          "Munich Re Ventures",
+          "Opera Tech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0EECD297-AFF2-4290-96C5-E1DFE29FBBB1"
+      },
+      {
+        "date": "2023-09-19",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Alven",
+          "Andreessen Horowitz",
+          "Munich Re Ventures",
+          "Opera Tech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B14187D0-EBBF-4B65-99A7-030D7CC99DFB"
+      },
+      {
+        "date": "2022-06-28",
+        "stage": "Series A",
+        "amountEur": 11000000,
+        "investors": [
+          "Alven",
+          "Andreessen Horowitz (a16z)",
+          "Anthemis",
+          "Henri De Castries",
+          "Julian Teicke"
+        ],
+        "url": "https://funding.tech.eu/deals/F19FC909-A4A1-40B6-AE67-D6BF9976D221"
+      },
+      {
+        "date": "2022-01-12",
+        "stage": "",
+        "amountEur": 3800000,
+        "investors": [
+          "Alven",
+          "Anthemis Group",
+          "Emmanuel Schalit",
+          "Henry Kravis",
+          "Kima Ventures",
+          "Raphaël Vullierme"
+        ],
+        "url": "https://funding.tech.eu/deals/C3D7FFF3-3FF9-4DD4-AF72-C57BF42090B5"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 14,
+      "times": 2.6,
+      "phase": "later"
+    }
   },
   {
     "id": "kima-surprisal-labs",
@@ -20013,7 +21403,7 @@
     "id": "indexventures-attackiq",
     "source": "indexventures",
     "name": "AttackIQ",
-    "description": "",
+    "description": "AttackIQ operationalizes CTEM through autonomous, AI-powered cybersecurity missions that validate defenses, break attack paths, and reduce threat debt.",
     "logo": "",
     "website": "http://attackiq.com",
     "sourceUrl": "https://www.indexventures.com/companies/attackiq/",
@@ -20043,7 +21433,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-castle",
@@ -20189,7 +21581,7 @@
     "id": "indexventures-coalition",
     "source": "indexventures",
     "name": "Coalition",
-    "description": "",
+    "description": "Protect your business from cyber and AI threats. Coalition combines comprehensive cyber insurance + AI coverage, with proactive security services.",
     "logo": "",
     "website": "http://www.coalitioninc.com",
     "sourceUrl": "https://www.indexventures.com/companies/coalition/",
@@ -20210,7 +21602,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/coalitioninc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -20219,7 +21611,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-expel",
@@ -20255,7 +21649,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "expel.com"
   },
   {
     "id": "indexventures-fireblocks",
@@ -20362,7 +21759,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/withJumbo",
       "facebook": "",
       "crunchbase": ""
     },
@@ -20375,7 +21772,10 @@
     ],
     "sameAs": [
       "kima-jumbo"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "blog.withjumbo.com"
   },
   {
     "id": "indexventures-lookout",
@@ -20588,7 +21988,13 @@
     ],
     "wikidata": "Q108944410",
     "founded": 2019,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 20,
+      "times": 3.9,
+      "phase": "later"
+    }
   },
   {
     "id": "indexventures-signal-sciences",
@@ -20626,13 +22032,16 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "fastly.com"
   },
   {
     "id": "indexventures-stytch",
     "source": "indexventures",
     "name": "Stytch",
-    "description": "",
+    "description": "APIs and SDKs to integrate authentication and security into your app.",
     "logo": "",
     "website": "https://www.stytch.com/",
     "sourceUrl": "https://www.indexventures.com/companies/stytch/",
@@ -20662,13 +22071,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-wiz",
     "source": "indexventures",
     "name": "Wiz",
-    "description": "",
+    "description": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
     "logo": "",
     "website": "https://wiz.io",
     "sourceUrl": "https://www.indexventures.com/companies/wizio/",
@@ -20704,7 +22115,9 @@
     "status": "acquired",
     "sameAs": [
       "a16z-wiz"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-pronect",
@@ -20972,7 +22385,18 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "SmartFin"
+        ],
+        "url": "https://funding.tech.eu/deals/F8170AD7-6046-46D7-9AEF-32D848390811"
+      }
+    ]
   },
   {
     "id": "imec-inlable",

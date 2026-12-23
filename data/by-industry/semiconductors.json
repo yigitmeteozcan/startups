@@ -392,7 +392,7 @@
   },
   {
     "source": "yc",
-    "name": "DeepSim, Inc.",
+    "name": "DeepSim",
     "description": "An AI physics simulator for AI chip design",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d2d742eff5354c7ab2613bb9ba4ba6a64e707b5.png",
     "website": "https://www.deepsim.io",
@@ -454,7 +454,8 @@
     "founded": 2020,
     "partner": "David Lieb",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "DeepSim, Inc."
   },
   {
     "source": "yc",
@@ -1634,7 +1635,7 @@
   {
     "id": "alchemist-asterquanta-systems-inc",
     "source": "alchemist",
-    "name": "Asterquanta Systems Inc.",
+    "name": "Asterquanta Systems",
     "description": "Semiconductor Design Automation enabled by AI",
     "logo": "",
     "website": "",
@@ -1678,7 +1679,8 @@
     },
     "country": "Canada",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Asterquanta Systems Inc."
   },
   {
     "id": "alchemist-yield-tools",
@@ -2074,7 +2076,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Phosio Corporation",
+    "name": "Phosio",
     "description": "Transparent thin films",
     "logo": "",
     "website": "https://phosio.com",
@@ -2112,7 +2114,8 @@
       "plugandplay-phosio-corporation-phosio-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Phosio Corporation"
   },
   {
     "source": "sosv",
@@ -2248,7 +2251,7 @@
   },
   {
     "source": "sosv",
-    "name": "Halltech B.V.",
+    "name": "Halltech",
     "description": "Unlocking the next generation semiconductors",
     "logo": "",
     "website": "https://www.halltech.nl",
@@ -2285,7 +2288,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "halltech.com",
-    "contactEmail": "info@halltech.com"
+    "contactEmail": "info@halltech.com",
+    "nameOriginal": "Halltech B.V."
   },
   {
     "source": "sosv",
@@ -2985,7 +2989,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-baretek",
@@ -3025,7 +3031,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-brainlabfira",
@@ -3070,7 +3078,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-deep-detection",
@@ -3111,11 +3121,67 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-07",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Bullnet Capital",
+            "Vigo Ventures",
+            "Tech Transfer Agrifood",
+            "Intemmpo ventures"
+          ]
+        },
+        {
+          "date": "2021-11",
+          "stage": "",
+          "amountEur": 600000,
+          "investors": [
+            "Clave Capital",
+            "Vigo Ventures",
+            "Tech Transfer Agrifood",
+            "ESOM"
+          ]
+        }
+      ]
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Bullnet Capital",
+          "Vigo Ventures",
+          "Tech Transfer Agrifood",
+          "Intemmpo ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/deep-detection/5374",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [
+          "Clave Capital",
+          "Vigo Ventures",
+          "Tech Transfer Agrifood",
+          "ESOM"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/deep-detection/5374",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-eoxsense",
@@ -3156,11 +3222,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-04",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Grow Ventures"
+          ]
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Grow Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/tarragona/eoxsense/5795",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-flexiic",
@@ -3197,11 +3288,37 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-05",
+          "stage": "Series A",
+          "amountEur": 2000000,
+          "investors": [
+            "Bullnet Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@flexiic.tech",
+    "rounds": [
+      {
+        "date": "2026-05-01",
+        "month": true,
+        "stage": "Series A",
+        "amountEur": 2000000,
+        "investors": [
+          "Bullnet Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/flexiic/6122",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-inmersia",
@@ -3289,10 +3406,25 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-08",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Runa Capital",
+            "Innovation Norway",
+            "Future Ventures",
+            "Vsquared Ventures"
+          ]
+        }
+      ]
     },
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-03-24",
@@ -3309,12 +3441,26 @@
           "Vsquared Ventures"
         ],
         "url": "https://funding.tech.eu/deals/7F8836A7-7E1B-4AD0-804D-7E49306194FB"
+      },
+      {
+        "date": "2023-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Runa Capital",
+          "Innovation Norway",
+          "Future Ventures",
+          "Vsquared Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/lace-lithography/7713",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -3364,11 +3510,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-02",
+          "stage": "",
+          "amountEur": 1500000,
+          "investors": [
+            "S&B Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "S&B Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nanochronia/6140",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-oxyco",
@@ -3417,7 +3588,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-pulsensing",
@@ -3461,7 +3634,10 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@pulsensing.com"
   },
   {
     "id": "catalonia-qilimanjaro",
@@ -3502,11 +3678,61 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-11",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "SETT"
+          ]
+        },
+        {
+          "date": "2025-03",
+          "stage": "Seed",
+          "amountEur": 10300000,
+          "investors": [
+            "Axon Partners Group",
+            "Axis",
+            "Repsol Energy Ventures",
+            "SETT"
+          ]
+        }
+      ]
     },
     "teamSize": 75,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "SETT"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2025-03-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 10300000,
+        "investors": [
+          "Axon Partners Group",
+          "Axis",
+          "Repsol Energy Ventures",
+          "SETT"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-qurv",
@@ -3549,7 +3775,9 @@
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-quside",
@@ -3592,11 +3820,44 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-12",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "TRUMPF Venture",
+            "Bullnet Capital",
+            "Demium Capital",
+            "Tech",
+            "Vision Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 46,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "TRUMPF Venture",
+          "Bullnet Capital",
+          "Demium Capital",
+          "Tech",
+          "Vision Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/quside/4689",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-semidynamics",
@@ -3700,7 +3961,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@sensorfusionlab.com"
   },
   {
     "id": "catalonia-shinephi",
@@ -3742,7 +4006,28 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@shinephi.tech",
+    "rounds": [
+      {
+        "date": "2025-10-22",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Alex Gerodimos",
+          "Demian Martínez",
+          "Grow Venture Partners",
+          "JL Ferrer",
+          "Norbert Martínez"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/F26EC3AF-568F-4A65-B5A2-5D88EE1D4F0A"
+      }
+    ]
   },
   {
     "id": "catalonia-starke-energy",
@@ -3830,7 +4115,38 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-06",
+          "stage": "",
+          "amountEur": 74000000,
+          "investors": [
+            "LVMH",
+            "Samsumg"
+          ]
+        },
+        {
+          "date": "2025-07",
+          "stage": "",
+          "amountEur": 18000000,
+          "investors": [
+            "Kibo ventures",
+            "Inditex",
+            "K Fund"
+          ]
+        },
+        {
+          "date": "2025-02",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "itnig",
+            "JME Ventures",
+            "s16vc"
+          ]
+        }
+      ]
     },
     "teamSize": 28,
     "country": "Spain",
@@ -3889,8 +4205,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 22,
-      "times": 4.3,
+      "chance": 20,
+      "times": 3.8,
       "phase": "later"
     }
   },
@@ -4464,13 +4780,7 @@
         "amountEur": 506048,
         "url": "https://cordis.europa.eu/project/id/101139972"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -6048,8 +6358,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 9,
+      "times": 1.8,
       "phase": "early"
     }
   },

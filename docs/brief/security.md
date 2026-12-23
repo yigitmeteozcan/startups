@@ -1,13 +1,17 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
 - 2026-12-17: **Powersize** (Leamington Spa, United Kingdom, Energy and Defence) raised €529K. [source](https://funding.tech.eu/deals/F939816A-A164-4B0D-B545-03568770DF94)
 - 2026-12-17: **Raven Controls** (Glasgow, United Kingdom, Cybersecurity) raised an undisclosed amount, Growth/Late, from Blue Star Innovation Partners. [source](https://funding.tech.eu/deals/4D8A6BD8-D3BF-411F-8F42-36FAC4DFAABE)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+Nothing new.
 
 ## US startups that won a government grant (last 30 days)
 
@@ -23,11 +27,11 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **ARX Robotics** (Munich, Germany): 21% chance of a new round within 6 months, 4.1 times the usual. Last: a round, an undisclosed amount, 2025-10-17. [source](https://funding.tech.eu/deals/6FAA2491-0734-46B7-A78D-6B3D413396C3)
 - **Agon** (London, United Kingdom): 21% chance of a new round within 6 months, 4 times the usual. Last: Series A, €64M, 2026-11-23. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-agon) · [source](https://funding.tech.eu/deals/222E85D2-9909-4D92-B865-6B92E3D7986B)
+- **ARX Robotics** (Munich, Germany): 21% chance of a new round within 6 months, 4 times the usual. Last: a round, an undisclosed amount, 2025-10-17. [source](https://funding.tech.eu/deals/6FAA2491-0734-46B7-A78D-6B3D413396C3)
 - **Stark** (Berlin, Germany): 20% chance of a new round within 6 months, 3.9 times the usual. Last: a round, €500M, 2026-06-23. [source](https://funding.tech.eu/deals/D6B7D52B-A9F9-46DF-B2F3-053DA1142570)
 - **Hypersonica** (Weßling, Germany): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series B, €100M, 2026-11-02. [source](https://funding.tech.eu/deals/2EBD57D6-F2EB-4561-B269-6DDED32B13CB)
-- **Onodrim Industries** (Amsterdam, Netherlands): 16% chance of a new round within 6 months, 3.1 times the usual. Last: Series A, €268M, 2026-11-09. [source](https://funding.tech.eu/deals/E274866F-E27F-483F-AA88-3E70EA5DD6AA)
+- **Onodrim Industries** (Amsterdam, Netherlands): 16% chance of a new round within 6 months, 3 times the usual. Last: Series A, €268M, 2026-11-09. [source](https://funding.tech.eu/deals/E274866F-E27F-483F-AA88-3E70EA5DD6AA)
 - And 11 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)

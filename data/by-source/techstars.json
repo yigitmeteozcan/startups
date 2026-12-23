@@ -17846,6 +17846,26 @@
         "url": "https://funding.tech.eu/deals/729F6F1C-D6D6-4C0A-8FEF-7D6B055099B8"
       },
       {
+        "date": "2024-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Impulse Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2024-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2023-10-17",
         "stage": "Pre-Seed",
         "amountEur": 500000,
@@ -17860,8 +17880,34 @@
           "Techstars"
         ],
         "url": "https://funding.tech.eu/deals/DFC21809-F7CE-4F59-8363-58AB6F848AEB"
+      },
+      {
+        "date": "2023-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
   },
   {
     "source": "techstars",
@@ -38622,7 +38668,7 @@
   },
   {
     "source": "techstars",
-    "name": "Cast Corporation",
+    "name": "Cast",
     "description": "Cast scales post-sales using avatar-based Virtual Customer Success Managers to drive customer health, adoption, & revenue expansion.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5f591a32a36c112899000002/original/cast-logo-01.png",
     "website": "https://cast.app",
@@ -38660,7 +38706,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Cast Corporation"
   },
   {
     "source": "techstars",
@@ -56392,7 +56439,7 @@
   },
   {
     "source": "techstars",
-    "name": "Skintelligent Corporation",
+    "name": "Skintelligent",
     "description": "Developing AI skin analysis solutions to power the future of skin health.",
     "logo": "https://apimg.techstars.com/profiles/1657920116612_714159.png",
     "website": "https://skintelligentlab.com",
@@ -56428,7 +56475,8 @@
     },
     "id": "techstars-skintelligent-corporation",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Skintelligent Corporation"
   },
   {
     "source": "techstars",
@@ -57627,7 +57675,7 @@
   },
   {
     "source": "techstars",
-    "name": "OmniPreSense Corporation",
+    "name": "OmniPreSense",
     "description": "Supplier of short range radar sensors for drone, robots, and IoT systems allowing them to \"see\" the world around them.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5a3daf2a9c66a91f3700001f/original/Master_Icon_1704.png",
     "website": "https://omnipresense.com",
@@ -57670,7 +57718,8 @@
       "sbir-omnipresense"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "OmniPreSense Corporation"
   },
   {
     "source": "techstars",
@@ -58387,7 +58436,8 @@
     },
     "id": "techstars-stellerian",
     "formerNames": [
-      "Translunar Exports and Servicing Incorporated"
+      "Translunar Exports and Servicing Incorporated",
+      "Translunar Exports and Servicing"
     ],
     "firstSeen": "2026-11-18",
     "country": "United States",
@@ -63142,7 +63192,7 @@
   },
   {
     "source": "techstars",
-    "name": "MARASA Corporation",
+    "name": "MARASA",
     "description": "Computer chips for space and other extreme environments that can evolve, self-heal, and self-optimize without human intervention.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_7ba67ea12485cc08e9fbeddd9.png",
     "website": "https://marasaco.com",
@@ -63178,7 +63228,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "MARASA Corporation"
   },
   {
     "source": "techstars",
@@ -64501,7 +64552,7 @@
   },
   {
     "source": "techstars",
-    "name": "Nuvante Technologies Ltd",
+    "name": "Nuvante Technologies",
     "description": "Nuvante is building the institutional clearing layer for stablecoins and tokenised deposits.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_26080c2e9d2247840db9ecb42.jpeg",
     "website": "https://nuvante.io",
@@ -64537,7 +64588,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@nuvante.io"
+    "contactEmail": "info@nuvante.io",
+    "nameOriginal": "Nuvante Technologies Ltd"
   },
   {
     "source": "techstars",
@@ -64622,7 +64674,7 @@
   },
   {
     "source": "techstars",
-    "name": "FopsAI Ltd",
+    "name": "FopsAI",
     "description": "AI-native reconciliation and data operations platform for financial services.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_d74e5e068f0ac7b46e7fa316d.png",
     "website": "https://fopsai.com",
@@ -64659,7 +64711,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "sales@fopsai.com"
+    "contactEmail": "sales@fopsai.com",
+    "nameOriginal": "FopsAI Ltd"
   },
   {
     "source": "techstars",
@@ -65336,7 +65389,7 @@
   },
   {
     "source": "techstars",
-    "name": "Clear Solar Corporation",
+    "name": "Clear Solar",
     "description": "We're revolutionizing the solar panel cleaning market with electrostatic robotics.",
     "logo": "https://apimg.techstars.com/profiles/1755204485504_758026.png",
     "website": "https://clearsolarco.com",
@@ -65375,7 +65428,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Clear Solar Corporation"
   },
   {
     "source": "techstars",
@@ -66356,7 +66410,7 @@
   },
   {
     "source": "techstars",
-    "name": "Halophase Pty Ltd",
+    "name": "Halophase",
     "description": "Develops advanced energy technology aimed at improving the performance and resilience of power systems. Its technology is designed for demanding grid, industrial, and defense applications.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_8053498112d1d3b499d8d5b30.png",
     "website": "https://halophase.com",
@@ -66394,7 +66448,8 @@
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Halophase Pty Ltd"
   },
   {
     "source": "techstars",
@@ -68616,7 +68671,7 @@
   },
   {
     "source": "techstars",
-    "name": "Arcus Health Limited",
+    "name": "Arcus Health",
     "description": "Arcus Dental enables remote dental assessments through at-home intraoral imaging.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_24aecd99d5aff5dcb55a88d92.jpg",
     "website": "https://arcusdental.co.uk",
@@ -68654,7 +68709,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Arcus Health Limited"
   },
   {
     "source": "techstars",
@@ -70453,7 +70509,7 @@
   },
   {
     "source": "techstars",
-    "name": "Fimble Ltd",
+    "name": "Fimble",
     "description": "We give clothes digital identity and create new types of data in fashion.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_2e711d829e375a37073b0dd87.png",
     "website": "https://fimble.co.uk",
@@ -70486,7 +70542,8 @@
     },
     "id": "techstars-fimble-ltd",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Fimble Ltd"
   },
   {
     "source": "techstars",
@@ -71074,7 +71131,7 @@
   },
   {
     "source": "techstars",
-    "name": "The Secure AI Corporation",
+    "name": "The Secure AI",
     "description": "Secure AI delivers mission-critical generative AI solutions for the $900B defense sector that operate completely offline and on edge devices. Our technology enables advanced AI capabilities for classified environments, maritime vessels, unmanned systems, and orbital platforms--bringing intelligence exactly where it's needed most.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_3dca4323085e1634b4a826864.png",
     "website": "https://secureai.us",
@@ -71110,7 +71167,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "The Secure AI Corporation"
   },
   {
     "source": "techstars",
@@ -71447,7 +71505,7 @@
   },
   {
     "source": "techstars",
-    "name": "Bild Corp",
+    "name": "Bild",
     "description": "Bild is an AI agent for CAD that helps medical device companies with their regulatory documentation.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_52e89496979a947d10cfccef4.png",
     "website": "https://bild-engineering.io",
@@ -71482,9 +71540,10 @@
     "id": "techstars-bild-corp",
     "country": "United States",
     "alsoIn": [],
-    "websiteStatus": "moved",
+    "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "bildor.com"
+    "websiteMovedTo": "bildor.com",
+    "nameOriginal": "Bild Corp"
   },
   {
     "source": "techstars",
@@ -76407,7 +76466,7 @@
   },
   {
     "source": "techstars",
-    "name": "Verifi Data Corp.",
+    "name": "Verifi Data",
     "description": "VeriFi solves sustainable agriculture programs' critical issues in credibility, profitability, and scale with our configurable farm-level data automation SaaS providing data sovereignty, validation, verification, analysis, and transaction.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_c5dbf4bc5d653d10efae49eb8.png",
     "website": "https://verifi.eco",
@@ -76444,7 +76503,8 @@
     },
     "id": "techstars-verifi-data-corp",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Verifi Data Corp."
   },
   {
     "source": "techstars",
@@ -78142,7 +78202,7 @@
   },
   {
     "source": "techstars",
-    "name": "Vidi Labs Ltd",
+    "name": "Vidi Labs",
     "description": "Enterprise-grade spatial intelligence platform delivering precise mapping, positioning, and deep spatial data insights.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_2fa436879bd477ee4ed43fc54.png",
     "website": "https://seekrai.global",
@@ -78187,7 +78247,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "vidilabs.ai",
-    "contactEmail": "info@vidilabs.ai"
+    "contactEmail": "info@vidilabs.ai",
+    "nameOriginal": "Vidi Labs Ltd"
   },
   {
     "source": "techstars",
@@ -78356,7 +78417,7 @@
   },
   {
     "source": "techstars",
-    "name": "Talimai SAS",
+    "name": "Talimai",
     "description": "AI agent to prepare and assess critical conversations, starting with the job interview",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_3249092dab918071d363a3284.png",
     "website": "https://brio.ink",
@@ -78389,7 +78450,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Talimai SAS"
   },
   {
     "source": "techstars",
@@ -83321,7 +83383,7 @@
   },
   {
     "source": "techstars",
-    "name": "Tzuka Limited",
+    "name": "Tzuka",
     "description": "Tzuka manufactures workout earbuds than enable athletes to train without limits through unrivalled durability, underwater playback and 1k-song onboard storage for phone-free listening.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_41e3f18065fb753cd53dff6ac.png",
     "website": "https://tzuka.com",
@@ -83357,7 +83419,8 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Tzuka Limited"
   },
   {
     "source": "techstars",
@@ -87374,7 +87437,25 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "general@tetherev.io"
+    "contactEmail": "general@tetherev.io",
+    "rounds": [
+      {
+        "date": "2025-06-19",
+        "stage": "Pre-Seed",
+        "amountEur": 1306848,
+        "investors": [
+          "Draper B1",
+          "K Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3354D5EA-3E64-4765-92A1-2D3F6CA9B3C7"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
   },
   {
     "source": "techstars",
@@ -95217,7 +95298,7 @@
   },
   {
     "source": "techstars",
-    "name": "Running Mate Corp",
+    "name": "Running Mate",
     "description": "A Runshare app for every body. Launching in 2024.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_815b3403d64eeb27e9966f7ac.jpg",
     "website": "https://getrunningmate.com",
@@ -95253,7 +95334,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Running Mate Corp"
   },
   {
     "source": "techstars",
@@ -95897,6 +95979,17 @@
     ],
     "sameAs": [
       "catalonia-moonai"
+    ],
+    "rounds": [
+      {
+        "date": "2021-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/moonai/5603",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
     ]
   },
   {
@@ -101562,7 +101655,7 @@
   },
   {
     "source": "techstars",
-    "name": "Undesert Corporation",
+    "name": "Undesert",
     "description": "Undesert cleans wastewater to pure water and dry salt with no liquid waste - Zero Liquid Discharge (ZLD). We use this water to plant trees in the desert.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_7adb39561c486254a8775481a.png",
     "website": "https://undesert.com",
@@ -101601,7 +101694,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@undesert.com"
+    "contactEmail": "info@undesert.com",
+    "nameOriginal": "Undesert Corporation"
   },
   {
     "source": "techstars",
@@ -103352,7 +103446,7 @@
   },
   {
     "source": "techstars",
-    "name": "Bamba Corp.",
+    "name": "Bamba",
     "description": "Bamba is a real-time data collection tool to gain insights from the 1.5 billion people in the emerging market.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/571874e434b2741c8b000002/original/Bamba_logo-Al_282.png",
     "website": "https://bambagroup.com",
@@ -103384,7 +103478,8 @@
     },
     "id": "techstars-bamba-corp",
     "country": "Kenya",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Bamba Corp."
   },
   {
     "source": "techstars",
@@ -105956,7 +106051,7 @@
   },
   {
     "source": "techstars",
-    "name": "Transship Corp",
+    "name": "Transship",
     "description": "Automated freight forwarding for international shipments of full container loads of perishable and non perishable goods.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/62d1a17a58d57e0008143374/original/Transship.png",
     "website": "https://transship.net",
@@ -106013,7 +106108,8 @@
     ],
     "foundersFrom": "alchemist-transship-corp",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Transship Corp"
   },
   {
     "source": "techstars",
@@ -114257,7 +114353,7 @@
   },
   {
     "source": "techstars",
-    "name": "Reverse Energy Solutions Delaware Corp.",
+    "name": "Reverse Energy Solutions Delaware",
     "description": "Solar Panel Recycling",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/ntnaidvy9y5uyawytppz",
     "website": "https://res-us.com",
@@ -114299,7 +114395,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@res-us.com"
+    "contactEmail": "info@res-us.com",
+    "nameOriginal": "Reverse Energy Solutions Delaware Corp."
   },
   {
     "source": "techstars",
@@ -118699,7 +118796,7 @@
   },
   {
     "source": "techstars",
-    "name": "Powerfull Technology Limited",
+    "name": "Powerfull Technology",
     "description": "Fuelling Africa's energy transition with finance",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_b23a17033c74e3b9ef8faf62c.png",
     "website": "https://powerfull.tech",
@@ -118739,7 +118836,8 @@
       "baobab-powerfull"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Powerfull Technology Limited"
   },
   {
     "source": "techstars",
@@ -132664,7 +132762,7 @@
   },
   {
     "source": "techstars",
-    "name": "AI Successors Corp.",
+    "name": "AI Successors",
     "description": "For product managers that have problem with keeping track of promises given/taken and having lack of people to delegate tasks to, Sentius Copilot provides a way to track tasks and a way to autonomously execute some of these tasks.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_02ee6dd71a8a09009cd8b4c7e.png",
     "website": "https://sentius.ai",
@@ -132699,7 +132797,8 @@
       "Sentius"
     ],
     "country": "Armenia",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "AI Successors Corp."
   },
   {
     "source": "techstars",
@@ -133629,7 +133728,7 @@
   },
   {
     "source": "techstars",
-    "name": "Onion Corporation",
+    "name": "Onion",
     "description": "Creating platforms and tools for the Internet of Things",
     "logo": "https://apimg.techstars.com/connect/images/image_files/55920143da79e0a765000001/original/Onion-Badge.png",
     "website": "https://onion.io",
@@ -133664,7 +133763,8 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Onion Corporation"
   },
   {
     "source": "techstars",
@@ -141598,7 +141698,7 @@
   },
   {
     "source": "techstars",
-    "name": "Equatorial Space Systems Pte Ltd",
+    "name": "Equatorial Space Systems",
     "description": "Making spaceflight safer and more affordable with game-changing propulsion technologies.",
     "logo": "https://apimg.techstars.com/profiles/1722444694636_210443.png",
     "website": "https://equatorialspace.com",
@@ -141633,7 +141733,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@equatorialspace.com"
+    "contactEmail": "contact@equatorialspace.com",
+    "nameOriginal": "Equatorial Space Systems Pte Ltd"
   },
   {
     "source": "techstars",
@@ -147577,7 +147678,7 @@
   },
   {
     "source": "techstars",
-    "name": "Hydropool LTD",
+    "name": "Hydropool",
     "description": "Hydropool aggregates private water vendors to provide on-demand water tanker delivery and on-premise metered supply of potable water. Get-Water helps people save money and productive time required to access clean water supply.",
     "logo": "https://apimg.techstars.com/profiles/1722363700930_387491.png",
     "website": "https://getwater.africa",
@@ -147614,7 +147715,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@getwater.africa"
+    "contactEmail": "info@getwater.africa",
+    "nameOriginal": "Hydropool LTD"
   },
   {
     "source": "techstars",
@@ -148507,7 +148609,7 @@
   },
   {
     "source": "techstars",
-    "name": "Agriwater Corp",
+    "name": "Agriwater",
     "description": "AgriWater Tech is a designer of a zero-waste ionizer device that helps clean water for agricultural, residential, and commercial use.",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/vsyyohrnmmtp7esoarkz",
     "website": "https://agriwater.tech",
@@ -148540,7 +148642,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Agriwater Corp"
   },
   {
     "source": "techstars",
@@ -167034,7 +167137,20 @@
     "sameAs": [
       "catalonia-corgee"
     ],
-    "websiteFrom": "catalonia-corgee"
+    "websiteFrom": "catalonia-corgee",
+    "rounds": [
+      {
+        "date": "2020-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Denium Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/corgee/5733",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "techstars",
@@ -169277,7 +169393,7 @@
   },
   {
     "source": "techstars",
-    "name": "Canopy Platform Pty Ltd",
+    "name": "Canopy Platform",
     "description": "Canopy gives employees a safe way to report misconduct and businesses the tools to manage and prevent it from happening again.",
     "logo": "https://apimg.techstars.com/profiles/1733792561585_326560.png",
     "website": "",
@@ -169311,7 +169427,8 @@
     },
     "id": "techstars-canopy-platform-pty-ltd",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Canopy Platform Pty Ltd"
   },
   {
     "source": "techstars",
@@ -174799,7 +174916,7 @@
   },
   {
     "source": "techstars",
-    "name": "Additive Rocket Corporation",
+    "name": "Additive Rocket",
     "description": "Additively manufactured rocket engines",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5993e6bb9c66a90a49000013/original/ARC_Black_Logo.jpg",
     "website": "",
@@ -174831,7 +174948,8 @@
     },
     "id": "techstars-additive-rocket-corporation",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Additive Rocket Corporation"
   },
   {
     "source": "techstars",
@@ -188002,7 +188120,7 @@
   },
   {
     "source": "techstars",
-    "name": "ROBOWEB Corp.",
+    "name": "ROBOWEB",
     "description": "We increase conversion rates and improve user experience by making any website load in one second or less on mobile devices.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/61d4e7634b743d7a4a25d952/original/roboamp.jpeg",
     "website": "https://roboamp.com",
@@ -188036,7 +188154,8 @@
     },
     "id": "techstars-roboweb-corp",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "ROBOWEB Corp."
   },
   {
     "source": "techstars",
@@ -188126,7 +188245,9 @@
       "indexventures-robinhood"
     ],
     "websiteFrom": "a16z-robinhood",
-    "foundersFrom": "a16z-robinhood"
+    "foundersFrom": "a16z-robinhood",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -192482,7 +192603,7 @@
   },
   {
     "source": "techstars",
-    "name": "Play Impossible Corporation",
+    "name": "Play Impossible",
     "description": "Play Impossible(tm) is a gaming system that brings voice enabled digital action with you wherever you go. The first product is the Play Impossible Gameball(tm).",
     "logo": "https://apimg.techstars.com/connect/images/image_files/595170d69c66a90abb0000c8/original/Play_Impossible_Logo_Yellow_Purple__sq.png",
     "website": "",
@@ -192513,7 +192634,8 @@
     },
     "id": "techstars-play-impossible-corporation",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Play Impossible Corporation"
   },
   {
     "source": "techstars",
@@ -194976,7 +195098,7 @@
   },
   {
     "source": "techstars",
-    "name": "Omnibio Ltd",
+    "name": "Omnibio",
     "description": "At Omnibio, we are developing organoid intelligence applications.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_f459db3a5d804e3153ae4c9d0.png",
     "website": "https://omnibio.xyz",
@@ -195010,7 +195132,8 @@
     },
     "id": "techstars-omnibio-ltd",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Omnibio Ltd"
   },
   {
     "source": "techstars",
@@ -212904,7 +213027,7 @@
   {
     "id": "techstars-translunar-exports-and-servicing-incorporated",
     "source": "techstars",
-    "name": "Translunar Exports and Servicing Incorporated",
+    "name": "Translunar Exports and Servicing",
     "description": "Translunar Exports & Servicing Inc. develops next-generation, AI-driven satellite navigation systems and simulation environments tailored for autonomous space operations and infrastructure.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_b9240004ef091aa08b6462ac6.png",
     "website": "https://translunar-esi.com",
@@ -212946,7 +213069,8 @@
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "stellerian.com"
+    "websiteMovedTo": "stellerian.com",
+    "nameOriginal": "Translunar Exports and Servicing Incorporated"
   },
   {
     "id": "techstars-hosta-a-i",

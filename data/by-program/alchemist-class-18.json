@@ -68,7 +68,7 @@
   {
     "id": "alchemist-4me-inc",
     "source": "alchemist",
-    "name": "4me, Inc",
+    "name": "4me",
     "description": "4me is a SaaS solution that combines ITSM with ESM and SIAM capabilities making it possible for all internal departments, such as IT, HR and Facilities, to work seamlessly with each other, as well as with MSPs.",
     "logo": "",
     "website": "",
@@ -109,7 +109,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "4me, Inc"
   },
   {
     "id": "alchemist-integry",
@@ -229,7 +230,7 @@
     "name": "Walaris",
     "description": "Designs and Develops Autonomous EO/IR-based Drone Detection, Tracking, and Identification Systems for Counter-UAS, Perimeter Surveillance, and Critical Infrastructure Protection.",
     "logo": "",
-    "website": "",
+    "website": "https://walaris.com/",
     "location": "Atlanta, GA, USA",
     "region": "",
     "subregion": "",
@@ -277,8 +278,16 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "sbir"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "sbir-walaris"
+    ],
+    "websiteFrom": "sbir-walaris",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "alchemist-ubiquios",

@@ -1,12 +1,17 @@
 # Startup brief: Consumer
 
-Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-23: **Ultimate Hockey** (Rotkreuz, Switzerland, Sports) raised an undisclosed amount, from Joachim Hilke. [source](https://funding.tech.eu/deals/62C6A8E1-F00B-4E09-B971-12A676633894)
 - 2026-12-18: **MR. ALPS** (Zurich, Switzerland, Travel) raised an undisclosed amount, from Loyal VC. [source](https://funding.tech.eu/deals/8B1C80DC-6D75-48EC-A45B-7261DBB63513)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+- 2026-12-15: **Freebuff** (San Francisco, United States) raised $15M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff) · [source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+- 2026-12-10: **Absurd** (Los Angeles, United States) raised $5.3M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-absurd) · [source](https://dealroom.co/news/180711-absurd-lands-5-3m-seed-to-build-a-creative-ai-agent-for-film-teams/)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -23,12 +28,12 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Perk (formerly TravelPerk)** (Barcelona, Spain): 24% chance of a new round within 6 months, 4.5 times the usual. Last: Series D+, €192M, 2025-01-28. [source](https://funding.tech.eu/deals/18F784E2-77AA-45CD-B2EA-5DF34A3ED2F6)
-- **Mews** (Amsterdam, Netherlands): 23% chance of a new round within 6 months, 4.3 times the usual. Last: Series D+, €255M, 2026-01-23. [source](https://funding.tech.eu/deals/CBA622EF-8DE7-4278-9CBE-DDABE133C557)
+- **Mews** (Amsterdam, Netherlands): 22% chance of a new round within 6 months, 4.3 times the usual. Last: Series D+, €255M, 2026-01-23. [source](https://funding.tech.eu/deals/CBA622EF-8DE7-4278-9CBE-DDABE133C557)
+- **Perk (formerly TravelPerk)** (Barcelona, Spain): 22% chance of a new round within 6 months, 4.2 times the usual. Last: Series D+, €192M, 2025-01-28. [source](https://funding.tech.eu/deals/18F784E2-77AA-45CD-B2EA-5DF34A3ED2F6)
 - **Flink** (Berlin, Germany): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Growth/Late, €86M, 2026-03-03. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-flink) · [source](https://funding.tech.eu/deals/BA748925-C20F-46C5-B3C0-10A5B0D316DB)
-- **Fal.ai** (San Francisco, United States): 19% chance of a new round within 6 months, 3.6 times the usual. Last: Series D+, €1.2B, 2026-11-04. [source](https://funding.tech.eu/deals/0DF88807-4F92-4100-BA7E-080CE7CC4B53)
+- **Fal.ai** (San Francisco, United States): 18% chance of a new round within 6 months, 3.5 times the usual. Last: Series D+, €1.2B, 2026-11-04. [source](https://funding.tech.eu/deals/0DF88807-4F92-4100-BA7E-080CE7CC4B53)
 - **Nivoda** (London, United Kingdom): 17% chance of a new round within 6 months, 3.3 times the usual. Last: a round, €51M, 2025-09-30. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=ef-nivoda) · [source](https://funding.tech.eu/deals/B1AC80CE-2DFE-4CD8-A7F1-6F10AF00E866)
-- And 16 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 15 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

@@ -3654,7 +3654,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -4578,7 +4578,7 @@
   },
   {
     "source": "500",
-    "name": "Cargon Tech B.V.",
+    "name": "Cargon Tech",
     "description": "Global freight-forwarding and supply-chain financing solution",
     "logo": "https://founder-hub-public.s3.amazonaws.com/440f66bc-7cfa-4b08-b6b9-b06dced3cd3c.png",
     "website": "https://cargon.com",
@@ -4620,7 +4620,8 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Cargon Tech B.V."
   },
   {
     "source": "500",
@@ -5818,7 +5819,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Sustanix Materialtech BV",
+    "name": "Sustanix Materialtech",
     "description": "We are a deep-tech chemistry startup that develops novel bio-based polymers as a sustainable alternative to Microplastics and PFAS in paper packaging, personal care, and textiles.",
     "logo": "",
     "website": "https://sustanix.com/",
@@ -5853,7 +5854,8 @@
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Sustanix Materialtech BV"
   },
   {
     "source": "plugandplay",
@@ -6273,7 +6275,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Photon Bridge BV",
+    "name": "Photon Bridge",
     "description": "Fabless company that designs light source chips with integrated multi-wavelength lasers for AI data centers.",
     "logo": "",
     "website": "https://photonbridge.com",
@@ -6313,6 +6315,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Photon Bridge BV",
     "rounds": [
       {
         "date": "2026-10-21",
@@ -6646,7 +6649,7 @@
   },
   {
     "source": "sosv",
-    "name": "Halltech B.V.",
+    "name": "Halltech",
     "description": "Unlocking the next generation semiconductors",
     "logo": "",
     "website": "https://www.halltech.nl",
@@ -6683,7 +6686,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "halltech.com",
-    "contactEmail": "info@halltech.com"
+    "contactEmail": "info@halltech.com",
+    "nameOriginal": "Halltech B.V."
   },
   {
     "source": "sosv",
@@ -7097,7 +7101,7 @@
   },
   {
     "source": "cdl",
-    "name": "Blossom Microbial Technologies BV",
+    "name": "Blossom Microbial Technologies",
     "description": "Blossom Microbial Technologies offers agriculture solutions based on soil microbiome, to improve yields while cutting down the use of pesticides and fertilizers. The technology relies on the automated scanning of plant-associated microbiomes and the generation of prebiotics formula to increase soil properties.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2023/05/Blossom-Microbial-Technologies-Logo.png",
     "website": "https://www.blossom-tech.nl/",
@@ -7132,6 +7136,7 @@
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Blossom Microbial Technologies BV",
     "milestones": [
       {
         "kind": "eu",
@@ -8133,7 +8138,7 @@
     "id": "indexventures-adyen",
     "source": "indexventures",
     "name": "Adyen",
-    "description": "",
+    "description": "Run payments, manage your data, and offer financial products in one platform. Adyen is purpose-built for the world's leading businesses.",
     "logo": "",
     "website": "http://adyen.com",
     "sourceUrl": "https://www.indexventures.com/companies/adyen/",
@@ -8157,8 +8162,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/adyen",
+      "twitter": "https://x.com/Adyen",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8166,13 +8171,15 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-datasnipper",
     "source": "indexventures",
     "name": "DataSnipper",
-    "description": "",
+    "description": "Trusted by all top 100 accounting firms, DataSnipper's AI agents handle audit and finance testing while your team stays in control. Book a demo today.",
     "logo": "",
     "website": "https://www.datasnipper.com/",
     "sourceUrl": "https://www.indexventures.com/companies/datasnipper/",
@@ -8195,8 +8202,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/datasnipper",
+      "twitter": "https://x.com/DataSnipper",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8204,13 +8211,84 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "indexventures-duna",
+    "source": "indexventures",
+    "name": "Duna",
+    "description": "Agentic client lifecycle management for banks, fintechs, and platforms: business onboarding, ongoing monitoring, and event-driven reviews. Used by Plaid, Pennylane, and bol.",
+    "logo": "",
+    "website": "http://duna.com",
+    "sourceUrl": "https://www.indexventures.com/companies/duna/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Netherlands",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2026-02-05",
+        "stage": "Series A",
+        "amountEur": 30000000,
+        "investors": [
+          "CapitalG",
+          "Claire Hughes Johnson",
+          "David Singleton",
+          "Ethan Tandowsky",
+          "Mariëtte Swart",
+          "Michael Coogan"
+        ],
+        "url": "https://funding.tech.eu/deals/8CC43CB4-A84F-4760-AEAA-332A9E5246A8"
+      },
+      {
+        "date": "2025-05-06",
+        "stage": "Seed",
+        "amountEur": 10700000,
+        "investors": [
+          "Gloria Bauerlein",
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/AE671314-0FE1-4550-819F-9731C8557E51"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
   },
   {
     "id": "indexventures-otrium",
     "source": "indexventures",
     "name": "Otrium",
-    "description": "",
+    "description": "Explore all the fashion for women at Otrium. Shop high-quality clothing, shoes, and accessories from well-known brands with discounts up to 75%!",
     "logo": "",
     "website": "http://www.otrium.com",
     "sourceUrl": "https://www.indexventures.com/companies/otrium/",
@@ -8242,13 +8320,15 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-tebi",
     "source": "indexventures",
     "name": "Tebi",
-    "description": "",
+    "description": "Tebi intelligently connects your daily operations to your back-office admin so you can run smoother service and plan with confidence.",
     "logo": "",
     "website": "http://tebi.co",
     "sourceUrl": "https://www.indexventures.com/companies/tebi/",
@@ -8278,7 +8358,74 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tebi.com",
+    "rounds": [
+      {
+        "date": "2025-06-10",
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "CapitalG",
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B8B41A2A-7E81-4A9F-AC61-66526FEA4F9F"
+      },
+      {
+        "date": "2024-10-15",
+        "stage": "Series A",
+        "amountEur": 20000000,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8112F864-80D2-477A-8E6C-6006A439425F"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 13,
+      "times": 2.6,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "indexventures-weaviate",
+    "source": "indexventures",
+    "name": "Weaviate",
+    "description": "Bring AI-native applications to life with less hallucination, data leakage, and vendor lock-in",
+    "logo": "",
+    "website": "https://weaviate.io/",
+    "sourceUrl": "https://www.indexventures.com/companies/weaviate/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/weaviate-io",
+      "twitter": "https://x.com/weaviate_io",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Netherlands",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "indexventures-wetravel",
@@ -8314,7 +8461,41 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-25",
+        "stage": "Series C",
+        "amountEur": 78000000,
+        "investors": [
+          "BASE10",
+          "Cross Creek",
+          "Left Lane Capital",
+          "Sapphire Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/E67E1C96-86F3-454B-AF47-7891DE7A9D7A"
+      },
+      {
+        "date": "2022-10-26",
+        "stage": "Series B",
+        "amountEur": 26938043,
+        "investors": [
+          "Base10 Partners",
+          "Left Lane Capital",
+          "Swift Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8CE66A3F-B0BA-42EE-8A6A-2638B41A151F"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.8,
+      "phase": "later"
+    }
   },
   {
     "id": "northzone-aidence",
@@ -8362,7 +8543,7 @@
     "id": "northzone-catawiki",
     "source": "northzone",
     "name": "Catawiki",
-    "description": "",
+    "description": "Buy and sell on Europe’s most-visited online curated marketplace. Weekly auctions of 75,000 special and hard-to-find objects selected by experts.",
     "logo": "",
     "website": "https://www.catawiki.com/",
     "sourceUrl": "https://northzone.com/portfolio/catawiki",
@@ -8392,13 +8573,15 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-fiberplane",
     "source": "northzone",
     "name": "Fiberplane",
-    "description": "",
+    "description": "Building the control plane for software work in the age of agents",
     "logo": "",
     "website": "https://fiberplane.dev/",
     "sourceUrl": "https://northzone.com/portfolio/fiberplane",
@@ -8419,8 +8602,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/fiberplane",
+      "twitter": "https://x.com/fiberplane",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8428,13 +8611,16 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "fiberplane.com"
   },
   {
     "id": "northzone-finom",
     "source": "northzone",
     "name": "Finom",
-    "description": "",
+    "description": "Finom is an online payment solution for entrepreneurs that makes it easy to open a business account and securely manage their finances.",
     "logo": "",
     "website": "https://finom.co/",
     "sourceUrl": "https://northzone.com/portfolio/finom",
@@ -8455,7 +8641,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/finomhq",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8465,6 +8651,8 @@
     },
     "country": "Netherlands",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-10",
@@ -8602,7 +8790,7 @@
     "id": "northzone-solvimon",
     "source": "northzone",
     "name": "Solvimon",
-    "description": "",
+    "description": "Billing and revenue management for the AI era. Usage-based, outcome-based and hybrid pricing for finance teams globally.",
     "logo": "",
     "website": "https://www.solvimon.com/",
     "sourceUrl": "https://northzone.com/portfolio/solvimon",
@@ -8632,7 +8820,9 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-aardaia",
@@ -10109,7 +10299,19 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-13",
+        "stage": "Pre-Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "Ministry of Economic Affairs and the Regional Development Agencies under ROM-Nederland",
+          "SecFund"
+        ],
+        "url": "https://funding.tech.eu/deals/969146DC-FA7A-4FBA-A061-3CB95B3CC340"
+      }
+    ]
   },
   {
     "id": "imec-teachbuddy",
@@ -14477,7 +14679,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 25,
-      "times": 4.9,
+      "times": 4.8,
       "phase": "later"
     }
   },
@@ -14797,8 +14999,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 9,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -18417,8 +18619,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 12,
+      "times": 2.3,
       "phase": "later"
     }
   },

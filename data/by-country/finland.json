@@ -2599,7 +2599,7 @@
     "id": "indexventures-bit-odd",
     "source": "indexventures",
     "name": "BIT ODD",
-    "description": "",
+    "description": "Hand-crafted games from Helsinki, Finland. Jeux faits à la main, fabriqué à Helsinki, Finlande.",
     "logo": "",
     "website": "http://www.bit-odd.com",
     "sourceUrl": "https://www.indexventures.com/companies/bit-odd/",
@@ -2630,7 +2630,10 @@
       "country": "Finland"
     },
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Hand-crafted games from Helsinki, Finland. Jeux faits à la main, fabriqué à Helsinki, Finlande. ヘルシンキ、フィンランドの厳選された職人達によって生み出されたゲーム",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-happyornot",
@@ -2708,13 +2711,16 @@
       "country": "Finland"
     },
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "bestfiends.com"
   },
   {
     "id": "northzone-zervant",
     "source": "northzone",
     "name": "Zervant",
-    "description": "",
+    "description": "Our invoicing software grows with you. Start with a free Zervant account and upgrade at any time to gain access to more features. Powerful, intuitive invoicing.",
     "logo": "",
     "website": "http://zervant.com",
     "sourceUrl": "https://northzone.com/portfolio/zervant",
@@ -2736,8 +2742,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/zervant",
+      "twitter": "https://x.com/zervant",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2745,7 +2751,9 @@
       "country": "Finland"
     },
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-stealth",
@@ -4436,8 +4444,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 9,
+      "times": 1.8,
       "phase": "early"
     }
   },

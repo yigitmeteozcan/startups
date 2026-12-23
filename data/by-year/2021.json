@@ -4862,7 +4862,7 @@
   },
   {
     "source": "techstars",
-    "name": "Skintelligent Corporation",
+    "name": "Skintelligent",
     "description": "Developing AI skin analysis solutions to power the future of skin health.",
     "logo": "https://apimg.techstars.com/profiles/1657920116612_714159.png",
     "website": "https://skintelligentlab.com",
@@ -4898,7 +4898,8 @@
     },
     "id": "techstars-skintelligent-corporation",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Skintelligent Corporation"
   },
   {
     "source": "techstars",
@@ -19112,7 +19113,25 @@
       "date": "2025-06-11"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "Atomico",
+          "Creandum",
+          "K-Fund",
+          "Profounders",
+          "FJ Labs",
+          "S16VC"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/abacum/5580",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -19918,7 +19937,7 @@
     "rounds": [
       {
         "date": "2024-06-27",
-        "stage": "Series A",
+        "stage": "",
         "amountEur": 10400000,
         "amountUsd": 12000000,
         "investors": [],
@@ -22106,7 +22125,7 @@
   },
   {
     "source": "yc",
-    "name": "Gerald Technologies, Inc",
+    "name": "Gerald Technologies",
     "description": "Buy Now Pay Later + Cash Advance for Household Essentials",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9d57c1e081948682acc0498a4a994ff60dd63f2a.png",
     "website": "https://www.joingerald.com",
@@ -22159,7 +22178,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Gerald Technologies, Inc"
   },
   {
     "source": "yc",
@@ -25311,7 +25331,7 @@
   },
   {
     "source": "yc",
-    "name": "Expent Inc",
+    "name": "Expent",
     "description": "Procure the right software 5x faster",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a78fb173a701d08d55012208b7663e2dd99cb2be.png",
     "website": "https://www.expent.ai/",
@@ -25378,7 +25398,8 @@
     },
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "hyperproof.io"
+    "websiteMovedTo": "hyperproof.io",
+    "nameOriginal": "Expent Inc"
   },
   {
     "source": "yc",
@@ -38677,6 +38698,17 @@
         "url": "https://funding.tech.eu/deals/E85ACB6E-010D-4585-8103-95CD4E73CAEA"
       },
       {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/hubuc/7484",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2020-07-09",
         "stage": "Pre-Seed",
         "amountEur": 350000,
@@ -38684,6 +38716,17 @@
           "SeedRocket 4Founders Capital"
         ],
         "url": "https://funding.tech.eu/deals/97A32ABE-2575-42E6-EC54-08D91092C887"
+      },
+      {
+        "date": "2020-03-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 100000,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/hubuc/7484",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -45284,6 +45327,32 @@
           "Leonardo DiCaprio"
         ],
         "url": "https://funding.tech.eu/deals/43DD4757-03C0-44CB-9C6C-4E798F4DED08"
+      },
+      {
+        "date": "2021-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1800000,
+        "investors": [
+          "Global Founders Capital",
+          "Revolut",
+          "Linkedin)",
+          "Y Combinator",
+          "Soma Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/solarmente/4753",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/solarmente/4753",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -54982,7 +55051,7 @@
   },
   {
     "source": "yc",
-    "name": "Malloc Inc",
+    "name": "Malloc",
     "description": "AI-driven mobile cybersecurity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f9e51a7bd166fd06ac233b1bc31a81d599db773.png",
     "website": "https://mallocprivacy.com/",
@@ -55011,8 +55080,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Malloc, LTD.",
-      "Malloc"
+      "Malloc, LTD."
     ],
     "founders": [
       {
@@ -55050,6 +55118,7 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Malloc Inc",
     "rounds": [
       {
         "date": "2021-09-15",
@@ -58760,7 +58829,7 @@
   },
   {
     "source": "yc",
-    "name": "TransAstra Corporation",
+    "name": "TransAstra",
     "description": "Orbital logistics: Unleashing space industry, from Earth to asteroids",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/353875598f350dfcaff4b40361d84c8223db2116.png",
     "website": "https://www.transastra.com",
@@ -58813,7 +58882,8 @@
       "date": "2021-08-25"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "TransAstra Corporation"
   },
   {
     "source": "yc",
@@ -58954,7 +59024,7 @@
   },
   {
     "source": "yc",
-    "name": "Floatpays Inc",
+    "name": "Floatpays",
     "description": "On-demand wage access service built for the African market",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9958a79bc44f22b3d870acdfd34254ea08e9945f.png",
     "website": "https://www.floatpays.com",
@@ -59011,7 +59081,8 @@
       "date": "2022-01-25"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Floatpays Inc"
   },
   {
     "source": "yc",
@@ -61339,18 +61410,7 @@
       "title": "How Egypt’s Pylon is “saving the planet” one smart meter at a time - Disrupt Africa",
       "url": "https://disrupt-africa.com/2023/02/03/how-egypts-pylon-is-saving-the-planet-one-smart-meter-at-a-time/",
       "date": "2023-02-03"
-    },
-    "rounds": [
-      {
-        "date": "2024-08-28",
-        "stage": "",
-        "amountEur": 14700000,
-        "amountUsd": 17000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2024/08/28/pylon-lands-17m-investment-to-build-a-full-service-b2b-customer-service-platform/",
-        "by": "techcrunch.com"
-      }
-    ]
+    }
   },
   {
     "source": "yc",
@@ -67009,15 +67069,6 @@
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
-        "date": "2026-12-10",
-        "stage": "",
-        "amountEur": 432000000,
-        "amountUsd": 500000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-        "by": "techcrunch.com"
-      },
-      {
         "date": "2026-06-26",
         "stage": "Series C",
         "amountEur": 216000000,
@@ -71351,7 +71402,7 @@
   },
   {
     "source": "500",
-    "name": "Englease FZ LLC",
+    "name": "Englease FZ",
     "description": "Provider of an online educational platform intended to prepare for English proficiency tests. The company's platform offers one-to-one sessions that assist users in tracking their progress, consolidating their learning and making time to assess their future learning needs, and providing online courses for preparing for exams like IELTS and TOEFL, enabling users in the MENA region to improve their fluency in English.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/8c0fda21-e704-4125-81d2-ddb2bf36ee1d.png",
     "website": "https://englease.com",
@@ -71389,7 +71440,8 @@
     },
     "id": "500-englease-fz-llc",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Englease FZ LLC"
   },
   {
     "source": "500",
@@ -71759,7 +71811,7 @@
   },
   {
     "source": "500",
-    "name": "GoatChat AI - Adaptive Plus Inc.",
+    "name": "GoatChat AI - Adaptive Plus",
     "description": "Developer of an e-commerce store maker app intended to help businesses launch an online store. The company's platform offers a variety of features, such as a drag-and-drop editor, customizable templates, and integrated payment processing, enabling small businesses to create and manage their own online stores easily.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/ac8213ff-2e78-41d8-b9bb-0054e4ebdc8f.png",
     "website": "https://goat.ai",
@@ -71804,7 +71856,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "GoatChat AI - Adaptive Plus Inc."
   },
   {
     "source": "500",
@@ -73371,7 +73424,7 @@
   },
   {
     "source": "500",
-    "name": "Founder Bets Master SPV LLC",
+    "name": "Founder Bets Master SPV",
     "description": "Developer of a mobile application designed to create a consumer experience for discovering real estate. The company's application combines property and neighborhood data with an engaging full-screen video feed to explore properties, enabling customers to browse video listings of homes and neighborhoods.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/4f14d977-f790-44d6-a60a-279282b81f2f.png",
     "website": "https://www.playhouse.so",
@@ -73409,7 +73462,8 @@
     },
     "id": "500-founder-bets-master-spv-llc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Founder Bets Master SPV LLC"
   },
   {
     "source": "500",
@@ -76357,7 +76411,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/LottielabHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -76373,7 +76427,11 @@
     "sameAs": [
       "pointnine-lottielab"
     ],
-    "websiteFrom": "pointnine-lottielab"
+    "websiteFrom": "pointnine-lottielab",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lottielab.com",
+    "contactEmail": "hello@lottielab.com"
   },
   {
     "source": "ef",
@@ -80222,7 +80280,7 @@
   {
     "id": "alchemist-navigateio-inc",
     "source": "alchemist",
-    "name": "NavigateIO Inc.",
+    "name": "NavigateIO",
     "description": "Self Contained Location Intelligence in GPS-Denied Areas for Public Safety, Military, Construction, Warehousing, Industrial and AR/VR",
     "logo": "",
     "website": "",
@@ -80266,7 +80324,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "NavigateIO Inc."
   },
   {
     "id": "alchemist-copyright-delta",
@@ -80405,7 +80464,7 @@
   {
     "id": "alchemist-deriskly-limited",
     "source": "alchemist",
-    "name": "Deriskly Limited",
+    "name": "Deriskly",
     "description": "Leveraging AI to Help Companies Prevent Legal Disputes by Detecting and Assessing Risks in Documents, Emails, Social Media & Web",
     "logo": "",
     "website": "",
@@ -80450,7 +80509,8 @@
     },
     "country": "United Kingdom",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Deriskly Limited"
   },
   {
     "id": "alchemist-jsight",
@@ -80888,7 +80948,7 @@
   {
     "id": "alchemist-lynxai-technologies-inc",
     "source": "alchemist",
-    "name": "Lynxai Technologies, Inc",
+    "name": "Lynxai Technologies",
     "description": "A Data-Driven Platform that Makes ESG Investment More Efficient",
     "logo": "",
     "website": "",
@@ -80934,7 +80994,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Lynxai Technologies, Inc"
   },
   {
     "source": "sosv",
@@ -82909,7 +82970,7 @@
   },
   {
     "source": "sosv",
-    "name": "Cellens Inc",
+    "name": "Cellens",
     "description": "Non-invasive urine cancer diagnostics with nanoscale touch",
     "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1754518805/l3nfaritgfgjojk02rbq.svg?_a=BACMTiGT",
     "website": "https://cellensinc.com",
@@ -82974,7 +83035,8 @@
       "cdl-cellens"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Cellens Inc"
   },
   {
     "source": "sosv",
@@ -84956,7 +85018,7 @@
   },
   {
     "source": "sparklabs",
-    "name": "Equal Table Inc.",
+    "name": "Equal Table",
     "description": "Equal Table Co., Ltd. is an innovative startup empowering enterprises to quantify and manage carbon emissions across the coffee value chain through its AI-based MRV automation system.As global environmental regulations tighten, sustainability has emerged as a",
     "logo": "https://www.sparklabs.co.kr/en/data/file/portfolio/thumb-3699342684_g3Orn1M8_012f1f6d901454f363b9b42c61d4fb5eb35f62e8_400x225.png",
     "website": "https://www.naeilcoffee.co.kr/",
@@ -84997,7 +85059,8 @@
     "country": "South Korea",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Equal Table Inc."
   },
   {
     "source": "sparklabs",
@@ -86011,7 +86074,7 @@
   },
   {
     "source": "cdl",
-    "name": "Ashored Inc.",
+    "name": "Ashored",
     "description": "Ashored is a bluetech company developing sustainability-enabling technologies for commercial fixed-trap fisheries. Ashored produces rope on command (ROC) fishing systems to minimize the risk of whale entanglements and trap loss/damage. Ashored’s ROC includes a rope containment and release module (MOBI) that serves to collect and transmit data to an onboard gear tracking system (ATLAS). These tools will help increase the revenue of fishers by allowing them to fish in otherwise closed fishing zones.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Ashored-Logo.png",
     "website": "http://www.ashored.ca",
@@ -86043,7 +86106,8 @@
     },
     "id": "cdl-ashored-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Ashored Inc."
   },
   {
     "source": "cdl",
@@ -87937,7 +88001,7 @@
   },
   {
     "source": "cdl",
-    "name": "Cytosolix Inc.",
+    "name": "Cytosolix",
     "description": "Cytosolix is a platform that produces novel derivatives of known small-molecule oncology drugs. These derivatives selectively target cancer cells by targeting acidity in the tumor microenvironment, significantly improving the efficacy of treatment by reducing dose-limiting toxicities.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Cytosolix-Logo.png",
     "website": "https://cytosolix.com/",
@@ -87971,7 +88035,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Cytosolix Inc."
   },
   {
     "source": "cdl",
@@ -88150,7 +88215,7 @@
   },
   {
     "source": "cdl",
-    "name": "Drinkable Water Solutions Inc.",
+    "name": "Drinkable Water Solutions",
     "description": "Water Solutions is a hardware company developing an affordable, effective, and effortless testing device for drinking water. Half of Atlantic Canada relies on well water; roughly 40 percent of wells are unfit for human consumption, and up to 79 percent of well users aren’t testing their water due to inaccessibility of standard tests. Drinkable will reduce preventable health impacts of consuming non-potable water, including increased rates of cancer, heart disease, neurological impairment, and kidney disease.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Drinkable-Water-Solutions-Logo.png",
     "website": "http://www.drinkable.tech/",
@@ -88184,7 +88249,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Drinkable Water Solutions Inc."
   },
   {
     "source": "cdl",
@@ -88644,7 +88710,7 @@
   },
   {
     "source": "cdl",
-    "name": "Gray Oncology Solutions Inc.",
+    "name": "Gray Oncology Solutions",
     "description": "Gray Oncology Solutions has a vision of an oncology workflow where each patient’s journey through cancer treatment is personalized, and statistically optimized to provide the best possible clinical outcomes. In pursuit of this vision, we’ve developed resource allocation software focused on optimizing the functional efficiency of oncology clinics (GrayOS).",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Gray-Oncology-Solutions-Inc-Logo.png",
     "website": "https://gray-os.com/",
@@ -88679,7 +88745,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@gray-os.com"
+    "contactEmail": "info@gray-os.com",
+    "nameOriginal": "Gray Oncology Solutions Inc."
   },
   {
     "source": "cdl",
@@ -89177,7 +89244,7 @@
   },
   {
     "source": "cdl",
-    "name": "InventoRR M.D. Inc.",
+    "name": "InventoRR M.D.",
     "description": "InventoRR MD is a medical device company developing AbClo, a device that allows surgeons to efficiently close any large abdominal incision at the end of surgery. AbClo is a dynamic closure system that ensures a rapid and consistent closure on openings that were once extremely difficult and dangerous to close.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Inventorr-Logo.png",
     "website": "https://inventorrmd.ca",
@@ -89212,7 +89279,8 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "abclomedical.com"
+    "websiteMovedTo": "abclomedical.com",
+    "nameOriginal": "InventoRR M.D. Inc."
   },
   {
     "source": "cdl",
@@ -89277,7 +89345,7 @@
   },
   {
     "source": "cdl",
-    "name": "IRegained Inc.",
+    "name": "IRegained",
     "description": "IRegained is developing an in-home, clinician-directed digital rehabilitation device that assists stroke and traumatic brain injury (TBI) survivors to regain unassisted use of their upper extremities, with a specific focus on hand usage. The product can be used in a rehab clinic, or a patient’s home via remote guidance from therapists. The device provides gamified exercises that encourage the user to practice hand motions that leverage neuroplasticity to build alternative neural circuits around the damaged area of the brain, thereby helping recover motor control.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Iregained-Logo.png",
     "website": "https://iregained.ca/",
@@ -89309,7 +89377,8 @@
     },
     "id": "cdl-iregained-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "IRegained Inc."
   },
   {
     "source": "cdl",
@@ -89440,7 +89509,7 @@
   },
   {
     "source": "cdl",
-    "name": "Kayhan Space Corp.",
+    "name": "Kayhan Space",
     "description": "Kayhan Space has built an autonomous satellite collision avoidance system that reduces the response time to potential collision events by 95 percent. The system also reduces the risk of collision by eliminating delays and human error from the critical path of the response. Its collision avoidance system will be used to notify satellite operators of potential collisions with a recommended maneuver that the satellite will receive within minutes to conduct.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Kayhan.Space-Company.png",
     "website": "https://kayhan.space/",
@@ -89481,7 +89550,8 @@
       "sbir-kayhan-space"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Kayhan Space Corp."
   },
   {
     "source": "cdl",
@@ -89999,7 +90069,7 @@
   },
   {
     "source": "cdl",
-    "name": "LUCID Inc.",
+    "name": "LUCID",
     "description": "LUCID is a digital health company developing a new medicine called Digital Music Therapy. LUCID will provide personalized and validated therapeutic music experiences to improve outcomes in behavioral and neuropsychiatric health. LUCID’s mission is to leverage advances in AI and neuroscience to unlock the full potential of music to improve the human condition, and unlock new opportunities in digital health.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/LUCID-Inc-Logo.png",
     "website": "https://www.thelucidproject.ca",
@@ -90031,7 +90101,8 @@
     },
     "id": "cdl-lucid-inc",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "LUCID Inc."
   },
   {
     "source": "cdl",
@@ -90797,7 +90868,7 @@
   },
   {
     "source": "cdl",
-    "name": "Myomar Molecular Inc.",
+    "name": "Myomar Molecular",
     "description": "Myomar Molecular is a health diagnostics company developing the first, non-invasive molecular detection device and multiplex test for muscle loss. Over 80 percent of hospitalizations related to injury among seniors are due to falls; current muscle-monitoring methods are ineffective in accurately detecting muscle loss, are invasive, or costly. Myomar’s technology predicts fall risk and facilitates better-informed care decisions among the world’s ageing population.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Myomar-Logo.png",
     "website": "",
@@ -90829,7 +90900,8 @@
     },
     "id": "cdl-myomar-molecular-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Myomar Molecular Inc."
   },
   {
     "source": "cdl",
@@ -90885,7 +90957,7 @@
   },
   {
     "source": "cdl",
-    "name": "Nephrodite Inc.",
+    "name": "Nephrodite",
     "description": "Nephrodite is developing a combined implantable and wearable device that represents a change in the way end-stage renal disease treatment is delivered. The Holly device will remove the need for frequent visits to a dialysis center and resolve the lack of mobility that accompanies traditional dialysis treatment. The inspiration for this innovation was the heart Left Ventricular Assist Device (LVAD), which has been proven to function in situ for extended periods, first as a bridge to transplant and later as a stand-alone device.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Nephrodite-Logo.png",
     "website": "https://www.nephrodite.com",
@@ -90921,7 +90993,8 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "nameOriginal": "Nephrodite Inc."
   },
   {
     "source": "cdl",
@@ -91176,7 +91249,7 @@
   },
   {
     "source": "cdl",
-    "name": "NovaResp Technologies Inc.",
+    "name": "NovaResp Technologies",
     "description": "NovaResp Technologies is a medical technology company that is developing the world’s first AI-enabled predictive and preventative continuous positive airway pressure (CPAP) machine. CPAP therapy is used to treat respiratory conditions such as obstructive sleep apnea, but more than 50 percent of patients don’t use their machines due to factors such as lack of comfort, unattractiveness, lack of portability, too much or too little air pressure, and noise.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Novaresp-Technologies-Logo.png",
     "website": "https://www.novaresp.com/",
@@ -91212,6 +91285,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "novaresp.ai",
+    "nameOriginal": "NovaResp Technologies Inc.",
     "milestones": [
       {
         "kind": "trial",
@@ -92547,7 +92621,7 @@
   },
   {
     "source": "cdl",
-    "name": "Prosaris Solutions Ltd.",
+    "name": "Prosaris Solutions",
     "description": "Prosaris Solutions is a hardware and software company that detects, quantifies, and helps manage the resolution of gas leaks for a variety of industries such as food and beverage, automotive, and healthcare. The status quo uses pressurized fluids, but leaks can occur in these systems, which cost money, cause environmental harm, and create safety hazards and business interruptions, ultimately impacting a company’s Environmental, Social and Governance (ESG) commitments.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Prosaris-Logo.png",
     "website": "http://www.prosaris.ca",
@@ -92582,7 +92656,8 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Prosaris Solutions Ltd."
   },
   {
     "source": "cdl",
@@ -93530,7 +93605,7 @@
   },
   {
     "source": "cdl",
-    "name": "Simmunome Inc.",
+    "name": "Simmunome",
     "description": "Simmunome builds AI-driven computational disease models for use in clinical R&D. The venture focuses on accurately replicating biological processes to simulate clinical trial outcomes without the need for a client to step into a lab. The venture has two validated models: for Alzheimer’s disease and melanoma. Simmunome’s target markets span big pharma, small/mid-size biotech, and academia.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Simmunome-Inc-Logo.png",
     "website": "",
@@ -93562,7 +93637,8 @@
     },
     "id": "cdl-simmunome-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Simmunome Inc."
   },
   {
     "source": "cdl",
@@ -93775,7 +93851,7 @@
   },
   {
     "source": "cdl",
-    "name": "Sunfish Inc.",
+    "name": "Sunfish",
     "description": "Sunfish is a marine robotics hardware and software company that is developing a hovering autonomous underwater vehicle (AUV) for exploration and inspection. The venture’s first product, SUNFISH, creates new opportunities for subsea asset inspection and exploration in energy, defense, and scientific markets. SUNFISH’s small size and maneuverability advances the lagging maritime autonomy market via advanced software and sensing capabilities, and is offered as a Robot-as-a-Service (RaaS) model.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Sunfish-Logo.png",
     "website": "https://sunfishinc.com/",
@@ -93814,7 +93890,8 @@
       "sbir-sunfish"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Sunfish Inc."
   },
   {
     "source": "cdl",
@@ -94463,7 +94540,7 @@
   },
   {
     "source": "cdl",
-    "name": "ViewMind Inc.",
+    "name": "ViewMind",
     "description": "ViewMind develops digital cognitive biomarkers to accurately measure brain health and diagnose neurocognitive disorders. ViewMind’s technology combines VR, eye-tracking and AI, and has been independently validated by Tier 1 pharmaceutical companies and leading hospital facilities in randomized controlled trials. The initial commercial focus is improving outcomes for patients with multiple sclerosis, a group who has unmet clinical needs ViewMind can target.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/ViewMind-Inc.-Logo.png",
     "website": "https://www.viewmind.com/",
@@ -94499,6 +94576,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
+    "nameOriginal": "ViewMind Inc.",
     "milestones": [
       {
         "kind": "grant",
@@ -94817,7 +94895,7 @@
   },
   {
     "source": "cdl",
-    "name": "Wittaya Aqua International Inc",
+    "name": "Wittaya Aqua International",
     "description": "Wittaya Aqua International is a SaaS company that assists aquaculture operations, feed manufacturers, and feed ingredient suppliers use data to make better decisions. Their mission is to help increase global seafood production in a sustainable and ethical manner. Wittaya does this with the help of their two main software tools: AquaOp Farm and AquaOp Feed. Its customers include small- and medium-sized enterprises and multinational corporations in the ingredients, feed manufacturing, and farm sectors as well as some R&D facilities.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/Wittaya-Aqua.png",
     "website": "http://www.wittaya-aqua.ca",
@@ -94851,7 +94929,8 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Wittaya Aqua International Inc"
   },
   {
     "source": "cdl",
@@ -95030,7 +95109,7 @@
   },
   {
     "source": "cdl",
-    "name": "xDot Medical Inc.",
+    "name": "xDot Medical",
     "description": "xDot Medical is a medical device company developing the xCinch Access Management system for vascular access. This technology allows for bloodless access site management, reliable closure, and easy re-access to the site to reduce bleeding complications.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2022/06/XDot-Medical-Inc.-Logo.png",
     "website": "",
@@ -95063,6 +95142,7 @@
     "id": "cdl-xdot-medical-inc",
     "country": "",
     "alsoIn": [],
+    "nameOriginal": "xDot Medical Inc.",
     "milestones": [
       {
         "kind": "trial",
@@ -104034,7 +104114,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@ballydel.com"
+    "contactEmail": "info@ballydel.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-06-13",
+        "title": "Serialized Anti-Counterfeit Labeling Technology for Pharmaceutical and Biological Products",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1141672,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2330736"
+      }
+    ]
   },
   {
     "id": "sbir-bluefoot",
@@ -105346,7 +105436,7 @@
   {
     "id": "sbir-gendell-assoicates-p-a",
     "source": "sbir",
-    "name": "Gendell Assoicates P.A.",
+    "name": "Folditure",
     "description": "Folditure is a new concept in folding furniture. The thinnest, smallest, most elegant, comfortable, and sturdy folding furniture ever created. And it can hang in a closet.",
     "logo": "",
     "website": "https://www.folditure.com",
@@ -105386,7 +105476,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Gendell Assoicates P.A."
   },
   {
     "id": "sbir-helicoid-industries",
@@ -105762,6 +105853,9 @@
     "teamSize": 13,
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "sbir-inkit-worldwide"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -106041,7 +106135,7 @@
     "id": "sbir-metawave",
     "source": "sbir",
     "name": "Metawave",
-    "description": "Compare crypto casino Singapore options on coins, payout speed, bonus wagering, KYC and offshore licensing, plus the legal grey area and 21+ rules.",
+    "description": "Working on “Metawave - Perception Sensing Advancements for Autonomous Ground Systems” with a research award from the US Department of Defense (Phase II, 2023).",
     "logo": "",
     "website": "https://www.metawave.co",
     "sourceUrl": "https://www.sbir.gov/awards",
@@ -106079,7 +106173,7 @@
     "teamSize": 39,
     "country": "United States",
     "alsoIn": [],
-    "websiteStatus": "ok",
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -106769,7 +106863,17 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "sperra.com"
+    "websiteMovedTo": "sperra.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-03-11",
+        "title": "Fabrication and Structural Testing of a 3D Concrete Printed Anchor for Floating Offshore Wind",
+        "step": "STTR Phase II, NSF",
+        "amountUsd": 999496,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2333306"
+      }
+    ]
   },
   {
     "id": "sbir-renascent-energy-management",
@@ -107897,7 +108001,7 @@
   {
     "id": "sbir-tac-clamp",
     "source": "sbir",
-    "name": "TAC-Clamp",
+    "name": "Blackbridge Defense",
     "description": "Blackbridge Defense designs military-grade weapon mounting systems and vehicle accessories for real operational use. Built for durability and reliability in combat conditions.",
     "logo": "",
     "website": "https://www.blackbridgedefense.com",
@@ -107938,7 +108042,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@blackbridgedefense.com"
+    "contactEmail": "info@blackbridgedefense.com",
+    "nameOriginal": "TAC-Clamp"
   },
   {
     "id": "sbir-telemetrak",
@@ -108670,7 +108775,7 @@
     "id": "sbir-advanced-innovative-multifunctional-materials",
     "source": "sbir",
     "name": "Advanced & Innovative Multifunctional Materials",
-    "description": "The ultimate Webflow template for labs, research, and medical businesses. Designed to meet the specific needs of biology, chemistry, and pharmacies. Elevate your online presence and unlock new possibilities with the power of Diamondlab.",
+    "description": "Working on “Antimicrobial, improved filter for personal water devices” with a research award from the US Department of Defense (Phase I, 2022).",
     "logo": "",
     "website": "https://www.aimmlabs.com/",
     "sourceUrl": "https://www.sbir.gov/awards",
@@ -108709,7 +108814,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-06-11",
+        "title": "Short Chain PFAS Adsorption via AimmSorb",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 170816,
+        "url": "https://reporter.nih.gov/project-details/10921660"
+      }
+    ]
   },
   {
     "id": "sbir-advanced-strategic-insight",
@@ -109164,7 +109279,7 @@
   {
     "id": "sbir-chem3",
     "source": "sbir",
-    "name": "CHEM3",
+    "name": "ChemCubed",
     "description": "Working on “On Demand Printing ofStretchable Electronics” with a research award from NASA (Phase I, 2022).",
     "logo": "",
     "website": "https://www.chemcubed.com",
@@ -109203,8 +109318,12 @@
     "teamSize": 6,
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "sbir-chemcubed"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "CHEM3"
   },
   {
     "id": "sbir-computer-servants",
@@ -109248,6 +109367,7 @@
     "teamSize": 3,
     "country": "United States",
     "alsoIn": [],
+    "notStartup": "services",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -109566,7 +109686,7 @@
   {
     "id": "sbir-energy-storage-safety-products-international",
     "source": "sbir",
-    "name": "Energy Storage Safety Products International",
+    "name": "ESSPI",
     "description": "Explore ESSPI battery safety solutions powered by BLISS to ensure safe storage, transport, and handling of lithium-ion batteries. Protect your business from high-risk hazards.",
     "logo": "",
     "website": "https://www.esspi.com",
@@ -109607,7 +109727,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@esspi.com"
+    "contactEmail": "info@esspi.com",
+    "nameOriginal": "Energy Storage Safety Products International"
   },
   {
     "id": "sbir-engage-mobilize",
@@ -109876,7 +109997,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-29",
+        "title": "Rapid and scalable production of high-performance 3-dimensional foam cores",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1199674,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2408705"
+      }
+    ]
   },
   {
     "id": "sbir-geneinfosec",
@@ -109926,7 +110057,7 @@
   {
     "id": "sbir-global-air-logistics-and-training",
     "source": "sbir",
-    "name": "Global Air Logistics and Training",
+    "name": "GALT Aerospace",
     "description": "GALT Aerospace is a non-traditional defense contractor delivering mission-ready airborne communications, software-defined radio integration, and multi-domain network systems from rapid prototyping through production.",
     "logo": "",
     "website": "https://WWW.GALT.AERO",
@@ -109966,7 +110097,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Global Air Logistics and Training"
   },
   {
     "id": "sbir-hydroplane",
@@ -110601,7 +110733,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-13",
+        "title": "Universally-Adjustable Modular Prosthesis Socket",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2528353"
+      }
+    ]
   },
   {
     "id": "sbir-molecular-rebar-design",
@@ -111795,12 +111937,22 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@starnav.io"
+    "contactEmail": "info@starnav.io",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-01",
+        "title": "Low Earth Orbit Navigation System (LEONS) - The Ground Network",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 976584,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2322418"
+      }
+    ]
   },
   {
     "id": "sbir-sticker-control-us",
     "source": "sbir",
-    "name": "Sticker Control (US)",
+    "name": "Sticker Control",
     "description": "Working on “Process Automation and Asset Management Solution” with a research award from the US Department of Defense (Phase II, 2022).",
     "logo": "",
     "website": "http://www.stickercontrol.com",
@@ -111841,7 +111993,8 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "sctech.io"
+    "websiteMovedTo": "sctech.io",
+    "nameOriginal": "Sticker Control (US)"
   },
   {
     "id": "sbir-sunfish",
@@ -112566,7 +112719,7 @@
   {
     "id": "sbir-accuer",
     "source": "sbir",
-    "name": "Accuer",
+    "name": "Playbook",
     "description": "Working on “Agile R&D Tools that Dramatically Reduce the Cost and Schedule to Develop Space Hardware” with a research award from the US Department of Defense (Phase I, 2021).",
     "logo": "",
     "website": "https://www.playbookhq.co/",
@@ -112607,7 +112760,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "playbookteam.com"
+    "websiteMovedTo": "playbookteam.com",
+    "nameOriginal": "Accuer"
   },
   {
     "id": "sbir-accugenomics",
@@ -113188,7 +113342,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-01",
+        "title": "A Bioprocessing System to Isolate and Purify Therapeutic Antibodies Directly from Cell Culture",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1199996,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2318892"
+      }
+    ]
   },
   {
     "id": "sbir-aura-intelligent-systems",
@@ -113462,7 +113626,7 @@
   {
     "id": "sbir-amgi-animation",
     "source": "sbir",
-    "name": "Amgi Animation",
+    "name": "AMGI Studios",
     "description": "AMGI Studios is an independent animation technology and gaming company that lives at the intersection of AI technology, gaming and the magic of storytelling.",
     "logo": "",
     "website": "https://www.amgistudios.com/",
@@ -113503,7 +113667,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@amgistudios.com"
+    "contactEmail": "info@amgistudios.com",
+    "nameOriginal": "Amgi Animation"
   },
   {
     "id": "sbir-anadyne",
@@ -113950,7 +114115,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-01-17",
+        "title": "Novel progesterone biosensor for monitoring fertility health",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1199999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2341568"
+      }
+    ]
   },
   {
     "id": "sbir-birdhabitatbot",
@@ -114657,7 +114832,7 @@
   {
     "id": "sbir-charlot-biosciences",
     "source": "sbir",
-    "name": "Charlot Biosciences",
+    "name": "CBio",
     "description": "ESMicro, powered by the CBio World Model: it predicts what the camera will see and where every particle will go, and flags any particle that doesn't fit.",
     "logo": "",
     "website": "https://www.cbio.io",
@@ -114698,7 +114873,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@cbio.io"
+    "contactEmail": "contact@cbio.io",
+    "nameOriginal": "Charlot Biosciences"
   },
   {
     "id": "sbir-commit-technologies",
@@ -115968,7 +116144,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@drivetherapeutics.com"
+    "contactEmail": "info@drivetherapeutics.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-07-11",
+        "title": "Optimizing Manufacturing Efficiency of Bispecific Aptamer Therapeutics",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 990477,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2349466"
+      }
+    ]
   },
   {
     "id": "sbir-drivendata",
@@ -118962,7 +119148,17 @@
     },
     "teamSize": 5,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-01-25",
+        "title": "Advanced Ransomware Countermeasure",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 994413,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2304216"
+      }
+    ]
   },
   {
     "id": "sbir-kepler-diagnostics",
@@ -119232,6 +119428,9 @@
     "teamSize": 10,
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "sbir-maikai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -119610,7 +119809,17 @@
     },
     "teamSize": 7,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-03-06",
+        "title": "Innovative Glass Inspection for Advanced Semiconductor Packaging",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 999999,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335175"
+      }
+    ]
   },
   {
     "id": "sbir-lengineer",
@@ -119801,7 +120010,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-03-06",
+        "title": "A Manufacturing Monitoring System Using Sound Spectrograms and Artificial Intelligence",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1000000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335395"
+      }
+    ]
   },
   {
     "id": "sbir-manifold-analytics",
@@ -120315,7 +120534,7 @@
   {
     "id": "sbir-malum",
     "source": "sbir",
-    "name": "Malum",
+    "name": "IntelliSee",
     "description": "See how IntelliSee uses AI video analytics on existing security cameras to spot safety risks and send your team an image and location. Watch real footage.",
     "logo": "",
     "website": "https://intellisee.com/",
@@ -120355,7 +120574,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Malum"
   },
   {
     "id": "sbir-markpoint-technologies",
@@ -121822,7 +122042,17 @@
     },
     "teamSize": 3,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-19",
+        "title": "Novel multivalent PSMA-targeted taxane-conjugates for bone metastases in prostate cancer",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 353009,
+        "url": "https://reporter.nih.gov/project-details/11245671"
+      }
+    ]
   },
   {
     "id": "sbir-parenthetic",
@@ -123008,7 +123238,7 @@
     "id": "sbir-restless-creation",
     "source": "sbir",
     "name": "Restless Creation",
-    "description": "Made with Softr, the easiest way to turn your data into internal tools and client portals. No coding required.",
+    "description": "Working on “User Experience University (UXU) Air Force” with a research award from the US Department of Defense (Phase II, 2021).",
     "logo": "",
     "website": "http://www.restlesscreation.com",
     "sourceUrl": "https://www.sbir.gov/awards",
@@ -123366,7 +123596,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-04-16",
+        "title": "Radar-based Building Automation",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1199809,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335079"
+      }
+    ]
   },
   {
     "id": "sbir-s2a-technologies",
@@ -123775,7 +124015,7 @@
   {
     "id": "sbir-skt2",
     "source": "sbir",
-    "name": "SKT2",
+    "name": "Kägwerks",
     "description": "Kägwerks provides unmatched integrated tactical communications solutions that help further our national security objectives.",
     "logo": "",
     "website": "http://www.kagwerks.com",
@@ -123815,7 +124055,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "SKT2"
   },
   {
     "id": "sbir-skyfront",
@@ -123910,7 +124151,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-03-06",
+        "title": "Thermally-optimized power amplifiers for next-generation telecommunication and radar",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1487499,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335504"
+      }
+    ]
   },
   {
     "id": "sbir-sofware",
@@ -125132,7 +125383,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@theromicsinc.com"
+    "contactEmail": "info@theromicsinc.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-03-06",
+        "title": "Thermal Imaging, Augmentation of Microwave Energy in Various Tissues and Chronic Safety",
+        "step": "STTR Phase II, NSF",
+        "amountUsd": 1000000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2301440"
+      }
+    ]
   },
   {
     "id": "sbir-thirdspace",
@@ -125182,7 +125443,7 @@
   {
     "id": "sbir-tjb-medical",
     "source": "sbir",
-    "name": "TJB Medical",
+    "name": "Access Airways",
     "description": "Access Airways strives to be a leading Medtech Innovator in intubation, delivering devices that reduce risk and win confidence in clinicians and patients globally.",
     "logo": "",
     "website": "https://www.access-airways.com/",
@@ -125224,7 +125485,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "accessairways.com",
-    "contactEmail": "info@accessairways.com"
+    "contactEmail": "info@accessairways.com",
+    "nameOriginal": "TJB Medical"
   },
   {
     "id": "sbir-tlc-millimeter-wave-products",
@@ -126136,7 +126398,25 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@xhemeinc.com"
+    "contactEmail": "info@xhemeinc.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-08-20",
+        "title": "A Completely Non-Toxic Blood Bag That Keeps Blood Healthier, Longer",
+        "step": "STTR Phase II, NSF",
+        "amountUsd": 1193767,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2527074"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-01-17",
+        "title": "A Completely Non-Toxic Blood Bag That Keeps Blood Healthier, Longer",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 274987,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2335363"
+      }
+    ]
   },
   {
     "id": "sbir-iassay",
@@ -126345,7 +126625,67 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-08-26",
+        "stage": "Series B",
+        "amountEur": 44612217,
+        "investors": [
+          "01A",
+          "Balderton Capital",
+          "GV",
+          "Point Nine",
+          "Redpoint Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C6924D65-4DBA-4AA4-9361-1D047FCBB6B0"
+      },
+      {
+        "date": "2024-08-30",
+        "stage": "",
+        "amountEur": 29764589,
+        "investors": [
+          "01 Advisors",
+          "Balderton Capital",
+          "Point Nine",
+          "Redpoint Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/CDDCD412-901E-4387-B1FE-EDAC3EAA5842"
+      },
+      {
+        "date": "2023-03-02",
+        "stage": "",
+        "amountEur": 22159359,
+        "investors": [
+          "Balderton Capital",
+          "Point Nine",
+          "Redpoint Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/88A4A4B0-06FD-423A-A45D-C0D4A33FEA35"
+      },
+      {
+        "date": "2021-11-24",
+        "stage": "Seed",
+        "amountEur": 6871319,
+        "investors": [
+          "Balderton Capital",
+          "Headline",
+          "Mathilde Collin",
+          "Passion Capital",
+          "Paul Forster",
+          "Point Nine Capital",
+          "Sahed Khan",
+          "Vinay Hiremath"
+        ],
+        "url": "https://funding.tech.eu/deals/385929C7-A204-4587-A199-202A9229EED0"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 14,
+      "times": 2.8,
+      "phase": "later"
+    }
   },
   {
     "id": "pointnine-cloudtalk",
@@ -126576,7 +126916,54 @@
     ],
     "sameAs": [
       "indexventures-incident-io"
-    ]
+    ],
+    "rounds": [
+      {
+        "date": "2025-04-10",
+        "stage": "Series B",
+        "amountEur": 55946580,
+        "investors": [
+          "Index Ventures",
+          "Insight Partners",
+          "Point Nine Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/33A83D3B-464C-4DE3-B242-87F7DA966197"
+      },
+      {
+        "date": "2022-07-13",
+        "stage": "Series A",
+        "amountEur": 28445793,
+        "investors": [
+          "Index Ventures",
+          "Mantis VC",
+          "Mike Krieger",
+          "Point Nine"
+        ],
+        "url": "https://funding.tech.eu/deals/BE41FAA5-B647-47DF-96C0-62A5AF0B538F"
+      },
+      {
+        "date": "2021-10-01",
+        "stage": "",
+        "amountEur": 4051724,
+        "investors": [
+          "Eileen Burbidge",
+          "Hiroki Takeuchi",
+          "Index Ventures",
+          "Jonas Templestein",
+          "Point Nine",
+          "Renaud Visage",
+          "Tom Blomfield",
+          "Vinay Hiremath"
+        ],
+        "url": "https://funding.tech.eu/deals/5DEB594A-1896-404F-A4E0-72851053D2C3"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 2,
+      "phase": "later"
+    }
   },
   {
     "id": "pointnine-junction",

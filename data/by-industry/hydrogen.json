@@ -47,7 +47,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-canmahs",
@@ -126,6 +128,9 @@
     "teamSize": 13,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@electrogenos.com",
     "rounds": [
       {
         "date": "2026-12-07",
@@ -193,7 +198,10 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@graphenicalab.com"
   },
   {
     "id": "catalonia-grasshopper-air-mobility",
@@ -244,7 +252,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@grasshopperairmobility.com"
   },
   {
     "id": "catalonia-h2hydrotek",
@@ -315,15 +326,40 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/h2plt/home/",
-      "twitter": "",
+      "twitter": "https://x.com/h2plt_energy",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-01",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Lleida"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Lleida"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/lleida/h2plt/8035",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-methanolreformer",
@@ -367,7 +403,9 @@
     },
     "teamSize": 23,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-mettrical-360",
@@ -422,7 +460,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-nanochronia",
@@ -470,11 +510,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-02",
+          "stage": "",
+          "amountEur": 1500000,
+          "investors": [
+            "S&B Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "S&B Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nanochronia/6140",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-oxhyd",

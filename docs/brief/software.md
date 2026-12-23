@@ -1,11 +1,19 @@
 # Startup brief: Software
 
-Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-22: **OASYS NOW** (Delft, Netherlands, Legaltech) raised €3M, Seed, from Egas Holding, TenNine.vc, Carmen van Vilsteren, AtVenture. [source](https://funding.tech.eu/deals/5F03BC99-2162-4B6E-AF52-EA7F4DEF67A6)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+- 2026-12-15: **Aktoria Robotics** (San Francisco, United States) raised $6M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aktoria-robotics) · [source](https://www.business-standard.com/companies/start-ups/aktoria-raises-6-million-to-scale-real-world-data-collection-for-robots-126121501330_1.html)
+- 2026-12-15: **Freebuff** (San Francisco, United States) raised $15M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff) · [source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+- 2026-12-14: **Clickhouse** raised $500M, Series D+. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=khosla-clickhouse) · [source](https://clickhouse.com/blog/clickhouse-raises-500-million-series-e)
+- 2026-12-14: **Superbar** (Toronto, Canada) raised $4.6M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-superbar) · [source](https://dealroom.co/news/181701-lumier-launches-with-4-6m-seed-for-layered-ai-video-editing/)
+- 2026-12-10: **Absurd** (Los Angeles, United States) raised $5.3M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-absurd) · [source](https://dealroom.co/news/180711-absurd-lands-5-3m-seed-to-build-a-creative-ai-agent-for-film-teams/)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -29,7 +37,7 @@ Nothing new.
 - **Lexroom.ai** (Milan, Italy): 18% chance of a new round within 6 months, 3.5 times the usual. Last: Series B, €43M, 2026-05-19. [source](https://funding.tech.eu/deals/7EC621C4-0226-4E98-B158-EBC766CC72E8)
 - **Definely** (London, United Kingdom): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series B, €26M, 2025-06-09. [source](https://funding.tech.eu/deals/7EE5CDBD-AF86-4968-82D7-F6BF2C1AE193)
 - **Robin AI** (London, United Kingdom): 15% chance of a new round within 6 months, 2.8 times the usual. Last: a round, €24M, 2024-11-13. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=cdl-robin-ai) · [source](https://funding.tech.eu/deals/36E557A8-0C43-432C-9BFB-CD3CB398D502)
-- And 6 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 9 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

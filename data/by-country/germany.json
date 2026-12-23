@@ -11908,7 +11908,7 @@
   },
   {
     "source": "antler",
-    "name": "XP Card Technologies Ltd",
+    "name": "XP Card Technologies",
     "description": "A credit & debit card for Gamers. & GenZ",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F31ddc897c497b70e4ce0.png&w=640&q=80",
     "website": "https://www.xpcard.pro/",
@@ -11942,7 +11942,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@xpcard.pro"
+    "contactEmail": "hello@xpcard.pro",
+    "nameOriginal": "XP Card Technologies Ltd"
   },
   {
     "source": "antler",
@@ -15115,7 +15116,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Miss Moneypenny Technologies GmbH",
+    "name": "Miss Moneypenny Technologies",
     "description": "Transforming touchpoints: Miss Moneypenny's Wallet Studio unlocks the potential of digital wallets for seamless customer interaction and streamlined, cost-effective enterprise solutions.",
     "logo": "",
     "website": "https://en.walletstudio.com/",
@@ -15149,6 +15150,7 @@
     "id": "plugandplay-miss-moneypenny-technologies-gmbh",
     "country": "Germany",
     "alsoIn": [],
+    "nameOriginal": "Miss Moneypenny Technologies GmbH",
     "rounds": [
       {
         "date": "2025-04-07",
@@ -15463,7 +15465,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "CAMSENS GmbH",
+    "name": "CAMSENS",
     "description": "CAMSENS GmbH helps veterinarians and laboratories double the speed of pathogen detection using automation and AI.",
     "logo": "",
     "website": "https://camsens.de/",
@@ -15499,7 +15501,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@camsens.de"
+    "contactEmail": "info@camsens.de",
+    "nameOriginal": "CAMSENS GmbH"
   },
   {
     "source": "plugandplay",
@@ -15653,7 +15656,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "nyris GmbH",
+    "name": "nyris",
     "description": "We give search the power of sight.",
     "logo": "",
     "website": "http://nyris.io",
@@ -15686,10 +15689,16 @@
     },
     "id": "plugandplay-nyris-gmbh",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-nyris"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hi@nyris.io",
+    "nameOriginal": "nyris GmbH",
     "rounds": [
       {
         "date": "2023-03-30",
@@ -17814,7 +17823,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "InStaff & Jobs GmbH",
+    "name": "InStaff & Jobs",
     "description": "Online Marketplace for Temporary Staff",
     "logo": "",
     "website": "http://instaff.jobs",
@@ -17849,7 +17858,8 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "InStaff & Jobs GmbH"
   },
   {
     "source": "plugandplay",
@@ -18276,7 +18286,20 @@
       "catalonia-esencia-foods"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2023-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Big Idea Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/esencia-foods/6368",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -18858,7 +18881,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "early"
     }
   },
@@ -19246,7 +19269,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "voraus robotik GmbH",
+    "name": "voraus robotik",
     "description": "voraus. the automation ecosystem.",
     "logo": "",
     "website": "https://vorausrobotik.com/",
@@ -19281,7 +19304,8 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "voraus robotik GmbH"
   },
   {
     "source": "plugandplay",
@@ -19769,7 +19793,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "MicroHarvest GmbH",
+    "name": "MicroHarvest",
     "description": "Delivering BETTER protein ingredients, today.",
     "logo": "",
     "website": "https://microharvest.com",
@@ -19805,6 +19829,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "MicroHarvest GmbH",
     "rounds": [
       {
         "date": "2023-05-05",
@@ -20382,7 +20407,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 16,
-      "times": 3,
+      "times": 3.1,
       "phase": "later"
     }
   },
@@ -21749,7 +21774,7 @@
   },
   {
     "source": "sosv",
-    "name": "Babybe GmbH",
+    "name": "Babybe",
     "description": "Soft robotics for neonatal healthcare",
     "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781021654/studio-production/companies/lf75jgymzmkxjc8bcm38.png?_a=BACMTiGT",
     "website": "http://babybemedical.com",
@@ -21807,7 +21832,8 @@
     },
     "id": "sosv-babybe-gmbh",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Babybe GmbH"
   },
   {
     "source": "sosv",
@@ -22654,7 +22680,7 @@
   },
   {
     "source": "cdl",
-    "name": "Captain T Cell GmbH",
+    "name": "Captain T Cell",
     "description": "Captain T Cell is advancing next-generation TCR-T cell therapies to overcome the limitations of immunotherapy in solid tumors. Its proprietary genetic “toolbox” enables T cells to achieve complete responses in preclinical models at a fraction of the dose used by competitors, unlocking automated, scalable manufacturing at significantly lower cost. With a best-in-class autologous program quickly approaching the clinic and a first-in-class allogeneic “off-the-shelf” platform showing complete responses in preclinical models, Captain T Cell is well-positioned to deliver impactful therapies.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Captain-T-Cell-GmbH-CDL.jpg",
     "website": "https://www.captaintcell.com/",
@@ -22689,7 +22715,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "nameOriginal": "Captain T Cell GmbH"
   },
   {
     "source": "cdl",
@@ -22907,7 +22934,7 @@
   },
   {
     "source": "cdl",
-    "name": "Heatrix GmbH",
+    "name": "Heatrix",
     "description": "Heatrix is an equipment manufacturer developing an efficient power-to-heat solution to decarbonize industrial heat up to 1500°C. Industrial companies, such as ceramics, metals, chemicals, and cement, are increasingly exposed to rising fossil fuel costs, CO₂ prices, stricter regulations, and energy supply risks without access to affordable, commercial-scale power-to-heat solutions. In contrast, Heatrix’s modular technology delivers high energy density, cuts energy bills by 60%, and is tailored to the needs of SMEs, offering a flexible pathway to green industrial heating.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/07/heatri-cdl.jpg",
     "website": "https://heatrix.de/",
@@ -22942,6 +22969,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Heatrix GmbH",
     "milestones": [
       {
         "kind": "eu",
@@ -22955,7 +22983,7 @@
   },
   {
     "source": "cdl",
-    "name": "ImmuneAdvice GmbH",
+    "name": "ImmuneAdvice",
     "description": "ImmuneAdvice GmbH is a pre-seed, preclinical radiopharmaceutical start-up based in Reutlingen, Germany, developing next-generation immune cell tracers (ICE-Ts) for PET imaging. Our lead candidate, CD4 ICE-T, non-invasively identifies the immune status of tumors – distinguishing “hot” from “cold” microenvironments – and enables early detection of resistance to immune checkpoint inhibitors (ICIs).",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/ImmuneAdvice-GmbH-CDL.jpg",
     "website": "https://immune-advice.com/",
@@ -22989,7 +23017,8 @@
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "ImmuneAdvice GmbH"
   },
   {
     "source": "cdl",
@@ -23512,7 +23541,7 @@
   },
   {
     "source": "cdl",
-    "name": "Pacifico Biolabs GmbH",
+    "name": "Pacifico Biolabs",
     "description": "Pacifico Biolabs is a biotechnology company that uses biomass fermentation to develop seafood alternatives for human consumption.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/pacifico-biolabs.jpg",
     "website": "http://pacificobiolabs.com",
@@ -23549,6 +23578,7 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "pacifico.bio",
     "countryVia": "website",
+    "nameOriginal": "Pacifico Biolabs GmbH",
     "rounds": [
       {
         "date": "2026-05-27",
@@ -24381,7 +24411,7 @@
   },
   {
     "source": "cdl",
-    "name": "Ucaneo Biotech GmbH",
+    "name": "Ucaneo Biotech",
     "description": "Ucaneo is developing modular direct air capture (DAC) hardware, which mimics the way humans breathe, to remove CO2 from the air. This biomimetic approach combines innovative solvents, (bio)catalysts and electrochemistry to lower the required energy by 3-5 times compared to traditional heat-driven DAC technologies and reduce cost to <100$ per ton of CO2 captured.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/ucaneo.jpg",
     "website": "http://ucaneo.com",
@@ -24422,6 +24452,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@ucaneo.com",
+    "nameOriginal": "Ucaneo Biotech GmbH",
     "rounds": [
       {
         "date": "2025-03-11",
@@ -26344,7 +26375,7 @@
     "id": "a16z-black-forest-labs",
     "source": "a16z",
     "name": "Black Forest Labs",
-    "description": "",
+    "description": "One foundation that understands how the world works, applied to creative tools and the robots we deploy in factories. FLUX models for image and video generation and editing, by API, in FLUX Studio or licensed to self-host.",
     "logo": "",
     "website": "https://bfl.ai/",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -26380,7 +26411,9 @@
     "sameAs": [
       "northzone-black-forest-labs",
       "svangel-black-forest-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-lio",
@@ -26472,7 +26505,7 @@
     "id": "a16z-mirelo-ai",
     "source": "a16z",
     "name": "Mirelo AI",
-    "description": "",
+    "description": "Upload your video and let AI generate custom sound effects & music in seconds.",
     "logo": "",
     "website": "https://mirelo.ai",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -26506,6 +26539,9 @@
     "sameAs": [
       "indexventures-mirelo"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2026-10-20",
@@ -26533,6 +26569,92 @@
       "months": 6,
       "chance": 9,
       "times": 1.8,
+      "phase": "a"
+    }
+  },
+  {
+    "id": "a16z-payrails",
+    "source": "a16z",
+    "name": "Payrails",
+    "description": "Payrails is the AI-native operating system for payment orchestration, tokenization, chargebacks, and automated reconciliation, with 100+ integrations.",
+    "logo": "",
+    "website": "https://payrails.com/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/payrails",
+      "twitter": "https://twitter.com/Payrails_com",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "stage": "Seed",
+    "country": "Germany",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2025-06-12",
+        "stage": "Series A",
+        "amountEur": 27600483,
+        "investors": [
+          "Andreessen Horowitz",
+          "EQT Ventures",
+          "General Catalyst",
+          "HV Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/075FE18A-CC77-4EC8-B1D0-F652D085B1D5"
+      },
+      {
+        "date": "2023-06-07",
+        "stage": "Seed",
+        "amountEur": 13436596,
+        "investors": [
+          "Andreessen Horowitz",
+          "EQT Ventures",
+          "General Catalyst",
+          "HV Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/51E7F05E-226D-4502-B0C2-E8C55E71FC4F"
+      },
+      {
+        "date": "2022-03-17",
+        "stage": "Seed",
+        "amountEur": 5791331,
+        "investors": [
+          "André Schwämmlein",
+          "Andreessen Horowitz",
+          "Daniel Krauss",
+          "Dominik Richter",
+          "Emmanuel Thomassin",
+          "Felix Plog",
+          "HV Capital",
+          "Jochen Engert"
+        ],
+        "url": "https://funding.tech.eu/deals/F6022138-F367-4DFE-AD2A-0C96228B56B7"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -26576,7 +26698,9 @@
     },
     "stage": "Seed",
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-cargo-one",
@@ -26649,7 +26773,141 @@
         ],
         "url": "https://funding.tech.eu/deals/EA8DE8B1-923F-4F7E-F41B-08D91092C887"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "indexventures-mirelo",
+    "source": "indexventures",
+    "name": "Mirelo",
+    "description": "Upload your video and let AI generate custom sound effects & music in seconds.",
+    "logo": "",
+    "website": "http://mirelo.ai",
+    "sourceUrl": "https://www.indexventures.com/companies/mirelo/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mirelo-ai/",
+      "twitter": "https://x.com/mireloai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-mirelo-ai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2026-10-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Nvidia"
+        ],
+        "url": "https://funding.tech.eu/deals/626483E9-A1BE-4B7C-A8D1-3C0EF7C7AD64"
+      },
+      {
+        "date": "2025-12-15",
+        "stage": "Seed",
+        "amountEur": 34884710,
+        "investors": [
+          "Andreessen Horowitz",
+          "Atlantic",
+          "Index Ventures",
+          "TriplePoint Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/557208E0-8DBF-4C40-831A-8CC4434F4116"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.8,
+      "phase": "a"
+    }
+  },
+  {
+    "id": "indexventures-nomos",
+    "source": "indexventures",
+    "name": "Nomos",
+    "description": "Energy products under your brand. Customers pay less for power and hardware pays back faster.",
+    "logo": "",
+    "website": "http://nomos.energy",
+    "sourceUrl": "https://www.indexventures.com/companies/nomos/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/nomos-energy",
+      "twitter": "https://x.com/nomosenergy",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Germany",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "rounds": [
+      {
+        "date": "2026-09-15",
+        "stage": "",
+        "amountEur": 20000000,
+        "investors": [
+          "Daniel Dines",
+          "Index Ventures",
+          "Markus Villig",
+          "Tomas Okmanas"
+        ],
+        "url": "https://funding.tech.eu/deals/2446B8FB-58C6-4E89-874F-EE0BF4C93C3B"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
   },
   {
     "id": "indexventures-personio",
@@ -26692,7 +26950,7 @@
     "id": "indexventures-pitch",
     "source": "indexventures",
     "name": "Pitch",
-    "description": "",
+    "description": "Pitch is the agentic presentation platform where teams create and deliver winning slide decks — all while staying on brand.",
     "logo": "",
     "website": "http://pitch.com",
     "sourceUrl": "https://www.indexventures.com/companies/pitch/",
@@ -26725,13 +26983,15 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-raisin",
     "source": "indexventures",
     "name": "Raisin",
-    "description": "",
+    "description": "Earn more with Raisin. Compare top rates on savings & CD products. Open with as little as $1, unlock bonus offers, all with FDIC-member banks and NCUA-member credit unions.",
     "logo": "",
     "website": "http://raisin.com",
     "sourceUrl": "https://www.indexventures.com/companies/raisin/",
@@ -26753,7 +27013,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/showcase/raisinus",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26762,13 +27022,15 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-tacto",
     "source": "indexventures",
     "name": "Tacto",
-    "description": "",
+    "description": "Our agents optimize the entire industrial value chain. From the first design through procurement to the last spare part.",
     "logo": "",
     "website": "http://tacto.ai/en",
     "sourceUrl": "https://www.indexventures.com/companies/tacto/",
@@ -26790,7 +27052,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tactotechnology",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26799,13 +27061,15 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-taxfix",
     "source": "indexventures",
     "name": "Taxfix",
-    "description": "",
+    "description": "Du hast nur noch bis zu 31.12. um deine Steuererklärung 2022 anzugeben! Hol dir deinen Steueranteil zurück - der deutsche Durchschnitt liegt bei 1.240 €.",
     "logo": "",
     "website": "http://taxfix.de",
     "sourceUrl": "https://www.indexventures.com/companies/taxfix/",
@@ -26827,7 +27091,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/taxfix",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26836,7 +27100,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-alphora",
@@ -26872,13 +27138,16 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "alphora-it.com"
   },
   {
     "id": "northzone-black-forest-labs",
     "source": "northzone",
     "name": "Black Forest Labs",
-    "description": "",
+    "description": "One foundation that understands how the world works, applied to creative tools and the robots we deploy in factories. FLUX models for image and video generation and editing, by API, in FLUX Studio or licensed to self-host.",
     "logo": "",
     "website": "https://bfl.ai",
     "sourceUrl": "https://northzone.com/portfolio/black-forest-labs",
@@ -26915,13 +27184,15 @@
     "sameAs": [
       "a16z-black-forest-labs",
       "svangel-black-forest-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-caronsale",
     "source": "northzone",
     "name": "CarOnSale",
-    "description": "",
+    "description": "Über 4.000 Gebrauchtwagen täglich in der B2B-Auktion, 85 % exklusiv. Einkauf, Bewertung, Transport und Zahlung in einem System. Kostenlos registrieren.",
     "logo": "",
     "website": "https://www.caronsale.com/",
     "sourceUrl": "https://northzone.com/portfolio/caronsale",
@@ -26942,7 +27213,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/caronsale",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -26951,7 +27222,40 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-06-26",
+        "stage": "Series C",
+        "amountEur": 70000000,
+        "investors": [
+          "Creandum",
+          "HV Capital",
+          "Insight Partners",
+          "Northzone",
+          "Stripes"
+        ],
+        "url": "https://funding.tech.eu/deals/88D60BDA-D7C0-4D16-A514-46B17DC2ADA4"
+      },
+      {
+        "date": "2021-11-16",
+        "stage": "",
+        "amountEur": 52779733,
+        "investors": [
+          "HV Capital",
+          "Stripes"
+        ],
+        "url": "https://funding.tech.eu/deals/AFF9515F-A2EB-4D3E-9AE2-43EDCD42DFA2"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "later"
+    }
   },
   {
     "id": "northzone-crosslend",
@@ -26993,7 +27297,7 @@
     "id": "northzone-distribusion",
     "source": "northzone",
     "name": "Distribusion",
-    "description": "",
+    "description": "Distribusion connects 3,500+ bus, rail, ferry and airport transfer operators in 86 countries with 500+ travel sellers through one integration.",
     "logo": "",
     "website": "https://distribusion.com/",
     "sourceUrl": "https://northzone.com/portfolio/distribusion",
@@ -27023,7 +27327,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-flink",
@@ -27191,7 +27497,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fortocompany",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -27200,7 +27506,10 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "forto.com"
   },
   {
     "id": "northzone-holidu",
@@ -27236,7 +27545,120 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-06-10",
+        "stage": "Growth/Late",
+        "amountEur": 46000000,
+        "investors": [
+          "83North",
+          "Key1 Capital",
+          "Prime Ventures",
+          "Vintage Investment Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/C7AA7B7D-1AAF-4A6E-965D-4478898DE00A"
+      },
+      {
+        "date": "2025-06-06",
+        "stage": "",
+        "amountEur": 46000000,
+        "investors": [
+          "Key1 Capital",
+          "Prime Ventures",
+          "Vintage Investment Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/6D455FB8-D76B-436A-B1DA-4C0FA1252F2C"
+      },
+      {
+        "date": "2022-10-19",
+        "stage": "Debt",
+        "amountEur": 25000000,
+        "investors": [
+          "Claret Capital Partners",
+          "Silicon Valley Bank"
+        ],
+        "url": "https://funding.tech.eu/deals/49408C1C-90D3-47D8-AA1A-A25E850C703C"
+      },
+      {
+        "date": "2022-10-19",
+        "stage": "",
+        "amountEur": 75000000,
+        "investors": [
+          "83North",
+          "Commonfund Capital",
+          "coparion",
+          "EQT Ventures",
+          "HV Capital",
+          "Lios Ventures",
+          "Northzone",
+          "Possible Ventures",
+          "Prime Ventures",
+          "Senovo",
+          "Vintage Investment Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/66720DCA-580C-48C7-AD8A-9587B8768EDC"
+      },
+      {
+        "date": "2021-05-12",
+        "stage": "Series D+",
+        "amountEur": 37000000,
+        "investors": [
+          "83North",
+          "Chris Hitchen",
+          "Claret Capital Partners",
+          "Coparion",
+          "EQT Ventures",
+          "Kees Koolen",
+          "Lios Ventures",
+          "Prime Ventures",
+          "Senovo"
+        ],
+        "url": "https://funding.tech.eu/deals/0F62C0A3-ED80-4AD1-9285-3DA9F4C35545"
+      },
+      {
+        "date": "2020-09-18",
+        "stage": "Series C",
+        "amountEur": 4000000,
+        "investors": [
+          "Kees Koolen"
+        ],
+        "url": "https://funding.tech.eu/deals/8A561CCD-618E-40A6-EEE8-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series C",
+        "amountEur": 40000000,
+        "investors": [
+          "Prime Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B0471A70-4FAD-4D3B-EEE7-08D91092C887"
+      },
+      {
+        "date": "2016-01-01",
+        "stage": "Series A",
+        "amountEur": 5000000,
+        "investors": [
+          "EQT Ventures",
+          "Senovo GmbH",
+          "Venture Stars"
+        ],
+        "url": "https://funding.tech.eu/deals/B7443F50-3AD8-4950-EEE6-08D91092C887"
+      },
+      {
+        "date": "2014-08-01",
+        "stage": "Seed",
+        "amountEur": 800000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/6A5F03DC-3CA6-49BC-EEE5-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 14,
+      "times": 2.8,
+      "phase": "later"
+    }
   },
   {
     "id": "northzone-klang",
@@ -27263,8 +27685,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/klang-games",
+      "twitter": "https://x.com/KlangGames",
       "facebook": "",
       "crunchbase": ""
     },
@@ -27272,7 +27694,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-medwing",
@@ -27377,7 +27801,7 @@
     "id": "northzone-outfittery",
     "source": "northzone",
     "name": "Outfittery",
-    "description": "",
+    "description": "Explore Outfittery: custom fashion for men and women by stylists. Unique looks matched to your style, size and needs. Simple, fast and commitment-free.",
     "logo": "",
     "website": "https://www.outfittery.com/",
     "sourceUrl": "https://northzone.com/portfolio/outfittery",
@@ -27407,7 +27831,9 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "northzone-personio",
@@ -27449,7 +27875,7 @@
     "id": "northzone-reonic",
     "source": "northzone",
     "name": "Reonic",
-    "description": "",
+    "description": "Reonic is a vertical software platform for renewable energy installers. By unifying lead capture, system design, simulation, digital proposals, and project management Reonic helps teams sell, size, and deliver solar, storage, and heat pump projects faster and more profitably.",
     "logo": "",
     "website": "https://reonic.de/",
     "sourceUrl": "https://northzone.com/portfolio/reonic",
@@ -27470,7 +27896,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reonic",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -27479,13 +27905,45 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-reonic"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "reonic.com",
+    "rounds": [
+      {
+        "date": "2026-12-01",
+        "stage": "Series B",
+        "amountEur": 40000000,
+        "investors": [
+          "Acton Capital",
+          "Lazard Elaia Capital (LEC)",
+          "Rabo Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/FD41FE6E-2A61-4030-BD1B-C4EA026DC43F"
+      },
+      {
+        "date": "2024-09-05",
+        "stage": "Series A",
+        "amountEur": 13000000,
+        "investors": [
+          "Northzone",
+          "Point Nine",
+          "Puzzle Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/7B41FA85-D6A0-4782-807D-4275ACD1D346"
+      }
+    ]
   },
   {
     "id": "northzone-tier",
     "source": "northzone",
     "name": "Tier",
-    "description": "",
+    "description": "We believe in a future where cities are pollution-free and designed for people, not cars.",
     "logo": "",
     "website": "https://ridedott.com/",
     "sourceUrl": "https://northzone.com/portfolio/tier",
@@ -27507,8 +27965,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/ridedott",
+      "twitter": "https://x.com/Dott",
       "facebook": "",
       "crunchbase": ""
     },
@@ -27516,13 +27974,15 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-black-forest-labs",
     "source": "svangel",
     "name": "Black Forest Labs",
-    "description": "",
+    "description": "One foundation that understands how the world works, applied to creative tools and the robots we deploy in factories. FLUX models for image and video generation and editing, by API, in FLUX Studio or licensed to self-host.",
     "logo": "",
     "website": "https://bfl.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -27559,7 +28019,9 @@
     "sameAs": [
       "a16z-black-forest-labs",
       "northzone-black-forest-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-amperecloud",
@@ -28187,7 +28649,19 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-04-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "HV Capital",
+          "Point Nine Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/ADB2CF2C-56D7-4CAC-9F7A-F3D349BE6A68"
+      }
+    ]
   },
   {
     "id": "pointnine-f13",
@@ -29080,7 +29554,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reonic",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29089,7 +29563,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-reonic"
+    ],
     "rounds": [
       {
         "date": "2026-12-01",
@@ -29950,7 +30429,19 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-19",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Michael Wax",
+          "Point Nine Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/C74AF3AF-5F7A-4E38-A71B-045C0DE3BFF1"
+      }
+    ]
   },
   {
     "id": "pointnine-zenml",
@@ -31042,7 +31533,7 @@
     "name": "Nyris",
     "description": "Transforming industrial part replacement and after sales through visual search and synthetic images",
     "logo": "",
-    "website": "",
+    "website": "http://nyris.io",
     "sourceUrl": "https://cordis.europa.eu/project/id/190121231",
     "location": "Berlin, Germany",
     "region": "",
@@ -31062,7 +31553,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/nyris",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -31082,8 +31573,48 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": [],
-    "id": "eic-nyris"
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "id": "eic-nyris",
+    "sameAs": [
+      "plugandplay-nyris-gmbh"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hi@nyris.io",
+    "rounds": [
+      {
+        "date": "2023-03-30",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Inter IKEA Group",
+          "SEK Ventures",
+          "eCapital",
+          "European Innovation Council (EIC)",
+          "Mücke & Roth",
+          "Trumpf Venture"
+        ],
+        "url": "https://funding.tech.eu/deals/85972E86-DABF-4A87-A8E5-1E9D822AF277"
+      },
+      {
+        "date": "2021-10-19",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "European Innovation Council (EIC)"
+        ],
+        "url": "https://funding.tech.eu/deals/6866982E-19A2-4274-A00E-A86D8BDC1562"
+      },
+      {
+        "date": "2020-02-17",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/66B70CCC-DD44-4C48-E86F-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",

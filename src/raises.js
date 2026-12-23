@@ -1,8 +1,11 @@
-// Rounds outside Tech.eu -> data/raises.json: what startups in the US and the rest
-// of the world raised, read from headlines. Two places name them freely:
+// Rounds outside Tech.eu -> data/raises.json. Three places name them freely:
 //
 //   - the news a startup lists on its own page at Y Combinator (data/news.json)
 //   - stories posted on Hacker News, through its public search (hn.algolia.com)
+//   - the Barcelona & Catalonia Startup Hub, the directory of the Government of
+//     Catalonia: sum, month and investors on the startup's page (extra.raised)
+//
+// The first two are headlines, most of them about startups in the US.
 //
 // Kept are the facts (who, how much, which round, when, led by whom) and the headline
 // as the words of the link to the story, nothing of the story itself. A headline counts when it says plainly that the money is in:
@@ -182,6 +185,33 @@ async function fromHackerNews({ since = START, log = console.log } = {}) {
 
 // ── All of it ────────────────────────────────────────────────────────
 
+// Rounds that a directory writes on a startup's page, by month: a page lists them
+// weeks late and rounds the sum, so anything within 100 days counts as the same.
+const HUB = 'Barcelona & Catalonia Startup Hub';
+const LIST_DAYS = 100;
+const middle = (month) => `${month}-15`;
+
+// The same sum in the same month from the same investors at two startups: one of
+// the two pages was filled in with the other's round. [startup, round] of every one.
+function listedRounds(companies, isKnown = () => false) {
+  const all = [];
+  for (const c of companies) if (c.listed !== false) for (const r of (c.extra || {}).raised || []) all.push([c, r]);
+  const twins = new Map();
+  for (const x of all) {
+    const [, r] = x;
+    if (!r.amountEur || r.investors.length < 2) continue;
+    const k = `${r.date}|${r.amountEur}|${[...r.investors].sort().join('|')}`;
+    twins.set(k, [...(twins.get(k) || []), x]);
+  }
+  const wrong = new Set();
+  for (const list of twins.values()) {
+    if (new Set(list.map(([c]) => [c.id, ...(c.sameAs || [])].sort()[0])).size < 2) continue;
+    const sure = list.filter(([c, r]) => isKnown(c, r));
+    for (const x of list) if (!sure.includes(x)) wrong.add(x);
+  }
+  return all.filter((x) => !wrong.has(x));
+}
+
 const near = (a, b, days) => Math.abs(Date.parse(a) - Date.parse(b)) <= days * DAY;
 const sameSum = (a, b) => a == null || b == null || (Math.max(a, b) <= Math.min(a, b) * 1.12);
 
@@ -297,23 +327,44 @@ function buildRaises({ news = [], stories = [], companies = [], funding = [], pa
       source: 'News headlines',
     });
   }
+  // The directory's, unless one of the others has it.
+  const ofTech = (c, r) => [c, ...(c.sameAs || []).map((x) => byId.get(x)).filter(Boolean)].some((x) => [...(ofOurs.get(x.id) || []), ...(euro.get(nameKey(x.name)) || [])].some((f) => near(f.date, middle(r.date), LIST_DAYS)))
+    || (r.amountEur > 0 && (euro.get(nameKey(c.name)) || []).some((f) => near(f.date, middle(r.date), 200) && f.amountEur && Math.abs(r.amountEur / f.amountEur - 1) < 0.06));
+  for (const [c, r] of listedRounds(companies, ofTech)) {
+    if (`${r.date}-01` < since || ofTech(c, r)) continue;
+    const ids = [c.id, ...(c.sameAs || [])];
+    if (out.some((x) => (nameKey(x.company) === nameKey(c.name) || (x.portfolio || []).some((i) => ids.includes(i))) && near(x.date, middle(r.date), x.month ? 5 : LIST_DAYS))) continue;
+    out.push({
+      id: `list-${nameKey(c.name).slice(0, 24)}-${r.date}`, date: `${r.date}-01`, month: true, company: c.name, country: c.country, city: String(c.location || '').split(',')[0].trim(),
+      sectors: (c.tags || []).slice(0, 3), stage: r.stage, amount: r.amountEur, currency: r.amountEur ? 'EUR' : '', amountUsd: r.amountEur && rates.USD ? round3(r.amountEur / rates.USD) : null, amountEur: r.amountEur,
+      investors: r.investors, ...(c.website ? { site: c.website } : {}), title: '', url: c.sourceUrl, reportedBy: HUB, portfolio: ids, accelerators: [...new Set([c.source, ...(c.alsoIn || [])])], source: HUB,
+    });
+  }
   // What was found once stays, also when its story is no longer listed.
   const all = [...out];
-  for (const b of before) if (!all.some((x) => x.id === b.id || sameRound(x, b)) && !known(b.company, b.portfolio || [], b.date, b.amount, b.currency)) all.push(b);
+  for (const b of before) if (b.source !== HUB && !all.some((x) => x.id === b.id || sameRound(x, b)) && !known(b.company, b.portfolio || [], b.date, b.amount, b.currency)) all.push(b);
   const used = new Set();
   return all.sort((a, b) => (a.date > b.date ? -1 : a.date < b.date ? 1 : a.company < b.company ? -1 : 1)).filter((r) => !used.has(r.id) && used.add(r.id));
 }
 
-// Put them on the startups, next to the rounds from Tech.eu, newest first.
+// Put them on the startups, next to the rounds from Tech.eu, newest first; from the
+// directory also the ones before 2024.
+const newest = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0);
 function applyRaises(companies, raises) {
   const byId = new Map(companies.map((c) => [c.id, c]));
   let n = 0;
+  const old = listedRounds(companies).filter(([, r]) => `${r.date}-01` < START);
+  for (const [c, r] of old) {
+    for (const x of [c, ...(c.sameAs || []).map((id) => byId.get(id)).filter(Boolean)]) {
+      if ((x.rounds || []).some((y) => near(y.date, middle(r.date), LIST_DAYS))) continue;
+      x.rounds = [...(x.rounds || []), { date: `${r.date}-01`, month: true, stage: r.stage, amountEur: r.amountEur, investors: r.investors, url: c.sourceUrl, by: HUB }].sort(newest);
+    }
+  }
   for (const r of raises) {
     for (const id of r.portfolio || []) {
       const c = byId.get(id);
       if (!c || (c.rounds || []).some((x) => near(x.date, r.date, 60))) continue;
-      c.rounds = [...(c.rounds || []), { date: r.date, stage: r.stage, amountEur: r.amountEur, ...(r.amountUsd && r.currency !== 'EUR' ? { amountUsd: r.amountUsd } : {}), investors: r.investors, url: r.url, by: r.reportedBy }]
-        .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+      c.rounds = [...(c.rounds || []), { date: r.date, ...(r.month ? { month: true } : {}), stage: r.stage, amountEur: r.amountEur, ...(r.amountUsd && r.currency !== 'EUR' ? { amountUsd: r.amountUsd } : {}), investors: r.investors, url: r.url, by: r.reportedBy }].sort(newest);
       n++;
     }
   }
@@ -338,8 +389,8 @@ async function syncRaises(rootDir, companies, { log = console.log } = {}) {
   try { stories = await fromHackerNews({ since: before.length ? day(Date.now() - 45 * DAY) : START, log }); } catch (e) { log(`   Hacker News left out this time: ${e.message}`); }
   const rows = buildRaises({ news: read('news.json'), stories, companies, funding: read('funding.json'), past: readPast(rootDir), before });
   if (rows.length) fs.writeFileSync(file, toLines(rows));
-  log(`   ${rows.length} rounds from headlines (${rows.length - before.length} new)`);
+  log(`   ${rows.length} rounds outside Tech.eu (${rows.length - before.length} new)`);
   return rows;
 }
 
-module.exports = { readRaise, buildRaises, applyRaises, forRadar, ratesOf, syncRaises, fromHackerNews, ownSite, inPaper };
+module.exports = { HUB, listedRounds, readRaise, buildRaises, applyRaises, forRadar, ratesOf, syncRaises, fromHackerNews, ownSite, inPaper };

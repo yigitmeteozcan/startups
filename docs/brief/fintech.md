@@ -1,7 +1,7 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -12,6 +12,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-18: **Selma Finance** (Helsinki, Switzerland, Fintech) raised €1.3M, from Republic Europe. [source](https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692)
 - 2026-12-17: **Copper** (London, United Kingdom, Fintech) raised €19M. [source](https://funding.tech.eu/deals/CEB009C8-7D02-4ECF-A6A5-045864EA4185)
 - 2026-12-17: **SkildMind** (Geneva, Switzerland, Fintech) raised €54K, from FIF Seed Digital. [source](https://funding.tech.eu/deals/621CACAC-3E59-4317-B2A1-B101A09C25C5)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+Nothing new.
 
 ## US startups that won a government grant (last 30 days)
 
@@ -29,10 +33,10 @@ Nothing new.
 
 - **Thought Machine** (London, United Kingdom): 22% chance of a new round within 6 months, 4.2 times the usual. Last: a round, €36M, 2026-07-06. [source](https://funding.tech.eu/deals/B57AE382-4E50-4A6C-9E14-BB2337346EC6)
 - **SolarisBank** (Berlin, Germany): 22% chance of a new round within 6 months, 4.2 times the usual. Last: Series D+, €140M, 2025-02-03. [source](https://funding.tech.eu/deals/842848C1-CE9D-4A06-8131-F43FF26BC8FA)
-- **Zopa** (London, United Kingdom): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €95M, 2025-05-14. [source](https://funding.tech.eu/deals/8AA67DF9-3EC0-47BC-9360-6BFC2C455689)
-- **Upvest** (Berlin, Germany): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €108M, 2026-03-17. [source](https://funding.tech.eu/deals/B009C61F-F530-43ED-9A1F-7AF98AC3C86E)
+- **Zopa** (London, United Kingdom): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €95M, 2025-05-14. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-zopa) · [source](https://funding.tech.eu/deals/8AA67DF9-3EC0-47BC-9360-6BFC2C455689)
+- **Upvest** (Berlin, Germany): 19% chance of a new round within 6 months, 3.7 times the usual. Last: a round, €108M, 2026-03-17. [source](https://funding.tech.eu/deals/B009C61F-F530-43ED-9A1F-7AF98AC3C86E)
 - **Finom** (Amsterdam, Netherlands): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series C, €115M, 2025-06-23. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-finom) · [source](https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655)
-- And 51 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 48 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

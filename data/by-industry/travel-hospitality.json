@@ -195,7 +195,7 @@
     "name": "Dishpatch",
     "description": "Chef-prepared meal kits for home delivery.",
     "logo": "",
-    "website": "",
+    "website": "https://dishpatch.co.uk/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -208,7 +208,7 @@
     "programSlugs": [
       "ef"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -225,8 +225,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dishpatch/",
+      "twitter": "https://twitter.com/thedishpatch",
       "facebook": "",
       "crunchbase": ""
     },
@@ -236,7 +236,16 @@
     },
     "id": "ef-dishpatch",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-dishpatch"
+    ],
+    "websiteFrom": "a16z-dishpatch",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -404,7 +413,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "MODE, Inc.",
+    "name": "MODE",
     "description": "At MODE, we are driven to find endless possibilities to help organizations more easily leverage their data & insights that improve operations, safety, & efficiencies through the use of IoT & AI.",
     "logo": "",
     "website": "https://www.tinkermode.com/mode",
@@ -438,6 +447,7 @@
     "id": "plugandplay-mode-inc",
     "country": "United States",
     "alsoIn": [],
+    "nameOriginal": "MODE, Inc.",
     "rounds": [
       {
         "date": "2022-07-13",
@@ -496,7 +506,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Acai Travel Inc.",
+    "name": "Acai Travel",
     "description": "Unleashing the full potential of travel operations with AI-powered automation, for faster and leaner customer service",
     "logo": "",
     "website": "https://www.acaitravel.com",
@@ -538,6 +548,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@acaitravel.com",
+    "nameOriginal": "Acai Travel Inc.",
     "rounds": [
       {
         "date": "2024-11-06",
@@ -962,7 +973,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Hygiea, Inc.",
+    "name": "Hygiea",
     "description": "Hygiea designs and develops waste management in the IoT platform, focusing in the fast responses in the cleaning process.",
     "logo": "",
     "website": "http://hygiea.tech",
@@ -997,11 +1008,12 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Hygiea, Inc."
   },
   {
     "source": "plugandplay",
-    "name": "Woobo Inc.",
+    "name": "Woobo",
     "description": "Companion robots for kids.",
     "logo": "",
     "website": "http://www.woobo.io",
@@ -1034,7 +1046,8 @@
     },
     "id": "plugandplay-woobo-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Woobo Inc."
   },
   {
     "source": "plugandplay",
@@ -2442,7 +2455,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Paladin AI Inc.",
+    "name": "Paladin AI",
     "description": "Paladin AI is a pilot training data analytics company that accelerates pilot training, objectively qualified pilots, automates competency assessments and virtualizes instruction.",
     "logo": "",
     "website": "http://paladin.ai",
@@ -2477,7 +2490,8 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Paladin AI Inc."
   },
   {
     "source": "plugandplay",
@@ -2768,7 +2782,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Loomi SAS",
+    "name": "Loomi",
     "description": "Loomi is an outdoor adventure service company that offers equipment rentals and curated itineraries for outdoor activities.",
     "logo": "",
     "website": "https://getloomi.com",
@@ -2803,7 +2817,8 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Loomi SAS"
   },
   {
     "source": "plugandplay",
@@ -2998,7 +3013,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "douzo inc.",
+    "name": "douzo",
     "description": "DOUZO is a global OMIYAGE Platform which makes new travel, cross-border commerce and international logistics.",
     "logo": "",
     "website": "https://corp.douzo.me/",
@@ -3031,7 +3046,8 @@
     },
     "id": "plugandplay-douzo-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "douzo inc."
   },
   {
     "source": "plugandplay",
@@ -4602,7 +4618,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Clisk Corporation",
+    "name": "Clisk",
     "description": "Clisk Corporation is a web marketing optimization company engages in designing, planning, implementing sales promotion and market research.",
     "logo": "",
     "website": "https://www.clisk.com/",
@@ -4637,7 +4653,8 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Clisk Corporation"
   },
   {
     "source": "plugandplay",
@@ -5309,7 +5326,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Dfinitiv Inc.",
+    "name": "Dfinitiv",
     "description": "Dfinitiv's SmartCXP™ transforms loyalty programs into monetizable commerce media networks.",
     "logo": "",
     "website": "http://dfinitiv.io",
@@ -5344,7 +5361,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Dfinitiv Inc."
   },
   {
     "source": "plugandplay",

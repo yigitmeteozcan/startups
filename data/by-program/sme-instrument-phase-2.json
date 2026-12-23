@@ -13678,7 +13678,7 @@
   },
   {
     "source": "eic",
-    "name": "Olife Corporation",
+    "name": "Olife",
     "description": "Lead free automotive SLI power",
     "logo": "",
     "website": "",
@@ -13722,7 +13722,8 @@
     ],
     "country": "Czechia",
     "alsoIn": [],
-    "id": "eic-olife-corporation"
+    "id": "eic-olife-corporation",
+    "nameOriginal": "Olife Corporation"
   },
   {
     "source": "eic",
@@ -27014,8 +27015,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 12,
+      "times": 2.3,
       "phase": "later"
     }
   },
@@ -41615,8 +41616,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
-      "times": 2.6,
+      "chance": 12,
+      "times": 2.3,
       "phase": "later"
     }
   },
@@ -59890,7 +59891,7 @@
   },
   {
     "source": "eic",
-    "name": "Solargaps Llc",
+    "name": "Solargaps",
     "description": "SolarGaps – Energy generating smart solar window blinds",
     "logo": "",
     "website": "",
@@ -59934,6 +59935,7 @@
     "country": "Ukraine",
     "alsoIn": [],
     "id": "eic-solargaps-llc",
+    "nameOriginal": "Solargaps Llc",
     "milestones": [
       {
         "kind": "eu",
@@ -66808,7 +66810,7 @@
     "name": "Zymvol Biomodeling",
     "description": "UNLOCKing next generation computer-guided Enzyme Discovery and Design.",
     "logo": "",
-    "website": "",
+    "website": "https://zymvol.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/873593",
     "location": "Barcelona, Spain",
     "region": "",
@@ -66828,8 +66830,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://linkedin.com/company-beta/11126790/",
+      "twitter": "https://twitter.com/zymvol",
       "facebook": "",
       "crunchbase": ""
     },
@@ -66848,8 +66850,38 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "id": "eic-zymvol-biomodeling",
+    "sameAs": [
+      "catalonia-zymvol-biomodeling-sl"
+    ],
+    "rounds": [
+      {
+        "date": "2025-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Faber Ventures",
+          "Elaia Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/zymvol-biomodeling-sl/4288",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "Elaia Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/zymvol-biomodeling-sl/4288",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -69332,7 +69364,7 @@
   },
   {
     "source": "eic",
-    "name": "Boot&Work Corp",
+    "name": "Boot&Work",
     "description": "Integral Open Technology for Industry 4.0",
     "logo": "",
     "website": "",
@@ -69376,6 +69408,7 @@
     "country": "Spain",
     "alsoIn": [],
     "id": "eic-boot-work-corp",
+    "nameOriginal": "Boot&Work Corp",
     "milestones": [
       {
         "kind": "eu",

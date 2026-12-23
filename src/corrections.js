@@ -15,11 +15,15 @@
 //                            the papers or a typing error ("Lready"), while their own
 //                            website and other portfolios say how they are known
 //                            ("Life360"). Here too the source's name stays beside it.
+//                            The kind of company at the end of a name ("Inc.", "S.L.")
+//                            goes the same way, by a rule.
 //   data/acquisitions.json   startups whose address now leads to the company that
 //                            bought them, which the portfolio doesn't say. Each
 //                            one was looked up: buyer, year, and where it says so.
 //                            Without a source: the portfolio says it was sold, and
 //                            its own text or its address names the buyer.
+
+const { withoutForm } = require('./clean');
 
 const CORRECTIONS = require('./data/corrections.json');
 const NAMES = { ...require('./data/names.json'), ...require('./data/own-names.json') };
@@ -60,8 +64,13 @@ for (const x of CORRECTIONS) { if (!byId.has(x.id)) byId.set(x.id, []); byId.get
 
 function latinName(c, names = NAMES) {
   const [original, name] = names[c.id] || [];
+  const listed = c.nameOriginal && withoutForm(c.nameOriginal) === c.name ? c.nameOriginal : flat(c.name);
   delete c.nameOriginal;
-  if (!name || (flat(c.name) !== original && c.name !== name)) return; // renamed at the source
+  if (!name || (flat(c.name) !== original && c.name !== name && listed !== original)) { // none, or renamed at the source
+    const short = withoutForm(listed);
+    if (short !== listed) { c.name = short; c.nameOriginal = listed; }
+    return;
+  }
   c.name = name;
   c.nameOriginal = original;
   // The same name in two scripts is no former name.

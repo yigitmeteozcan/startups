@@ -7317,7 +7317,7 @@
   },
   {
     "source": "yc",
-    "name": "Chutney Inc",
+    "name": "Chutney",
     "description": "Pseudonymous avatar-based social network",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ae6c0cb382bcd0084b164a7baf124b6109a2f1a.png",
     "website": "",
@@ -7343,7 +7343,6 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Chutney",
       "HumBee",
       "Flasho"
     ],
@@ -7377,7 +7376,8 @@
     "id": "yc-chutney-inc",
     "country": "India",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "nameOriginal": "Chutney Inc"
   },
   {
     "source": "yc",
@@ -10105,7 +10105,30 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-11-07",
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [
+          "Arthur Kannas",
+          "Charles Philip",
+          "Dany Graells Lehoucq",
+          "Guillaume and Maxime Doki-Thonon",
+          "Hector Sohier",
+          "Jean-Guillaume Kleis",
+          "Johan Lelièvre",
+          "Kima Ventures",
+          "Mathias Salanon",
+          "Nicolas Steegmann",
+          "Owen Simonin",
+          "Romain Mussault",
+          "Sophie Noël"
+        ],
+        "url": "https://funding.tech.eu/deals/C85E0FE3-6168-4B7E-846D-39881E5EFDB7"
+      }
+    ]
   },
   {
     "id": "kima-hotelspeaker",
@@ -10340,7 +10363,7 @@
     "id": "kima-koalya",
     "source": "kima",
     "name": "Koalya",
-    "description": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs.",
+    "description": "Koalya is a coordination platform that brings together families, professionals (schools, after-school and independent) and care organisations around children and adults with a disability, to simplify their path and ease exchanges between everyone involved.",
     "logo": "",
     "website": "http://koalya.fr",
     "sourceUrl": "https://www.kimaventures.com/portfolio",
@@ -10375,7 +10398,8 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs."
   },
   {
     "id": "kima-konect",
@@ -10451,7 +10475,33 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-16",
+        "stage": "",
+        "amountEur": 31500000,
+        "investors": [
+          "Astanor Ventures",
+          "Bpifrance"
+        ],
+        "unnamedInvestors": [
+          "historical investors"
+        ],
+        "url": "https://funding.tech.eu/deals/277B45AE-9569-4432-A3D5-9998EC309081"
+      },
+      {
+        "date": "2024-02-29",
+        "stage": "",
+        "amountEur": 24000000,
+        "investors": [
+          "Anterra Capital",
+          "Auraé impact fund",
+          "ERVE"
+        ],
+        "url": "https://funding.tech.eu/deals/0B484E93-5D73-407D-B558-1A7E0EB5D906"
+      }
+    ]
   },
   {
     "id": "kima-loomly",
@@ -11072,7 +11122,7 @@
     "id": "indexventures-myheritage",
     "source": "indexventures",
     "name": "MyHeritage",
-    "description": "",
+    "description": "Create your family tree. Take a MyHeritage DNA test for ancestry and genetic testing. Access 43.8 billion historical records for genealogy research.",
     "logo": "",
     "website": "http://myheritage.com",
     "sourceUrl": "https://www.indexventures.com/companies/myheritage/",
@@ -11098,7 +11148,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/MyHeritage",
       "facebook": "",
       "crunchbase": ""
     },
@@ -11106,6 +11156,8 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

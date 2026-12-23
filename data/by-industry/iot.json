@@ -237,7 +237,7 @@
   },
   {
     "source": "yc",
-    "name": "Estimote, Inc.",
+    "name": "Estimote",
     "description": "Location intelligence platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b1022b189da1170d9d3a55d289c07ace6650eb51.png",
     "website": "http://estimote.com",
@@ -303,7 +303,8 @@
       "date": "2020-04-02"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Estimote, Inc."
   },
   {
     "source": "yc",
@@ -2626,7 +2627,7 @@
   },
   {
     "source": "yc",
-    "name": "IoTFlows Inc",
+    "name": "IoTFlows",
     "description": "Plug-and-play AI platform with sensors and dashboards that makes…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/db834b21af4ce2705ca320994110533bc0a0b2c6.png",
     "website": "https://www.iotflows.com/",
@@ -2687,7 +2688,8 @@
     "founded": 2020,
     "partner": "Diana Hu",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "IoTFlows Inc"
   },
   {
     "source": "yc",
@@ -3303,7 +3305,7 @@
   },
   {
     "source": "jstartup",
-    "name": "ArchiTek Corporation",
+    "name": "ArchiTek",
     "description": "Developing LSI based on ArchiTek Intelligence, our computer architecture specializes in AI and computer vision. Our hardware achieves high performance at low power by scheduling tasks that are performed in pipeline by primitive hardware engines. AI and image-processing algorithms are programmed flexibly, described as a sequence of primitives. We plan to spread this architecture as de facto to support smart solutions at the edge.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_002.jpg",
     "website": "http://www.architek.co.jp/",
@@ -3326,7 +3328,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/ArchiTekCorp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3335,11 +3337,17 @@
     },
     "id": "jstartup-architek-corporation",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-architek"
+    ],
+    "nameOriginal": "ArchiTek Corporation"
   },
   {
     "source": "jstartup",
-    "name": "Aeterlink Corp.",
+    "name": "Aeterlink",
     "description": "Aeterlink is a deep-tech startup originating from Stanford University, developing spatial wireless power transfer (WPT) systems with the mission of \"realizing a digital world without wiring through wireless power transfer.\" Based on technology developed in medical implant devices such as pacemakers, the company has pioneered the world's first WPT solution, AirPlug™, for use in manned environment.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_039a.png",
     "website": "https://aeterlink.com/en/",
@@ -3379,11 +3387,12 @@
       "plugandplay-aeterlink-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Aeterlink Corp."
   },
   {
     "source": "jstartup",
-    "name": "UPWARD,Inc.",
+    "name": "UPWARD",
     "description": "UPWARD is a Sales Engagement Platform providing a Mobile Application with a precise positioning technology. We especially assist salespeople who have direct communication with customers everyday and their sales activity data can be automatically detected and entered to database. UPWARD is installed in 300+ companies mainly in enterprises, and changes every customer contact data to assets of the entire company. Specific optimized insights can be derived from these customer contact data, and sales team can easily know which customers they need to approach now and how to approach them.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_019.png",
     "website": "https://www.upward.jp/",
@@ -3422,11 +3431,12 @@
       "plugandplay-upward"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "UPWARD,Inc."
   },
   {
     "source": "jstartup",
-    "name": "ARUM Inc.",
+    "name": "ARUM",
     "description": "Under the vision of \"\"Revolutionising the manufacturing industry with Production AI and full automation technology\"\", ARUM Inc. has developed the ARUMCODE series of AI software that fully automates the NC programming process, which accounts for 50% of manufacturing costs in the high-mix, small-lot precision parts manufacturing industry. From 2023, our new subscription-based cloud service \"ARUM Factory365\" will be launched in the EU, ASEAN and North America, starting in Japan, to help accelerate the digital transformation of the global manufacturing industry.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_024.png",
     "website": "https://arumcode.com/",
@@ -3460,11 +3470,12 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "ARUM Inc."
   },
   {
     "source": "jstartup",
-    "name": "Integral Geometry Science Inc.",
+    "name": "Integral Geometry Science",
     "description": "We develop and sell various measurement systems based on the world's first theory of reverse analysis of electromagnetic fields and the theory of reverse analysis of scattered fields. We have succeeded in deriving analytical solutions for unsolved problems in applied mathematical history such as the \"inverse problem of scattering\" and several other inverse problems.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_029.bmp",
     "website": "http://ig-instrum.co.jp/",
@@ -3498,7 +3509,8 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Integral Geometry Science Inc."
   },
   {
     "source": "jstartup",
@@ -3584,7 +3596,7 @@
   },
   {
     "source": "jstartup",
-    "name": "Caulis Inc.",
+    "name": "Caulis",
     "description": "Caulis is a cybersecurity startup providing cloud-based fraud detection for enterprise companies. Our product, FraudAlert, analyzes all the access coming to our clients' web services. Whenever we find any unusual and malicious login activities from the end user, FraudAlert notifies our clients in real time through API. Other than the ID and password, FraudAlert checks more than 200 parameters to identify if each login is coming from the right person or wrong one.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_052.jpg",
     "website": "https://caulis.jp/",
@@ -3623,11 +3635,12 @@
       "plugandplay-caulis"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Caulis Inc."
   },
   {
     "source": "jstartup",
-    "name": "Commune Inc.",
+    "name": "Commune",
     "description": "With our corporate vision of 'Shape the future of human relationships,' we support our clients in achieving customer-led growth by offering Commune, the mobile-first, AI-powered community platform.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_079a.png",
     "website": "https://communeinc.com/en",
@@ -3661,11 +3674,12 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Commune Inc."
   },
   {
     "source": "jstartup",
-    "name": "CureApp, Inc.",
+    "name": "CureApp",
     "description": "CureApp, Inc., founded in 2014 by two physicians, is a leading \"digital therapeutics\" startup in the vertical of \"medical apps exhibiting therapeutic effects against diseases\" in the clinical field. We have raised more than 20 million USD funding, and developed a pipeline of digital therapeutic products \"CureApp\" for diseases including NASH (non-alcoholic steatohepatitis), hypertension and nicotine addiction, which is currently under clinical trial.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_060.png",
     "website": "https://cureapp.co.jp/en/index.html",
@@ -3704,11 +3718,12 @@
       "plugandplay-cureapp"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "CureApp, Inc."
   },
   {
     "source": "jstartup",
-    "name": "QUANDO, Inc.",
+    "name": "QUANDO",
     "description": "Our mission is to update Japan's local and legacy industries and elevate them to world-class industries. We have developed and provided SynQ Remote, a remote collaboration tool for the field that enables professional decision-making and work instructions from remote locations, and has been introduced to global companies from Japan. By connecting professionals in the field beyond the barriers of time, spatial distance, and language, we aim to realize collaboration that transforms individual knowledge into value in the field.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_065.png",
     "website": "https://www.quando.jp/",
@@ -3742,11 +3757,12 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "QUANDO, Inc."
   },
   {
     "source": "jstartup",
-    "name": "Credit Engine Group, Inc",
+    "name": "Credit Engine Group",
     "description": "\"\"Transform Lending. Transform Borrowing.\"\" - this mission symbolizes Credit Engine Group, Inc. We modernize the traditional financial industry with data and digital technology. We provide online platforms such as CE Loan - an online loan platform enabling a simpler user experience both for financial institutions and borrowers - and CE Collection - an online debt collection system.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_067.png",
     "website": "https://group.creditengine.jp/",
@@ -3778,11 +3794,12 @@
     },
     "id": "jstartup-credit-engine-group-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Credit Engine Group, Inc"
   },
   {
     "source": "jstartup",
-    "name": "Graffer, Inc.",
+    "name": "Graffer",
     "description": "We are the leading company in the Govtech domain in Japan for providing IT solutions to the local governments, aspiring to realize our mission, \"Digital Government for the People\", and to provide better government-related experience to all citizens. We serve a wide range of clients - from major cities to smaller villages - with our products which enable online application and digital authentication.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_069.png",
     "website": "https://graffer.jp/",
@@ -3834,11 +3851,12 @@
       "plugandplay-graffer"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Graffer, Inc."
   },
   {
     "source": "jstartup",
-    "name": "Kotozna, Inc",
+    "name": "Kotozna",
     "description": "Kotozna Inc. is a Japanese company dedicated since its founding in 2016 to eliminate language barriers experienced by foreigners living or traveling in Japan. Providing both locals and tourists the technological tools to better communicate with each other creates safe and convenient spaces for both.Our products possess a great potential to boost Japan's inbound tourism, and help combat domestic social issues such as ageing and decreasing birth rate.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_081.png",
     "website": "http://kotozna.com/",
@@ -3870,11 +3888,12 @@
     },
     "id": "jstartup-kotozna-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Kotozna, Inc"
   },
   {
     "source": "jstartup",
-    "name": "CONNECTEC JAPAN Corporation",
+    "name": "CONNECTEC JAPAN",
     "description": "MonsterPAC Tech actualized assemblies that are impossible for devices and subs by conventional methods. Our world's first ultralow-temperature (80～170℃) and low-load assembly process expanded material choice. Monster Desk Top Factory realized devices that were 10% number of process steps from conventional methods. We produce and promote projects centered on Monster PAC assembly development solutions. We're challenging the world first by connecting person, technology, and companies, as our name \"ConnecTec\" suggests.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_083.jpg",
     "website": "http://www.connectec-japan.com/ENG/",
@@ -3906,11 +3925,12 @@
     },
     "id": "jstartup-connectec-japan-corporation",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "CONNECTEC JAPAN Corporation"
   },
   {
     "source": "jstartup",
-    "name": "C Channel Corporation",
+    "name": "C Channel",
     "description": "About C Channel- With C Channel's mission \"With the power of people and technologies, we create smiles and uplift the world\", we created online media channel \"C CHANNEL\" specially for women & \"mama + (mamatasu)\" specially for MaMa(mother), and we run the influencer marketing activities with a leading influencer platform that we have. Currently, we run our operation in 10 countries, we are not only focus our business on Japan but we accelerate our business expansion overseas.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_086.jpg",
     "website": "https://corp.cchan.tv/",
@@ -3949,11 +3969,12 @@
       "plugandplay-c-channel"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "C Channel Corporation"
   },
   {
     "source": "jstartup",
-    "name": "Sansan, Inc.",
+    "name": "Sansan",
     "description": "With its mission of \"Turning encounters into innovation,\" Sansan provides its namesake Sansan B2B service powering digital transformation in companies, the Eight career management app for individual professionals, Bill One for cloud-based invoice handling and management, and Contract One for cloud-based contract management.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_089.jpg",
     "website": "https://jp.corp-sansan.com/",
@@ -3993,11 +4014,12 @@
       "plugandplay-sansan-jp-corp-sansan-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Sansan, Inc."
   },
   {
     "source": "jstartup",
-    "name": "SmartBank, Inc.",
+    "name": "SmartBank",
     "description": "SmartBank provides a new household finance management service called \"B/43\", which is a combination of a Visa prepaid card and a finance management app. B/43 Pair Card (patent pending) is aimed at couples, allowing them to create a shared account that they can use to manage finance together. B/43 Junior Card is a prepaid card for children that allows parents to give pocket money in a cashless manner and manage money together with their children. SmartBank aims to build a platform for family finance, allowing anyone to manage and save money and build wealth for the future.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_096.png",
     "website": "https://smartbank.co.jp/",
@@ -4031,7 +4053,8 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "SmartBank, Inc."
   },
   {
     "source": "jstartup",
@@ -4116,7 +4139,7 @@
   },
   {
     "source": "jstartup",
-    "name": "Studio Ousia Inc.",
+    "name": "Studio Ousia",
     "description": "Developing a cutting-edge Natural Language Processing Platform",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_116.jpg",
     "website": "http://www.ousia.jp/en/",
@@ -4155,7 +4178,8 @@
       "plugandplay-studio-ousia"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Studio Ousia Inc."
   },
   {
     "source": "jstartup",
@@ -4197,7 +4221,7 @@
   },
   {
     "source": "jstartup",
-    "name": "SmartDrive, Inc.",
+    "name": "SmartDrive",
     "description": "We develop sensing devices that can easily be installed into cars and collect driving data from them in real time. We analyze and use the obtained data to provide both enterprise and consumer services for our users. Our data platform can also receive and analyze data uploaded by sensor devices and dashboard cameras to add more value to our driving data for developing further mobility services to offer.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_123.jpg",
     "website": "https://smartdrive.co.jp/",
@@ -4236,11 +4260,12 @@
       "plugandplay-smart-drive"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "SmartDrive, Inc."
   },
   {
     "source": "jstartup",
-    "name": "Safie Inc.",
+    "name": "Safie",
     "description": "'Safie' is a cloud video recording platform with No.1 market share in Japan.The Safie platform and technology allows you to check video anytime and from anywhere easily and is widely used not only for security and surveillance, but also for business improvement and marketing applications.Under the vision, \"Make the Future with Images\", we aim to create a future where our platform is accessible to all people and our service plays an active part in various fields of businesses.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_126.jpg",
     "website": "https://safie.link/",
@@ -4279,11 +4304,12 @@
       "plugandplay-safie"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Safie Inc."
   },
   {
     "source": "jstartup",
-    "name": "tsumug, inc.",
+    "name": "tsumug",
     "description": "tsumug is the world's first key device (patent pending) of LTE communication. It is developing Connected Rock \"TiNK.\" In addition to basic functions such as issuing keys for cohabitants, issuing temporary key for visitors, checking the status of locking from remote location, and notifying abnormality when an unauthorized unlocking operation is performed via the application, by unlocking the specified key, you can use optional functions such as the home notification and watching functions to detect the key's status.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_133.jpg",
     "website": "",
@@ -4315,11 +4341,12 @@
     },
     "id": "jstartup-tsumug-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "tsumug, inc."
   },
   {
     "source": "jstartup",
-    "name": "Techtouch, Inc.",
+    "name": "Techtouch",
     "description": "Techtouch is a top local provider of digital adoption platforms in Japan. Techtouch's Digital Adoption Platform enables clients to drive their digital transformations through digital adoption.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_136.png",
     "website": "https://techtouch.jp/",
@@ -4358,11 +4385,12 @@
       "plugandplay-techtouch-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Techtouch, Inc."
   },
   {
     "source": "jstartup",
-    "name": "Trigence Semiconductor Inc.",
+    "name": "Trigence Semiconductor",
     "description": "Trigence Semiconductor, Inc. Founded in 2006 as a spin-off from Hosei University in Tokyo, Japan, Trigence received its first investment in 2012 from Intel Capital. Its revolutionary Dnote® pure digital audio system has been widely used in computers audio products. Digital Speakers that combine complete audio subsystems, improve performance, simplify design and system, and lower active power consumption over existing solutions.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_143.jpg",
     "website": "",
@@ -4394,11 +4422,12 @@
     },
     "id": "jstartup-trigence-semiconductor-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Trigence Semiconductor Inc."
   },
   {
     "source": "jstartup",
-    "name": "Triple W Japan Inc.",
+    "name": "Triple W Japan",
     "description": "We developed \"DFree,\" which comes from Diaper Free. It uses ultrasound technology to monitor changes in bladder size and notifies users of the right time to go to the toilet through the app. It helps people suffering from incontinence live without diapers, home health care aids, or anxiety.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_145.jpg",
     "website": "https://dfree.biz/",
@@ -4432,11 +4461,12 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Triple W Japan Inc."
   },
   {
     "source": "jstartup",
-    "name": "Pixie Dust Technologies, Inc.",
+    "name": "Pixie Dust Technologies",
     "description": "We are a wave-control-focused research and development company that has gathered together a highly specialized team and original technology. With an eye toward the full integration of computers into society and the advent of digital nature, we introduce research results from universities into society by practically applying them in the world of industry.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_157.jpg",
     "website": "http://pixiedusttech.com/",
@@ -4475,11 +4505,12 @@
       "plugandplay-pixie-dust-technologies-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Pixie Dust Technologies, Inc."
   },
   {
     "source": "jstartup",
-    "name": "VISITS Technologies Inc.",
+    "name": "VISITS Technologies",
     "description": "We offer ideagram; patented consensus-building algorithm that enables better group decision-making, development of new business ideas, and designing the organization for innovation. We offer a suite of products utilizing this technology, which enables organization to transform and become more agile, aligned in vision, and innovative.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_159.jpg",
     "website": "https://visits.world/en/",
@@ -4518,11 +4549,12 @@
       "plugandplay-visits-technologies"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "VISITS Technologies Inc."
   },
   {
     "source": "jstartup",
-    "name": "FiNC Technologies Inc.",
+    "name": "FiNC Technologies",
     "description": "FiNC Technologies is a health-tech startup specialising in preventive health care × artificial intelligence technology that holds a vision to \"provide personal AI for everyone's wellness.\" We are a team of specialists in preventative healthcare and technology including doctors, pharmacists, nutritionists, dieticians, trainers, geneticist, life scientists, engineers, and data scientists.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_169-2.png",
     "website": "https://company.finc.com/",
@@ -4556,11 +4588,12 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "FiNC Technologies Inc."
   },
   {
     "source": "jstartup",
-    "name": "Ball Wave Inc.",
+    "name": "Ball Wave",
     "description": "",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_184.png",
     "website": "",
@@ -4592,7 +4625,8 @@
     },
     "id": "jstartup-ball-wave-inc",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Ball Wave Inc."
   },
   {
     "source": "jstartup",
@@ -4639,7 +4673,7 @@
   },
   {
     "source": "jstartup",
-    "name": "MAMORIO, Inc.",
+    "name": "MAMORIO",
     "description": "MAMORIO, Inc., holding a mission statement \"\"Never Lost, Always Found\"\", provides \"\"MAMORIO,\"\" which is the world smallest IoT device to help people keep track of their belongings, \"\"Auto Notification Service\"\" that MAMORIO SPOTs in stations and public facilities notify the locations of your lost items, and the insurance service for lost valuables. Also we provide the service for companies to prevent loss of items and help equipment management.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_192.png",
     "website": "https://mamorio.jp/",
@@ -4673,11 +4707,12 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "MAMORIO, Inc."
   },
   {
     "source": "jstartup",
-    "name": "mediVR, Inc.",
+    "name": "mediVR",
     "description": "Walking ability is one of the most important basic functional activities of daily living, and the number of patients with walking disability is increasing worldwide in the recent super-aging society era. We develop a safe and effective tailor-made dual-task rehabilitation program for body trunk balance using virtual reality, three-dimensional tracking, and artificial intelligence technologies.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_202.jpg",
     "website": "https://www.medivr.jp/",
@@ -4716,11 +4751,12 @@
       "plugandplay-medivr"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "mediVR, Inc."
   },
   {
     "source": "jstartup",
-    "name": "unerry, Inc.",
+    "name": "unerry",
     "description": "unerry, Inc. develops ambient intelligence infrastructure by turning real-world data into digital form and offering \"Beacon Bank\", a big data platform that accumulates 150 million IDs and collects 40 billion monthly location logs. A patented beacon sharing mechanism in Japan, the US, and in China, the \"Beacon Bank\" supports a network of 2.15 million beacons, captures outdoor, underground, and indoor location data. unerry analyzes people flow using AI, visualizes real places and consumer behavior to enhance retail marketing and helps facilitate smart city development.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_214.png",
     "website": "https://www.unerry.co.jp/",
@@ -4759,11 +4795,12 @@
       "plugandplay-unerry-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "unerry, Inc."
   },
   {
     "source": "jstartup",
-    "name": "Unipos Co,Ltd.",
+    "name": "Unipos",
     "description": "Unipos Corporation is a business development company that is pioneering a new market. We are developing \"fringe\" businesses such as \"Unipos,\" which realizes a new form of performance-based pay.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_216.png",
     "website": "https://www.unipos.co.jp/",
@@ -4797,11 +4834,12 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Unipos Co,Ltd."
   },
   {
     "source": "jstartup",
-    "name": "Luup, inc.",
+    "name": "Luup",
     "description": "LUUP is a reliable electric micro-mobility sharing service. Our mission is to make everyday transportation more safe, efficient and enjoyable.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_231.png",
     "website": "https://luup.sc/",
@@ -4840,11 +4878,12 @@
       "plugandplay-luup-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Luup, inc."
   },
   {
     "source": "jstartup",
-    "name": "RevComm Inc.",
+    "name": "RevComm",
     "description": "Based on the philosophy of \"Reinventing communication to create a society where people think of others.,\" RevComm develops and provides \"MiiTel,\" a cloud IP-phone powered by conversation intelligence platform, \"MiiTel Live\" and \"MiiTel for Zoom,\" online business negotiation tools. \"MiiTel\" automatically transcribes full sentences and analyzes voice to improve results in telemarketing and call centers, as well as to realize self-coaching and remote work environments, helping companies improve their productivity.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_236.jpg",
     "website": "https://www.revcomm.co.jp/",
@@ -4884,7 +4923,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "revcomm.com"
+    "websiteMovedTo": "revcomm.com",
+    "nameOriginal": "RevComm Inc."
   },
   {
     "source": "aef",
@@ -5923,7 +5963,7 @@
     "id": "imec-lopos",
     "source": "imec",
     "name": "Lopos",
-    "description": "",
+    "description": "We are experts in safety. With our beacon technology, we maximise safety and productivity for your workforce.",
     "logo": "",
     "website": "https://www.lopos.be/",
     "sourceUrl": "https://www.imecistart.com/portfolio/lopos",
@@ -5948,7 +5988,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lopos",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5957,7 +5997,11 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lopos.com",
+    "contactEmail": "sales@lopos.be"
   },
   {
     "id": "imec-whizzgolf",
@@ -6223,7 +6267,32 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-03-11",
+        "stage": "",
+        "amountEur": 7400000,
+        "investors": [
+          "Dow Venture Capital",
+          "Emerson Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8892D814-A173-4C4E-B52E-69748EE36708"
+      },
+      {
+        "date": "2022-06-17",
+        "stage": "",
+        "amountEur": 3800000,
+        "investors": [
+          "Innovation Fund",
+          "imec.istart",
+          "Industrya",
+          "Qbic II",
+          "University of Antwerp"
+        ],
+        "url": "https://funding.tech.eu/deals/F0371DCF-1C9B-41F2-8C90-37B0602F1A99"
+      }
+    ]
   },
   {
     "id": "imec-waylay",

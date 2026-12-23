@@ -2,7 +2,8 @@
 // data/rounds.json: the European rounds as the funding page needs them, one row
 // each and half the size of data/funding.json. A round's address at Tech.eu is
 // its id, and an id is 16 bytes: it is kept as 22 letters instead of twice 36.
-// Used by the page and, to write the file, by the build in Node.
+// A round from elsewhere has its whole address, and "2026-10" when only the month is
+// known. Used by the page and, to write the file, by the build in Node.
 
 (function (root, factory) {
   const api = factory();
@@ -35,7 +36,7 @@
       fields: FIELDS,
       rows: rounds.map((r) => {
         const known = UUID.test(r.id) && r.url === `${DEAL}${r.id}`;
-        const x = { ...r, page: shortPage(r), id: known ? shortId(r.id) : r.url || 0 };
+        const x = { ...r, date: r.month ? r.date.slice(0, 7) : r.date, page: shortPage(r) || (known ? "" : r.site), id: known ? shortId(r.id) : r.url || 0 };
         return FIELDS.map((k) => (empty(x[k]) ? 0 : x[k]));
       }),
     };
@@ -46,6 +47,8 @@
       for (let i = 0; i < row.length; i++) if (row[i] !== 0) r[fields[i]] = row[i];
       r.url = !r.id ? "" : r.id.includes(":") ? r.id : `${DEAL}${longId(r.id)}`;
       r.companyUrl = longPage(r);
+      if (r.reportedBy && r.url && !r.url.startsWith(DEAL)) r.source = r.reportedBy;
+      if (r.date.length === 7) { r.date += "-01"; r.month = true; }
       return r;
     });
   }

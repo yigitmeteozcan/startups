@@ -1089,7 +1089,7 @@
   },
   {
     "source": "yc",
-    "name": "Veryfi, Inc.",
+    "name": "Veryfi",
     "description": "Document AI. One API Call.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b363a44bfe1278786c4092bd157ce82f208e1a21.png",
     "website": "https://www.veryfi.com/",
@@ -1118,8 +1118,7 @@
     "stage": "Growth",
     "formerNames": [
       "IQB Labs",
-      "IQBoxy",
-      "Veryfi"
+      "IQBoxy"
     ],
     "founders": [
       {
@@ -1154,7 +1153,8 @@
     "partner": "Aaron Epstein",
     "openRoles": 14,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Veryfi, Inc."
   },
   {
     "source": "yc",
@@ -3572,6 +3572,17 @@
         "url": "https://funding.tech.eu/deals/E85ACB6E-010D-4585-8103-95CD4E73CAEA"
       },
       {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/hubuc/7484",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2020-07-09",
         "stage": "Pre-Seed",
         "amountEur": 350000,
@@ -3579,6 +3590,17 @@
           "SeedRocket 4Founders Capital"
         ],
         "url": "https://funding.tech.eu/deals/97A32ABE-2575-42E6-EC54-08D91092C887"
+      },
+      {
+        "date": "2020-03-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 100000,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/hubuc/7484",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -4835,7 +4857,7 @@
   },
   {
     "source": "yc",
-    "name": "Dojah Inc",
+    "name": "Dojah",
     "description": "Prevent Fraud and Onboard Users Faster",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/efe7334aa351791d82bb37028b9f9bc229817771.png",
     "website": "https://www.dojah.io",
@@ -4863,8 +4885,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Dojah Inc.",
-      "Dojah"
+      "Dojah Inc."
     ],
     "founders": [
       {
@@ -4906,7 +4927,8 @@
       "date": "2023-05-10"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Dojah Inc"
   },
   {
     "source": "yc",
@@ -5887,13 +5909,13 @@
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
-        "date": "2026-08-28",
+        "date": "2026-09-11",
         "stage": "",
         "amountEur": 22500000,
         "amountUsd": 26000000,
         "investors": [],
-        "url": "https://www.metriport.com/blog/metriport-series-a",
-        "by": "metriport.com"
+        "url": "https://endpoints.news/metriport-raises-26m-to-help-doctors-retrieve-patient-data/",
+        "by": "endpoints.news"
       }
     ]
   },
@@ -6838,7 +6860,7 @@
     "rounds": [
       {
         "date": "2024-11-25",
-        "stage": "Seed",
+        "stage": "",
         "amountEur": 18200000,
         "amountUsd": 21000000,
         "investors": [],
@@ -8177,7 +8199,9 @@
     "sameAs": [
       "kima-fileforge"
     ],
-    "websiteFrom": "kima-fileforge"
+    "websiteFrom": "kima-fileforge",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -10697,7 +10721,24 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-04",
+        "stage": "Pre-Seed",
+        "amountEur": 5151541,
+        "investors": [
+          "Drysdale Ventures",
+          "Galion.exe",
+          "Irregular Expressions",
+          "K5 Global",
+          "Kima Ventures",
+          "Partech",
+          "Yellow"
+        ],
+        "url": "https://funding.tech.eu/deals/4C5D9989-2CEF-4CCE-9C7B-2562F170A996"
+      }
+    ]
   },
   {
     "id": "kima-altertable",
@@ -10735,7 +10776,25 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "20VC",
+          "Drysdale Ventures",
+          "Kevin Niparko",
+          "Kima Ventures",
+          "Nicolas Dessaigne",
+          "Nicolas Julia",
+          "Olivier Pomel",
+          "Romain Niccoli"
+        ],
+        "url": "https://funding.tech.eu/deals/A962257A-C485-4C05-B7A7-ADB394340EB6"
+      }
+    ]
   },
   {
     "id": "kima-argil",
@@ -10819,7 +10878,7 @@
   {
     "id": "kima-asterism-kirha",
     "source": "kima",
-    "name": "Asterism (Kirha)",
+    "name": "Kirha",
     "description": "AI agents infrastructure for regulated industries (Pharma / Healthcare)",
     "logo": "",
     "website": "http://kirha.com",
@@ -10854,7 +10913,8 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Asterism (Kirha)"
   },
   {
     "id": "kima-blueboard",
@@ -11696,7 +11756,9 @@
     "sameAs": [
       "yc-fileforge"
     ],
-    "foundersFrom": "yc-fileforge"
+    "foundersFrom": "yc-fileforge",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "kima-flowie",
@@ -12914,7 +12976,68 @@
       "country": "Portugal"
     },
     "country": "Portugal",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-02-11",
+        "stage": "Series A",
+        "amountEur": 12500000,
+        "investors": [
+          "Edouard Mendy",
+          "20VC",
+          "Aïssa Mandi",
+          "APEX Capital",
+          "BYL Ventures",
+          "Ciryl Gane",
+          "FIBA",
+          "LORi6 Ventures",
+          "Nico Rosberg",
+          "Pat Cummins",
+          "Seven Seven Six",
+          "Trybe Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4E7D858B-E8DE-46E4-B746-D3C087CF4E6D"
+      },
+      {
+        "date": "2023-07-26",
+        "stage": "Seed",
+        "amountEur": 4521204,
+        "investors": [
+          "Raphaël Varane",
+          "35v",
+          "Alejandro Bedoya",
+          "Alex Yazdi",
+          "Amaury Sepulchre",
+          "Dominic Thiem",
+          "Michael Philippe",
+          "Quentin Nickmans",
+          "Renaud Visage",
+          "Robin Sabban",
+          "Seven Seven Six",
+          "Thibaud Elzière"
+        ],
+        "url": "https://funding.tech.eu/deals/80033B7F-3D9B-4B69-96B9-6B40430709E0"
+      },
+      {
+        "date": "2023-02-24",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "35Ventures",
+          "APEX Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/0AE625BB-7BE6-4B9A-9879-F0B9A872D7CD"
+      },
+      {
+        "date": "2022-07-22",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Mario Götze"
+        ],
+        "url": "https://funding.tech.eu/deals/901A506B-28A5-4DB3-B933-E8EF6EDA10D1"
+      }
+    ]
   },
   {
     "id": "kima-semaphore",
@@ -13422,7 +13545,61 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-25",
+        "stage": "",
+        "amountEur": 130315501,
+        "investors": [
+          "AlleyCorp",
+          "Avellinia Capital",
+          "Axeleo Capital",
+          "HSBC Innovation Banking UK",
+          "Inkberry Ventures",
+          "Stride VC"
+        ],
+        "unnamedInvestors": [
+          "Other investors"
+        ],
+        "url": "https://funding.tech.eu/deals/33B66571-3481-497D-BB94-A765857A251B"
+      },
+      {
+        "date": "2024-07-02",
+        "stage": "Debt",
+        "amountEur": 2949678,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/9F591CEE-982B-489C-816C-72EE42E60F38"
+      },
+      {
+        "date": "2023-11-21",
+        "stage": "Debt",
+        "amountEur": 22900000,
+        "investors": [
+          "Avellinia Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/36C9270E-0349-4E78-B1B1-5861E561B01A"
+      },
+      {
+        "date": "2023-04-19",
+        "stage": "",
+        "amountEur": 7944795,
+        "investors": [
+          "Andreessen Horowitz",
+          "Axeleo Capital",
+          "Motive Partners",
+          "Sequoia Capital",
+          "Stride VC"
+        ],
+        "url": "https://funding.tech.eu/deals/98BC4085-2508-45C9-9DA9-A07DFBD0A8EC"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 12,
+      "times": 2.4,
+      "phase": "later"
+    }
   },
   {
     "id": "kima-trustpair",
@@ -13884,7 +14061,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-cord",
@@ -13924,7 +14103,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-duffel",
@@ -14068,13 +14249,16 @@
     "sameAs": [
       "a16z-factual"
     ],
-    "foundersFrom": "a16z-factual"
+    "foundersFrom": "a16z-factual",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "foursquare.com"
   },
   {
     "id": "indexventures-kong",
     "source": "indexventures",
     "name": "Kong",
-    "description": "",
+    "description": "From APIs to AI, Kong is the fabric of modern connectivity. Centralize LLM access, automate API workflows, and secure your digital ecosystem at scale.",
     "logo": "",
     "website": "http://konghq.com",
     "sourceUrl": "https://www.indexventures.com/companies/kong/",
@@ -14127,7 +14311,9 @@
     "sameAs": [
       "a16z-kong"
     ],
-    "foundersFrom": "a16z-kong"
+    "foundersFrom": "a16z-kong",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-scale",
@@ -14184,12 +14370,12 @@
     "rounds": [
       {
         "date": "2024-05-21",
-        "stage": "Series D+",
+        "stage": "",
         "amountEur": 865000000,
         "amountUsd": 1000000000,
         "investors": [],
-        "url": "https://scale.com/blog/scale-ai-series-f",
-        "by": "scale.com"
+        "url": "https://techcrunch.com/2024/05/21/data-labeling-startup-scale-ai-raises-1b-as-valuation-doubles-to-13-8b/",
+        "by": "techcrunch.com"
       }
     ]
   }

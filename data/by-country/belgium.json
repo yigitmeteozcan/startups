@@ -1057,7 +1057,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Swave B.V.",
+    "name": "Swave",
     "description": "Chips for spatial computing that use holographic displays.",
     "logo": "",
     "website": "https://swave.io",
@@ -1100,6 +1100,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Swave B.V.",
     "rounds": [
       {
         "date": "2025-06-26",
@@ -1154,8 +1155,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },
@@ -1258,8 +1259,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },
@@ -1784,7 +1785,112 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-cowboy"
+    ],
+    "rounds": [
+      {
+        "date": "2025-08-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Rebirth"
+        ],
+        "unnamedInvestors": [
+          "current investors"
+        ],
+        "url": "https://funding.tech.eu/deals/7228B1A0-2ADD-4658-8734-B1A7A529C359"
+      },
+      {
+        "date": "2024-09-05",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Cypress Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/7346FF75-4E41-4FCE-AA80-EFA0E8468A6A"
+      },
+      {
+        "date": "2023-04-28",
+        "stage": "Crowdfunding",
+        "amountEur": 1570000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://funding.tech.eu/deals/C198699D-3BF8-40A8-863A-0A8476429BA7"
+      },
+      {
+        "date": "2023-03-09",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/BCE8725A-5CB0-4AC6-B618-A847F9F1D6BC"
+      },
+      {
+        "date": "2022-03-15",
+        "stage": "Crowdfunding",
+        "amountEur": 1000000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://funding.tech.eu/deals/14AD2C1F-99BF-46EA-A1DA-995CFF5288B9"
+      },
+      {
+        "date": "2022-01-27",
+        "stage": "Series C",
+        "amountEur": 71684588,
+        "investors": [
+          "Eothen",
+          "Exor N.V.",
+          "Future Positive Capital",
+          "HCVC",
+          "Index Ventures",
+          "Isomer Opportunities Fund",
+          "Siam Capital",
+          "Tiger Global",
+          "Triple Point Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A6E309C6-14E0-4CB1-B0B8-380D198FD680"
+      },
+      {
+        "date": "2020-07-23",
+        "stage": "Series B",
+        "amountEur": 23000000,
+        "investors": [
+          "Exor Seeds",
+          "HCVC"
+        ],
+        "url": "https://funding.tech.eu/deals/5D1B6FE1-334B-4B00-EC85-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "",
+        "amountEur": 3200000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E5515B32-BDC5-41BD-EC84-08D91092C887"
+      },
+      {
+        "date": "2018-10-01",
+        "stage": "Series A",
+        "amountEur": 10000000,
+        "investors": [
+          "Hardware Club",
+          "Index Ventures",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/0AFF194E-68A8-47DB-EC83-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 2400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/93FF1332-B1A6-4342-EC82-08D91092C887"
+      }
+    ]
   },
   {
     "id": "kima-invibes",
@@ -2051,7 +2157,7 @@
     "id": "indexventures-collibra",
     "source": "indexventures",
     "name": "Collibra",
-    "description": "",
+    "description": "Collibra is the Enterprise AI Control Plane. Built over eighteen years of ontology engineering, it governs context and control across any data, any model, any agent — for AI leaders who need certainty at the speed of AI.",
     "logo": "",
     "website": "http://collibra.com",
     "sourceUrl": "https://www.indexventures.com/companies/collibra/",
@@ -2079,8 +2185,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/collibra",
+      "twitter": "https://x.com/collibra",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2088,13 +2194,15 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-cowboy",
     "source": "indexventures",
     "name": "Cowboy",
-    "description": "",
+    "description": "Cowboy is the first connected, electric bike that offers urban riders freedom to take the streets. The fastest way to get around your city. And beat the c…",
     "logo": "",
     "website": "http://cowboy.com",
     "sourceUrl": "https://www.indexventures.com/companies/cowboy/",
@@ -2125,7 +2233,114 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-cowboy"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-08-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Rebirth"
+        ],
+        "unnamedInvestors": [
+          "current investors"
+        ],
+        "url": "https://funding.tech.eu/deals/7228B1A0-2ADD-4658-8734-B1A7A529C359"
+      },
+      {
+        "date": "2024-09-05",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Cypress Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/7346FF75-4E41-4FCE-AA80-EFA0E8468A6A"
+      },
+      {
+        "date": "2023-04-28",
+        "stage": "Crowdfunding",
+        "amountEur": 1570000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://funding.tech.eu/deals/C198699D-3BF8-40A8-863A-0A8476429BA7"
+      },
+      {
+        "date": "2023-03-09",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/BCE8725A-5CB0-4AC6-B618-A847F9F1D6BC"
+      },
+      {
+        "date": "2022-03-15",
+        "stage": "Crowdfunding",
+        "amountEur": 1000000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://funding.tech.eu/deals/14AD2C1F-99BF-46EA-A1DA-995CFF5288B9"
+      },
+      {
+        "date": "2022-01-27",
+        "stage": "Series C",
+        "amountEur": 71684588,
+        "investors": [
+          "Eothen",
+          "Exor N.V.",
+          "Future Positive Capital",
+          "HCVC",
+          "Index Ventures",
+          "Isomer Opportunities Fund",
+          "Siam Capital",
+          "Tiger Global",
+          "Triple Point Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A6E309C6-14E0-4CB1-B0B8-380D198FD680"
+      },
+      {
+        "date": "2020-07-23",
+        "stage": "Series B",
+        "amountEur": 23000000,
+        "investors": [
+          "Exor Seeds",
+          "HCVC"
+        ],
+        "url": "https://funding.tech.eu/deals/5D1B6FE1-334B-4B00-EC85-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "",
+        "amountEur": 3200000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E5515B32-BDC5-41BD-EC84-08D91092C887"
+      },
+      {
+        "date": "2018-10-01",
+        "stage": "Series A",
+        "amountEur": 10000000,
+        "investors": [
+          "Hardware Club",
+          "Index Ventures",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/0AFF194E-68A8-47DB-EC83-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 2400000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/93FF1332-B1A6-4342-EC82-08D91092C887"
+      }
+    ]
   },
   {
     "id": "indexventures-loctax",
@@ -3413,7 +3628,21 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-02",
+        "stage": "Pre-Seed",
+        "amountEur": 800000,
+        "investors": [
+          "APEX Capital",
+          "imec.istart",
+          "LeanSquare",
+          "Syndicate One"
+        ],
+        "url": "https://funding.tech.eu/deals/A4F24B89-CDFB-4724-80D0-E6F5ACA42BD9"
+      }
+    ]
   },
   {
     "id": "imec-metagem",
@@ -4354,7 +4583,19 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-10-24",
+        "stage": "Seed",
+        "amountEur": 1200000,
+        "investors": [
+          "imec.istart Future Fund",
+          "PMV"
+        ],
+        "url": "https://funding.tech.eu/deals/65ED907D-06FF-410F-8E6E-E19F6ED1A82C"
+      }
+    ]
   },
   {
     "id": "imec-matvision",
@@ -4430,7 +4671,20 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-02-24",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Entourage",
+          "imec.istart Fund",
+          "imec.istart Future Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/FD674DFF-F972-4B1A-99DE-C2DF92620217"
+      }
+    ]
   },
   {
     "id": "imec-jump-energy",
@@ -5671,7 +5925,19 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-08-12",
+        "stage": "Seed",
+        "amountEur": 2300000,
+        "investors": [
+          "Flanders Future Tech Fund",
+          "imec.istart Future Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/F4C5C227-899C-450A-818D-DA71048EAD9E"
+      }
+    ]
   },
   {
     "id": "imec-daymaker",
@@ -6362,7 +6628,29 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-04-24",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Heran Partners",
+          "imec.istart Future Fund",
+          "LUMO labs"
+        ],
+        "url": "https://funding.tech.eu/deals/24EA047B-F694-47E2-A832-FA98A181EF5A"
+      },
+      {
+        "date": "2023-02-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Luminaires"
+        ],
+        "url": "https://funding.tech.eu/deals/6446FA53-F470-4ECB-ABB1-517F657332A0"
+      }
+    ]
   },
   {
     "id": "imec-novable",
@@ -6666,7 +6954,18 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "SmartFin"
+        ],
+        "url": "https://funding.tech.eu/deals/F8170AD7-6046-46D7-9AEF-32D848390811"
+      }
+    ]
   },
   {
     "id": "imec-unblnd",
@@ -8447,7 +8746,7 @@
     "id": "imec-lopos",
     "source": "imec",
     "name": "Lopos",
-    "description": "",
+    "description": "We are experts in safety. With our beacon technology, we maximise safety and productivity for your workforce.",
     "logo": "",
     "website": "https://www.lopos.be/",
     "sourceUrl": "https://www.imecistart.com/portfolio/lopos",
@@ -8472,7 +8771,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lopos",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8481,7 +8780,11 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lopos.com",
+    "contactEmail": "sales@lopos.be"
   },
   {
     "id": "imec-karamel",
@@ -8826,7 +9129,7 @@
     "id": "imec-bloomup",
     "source": "imec",
     "name": "BloomUp",
-    "description": "Empower more people to take the step to mental health support by increasing the accessibility through tech. Yes perfect!",
+    "description": "Empower more people to take the step to mental health support by increasing the accessibility through tech.",
     "logo": "",
     "website": "https://www.bloomup.org/",
     "sourceUrl": "https://www.imecistart.com/portfolio/bloomup",
@@ -8976,7 +9279,7 @@
     "id": "imec-venly-finance",
     "source": "imec",
     "name": "Venly Finance",
-    "description": "",
+    "description": "Let customers receive money, hold stablecoins and pay out inside your product. Venly coordinates supported partners, onboarding and payment routes.",
     "logo": "",
     "website": "https://venlyfinance.com/",
     "sourceUrl": "https://www.imecistart.com/portfolio/venly-finance",
@@ -9008,7 +9311,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-stolp",
@@ -9652,7 +9957,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-comproved",
@@ -11346,7 +11653,32 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-03-11",
+        "stage": "",
+        "amountEur": 7400000,
+        "investors": [
+          "Dow Venture Capital",
+          "Emerson Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8892D814-A173-4C4E-B52E-69748EE36708"
+      },
+      {
+        "date": "2022-06-17",
+        "stage": "",
+        "amountEur": 3800000,
+        "investors": [
+          "Innovation Fund",
+          "imec.istart",
+          "Industrya",
+          "Qbic II",
+          "University of Antwerp"
+        ],
+        "url": "https://funding.tech.eu/deals/F0371DCF-1C9B-41F2-8C90-37B0602F1A99"
+      }
+    ]
   },
   {
     "id": "imec-airshaper",
@@ -12014,7 +12346,35 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-11-13",
+        "stage": "Series A",
+        "amountEur": 8000000,
+        "investors": [
+          "Angelwise",
+          "Capricorn Partners",
+          "Dirk Vermunicht",
+          "Keen Venture Partners",
+          "PMV"
+        ],
+        "url": "https://funding.tech.eu/deals/D7D06D02-D41F-4803-AFAB-B110DCB91E37"
+      },
+      {
+        "date": "2023-10-06",
+        "stage": "",
+        "amountEur": 2800000,
+        "investors": [
+          "Angelwise",
+          "PMV"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/0B7CCDA5-F973-4B49-8BCF-E6B43B2A39DC"
+      }
+    ]
   },
   {
     "id": "imec-ava-trix",
@@ -12340,7 +12700,20 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-04-21",
+        "stage": "Grant",
+        "amountEur": 800000,
+        "investors": [
+          "KBC Bank & Verzekering",
+          "PMV",
+          "VLAIO – Flanders Innovation & Entrepreneurship"
+        ],
+        "url": "https://funding.tech.eu/deals/AD0B1A77-112E-482B-A616-121972BC67AE"
+      }
+    ]
   },
   {
     "id": "imec-snaptonic",
@@ -17035,8 +17408,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },

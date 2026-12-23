@@ -114,3 +114,13 @@ test('fund card: the type follows from the counts', () => {
   assert.equal(type({}), 'The all-rounder');
   for (const x of require('../data/investors.json')) assert.ok(Card.post(x).length < 420, x.name);
 });
+
+test('rounds from headlines: in the bar, in dollars, and only with a day', () => {
+  const at = new Date('2026-12-23T10:00:00Z');
+  const row = (company, more) => ({ id: company, company, date: '2026-12-20', sectors: [], stage: 'Seed', amountUsd: 6e6, amountEur: 5e6, investors: [], url: 'https://x.test', title: `${company} raises $6M`, ...more });
+  const raises = [row('Acme', { country: 'United States' }), row('Bolt', {}), row('Coco', { country: 'Spain', month: true }), row('Old', { date: '2026-11-01' })];
+  const { items } = buildLive({ now: at, raises });
+  assert.deepEqual(items.filter((x) => x.type === 'round').map((x) => [x.text, x.url]), [
+    ['Acme from the United States raised $6M (Seed)', 'funding.html?in=world&q=Acme'], ['Bolt raised $6M (Seed)', 'funding.html?in=world&q=Bolt'],
+  ]);
+});

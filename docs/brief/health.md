@@ -1,7 +1,7 @@
 # Startup brief: Health & biotech
 
-Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -12,6 +12,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **Case45** (London, United Kingdom, Healthtech) raised €7.5M, from MBX Capital, Verve Ventures, Modi Ventures. [source](https://funding.tech.eu/deals/846ED24F-BA35-4975-87F3-91DCBE5C9886)
 - 2026-12-17: **Kylys Aesthetics** (Geneva, Switzerland, Healthtech) raised €430K, from FIF Growth. [source](https://funding.tech.eu/deals/7D3404F6-8DA8-4292-94C9-C687C5223617)
 - 2026-12-17: **Anorit Medical** (Espergærde, Denmark, Healthtech) raised €161K, from Gitte Stausholm, Gudrid Mohr Bisgaard, Dorte Iben Toftegaard, Marie-Louise Bjerg. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-anorit-medical) · [source](https://funding.tech.eu/deals/FD9C16FB-F300-4FFC-8E4B-725EBD885985)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+- 2026-12-14: **Harbor** (San Francisco, United States) raised $3.4M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-harbor) · [source](https://www.fiercebiotech.com/cro/harbor-reels-34m-automate-clinical-trial-operations)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -40,8 +44,8 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## May raise next (our estimate, not news)
 
 - **Leyden Labs** (Amsterdam, Netherlands): 21% chance of a new round within 6 months, 4 times the usual. Last: a round, €40M, 2026-06-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-leyden-labs) · [source](https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1)
-- **Biorce** (Barcelona, Spain): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
 - **Isomorphic Labs** (London, United Kingdom): 18% chance of a new round within 6 months, 3.4 times the usual. Last: Series C, €4.6B, 2026-11-17. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-isomorphic-labs) · [source](https://funding.tech.eu/deals/3937DF6E-16CF-402E-A4C6-BF2B3B35A60E)
+- **Biorce** (Barcelona, Spain): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series A, €44M, 2026-02-02. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-biorce) · [source](https://funding.tech.eu/deals/72625961-31CD-4C3C-BE64-485EF971374B)
 - **Aerska** (Dublin, Ireland): 17% chance of a new round within 6 months, 3.2 times the usual. Last: Series A, €33M, 2026-02-09. [source](https://funding.tech.eu/deals/DAEC5C0B-68C7-447E-A8A5-E6C16DE4E60C)
 - **DistalMotion** (Lausanne, Switzerland): 16% chance of a new round within 6 months, 3.1 times the usual. Last: Growth/Late, an undisclosed amount, 2026-01-14. [source](https://funding.tech.eu/deals/F111E70E-1314-4E7A-B93E-EEAB224813A4)
 - And 12 more: https://yigitmeteozcan.github.io/startups/raise.html

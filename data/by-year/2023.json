@@ -441,6 +441,26 @@
         "url": "https://funding.tech.eu/deals/729F6F1C-D6D6-4C0A-8FEF-7D6B055099B8"
       },
       {
+        "date": "2024-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Impulse Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2024-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2023-10-17",
         "stage": "Pre-Seed",
         "amountEur": 500000,
@@ -455,8 +475,34 @@
           "Techstars"
         ],
         "url": "https://funding.tech.eu/deals/DFC21809-F7CE-4F59-8363-58AB6F848AEB"
+      },
+      {
+        "date": "2023-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
   },
   {
     "source": "techstars",
@@ -8160,7 +8206,25 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "general@tetherev.io"
+    "contactEmail": "general@tetherev.io",
+    "rounds": [
+      {
+        "date": "2025-06-19",
+        "stage": "Pre-Seed",
+        "amountEur": 1306848,
+        "investors": [
+          "Draper B1",
+          "K Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3354D5EA-3E64-4765-92A1-2D3F6CA9B3C7"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
   },
   {
     "source": "techstars",
@@ -10400,6 +10464,17 @@
     ],
     "sameAs": [
       "catalonia-moonai"
+    ],
+    "rounds": [
+      {
+        "date": "2021-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/moonai/5603",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
     ]
   },
   {
@@ -11503,7 +11578,7 @@
   },
   {
     "source": "techstars",
-    "name": "Undesert Corporation",
+    "name": "Undesert",
     "description": "Undesert cleans wastewater to pure water and dry salt with no liquid waste - Zero Liquid Discharge (ZLD). We use this water to plant trees in the desert.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_7adb39561c486254a8775481a.png",
     "website": "https://undesert.com",
@@ -11542,7 +11617,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@undesert.com"
+    "contactEmail": "info@undesert.com",
+    "nameOriginal": "Undesert Corporation"
   },
   {
     "source": "techstars",
@@ -31925,11 +32001,9 @@
         "stage": "Series B",
         "amountEur": 34600000,
         "amountUsd": 40000000,
-        "investors": [
-          "Elad Gil"
-        ],
-        "url": "https://infisical.com/blog/series-b",
-        "by": "infisical.com"
+        "investors": [],
+        "url": "https://www.citybiz.co/article/925037/infisical-raises-40-million-series-b-at-600-million-valuation-to-expand-ai-agent-security-platform/",
+        "by": "citybiz.co"
       },
       {
         "date": "2025-06-06",
@@ -38275,7 +38349,7 @@
   },
   {
     "source": "yc",
-    "name": "coil inc.",
+    "name": "coil",
     "description": "ai",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e6c153f42ee447023427b8aa22135a23bd90bba8.png",
     "website": "http://www.trycoil.com",
@@ -38303,8 +38377,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Coil",
-      "coil"
+      "Coil"
     ],
     "founders": [
       {
@@ -38328,7 +38401,8 @@
     "founded": 2022,
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "coil inc."
   },
   {
     "source": "yc",
@@ -42813,7 +42887,7 @@
   },
   {
     "source": "yc",
-    "name": "Odigos Technologies Inc.",
+    "name": "Odigos Technologies",
     "description": "Enterprise-Grade OpenTelemetry",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6519c1c9ffc92217f36449c3d731f02ef19aedb2.png",
     "website": "https://odigos.io",
@@ -42871,7 +42945,8 @@
     "founded": 2023,
     "partner": "Diana Hu",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Odigos Technologies Inc."
   },
   {
     "source": "yc",
@@ -44757,6 +44832,15 @@
         "investors": [],
         "url": "https://www.finsmes.com/2025/08/pylon-raises-31m-in-series-b-funding.html",
         "by": "finsmes.com"
+      },
+      {
+        "date": "2024-08-28",
+        "stage": "",
+        "amountEur": 14700000,
+        "amountUsd": 17000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/08/28/pylon-lands-17m-investment-to-build-a-full-service-b2b-customer-service-platform/",
+        "by": "techcrunch.com"
       }
     ]
   },
@@ -45000,7 +45084,7 @@
     "rounds": [
       {
         "date": "2024-11-25",
-        "stage": "Seed",
+        "stage": "",
         "amountEur": 18200000,
         "amountUsd": 21000000,
         "investors": [],
@@ -45381,7 +45465,7 @@
   },
   {
     "source": "yc",
-    "name": "DAGWorks Inc.",
+    "name": "DAGWorks",
     "description": "Open source tools & services for reliable AI Agents & AI Applications",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94a18b5c0cc3a340150d731fa97acee3a6a56ebd.png",
     "website": "https://www.dagworks.io/",
@@ -45448,7 +45532,8 @@
       "startx-dagworks-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "DAGWorks Inc."
   },
   {
     "source": "yc",
@@ -48956,12 +49041,12 @@
     "rounds": [
       {
         "date": "2026-06-25",
-        "stage": "Series B",
+        "stage": "",
         "amountEur": 51900000,
         "amountUsd": 60000000,
         "investors": [],
-        "url": "https://www.warp.co/b",
-        "by": "warp.co"
+        "url": "https://www.axios.com/pro/all-deals/2026/06/25/warp-60-million-workday-rippling",
+        "by": "axios.com"
       }
     ]
   },
@@ -52385,13 +52470,7 @@
         ],
         "url": "https://funding.tech.eu/deals/EF7EFF19-17F4-4CE6-B14E-1548E92B8593"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -53332,8 +53411,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.5,
       "phase": "a"
     }
   },
@@ -55771,7 +55850,7 @@
   },
   {
     "source": "yc",
-    "name": "Chow Central Inc",
+    "name": "Chow Central",
     "description": "Asset Light Chipotle for Africa",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b180100ca46fba5b88d5f7f8c9ef48ce2f462433.png",
     "website": "https://chowcentral.com",
@@ -55833,7 +55912,8 @@
     "alsoIn": [],
     "founded": 2022,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Chow Central Inc"
   },
   {
     "source": "yc",
@@ -61338,8 +61418,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
-      "times": 4.4,
+      "chance": 20,
+      "times": 3.9,
       "phase": "later"
     }
   },
@@ -67083,7 +67163,7 @@
   },
   {
     "source": "antler",
-    "name": "Doowii Inc",
+    "name": "Doowii",
     "description": "Doowii is an AI data platform for education. We allow educators to query all their data through an intuitive QA interface.",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F23ec987b02ee07a19fe4.png&w=640&q=80",
     "website": "https://doowii.io",
@@ -67117,7 +67197,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@doowii.io"
+    "contactEmail": "hello@doowii.io",
+    "nameOriginal": "Doowii Inc"
   },
   {
     "source": "antler",
@@ -68683,7 +68764,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
+      "chance": 12,
       "times": 2.4,
       "phase": "later"
     }
@@ -72078,7 +72159,7 @@
   },
   {
     "source": "antler",
-    "name": "StepHow Inc.",
+    "name": "StepHow",
     "description": "AI-driven automation solutions for business manuals and processes",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F3d232c4a86b305ef4f54.png&w=640&q=80",
     "website": "https://stephow.me/",
@@ -72111,7 +72192,8 @@
     "country": "South Korea",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "StepHow Inc."
   },
   {
     "source": "antler",
@@ -73873,7 +73955,7 @@
   },
   {
     "source": "500",
-    "name": "Apla, Inc.",
+    "name": "Apla",
     "description": "Building an AI bookkeeper that helps you get tax ready books.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/789dc189-f981-4dd0-824a-89e9d125b70f.png",
     "website": "https://aplahub.com/",
@@ -73916,7 +73998,8 @@
     },
     "id": "500-apla-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Apla, Inc."
   },
   {
     "source": "500",
@@ -74268,7 +74351,7 @@
   },
   {
     "source": "500",
-    "name": "Bilimber Pte. Ltd.",
+    "name": "Bilimber",
     "description": "Developer of social learning application designed to offer solutions for the exams. The company's platform allows to practice, prepare, and connect students to top tutors instantly through a one-on-one live video call.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/778b07fe-45e0-41e3-88ce-da3095fcee58.png",
     "website": "https://bilimber.com",
@@ -74316,11 +74399,12 @@
     },
     "id": "500-bilimber-pte-ltd",
     "country": "Kazakhstan",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Bilimber Pte. Ltd."
   },
   {
     "source": "500",
-    "name": "Blassa Inc.",
+    "name": "Blassa",
     "description": "Blassa optimizes the collection of user delivery information to help eCommerce players eliminate delivery failures and increase conversion rates.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/340671cd-bf17-4b58-971e-fde8bbdbdab2.png",
     "website": "https://www.blassa.io",
@@ -74365,7 +74449,8 @@
       "cdl-blassa"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Blassa Inc."
   },
   {
     "source": "500",
@@ -75408,7 +75493,7 @@
   },
   {
     "source": "500",
-    "name": "EAS Innovations Inc",
+    "name": "EAS Innovations",
     "description": "Developer of a business software platform designed to revolutionize dealership management. The company's all-in-one platform streamlines dealership operations and brings the power of real-time accounting to the forefront of the industry, enabling clients to give advance dealer management system.",
     "logo": "",
     "website": "https://www.elev8autosolutions.com",
@@ -75451,7 +75536,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "elev8automotive.com"
+    "websiteMovedTo": "elev8automotive.com",
+    "nameOriginal": "EAS Innovations Inc"
   },
   {
     "source": "500",
@@ -75806,7 +75892,7 @@
   },
   {
     "source": "500",
-    "name": "GLORRI, INC.",
+    "name": "GLORRI",
     "description": "Optimize the recruiting process with Glorri - the only-candidate centric applicant tracking system built with integrated recruiting best practices and all the features you need to succeed aggregated in one place. Sign up for an account and unlock Premium features free of charge.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/590051e0-2c87-43b6-9ddb-f38e7b9c6278.png",
     "website": "https://glorri.com",
@@ -75851,7 +75937,8 @@
     "country": "Azerbaijan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "GLORRI, INC."
   },
   {
     "source": "500",
@@ -76050,7 +76137,7 @@
   },
   {
     "source": "500",
-    "name": "HopShop Inc.",
+    "name": "HopShop",
     "description": "HopShop turns fashion creators' Instagram posts into shoppable storefronts with AI-powered product matching and tagging.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/3417926d-5550-42a0-b444-5f2b99159110.png",
     "website": "https://hopshop.ai/",
@@ -76095,7 +76182,8 @@
     },
     "id": "500-hopshop-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "HopShop Inc."
   },
   {
     "source": "500",
@@ -76238,7 +76326,7 @@
   },
   {
     "source": "500",
-    "name": "In Charge One, Inc.",
+    "name": "In Charge One",
     "description": "Developer of EV charging infrastructure intended to provide an alternative energy source. The company is currently operating in stealth mode.",
     "logo": "https://founder-hub-public.s3.amazonaws.com/f9cbc3e9-4226-4a15-bef6-b9ccfdd73dfe.png",
     "website": "https://incharge.one",
@@ -76277,6 +76365,7 @@
     "id": "500-in-charge-one-inc",
     "country": "United States",
     "alsoIn": [],
+    "nameOriginal": "In Charge One, Inc.",
     "rounds": [
       {
         "date": "2024-09-26",
@@ -78120,7 +78209,7 @@
   },
   {
     "source": "500",
-    "name": "Perkskit LLC",
+    "name": "Perkskit",
     "description": "Developer of an employee benefits management platform intended for perks providers to reach audiences and increase sales. The company's SaaS-enabled platform helps businesses create a streamlined employee experience to maximize HR investments and drive core business results, empowering businesses to better employee experiences.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/0f96c325-65c0-4504-8b62-2b46d8ea5732.png",
     "website": "https://www.perkskit.com",
@@ -78170,7 +78259,8 @@
     "country": "Azerbaijan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Perkskit LLC"
   },
   {
     "source": "500",
@@ -78431,7 +78521,7 @@
     "rounds": [
       {
         "date": "2024-11-25",
-        "stage": "Seed",
+        "stage": "",
         "amountEur": 18200000,
         "amountUsd": 21000000,
         "investors": [],
@@ -78542,7 +78632,7 @@
   },
   {
     "source": "500",
-    "name": "Porte Tech Ltd.",
+    "name": "Porte Tech",
     "description": "",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/b4bbff11-dc9d-4f70-a3c2-e253f0fdbac1.png",
     "website": "https://porte.tech",
@@ -78583,7 +78673,8 @@
     "country": "Kazakhstan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Porte Tech Ltd."
   },
   {
     "source": "500",
@@ -78976,7 +79067,7 @@
   },
   {
     "source": "500",
-    "name": "Adalah for IT Systems LLC",
+    "name": "Adalah for IT Systems",
     "description": "Operator of a legal platform intended to offer legal search engine services. The company's platform facilitates access, understanding and dealing with Saudi legal documents with the click of a button and also provides support services to legal professionals by providing a qualitative database that includes more than sixty thousand documents and legal documents related to the Saudi system, enabling companies to find, understand and manage accurate up-to-date legal content in seconds.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/b7cc6483-b06c-424c-bec0-547d299d0cce.png",
     "website": "https://qanoniah.com",
@@ -79024,7 +79115,8 @@
     },
     "id": "500-adalah-for-it-systems-llc",
     "country": "Saudi Arabia",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Adalah for IT Systems LLC"
   },
   {
     "source": "500",
@@ -79192,7 +79284,7 @@
   },
   {
     "source": "500",
-    "name": "Reachware Inc.",
+    "name": "Reachware",
     "description": "Operator of an integration platform as a service (IPaaS) designed for systems to talk seamlessly with each other and allows separate SaaS (software as a service) systems to function as a unified ecosystem. The company's platform offers to create an echo system by integrating all business applications with each other, adding more value to customers by automating the business processes, scaling up the business by eliminating all the system impediments and manual work, transforming the systems to be connected and on the cloud managed by reach ware API (Application Programming Interface) Gateway and providing deep insights, enabling clients to automate their business processes to be more efficient and agile.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/128933cf-066b-4bcf-95dd-f33c8989a56f.png",
     "website": "https://reachware.com",
@@ -79249,7 +79341,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@reachware.com"
+    "contactEmail": "contact@reachware.com",
+    "nameOriginal": "Reachware Inc."
   },
   {
     "source": "500",
@@ -79981,7 +80074,7 @@
   },
   {
     "source": "500",
-    "name": "STORI AI Inc.",
+    "name": "STORI AI",
     "description": "Developer of an artificial intelligence-based marketing content automation software designed for streamlining brand building & content creation. The company's software forms an isolated brand identity tailored to goals, defining archetype, tone, tagline, and colors for a strong presence, enabling clients to captivate the audience with visually stunning and emotionally engaging content.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/1286c62e-231c-44c9-93fd-d580e89b98ac.png",
     "website": "https://storiai.com",
@@ -80025,6 +80118,7 @@
     "id": "500-stori-ai-inc",
     "country": "Georgia",
     "alsoIn": [],
+    "nameOriginal": "STORI AI Inc.",
     "rounds": [
       {
         "date": "2024-02-06",
@@ -80244,7 +80338,7 @@
   },
   {
     "source": "500",
-    "name": "Taskeer Holdings Limited",
+    "name": "Taskeer Holdings",
     "description": "Provider of financial solutions intended to facilitate traditional monthly group savings. The company's platform enables monthly collections that contribute to facilitating money-saving concepts, taking into consideration any challenges and constraints, enabling consumers to get assurance of quality standards, trusted members and accurate receiving dates.",
     "logo": "",
     "website": "https://taskeer.co",
@@ -80287,7 +80381,8 @@
     },
     "id": "500-taskeer-holdings-limited",
     "country": "Saudi Arabia",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Taskeer Holdings Limited"
   },
   {
     "source": "500",
@@ -80832,7 +80927,7 @@
   },
   {
     "source": "500",
-    "name": "Unisub LLC",
+    "name": "Unisub",
     "description": "Developer of recurring crypto payment platform designed to allow people to avail subscriptions through crypto. The company's platform integrates crypto subscriptions, that make payments automatic, so customers don't have to make a payment or manually enter their payment information, enabling businesses to accept recurring crypto payments.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/c9c7ecbe-8eda-4394-b6da-fbb6114aedcd.png",
     "website": "https://unisub.io",
@@ -80883,7 +80978,8 @@
     "country": "Georgia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Unisub LLC"
   },
   {
     "source": "500",
@@ -84095,7 +84191,7 @@
   {
     "id": "alchemist-prophecta-corp",
     "source": "alchemist",
-    "name": "Prophecta Corp",
+    "name": "Prophecta",
     "description": "AI for Fleet Optimization",
     "logo": "",
     "website": "",
@@ -84142,7 +84238,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Prophecta Corp"
   },
   {
     "id": "alchemist-cattle-scan",
@@ -84598,7 +84695,7 @@
   {
     "id": "alchemist-10x-immersive-inc",
     "source": "alchemist",
-    "name": "10X Immersive Inc",
+    "name": "10X Immersive",
     "description": "Startup that will make you love your dentist. AI/XR powered patients relationship platforms that revolutionize dental experience , boost satisfaction and retention.",
     "logo": "",
     "website": "",
@@ -84640,7 +84737,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "10X Immersive Inc"
   },
   {
     "id": "alchemist-bugbounter",
@@ -85014,7 +85112,7 @@
   {
     "id": "alchemist-transship-corp",
     "source": "alchemist",
-    "name": "Transship Corp",
+    "name": "Transship",
     "description": "Automated Freight Forwarding and SaaS Platform for International Shipments of Full Container Loads of Perishable and Non-Perishable Goods",
     "logo": "",
     "website": "https://transship.net",
@@ -85073,7 +85171,8 @@
     ],
     "websiteFrom": "techstars-transship-corp",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Transship Corp"
   },
   {
     "id": "alchemist-ogre-run",
@@ -85621,7 +85720,7 @@
   {
     "id": "alchemist-sunnybotics-inc",
     "source": "alchemist",
-    "name": "Sunnybotics inc",
+    "name": "Sunnybotics",
     "description": "Sunnybotics uses robots and software to automate field work for energy operators, starting with utility-scale solar.",
     "logo": "",
     "website": "",
@@ -85666,7 +85765,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Sunnybotics inc"
   },
   {
     "id": "alchemist-redshift",
@@ -91187,7 +91287,7 @@
   },
   {
     "source": "cdl",
-    "name": "Adhere Gear Technology Corp",
+    "name": "Adhere Gear Technology",
     "description": "Building the Future of Compute. We build and integrate fully autonomous, turnkey micro data centers that deliver high-performance, breakthrough integrations, and AI compute to any edge location. ADHERE GEAR Technology is at the forefront of innovation, pioneering the future of compute with its state-of-the-art micro data centers. Located in Oregon, this corporate hub is dedicated to research and development, crafting fully autonomous, turnkey solutions that seamlessly integrate into any edge location.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/Adhere.jpg",
     "website": "https://agdatacenter.io/",
@@ -91224,7 +91324,8 @@
       "techstars-adhere-gear-technology"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Adhere Gear Technology Corp"
   },
   {
     "source": "cdl",
@@ -91844,7 +91945,7 @@
   },
   {
     "source": "cdl",
-    "name": "Argo Space Corp.",
+    "name": "Argo Space",
     "description": "Argo will provide an in-space logistics service that decouples transportation in space from transportation to space. The venture is building water-powered, refuellable space-resident transport vehicles for commercial, civil, and defense space customers who build and operate satellites. Argo’s service picks up payloads in orbit after they are dropped off in low Earth orbit (LEO) by a rocket. Argo’s vehicle transports them as far as geostationary orbit (GEO) or Lunar orbit and returns for refueling.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/07/argo-space.jpg",
     "website": "https://www.argospace.com/",
@@ -91883,11 +91984,12 @@
       "sbir-argo-space"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Argo Space Corp."
   },
   {
     "source": "cdl",
-    "name": "Aruna Revolution Health Inc",
+    "name": "Aruna Revolution Health",
     "description": "Aruna Revolution Health Inc. offers 100% compostable menstrual pads made from local food and crop waste fibers, addressing the environmental impact of non-compostable products while providing chemical-free and affordable alternatives.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/Aruna.jpg",
     "website": "https://www.arunarevolution.com/",
@@ -91923,7 +92025,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "nameOriginal": "Aruna Revolution Health Inc"
   },
   {
     "source": "cdl",
@@ -92138,7 +92241,7 @@
   },
   {
     "source": "cdl",
-    "name": "AyrFlo Innovation Labs Inc.",
+    "name": "AyrFlo Innovation Labs",
     "description": "AyrFlo Innovation Labs is developing a wearable airflow sensor that uses ultrasound and machine-learning techniques to monitor post-operative and ICU patients’ ventilation health. Poor outcomes in patients without a breathing tube (non-intubated) are due to the inability of current monitoring devices, such as pulse oximetry and end-tidal CO2, to recognize and respond to respiratory changes in real-time. By providing clinicians with continuous and actionable breathing metrics, AyrFlo’s monitoring device enables earlier prediction and prevention of adverse respiratory events.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/ayrflo.jpg",
     "website": "https://ayrflo.ai/",
@@ -92173,7 +92276,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@ayrflo.ai"
+    "contactEmail": "info@ayrflo.ai",
+    "nameOriginal": "AyrFlo Innovation Labs Inc."
   },
   {
     "source": "cdl",
@@ -92234,7 +92338,7 @@
   },
   {
     "source": "cdl",
-    "name": "Beam Medical Inc.",
+    "name": "Beam Medical",
     "description": "Beam Medical is a forward-thinking product development and commercialization team specializing in chronic low back pain diagnostic and treatment. Committed to innovation and excellence, we design cutting-edge interventional spine solutions for clinicians to better address pathologies for individuals suffering from chronic lower back pain.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/beammedical.jpg",
     "website": "https://beamradiology.com/",
@@ -92268,7 +92372,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Beam Medical Inc."
   },
   {
     "source": "cdl",
@@ -92311,7 +92416,7 @@
   },
   {
     "source": "cdl",
-    "name": "Biosense Inc.",
+    "name": "Biosense",
     "description": "Biosense is a wellness and medical technology company that has developed sensitive nanomaterial-based biosensors that enable rapid measurement of important metabolites from a small sample of saliva. Biosense’s nanomaterial platform demonstrates high sensitivity while maintaining target specificity using conventional enzymes. The initial focus is measurement of lactate for professional sports, with plans to eventually move into the medical device market to become a glucose measurement device for type 2 diabetics.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/biosense.jpg",
     "website": "http://www.biosense-inc.com/",
@@ -92343,7 +92448,8 @@
     },
     "id": "cdl-biosense-inc",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Biosense Inc."
   },
   {
     "source": "cdl",
@@ -92633,7 +92739,7 @@
   },
   {
     "source": "cdl",
-    "name": "CarboMat Inc.",
+    "name": "CarboMat",
     "description": "CarboMat converts low-value oil sands asphaltenes (molecular substances that are found in crude oil) to affordable high-value carbon fibers (CF) for widespread composite applications. Compared to conventional (Polyacrylonitrile) PAN-based carbon fibers, CarboMat’s technology offers 60% reduced costs in carbon fiber production and 50% reduced GHG emissions.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/CarboMat-Logo.jpg",
     "website": "https://carbomatinc.com/",
@@ -92673,7 +92779,8 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@carbomatinc.com"
+    "contactEmail": "info@carbomatinc.com",
+    "nameOriginal": "CarboMat Inc."
   },
   {
     "source": "cdl",
@@ -93067,7 +93174,7 @@
   },
   {
     "source": "cdl",
-    "name": "Cibotica Inc.",
+    "name": "Cibotica",
     "description": "Cibotica is automating the food-making process in quick-service restaurants using ML automation and robotics to address critical pain points of restaurant owners. Their flagship product, Remy, is a compact and modular robotic assembly line designed to autonomously produce customized salads and bowls with accuracy, reducing food waste by up to 50% and cutting labor costs by up to 40%.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Cibotica-CDL.jpg",
     "website": "https://cibotica.com",
@@ -93102,7 +93209,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "sales@cibotica.com"
+    "contactEmail": "sales@cibotica.com",
+    "nameOriginal": "Cibotica Inc."
   },
   {
     "source": "cdl",
@@ -93550,7 +93658,7 @@
   },
   {
     "source": "cdl",
-    "name": "Cylerity Corporation",
+    "name": "Cylerity",
     "description": "Cylerity creates financial improvement products for healthcare providers. By leveraging modern data plumbing and machine learning, Cylerity’s solution makes cash available to providers within 24 hours of claim submission at lower rates than its closest competitors. Providers of medical care often wait 45-90 days to get paid by insurance companies after completing a service; this causes working capital challenges, especially for certain providers like an independent community hospital.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/05/Cylerity-Corporation.jpg",
     "website": "https://cylerity.com/",
@@ -93584,7 +93692,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Cylerity Corporation"
   },
   {
     "source": "cdl",
@@ -93665,7 +93774,7 @@
   },
   {
     "source": "cdl",
-    "name": "Djit Medtech Inc.",
+    "name": "Djit Medtech",
     "description": "Djit Medtech is a medical device company developing a finger joint implant that offers motion preserving pain relief for millions of end-stage arthritis patients who are unable to get joint replacement due to limitations in currently available devices. Djit’s solution does not require healthy ligaments for stability and can be easily revised throughout the patient’s lifetime, making it suitable for patients of all ages and disease profiles.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/djit.jpg",
     "website": "http://www.djit-medtech.com",
@@ -93700,7 +93809,8 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "lifejoint.com"
+    "websiteMovedTo": "lifejoint.com",
+    "nameOriginal": "Djit Medtech Inc."
   },
   {
     "source": "cdl",
@@ -94248,7 +94358,7 @@
   },
   {
     "source": "cdl",
-    "name": "EmergConnect Inc.",
+    "name": "EmergConnect",
     "description": "EmergConnect has created a first of its kind patient-facing mobile platform that acts as a digital ‘front door’ for patient’s seeking same day care. EmergConnect allows patients to register, meaningfully triage, get an individualized prediction of their wait time and even wait at home before arriving at the emergency department (ED) of their choice while being directed to the care that best suits their needs.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/05/EmergConnect-Inc.jpg",
     "website": "https://www.emergconnect.ca/",
@@ -94283,7 +94393,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "emergconnect.com"
+    "websiteMovedTo": "emergconnect.com",
+    "nameOriginal": "EmergConnect Inc."
   },
   {
     "source": "cdl",
@@ -94619,7 +94730,7 @@
   },
   {
     "source": "cdl",
-    "name": "Eye to the Future Limited",
+    "name": "Eye to the Future",
     "description": "Eye to the Future (EttF) supports clinical professionals in preventing blindness using AI imaging and software technologies. EttF software helps eye care professionals identify retinal changes from digital images over multiple eye examinations and provides early identification of diseases, such as glaucoma, and facilitates life-long patient care.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/05/Eye-to-the-Future-Limited.jpg",
     "website": "https://ettf.co.uk",
@@ -94651,7 +94762,8 @@
     },
     "id": "cdl-eye-to-the-future-limited",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Eye to the Future Limited"
   },
   {
     "source": "cdl",
@@ -94941,7 +95053,7 @@
   },
   {
     "source": "cdl",
-    "name": "FUTURi Power Inc.",
+    "name": "FUTURi Power",
     "description": "FUTURi Power Inc. designs and manufactures a modular, all-in-one energy solution to facilitate the deployment of residential and industrial solar energy generation, energy storage, and EV charging infrastructure through seamless integration. This technology will help people to reclaim energy independence, while simultaneously enabling them to buy energy from the grid when necessary and sell excess energy to the grid when available.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/futuri.jpg",
     "website": "https://www.futuripower.com/",
@@ -94976,7 +95088,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "nameOriginal": "FUTURi Power Inc."
   },
   {
     "source": "cdl",
@@ -95142,7 +95255,7 @@
   },
   {
     "source": "cdl",
-    "name": "GoodCap Pharmaceuticals Inc.",
+    "name": "GoodCap Pharmaceuticals",
     "description": "Goodcap is developing psychedelic therapeutics for mood disorders, starting with post-traumatic stress disorder (PTSD). Their lead drug candidate combines psilocybin, a 5HT2a receptor agonist, and eugenol, a transient receptor potential (TRP) agonist, to mediate both chronic inflammation and oxidative stress, the root causes of the symptomatology of PTSD. It provides PTSD patients with immediate relief with little risk of side effects.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/goodcap.jpg",
     "website": "https://goodcap.com/",
@@ -95176,7 +95289,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "GoodCap Pharmaceuticals Inc."
   },
   {
     "source": "cdl",
@@ -95219,7 +95333,7 @@
   },
   {
     "source": "cdl",
-    "name": "Granyt Limited",
+    "name": "Granyt",
     "description": "Granyt is a technology-led, specialist, alternative climate-finance lender which provides an embedded lending platform to climate hardware installers.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/GRANYT.jpg",
     "website": "http://granyt.io",
@@ -95254,11 +95368,12 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "pineapple-porpoise-x8dg.squarespace.com"
+    "websiteMovedTo": "pineapple-porpoise-x8dg.squarespace.com",
+    "nameOriginal": "Granyt Limited"
   },
   {
     "source": "cdl",
-    "name": "GreenLIB Materials Inc.",
+    "name": "GreenLIB Materials",
     "description": "GreenLIB’s upcycling solution recovers valuable materials like lithium, graphite, and electrolyte from lithium-ion battery waste, which are typically lost in traditional recycling processes. This addresses the scarcity of critical minerals in the battery industry. GreenLIB’s one-step linear process uses in-situ and water technology, reducing Opex and Capex by over 50%, and cutting CO2 emissions by 73% based on 76 lifecycle analysis studies.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/greenlib.jpg",
     "website": "https://www.greenlib.co/",
@@ -95295,7 +95410,8 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "greenlib.com",
     "countryVia": "website",
-    "contactEmail": "info@greenlib.co"
+    "contactEmail": "info@greenlib.co",
+    "nameOriginal": "GreenLIB Materials Inc."
   },
   {
     "source": "cdl",
@@ -95852,7 +95968,7 @@
   },
   {
     "source": "cdl",
-    "name": "JelikaLite Corp",
+    "name": "JelikaLite",
     "description": "JelikaLite is developing a neuromodulation wearable for autistic children to improve communication skills and reduce social anxiety. The device uses transcranial photobiomodulation (tPBM). This noninvasive stimulation technique shines near-infrared light on specific head regions to improve brain function by reducing inflammation, increasing blood flow, and improving functional brain connectivity. JelikeLite is building the first FDA-breakthrough non-invasive treatment for autism.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/jelikalite.jpg",
     "website": "https://jelikalite.com/",
@@ -95888,6 +96004,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
+    "nameOriginal": "JelikaLite Corp",
     "milestones": [
       {
         "kind": "grant",
@@ -96729,7 +96846,7 @@
   },
   {
     "source": "cdl",
-    "name": "MindfulGarden Digital Health Inc.",
+    "name": "MindfulGarden Digital Health",
     "description": "MindfulGarden (MG) is addressing the high human and economic costs associated with in-hospital delirium, a sudden change in the brain that results in longer stays, increased mortality, and a 9X chance of future cognitive impairment including earlier onset of dementia. The company’s patent pending interactive biofeedback platform distracts, engages and de-escalates patient agitation levels, leading to a reduction in the use of antipsychotic drugs, and 1:1 nursing time, resulting in significant health system cost savings, and better overall patient outcomes.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/mindfulgarden.jpg",
     "website": "https://mindfulgarden.com/",
@@ -96763,7 +96880,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "MindfulGarden Digital Health Inc."
   },
   {
     "source": "cdl",
@@ -97744,7 +97862,7 @@
   },
   {
     "source": "cdl",
-    "name": "Novamera Inc",
+    "name": "Novamera",
     "description": "Novamera is a surgical mining technology company that has developed data driven hardware and software solutions to pinpoint, map, navigate and extract high value narrow vein deposits. Novamera’s precision drilling products integrate into conventional drilling equipment, enabling mining companies to quickly and sustainably mine small-scale deposits of metals and minerals that were otherwise uneconomic due to size, geometry, orientation and the cost of conventional infrastructure.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/novamera.jpg",
     "website": "https://novamerainc.com/",
@@ -97778,11 +97896,12 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Novamera Inc"
   },
   {
     "source": "cdl",
-    "name": "Nullspace Inc.",
+    "name": "Nullspace",
     "description": "Nullspace develops and commercializes software for electromagnetic (EM) applications. Its B2B software is used by design engineers and analysts in defense, aerospace, automotive, and communications industries to simulate electromagnetic conditions and interference and eliminate the need for early prototyping, reducing the time and cost to take new technologies to market.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Nullspace-CDL.jpg",
     "website": "https://www.nullspaceinc.com",
@@ -97816,7 +97935,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Nullspace Inc."
   },
   {
     "source": "cdl",
@@ -98132,7 +98252,7 @@
   },
   {
     "source": "cdl",
-    "name": "Pacifico Biolabs GmbH",
+    "name": "Pacifico Biolabs",
     "description": "Pacifico Biolabs is a biotechnology company that uses biomass fermentation to develop seafood alternatives for human consumption.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/pacifico-biolabs.jpg",
     "website": "http://pacificobiolabs.com",
@@ -98169,6 +98289,7 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "pacifico.bio",
     "countryVia": "website",
+    "nameOriginal": "Pacifico Biolabs GmbH",
     "rounds": [
       {
         "date": "2026-05-27",
@@ -98718,7 +98839,7 @@
   },
   {
     "source": "cdl",
-    "name": "Point Fit Technology Limited",
+    "name": "Point Fit Technology",
     "description": "Point Fit Technology Limited (PFTL) is a wellness device company (scaling into medical devices) developing a non-invasive and continuous biochemical monitoring skin patch sweat sensor. PFTL’s nanomembrane platform transduces sweat biomarker signals into electrical signals that are then displayed in real-time on their mobile app. Initial use of the product will be for athletes monitoring their lactate levels throughout a workout.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/pointfit.jpg",
     "website": "https://pointfittech.com/",
@@ -98752,7 +98873,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Point Fit Technology Limited"
   },
   {
     "source": "cdl",
@@ -98870,7 +98992,7 @@
   },
   {
     "source": "cdl",
-    "name": "Pressure Corp",
+    "name": "Pressure",
     "description": "Pressure Corp transforms pipeline waste pressure into cost-saving, behind-the-meter clean energy that reduces Scope 2 emissions for industrial facilities and the oil & gas sector. Pressure Corp analyzes gas data at scale through its proprietary algorithm and identifies high-value sites where the modular ∆DELTA waste pressure power systems can be installed. ∆DELTA is built using proven, off-the-shelf components. Through Pressure Corp’s developer business model, the venture finances the project, installing the system free of charge.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/Pressure-Corp-logo.jpg",
     "website": "http://pressurecorp.com",
@@ -98906,7 +99028,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "pressurecore.com",
-    "contactEmail": "contact@pressurecore.com"
+    "contactEmail": "contact@pressurecore.com",
+    "nameOriginal": "Pressure Corp"
   },
   {
     "source": "cdl",
@@ -99063,7 +99186,7 @@
   },
   {
     "source": "cdl",
-    "name": "PROVA Innovations Ltd.",
+    "name": "PROVA Innovations",
     "description": "PROVA’s WithinStride® smart insoles are a digital/telehealth solution that act as an on-the-go clinical gait lab and gait rehabilitation specialist. WithinStride helps patients improve mobility and function while reducing pain by providing sensory cues, via haptic bio-feedback, and teaches patients to walk with improved form, which is shown to subsequently improve joint health.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/05/PROVA-Innovations-Ltd.jpg",
     "website": "https://provainnovations.com/",
@@ -99098,7 +99221,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "nameOriginal": "PROVA Innovations Ltd."
   },
   {
     "source": "cdl",
@@ -99151,7 +99275,7 @@
   },
   {
     "source": "cdl",
-    "name": "Quantum Devices Corp.",
+    "name": "Quantum Devices",
     "description": "Quantum Devices Corp. is creating methane Optical Gas Imagers (OGIs) and associated recurring revenue data services for energy sector operators.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/Quantum-Devices.jpg",
     "website": "https://quantumdevicescorp.com/Welcome_eng.html",
@@ -99185,7 +99309,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Quantum Devices Corp."
   },
   {
     "source": "cdl",
@@ -99530,7 +99655,7 @@
   },
   {
     "source": "cdl",
-    "name": "Resonantia Diagnostics Inc",
+    "name": "Resonantia Diagnostics",
     "description": "Resonantia Diagnostics is developing a transformative ‘end-to-end’ diagnostic platform to address the burden of drug-resistant bacterial and fungal infections. In approximately 60 minutes, Resonantia’s platform tells clinicians what’s causing an infection and what antibiotic will stop the infection using antimicrobial susceptibility testing (AST).",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/05/Resonantia-Diagnostics-Inc.jpg",
     "website": "",
@@ -99563,6 +99688,7 @@
     "id": "cdl-resonantia-diagnostics-inc",
     "country": "United States",
     "alsoIn": [],
+    "nameOriginal": "Resonantia Diagnostics Inc",
     "countryVia": "grant",
     "milestones": [
       {
@@ -99656,7 +99782,7 @@
   },
   {
     "source": "cdl",
-    "name": "RFINE Biomass Solutions Inc",
+    "name": "RFINE Biomass Solutions",
     "description": "RFINE Biomass Solutions (RFINE) is an upcycling technology company focused on converting spent coffee grounds (SCG) into value-added food ingredients to help quick-service coffee vendors reduce waste disposal costs and benefit from new revenue opportunities.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/Rfine.jpg",
     "website": "https://rfinebiomass.com/",
@@ -99690,11 +99816,12 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "RFINE Biomass Solutions Inc"
   },
   {
     "source": "cdl",
-    "name": "Rigid Robotics Inc.",
+    "name": "Rigid Robotics",
     "description": "RIGID ROBOTICS has built a unified and scalable platform that uses AI to analyze and gather data in real time from its sensors that are embedded in mining equipment to provide actionable information that boosts operation efficiency by 13% and reduces the total estimated environmental impact of a mining operation by 24.4 ktCO2 annually. Company’s solution brings a new level of precision, scalability and sustainment of technology to open-pit mining that is required for the success of digital transformation plans.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/rigid-robotics.jpg",
     "website": "https://rigidrobotics.com/",
@@ -99728,7 +99855,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Rigid Robotics Inc."
   },
   {
     "source": "cdl",
@@ -100410,7 +100538,7 @@
   },
   {
     "source": "cdl",
-    "name": "Sorted Technologies Ltd",
+    "name": "Sorted Technologies",
     "description": "Sorted Technologies is a software-enabled venture developing hardware that increases sorting efficiency for recycling companies. The venture has developed a proprietary algorithm to identify and highlight different plastic types using infrared-imaging based machine vision and lasers. The device can be retrofitted to existing recycling lines to increase recycling rates and revenue for waste management companies.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/sorted.jpg",
     "website": "http://sortedtech.io",
@@ -100450,6 +100578,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Sorted Technologies Ltd",
     "rounds": [
       {
         "date": "2024-04-23",
@@ -101271,7 +101400,7 @@
   },
   {
     "source": "cdl",
-    "name": "Tree Track Intelligence Inc.",
+    "name": "Tree Track Intelligence",
     "description": "Tree Track provides drone reforestation services that utilize drones to drop proprietary seed pods, which are small round capsules with a unique composition of seeds, fertilizers, and other germination-enhancing materials. This technology is fast to deploy, affordable, and scalable, enabling Tree Track to reforest areas that are remote or economically infeasible to replant conventionally.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/treetrack.jpg",
     "website": "https://treetrack.ca/",
@@ -101307,7 +101436,8 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "treetrack.ai",
-    "contactEmail": "office@treetrack.ai"
+    "contactEmail": "office@treetrack.ai",
+    "nameOriginal": "Tree Track Intelligence Inc."
   },
   {
     "source": "cdl",
@@ -101392,7 +101522,7 @@
   },
   {
     "source": "cdl",
-    "name": "Ucaneo Biotech GmbH",
+    "name": "Ucaneo Biotech",
     "description": "Ucaneo is developing modular direct air capture (DAC) hardware, which mimics the way humans breathe, to remove CO2 from the air. This biomimetic approach combines innovative solvents, (bio)catalysts and electrochemistry to lower the required energy by 3-5 times compared to traditional heat-driven DAC technologies and reduce cost to <100$ per ton of CO2 captured.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/ucaneo.jpg",
     "website": "http://ucaneo.com",
@@ -101433,6 +101563,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@ucaneo.com",
+    "nameOriginal": "Ucaneo Biotech GmbH",
     "rounds": [
       {
         "date": "2025-03-11",
@@ -101541,7 +101672,7 @@
   },
   {
     "source": "cdl",
-    "name": "Vellex Computing Inc.",
+    "name": "Vellex Computing",
     "description": "Vellex Computing is a Stanford spinout, backed by the NSF and DOE, bringing ultra-low power AI training. We replace expensive, power-hungry cloud training with an analog chip that uses physics instead of brute-force compute, delivering massive speedups at milliwatt power levels. Targeting edge AI in industrial IoT, robotics, humanoids, and remote sensing, Vellex enables on-device AI training anywhere, without cloud reliance.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2024/06/vellex-1.jpg",
     "website": "https://www.vellex.ai/",
@@ -101576,6 +101707,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Vellex Computing Inc.",
     "countryVia": "grant",
     "milestones": [
       {
@@ -106247,7 +106379,7 @@
   },
   {
     "source": "startmate",
-    "name": "Reactory Limited",
+    "name": "Reactory",
     "description": "A scalable reactor platform that matures liquids with less environmental impact, time and costs.",
     "logo": "",
     "website": "https://eltomdistillery.com/",
@@ -106287,7 +106419,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Reactory Limited"
   },
   {
     "source": "startmate",
@@ -106463,7 +106596,7 @@
   },
   {
     "source": "startupwiseguys",
-    "name": "Shipbubble Inc",
+    "name": "Shipbubble",
     "description": "Shipbubble connects businesses to multiple shipping providers at discounted prices",
     "logo": "",
     "website": "http://www.shipbubble.com",
@@ -106502,7 +106635,8 @@
       "plugandplay-shipbubble"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Shipbubble Inc"
   },
   {
     "source": "startupwiseguys",
@@ -106544,7 +106678,7 @@
   },
   {
     "source": "startupwiseguys",
-    "name": "Sortika Inc",
+    "name": "Sortika",
     "description": "Sortika is a financial planning tool that seeks to democratize savings and investments.",
     "logo": "",
     "website": "http://www.sortika.co.ke",
@@ -106578,7 +106712,8 @@
     "country": "Kenya",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Sortika Inc"
   },
   {
     "source": "startupwiseguys",
@@ -106620,7 +106755,7 @@
   },
   {
     "source": "startupwiseguys",
-    "name": "Tunzaa Fintech Inc.",
+    "name": "Tunzaa Fintech",
     "description": "A save now, pay later data-driven marketplace for everyday Africans.",
     "logo": "",
     "website": "https://tunzaa.co.tz",
@@ -106654,7 +106789,8 @@
     "country": "Tanzania",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Tunzaa Fintech Inc."
   },
   {
     "source": "startupwiseguys",
@@ -111079,7 +111215,20 @@
       "catalonia-pullpo"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Platanus Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pullpo/6577",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "platanus",
@@ -112483,7 +112632,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-07-03",
+        "title": "UProcess: A novel home and lab system to improve cfDNA screening and monitoring using transrenal DNA",
+        "step": "SBIR Phase I, NIH",
+        "amountUsd": 349890,
+        "url": "https://reporter.nih.gov/project-details/11405951"
+      }
+    ]
   },
   {
     "id": "sbir-allocortech",
@@ -112713,7 +112872,7 @@
   {
     "id": "sbir-anonymous-a-i",
     "source": "sbir",
-    "name": "Anonymous A.i",
+    "name": "DeepMedia",
     "description": "Working on “DeepMedia: Universal Translator Platform to Accelerate and Enhance Language Translation Among Allies” with a research award from the US Department of Defense (Phase I, 2023).",
     "logo": "",
     "website": "https://www.deepmedia.ai/",
@@ -112751,7 +112910,8 @@
     },
     "teamSize": 22,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Anonymous A.i"
   },
   {
     "id": "sbir-antaris",
@@ -113502,7 +113662,7 @@
   {
     "id": "sbir-autonomous-defense-technologies",
     "source": "sbir",
-    "name": "Autonomous Defense Technologies",
+    "name": "Swarm Aero",
     "description": "Swarm empowers small teams to mobilize thousands of uncrewed vehicles in communications-limited, contested environments.",
     "logo": "",
     "website": "https://swarm.aero/",
@@ -113542,7 +113702,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Autonomous Defense Technologies"
   },
   {
     "id": "sbir-autonomus-medical-technologies",
@@ -113958,7 +114119,7 @@
   {
     "id": "sbir-bluegrass-embedded-design",
     "source": "sbir",
-    "name": "Bluegrass Embedded Design",
+    "name": "Faradine Systems",
     "description": "Faradine Systems builds BCON and FLARE: machine-readable optical coordination for contested, RF-denied environments. Resilient non-RF signaling for the battlefield.",
     "logo": "",
     "website": "http://www.faradinesystems.com",
@@ -113999,7 +114160,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@faradinesystems.com"
+    "contactEmail": "info@faradinesystems.com",
+    "nameOriginal": "Bluegrass Embedded Design"
   },
   {
     "id": "sbir-bluespace-ai",
@@ -114094,7 +114256,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-09-15",
+        "title": "Anaerobic Biomanufacturing of 3-Hydroxypropionic Acid Utilizing Whole-Kernel Corn Feedstock",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1680313,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535156"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-09-10",
+        "title": "Improved Proton ATPase for the Anaerobic Biomanufacturing of Organic Acids",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 273910,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2342475"
+      }
+    ]
   },
   {
     "id": "sbir-blyncsync-technologies",
@@ -114277,7 +114457,7 @@
   {
     "id": "sbir-can-i-recycle-this",
     "source": "sbir",
-    "name": "Can I Recycle This",
+    "name": "CIRT",
     "description": "CIRT is the all-in-one data and software platform that helps brands manage sustainable packaging, meet regulatory requirements, and power transparency across every consumer touchpoint.",
     "logo": "",
     "website": "http://www.cirt.tech",
@@ -114317,7 +114497,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Can I Recycle This"
   },
   {
     "id": "sbir-canopy-aerospace",
@@ -115477,7 +115658,7 @@
   {
     "id": "sbir-d-d-products",
     "source": "sbir",
-    "name": "D & D Products",
+    "name": "Aquarius Systems",
     "description": "Aquarius Systems developed the leading shoreline construction equipment, mechanical weed management equipment and trash skimming boats.",
     "logo": "",
     "website": "https://www.aquarius-systems.com",
@@ -115518,7 +115699,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@aquarius-systems.com"
+    "contactEmail": "info@aquarius-systems.com",
+    "nameOriginal": "D & D Products"
   },
   {
     "id": "sbir-dash-tech-integrated-circuits",
@@ -117011,7 +117193,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-05-05",
+        "title": "Development of a Melt Spinnable Polyacrylonitrile-based Carbon Fiber Precursor",
+        "step": "STTR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2450261"
+      }
+    ]
   },
   {
     "id": "sbir-h3x-technologies",
@@ -117548,7 +117740,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@icarusquantum.com"
+    "contactEmail": "info@icarusquantum.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2025-08-27",
+        "title": "A Tunable Source of On-Demand Single and Entangled Photons",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 305000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507504"
+      }
+    ]
   },
   {
     "id": "sbir-ideam-technologies",
@@ -117701,7 +117903,7 @@
   {
     "id": "sbir-inkit-worldwide",
     "source": "sbir",
-    "name": "Inkit Worldwide",
+    "name": "Inkit",
     "description": "Inkit is a secure, file intelligence platform built to organize, search, and share documents with ease. AI-powered search, sign, and store securely - all in one place.",
     "logo": "",
     "website": "https://www.inkit.com/products/docgen",
@@ -117740,8 +117942,12 @@
     "teamSize": 15,
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "sbir-inkit"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Inkit Worldwide"
   },
   {
     "id": "sbir-innovaknits",
@@ -118833,7 +119039,17 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-08-26",
+        "title": "Development of the thinnest, most flexible, sustainable and cost-efficient hands-off-detection sensor and steering wheel heating insert for autonomous vehicles",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 295000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2404987"
+      }
+    ]
   },
   {
     "id": "sbir-lumen-international",
@@ -119103,7 +119319,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@mantelcapture.com"
+    "contactEmail": "info@mantelcapture.com",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2024-01-09",
+        "title": "Optimizing Composition of Novel Molten Alkali Metal Borates for Carbon Dioxide Capture",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 274724,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2332658"
+      }
+    ]
   },
   {
     "id": "sbir-materials-data-management",
@@ -119628,7 +119854,7 @@
   {
     "id": "sbir-mente-systems",
     "source": "sbir",
-    "name": "Mente Systems",
+    "name": "TheIncLab",
     "description": "TheIncLab is a technology company that builds intelligent software platforms to help organizations make critical, high-stakes decisions.",
     "logo": "",
     "website": "https://www.theinclab.com",
@@ -119668,7 +119894,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Mente Systems"
   },
   {
     "id": "sbir-metascape",
@@ -119896,7 +120123,7 @@
   {
     "id": "sbir-neuromersive",
     "source": "sbir",
-    "name": "Neuromersive",
+    "name": "Neuro Rehab VR",
     "description": "Neuro Rehab VR's XR Therapy System helps therapists expedite patient recovery without borders. Learn more on how Virtual Reality is changing the medical field.",
     "logo": "",
     "website": "https://www.neurorehabvr.com/",
@@ -119935,9 +120162,13 @@
     "teamSize": 13,
     "country": "United States",
     "alsoIn": [],
+    "sameAs": [
+      "sbir-neurological-rehabilitation-virtual-reality"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@neurorehabvr.com"
+    "contactEmail": "info@neurorehabvr.com",
+    "nameOriginal": "Neuromersive"
   },
   {
     "id": "sbir-new-frontier-aerospace",
@@ -120346,7 +120577,17 @@
     },
     "teamSize": 13,
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-07-31",
+        "title": "Affordable, FDA-Cleared Bioamplifier: Removing Barriers to Scalable EEG and Multimodal Physiological Monitoring",
+        "step": "SBIR Phase II, NIH",
+        "amountUsd": 732736,
+        "url": "https://reporter.nih.gov/project-details/11254689"
+      }
+    ]
   },
   {
     "id": "sbir-optimized-aspects",
@@ -120624,7 +120865,7 @@
   {
     "id": "sbir-pallas-industries",
     "source": "sbir",
-    "name": "Pallas Industries",
+    "name": "Castelion",
     "description": "Castelion designs, tests, and manufactures next-generation military systems rapidly and at massive scale to deter future wars.",
     "logo": "",
     "website": "https://castelion.com",
@@ -120669,7 +120910,8 @@
       "a16z-castelion"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Pallas Industries"
   },
   {
     "id": "sbir-pascal-medical",
@@ -121065,7 +121307,7 @@
   {
     "id": "sbir-private-tech",
     "source": "sbir",
-    "name": "Private Tech",
+    "name": "Cape",
     "description": "Cape is premium wireless coverage with an added layer of personal security. Talk, text, and live with the confidence that you’re protected.",
     "logo": "",
     "website": "https://cape.co",
@@ -121110,7 +121352,8 @@
       "a16z-cape"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Private Tech"
   },
   {
     "id": "sbir-pure-shenandoah",
@@ -121957,7 +122200,7 @@
     "id": "sbir-rockcrest-investments",
     "source": "sbir",
     "name": "Rockcrest Investments",
-    "description": "New Technology Company, Marietta",
+    "description": "",
     "logo": "",
     "website": "https://www.new-tech-co.com",
     "sourceUrl": "https://www.sbir.gov/awards",
@@ -122294,7 +122537,7 @@
   {
     "id": "sbir-sb-technology-federal",
     "source": "sbir",
-    "name": "SB Technology Federal",
+    "name": "SandboxAQ",
     "description": "SandboxAQ leverages the compound effects of AI and advanced computing to address some of the biggest challenges impacting society. SandboxAQ technologies include AI simulation, cryptography management for cybersecurity, and AI sensing for global organizations.",
     "logo": "",
     "website": "https://www.sandboxaq.com",
@@ -122334,7 +122577,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "SB Technology Federal"
   },
   {
     "id": "sbir-scaled-entelechy",
@@ -124804,7 +125048,25 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "grant",
+        "date": "2026-08-24",
+        "title": "A Novel High Voltage All-Iron Flow Battery for Long-Duration Energy Storage",
+        "step": "SBIR Phase II, NSF",
+        "amountUsd": 1250000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2537645"
+      },
+      {
+        "kind": "grant",
+        "date": "2024-08-19",
+        "title": "A Novel High Voltage, All-Solution, All-Iron Flow Battery (AIFB) for Long-Duration Energy Storage",
+        "step": "SBIR Phase I, NSF",
+        "amountUsd": 275000,
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2421998"
+      }
+    ]
   },
   {
     "id": "sbir-voxcroft-analytics",
@@ -125895,7 +126157,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/reonic",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -125904,7 +126166,12 @@
       "country": "Germany"
     },
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-reonic"
+    ],
     "rounds": [
       {
         "date": "2026-12-01",
@@ -126144,7 +126411,20 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-10-17",
+        "stage": "Series A",
+        "amountEur": 17121822,
+        "investors": [
+          "Chalfen Ventures",
+          "Notion Capital",
+          "Point Nine"
+        ],
+        "url": "https://funding.tech.eu/deals/16E8599E-FB46-4127-9C1D-DA07E5B58AD9"
+      }
+    ]
   },
   {
     "id": "pointnine-zenml",
@@ -126335,7 +126615,19 @@
       "country": "Netherlands"
     },
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-13",
+        "stage": "Pre-Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "Ministry of Economic Affairs and the Regional Development Agencies under ROM-Nederland",
+          "SecFund"
+        ],
+        "url": "https://funding.tech.eu/deals/969146DC-FA7A-4FBA-A061-3CB95B3CC340"
+      }
+    ]
   },
   {
     "id": "imec-toolmaster",
@@ -127162,7 +127454,19 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-08-12",
+        "stage": "Seed",
+        "amountEur": 2300000,
+        "investors": [
+          "Flanders Future Tech Fund",
+          "imec.istart Future Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/F4C5C227-899C-450A-818D-DA71048EAD9E"
+      }
+    ]
   },
   {
     "id": "imec-daymaker",
@@ -128080,6 +128384,26 @@
           "EIC Accelerator"
         ],
         "url": "https://funding.tech.eu/deals/731777D0-96E4-499D-8F41-D30455DD32F9"
+      },
+      {
+        "date": "2020-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gate2brain/5007",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Fundacion Botin"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gate2brain/5007",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
     "milestones": [
@@ -128786,6 +129110,40 @@
     "sameAs": [
       "catalonia-timeisbrain"
     ],
+    "rounds": [
+      {
+        "date": "2026-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/timeisbrain/5355",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "BStartUp10"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/timeisbrain/5355",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [
+          "Capital Cell",
+          "Ayce Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/timeisbrain/5355",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ],
     "milestones": [
       {
         "kind": "fda",
@@ -129282,6 +129640,17 @@
           "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/C34B14FB-45FC-401C-B3C9-0A3FD9CC6368"
+      },
+      {
+        "date": "2020-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1800000,
+        "investors": [
+          "Nina Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/methinks-software/4172",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
     "milestones": [
@@ -132716,6 +133085,19 @@
           "BStartup Health"
         ],
         "url": "https://funding.tech.eu/deals/41D55A69-A542-46D8-F933-08D91092C887"
+      },
+      {
+        "date": "2020-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Sabadell-Asabys",
+          "Alta Life Sciences Spain",
+          "Institut Català de Finances"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/inbrain/5059",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
     "milestones": [
@@ -132768,8 +133150,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -135630,6 +136012,25 @@
     "id": "eic-mimark",
     "sameAs": [
       "catalonia-mimark"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@mimark.es",
+    "rounds": [
+      {
+        "date": "2023-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "WA4steam",
+          "Clave Capital",
+          "Nara Capital",
+          "Namarel Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/mimark/5368",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
     ]
   },
   {

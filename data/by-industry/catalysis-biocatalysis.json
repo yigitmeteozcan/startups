@@ -39,7 +39,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-glycoscience",
@@ -78,7 +80,10 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@glycoscience.es"
   },
   {
     "id": "catalonia-jolt",
@@ -115,7 +120,19 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-06",
+          "stage": "",
+          "amountEur": 6000000,
+          "investors": [
+            "Axon Partners Group",
+            "Ship2B Ventures",
+            "Climentum Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 34,
     "country": "Spain",
@@ -123,7 +140,22 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "jolt.tech",
-    "contactEmail": "info@jolt-solutions.com"
+    "contactEmail": "info@jolt-solutions.com",
+    "rounds": [
+      {
+        "date": "2023-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Axon Partners Group",
+          "Ship2B Ventures",
+          "Climentum Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/jolt/5932",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-microo",
@@ -215,7 +247,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-pure-tech",
@@ -262,7 +296,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@pure.tech"
   },
   {
     "id": "catalonia-skaleops",
@@ -334,12 +371,15 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-zymvol-biomodeling-sl",
     "source": "catalonia",
-    "name": "Zymvol Biomodeling SL",
+    "name": "Zymvol Biomodeling",
     "description": "Zymvol Biomodeling SL is a privately owned biotech company specialized in computer-driven enzyme discovery and engineering, assisting companies in early stage enzyme development, in particular, the discovery and optimization of industrial enzymes. The company's vision is to catalyze the replacement of unsustainable chemical processes, which often use expensive and contaminating metal catalysts, by clean and sustainable biocatalysts.",
     "logo": "",
     "website": "https://zymvol.com",
@@ -376,11 +416,125 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-02",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Faber Ventures",
+            "Elaia Partners"
+          ]
+        },
+        {
+          "date": "2023-02",
+          "stage": "",
+          "amountEur": 1300000,
+          "investors": [
+            "Elaia Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 19,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-zymvol-biomodeling"
+    ],
+    "nameOriginal": "Zymvol Biomodeling SL",
+    "rounds": [
+      {
+        "date": "2025-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Faber Ventures",
+          "Elaia Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/zymvol-biomodeling-sl/4288",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "Elaia Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/zymvol-biomodeling-sl/4288",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2025-07-01",
+        "title": "Advancing Europe's Next Generations on the Path to Sustainability – Expanding the Universe of Enzymatic Halogenation Chemistry",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101226357"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-08-01",
+        "title": "Metallo-enzymes and Cells for Green Environmental Alternatives",
+        "step": "Horizon Europe",
+        "amountEur": 69000,
+        "url": "https://cordis.europa.eu/project/id/101183014"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-06-28",
+        "title": "Computational and Experimental Enzyme Engineering for New Polymers",
+        "step": "Horizon Europe",
+        "amountEur": 251971,
+        "url": "https://cordis.europa.eu/project/id/101169327"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-07-06",
+        "title": "Decoding novel reaction chemistries in biocatalysis – Training Europe’s next visionaries for a sustainable future",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101073065"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-08-13",
+        "title": "Multidisciplinary Training of Young Researchers in Novel Implantable Bio-inspired sensors",
+        "step": "Horizon 2020",
+        "amountEur": 250905,
+        "url": "https://cordis.europa.eu/project/id/955643"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-04-26",
+        "title": "Selective Modifications of ARomatics through Biocatalytic Oxidations",
+        "step": "Horizon 2020",
+        "amountEur": 206125,
+        "url": "https://cordis.europa.eu/project/id/837890"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-11-13",
+        "title": "Bacterial Enzymes and Bioprocesses for Lignin Valorisation",
+        "step": "Horizon 2020",
+        "amountEur": 170200,
+        "url": "https://cordis.europa.eu/project/id/824017"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-05-09",
+        "title": "Launching A Unified Cloud-Based Platform for Next Generation Protein Editing",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/815488"
+      }
+    ]
   },
   {
     "id": "catalonia-4bluetech",

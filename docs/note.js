@@ -225,7 +225,7 @@
       lines.push("", `## ${title}`, ...people.map((f) => `- ${[f.name, [f.role, f.active === false && "former"].filter(Boolean).join(", ")].filter(Boolean).join(", ")}${http(f.linkedin) ? `: ${f.linkedin}` : ""}`));
     }
     if ((c.rounds || []).length) {
-      lines.push("", "## Known rounds", ...c.rounds.map((r) => `- ${roundText(r).replace(/^Raised /, "")}${(r.investors || []).length ? `, with ${r.investors.join(", ")}` : ""}`), "Rounds: Tech.eu Funding Explorer, CC BY 4.0");
+      lines.push("", "## Known rounds", ...c.rounds.map((r) => `- ${roundText(r).replace(/^Raised /, "")}${(r.investors || []).length ? `, with ${r.investors.join(", ")}` : ""}`), `Rounds: ${and([...new Set(c.rounds.map((r) => r.by || "Tech.eu Funding Explorer, CC BY 4.0"))])}`);
     }
     const record = (c.milestones || []).slice(0, 8);
     if (record.length) lines.push("", "## On record", ...record.map((x) => `- ${stepText(x)}${x.title ? `: ${x.title}` : ""}`), `From ${and([...new Set(record.map((x) => ({ fda: "openFDA", trial: "ClinicalTrials.gov", grant: "NSF and NIH award data", eu: "CORDIS, © European Union, CC BY 4.0" })[x.kind]))])}`);

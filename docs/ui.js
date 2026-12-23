@@ -77,6 +77,9 @@ window.UI = (() => {
   const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
   const fmt = (d, opts) => (Number.isNaN(at(d)) ? "" : new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC", ...opts }).format(at(d)));
 
+  // When a round was: some sources only say the month.
+  const roundDay = (r) => fmt(r.date, r.month ? { day: undefined } : {});
+
   // "Winter 2027" for a Y Combinator batch, which can lie ahead; else the year it joined.
   const joined = (c) => (/^YC ((?:Winter|Spring|Summer|Fall) \d{4})$/.exec(c.program || "") || [])[1] || (c.year ? String(c.year) : "");
 
@@ -393,5 +396,5 @@ window.UI = (() => {
     for (const e of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(e, stop, { passive: true });
   })();
 
-  return { $, h, safeUrl, extLink, getJson, euros, paid, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, nearButton, picked, clock, pickCountry, everywhere, near, SITE, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, paid, joined, at, iso, fmt, roundDay, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, nearButton, picked, clock, pickCountry, everywhere, near, SITE, DAY };
 })();

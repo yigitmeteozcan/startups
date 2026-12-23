@@ -1,12 +1,16 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-23: **Einride** (Stockholm, Sweden, Transportation) raised €19M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-einride) · [source](https://funding.tech.eu/deals/E3F6F69D-5A60-4E77-8806-4CFC5E1650FD)
 - 2026-12-23: **Elvo Technology** (Bucharest, Romania, Transportation) raised €450K, from Vest Ventures. [source](https://funding.tech.eu/deals/77897C97-59F2-4A1C-932F-AA9813F807CD)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+- 2026-12-14: **Clickhouse** raised $500M, Series D+. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=khosla-clickhouse) · [source](https://clickhouse.com/blog/clickhouse-raises-500-million-series-e)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -26,7 +30,7 @@ Nothing new.
 - **Vay** (Berlin, Germany): 21% chance of a new round within 6 months, 4 times the usual. Last: a round, €52M, 2025-11-11. [source](https://funding.tech.eu/deals/672F9FFC-4EB8-4949-9283-6AED4DEACC90)
 - **Dexory** (London, United Kingdom): 20% chance of a new round within 6 months, 3.9 times the usual. Last: Series C, €9.8M, 2026-03-26. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-dexory) · [source](https://funding.tech.eu/deals/9C2FB325-530C-41F7-8191-A6AE6D6DFDF6)
 - **Wayve** (Cambridge, United Kingdom): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series D+, €51M, 2026-04-16. [source](https://funding.tech.eu/deals/FEDF19D5-C0A6-4DC4-9F9B-75C61B94724C)
-- **finn** (Munich, Germany): 16% chance of a new round within 6 months, 3 times the usual. Last: Series D+, €140M, 2026-06-24. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-finn) · [source](https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D)
+- **finn** (Munich, Germany): 16% chance of a new round within 6 months, 3.1 times the usual. Last: Series D+, €140M, 2026-06-24. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-finn) · [source](https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D)
 - **1Komma5°** (Hamburg, Germany): 15% chance of a new round within 6 months, 2.9 times the usual. Last: a round, an undisclosed amount, 2026-10-12. [source](https://funding.tech.eu/deals/BD6E004D-5E9F-4CE9-A0E9-363C027A7BE7)
 - And 8 more: https://yigitmeteozcan.github.io/startups/raise.html
 

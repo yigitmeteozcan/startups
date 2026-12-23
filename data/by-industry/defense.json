@@ -363,7 +363,7 @@
   },
   {
     "source": "yc",
-    "name": "Malloc Inc",
+    "name": "Malloc",
     "description": "AI-driven mobile cybersecurity",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6f9e51a7bd166fd06ac233b1bc31a81d599db773.png",
     "website": "https://mallocprivacy.com/",
@@ -392,8 +392,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Malloc, LTD.",
-      "Malloc"
+      "Malloc, LTD."
     ],
     "founders": [
       {
@@ -431,6 +430,7 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Malloc Inc",
     "rounds": [
       {
         "date": "2021-09-15",
@@ -1278,7 +1278,7 @@
   },
   {
     "source": "yc",
-    "name": "Albacore Inc.",
+    "name": "Albacore",
     "description": "Albacore Inc. builds mass-producible long-range drone submarines.",
     "oneLiner": "Drone submarines",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/136331286874ea99fbd7e2a7b2acfee659b0c7bf.png",
@@ -1343,7 +1343,8 @@
       "date": "2025-10-16"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Albacore Inc."
   },
   {
     "source": "yc",
@@ -1873,7 +1874,7 @@
   },
   {
     "source": "yc",
-    "name": "Applied Electrodynamics, Inc.",
+    "name": "Applied Electrodynamics",
     "description": "A new kind of camera that can see through walls.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/11648bf43e6f51e66e8e798d40073877c53c2f20.png",
     "website": "https://www.ae-dyn.com/",
@@ -1951,7 +1952,8 @@
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "appliedelectrodynamics.com"
+    "websiteMovedTo": "appliedelectrodynamics.com",
+    "nameOriginal": "Applied Electrodynamics, Inc."
   },
   {
     "source": "yc",
@@ -2662,7 +2664,7 @@
   },
   {
     "source": "yc",
-    "name": "Isengard Industries Inc",
+    "name": "Isengard Industries",
     "description": "Mass-produced AI strike systems and Counter-UAS",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/17f019cfd01fa25a85e88f6a43f39d133e5ecaff.png",
     "website": "http://isengardindustries.com/",
@@ -2721,7 +2723,8 @@
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@isengardindustries.com"
+    "contactEmail": "hello@isengardindustries.com",
+    "nameOriginal": "Isengard Industries Inc"
   },
   {
     "source": "yc",
@@ -2849,7 +2852,7 @@
   },
   {
     "source": "yc",
-    "name": "Vernius Systems, Inc.",
+    "name": "Vernius Systems",
     "description": "Mass-deployable radars for air defense",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b6b4e6b2f945df4b3400a22fc1d287a788bc4215.png",
     "website": "https://www.vernius.systems",
@@ -2918,11 +2921,12 @@
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@vernius.systems"
+    "contactEmail": "contact@vernius.systems",
+    "nameOriginal": "Vernius Systems, Inc."
   },
   {
     "source": "yc",
-    "name": "Salem Robotics Inc",
+    "name": "Salem Robotics",
     "description": "Deploying robots to replace workers in hazardous spaces",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fbf386dc8fa91340ed1cce1b80613f66e88ee12d.png",
     "website": "https://salemroboticsinc.com",
@@ -2981,7 +2985,8 @@
     "founded": 2026,
     "partner": "Jon Xu",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Salem Robotics Inc"
   },
   {
     "source": "yc",
@@ -3953,7 +3958,7 @@
     "name": "Walaris",
     "description": "Designs and Develops Autonomous EO/IR-based Drone Detection, Tracking, and Identification Systems for Counter-UAS, Perimeter Surveillance, and Critical Infrastructure Protection.",
     "logo": "",
-    "website": "",
+    "website": "https://walaris.com/",
     "location": "Atlanta, GA, USA",
     "region": "",
     "subregion": "",
@@ -4001,13 +4006,21 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "sbir"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "sbir-walaris"
+    ],
+    "websiteFrom": "sbir-walaris",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "alchemist-navigateio-inc",
     "source": "alchemist",
-    "name": "NavigateIO Inc.",
+    "name": "NavigateIO",
     "description": "Self Contained Location Intelligence in GPS-Denied Areas for Public Safety, Military, Construction, Warehousing, Industrial and AR/VR",
     "logo": "",
     "website": "",
@@ -4051,7 +4064,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "NavigateIO Inc."
   },
   {
     "id": "alchemist-social-glass",
@@ -4158,7 +4172,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Cambridge Terahertz, Inc",
+    "name": "Cambridge Terahertz",
     "description": "Providing safety and security through terahertz imaging.\nTheir cameras could be used to identify objects through small walls, like clothing or boxes.",
     "logo": "",
     "website": "https://www.thzcorp.com",
@@ -4196,6 +4210,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@thzcorp.com",
+    "nameOriginal": "Cambridge Terahertz, Inc",
     "milestones": [
       {
         "kind": "grant",
@@ -4303,7 +4318,7 @@
   },
   {
     "source": "cdl",
-    "name": "Amphitrite SAS",
+    "name": "Amphitrite",
     "description": "Amphitrite SAS (Amphitrite) integrates satellite and in‑situ data through deep-learning models to provide high-resolution, real‑time ocean forecasts.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/08/amphitrite-cdl.jpg",
     "website": "https://www.amphitrite.fr/",
@@ -4337,11 +4352,12 @@
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Amphitrite SAS"
   },
   {
     "source": "cdl",
-    "name": "Canadian Strategic Missions Corporation",
+    "name": "Canadian Strategic Missions",
     "description": "Canadian Strategic Missions Corporation (CSMC) is a space and defence company focused on the development of transportable nuclear reactors for remote and extreme environments.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/08/csmc-cdl.jpg",
     "website": "https://strategicmissions.ca/",
@@ -4375,11 +4391,12 @@
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Canadian Strategic Missions Corporation"
   },
   {
     "source": "cdl",
-    "name": "Endeavor Composites Inc.",
+    "name": "Endeavor Composites",
     "description": "Endeavour Composites makes high‑performance nonwoven materials with a proprietary machine that delivers woven‑like strength at a fraction of the cost and time for space, defence, automotive, and marine OEMs.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/08/endeavor-cdl.jpg",
     "website": "https://endeavorcomposites.com/",
@@ -4420,6 +4437,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Endeavor Composites Inc.",
     "milestones": [
       {
         "kind": "grant",
@@ -4433,7 +4451,7 @@
   },
   {
     "source": "cdl",
-    "name": "FireSwarm Solutions Inc.",
+    "name": "FireSwarm Solutions",
     "description": "FireSwarm Solutions™ delivers a dual-use automated aerial fire suppression and logistics platform, combining ultra-heavy-lift technology and advanced automation to provide fast, efficient wildfire and defence logistics.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/08/fire-swarm-cdl.jpg",
     "website": "https://www.fireswarmsolutions.com/",
@@ -4470,7 +4488,8 @@
       "cdl-fireswarm-solutions-inc-fireswarmsolutions-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "FireSwarm Solutions Inc."
   },
   {
     "source": "cdl",

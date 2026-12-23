@@ -1082,6 +1082,26 @@
         "url": "https://funding.tech.eu/deals/729F6F1C-D6D6-4C0A-8FEF-7D6B055099B8"
       },
       {
+        "date": "2024-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Impulse Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2024-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2023-10-17",
         "stage": "Pre-Seed",
         "amountEur": 500000,
@@ -1096,8 +1116,34 @@
           "Techstars"
         ],
         "url": "https://funding.tech.eu/deals/DFC21809-F7CE-4F59-8363-58AB6F848AEB"
+      },
+      {
+        "date": "2023-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
   },
   {
     "source": "techstars",
@@ -10893,7 +10939,7 @@
   },
   {
     "source": "techstars",
-    "name": "Canopy Platform Pty Ltd",
+    "name": "Canopy Platform",
     "description": "Canopy gives employees a safe way to report misconduct and businesses the tools to manage and prevent it from happening again.",
     "logo": "https://apimg.techstars.com/profiles/1733792561585_326560.png",
     "website": "",
@@ -10927,7 +10973,8 @@
     },
     "id": "techstars-canopy-platform-pty-ltd",
     "country": "Australia",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Canopy Platform Pty Ltd"
   },
   {
     "source": "techstars",
@@ -14726,7 +14773,7 @@
   },
   {
     "source": "500",
-    "name": "Workplaced Technologies Ltd",
+    "name": "Workplaced Technologies",
     "description": "Decide on office space and hybrid work with evidence: how people work, how space is used, and the options and cost that follow. Per group, never per person.",
     "logo": "",
     "website": "https://www.workplaced.com",
@@ -14763,6 +14810,7 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Workplaced Technologies Ltd",
     "wikidata": "Q142595577",
     "founded": 2024,
     "foundedVia": "Wikidata"
@@ -15220,7 +15268,7 @@
   {
     "id": "alchemist-goodtalent-corporation",
     "source": "alchemist",
-    "name": "Goodtalent Corporation",
+    "name": "Goodtalent",
     "description": "Fintech-enabled hiring platform marketplace to hire and compliantly pay remote talents",
     "logo": "",
     "website": "",
@@ -15263,7 +15311,8 @@
     "firstSeen": "2026-12-10",
     "country": "United Kingdom",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Goodtalent Corporation"
   },
   {
     "id": "alchemist-hr-messenger",
@@ -15418,7 +15467,7 @@
   {
     "id": "alchemist-remote-interview-inc",
     "source": "alchemist",
-    "name": "Remote Interview, Inc.",
+    "name": "Remote Interview",
     "description": "Online programming screening",
     "logo": "",
     "website": "",
@@ -15450,7 +15499,8 @@
     },
     "country": "",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Remote Interview, Inc."
   },
   {
     "id": "alchemist-posturehealth",
@@ -15762,7 +15812,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "ARCHERS CO.,Ltd",
+    "name": "ARCHERS",
     "description": "Matches mid-career people with side jobs online, only from companies that allow them.",
     "logo": "",
     "website": "http://www.archers.co.jp",
@@ -15797,7 +15847,8 @@
     "country": "Japan",
     "descriptionOriginal": "副業認可企業限定 ミドルクラス人材向け Web副業マッチングサービス",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "ARCHERS CO.,Ltd"
   },
   {
     "source": "plugandplay",
@@ -16163,7 +16214,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Newond, Inc",
+    "name": "Newond",
     "description": "Newond's goal is to make administrative work easier after layoffs.",
     "logo": "",
     "website": "https://www.newond.com/",
@@ -16197,7 +16248,8 @@
     "id": "plugandplay-newond-inc",
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Newond, Inc"
   },
   {
     "source": "plugandplay",
@@ -17167,7 +17219,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Hatch Inc",
+    "name": "Hatch",
     "description": "Hatch Inc. provides human resource services.",
     "logo": "",
     "website": "https://corp.talentio.com/",
@@ -17201,7 +17253,8 @@
     "id": "plugandplay-hatch-inc",
     "country": "Canada",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Hatch Inc"
   },
   {
     "source": "plugandplay",
@@ -19037,7 +19090,29 @@
       "catalonia-gaddex"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gaddex/5029",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gaddex/5029",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "startupwiseguys",

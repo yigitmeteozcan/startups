@@ -1134,7 +1134,7 @@
   },
   {
     "source": "yc",
-    "name": "Exosonic, Inc.",
+    "name": "Exosonic",
     "description": "Developing supersonic UAVs as a pathway to quiet supersonic flight",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/271f1ede7285afa6d625e1cb946615956221ce50.png",
     "website": "https://exosonic.com/",
@@ -1163,7 +1163,6 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Exosonic",
       "Inc."
     ],
     "founders": [
@@ -1205,6 +1204,7 @@
       "url": "https://www.exosonic.com/post/exosonic-completes-quiet-supersonic-airliner-conceptual-review-closes-4m-seed-round",
       "date": "2022-05-06"
     },
+    "nameOriginal": "Exosonic, Inc.",
     "wikidata": "Q104855434"
   },
   {
@@ -1865,7 +1865,7 @@
   },
   {
     "source": "yc",
-    "name": "Splash Inc.",
+    "name": "Splash",
     "description": "Autonomous patrol-boats for National Security",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1d27e6c39170346215eab6057844b44c4a3fe089.png",
     "website": "https://splash9.com/",
@@ -1930,11 +1930,12 @@
       "date": "2026-10-22"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Splash Inc."
   },
   {
     "source": "yc",
-    "name": "Albacore Inc.",
+    "name": "Albacore",
     "description": "Albacore Inc. builds mass-producible long-range drone submarines.",
     "oneLiner": "Drone submarines",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/136331286874ea99fbd7e2a7b2acfee659b0c7bf.png",
@@ -1999,7 +2000,8 @@
       "date": "2025-10-16"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Albacore Inc."
   },
   {
     "source": "yc",
@@ -2436,7 +2438,7 @@
   },
   {
     "source": "yc",
-    "name": "Degla Inc",
+    "name": "Degla",
     "description": "Your intent. Onboard autonomous execution.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9b4aa40c1f823de9d3ec9a6c4b04e1e382dc5a85.png",
     "website": "https://degla.ai",
@@ -2495,7 +2497,8 @@
     "partner": "Garry Tan",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "sales@degla.ai"
+    "contactEmail": "sales@degla.ai",
+    "nameOriginal": "Degla Inc"
   },
   {
     "source": "yc",
@@ -2837,7 +2840,7 @@
   },
   {
     "source": "yc",
-    "name": "Vernius Systems, Inc.",
+    "name": "Vernius Systems",
     "description": "Mass-deployable radars for air defense",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b6b4e6b2f945df4b3400a22fc1d287a788bc4215.png",
     "website": "https://www.vernius.systems",
@@ -2906,7 +2909,8 @@
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "contact@vernius.systems"
+    "contactEmail": "contact@vernius.systems",
+    "nameOriginal": "Vernius Systems, Inc."
   },
   {
     "source": "yc",
@@ -3483,7 +3487,9 @@
     },
     "teamSize": 16,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-aldoratech",
@@ -3533,7 +3539,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-allpriv",
@@ -3581,13 +3589,32 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-01",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/allpriv/6357",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-artial",
@@ -3692,7 +3719,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamagine",
       "twitter": "https://twitter.com/beamagine",
       "facebook": "",
       "crunchbase": "",
@@ -3703,7 +3730,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@beamagine.com"
   },
   {
     "id": "catalonia-cactus",
@@ -3776,7 +3806,11 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@cactusiot.com"
   },
   {
     "id": "catalonia-durbec",
@@ -3815,7 +3849,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-emc-barcelona",
@@ -3867,7 +3903,9 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-eu-drone-port",
@@ -3909,7 +3947,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hey@eudroneport.com"
   },
   {
     "id": "catalonia-fitostinger",
@@ -3949,7 +3990,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-flockdroneart",
@@ -3979,7 +4022,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/flockdroneart",
       "twitter": "https://x.com/flockdroneart",
       "facebook": "",
       "crunchbase": "",
@@ -3990,7 +4033,9 @@
     },
     "teamSize": 14,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-fremmenn-dynamics",
@@ -4051,7 +4096,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-grasshopper-air-mobility",
@@ -4102,7 +4149,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@grasshopperairmobility.com"
   },
   {
     "id": "catalonia-insaion",
@@ -4202,7 +4252,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-ituas",
@@ -4240,7 +4292,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-kpsdrons",
@@ -4289,7 +4343,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-loop-machines",
@@ -4329,7 +4385,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/loop-machines",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4339,7 +4395,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@loop-machines.com"
   },
   {
     "id": "catalonia-magnetika",
@@ -4380,16 +4439,42 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/magnetika-tech/",
-      "twitter": "",
+      "twitter": "https://x.com/magnetika_tech",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-08",
+          "stage": "",
+          "amountEur": 200000,
+          "investors": [
+            "Crowdcube"
+          ]
+        }
+      ]
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@magnetika.tech",
+    "rounds": [
+      {
+        "date": "2023-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/magnetika/6108",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-map4climb",
@@ -4431,7 +4516,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-omniqo",
@@ -4475,7 +4562,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-palroc-labs",
@@ -4510,7 +4599,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/palroc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4520,7 +4609,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-pirineos-drone",
@@ -4554,7 +4645,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://es.linkedin.com/company/pirineos-drone-aviation",
-      "twitter": "",
+      "twitter": "https://x.com/PirineosDrone",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4563,7 +4654,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@pirineosdrone.com"
   },
   {
     "id": "catalonia-ploatech",
@@ -4612,7 +4706,10 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ploatech.com"
   },
   {
     "id": "catalonia-polarimetrics",
@@ -4657,7 +4754,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-proecoway",
@@ -4717,7 +4816,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@proecoway.com"
   },
   {
     "id": "catalonia-reinforce3d",
@@ -4757,11 +4859,39 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-03",
+          "stage": "",
+          "amountEur": 1200000,
+          "investors": [
+            "BeAble Innvierte Kets Fund FCR",
+            "Fundació Eurecat"
+          ]
+        }
+      ]
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@reinforce3d.com",
+    "rounds": [
+      {
+        "date": "2025-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "BeAble Innvierte Kets Fund FCR",
+          "Fundació Eurecat"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/tarragona/reinforce3d/6308",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-rohu-innovations",
@@ -4860,7 +4990,9 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-sustainable-agroforestry-precision-solutions",
@@ -4905,7 +5037,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-tal",

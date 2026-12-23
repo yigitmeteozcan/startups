@@ -211,6 +211,12 @@ test('rounds.json: half the size, and every link comes back as it was', () => {
   assert.equal(back[0].amountEur, 6219182);
 });
 
+test('rounds.json: rounds from elsewhere keep their address, their source and their month', () => {
+  const Rounds = require('../docs/rounds');
+  const [back] = Rounds.open(Rounds.pack([{ id: 'list-one-2026-10', date: '2026-10-01', month: true, company: 'One', country: 'Spain', city: 'Barcelona', sectors: [], stage: '', amountEur: 9e5, investors: ['Nara Capital'], url: 'https://hub.test/one', site: 'https://one.com', reportedBy: 'The Hub' }]));
+  assert.deepEqual([back.date, back.month, back.url, back.companyUrl, back.source], ['2026-10-01', true, 'https://hub.test/one', 'https://one.com', 'The Hub']);
+});
+
 test('API links: JSON from GitHub itself, feeds and CSV where they keep their type', () => {
   const meta = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '../data/meta.json'), 'utf8'));
   const links = JSON.stringify(meta).match(/https:\/\/[^"]+\/data\/[^"]+/g);

@@ -3029,7 +3029,7 @@
     "rounds": [
       {
         "date": "2024-06-27",
-        "stage": "Series A",
+        "stage": "",
         "amountEur": 10400000,
         "amountUsd": 12000000,
         "investors": [],
@@ -6296,11 +6296,9 @@
         "stage": "Series B",
         "amountEur": 34600000,
         "amountUsd": 40000000,
-        "investors": [
-          "Elad Gil"
-        ],
-        "url": "https://infisical.com/blog/series-b",
-        "by": "infisical.com"
+        "investors": [],
+        "url": "https://www.citybiz.co/article/925037/infisical-raises-40-million-series-b-at-600-million-valuation-to-expand-ai-agent-security-platform/",
+        "by": "citybiz.co"
       },
       {
         "date": "2025-06-06",
@@ -7039,7 +7037,7 @@
   },
   {
     "source": "yc",
-    "name": "DAGWorks Inc.",
+    "name": "DAGWorks",
     "description": "Open source tools & services for reliable AI Agents & AI Applications",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94a18b5c0cc3a340150d731fa97acee3a6a56ebd.png",
     "website": "https://www.dagworks.io/",
@@ -7106,7 +7104,8 @@
       "startx-dagworks-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "DAGWorks Inc."
   },
   {
     "source": "yc",
@@ -13044,7 +13043,7 @@
     "id": "indexventures-bitpay",
     "source": "indexventures",
     "name": "BitPay",
-    "description": "",
+    "description": "BitPay is the best crypto app to pay with crypto and accept crypto payments. Create a wallet to buy, store, swap and spend securely. Register as a merchant to accept crypto payments lightning fast.",
     "logo": "",
     "website": "http://bitpay.com",
     "sourceUrl": "https://www.indexventures.com/companies/bitpay/",
@@ -13069,8 +13068,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bitpay-inc-",
+      "twitter": "https://x.com/BitPay",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13078,13 +13077,15 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-cockroach-labs",
     "source": "indexventures",
     "name": "Cockroach Labs",
-    "description": "",
+    "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
     "logo": "",
     "website": "http://cockroachlabs.com",
     "sourceUrl": "https://www.indexventures.com/companies/cockroach-labs/",
@@ -13124,7 +13125,9 @@
     ],
     "sameAs": [
       "svangel-cockroach-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-codat",
@@ -13163,13 +13166,15 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-confluent",
     "source": "indexventures",
     "name": "Confluent",
-    "description": "",
+    "description": "Stream, connect, process, govern, and query real-time data with one unified, resilient, and open data streaming platform.",
     "logo": "",
     "website": "http://confluent.io",
     "sourceUrl": "https://www.indexventures.com/companies/confluent/",
@@ -13193,8 +13198,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/confluent",
+      "twitter": "https://x.com/ConfluentInc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13202,13 +13207,15 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-kong",
     "source": "indexventures",
     "name": "Kong",
-    "description": "",
+    "description": "From APIs to AI, Kong is the fabric of modern connectivity. Centralize LLM access, automate API workflows, and secure your digital ecosystem at scale.",
     "logo": "",
     "website": "http://konghq.com",
     "sourceUrl": "https://www.indexventures.com/companies/kong/",
@@ -13261,13 +13268,15 @@
     "sameAs": [
       "a16z-kong"
     ],
-    "foundersFrom": "a16z-kong"
+    "foundersFrom": "a16z-kong",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-lightning-ai",
     "source": "indexventures",
     "name": "Lightning AI",
-    "description": "",
+    "description": "Build, train and deploy your own specialized models. On-demand GPUs, clusters, AI coding agents and enterprise-grade infrastructure.",
     "logo": "",
     "website": "https://lightning.ai/",
     "sourceUrl": "https://www.indexventures.com/companies/gridai/",
@@ -13289,8 +13298,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pytorch-lightning",
+      "twitter": "https://x.com/LightningAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13303,7 +13312,10 @@
     ],
     "sameAs": [
       "svangel-lightning-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@lightning.ai"
   },
   {
     "id": "indexventures-otterize",
@@ -13339,13 +13351,16 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cyera.com"
   },
   {
     "id": "indexventures-starburst",
     "source": "indexventures",
     "name": "Starburst",
-    "description": "",
+    "description": "Starburst is the enterprise intelligence platform connecting governed enterprise data to AI agents and trusted answers, without unnecessary data movement.",
     "logo": "",
     "website": "http://starburstdata.com",
     "sourceUrl": "https://www.indexventures.com/companies/starburst/",
@@ -13364,10 +13379,71 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Justin Borgman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kamil Bajda-Pawlikowski",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Fuller",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Martin Traverso",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Dain Sundstrom",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "David Phillips",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Anu Sudarsan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Wojciech Biela",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Piotr Findeisen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Grzegorz Kokosiński",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lukasz Osipiuk",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Karol Sobczak",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/starburstdata",
+      "twitter": "https://twitter.com/starburstdata",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13375,7 +13451,16 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-starburst"
+    ],
+    "foundersFrom": "a16z-starburst",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "starburst.io"
   },
   {
     "id": "indexventures-strapi",

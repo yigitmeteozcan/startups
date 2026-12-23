@@ -4,7 +4,7 @@
 // explorer's reading pane and on startup.html.
 
 window.Profile = (() => {
-  const { h, extLink, safeUrl, euros, fmt, load, marks, toast, copy, saveButton, emailButton, logo, fitReasons } = window.UI;
+  const { h, extLink, safeUrl, euros, paid, fmt, load, marks, toast, copy, saveButton, emailButton, logo, fitReasons } = window.UI;
   const M = window.ThesisMatch;
   const F = window.StartupFind;
   const N = window.StartupNote;
@@ -25,6 +25,7 @@ window.Profile = (() => {
       c.isExit && h("span", { class: "badge b-exit" }, c.status === "public" ? "Public" : c.status === "acquired" ? "Acquired" : "Exit"),
       c.status === "inactive" && h("span", { class: "badge b-delisted" }, "Inactive"),
       c.isHiring && (jobs ? extLink(jobs, c.openRoles ? `${c.openRoles} open ${c.openRoles === 1 ? "role" : "roles"} →` : "Hiring →", { class: "badge b-hiring", title: `Open roles at ${c.name}` }) : h("span", { class: "badge b-hiring" }, "Hiring")),
+      c.notStartup && h("span", { class: "badge b-delisted", title: "In the list of its source, but not counted as a startup" }, { partner: "Partner, not a startup", fund: "Fund, not a startup" }[c.notStartup] || "Services, not a startup"),
       c.isBCorp && h("span", { class: "badge b-bcorp" }, "B Corp"),
     ].filter(Boolean);
   }
@@ -45,8 +46,8 @@ window.Profile = (() => {
   }
 
   const round = (r) => h("li", {},
-    h("b", { class: "wk-num" }, r.amountEur ? euros(r.amountEur) : "–"),
-    h("div", {}, h("div", {}, extLink(r.url, [r.stage || "Round", fmt(r.date, { day: undefined })].join(", "), { title: "Tech.eu Funding Explorer" }) || r.stage),
+    h("b", { class: "wk-num" }, paid(r) || "–"),
+    h("div", {}, h("div", {}, extLink(r.url, [r.stage || "Round", fmt(r.date, { day: undefined })].join(", "), { title: r.by || "Tech.eu Funding Explorer" }) || r.stage),
       (r.investors || []).length > 0 && h("small", {}, r.investors.flatMap((x, i) => [i ? ", " : "", h("a", { href: `investors.html?${new URLSearchParams({ q: x })}` }, x)]))));
 
   // The note is Markdown, for pasting elsewhere; here it reads as a page.
@@ -157,7 +158,7 @@ window.Profile = (() => {
         team.people.length > 0 && section(team.title, null, team.sure
           ? h("ul", { class: "people" }, team.people.map(founder))
           : h("p", { class: "p-note" }, `${team.people.length} names, without saying who founded it: ${team.people.map((f) => f.name).join(", ")}.`)),
-        (c.rounds || []).length > 0 && section("Known rounds", extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0"), h("ul", { class: "wk-list" }, c.rounds.map(round))),
+        (c.rounds || []).length > 0 && section("Known rounds", c.rounds.some((r) => !r.by) ? extLink("https://funding.tech.eu/", "Tech.eu, CC BY 4.0") : h("span", {}, [...new Set(c.rounds.map((r) => r.by))].join(", ")), h("ul", { class: "wk-list" }, c.rounds.map(round))),
         (c.milestones || []).length > 0 && section("On record", h("span", {}, "FDA, clinical studies, US grants, EU projects"), h("ul", { class: "wk-list" }, c.milestones.map((x) => h("li", {}, h("div", {}, extLink(x.url, x.title) || x.title, h("small", {}, N.stepText(x))))))),
         window.Tips && window.Tips.sometimes(["note", "byhand", "week", "founder", "mail", "pipeline"]),
         similar, investors,

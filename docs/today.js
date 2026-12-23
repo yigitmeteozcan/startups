@@ -4,7 +4,7 @@
 // in their browser (docs/follow.js).
 
 (() => {
-  const { $, h, extLink, load, euros, fmt, daysFromToday, marks, saveButton, email, emailButton, copy, toast, logo } = window.UI;
+  const { $, h, extLink, load, paid, fmt, daysFromToday, marks, saveButton, email, emailButton, copy, toast, logo } = window.UI;
   const M = window.ThesisMatch;
   const Fo = window.Follow;
   const SITE = "https://yigitmeteozcan.github.io/startups/";
@@ -34,7 +34,7 @@
 
   // ── One line ────────────────────────────────────────────────────────────────
   function headline(i) {
-    if (i.kind === "round") return [i.amountEur ? `Raised ${euros(i.amountEur)}` : "Raised a round", i.stage].filter(Boolean).join(", ");
+    if (i.kind === "round") return [paid(i) ? `Raised ${paid(i)}` : "Raised a round", i.stage].filter(Boolean).join(", ");
     if (i.kind === "startup") return `Joined ${accel(i.source)}`;
     if (i.kind === "news") return "In the news";
     return `Apply by ${fmt(i.deadline)}`;
@@ -51,7 +51,7 @@
     const press = i.kind === "news" && extLink(i.url, i.text);
     if (press) press.addEventListener("click", read);
     const people = (i.investors || []).slice(0, 5).flatMap((x, n) => [n ? ", " : "", h("a", { href: `funding.html?${new URLSearchParams({ q: x })}`, title: `Rounds with ${x}` }, x)]);
-    const source = i.kind === "round" && extLink(i.url, "Source", { "aria-label": `${i.title}: source, Tech.eu` });
+    const source = i.kind === "round" && extLink(i.url, "Source", { "aria-label": `${i.title}: source` });
     return h("article", { class: `td-item${fresh && box !== "all" ? " is-new" : ""}`, dataset: { id: i.id } },
       h("span", { class: `td-kind td-${i.kind}` }, KINDS[i.kind][0]),
       h("div", { class: "td-main" },

@@ -164,6 +164,26 @@
         "url": "https://funding.tech.eu/deals/729F6F1C-D6D6-4C0A-8FEF-7D6B055099B8"
       },
       {
+        "date": "2024-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Impulse Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2024-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2023-10-17",
         "stage": "Pre-Seed",
         "amountEur": 500000,
@@ -178,8 +198,34 @@
           "Techstars"
         ],
         "url": "https://funding.tech.eu/deals/DFC21809-F7CE-4F59-8363-58AB6F848AEB"
+      },
+      {
+        "date": "2023-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "Techstars"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pack/7429",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
   },
   {
     "source": "techstars",
@@ -4300,7 +4346,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -4882,7 +4928,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Capsule Corporation",
+    "name": "Capsule",
     "description": "Capsule corporation is an innovative start-up aiming at solving the in-space propulsion problem for Cubesats and Smallsats by offering a new water-based propulsion unit, called \"WaterCube\".",
     "logo": "",
     "website": "https://www.capsule-corp.biz",
@@ -4918,7 +4964,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "capsule-space.com"
+    "websiteMovedTo": "capsule-space.com",
+    "nameOriginal": "Capsule Corporation"
   },
   {
     "source": "plugandplay",
@@ -6953,7 +7000,7 @@
   },
   {
     "source": "cdl",
-    "name": "ORIS SRL",
+    "name": "ORIS",
     "description": "ORiS is developing laser-based wireless energy transmission technology to power satellites, lunar infrastructures and drones without requiring hardware modifications. It addresses energy constraints by offering on-demand power during eclipse periods and extended missions, where traditional solar arrays and batteries fall short. Their technology has had a successful 102m demo that increased active mission time by up to 50%.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2026/07/ORIS-CDL.jpg",
     "website": "https://www.oris-space.com/",
@@ -6975,7 +7022,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/oris-orbital-recharge-in-space",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -6988,6 +7035,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "ORIS SRL",
     "rounds": [
       {
         "date": "2026-07-21",
@@ -8284,7 +8332,7 @@
     "id": "northzone-unobravo",
     "source": "northzone",
     "name": "Unobravo",
-    "description": "",
+    "description": "Cambia prospettiva sul benessere mentale. Con Unobravo trovi lo psicologo online per te tra oltre 9500 profili. Costi accessibili. Incontro conoscitivo gratuito",
     "logo": "",
     "website": "https://www.unobravo.com/",
     "sourceUrl": "https://northzone.com/portfolio/unobravo",
@@ -8315,7 +8363,9 @@
       "country": "Italy"
     },
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "pointnine-cibando",

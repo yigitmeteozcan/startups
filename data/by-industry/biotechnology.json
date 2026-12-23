@@ -273,7 +273,7 @@
   },
   {
     "source": "yc",
-    "name": "Volta Labs, Inc.",
+    "name": "Volta Labs",
     "description": "Unlocking the utility of genomics for the world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/373e91d473569c304899f7cec638ddc0b46d10d6.png",
     "website": "http://voltalabs.com",
@@ -333,7 +333,8 @@
       "date": "2024-02-07"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Volta Labs, Inc."
   },
   {
     "source": "yc",
@@ -2582,7 +2583,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/neoplants",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -2599,7 +2600,11 @@
     "sameAs": [
       "kima-neoplants"
     ],
-    "websiteFrom": "kima-neoplants"
+    "websiteFrom": "kima-neoplants",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "neoplants.com",
+    "contactEmail": "hello@neoplants.co"
   },
   {
     "source": "ef",
@@ -5473,7 +5478,10 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@abcdx.ch"
   },
   {
     "id": "catalonia-accure-therapeutics",
@@ -5509,11 +5517,54 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-04",
+          "stage": "",
+          "amountEur": 1600000,
+          "investors": [
+            "Michael J. Fox Foundation",
+            "Fonds National de la Recherche de Luxembourg"
+          ]
+        },
+        {
+          "date": "2020-05",
+          "stage": "Series A",
+          "amountEur": 7600000,
+          "investors": [
+            "Alta Life Sciences",
+            "University of Barcelona",
+            "Patrick Aisher",
+            "CDTI Innvierte"
+          ]
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-04-07",
+        "stage": "Grant",
+        "amountEur": 1458922,
+        "investors": [
+          "Luxembourg National Research Fund (FNR)",
+          "Michael J Fox Foundation for Parkinson’s Research (MJFF)"
+        ],
+        "url": "https://funding.tech.eu/deals/ADCF358D-A19E-4C36-BF52-E921F726A78D"
+      },
+      {
+        "date": "2020-05-29",
+        "stage": "Series A",
+        "amountEur": 7600000,
+        "investors": [
+          "Alta Life Sciences"
+        ],
+        "url": "https://funding.tech.eu/deals/EA6B9EA5-C778-4D10-E301-08D91092C887"
+      }
+    ]
   },
   {
     "id": "catalonia-adacyte-therapeutics",
@@ -5594,7 +5645,9 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-adn-institut",
@@ -5669,11 +5722,34 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-02",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "GENESIS Biomed"
+          ]
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "GENESIS Biomed"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/affirma-biotech/5656",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-ahead-therapeutics",
@@ -5708,11 +5784,34 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-03",
+          "stage": "",
+          "amountEur": 1300000,
+          "investors": [
+            "Capital Cell"
+          ]
+        }
+      ]
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "Capital Cell"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/ahead-therapeutics/6331",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-albajuna-therapeutics",
@@ -5748,11 +5847,34 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2016-01",
+          "stage": "Seed",
+          "amountEur": 3800000,
+          "investors": [
+            "Grifols"
+          ]
+        }
+      ]
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 3800000,
+        "investors": [
+          "Grifols"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/albajuna-therapeutics/6323",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-algabrava",
@@ -5802,7 +5924,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@algabrava.com"
   },
   {
     "id": "catalonia-algaemicalcarbon",
@@ -6014,11 +6139,43 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-10",
+          "stage": "",
+          "amountEur": 9400000,
+          "investors": [
+            "Asabys Partners",
+            "ICF",
+            "CDTI"
+          ]
+        },
+        {
+          "date": "2024-09",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "Asabys Partners",
+            "CDTI Innvierte"
+          ]
+        },
+        {
+          "date": "2023-11",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "Asabys Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 16,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@allox.bio",
     "rounds": [
       {
         "date": "2026-10-29",
@@ -6031,6 +6188,29 @@
           "SICC Innvierte fund"
         ],
         "url": "https://funding.tech.eu/deals/6E653B0E-7EA9-44C6-B7B2-37358E6A98CA"
+      },
+      {
+        "date": "2024-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Asabys Partners",
+          "CDTI Innvierte"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/allox/7023",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Asabys Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/allox/7023",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -6112,7 +6292,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-anais-medical",
@@ -6148,10 +6330,35 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-01",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "EIT Health EV"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "EIT Health EV"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/anais-medical/5935",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-aniling",
@@ -6195,7 +6402,9 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-aortyx",
@@ -6232,7 +6441,37 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-06",
+          "stage": "",
+          "amountEur": 13800000,
+          "investors": [
+            "Ship2B Ventures",
+            "Clave Capital",
+            "EIC",
+            "Nara Capital",
+            "altres Business angels"
+          ]
+        },
+        {
+          "date": "2021-04",
+          "stage": "",
+          "amountEur": 2400000,
+          "investors": [
+            "Capital Cell platform"
+          ]
+        },
+        {
+          "date": "2019-11",
+          "stage": "",
+          "amountEur": 700000,
+          "investors": [
+            "Genesis Biomed"
+          ]
+        }
+      ]
     },
     "teamSize": 26,
     "country": "Spain",
@@ -6271,6 +6510,17 @@
           "Capital Cell"
         ],
         "url": "https://funding.tech.eu/deals/DE38FE94-A055-4AC7-E366-08D91092C887"
+      },
+      {
+        "date": "2019-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 700000,
+        "investors": [
+          "Genesis Biomed"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/aortyx/4623",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
     "milestones": [
@@ -6314,16 +6564,57 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/aptadel-therapeutics/",
-      "twitter": "",
+      "twitter": "https://x.com/aptadel",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-03",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Newsight Tech Angels"
+          ]
+        },
+        {
+          "date": "2021-01",
+          "stage": "",
+          "amountEur": 1700000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@aptadeltx.com",
+    "rounds": [
+      {
+        "date": "2026-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Newsight Tech Angels"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/aptadel-therapeutics/5250",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1700000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/aptadel-therapeutics/5250",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-atg-therapeutics",
@@ -6361,11 +6652,40 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-07",
+          "stage": "",
+          "amountEur": 600000,
+          "investors": [
+            "Inveniam",
+            "WA4STEAM",
+            "Blue Goose Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [
+          "Inveniam",
+          "WA4STEAM",
+          "Blue Goose Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/atg-therapeutics/6293",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-avatar-cognition",
@@ -6408,11 +6728,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2019-07",
+          "stage": "Seed",
+          "amountEur": 1000000,
+          "investors": [
+            "Pere Valles"
+          ]
+        }
+      ]
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2019-07-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Pere Valles"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/avatar-cognition/5104",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-b-zeos",
@@ -6456,7 +6801,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-bavel",
@@ -6500,7 +6847,10 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@bavel.health"
   },
   {
     "id": "catalonia-bechained",
@@ -6564,7 +6914,9 @@
     ],
     "sameAs": [
       "techstars-bechained"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-becrit",
@@ -6603,12 +6955,14 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-bioduct-s-l",
     "source": "catalonia",
-    "name": "Bioduct S.L.",
+    "name": "Bioduct",
     "description": "Manufacture of ventilation and air conditioning ducts; fungicidal, biocidal and bactericidal treatment based on biocidal paint with nanoparticles and UV-C lights.",
     "logo": "",
     "website": "https://www.bioduct.com/",
@@ -6643,7 +6997,8 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Bioduct S.L."
   },
   {
     "id": "catalonia-bioeclosion",
@@ -6686,11 +7041,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-05",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "MassChallenge"
+          ]
+        }
+      ]
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "MassChallenge"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/bioeclosion/4167",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-biofreshtec",
@@ -6730,7 +7110,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@biofresh.tech"
   },
   {
     "id": "catalonia-biointaxis",
@@ -6767,11 +7150,57 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-05",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "CDTI",
+            "Nara Capital"
+          ]
+        },
+        {
+          "date": "2021-11",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Capital Cell"
+          ]
+        }
+      ]
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "CDTI",
+          "Nara Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/biointaxis/5105",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Capital Cell"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/biointaxis/5105",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-biom",
@@ -6808,11 +7237,32 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-11",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Swanlaab Venture Factory",
+            "Beable Capital"
+          ]
+        },
+        {
+          "date": "2025-05",
+          "stage": "",
+          "amountEur": 800000,
+          "investors": [
+            "BeAble Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-biophenolics",
@@ -6854,7 +7304,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-biopolimeros-naturales",
@@ -6899,7 +7351,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-biotech-tricopharming",
@@ -6939,7 +7393,9 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-blauver",
@@ -6982,7 +7438,10 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@blauver.com"
   },
   {
     "id": "catalonia-blb",
@@ -7012,7 +7471,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/liverbio",
       "facebook": "",
       "crunchbase": ""
     },
@@ -7021,7 +7480,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-blueberry-dx",
@@ -7072,7 +7533,7 @@
   {
     "id": "catalonia-bluegreen-vision-s-l",
     "source": "catalonia",
-    "name": "Bluegreen Vision S.L.",
+    "name": "Bluegreen Vision",
     "description": "BlueGreen Vision develops environmental biotechnology and digital solutions to regenerate marine ecosystems in port environments. Through BlueGreen Regeneration, we restore sediment quality, biodiversity and ecosystem health. BlueGreen Data provides real-time environmental monitoring and data intelligence. Together, these solutions help ports and maritime operators improve water quality, reduce pollution, demonstrate measurable impact and meet ESG requirements.",
     "logo": "",
     "website": "https://www.bluegreenv.com/",
@@ -7116,7 +7577,8 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Bluegreen Vision S.L."
   },
   {
     "id": "catalonia-blueoceanutrition",
@@ -7154,7 +7616,10 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "amar81.com"
   },
   {
     "id": "catalonia-brainfocus-labs",
@@ -7186,7 +7651,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/brainfocus",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -7196,7 +7661,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@brainfocus.tech"
   },
   {
     "id": "catalonia-brainomega",
@@ -7238,7 +7706,10 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@brainomega.ai"
   },
   {
     "id": "catalonia-bsure-medical",
@@ -7279,7 +7750,10 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@bsuremedical.com"
   },
   {
     "id": "catalonia-bytc-byotic",
@@ -7361,7 +7835,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-cannabity",
@@ -7437,11 +7913,68 @@
       "person": "https://www.linkedin.com/in/joan-bertran-llavina-3283a328"
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2020-11",
+          "stage": "",
+          "amountEur": 600000,
+          "investors": [
+            "Capital Cell"
+          ]
+        },
+        {
+          "date": "2018-09",
+          "stage": "",
+          "amountEur": 700000,
+          "investors": []
+        },
+        {
+          "date": "2016-05",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "Crowd-Funding Investors"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2020-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [
+          "Capital Cell"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/cebiotex/689",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2018-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 700000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/cebiotex/689",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2016-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "Crowd-Funding Investors"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/cebiotex/689",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-cellflow",
@@ -7482,7 +8015,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-chromessence",
@@ -7521,7 +8056,9 @@
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-colorsensing",
@@ -7603,7 +8140,41 @@
       "person": "https://www.linkedin.com/in/fabregajordi/"
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-09",
+          "stage": "",
+          "amountEur": 3100000,
+          "investors": [
+            "CDTI Innvierte",
+            "Inveready",
+            "Clave Capital",
+            "Prous Institute for Biomedical Research"
+          ]
+        },
+        {
+          "date": "2023-06",
+          "stage": "",
+          "amountEur": 200000,
+          "investors": [
+            "Prous Institute for Biomedical Research",
+            "Inveready",
+            "CDTI"
+          ]
+        },
+        {
+          "date": "2020-09",
+          "stage": "",
+          "amountEur": 1700000,
+          "investors": [
+            "Inveready",
+            "CDTI",
+            "David Prous",
+            "Josep Prous"
+          ]
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
@@ -7627,6 +8198,19 @@
           "Prous Institute for Biomedical Research"
         ],
         "url": "https://funding.tech.eu/deals/BCC6CE47-CFCD-4C16-8F08-B7084FC07658"
+      },
+      {
+        "date": "2023-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "Prous Institute for Biomedical Research",
+          "Inveready",
+          "CDTI"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/connecta-therapeutics/5789",
+        "by": "Barcelona & Catalonia Startup Hub"
       },
       {
         "date": "2020-10-07",
@@ -7785,7 +8369,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-d-sight",
@@ -7820,11 +8406,53 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-03",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Clave Capital"
+          ]
+        },
+        {
+          "date": "2023-05",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Clave Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Clave Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/d-sight/6082",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Clave Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/d-sight/6082",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-dekapenta",
@@ -7863,7 +8491,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-delbios-pharmaceuticals",
@@ -7902,7 +8532,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-devshealth",
@@ -7983,7 +8615,10 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@disrupttherapeutics.com"
   },
   {
     "id": "catalonia-dryox-health",
@@ -8023,7 +8658,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dryoxhealth.com"
   },
   {
     "id": "catalonia-elem",
@@ -8063,11 +8701,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-12",
+          "stage": "",
+          "amountEur": 1200000,
+          "investors": [
+            "Oracle"
+          ]
+        }
+      ]
     },
     "teamSize": 25,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Oracle"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/elem/5547",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-endolipid",
@@ -8106,11 +8769,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-12",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Capital Cell"
+          ]
+        }
+      ]
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Capital Cell"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/endolipid/5668",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-eoxsense",
@@ -8151,11 +8839,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-04",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Grow Ventures"
+          ]
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Grow Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/tarragona/eoxsense/5795",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-esencia-foods",
@@ -8197,7 +8910,17 @@
       "person": "https://linkedin.com/in/company/esenciafoods"
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-10",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Big Idea Ventures"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
@@ -8208,7 +8931,20 @@
       "plugandplay-esencia-foods"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2023-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Big Idea Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/esencia-foods/6368",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-fawe",
@@ -8239,7 +8975,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/faweofficial",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8249,7 +8985,9 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-fecundis",
@@ -8286,10 +9024,24 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-10",
+          "stage": "",
+          "amountEur": 2400000,
+          "investors": [
+            "DuneGlass Capital",
+            "Zentynel Frontier Investments",
+            "GRIDX"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-fertile-chip",
@@ -8328,7 +9080,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@fertiliberica.es"
   },
   {
     "id": "catalonia-fingerclik",
@@ -8359,7 +9114,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fingerclik-sl",
       "twitter": "",
       "facebook": "",
       "crunchbase": "",
@@ -8370,7 +9125,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-flavii",
@@ -8410,7 +9167,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-flomics",
@@ -8449,11 +9208,74 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-03",
+          "stage": "",
+          "amountEur": 1100000,
+          "investors": [
+            "Decelera Ventures",
+            "Histemi Inversiones",
+            "Instituto Oncológico Doctor Rosell"
+          ]
+        },
+        {
+          "date": "2022-04",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Arcano Partners",
+            "Busness angels"
+          ]
+        },
+        {
+          "date": "2020-11",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 21,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [
+          "Decelera Ventures",
+          "Histemi Inversiones",
+          "Instituto Oncológico Doctor Rosell"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/flomics/4412",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Arcano Partners",
+          "Busness angels"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/flomics/4412",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/flomics/4412",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-freeox-biotech",
@@ -8488,11 +9310,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-06",
+          "stage": "Seed",
+          "amountEur": 1500000,
+          "investors": [
+            "NeuroTechnology Investors"
+          ]
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-06-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 1500000,
+        "investors": [
+          "NeuroTechnology Investors"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/freeox-biotech/4162",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-gat-biosciences",
@@ -8572,7 +9419,31 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-06",
+          "stage": "",
+          "amountEur": 7000000,
+          "investors": [
+            "Shilpa Biologicals"
+          ]
+        },
+        {
+          "date": "2020-11",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": []
+        },
+        {
+          "date": "2020-07",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Fundacion Botin"
+          ]
+        }
+      ]
     },
     "teamSize": 12,
     "country": "Spain",
@@ -8601,6 +9472,26 @@
           "EIC Accelerator"
         ],
         "url": "https://funding.tech.eu/deals/731777D0-96E4-499D-8F41-D30455DD32F9"
+      },
+      {
+        "date": "2020-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gate2brain/5007",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Fundacion Botin"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gate2brain/5007",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
     "milestones": [
@@ -8617,7 +9508,7 @@
   {
     "id": "catalonia-gemma-s-dream-barcelona",
     "source": "catalonia",
-    "name": "Gemma's Dream Barcelona",
+    "name": "Gems Beauty Lab",
     "description": "Gems Beauty Lab, created by beauty veteran Gemma Prudencio, reimagines skincare through science, personalization and holistic wellness. The brand formulates high-tech serums and boosters with potent active ingredients and offers bespoke treatments that combine emotional well-being and sustainable self-care.",
     "logo": "",
     "website": "https://gemsbeautylab.com",
@@ -8656,7 +9547,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Gemma's Dream Barcelona"
   },
   {
     "id": "catalonia-goo-apps",
@@ -8716,7 +9610,9 @@
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-grillco",
@@ -8760,7 +9656,9 @@
     },
     "teamSize": 14,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-gyala-therapeutics",
@@ -8795,11 +9693,59 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-09",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Invivo Partners",
+            "Nara Capital"
+          ]
+        },
+        {
+          "date": "2024-09",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Nara Capital",
+            "CDTI Innvierte"
+          ]
+        }
+      ]
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Invivo Partners",
+          "Nara Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gyala-therapeutics/5095",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2024-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Nara Capital",
+          "CDTI Innvierte"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gyala-therapeutics/5095",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-hemostatics",
@@ -8838,7 +9784,9 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-heura-foods",
@@ -8875,11 +9823,175 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-05",
+          "stage": "",
+          "amountEur": 20000000,
+          "investors": [
+            "Banc Europeu d'inversions"
+          ]
+        },
+        {
+          "date": "2024-02",
+          "stage": "",
+          "amountEur": 40000000,
+          "investors": [
+            "Crowdcube",
+            "Upfield",
+            "European Circular Bioeconomy Fund"
+          ]
+        },
+        {
+          "date": "2023-05",
+          "stage": "",
+          "amountEur": 3400000,
+          "investors": [
+            "Crowdcube"
+          ]
+        },
+        {
+          "date": "2022-10",
+          "stage": "",
+          "amountEur": 20000000,
+          "investors": [
+            "Unovis Asset Management",
+            "Sergi Roberto",
+            "David Broncano",
+            "Ricky Rubio",
+            "Sergi Busquets"
+          ]
+        },
+        {
+          "date": "2022-04",
+          "stage": "",
+          "amountEur": 4500000,
+          "investors": [
+            "Crowdcube"
+          ]
+        },
+        {
+          "date": "2021-06",
+          "stage": "",
+          "amountEur": 16000000,
+          "investors": [
+            "Impact Fooding"
+          ]
+        },
+        {
+          "date": "2020-05",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "Michiel VAN Deursen",
+            "New Crop Capital"
+          ]
+        },
+        {
+          "date": "2020-02",
+          "stage": "",
+          "amountEur": 200000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 97,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-05-12",
+        "stage": "Debt",
+        "amountEur": 20000000,
+        "investors": [
+          "European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/392453A3-6A30-44F5-BE8F-79862E55E4C1"
+      },
+      {
+        "date": "2024-02-06",
+        "stage": "Series B",
+        "amountEur": 40000000,
+        "investors": [
+          "European Circular Bioeconomy Fund (ECBF VC)",
+          "New Tree Impact",
+          "Unovis Asset Management",
+          "Upfield"
+        ],
+        "url": "https://funding.tech.eu/deals/6D8772BA-7F62-47A7-85BE-1EC79F27AFAE"
+      },
+      {
+        "date": "2023-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3400000,
+        "investors": [
+          "Crowdcube"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/heura-foods/4299",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-10-25",
+        "stage": "Debt",
+        "amountEur": 20000000,
+        "investors": [
+          "David Broncano",
+          "Ricky Rubio",
+          "Sergi Roberto",
+          "Sergio Busquets",
+          "Unovis Asset Management"
+        ],
+        "url": "https://funding.tech.eu/deals/C2E2B997-D6F6-462E-8674-DE03A4AA49C1"
+      },
+      {
+        "date": "2022-04-14",
+        "stage": "Crowdfunding",
+        "amountEur": 4000000,
+        "investors": [
+          "Equity for Good Rebels"
+        ],
+        "url": "https://funding.tech.eu/deals/2ED5F6F1-C409-4256-A87B-F96621EBD541"
+      },
+      {
+        "date": "2021-07-01",
+        "stage": "",
+        "amountEur": 16000000,
+        "investors": [
+          "Impact Fooding"
+        ],
+        "url": "https://funding.tech.eu/deals/70E2DC2C-2C20-495A-A3DD-E4038B0C70FB"
+      },
+      {
+        "date": "2021-06-03",
+        "stage": "Crowdfunding",
+        "amountEur": 4000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/0349A30F-4C55-40CE-873A-02E40DCE98C0"
+      },
+      {
+        "date": "2020-10-14",
+        "stage": "",
+        "amountEur": 2700000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/4881CDB9-0859-4AB3-F001-08D91092C887"
+      },
+      {
+        "date": "2020-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Michiel VAN Deursen",
+          "New Crop Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/heura-foods/4299",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-huella-cafe",
@@ -8923,7 +10035,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-iberinsect",
@@ -8970,7 +10084,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@iberinsect.com"
   },
   {
     "id": "catalonia-idp-pharma-idp-pharma-com",
@@ -9006,13 +10123,49 @@
       "person": "https://www.linkedin.com/in/santiago-esteban-martin-38ba6096"
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2016-05",
+          "stage": "",
+          "amountEur": 1400000,
+          "investors": []
+        },
+        {
+          "date": "2015-06",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 4,
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
       "catalonia-idp-pharma-idp-pharma-com-2"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2016-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1400000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/idp-pharma/1835",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2015-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/idp-pharma/1835",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
     ]
   },
   {
@@ -9050,12 +10203,48 @@
       "person": "https://www.linkedin.com/in/santiago-esteban-martin-38ba6096"
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2016-05",
+          "stage": "Seed",
+          "amountEur": 1400000,
+          "investors": []
+        },
+        {
+          "date": "2015-06",
+          "stage": "Seed",
+          "amountEur": 100000,
+          "investors": []
+        }
+      ]
     },
     "country": "Spain",
     "alsoIn": [],
     "sameAs": [
       "catalonia-idp-pharma-idp-pharma-com"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2016-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1400000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/idp-pharma/1835",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2015-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/idp-pharma/1835",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
     ]
   },
   {
@@ -9102,7 +10291,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ilerlab.com"
   },
   {
     "id": "catalonia-imidomics",
@@ -9139,10 +10331,39 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-07",
+          "stage": "",
+          "amountEur": 15000000,
+          "investors": [
+            "Bristol-Myers Squibb",
+            "Tao Capital Partners",
+            "DNS Capital",
+            "The Pritzker Organization"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Bristol-Myers Squibb",
+          "Tao Capital Partners",
+          "DNS Capital",
+          "The Pritzker Organization"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/imidomics/6343",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-innervapharma",
@@ -9177,10 +10398,35 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-10",
+          "stage": "",
+          "amountEur": 2300000,
+          "investors": [
+            "Inveready"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2300000,
+        "investors": [
+          "Inveready"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/innervapharma/7200",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-kintsugi",
@@ -9215,11 +10461,61 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-11",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Capital Cell",
+            "Women Angels for Steam"
+          ]
+        },
+        {
+          "date": "2020-06",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": []
+        },
+        {
+          "date": "2020-06",
+          "stage": "Grant",
+          "amountEur": null,
+          "investors": [
+            "EIT Health E. V."
+          ]
+        }
+      ]
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Capital Cell",
+          "Women Angels for Steam"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/kintsugi/5505",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/kintsugi/5505",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-koa-biotech",
@@ -9263,11 +10559,38 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-02",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Swanlaab",
+            "Faber",
+            "Fund F"
+          ]
+        }
+      ]
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-02-06",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Faber",
+          "Fund-F",
+          "Swanlaab Innvierte Agrifood-Tech"
+        ],
+        "url": "https://funding.tech.eu/deals/33DACF85-76E0-487B-91B2-203633596BE5"
+      }
+    ]
   },
   {
     "id": "catalonia-kvasar",
@@ -9315,7 +10638,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kvasar.tech"
   },
   {
     "id": "catalonia-lamixtura-natural-skincare",
@@ -9355,7 +10681,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-leukos-biotech",
@@ -9390,11 +10718,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2016-09",
+          "stage": "",
+          "amountEur": 3500000,
+          "investors": [
+            "Inveready"
+          ]
+        }
+      ]
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2016-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3500000,
+        "investors": [
+          "Inveready"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/leukos-biotech/1805",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-livefresh",
@@ -9442,7 +10795,10 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@livefresh.org"
   },
   {
     "id": "catalonia-loop-dx",
@@ -9483,11 +10839,55 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-09",
+          "stage": "",
+          "amountEur": 5000000,
+          "investors": []
+        },
+        {
+          "date": "2023-03",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Capital Cell",
+            "Cardiolink Group",
+            "NextGenerationEU"
+          ]
+        }
+      ]
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/loop-dx/5123",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Capital Cell",
+          "Cardiolink Group",
+          "NextGenerationEU"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/loop-dx/5123",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-madeofgenes",
@@ -9531,7 +10931,9 @@
     },
     "teamSize": 12,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-medypsi",
@@ -9622,7 +11024,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-methinks-software",
@@ -9664,7 +11068,25 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-11",
+          "stage": "",
+          "amountEur": 2500000,
+          "investors": [
+            "EIC Fund"
+          ]
+        },
+        {
+          "date": "2020-08",
+          "stage": "",
+          "amountEur": 1800000,
+          "investors": [
+            "Nina Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 21,
     "country": "Spain",
@@ -9697,6 +11119,17 @@
           "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/C34B14FB-45FC-401C-B3C9-0A3FD9CC6368"
+      },
+      {
+        "date": "2020-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1800000,
+        "investors": [
+          "Nina Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/methinks-software/4172",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ],
     "milestones": [
@@ -9797,7 +11230,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/mitlab-sl/",
-      "twitter": "",
+      "twitter": "https://x.com/mitlab_sl",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9806,7 +11239,9 @@
     },
     "teamSize": 14,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-molecular-gate",
@@ -9841,11 +11276,39 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-03",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "CDTI Innvierte",
+            "BeAble Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@molecular-gate.com",
+    "rounds": [
+      {
+        "date": "2026-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "CDTI Innvierte",
+          "BeAble Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/molecular-gate/7489",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-muvity",
@@ -9887,7 +11350,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-nano1health",
@@ -9931,7 +11396,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@nano1health.com"
   },
   {
     "id": "catalonia-nanobots-tx",
@@ -9966,11 +11434,57 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-12",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Acció",
+            "Associació Espanyola contra el Càncer"
+          ]
+        },
+        {
+          "date": "2023-09",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Bstartup"
+          ]
+        }
+      ]
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Acció",
+          "Associació Espanyola contra el Càncer"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nanobots-tx/6139",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Bstartup"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nanobots-tx/6139",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-nanodecal",
@@ -10002,7 +11516,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nanodecal/",
-      "twitter": "",
+      "twitter": "https://x.com/nanodecal",
       "facebook": "",
       "crunchbase": ""
     },
@@ -10011,7 +11525,9 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-nanoligent",
@@ -10046,11 +11562,86 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-10",
+          "stage": "Early VC",
+          "amountEur": 12000000,
+          "investors": [
+            "EIT Health",
+            "Italian Angels for Growth",
+            "AVANTECA Partners",
+            "Autonomous University of Barcelona",
+            "Sant Pau Research Institute",
+            "i&i Biotech Fund",
+            "Michele Marzola",
+            "Nanolinvest",
+            "Inveready",
+            "CDTI Innvierte",
+            "Clave Capital"
+          ]
+        },
+        {
+          "date": "2022-09",
+          "stage": "",
+          "amountEur": 2800000,
+          "investors": [
+            "i&i Biotech Fund"
+          ]
+        },
+        {
+          "date": "2022-02",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Italian Angels for Growth",
+            "AVANTECA Partners",
+            "Nanolinvest"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-10-10",
+        "stage": "",
+        "amountEur": 12000000,
+        "investors": [
+          "Biotech IV fund",
+          "CDTI",
+          "Clave Capital",
+          "Inveready"
+        ],
+        "url": "https://funding.tech.eu/deals/C0640F10-DEB2-4082-B5F2-CCE863E59331"
+      },
+      {
+        "date": "2022-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2800000,
+        "investors": [
+          "i&i Biotech Fund"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nanoligent/5185",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-02-04",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "AVANTECA Partners",
+          "Italian Angels for Growth (IAG)"
+        ],
+        "url": "https://funding.tech.eu/deals/37BFC0C2-EA89-470B-B1B6-B657568CA546"
+      }
+    ]
   },
   {
     "id": "catalonia-nawicosmetics",
@@ -10091,7 +11682,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@nawicosmetics.com"
   },
   {
     "id": "catalonia-nema-health",
@@ -10127,10 +11721,41 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-03",
+          "stage": "",
+          "amountEur": 700000,
+          "investors": [
+            "BCN Peptides",
+            "Economistes Ban",
+            "MedAngel",
+            "CDTI"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 700000,
+        "investors": [
+          "BCN Peptides",
+          "Economistes Ban",
+          "MedAngel",
+          "CDTI"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/lleida/nema-health/6707",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-nextreef",
@@ -10179,7 +11804,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@nextreefecosystems.com"
   },
   {
     "id": "catalonia-nocturna",
@@ -10211,7 +11839,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/nocturnatx/",
-      "twitter": "",
+      "twitter": "https://x.com/nocturnatx",
       "facebook": "",
       "crunchbase": ""
     },
@@ -10220,7 +11848,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-novameat",
@@ -10267,7 +11897,45 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-09",
+          "stage": "",
+          "amountEur": 17400000,
+          "investors": [
+            "Sofinnova Partners",
+            "Forbion",
+            "Unovis Asset Management"
+          ]
+        },
+        {
+          "date": "2022-02",
+          "stage": "",
+          "amountEur": 6000000,
+          "investors": [
+            "Rubio Impact Ventures",
+            "Unovis Asset Management",
+            "Praesidium"
+          ]
+        },
+        {
+          "date": "2021-01",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "NEOTEC Capital Riesgo"
+          ]
+        },
+        {
+          "date": "2019-09",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "New Crop Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 42,
     "country": "Spain",
@@ -10306,6 +11974,28 @@
           "VU Venture Partners"
         ],
         "url": "https://funding.tech.eu/deals/0F2087E3-A7A7-4632-A08B-EB2A556A32C3"
+      },
+      {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "NEOTEC Capital Riesgo"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/novameat/4597",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2019-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "New Crop Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/novameat/4597",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -10344,11 +12034,88 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-12",
+          "stage": "",
+          "amountEur": 2700000,
+          "investors": [
+            "State Research Agency"
+          ]
+        },
+        {
+          "date": "2025-05",
+          "stage": "",
+          "amountEur": 1800000,
+          "investors": [
+            "Sofinnova Partners",
+            "CDTI Innvierte"
+          ]
+        },
+        {
+          "date": "2023-06",
+          "stage": "",
+          "amountEur": 12000000,
+          "investors": [
+            "Sofinnova Partners",
+            "Asabys Partners"
+          ]
+        },
+        {
+          "date": "2023-03",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "CDTI",
+            "Asabys Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 20,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@nuagetx.com",
+    "rounds": [
+      {
+        "date": "2025-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2700000,
+        "investors": [
+          "State Research Agency"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nuage-therapeutics/5577",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2025-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1800000,
+        "investors": [
+          "Sofinnova Partners",
+          "CDTI Innvierte"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nuage-therapeutics/5577",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 12000000,
+        "investors": [
+          "Sofinnova Partners",
+          "Asabys Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/nuage-therapeutics/5577",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-ocean-ecostructures",
@@ -10380,17 +12147,91 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/ocean-ecostructures",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-06",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Ship2B Ventures",
+            "Seven Seas",
+            "Inclimo Tech fund"
+          ]
+        },
+        {
+          "date": "2025-06",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Seven Seas Investment Fund"
+          ]
+        },
+        {
+          "date": "2024-06",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "Elewit"
+          ]
+        },
+        {
+          "date": "2023-11",
+          "stage": "",
+          "amountEur": 1600000,
+          "investors": [
+            "Bstartup10",
+            "Ship2b ventures",
+            "Inclimo",
+            "Climate tech fund"
+          ]
+        }
+      ]
     },
     "teamSize": 18,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Seven Seas Capital fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3C8EA2FE-1D3C-427E-A59B-CED949B086B5"
+      },
+      {
+        "date": "2024-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Elewit"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/ocean-ecostructures/5189",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-11-23",
+        "stage": "",
+        "amountEur": 1600000,
+        "investors": [
+          "BStartup",
+          "Inclimo Climate Tech Fund",
+          "Ship2B Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8337914B-BE06-4CC5-BF0D-A1DAC2B75107"
+      }
+    ]
   },
   {
     "id": "catalonia-olobion",
@@ -10442,7 +12283,9 @@
     },
     "teamSize": 12,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-omica-biomed",
@@ -10481,7 +12324,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@omicabiomed.com"
   },
   {
     "id": "catalonia-ona-therapeutics",
@@ -10512,16 +12358,46 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/company/ona-therapeutics/",
-      "twitter": "",
+      "twitter": "https://x.com/onatherapeutics",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-06",
+          "stage": "",
+          "amountEur": 74200000,
+          "investors": [
+            "Columbus Venture Partners",
+            "Merieux Equity",
+            "Cofides",
+            "Korys",
+            "Asabys",
+            "Alta Life Science",
+            "Bpifrance",
+            "Ysios Capital"
+          ]
+        },
+        {
+          "date": "2020-06",
+          "stage": "",
+          "amountEur": 30000000,
+          "investors": [
+            "Asabys Partners",
+            "Alta LS",
+            "Ysios Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 22,
     "country": "Spain",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ona-therapeutics.com",
     "rounds": [
       {
         "date": "2026-06-04",
@@ -10588,7 +12464,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@oncoheroes.com"
   },
   {
     "id": "catalonia-onecareai",
@@ -10631,7 +12510,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@onecareai.com"
   },
   {
     "id": "catalonia-onechain-immunotherapeutics",
@@ -10667,11 +12549,44 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-06",
+          "stage": "",
+          "amountEur": 6700000,
+          "investors": [
+            "Clave Capital",
+            "Invivo Ventures",
+            "Nara Capital",
+            "Josep Carreras Leukaemia Research Institute",
+            "Center for Technological Development",
+            "Innovation"
+          ]
+        }
+      ]
     },
     "teamSize": 15,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 6700000,
+        "investors": [
+          "Clave Capital",
+          "Invivo Ventures",
+          "Nara Capital",
+          "Josep Carreras Leukaemia Research Institute",
+          "Center for Technological Development",
+          "Innovation"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/onechain-immunotherapeutics/5373",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-oniria-therapeutics",
@@ -10707,16 +12622,73 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-01",
+          "stage": "Seed",
+          "amountEur": 3100000,
+          "investors": [
+            "University of Barcelona",
+            "Vall d'Hebron Institute of Oncology",
+            "Fundacion Botin",
+            "Sabadell BStartup",
+            "EIT Health",
+            "AECC"
+          ]
+        },
+        {
+          "date": "2023-05",
+          "stage": "",
+          "amountEur": 1300000,
+          "investors": [
+            "BStartUp10",
+            "Fundacion Botin"
+          ]
+        }
+      ]
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@oniriatherapeutics.com",
+    "rounds": [
+      {
+        "date": "2024-01-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 3100000,
+        "investors": [
+          "University of Barcelona",
+          "Vall d'Hebron Institute of Oncology",
+          "Fundacion Botin",
+          "Sabadell BStartup",
+          "EIT Health",
+          "AECC"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/oniria-therapeutics/5947",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "BStartUp10",
+          "Fundacion Botin"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/oniria-therapeutics/5947",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-organaid-holdings-s-l",
     "source": "catalonia",
-    "name": "Organaid Holdings S.L.",
+    "name": "Organaid Holdings",
     "description": "OrganAID is a lab-based biotech initiative dedicated to provide personalized drug efficiency predictions by using a propietary multi-step AI analysis (selection-toxicity-efficacy) in patient-derived organoids",
     "logo": "",
     "website": "https://organaid.eu/",
@@ -10753,7 +12725,11 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@organaid.eu",
+    "nameOriginal": "Organaid Holdings S.L."
   },
   {
     "id": "catalonia-orikine-bio",
@@ -10788,10 +12764,61 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-02",
+          "stage": "",
+          "amountEur": 2800000,
+          "investors": [
+            "CDTI",
+            "AdBio partners",
+            "Asabys Partners"
+          ]
+        },
+        {
+          "date": "2023-07",
+          "stage": "",
+          "amountEur": 5500000,
+          "investors": [
+            "Asabys Partners",
+            "AdBio partners"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@orikine.bio",
+    "rounds": [
+      {
+        "date": "2026-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2800000,
+        "investors": [
+          "CDTI",
+          "AdBio partners",
+          "Asabys Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/orikine-bio/6211",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 5500000,
+        "investors": [
+          "Asabys Partners",
+          "AdBio partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/orikine-bio/6211",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-oriva-therapeutics",
@@ -10879,7 +12906,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-paperdrop",
@@ -10949,7 +12978,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/perdigo",
       "twitter": "",
       "facebook": "",
       "crunchbase": "",
@@ -10960,7 +12989,10 @@
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@perdigo.com"
   },
   {
     "id": "catalonia-phoenix-foods",
@@ -10998,11 +13030,25 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-12",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "EconomistesBAN",
+            "Acció",
+            "ENISA"
+          ]
+        }
+      ]
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-planet-biotech",
@@ -11041,7 +13087,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@planet-biotech.com"
   },
   {
     "id": "catalonia-plasmongel",
@@ -11080,7 +13129,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@plasmonco.com"
   },
   {
     "id": "catalonia-point-pressure-sura",
@@ -11122,7 +13174,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-polar-nanopharma",
@@ -11163,7 +13217,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@mail.polarnanopharma.com"
   },
   {
     "id": "catalonia-poseidona",
@@ -11208,11 +13265,63 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-03",
+          "stage": "",
+          "amountEur": 1100000,
+          "investors": [
+            "Faber",
+            "Dozen Investments",
+            "Sprout & About",
+            "Proveg Internationa",
+            "WA4STEAM"
+          ]
+        },
+        {
+          "date": "2023-09",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "ProVeg Incubator"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [
+          "Faber",
+          "Dozen Investments",
+          "Sprout & About",
+          "Proveg Internationa",
+          "WA4STEAM"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/poseidona/6411",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ProVeg Incubator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/poseidona/6411",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-proecoway",
@@ -11272,7 +13381,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@proecoway.com"
   },
   {
     "id": "catalonia-projecte-orbita",
@@ -11354,7 +13466,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-qrem",
@@ -11435,7 +13549,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/qualud/",
-      "twitter": "",
+      "twitter": "https://x.com/Qualud_Health",
       "facebook": "",
       "crunchbase": ""
     },
@@ -11444,12 +13558,14 @@
     },
     "teamSize": 25,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-readycell",
     "source": "catalonia",
-    "name": "Readycell",
+    "name": "MedTech Barcelona",
     "description": "MedTech Barcelona is a biotechnology company specializing in the development and commercialization of advanced in vitro cell-based solutions for pharmaceutical research, drug discovery, and preclinical testing. Owned by Leitat, the company develops ready-to-use cell culture assays, customized cellular models, and proprietary room-temperature cell transportation technologies to support drug efficacy, toxicity, permeability, and transporter studies.",
     "logo": "",
     "website": "https://medtechbcn.com/",
@@ -11483,7 +13599,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Readycell"
   },
   {
     "id": "catalonia-real-deal-milk",
@@ -11523,11 +13642,32 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-04",
+          "stage": "Early VC",
+          "amountEur": 2000000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "Early VC",
+        "amountEur": 2000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/real-deal-milk/5658",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-reconversion-circular",
@@ -11572,7 +13712,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-redbeat",
@@ -11621,7 +13763,7 @@
   {
     "id": "catalonia-renalyse-creatsens-com",
     "source": "catalonia",
-    "name": "Renalyse",
+    "name": "CreatSens Health",
     "description": "CreatSens Health S.L is a spin-off from Universitat Rovira i Virgili (URV) working on improving the management of chronic kidney disease (CKD) by delivering diagnostic tools to help the healthcare system and better manage the information generated in the primary care centers, doctor's office or patient's home.",
     "logo": "",
     "website": "https://creatsens.com/",
@@ -11653,10 +13795,40 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-10",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Eureka",
+            "Genesis Biomed",
+            "Mind The Gap"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Renalyse",
+    "rounds": [
+      {
+        "date": "2023-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Eureka",
+          "Genesis Biomed",
+          "Mind The Gap"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/tarragona/renalyse/4586",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-retinset",
@@ -11695,7 +13867,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@retinset.com"
   },
   {
     "id": "catalonia-ridu",
@@ -11772,15 +13947,59 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-10",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "Barça Innovation Hub"
+          ]
+        },
+        {
+          "date": "2022-10",
+          "stage": "",
+          "amountEur": 600000,
+          "investors": [
+            "Capital Cell"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Barça Innovation Hub"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/rimbarlat/5928",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [
+          "Capital Cell"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/rimbarlat/5928",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-roka-smart-uv",
     "source": "catalonia",
-    "name": "Roka Smart UV",
+    "name": "Roka Furadada",
     "description": "Roka Furadada is a Deep Tech start-up with the mission to reduce the incidence of skin cancer and other skin diseases related to UV radiation through research, development, production and sales of highly efficient active ingredients, with low toxicological and environmental impact.",
     "logo": "",
     "website": "https://rokafuradada.com/",
@@ -11814,11 +14033,71 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-01",
+          "stage": "",
+          "amountEur": 2300000,
+          "investors": [
+            "O Financial Club"
+          ]
+        },
+        {
+          "date": "2021-04",
+          "stage": "",
+          "amountEur": 1500000,
+          "investors": [
+            "O Financial Club",
+            "Klinea Ingeniería Farmacéutica"
+          ]
+        }
+      ]
     },
     "teamSize": 19,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-roka-furadada"
+    ],
+    "nameOriginal": "Roka Smart UV",
+    "rounds": [
+      {
+        "date": "2026-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2300000,
+        "investors": [
+          "O Financial Club"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/roka-smart-uv/4633",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "O Financial Club",
+          "Klinea Ingeniería Farmacéutica"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/roka-smart-uv/4633",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2019-11-13",
+        "title": "Intelligent Ultraviolet (UV) Radiation Filters",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/888121"
+      }
+    ]
   },
   {
     "id": "catalonia-segleclinical",
@@ -11903,7 +14182,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-sepsia-therapeutics",
@@ -11944,7 +14225,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-seqera-labs",
@@ -11985,7 +14268,32 @@
       "crunchbase": "https://www.crunchbase.com/organization/seqera-labs"
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-10",
+          "stage": "",
+          "amountEur": 22000000,
+          "investors": [
+            "Addition VC",
+            "Talis Capital",
+            "Speedinvest",
+            "Amino Collective",
+            "BoxOne Ventures"
+          ]
+        },
+        {
+          "date": "2021-09",
+          "stage": "",
+          "amountEur": 4600000,
+          "investors": [
+            "Talis Capital",
+            "Speedinvest",
+            "Box One Ventures",
+            "Chan Zuckerberg Initiative"
+          ]
+        }
+      ]
     },
     "teamSize": 80,
     "country": "Spain",
@@ -11997,6 +14305,37 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 22000000,
+        "investors": [
+          "Addition VC",
+          "Talis Capital",
+          "Speedinvest",
+          "Amino Collective",
+          "BoxOne Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/seqera-labs/5080",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 4600000,
+        "investors": [
+          "Talis Capital",
+          "Speedinvest",
+          "Box One Ventures",
+          "Chan Zuckerberg Initiative"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/seqera-labs/5080",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ],
     "wikidata": "Q64358613"
   },
   {
@@ -12035,11 +14374,30 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2020-12",
+          "stage": "Seed",
+          "amountEur": 1000000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2020-12-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/seritech/5581",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-shield4heart",
@@ -12078,12 +14436,15 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@ivestatin.com"
   },
   {
     "id": "catalonia-skabio",
     "source": "catalonia",
-    "name": "Skabio",
+    "name": "Asderco",
     "description": "Asderco has developped an innovative product portfolio for skin related diseases (both common and rare diseases) with its own trademarks and uses the exclusive commercial rights to market these products in Europe, America and Asia. Asderco selects the optimal manufacturing, logistics and regulatory solutions / pathways for each product to offer these products as soon as possible to the patients.",
     "logo": "",
     "website": "https://asderco.com",
@@ -12119,7 +14480,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Skabio"
   },
   {
     "id": "catalonia-solitek",
@@ -12164,7 +14528,10 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@solitekpharma.com"
   },
   {
     "id": "catalonia-south-hemp",
@@ -12251,7 +14618,27 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-06-30",
+        "stage": "",
+        "amountEur": 2139724,
+        "investors": [
+          "Addex Therapeutics"
+        ],
+        "url": "https://funding.tech.eu/deals/2FDCB7C9-3A66-4691-906B-45CA8B8ED347"
+      },
+      {
+        "date": "2020-05-02",
+        "stage": "Series A",
+        "amountEur": 7293048,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/C1A984DF-7453-47A0-EA68-08D91092C887"
+      }
+    ]
   },
   {
     "id": "catalonia-succipro",
@@ -12290,7 +14677,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-sweanty",
@@ -12334,7 +14723,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-telarapharma",
@@ -12370,11 +14761,34 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-05",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Genesis Biomed"
+          ]
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Genesis Biomed"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/telarapharma/7029",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-the-fetal-liquid-incubator",
@@ -12453,11 +14867,67 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-09",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Sego Venture"
+          ]
+        },
+        {
+          "date": "2022-04",
+          "stage": "",
+          "amountEur": 700000,
+          "investors": [
+            "SociosInversores",
+            "Pinama",
+            "Labiana Sciences",
+            "Grupo GVC Gaesco"
+          ]
+        },
+        {
+          "date": "2021-01",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "101 Ventures Builder"
+          ]
+        }
+      ]
     },
     "teamSize": 26,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 700000,
+        "investors": [
+          "SociosInversores",
+          "Pinama",
+          "Labiana Sciences",
+          "Grupo GVC Gaesco"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/the-sampling-solutions/5334",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "101 Ventures Builder"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/the-sampling-solutions/5334",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-the-smart-lollipop",
@@ -12501,11 +14971,40 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-09",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "BAGI",
+            "Economistes BAN",
+            "Ship2B Ventures",
+            "Lavanda Ventures"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "BAGI",
+          "Economistes BAN",
+          "Ship2B Ventures",
+          "Lavanda Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/girona/the-smart-lollipop/5884",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-tirecat-health",
@@ -12548,11 +15047,34 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-01",
+          "stage": "",
+          "amountEur": 200000,
+          "investors": [
+            "Grow Venture Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 200000,
+        "investors": [
+          "Grow Venture Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/tirecat-health/7127",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-tolemy-bio",
@@ -12592,7 +15114,20 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-06",
+          "stage": "Seed",
+          "amountEur": 1400000,
+          "investors": [
+            "Big Sur Ventures",
+            "JME Ventures",
+            "Masia",
+            "Norrsken Evolve"
+          ]
+        }
+      ]
     },
     "teamSize": 7,
     "country": "Spain",
@@ -12655,7 +15190,7 @@
   {
     "id": "catalonia-tritordeum-ddrr",
     "source": "catalonia",
-    "name": "Tritordeum, Ddrr",
+    "name": "Vivagran",
     "description": "Vivagran is a consumer-driven cereal-based biotechnology company focused on developing and commercializing high-value branded cereals. We do breeding produce seed/grains and grant licenses for the commercial exploitation of our proprietary crops.",
     "logo": "",
     "website": "https://vivagran.nl/",
@@ -12688,11 +15223,31 @@
       "person": "https://www.linkedin.com/in/etiennevassiliadis/"
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-05",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Tritordeum, Ddrr",
+    "rounds": [
+      {
+        "date": "2024-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/tritordeum-ddrr/6625",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-uap",
@@ -12777,11 +15332,38 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-11",
+          "stage": "",
+          "amountEur": 4200000,
+          "investors": [
+            "ICF",
+            "Sabadell Bstartup",
+            "Invivo Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 4200000,
+        "investors": [
+          "ICF",
+          "Sabadell Bstartup",
+          "Invivo Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/undara-bio/8020",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-violet-pharmaceuticals",
@@ -12890,7 +15472,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://ad.linkedin.com/company/4mediks",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12900,12 +15482,15 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "catalonia-4mediks"
+    ]
   },
   {
     "id": "catalonia-zymvol-biomodeling-sl",
     "source": "catalonia",
-    "name": "Zymvol Biomodeling SL",
+    "name": "Zymvol Biomodeling",
     "description": "Zymvol Biomodeling SL is a privately owned biotech company specialized in computer-driven enzyme discovery and engineering, assisting companies in early stage enzyme development, in particular, the discovery and optimization of industrial enzymes. The company's vision is to catalyze the replacement of unsustainable chemical processes, which often use expensive and contaminating metal catalysts, by clean and sustainable biocatalysts.",
     "logo": "",
     "website": "https://zymvol.com",
@@ -12942,11 +15527,125 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-02",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Faber Ventures",
+            "Elaia Partners"
+          ]
+        },
+        {
+          "date": "2023-02",
+          "stage": "",
+          "amountEur": 1300000,
+          "investors": [
+            "Elaia Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 19,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-zymvol-biomodeling"
+    ],
+    "nameOriginal": "Zymvol Biomodeling SL",
+    "rounds": [
+      {
+        "date": "2025-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Faber Ventures",
+          "Elaia Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/zymvol-biomodeling-sl/4288",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2023-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "Elaia Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/zymvol-biomodeling-sl/4288",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2025-07-01",
+        "title": "Advancing Europe's Next Generations on the Path to Sustainability – Expanding the Universe of Enzymatic Halogenation Chemistry",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101226357"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-08-01",
+        "title": "Metallo-enzymes and Cells for Green Environmental Alternatives",
+        "step": "Horizon Europe",
+        "amountEur": 69000,
+        "url": "https://cordis.europa.eu/project/id/101183014"
+      },
+      {
+        "kind": "eu",
+        "date": "2024-06-28",
+        "title": "Computational and Experimental Enzyme Engineering for New Polymers",
+        "step": "Horizon Europe",
+        "amountEur": 251971,
+        "url": "https://cordis.europa.eu/project/id/101169327"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-07-06",
+        "title": "Decoding novel reaction chemistries in biocatalysis – Training Europe’s next visionaries for a sustainable future",
+        "step": "Horizon Europe",
+        "url": "https://cordis.europa.eu/project/id/101073065"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-08-13",
+        "title": "Multidisciplinary Training of Young Researchers in Novel Implantable Bio-inspired sensors",
+        "step": "Horizon 2020",
+        "amountEur": 250905,
+        "url": "https://cordis.europa.eu/project/id/955643"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-04-26",
+        "title": "Selective Modifications of ARomatics through Biocatalytic Oxidations",
+        "step": "Horizon 2020",
+        "amountEur": 206125,
+        "url": "https://cordis.europa.eu/project/id/837890"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-11-13",
+        "title": "Bacterial Enzymes and Bioprocesses for Lignin Valorisation",
+        "step": "Horizon 2020",
+        "amountEur": 170200,
+        "url": "https://cordis.europa.eu/project/id/824017"
+      },
+      {
+        "kind": "eu",
+        "date": "2018-05-09",
+        "title": "Launching A Unified Cloud-Based Platform for Next Generation Protein Editing",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/815488"
+      }
+    ]
   },
   {
     "id": "catalonia-zyrcular-foods",

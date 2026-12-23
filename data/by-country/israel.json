@@ -4110,7 +4110,9 @@
       "indexventures-robinhood"
     ],
     "websiteFrom": "a16z-robinhood",
-    "foundersFrom": "a16z-robinhood"
+    "foundersFrom": "a16z-robinhood",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "techstars",
@@ -4998,7 +5000,7 @@
   },
   {
     "source": "yc",
-    "name": "MDalgorithms Inc.",
+    "name": "MDalgorithms",
     "description": "Democratizing Dermatology with AI",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c28738affa1266432b0e2667e15541c1ddb131b4.png",
     "website": "https://www.mdalgorithms.com",
@@ -5069,6 +5071,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@mdalgorithms.com",
+    "nameOriginal": "MDalgorithms Inc.",
     "milestones": [
       {
         "kind": "trial",
@@ -8562,7 +8565,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "GuardKnox Cyber Technology Ltd.",
+    "name": "GuardKnox Cyber Technology",
     "description": "Computing and Cyber Security for Software Defined Vehicles",
     "logo": "",
     "website": "http://www.guardknox.com",
@@ -8595,7 +8598,8 @@
     },
     "id": "plugandplay-guardknox-cyber-technology-ltd",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "GuardKnox Cyber Technology Ltd."
   },
   {
     "source": "plugandplay",
@@ -9873,7 +9877,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Scanovate Ltd.",
+    "name": "Scanovate",
     "description": "An onboarding platform that seamlessly integrates multiple services, to offer a comprehensive and validated onboarding process",
     "logo": "",
     "website": "http://www.scanovate.com",
@@ -9908,7 +9912,8 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Scanovate Ltd."
   },
   {
     "source": "plugandplay",
@@ -10024,7 +10029,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "HT VET LTD",
+    "name": "HT VET",
     "description": "HT VET is a medical startup that developed an AI-driven non-invasive screening tool, that allows vets & nurses to rule out cancer of dermal & subcutaneous masses in dogs.",
     "logo": "",
     "website": "https://www.ht-vet.com/",
@@ -10060,7 +10065,8 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "HT VET LTD"
   },
   {
     "source": "plugandplay",
@@ -11324,7 +11330,7 @@
   },
   {
     "source": "sosv",
-    "name": "ACiiST Smart Networks Ltd.",
+    "name": "ACiiST Smart Networks",
     "description": "Making smart city connectivity infrastructure",
     "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781223522/mvpmftoa5rllnxr3hrk0.png?_a=BACMTiGT",
     "website": "http://aciist.com",
@@ -11381,7 +11387,8 @@
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "ACiiST Smart Networks Ltd."
   },
   {
     "source": "sosv",
@@ -12574,6 +12581,82 @@
     "alsoIn": []
   },
   {
+    "id": "a16z-kadabra",
+    "source": "a16z",
+    "name": "Kadabra",
+    "description": "Empowering Informed Decisions in global sites and mastering organic traffic creation, Join Kadabra Today",
+    "logo": "",
+    "website": "https://www.kadabrainc.com/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/10675566/admin/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "a16z-mana-bio",
+    "source": "a16z",
+    "name": "Mana Bio",
+    "description": "Mana.bio is an AI-based drug delivery startup specializing in programmable drug delivery and gene therapy, with a focus on lipid nanoparticles (LNPs), RNA-based therapeutics, DNA therapeutics, and vaccines.",
+    "logo": "",
+    "website": "https://mana.bio",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mana-bio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "stage": "Seed",
+    "country": "Israel",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@mana.bio"
+  },
+  {
     "id": "a16z-robinhood",
     "source": "a16z",
     "name": "Robinhood",
@@ -12625,13 +12708,15 @@
     "sameAs": [
       "techstars-robinhood",
       "indexventures-robinhood"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-wiz",
     "source": "a16z",
     "name": "Wiz",
-    "description": "",
+    "description": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
     "logo": "",
     "website": "https://wiz.io",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -12665,13 +12750,15 @@
     ],
     "sameAs": [
       "indexventures-wiz"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-myheritage",
     "source": "indexventures",
     "name": "MyHeritage",
-    "description": "",
+    "description": "Create your family tree. Take a MyHeritage DNA test for ancestry and genetic testing. Access 43.8 billion historical records for genealogy research.",
     "logo": "",
     "website": "http://myheritage.com",
     "sourceUrl": "https://www.indexventures.com/companies/myheritage/",
@@ -12697,7 +12784,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/MyHeritage",
       "facebook": "",
       "crunchbase": ""
     },
@@ -12705,13 +12792,15 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-outbrain",
     "source": "indexventures",
     "name": "Outbrain",
-    "description": "",
+    "description": "Drive elevated outcomes and monetize your content with Outbrain Direct Response",
     "logo": "",
     "website": "http://outbrain.com",
     "sourceUrl": "https://www.indexventures.com/companies/outbrain/",
@@ -12736,7 +12825,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/showcase/outbrain-direct-response",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -12745,7 +12834,9 @@
       "country": "Israel"
     },
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-robinhood",
@@ -12804,13 +12895,15 @@
       "techstars-robinhood",
       "a16z-robinhood"
     ],
-    "foundersFrom": "a16z-robinhood"
+    "foundersFrom": "a16z-robinhood",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-wiz",
     "source": "indexventures",
     "name": "Wiz",
-    "description": "",
+    "description": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
     "logo": "",
     "website": "https://wiz.io",
     "sourceUrl": "https://www.indexventures.com/companies/wizio/",
@@ -12846,13 +12939,15 @@
     "status": "acquired",
     "sameAs": [
       "a16z-wiz"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-wonderful",
     "source": "indexventures",
     "name": "Wonderful",
-    "description": "",
+    "description": "Wonderful helps critical organizations accelerate AI adoption to unlock their full potential.",
     "logo": "",
     "website": "https://www.wonderful.ai/",
     "sourceUrl": "https://www.indexventures.com/companies/wonderful/",
@@ -12883,6 +12978,8 @@
     },
     "country": "Israel",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-09-02",
@@ -12912,7 +13009,13 @@
         ],
         "url": "https://funding.tech.eu/deals/4318838C-1949-4C2F-9DC2-A94653D999B9"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 30,
+      "times": 5.8,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",

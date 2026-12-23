@@ -1089,7 +1089,7 @@
   },
   {
     "source": "500",
-    "name": "Unisub LLC",
+    "name": "Unisub",
     "description": "Developer of recurring crypto payment platform designed to allow people to avail subscriptions through crypto. The company's platform integrates crypto subscriptions, that make payments automatic, so customers don't have to make a payment or manually enter their payment information, enabling businesses to accept recurring crypto payments.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/c9c7ecbe-8eda-4394-b6da-fbb6114aedcd.png",
     "website": "https://unisub.io",
@@ -1140,7 +1140,8 @@
     "country": "Georgia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Unisub LLC"
   },
   {
     "source": "500",
@@ -1810,7 +1811,7 @@
     "id": "svangel-anchorage-digital",
     "source": "svangel",
     "name": "Anchorage Digital",
-    "description": "",
+    "description": "Anchorage Digital is a premier institutional digital asset platform and home to the first federally chartered digital asset bank in the United States.",
     "logo": "",
     "website": "https://www.anchorage.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -1857,13 +1858,16 @@
     "sameAs": [
       "a16z-anchorage"
     ],
-    "foundersFrom": "a16z-anchorage"
+    "foundersFrom": "a16z-anchorage",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@anchorage.com"
   },
   {
     "id": "svangel-aztec",
     "source": "svangel",
     "name": "Aztec",
-    "description": "",
+    "description": "Aztec is the platform for unstoppable private apps: a decentralized Ethereum L2 where developers build without gatekeepers and users keep their privacy.",
     "logo": "",
     "website": "https://aztec.network/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -1898,7 +1902,9 @@
     ],
     "sameAs": [
       "a16z-aztec"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-chainalysis",
@@ -2020,7 +2026,7 @@
     "id": "svangel-dapper-labs",
     "source": "svangel",
     "name": "Dapper Labs",
-    "description": "",
+    "description": "Dapper Labs is the venture studio behind NBA Top Shot, Disney Pinnacle, NFL ALL DAY, CryptoKitties, and Flow. Discover our work in digital ownership.",
     "logo": "",
     "website": "https://www.dapperlabs.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -2063,13 +2069,15 @@
     "sameAs": [
       "a16z-dapper-labs"
     ],
-    "foundersFrom": "a16z-dapper-labs"
+    "foundersFrom": "a16z-dapper-labs",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-near-protocol",
     "source": "svangel",
     "name": "NEAR Protocol",
-    "description": "",
+    "description": "NEAR is the open infrastructure powering the agent economy. NEAR unifies liquidity across 35+ chains, keeps execution and inference confidential, and scales to over 1 million TPS.",
     "logo": "",
     "website": "https://near.org/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -2104,7 +2112,9 @@
     ],
     "sameAs": [
       "a16z-near"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-opensea",
@@ -2171,7 +2181,7 @@
     "id": "svangel-polymarket",
     "source": "svangel",
     "name": "Polymarket",
-    "description": "",
+    "description": "Polymarket is the world’s largest prediction market, allowing you to stay informed and profit from your knowledge by trading on future events across various topics.",
     "logo": "",
     "website": "https://polymarket.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -2203,13 +2213,15 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-square",
     "source": "svangel",
     "name": "Square",
-    "description": "",
+    "description": "Sell anywhere. Diversify revenue streams. Streamline operations. Manage your staff. Get paid faster. Sign up for Square today.",
     "logo": "",
     "website": "https://squareup.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -2240,13 +2252,15 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-uniswap",
     "source": "svangel",
     "name": "Uniswap",
-    "description": "",
+    "description": "Swap crypto on Ethereum, Base, Arbitrum, Polygon, Unichain and more. The DeFi platform trusted by millions.",
     "logo": "",
     "website": "https://uniswap.org/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -2281,13 +2295,15 @@
     ],
     "sameAs": [
       "a16z-uniswap"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-yuga-labs",
     "source": "svangel",
     "name": "Yuga Labs",
-    "description": "",
+    "description": "Powered by ApeCoin and shaping web3 through storytelling, experiences, and community. From the creators of Bored Ape Yacht Club.",
     "logo": "",
     "website": "https://www.yuga.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -2323,6 +2339,8 @@
     ],
     "sameAs": [
       "a16z-yuga-labs-bayc"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -4962,7 +4962,7 @@
     "id": "kima-coprod",
     "source": "kima",
     "name": "Coprod",
-    "description": "",
+    "description": "A unified robotics stack: modular power, battery, motion and sensing hardware on one real-time EtherCAT bus, with one API. Making hardware simple.",
     "logo": "",
     "website": "http://coprod.co",
     "sourceUrl": "https://www.kimaventures.com/portfolio",
@@ -4981,8 +4981,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/coprod-inc",
+      "twitter": "https://x.com/coprod_Inc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4991,6 +4991,8 @@
     },
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-11-23",
@@ -5159,6 +5161,44 @@
     "alsoIn": []
   },
   {
+    "id": "a16z-nym",
+    "source": "a16z",
+    "name": "Nym",
+    "description": "",
+    "logo": "",
+    "website": "https://nymtech.net",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/nymtechnologies/about/",
+      "twitter": "https://twitter.com/nymproject",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "nym.com",
+    "countryVia": "website"
+  },
+  {
     "id": "indexventures-ethonai",
     "source": "indexventures",
     "name": "EthonAI",
@@ -5195,10 +5235,51 @@
     "alsoIn": []
   },
   {
+    "id": "indexventures-nexthink",
+    "source": "indexventures",
+    "name": "Nexthink",
+    "description": "Discover what your employees need, see what they experience, know how they feel. Deliver IT that delights.",
+    "logo": "",
+    "website": "http://nexthink.com",
+    "sourceUrl": "https://www.indexventures.com/companies/nexthink/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Business Services",
+      "It Management"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Switzerland",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
     "id": "northzone-latentworlds",
     "source": "northzone",
     "name": "LatentWorlds",
-    "description": "",
+    "description": "The cloud-native stack to store, access and transform multi-modal robotics and autonomy data at any scale.",
     "logo": "",
     "website": "https://www.latentworlds.ai/",
     "sourceUrl": "https://northzone.com/portfolio/latentworlds",
@@ -5220,7 +5301,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/latentworlds",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5230,6 +5311,9 @@
     },
     "country": "Switzerland",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@latentworlds.ai",
     "rounds": [
       {
         "date": "2026-12-09",
@@ -5262,7 +5346,7 @@
     "id": "northzone-logicstar",
     "source": "northzone",
     "name": "LogicStar",
-    "description": "",
+    "description": "From copilots to a self-driving SDLC, with the team behind the first AI for code. Backed by frontier coding agent research with ETH Zurich.",
     "logo": "",
     "website": "https://logicstar.ai/",
     "sourceUrl": "https://northzone.com/portfolio/logicstar",
@@ -5283,7 +5367,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/logicstar-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5292,7 +5376,25 @@
       "country": "Switzerland"
     },
     "country": "Switzerland",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-02-05",
+        "stage": "Pre-Seed",
+        "amountEur": 2878526,
+        "investors": [
+          "Deepmind",
+          "Fleet",
+          "Northzone",
+          "Sequoia Scout Fund",
+          "Snyk",
+          "Spotify"
+        ],
+        "url": "https://funding.tech.eu/deals/0EAB0491-817C-46EF-BFE1-168BA53E8307"
+      }
+    ]
   },
   {
     "id": "pointnine-forithmus",
@@ -5856,7 +5958,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "early"
     }
   },

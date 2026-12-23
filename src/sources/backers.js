@@ -17,6 +17,7 @@ const path = require('path');
 const { Readable } = require('stream');
 const { collapseSpaces } = require('../normalize');
 const { decodeHtml, htmlText } = require('../html');
+const { awardText } = require('../clean');
 const { fetchWithTimeout } = require('../http');
 const { normalizeCountry, COUNTRIES } = require('../data/countries');
 const { record, page, withPages, HEADERS, first, clean } = require('./worldwide');
@@ -41,7 +42,8 @@ function spoken(name, text = '') {
 // --- Barcelona & Catalonia Startup Hub (Spain) --------------------------------
 // The directory of the Government of Catalonia. Free to reuse with credit and a
 // link to the list. Its "funding stage" is only how much money came in ("Series A"
-// is 1 to 5 million euros of any kind), so it is not taken for a round.
+// is 1 to 5 million euros of any kind), so it is not taken for a round; the rounds
+// themselves, with month and investors, are (src/raises.js).
 
 const CATALONIA = 'https://startupshub.catalonia.com';
 const CAT_TAGS = {
@@ -59,6 +61,29 @@ function parseCataloniaList(html) {
 // "Hospitalet de Llobregat, l'" -> "L'Hospitalet de Llobregat"
 const theCity = (s) => collapseSpaces(s).replace(/^(.+?),\s*(l['’]|el|la|les|els|sant)$/i, (_, a, b) => `${b[0].toUpperCase()}${b.slice(1).toLowerCase()}${/['’]$/.test(b) ? '' : ' '}${a}`);
 
+// The rounds on a startup's page: a sum, a month, who put it in and, now and then,
+// which round. "Minority stake unknown %" says nothing.
+const CAT_STAGE = { 'pre-seed': 'Pre-Seed', seed: 'Seed', 'capital seed': 'Seed', 'early vc': 'Early VC', 'series a': 'Series A', 'series b': 'Series B', 'series c': 'Series C', 'late vc': 'Growth/Late', 'growth equity vc': 'Growth/Late', grant: 'Grant', 'venture debt': 'Debt' };
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const NOBODY = /^(?:n\W?\/?a\W?|n\W? ?d\W?|unknown|other(?:s|\b.*)|gover(?:n)?ment|(?:(?:un|non-)disclosed|private|public|some|several|small|local|international|and|undisclosed private) .*|(?:business )?angels?(?: investors?)?|founders|fundadors|fundadores|undisclosed|estats units|(?:tres|3) ?efes.*|amics .*|diversos .*|inversors .*|investors?|family offices?|crowdfunding|mutual funds.*|\W*)$/i;
+// The names of who invested. Now and then a comma was forgotten: "Kibo VenturesK
+// Fund", "Pablo MartinDemium Capital"; "MiddleGame Ventures" is one name.
+const backersIn = (text) => [...new Set(collapseSpaces(text)
+  .replace(/(Capital|Ventures|Partners|Fund|Sabadell)(?=\p{Lu}|\d)/gu, '$1, ').replace(/( \p{Lu}\p{Ll}{3,})(?!Tech|Energy|Rocket|Quest|Group)(\p{Lu}\p{Ll}{3,} )/gu, '$1, $2')
+  .replace(/\bplug (?:and|&) play\b/gi, 'Plug\u0001Play').split(/\s*[,;]\s*|\s+(?:and|y)\s+(?=\p{Lu}|some|others?|private|business|small)|\s+& (?=other|small)/u).map((n) => n.replace('\u0001', ' and ').replace(/\s*\([^)]*\)?$/, ''))
+  .map((n) => (/^\S{1,5}$/.test(n) ? n : spoken(n))).map((n) => n.replace(/\bcdti\b/i, 'CDTI')).filter((n) => n.length > 1 && !NOBODY.test(n)))];
+function parseRaised(own) {
+  const box = first(own, /class="container funding">[\s\S]*?<h2>Funding<\/h2>([\s\S]*?)<p class="small-letter">/);
+  return [...box.matchAll(/<h3>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3>|$)/g)].map(([, head, rest]) => {
+    const when = /\((\p{L}+) (20\d\d)\)/u.exec(htmlText(head)), sum = /([\d.,]+)\s*([KMB])?\s*€/i.exec(htmlText(head));
+    if (!when || !MONTHS.includes(when[1])) return null;
+    const kind = htmlText(first(rest, /class="percent">([\s\S]*?)<\/p>/)).toLowerCase();
+    const investors = backersIn(htmlText(first(rest, /Investors:<\/strong>([\s\S]*?)<\/p>/)));
+    const amountEur = sum ? Math.round(Number(sum[1].replace(/,/g, '')) * { K: 1e3, M: 1e6, B: 1e9, '': 1 }[(sum[2] || '').toUpperCase()]) : null;
+    return amountEur || investors.length ? { date: `${when[2]}-${String(MONTHS.indexOf(when[1]) + 1).padStart(2, '0')}`, stage: CAT_STAGE[kind] || '', amountEur: amountEur || null, investors } : null;
+  }).filter(Boolean).sort((a, b) => (a.date < b.date ? 1 : -1));
+}
+
 function parseCataloniaPage(html) {
   const s = clean(html);
   const at = s.indexOf('id="content-frame"');
@@ -74,6 +99,7 @@ function parseCataloniaPage(html) {
     founded: Number(htmlText(first(own, /class="founded information-item">[\s\S]*?<strong[^>]*>([\s\S]*?)<\/strong>/))) || '',
     teamSize: people > 0 && people < 5000 ? people : '',
     location: city ? `${city.replace(/^\p{Lu}+$/u, (w) => w[0] + w.slice(1).toLowerCase())}, Spain` : 'Catalonia, Spain',
+    raised: parseRaised(own),
   };
 }
 
@@ -309,7 +335,7 @@ async function readSbir(rows) {
       return {
         name: firmName(f.name, f.text), website: /^https?:/i.test(f.site) ? f.site : `https://${f.site}`, country: 'United States', location: [city, state, 'United States'].filter(Boolean).join(', '),
         // Until the startup's own website describes it (src/websites.js).
-        description: title && !NO_TITLE.test(title) ? `Working on “${title}” with a research award from ${from} (${f.phase}, ${f.last}).` : '',
+        description: awardText({ title: NO_TITLE.test(title) ? '' : title, agency: from, phase: f.phase, year: f.last }),
         award: { ...(NO_TITLE.test(title) ? {} : { title }), agency: from, phase: f.phase, year: f.last, count: f.n, amountUsd: Math.round(f.sum) },
         year: f.first, teamSize: f.team, sourceUrl: 'https://www.sbir.gov/awards', program: 'US SBIR awards',
       };

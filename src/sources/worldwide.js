@@ -154,7 +154,9 @@ async function withPages(source, items, read, { fetchFn, known = knownPages(sour
         const facts = read(await page(item.sourceUrl, fetchFn), item.sourceUrl);
         if (facts) {
           const f = { ...item, ...Object.fromEntries(Object.entries(facts).filter(([, v]) => v && (!Array.isArray(v) || v.length))) };
-          return Object.assign(record(source, f), f.stage && { stage: f.stage }, f.teamSize && { teamSize: f.teamSize });
+          const rec = Object.assign(record(source, f), f.stage && { stage: f.stage }, f.teamSize && { teamSize: f.teamSize });
+          if (f.raised) rec.extra.raised = f.raised;
+          return rec;
         }
       } catch (_) {
         // The list entry still counts.

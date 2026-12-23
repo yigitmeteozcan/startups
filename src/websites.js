@@ -28,7 +28,7 @@ const fs = require('fs');
 const path = require('path');
 const dns = require('dns');
 const net = require('net');
-const { cleanText } = require('./clean');
+const { cleanText, awardText } = require('./clean');
 const { domainOf } = require('./data/unicorns');
 const { SHARED_HOSTS } = require('./shared-hosts');
 const { profile } = require('./sources/yc-pages');
@@ -155,14 +155,14 @@ const weakPlace = (r) => (r.cf === 'reg' && r.c === 'Singapore') || Boolean(r.q 
 
 const PARKED = /domain (name )?(is|may be|might be) (available )?for (sale|purchase)|buy this domain|this domain (is|has been) (parked|registered at)|parked free,? courtesy of|this (web ?page|domain) is parked|inquire about this domain|make an offer on this domain|future home of something quite cool|location\.href\s*=\s*["']\/lander|sedoparking|parkingcrew|domain for sale|domain name has been registered|domain name registration and reservation|currently parked by|domain intercepted by|namebright - coming soon|registered (?:&|&amp;|and) protected by markmonitor|hosted by doteasy|build a free website - network solutions/i;
 // An old domain that a betting site or a domain seller has picked up since.
-const TAKEN_PAGE = /slot gacor|slot online|online[ -]casinos?\b|\bcasinos? (?:apps for|game:|in canada|uk - login)|real money (?:casino|pokies)|no deposit (?:bonus|offers)|pokies online|poker trực tuyến|spy apps\b|소액결제 현금화|slots · fishing|\bSIAP\d\d|\bKOKO\d{3}|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|伟德|victor ?1946|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
+const TAKEN_PAGE = /slot gacor|crypto (?:casino|gambling)|bat[·.]?365|bet365|投注|EXOTOTO|slot online|online[ -]casinos?\b|\bcasinos? (?:apps for|game:|in canada|uk - login)|real money (?:casino|pokies)|no deposit (?:bonus|offers)|pokies online|poker trực tuyến|spy apps\b|소액결제 현금화|slots · fishing|\bSIAP\d\d|\bKOKO\d{3}|situs (slot|judi|toto|togel|resmi)|\btogel\b|nhà cái|nha cai|bahis site|deneme bonusu|xoilac|soi kèo|judi (online|bola)|trực tiếp bóng đá|link vào \S+ mới nhất|taraftarium|selçuksports|canlı bahis|bahis siteleri|casino bonus|sportsbooks accepting|betting (?:sites|tips)|\bgacor\b|\bmaxwin\b|main game online|anti (?:down|rungkad)|\bRTP (?:live|slot)|คาสิโน|สล็อต|บาคาร่า|หวย|แทงบอล|เว็บตรง|伟德|victor ?1946|彩票|体彩|福彩|飞艇|博彩|棋牌|娱乐城|百家乐|казино|букмекер|(?:wow|diablo 4|warcraft) (?:guides|and (?:world|diablo))|boost(?:ing)? guides?.{0,60}(?:achievements|leveling)|cryptocurrency analytics.{0,60}informed decisions/i;
 // Read one by one: the page is about another subject than the startup (games,
 // bets, coins), or the address now leads to an unrelated shop or club.
 const TAKEN_SITES = new Set(['sleektext.com', 'omlet.me', 'nightingaleapp.com', 'everybodydancenow.org', 'vocate.me', 'neptuneffs.com', 'gumusdeposu.com', 'decorworld.com.tw', 'lantermancoalition.org', 'uplette.com', 'littleeye.co', 'yacob.com', 'zenneatech.com', 'kyunano.jp', 'moquality.com', 'mentio.ca', 'vetsoncall.pet', 'checkgoodsapp.com']);
 // Not clear whose words these are: the address stays, the text is not taken over.
 const UNSURE_SITES = new Set(['solarunion.com', 'modewalk.com']);
 // Says nothing about the company.
-const EMPTY_TEXT = /\{\{|\bwordpress [\w ]*theme\b|^bluehost\b|^(?:https?:\/\/\S+|.{0,60}\bresm[iîİ] web ?sitesi\W*|.{0,40}\blanding page|welcome to (?:the official (?:corporate )?website|our (?:website|site))\b.{0,60}|now onboarding by invitation only|sign ?up (?:for|to) .{0,40}newsletter.*|there is always a chance to win\.?|(?:home|index|untitled|coming soon|just another wordpress site)\W*)$/i;
+const EMPTY_TEXT = /\{\{|\blorem ipsum\b|\bwebflow template\b|^made with softr\b|^web ?site created using\b|^this site was generated with\b|\bwordpress [\w ]*theme\b|^bluehost\b|^(?:https?:\/\/\S+|.{0,60}\bresm[iîİ] web ?sitesi\W*|.{0,40}\blanding page|welcome to (?:the official (?:corporate )?website|our (?:website|site))\b.{0,60}|now onboarding by invitation only|sign ?up (?:for|to) .{0,40}newsletter.*|there is always a chance to win\.?|(?:home|index|untitled|coming soon|just another wordpress site)\W*)$/i;
 // A press article or another company's news page, given as the website.
 const NEWS_PAGE = /^https?:\/\/(?:newsroom|news|press|blog)\.|\/(?:newsroom|news|press(?:-releases?)?|blog|articles?|20[12]\d)\//i;
 const TAKEN_HOST = /togel|nhacai|xoilac|^situs|bahis|casino|xbet|\d{2,}bet|bet\d{2,}|(jun|ee|new|kl)\d{2,}|\d{2,}phut|soikeo|sunwin|\d{3}batman|fortunerabbit|(^|\.)(dropcatch|namebrokers|expireddomains|dan|sedo|afternic|hugedomains)\.com$|^forsale\./i;
@@ -539,6 +539,8 @@ function applyWebsites(companies, state) {
   const own = new Map(sitesOf(companies).flatMap((s) => s.list.map((c) => [c, s.domain])));
   const count = { status: 0, linkedin: 0, twitter: 0, description: 0, contact: 0, country: 0 };
   for (const c of companies) {
+    // The name again, or the words of the tool that made the website.
+    if (c.description && (letters(c.description) === letters(c.name) || EMPTY_TEXT.test(c.description.trim()))) c.description = awardText((c.extra || {}).award);
     for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
     const r = own.has(c) && state[own.get(c)];
     if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
@@ -549,6 +551,8 @@ function applyWebsites(companies, state) {
       else if (ANYBODY.test(r.to)) continue;
     }
     c.websiteStatus = status;
+    // What the new owner of the address says was never about this startup.
+    if (status === 'parked' && TAKEN_PAGE.test(c.description || '')) c.description = awardText((c.extra || {}).award);
     c.websiteCheckedAt = r.at;
     count.status++;
     if (r.to && status !== 'parked') c.websiteMovedTo = r.to;
@@ -564,7 +568,7 @@ function applyWebsites(companies, state) {
     }
     if (r.x && !c.social.twitter && belongs(r.x, c)) { c.social.twitter = r.x; count.twitter++; }
     if (r.mail) { c.contactEmail = r.mail; count.contact++; }
-    if (r.d && wantsText(c) && !UNSURE_SITES.has(own.get(c)) && !EMPTY_TEXT.test(r.d.trim()) && !NEWS_PAGE.test(c.website)) {
+    if (r.d && letters(r.d) !== letters(c.name) && wantsText(c) && !UNSURE_SITES.has(own.get(c)) && !EMPTY_TEXT.test(r.d.trim()) && !NEWS_PAGE.test(c.website)) {
       const start = letters(String(c.description).replace(/(\.\.\.|…)$/, '')).slice(0, 25);
       // A cut-off text is only completed by the same text in full.
       if (!start || AWARD_TEXT.test(c.description) || start === letters(c.name) || (cutOff(c.description) && letters(r.d).startsWith(start) && r.d.length > c.description.length)) { c.description = r.d; count.description++; }

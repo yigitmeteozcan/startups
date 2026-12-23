@@ -899,7 +899,9 @@
     "sameAs": [
       "a16z-gensyn"
     ],
-    "websiteFrom": "a16z-gensyn"
+    "websiteFrom": "a16z-gensyn",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -4038,7 +4040,7 @@
   },
   {
     "source": "ef",
-    "name": "Icarus Robotics Corporation",
+    "name": "Icarus Robotics",
     "description": "The robotic labor force for space.",
     "logo": "",
     "website": "https://www.icarusrobotics.com",
@@ -4089,7 +4091,8 @@
     ],
     "websiteFrom": "cdl-icarus-robotics-corporation",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Icarus Robotics Corporation"
   },
   {
     "source": "ef",
@@ -5595,7 +5598,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/neoplants",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5612,7 +5615,11 @@
     "sameAs": [
       "kima-neoplants"
     ],
-    "websiteFrom": "kima-neoplants"
+    "websiteFrom": "kima-neoplants",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "neoplants.com",
+    "contactEmail": "hello@neoplants.co"
   },
   {
     "source": "ef",
@@ -6271,8 +6278,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/crypto-quantique",
+      "twitter": "https://x.com/cryptoquantique",
       "facebook": "",
       "crunchbase": ""
     },
@@ -6290,7 +6297,9 @@
       "kima-crypto-quantique",
       "eic-crypto-quantique"
     ],
-    "websiteFrom": "kima-crypto-quantique"
+    "websiteFrom": "kima-crypto-quantique",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
@@ -9620,7 +9629,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://x.com/LottielabHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -9636,7 +9645,11 @@
     "sameAs": [
       "pointnine-lottielab"
     ],
-    "websiteFrom": "pointnine-lottielab"
+    "websiteFrom": "pointnine-lottielab",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "lottielab.com",
+    "contactEmail": "hello@lottielab.com"
   },
   {
     "source": "ef",
@@ -23908,7 +23921,7 @@
   },
   {
     "source": "ef",
-    "name": "Healium Intelliscan Corporation",
+    "name": "Healium Intelliscan",
     "description": "AI for early chronic kidney-disease detection.",
     "logo": "",
     "website": "",
@@ -23952,6 +23965,7 @@
     "id": "ef-healium-intelliscan-corporation",
     "country": "India",
     "alsoIn": [],
+    "nameOriginal": "Healium Intelliscan Corporation",
     "milestones": [
       {
         "kind": "fda",
@@ -25280,7 +25294,7 @@
     "name": "Dishpatch",
     "description": "Chef-prepared meal kits for home delivery.",
     "logo": "",
-    "website": "",
+    "website": "https://dishpatch.co.uk/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -25293,7 +25307,7 @@
     "programSlugs": [
       "ef"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -25310,8 +25324,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dishpatch/",
+      "twitter": "https://twitter.com/thedishpatch",
       "facebook": "",
       "crunchbase": ""
     },
@@ -25321,7 +25335,16 @@
     },
     "id": "ef-dishpatch",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-dishpatch"
+    ],
+    "websiteFrom": "a16z-dishpatch",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",

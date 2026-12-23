@@ -297,7 +297,7 @@ ${nFunding ? `## 💶 Funding rounds
 - **As a weekly summary:** [What’s new](${SITE}today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** \`rounds\` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no \`rounds\`, which does not mean they never raised.
-${nRaises ? `- **US and world:** [${n(nRaises)} rounds](${SITE}funding.html?in=world) outside Tech.eu since 2024 ([\`raises.json\`](${E.raises.api})), read from the news startups list on their pages at Y Combinator, their own announcements and Hacker News. Only what a headline says plainly: who, how much, which round, with a link to the story.
+${nRaises ? `- **More sources in one list:** [${n(nRaises)} rounds](${SITE}funding.html?in=world) outside Tech.eu since 2024 ([\`raises.json\`](${E.raises.api})). Most are in the US and the rest of the world, read from the news startups list on their pages at Y Combinator, their own announcements and Hacker News: only what a headline says plainly, with a link to the story. Small European rounds come from the [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/), which gives the month (\`month: true\`).
 ` : ''}${nGrants ? `- **In the US:** [${n(nGrants)} grants to startups](${SITE}funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([\`grants.json\`](${E.grants.api})): who won, for building what, where and how much. The grant takes no shares.
 ` : ''}
 \`\`\`python
@@ -538,7 +538,7 @@ Each company is an object with the following fields:
 | \`tagsVia\` | string | \`description\`: the portfolio names no industry; ours was read from what the startup says about itself ([\`industries.json\`](src/data/industries.json)) |
 | \`countryVia\` | string | \`website\`: no portfolio says the country, the startup's own website does (its postal address, registration or phone number); \`grant\`: it won a US government grant that only goes to companies there; \`fda\`: its address on a device cleared by the FDA; \`Wikidata\` |
 | \`oneLiner\` | string | What the company wrote in YC's one-line field, where that is cut off or only a few words and \`description\` comes from its longer text |
-| \`notStartup\` | string | \`partner\`: a bank, law firm or investor that supports the accelerator and stands in the same list. \`fund\`: a venture fund among the investments. Neither is counted as a startup |
+| \`notStartup\` | string | \`partner\`: a bank, law firm or investor that supports the accelerator and stands in the same list. \`fund\`: a venture fund among the investments. \`services\`: an agency, a consultancy or an accelerator that a directory lists with the startups, without a product of its own. None of them is counted as a startup |
 | \`teamNotes\` | string[] | Lines a source listed as founders that aren’t people |
 | \`social\` | object | \`linkedin\`, \`twitter\`, \`facebook\`, \`crunchbase\`, \`github\` URLs. \`post\`: a post about it (often its launch), \`person\`: a founder's profile, where the portfolio links to one of those instead of the company's page |
 | \`alsoIn\` | string[] | Other portfolios the same company is in |

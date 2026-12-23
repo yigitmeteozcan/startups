@@ -3,12 +3,14 @@
 // data/list.json: every startup with what the filters, the search and the lists
 // need, one row each, about half the size. docs/d/<n>.json: the same startups in
 // full, in 1,024 small files, for the few that somebody looks at (docs/whole.js).
-// data/rounds.json: the funding page's half of data/funding.json (docs/rounds.js).
+// data/rounds.json: the rounds in Europe as the funding page needs them, from
+// data/funding.json and data/raises.json (docs/rounds.js).
 
 const fs = require('fs');
 const path = require('path');
 const { shardOf, SHARDS, FIELDS } = require('../docs/whole');
 const { pack } = require('../docs/rounds');
+const { REGIONS } = require('../docs/match');
 const { oneSpelling } = require('./funds');
 
 const empty = (v) => v == null || v === false || v === '' || v === 0 || (Array.isArray(v) && !v.length);
@@ -46,8 +48,13 @@ function writeLean(rootDir, companies, rises) {
   shardsOf(companies).forEach((list, n) => save(path.join(dir, `${n}.json`), `[\n${list.map((c) => JSON.stringify(c)).join(',\n')}\n]\n`));
 }
 
+// Also the European ones of data/raises.json: the page has every round in one tab.
+const EUROPE = new Set(REGIONS.Europe);
 const writeRounds = (base, rounds) => {
-  const { fields, rows } = pack(oneSpelling(rounds));
+  const file = path.join(base, 'raises.json');
+  const more = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).filter((r) => EUROPE.has(r.country)) : [];
+  const all = more.length ? [...rounds, ...more].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)) : rounds;
+  const { fields, rows } = pack(oneSpelling(all));
   save(path.join(base, 'rounds.json'), `{"fields":${JSON.stringify(fields)},"rows":[\n${rows.map((r) => JSON.stringify(r)).join(',\n')}\n]}\n`);
 };
 

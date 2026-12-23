@@ -28,6 +28,19 @@ const fixQuotes = (s) => s.replace(/â€([™˜œ\u009d“”¦¢])/g, (_, c) =
 
 // A description that says nothing ("-", "TBD", "Yes", or only the country), and
 // what is left of a longer line at the start (": SecureCharge FLEX", "-) Recycling").
+// "NovaResp Technologies Inc." -> "NovaResp Technologies": the kind of company is
+// for its papers. A name of one or two letters keeps it ("IB Inc").
+const FORM = /(?:\s*,\s*|\s+)(?:co\.?\s*,?\s*ltd|(?:pte|pty|pvt|private)\.?\s*(?:ltd|limited)|ltd|limited|inc|incorporated|l\.?\s?l\.?\s?c|corp|corporation|gmbh|s\.\s?r\.\s?l|s\.\s?l(?:\.\s?u)?|s\.\s?a(?:\.\s?s)?|p\.b\.c|k\.k|b\.v|sociedad limitada)\.?$/i;
+const FORM_LOUD = /(?:\s*,\s*|\s+)(?:SLU?|SRL|SAS|PBC|BV)$/;
+function withoutForm(name) {
+  let s = String(name || '').trim();
+  for (;;) {
+    const short = s.replace(FORM, '').replace(FORM_LOUD, '').replace(/[\s,]+$/, '');
+    if (short === s || short.replace(/[^\p{L}\p{N}]/gu, '').length < 3) return s;
+    s = short;
+  }
+}
+
 function realText(value, name = '') {
   const s = String(value || '').replace(/^(?:[\s:;,|•)\]–—-]|\.(?=\s|$))+/, '').replace(/^\*([^*]{3,60})\*\s*(?:\/\/|[-–:|])\s*/, '');
   const bare = s.replace(/[\s.!]+$/, '');
@@ -37,6 +50,9 @@ function realText(value, name = '') {
   if ((s.match(/\ufffd/g) || []).length > s.length / 6) return '';
   return calm(s, name);
 }
+
+// What a research award says about a startup, until its own website describes it.
+const awardText = (a) => (a && a.title && a.agency && a.phase ? `Working on “${a.title}” with a research award from ${a.agency} (${a.phase}, ${a.year}).` : '');
 
 // "TURN STATIC DOCS INTO INSTANT ANSWERS" -> "Turn static docs into instant
 // answers". Names, short forms and words with a number stay as they are.
@@ -217,4 +233,4 @@ function readFounder(rawName, rawRole = '') {
   return { name: nameCase(name), role };
 }
 
-module.exports = { namesOf, intro, cleanText, realText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };
+module.exports = { withoutForm, awardText, namesOf, intro, cleanText, realText, decodeEntities, readName, cleanWebsite, readFounder, splitPeople, nameCase };

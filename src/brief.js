@@ -12,7 +12,7 @@ const { RISE } = require('./live');
 const SITE = 'https://yigitmeteozcan.github.io/startups/';
 const DAY = 86400000;
 const DAYS = 7;
-const MOST = { rounds: 20, grants: 6, milestones: 6, added: 15, raise: 5, movers: 12, launches: 6, projects: 6, events: 6 };
+const MOST = { rounds: 20, raises: 10, grants: 6, milestones: 6, added: 15, raise: 5, movers: 12, launches: 6, projects: 6, events: 6 };
 
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 const flat = (s, max = 220) => {
@@ -35,7 +35,7 @@ const themesOf = (words) => {
 // A field of the picker is one or more themes; "all" is everything.
 const inField = (field, themes) => field.id === 'all' || field.themes.some((t) => themes.has(t));
 
-function sections({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, milestones = [], labels = {}, now }) {
+function sections({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raises = [], raise = null, movers = null, milestones = [], labels = {}, now }) {
   const today = day(now), since = day(now.getTime() - DAYS * DAY);
   const byId = new Map(companies.map((c) => [c.id, c]));
   const place = (x) => [x.city || (x.extra && x.extra.city), x.country].filter(Boolean).join(', ');
@@ -49,6 +49,16 @@ function sections({ companies = [], rounds = [], events = [], launches = [], pro
         return {
           themes: themesOf(`${(r.sectors || []).join(', ')}. ${c ? c.description : ''}`),
           text: `${r.date}: **${flat(r.company, 80)}** (${place(r) || 'place unknown'}${(r.sectors || []).length ? `, ${r.sectors.slice(0, 2).join(' and ')}` : ''}) raised ${euros(r.amountEur)}${r.stage ? `, ${r.stage}` : ''}${who ? `, from ${flat(who, 160)}` : ''}. ${[c && link('startup page', page(c.id)), link('source', r.url)].filter(Boolean).join(' · ')}`,
+        };
+      }),
+    },
+    {
+      id: 'raises', title: 'New rounds in the US and the world, from headlines (last 14 days)', more: 'funding.html?in=world',
+      list: raises.filter((r) => !r.month && r.amountUsd && r.date > day(now.getTime() - 14 * DAY) && r.date <= today).map((r) => {
+        const c = byId.get((r.portfolio || [])[0]);
+        return {
+          themes: themesOf(`${(r.sectors || []).join(', ')}. ${c ? c.description : ''} ${r.title}`),
+          text: `${r.date}: **${flat(r.company, 80)}**${place(r) ? ` (${place(r)})` : ''} raised ${euros(r.amountUsd).replace('€', '$')}${r.stage ? `, ${r.stage}` : ''}${(r.investors || []).length ? `, led by ${flat(r.investors.slice(0, 3).join(', '), 160)}` : ''}. ${[c && link('startup page', page(c.id)), link('source', r.url)].filter(Boolean).join(' · ')}`,
         };
       }),
     },
@@ -118,7 +128,7 @@ function brief(field, parts, now) {
   const lines = [
     `# Startup brief: ${field.label}`, '',
     `Updated ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC. Covers the last ${DAYS} days, newest first.`,
-    `Everything is from ${SITE} (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.`,
+    `Everything is from ${SITE} (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.`,
   ];
   for (const s of parts) {
     const list = s.list.filter((x) => inField(field, x.themes));
@@ -151,7 +161,7 @@ function updateBriefs(rootDir, { companies, labels, now } = {}) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(rootDir, 'data', name), 'utf8')); } catch (_) { return fallback; } };
   return writeBriefs(rootDir, {
     companies, labels, now, rounds: read('funding.json', []), events: read('events.json', []), raise: read('raise.json', null),
-    launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), movers: read('movers.json', null), milestones: read('milestones.json', []),
+    launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raises: read('raises.json', []), movers: read('movers.json', null), milestones: read('milestones.json', []),
   });
 }
 

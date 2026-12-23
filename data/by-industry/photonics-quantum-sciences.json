@@ -55,7 +55,9 @@
     },
     "teamSize": 16,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-antihero",
@@ -109,7 +111,18 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-03",
+          "stage": "",
+          "amountEur": 4200000,
+          "investors": [
+            "Laton Ventures",
+            "a16z speedrun"
+          ]
+        }
+      ]
     },
     "teamSize": 1,
     "country": "Spain",
@@ -170,11 +183,38 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-07",
+          "stage": "",
+          "amountEur": 1200000,
+          "investors": [
+            "Big Sur Ventures",
+            "Ground state Ventures"
+          ]
+        }
+      ]
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Big Sur Ventures",
+          "Ground state Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/arq-quantum-technologies/7710",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-beamagine",
@@ -223,7 +263,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamagine",
       "twitter": "https://twitter.com/beamagine",
       "facebook": "",
       "crunchbase": "",
@@ -234,7 +274,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@beamagine.com"
   },
   {
     "id": "catalonia-bellarender",
@@ -276,7 +319,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-brainlabfira",
@@ -321,7 +366,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-cooling-photonics",
@@ -358,11 +405,37 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-01",
+          "stage": "",
+          "amountEur": 600000,
+          "investors": [
+            "Esade Alumni"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@coolingphotonics.com",
+    "rounds": [
+      {
+        "date": "2023-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [
+          "Esade Alumni"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/cooling-photonics/5406",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-cosymbio-labs",
@@ -417,7 +490,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-deep-detection",
@@ -458,11 +533,67 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-07",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Bullnet Capital",
+            "Vigo Ventures",
+            "Tech Transfer Agrifood",
+            "Intemmpo ventures"
+          ]
+        },
+        {
+          "date": "2021-11",
+          "stage": "",
+          "amountEur": 600000,
+          "investors": [
+            "Clave Capital",
+            "Vigo Ventures",
+            "Tech Transfer Agrifood",
+            "ESOM"
+          ]
+        }
+      ]
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Bullnet Capital",
+          "Vigo Ventures",
+          "Tech Transfer Agrifood",
+          "Intemmpo ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/deep-detection/5374",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 600000,
+        "investors": [
+          "Clave Capital",
+          "Vigo Ventures",
+          "Tech Transfer Agrifood",
+          "ESOM"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/deep-detection/5374",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-distinkt-lum-red",
@@ -502,7 +633,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "trustdistinkt.com"
   },
   {
     "id": "catalonia-folgrid",
@@ -588,7 +722,9 @@
     },
     "teamSize": 33,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-inmersia",
@@ -672,18 +808,40 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/lumiris-spectral-solutions",
       "twitter": "",
       "facebook": "",
       "crunchbase": "",
       "person": "https://es.linkedin.com/in/samuel-ojosnegros-martos-89a5231b0"
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-08",
+          "stage": "",
+          "amountEur": 800000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@lumiris.tech",
+    "rounds": [
+      {
+        "date": "2025-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/lumiris/7024",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-luxquanta",
@@ -722,7 +880,22 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-10",
+          "stage": "",
+          "amountEur": 8000000,
+          "investors": [
+            "Wayra",
+            "Corning",
+            "GMV",
+            "Big Sur Ventures",
+            "EIC Fund",
+            "GTD"
+          ]
+        }
+      ]
     },
     "teamSize": 24,
     "country": "Spain",
@@ -789,7 +962,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "a"
     }
   },
@@ -831,11 +1004,32 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-03",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/meetoptics/4686",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-polarimetrics",
@@ -880,7 +1074,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-pulsensing",
@@ -924,7 +1120,10 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@pulsensing.com"
   },
   {
     "id": "catalonia-qilimanjaro",
@@ -965,16 +1164,66 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-11",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "SETT"
+          ]
+        },
+        {
+          "date": "2025-03",
+          "stage": "Seed",
+          "amountEur": 10300000,
+          "investors": [
+            "Axon Partners Group",
+            "Axis",
+            "Repsol Energy Ventures",
+            "SETT"
+          ]
+        }
+      ]
     },
     "teamSize": 75,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "SETT"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2025-03-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 10300000,
+        "investors": [
+          "Axon Partners Group",
+          "Axis",
+          "Repsol Energy Ventures",
+          "SETT"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/qilimanjaro/4952",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-quality-photonic-optics-qpo",
     "source": "catalonia",
-    "name": "Quality Photonic Optics (QPO)",
+    "name": "Quality Photonic Optics",
     "description": "It is a technology company focused on generating new business using its knowledge in thermoplastic encapsulation and the creation of custom thermoplastic lenses. It also manufactures fiber optic components and automotive lighting engines.",
     "logo": "",
     "website": "https://qpolens.com/wordpress/es/",
@@ -1011,7 +1260,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Quality Photonic Optics (QPO)"
   },
   {
     "id": "catalonia-qurv",
@@ -1054,7 +1306,9 @@
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-quside",
@@ -1097,11 +1351,44 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-12",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "TRUMPF Venture",
+            "Bullnet Capital",
+            "Demium Capital",
+            "Tech",
+            "Vision Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 46,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "TRUMPF Venture",
+          "Bullnet Capital",
+          "Demium Capital",
+          "Tech",
+          "Vision Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/quside/4689",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-shinephi",
@@ -1143,7 +1430,28 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@shinephi.tech",
+    "rounds": [
+      {
+        "date": "2025-10-22",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "Alex Gerodimos",
+          "Demian Martínez",
+          "Grow Venture Partners",
+          "JL Ferrer",
+          "Norbert Martínez"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/F26EC3AF-568F-4A65-B5A2-5D88EE1D4F0A"
+      }
+    ]
   },
   {
     "id": "catalonia-slimop-space",
@@ -1176,8 +1484,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/slimop",
+      "twitter": "https://x.com/SlimopSpace",
       "facebook": "",
       "crunchbase": "",
       "person": "https://www.linkedin.com/in/eduardoferrerpuig/"
@@ -1187,7 +1495,10 @@
     },
     "teamSize": 12,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@slimop.space"
   },
   {
     "id": "catalonia-treellum-technologies",

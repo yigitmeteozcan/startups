@@ -697,7 +697,7 @@
   },
   {
     "source": "yc",
-    "name": "Frubana Inc",
+    "name": "Frubana",
     "description": "The everything store for restaurants in LATAM.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/de610cdaa1b45fc16f2be037082405d108ec145d.png",
     "website": "https://www.frubana.com",
@@ -751,7 +751,8 @@
       "title": "Restaurant Tech Startup Frubana Was Able To Triple Its Sales During The Pandemic",
       "url": "https://www.forbes.com/sites/rebeccaszkutak/2021/06/01/restaurant-tech-startup-frubana-was-able-to-triple-its-sales-during-the-pandemic/",
       "date": "2021-06-01"
-    }
+    },
+    "nameOriginal": "Frubana Inc"
   },
   {
     "source": "yc",
@@ -1208,6 +1209,63 @@
         "investors": [],
         "url": "https://belvo.com/blog/belvo-secures-15-million-in-new-round-of-funding-open-finance-latin-america/",
         "by": "belvo.com"
+      },
+      {
+        "date": "2021-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 38000000,
+        "investors": [
+          "Kibo Ventures",
+          "KaszeK Ventures",
+          "Sebastian MejiaVenture",
+          "FriendsFJ Labs",
+          "Future Positive Capital",
+          "David Velez",
+          "Maya Capital",
+          "Harsh Sinha"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/belvo/4622",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 8800000,
+        "investors": [
+          "KaszeK Ventures",
+          "Founders Fund"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/belvo/4622",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1700000,
+        "investors": [
+          "Liquid 2 Ventures",
+          "David Velez",
+          "Capitoria",
+          "Kalonia Venture Partners",
+          "Unpopular Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/belvo/4622",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2019-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 900000,
+        "investors": [
+          "VentureFriends",
+          "Kalonia Venture Partners"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/belvo/4622",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -6871,7 +6929,7 @@
   },
   {
     "source": "startx",
-    "name": "Working Trees, Inc.",
+    "name": "Working Trees",
     "description": "We partner with farmers to deploy silvopasture — the intentional integration of trees, pasture, and cattle — at the million-hectare scale.",
     "logo": "https://startx.com/system/companies/logos/000/001/357/medium/Full_Color_Logo_2x.png?1713995017",
     "website": "https://www.workingtrees.com/",
@@ -6908,7 +6966,8 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "countryVia": "website",
+    "nameOriginal": "Working Trees, Inc."
   },
   {
     "source": "parallel18",
@@ -7061,7 +7120,7 @@
     "id": "a16z-camu",
     "source": "a16z",
     "name": "Camu",
-    "description": "",
+    "description": "A Camu é a colega de IA do seu time fiscal: captura, valida e lança NF-e, CT-e e NFS-e no SAP Business One, com IBS, CBS e apuração assistida.",
     "logo": "",
     "website": "https://www.camu.com.br/",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -7089,13 +7148,53 @@
       "country": ""
     },
     "country": "Brazil",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "a16z-datanomik",
+    "source": "a16z",
+    "name": "Datanomik",
+    "description": "Real-time treasury and cash management. Connect your banks, centralize group liquidity and gain operational efficiency from the very first day of use.",
+    "logo": "",
+    "website": "https://www.datanomik.com/en-us",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/datanomik/",
+      "twitter": "https://twitter.com/datanomik",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "stage": "Seed",
+    "country": "Brazil",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "a16z-inventa",
     "source": "a16z",
     "name": "Inventa",
-    "description": "",
+    "description": "Tecnologia, operações e dados para ativar seu B2B em 7 dias (SP). Logística 72h, repasse garantido e risco de inadimplência zero.",
     "logo": "",
     "website": "https://inventa.com.br/",
     "sourceUrl": "https://a16z.com/portfolio/",
@@ -7139,7 +7238,9 @@
       "country": ""
     },
     "country": "Brazil",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "a16z-loft",
@@ -7185,5 +7286,81 @@
     },
     "country": "Brazil",
     "alsoIn": []
+  },
+  {
+    "id": "a16z-ng-cash",
+    "source": "a16z",
+    "name": "NG.CASH",
+    "description": "A digital account with a Mastercard card, also for minors: make PIX payments, shop with the card and save every month.",
+    "logo": "",
+    "website": "https://ng.cash/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ngcash",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Brazil",
+    "alsoIn": [],
+    "descriptionOriginal": "Conta digital com cartão Mastercard também para menores de idade: faça PIX, compre com seu cartão e guarde todo mês no cofrinho. Confira já!",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
+  },
+  {
+    "id": "a16z-segura",
+    "source": "a16z",
+    "name": "Segura",
+    "description": "Construindo super corretores de seguros com acesso, tecnologia e atendimento exclusivo.",
+    "logo": "",
+    "website": "https://www.segura.ai/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/seguracorretech/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "stage": "Seed",
+    "country": "Brazil",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   }
 ]

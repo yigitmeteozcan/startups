@@ -6816,7 +6816,7 @@
   },
   {
     "source": "techstars",
-    "name": "Verifi Data Corp.",
+    "name": "Verifi Data",
     "description": "VeriFi solves sustainable agriculture programs' critical issues in credibility, profitability, and scale with our configurable farm-level data automation SaaS providing data sovereignty, validation, verification, analysis, and transaction.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_c5dbf4bc5d653d10efae49eb8.png",
     "website": "https://verifi.eco",
@@ -6853,7 +6853,8 @@
     },
     "id": "techstars-verifi-data-corp",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Verifi Data Corp."
   },
   {
     "source": "techstars",
@@ -16655,7 +16656,25 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "20VC",
+          "Drysdale Ventures",
+          "Kevin Niparko",
+          "Kima Ventures",
+          "Nicolas Dessaigne",
+          "Nicolas Julia",
+          "Olivier Pomel",
+          "Romain Niccoli"
+        ],
+        "url": "https://funding.tech.eu/deals/A962257A-C485-4C05-B7A7-ADB394340EB6"
+      }
+    ]
   },
   {
     "id": "kima-ambar",
@@ -19101,7 +19120,7 @@
     "id": "indexventures-cockroach-labs",
     "source": "indexventures",
     "name": "Cockroach Labs",
-    "description": "",
+    "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
     "logo": "",
     "website": "http://cockroachlabs.com",
     "sourceUrl": "https://www.indexventures.com/companies/cockroach-labs/",
@@ -19141,13 +19160,15 @@
     ],
     "sameAs": [
       "svangel-cockroach-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-collibra",
     "source": "indexventures",
     "name": "Collibra",
-    "description": "",
+    "description": "Collibra is the Enterprise AI Control Plane. Built over eighteen years of ontology engineering, it governs context and control across any data, any model, any agent — for AI leaders who need certainty at the speed of AI.",
     "logo": "",
     "website": "http://collibra.com",
     "sourceUrl": "https://www.indexventures.com/companies/collibra/",
@@ -19175,8 +19196,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/collibra",
+      "twitter": "https://x.com/collibra",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19184,13 +19205,15 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-confluent",
     "source": "indexventures",
     "name": "Confluent",
-    "description": "",
+    "description": "Stream, connect, process, govern, and query real-time data with one unified, resilient, and open data streaming platform.",
     "logo": "",
     "website": "http://confluent.io",
     "sourceUrl": "https://www.indexventures.com/companies/confluent/",
@@ -19214,8 +19237,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/confluent",
+      "twitter": "https://x.com/ConfluentInc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -19223,7 +19246,9 @@
       "country": "United States"
     },
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-factual",
@@ -19279,7 +19304,10 @@
     "sameAs": [
       "a16z-factual"
     ],
-    "foundersFrom": "a16z-factual"
+    "foundersFrom": "a16z-factual",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "foursquare.com"
   },
   {
     "id": "indexventures-kayrros",

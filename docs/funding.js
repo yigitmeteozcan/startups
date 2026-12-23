@@ -1,12 +1,12 @@
 "use strict";
-// Funding rounds page, three lists: every round in Europe (data/rounds.json,
-// Tech.eu Funding Explorer, CC BY 4.0), rounds in the US and the rest of the world
-// as headlines tell them (data/raises.json) and US startups that won a grant of the
+// Funding rounds page, three lists: every round in Europe (data/rounds.json: Tech.eu
+// Funding Explorer, CC BY 4.0, a public directory and headlines), rounds in the US
+// and the rest of the world as headlines tell them (data/raises.json) and US startups that won a grant of the
 // National Science Foundation or the National Institutes of Health (data/grants.json). Companies in this dataset are
 // linked to their profile.
 
 (() => {
-  const { $, h, extLink, getJson, euros, at, iso, fmt, today, fold, pager, DAY } = window.UI;
+  const { $, h, extLink, getJson, euros, at, iso, fmt, roundDay, today, fold, pager, DAY } = window.UI;
   const PER_PAGE = 40;
   const SELECTS = ["period", "country", "sector", "stage", "min", "sort"];
   const STAGES = ["Pre-Seed", "Seed", "Early VC", "Series A", "Series B", "Series C", "Series D+", "Growth/Late", "Grant", "Debt", "Crowdfunding"];
@@ -25,10 +25,11 @@
   const LISTS = {
     eu: {
       get: () => getJson("rounds.json").then(window.Rounds.open).catch(() => getJson("funding.json")), tab: "Europe", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
-      money: (n) => euros(n), sum: "disclosed", mid: "median round", find: "Search companies, investors, cities…", sourceTitle: (r) => `Tech.eu Funding Explorer${r.reportedBy ? `, reported by ${r.reportedBy}` : ""}`,
+      money: (n) => euros(n), sum: "disclosed", mid: "median round", find: "Search companies, investors, cities…", sourceTitle: (r) => (/^Tech\.eu/.test(r.source) ? `Tech.eu Funding Explorer${r.reportedBy ? `, reported by ${r.reportedBy}` : ""}` : r.source),
     },
     world: {
-      get: () => getJson("raises.json"), tab: "US and world", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
+      // Those in Europe are in the first list.
+      get: () => getJson("raises.json").then((l) => l.filter((r) => !window.ThesisMatch.REGIONS.Europe.includes(r.country))), tab: "US and world", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
       money: (n) => euros(n, "$"), sum: "disclosed", mid: "median round", find: "Search companies, investors, papers…", sourceTitle: (r) => `The story${(r.alsoIn || []).length ? `, also told by ${r.alsoIn.join(", ")}` : ""}`,
     },
     us: {
@@ -114,7 +115,7 @@
     const people = list === "us" ? [] : [...r.investors.flatMap((x, i) => [i ? ", " : null, investorButton(x)]), (r.unnamedInvestors || []).length > 0 && `${r.investors.length ? " and " : ""}${r.unnamedInvestors.join(", ")}`];
     const ours = (r.portfolio || []).length > 0;
     return h("article", { class: "round" },
-      h("time", { datetime: r.date }, fmt(r.date)),
+      h("time", { datetime: r.month ? r.date.slice(0, 7) : r.date }, roundDay(r)),
       h("div", { class: "round-main" },
         h("div", { class: "name" }, pick.box(r, r.company), extLink(r.companyUrl || r.site || r.url, r.company),
           ours && h("a", { class: "badge b-new", href: `startup.html?${new URLSearchParams({ id: r.portfolio[0] })}`, title: "Founders, links and startups like it" }, `${(r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", ")} →`)),
@@ -171,7 +172,7 @@
     ["Amount (USD)", (r) => r.amount], ["Website", (r) => r.site], ["Accelerators", backers], ["Link", (r) => r.url], ["Source", (r) => r.source],
   ];
   const ROUNDS = [
-    ["Date", (r) => r.date], ["Company", (r) => r.company], ["Country", (r) => r.country], ["City", (r) => r.city], ["Sectors", (r) => r.sectors.join(", ")], ["Stage", (r) => r.stage],
+    ["Date", (r) => (r.month ? r.date.slice(0, 7) : r.date)], ["Company", (r) => r.company], ["Country", (r) => r.country], ["City", (r) => r.city], ["Sectors", (r) => r.sectors.join(", ")], ["Stage", (r) => r.stage],
     ["Amount (EUR)", (r) => r.amountEur], ["Investors", (r) => r.investors.join(", ")], ["Accelerators", backers], ["Link", (r) => r.url], ["Source", (r) => r.source],
   ];
   const WORLD = [
@@ -181,7 +182,7 @@
     page: "funding", noun: () => L.noun, file: () => `${{ us: "us-startup-grants", world: "us-and-world-rounds" }[list] || "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`, all: () => rounds,
     card: (r) => ({ name: r.company, about: r.summary || r.title || [r.stage, (r.investors || []).length ? `from ${r.investors.join(", ")}` : ""].filter(Boolean).join(" "), website: r.companyUrl || r.site, country: r.country || (r.state ? "United States" : ""), city: r.city, sector: r.sectors, raised: r.date, amountEur: r.amountEur, from: r.source, link: r.url, id: (r.portfolio || [])[0] }),
     list: () => filtered, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => ({ us: GRANTS, world: WORLD }[list] || ROUNDS),
-    line: (r) => `${r.company}: ${[r.amount && L.money(r.amount), r.stage, fmt(r.date)].filter(Boolean).join(", ")}${(r.investors || []).length ? `, from ${r.investors.join(", ")}` : ""}`,
+    line: (r) => `${r.company}: ${[r.amount && L.money(r.amount), r.stage, roundDay(r)].filter(Boolean).join(", ")}${(r.investors || []).length ? `, from ${r.investors.join(", ")}` : ""}`,
     links: [["Only the company names", (r) => [r.company]]],
   });
 

@@ -364,7 +364,25 @@
       "date": "2025-06-11"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 30000000,
+        "investors": [
+          "Atomico",
+          "Creandum",
+          "K-Fund",
+          "Profounders",
+          "FJ Labs",
+          "S16VC"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/abacum/5580",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -1170,7 +1188,7 @@
     "rounds": [
       {
         "date": "2024-06-27",
-        "stage": "Series A",
+        "stage": "",
         "amountEur": 10400000,
         "amountUsd": 12000000,
         "investors": [],
@@ -3291,7 +3309,7 @@
   },
   {
     "source": "yc",
-    "name": "Gerald Technologies, Inc",
+    "name": "Gerald Technologies",
     "description": "Buy Now Pay Later + Cash Advance for Household Essentials",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9d57c1e081948682acc0498a4a994ff60dd63f2a.png",
     "website": "https://www.joingerald.com",
@@ -3344,7 +3362,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Gerald Technologies, Inc"
   },
   {
     "source": "yc",
@@ -6437,7 +6456,7 @@
   },
   {
     "source": "yc",
-    "name": "Expent Inc",
+    "name": "Expent",
     "description": "Procure the right software 5x faster",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a78fb173a701d08d55012208b7663e2dd99cb2be.png",
     "website": "https://www.expent.ai/",
@@ -6504,7 +6523,8 @@
     },
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "hyperproof.io"
+    "websiteMovedTo": "hyperproof.io",
+    "nameOriginal": "Expent Inc"
   },
   {
     "source": "yc",
@@ -19650,6 +19670,17 @@
         "url": "https://funding.tech.eu/deals/E85ACB6E-010D-4585-8103-95CD4E73CAEA"
       },
       {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/hubuc/7484",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
         "date": "2020-07-09",
         "stage": "Pre-Seed",
         "amountEur": 350000,
@@ -19657,6 +19688,17 @@
           "SeedRocket 4Founders Capital"
         ],
         "url": "https://funding.tech.eu/deals/97A32ABE-2575-42E6-EC54-08D91092C887"
+      },
+      {
+        "date": "2020-03-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 100000,
+        "investors": [
+          "Y Combinator"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/hubuc/7484",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },

@@ -9126,7 +9126,7 @@
   },
   {
     "source": "500",
-    "name": "Scopio, Scopio LLC",
+    "name": "Scopio, Scopio",
     "description": "Scopio connects creative talent and content with the world's businesses.",
     "logo": "https://founder-hub-public.s3.us-west-1.amazonaws.com/d6ecd12e-a9d2-4cb1-b827-5e841cabf30a.png",
     "website": "https://scop.io",
@@ -9186,7 +9186,8 @@
     ],
     "sameAs": [
       "era-scopio"
-    ]
+    ],
+    "nameOriginal": "Scopio, Scopio LLC"
   },
   {
     "source": "500",
@@ -26791,8 +26792,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -29079,7 +29080,7 @@
     "rounds": [
       {
         "date": "2026-05-06",
-        "stage": "Series B",
+        "stage": "",
         "amountEur": 19000000,
         "amountUsd": 22000000,
         "investors": [],
@@ -29608,7 +29609,7 @@
     "id": "indexventures-cockroach-labs",
     "source": "indexventures",
     "name": "Cockroach Labs",
-    "description": "",
+    "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
     "logo": "",
     "website": "http://cockroachlabs.com",
     "sourceUrl": "https://www.indexventures.com/companies/cockroach-labs/",
@@ -29648,13 +29649,15 @@
     ],
     "sameAs": [
       "svangel-cockroach-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-collibra",
     "source": "indexventures",
     "name": "Collibra",
-    "description": "",
+    "description": "Collibra is the Enterprise AI Control Plane. Built over eighteen years of ontology engineering, it governs context and control across any data, any model, any agent — for AI leaders who need certainty at the speed of AI.",
     "logo": "",
     "website": "http://collibra.com",
     "sourceUrl": "https://www.indexventures.com/companies/collibra/",
@@ -29682,8 +29685,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/collibra",
+      "twitter": "https://x.com/collibra",
       "facebook": "",
       "crunchbase": ""
     },
@@ -29691,7 +29694,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-lookout",
@@ -29792,8 +29797,45 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Lithuania",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-10-22",
+        "stage": "Series A",
+        "amountEur": 30000000,
+        "investors": [
+          "Creandum",
+          "Dig Ventures",
+          "Evantic Capital",
+          "Index Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/13B42DDF-EFBC-452F-8580-6FEE8CA4ECDA"
+      },
+      {
+        "date": "2025-01-21",
+        "stage": "",
+        "amountEur": 7724244,
+        "investors": [
+          "Creandum",
+          "Dig Ventures",
+          "Index Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/783356BA-78F3-41F5-A7CD-BE709A879EEC"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 15,
+      "times": 2.9,
+      "phase": "a"
+    }
   },
   {
     "id": "svangel-airbyte",
@@ -30171,7 +30213,7 @@
     "id": "svangel-asana",
     "source": "svangel",
     "name": "Asana",
-    "description": "",
+    "description": "Asana is a work and project management platform where humans + agents work together. Plan projects, complete tasks, automate workflows, and govern AI actions.",
     "logo": "",
     "website": "https://asana.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -30218,7 +30260,9 @@
     "sameAs": [
       "a16z-asana"
     ],
-    "foundersFrom": "a16z-asana"
+    "foundersFrom": "a16z-asana",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-astranis",
@@ -30298,7 +30342,7 @@
     "id": "svangel-betterup",
     "source": "svangel",
     "name": "BetterUp",
-    "description": "",
+    "description": "BetterUp combines human coaching, AI coaching, and behavioral science in one system that develops your leaders, with results in the metrics you already track.",
     "logo": "",
     "website": "https://www.betterup.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -30319,8 +30363,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/betterup",
+      "twitter": "https://x.com/betterup",
       "facebook": "",
       "crunchbase": ""
     },
@@ -30328,7 +30372,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-boom",
@@ -30391,7 +30437,7 @@
     "id": "svangel-captions",
     "source": "svangel",
     "name": "Captions",
-    "description": "",
+    "description": "Ask for a video, a design or anything you can describe. Captions makes it in your style while you get on with your day.",
     "logo": "",
     "website": "https://www.captions.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -30422,14 +30468,18 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "hello@captions.ai"
   },
   {
     "id": "svangel-cerebras",
     "source": "svangel",
     "name": "Cerebras",
-    "description": "",
+    "description": "Cerebras powers the world's fastest AI inference on the biggest wafer chip. Cerebras CS-4 delivers up to 30x faster inference than GPUs.",
     "logo": "",
     "website": "https://www.cerebras.net/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -30451,22 +30501,27 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/cerebras-systems",
+      "twitter": "https://x.com/Cerebras",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cerebras.ai",
+    "countryVia": "website",
+    "contactEmail": "info@cerebras.ai"
   },
   {
     "id": "svangel-cockroach-labs",
     "source": "svangel",
     "name": "Cockroach Labs",
-    "description": "",
+    "description": "Cockroach Labs develops CockroachDB and Cockroach Continuum, an agentic database cloud-native, distributed SQL database designed for extreme resilience, seamless horizontal scaling, and global deployment.",
     "logo": "",
     "website": "https://www.cockroachlabs.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -30501,7 +30556,9 @@
     ],
     "sameAs": [
       "indexventures-cockroach-labs"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-covariant",
@@ -30543,13 +30600,15 @@
     ],
     "sameAs": [
       "indexventures-covariant-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-databricks",
     "source": "svangel",
     "name": "Databricks",
-    "description": "",
+    "description": "Databricks offers a unified platform for data, analytics and AI. Build better AI with a data-centric approach. Simplify ETL, data warehousing, governance and AI on the Data + AI Platform.",
     "logo": "",
     "website": "https://www.databricks.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -30622,7 +30681,9 @@
     "sameAs": [
       "a16z-databricks"
     ],
-    "foundersFrom": "a16z-databricks"
+    "foundersFrom": "a16z-databricks",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-drata",
@@ -30728,7 +30789,7 @@
     "id": "svangel-elastic",
     "source": "svangel",
     "name": "Elastic",
-    "description": "",
+    "description": "Powered by Elasticsearch. Ready to deploy your data? Start free.",
     "logo": "",
     "website": "https://www.elastic.co/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -30757,14 +30818,17 @@
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website"
   },
   {
     "id": "svangel-elevenlabs",
     "source": "svangel",
     "name": "ElevenLabs",
-    "description": "",
+    "description": "Create lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs.",
     "logo": "",
     "website": "https://elevenlabs.io",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -30795,13 +30859,16 @@
     "extra": {
       "country": ""
     },
-    "country": "United Kingdom",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
     "sameAs": [
       "a16z-elevenlabs"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2026-06-18",
@@ -31362,7 +31429,7 @@
     "id": "svangel-harvey",
     "source": "svangel",
     "name": "Harvey",
-    "description": "",
+    "description": "Legal AI tailored for leading law firms and corporate legal teams worldwide. Harvey streamlines contract analysis, due diligence, compliance, and litigation.",
     "logo": "",
     "website": "https://www.harvey.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -31392,13 +31459,16 @@
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [
       "a16z"
     ],
     "sameAs": [
       "a16z-harvey"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2026-03-25",
@@ -31592,7 +31662,10 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "docs.nvidia.com"
   },
   {
     "id": "svangel-lattice",
@@ -31660,7 +31733,7 @@
     "id": "svangel-lightning-ai",
     "source": "svangel",
     "name": "Lightning AI",
-    "description": "",
+    "description": "Build, train and deploy your own specialized models. On-demand GPUs, clusters, AI coding agents and enterprise-grade infrastructure.",
     "logo": "",
     "website": "https://lightning.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -31682,8 +31755,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/pytorch-lightning",
+      "twitter": "https://x.com/LightningAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -31696,13 +31769,16 @@
     ],
     "sameAs": [
       "indexventures-lightning-ai"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@lightning.ai"
   },
   {
     "id": "svangel-magical",
     "source": "svangel",
     "name": "Magical",
-    "description": "",
+    "description": "Magical deploys specialized AI agents that execute real operational work across healthcare systems — from patient access to revenue cycle. Automate the workflows your teams manage every day.",
     "logo": "",
     "website": "https://www.getmagical.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -31733,13 +31809,15 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-mistral-ai",
     "source": "svangel",
     "name": "Mistral AI",
-    "description": "",
+    "description": "Mistral AI builds frontier open-weight models you own. Customize with Forge, deploy agents with Studio, run on-prem, your VPC, or our European sovereign cloud.",
     "logo": "",
     "website": "https://mistral.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -31778,6 +31856,8 @@
       "a16z-mistral",
       "indexventures-mistral"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-12-15",
@@ -31923,7 +32003,7 @@
     "id": "svangel-modular",
     "source": "svangel",
     "name": "Modular",
-    "description": "",
+    "description": "The unified AI inference stack - from custom GPU kernels to production cloud serving on NVIDIA and AMD. 2x performance. Top open models. Open source stack.",
     "logo": "",
     "website": "https://www.modular.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -31945,7 +32025,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/modular-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -31955,6 +32035,8 @@
     },
     "country": "",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2025-09-24",
@@ -32189,6 +32271,8 @@
       "a16z-openai",
       "khosla-openai"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-02-27",
@@ -32536,7 +32620,7 @@
     "id": "svangel-sierra",
     "source": "svangel",
     "name": "Sierra",
-    "description": "",
+    "description": "Sierra helps businesses build better, more human customer experiences with AI.",
     "logo": "",
     "website": "https://sierra.ai",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -32558,16 +32642,19 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/sierra",
+      "twitter": "https://x.com/sierraplatform",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
     "rounds": [
       {
         "date": "2026-05-04",
@@ -32593,7 +32680,7 @@
     "id": "svangel-skild-ai",
     "source": "svangel",
     "name": "Skild AI",
-    "description": "",
+    "description": "Building general purpose robotic intelligence",
     "logo": "",
     "website": "https://www.skild.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -32615,8 +32702,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/skild-ai",
+      "twitter": "https://x.com/SkildAI",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32624,13 +32711,15 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-slack",
     "source": "svangel",
     "name": "Slack",
-    "description": "",
+    "description": "Boost productivity and save time with Slack‌ — ‌the AI work platform for managing projects, automating workflows, and connecting teams securely. Start working smarter today.",
     "logo": "",
     "website": "https://slack.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -32688,7 +32777,9 @@
     "sameAs": [
       "a16z-slack"
     ],
-    "foundersFrom": "a16z-slack"
+    "foundersFrom": "a16z-slack",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-standard-ai",
@@ -32833,7 +32924,7 @@
     "id": "svangel-the-trade-desk",
     "source": "svangel",
     "name": "The Trade Desk",
-    "description": "",
+    "description": "From brand building to performance marketing, our omnichannel platform was built with one goal: helping you reach yours.",
     "logo": "",
     "website": "https://www.thetradedesk.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -32854,8 +32945,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/the-trade-desk",
+      "twitter": "https://x.com/TheTradeDesk",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32863,13 +32954,15 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-together-ai",
     "source": "svangel",
     "name": "Together AI",
-    "description": "",
+    "description": "Build what's next on the AI Native Cloud. Full-stack AI platform for inference, fine-tuning, and GPU clusters — powered by cutting-edge research.",
     "logo": "",
     "website": "https://www.together.ai/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -32900,7 +32993,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-twilio",
@@ -33110,7 +33205,7 @@
     "id": "svangel-watershed",
     "source": "svangel",
     "name": "Watershed",
-    "description": "",
+    "description": "Explore Watershed’s enterprise sustainability AI platform to manage ESG data, measure and reduce emissions, and prepare climate disclosures.",
     "logo": "",
     "website": "https://watershed.com/",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -33131,7 +33226,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/watershedclimate",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -33140,7 +33235,9 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "svangel-zapier",

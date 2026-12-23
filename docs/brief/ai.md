@@ -1,7 +1,7 @@
 # Startup brief: AI
 
-Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -11,6 +11,18 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-21: **Desert Ant Labs** (Amsterdam, Netherlands, AI) raised €21M, Seed, from Relentless, Plural. [source](https://funding.tech.eu/deals/6326E0A1-48B5-484F-9F7F-76C54001C5E0)
 - 2026-12-18: **Sablefell** (London, United Kingdom, Cybersecurity and Defence) raised €6.5M, Pre-Seed, from Seedcamp, Revent, Entrepreneurs First, Balderton Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=seedcamp-sablefell) · [source](https://funding.tech.eu/deals/96D1E1D1-363A-495C-B484-796F2AD5CB20)
 - 2026-12-18: **City by the Sea** (Kópavogur, Iceland, AI) raised €75K, Grant, from Women TechEU. [source](https://funding.tech.eu/deals/FA509330-9ACB-4522-89AC-11A28AEFA982)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+- 2026-12-22: **Apkudo** raised $105M. [source](https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech)
+- 2026-12-15: **Freebuff** (San Francisco, United States) raised $15M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-freebuff) · [source](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+- 2026-12-15: **Goodfire** raised $200M. [source](https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai)
+- 2026-12-15: **Grip** (Zürich, Switzerland) raised $3M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-grip) · [source](https://techfundingnews.com/grip-3m-pre-seed-food-waste-robots/)
+- 2026-12-14: **Harbor** (San Francisco, United States) raised $3.4M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-harbor) · [source](https://www.fiercebiotech.com/cro/harbor-reels-34m-automate-clinical-trial-operations)
+- 2026-12-14: **Kara** (San Francisco, United States) raised $8.2M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kara) · [source](https://finance.yahoo.com/technology/ai/articles/kara-raises-8-2m-cool-170000892.html)
+- 2026-12-14: **Superbar** (Toronto, Canada) raised $4.6M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-superbar) · [source](https://dealroom.co/news/181701-lumier-launches-with-4-6m-seed-for-layered-ai-video-editing/)
+- 2026-12-10: **Absurd** (Los Angeles, United States) raised $5.3M, Seed. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-absurd) · [source](https://dealroom.co/news/180711-absurd-lands-5-3m-seed-to-build-a-creative-ai-agent-for-film-teams/)
+- 2026-12-10: **Exa** raised $500M. [source](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -36,9 +48,9 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **ElevenLabs** (London, United Kingdom): 40% chance of a new round within 6 months, 7.7 times the usual. Last: Series D+, €471M, 2026-05-05. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-elevenlabs) · [source](https://funding.tech.eu/deals/EDD053E8-EC11-4F8F-BD00-AEA83D79D98F)
 - **PhysicsX** (London, United Kingdom): 37% chance of a new round within 6 months, 7.1 times the usual. Last: a round, €260M, 2026-06-08. [source](https://funding.tech.eu/deals/F0A2BBE3-F199-4B03-A07D-D1FFB8800BF5)
 - **Parloa** (Berlin, Germany): 34% chance of a new round within 6 months, 6.5 times the usual. Last: a round, an undisclosed amount, 2026-05-12. [source](https://funding.tech.eu/deals/A7D0BD57-0B8D-4F37-892F-48E687663173)
-- **Xoople** (Madrid, Spain): 34% chance of a new round within 6 months, 6.5 times the usual. Last: Series B, €112M, 2026-04-07. [source](https://funding.tech.eu/deals/E195488D-231D-45EC-BC19-AC954C7CA59D)
 - **N8N** (Berlin, Germany): 34% chance of a new round within 6 months, 6.4 times the usual. Last: a round, an undisclosed amount, 2026-05-12. [source](https://funding.tech.eu/deals/33D1BAA3-7FC8-4732-A222-BB8E040B85D8)
-- And 104 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Fractile** (London, United Kingdom): 30% chance of a new round within 6 months, 5.8 times the usual. Last: Series C, €692M, 2026-10-30. [source](https://funding.tech.eu/deals/CAE2CE46-CF28-4252-B07C-212C3F29FB2F)
+- And 103 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

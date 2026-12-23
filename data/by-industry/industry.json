@@ -141,7 +141,7 @@
   {
     "id": "kima-asterism-kirha",
     "source": "kima",
-    "name": "Asterism (Kirha)",
+    "name": "Kirha",
     "description": "AI agents infrastructure for regulated industries (Pharma / Healthcare)",
     "logo": "",
     "website": "http://kirha.com",
@@ -176,7 +176,8 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "Asterism (Kirha)"
   },
   {
     "id": "kima-bacta",
@@ -624,13 +625,71 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-07-24",
+        "stage": "Debt",
+        "amountEur": 433000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/5734EAF0-46A8-4410-9FDD-97D4553FB2C4"
+      },
+      {
+        "date": "2024-01-15",
+        "stage": "Series B",
+        "amountEur": 304000000,
+        "investors": [
+          "Bpifrance Large Venture Fund",
+          "Eurazeo",
+          "PGGM",
+          "RIVE Private Investment",
+          "Serena",
+          "SNCF"
+        ],
+        "url": "https://funding.tech.eu/deals/8C67E2C8-AA10-4D21-8FB9-252DA3E415F2"
+      },
+      {
+        "date": "2022-07-01",
+        "stage": "",
+        "amountEur": 160000000,
+        "investors": [
+          "Eurazeo",
+          "RATP Group",
+          "RGreen Invest",
+          "RIVE Private Investment",
+          "Serena",
+          "SNCF (574 Invest)",
+          "The Chopard Group"
+        ],
+        "url": "https://funding.tech.eu/deals/778C92E2-8F59-475D-806E-641856C71252"
+      },
+      {
+        "date": "2021-07-01",
+        "stage": "",
+        "amountEur": 15000000,
+        "investors": [
+          "Bertrand Altmayer",
+          "Eurazeo",
+          "Frst",
+          "Karim Kaddoura",
+          "Serena",
+          "Thibault Chassagne"
+        ],
+        "url": "https://funding.tech.eu/deals/102EA969-CE83-40F5-999D-7562F1A03B97"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "later"
+    }
   },
   {
     "id": "kima-faktus",
     "source": "kima",
     "name": "Faktus",
-    "description": "Optimisez votre trésorerie, bâtissez sans soucis. Faktus : Le financement du BFR pour les TPE du bâtiment",
+    "description": "Faktus finances the working capital of very small construction companies.",
     "logo": "",
     "website": "http://faktus.eu",
     "sourceUrl": "https://www.kimaventures.com/portfolio",
@@ -661,7 +720,22 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Optimisez votre trésorerie, bâtissez sans soucis. Faktus : Le financement du BFR pour les TPE du bâtiment",
+    "rounds": [
+      {
+        "date": "2025-10-30",
+        "stage": "Debt",
+        "amountEur": 56000000,
+        "investors": [
+          "Fost Capital",
+          "Foundamental",
+          "Insight Investment",
+          "Lakestar"
+        ],
+        "url": "https://funding.tech.eu/deals/BA30AE96-7218-433A-8CD3-DF7C75B081D3"
+      }
+    ]
   },
   {
     "id": "kima-fenix-energy",
@@ -1322,7 +1396,24 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-21",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Aude Guo",
+          "Kima Ventures",
+          "Olympe Capital",
+          "Sistafund"
+        ],
+        "unnamedInvestors": [
+          "business angles"
+        ],
+        "url": "https://funding.tech.eu/deals/85CD1B04-8B8B-47BF-B356-0EE0EE4398FF"
+      }
+    ]
   },
   {
     "id": "kima-oplit",
@@ -1639,7 +1730,7 @@
     "id": "kima-revalue",
     "source": "kima",
     "name": "Revalue",
-    "description": "Revalue accompagne les industriels dans la digitalisation de leurs activités de maintenance, de réparation, de réemploi de pièces et de seconde vie pour faire de la circularité un nouveau levier de croissance. Grâce à une expertise terrain et une technologie créée sur mesure pour les besoins et secteurs du client, Revalue permet aux entreprises d’identifier le potentiel d’un équipement et de ses composants pour prendre la décision de revalorisation vers la meilleure filière de réemploi. Plus de 100 000 produits sont revalorisés par an chez les clients de Revalue.",
+    "description": "Revalue helps manufacturers digitise maintenance, repair, the reuse of parts and second life, to make circularity a new source of growth. With field expertise and technology tailored to the client’s needs and sector, companies can identify the potential of a machine and its components and choose the best reuse route. More than 100,000 products a year are given a second life at Revalue’s clients.",
     "logo": "",
     "website": "http://revalue.eco",
     "sourceUrl": "https://www.kimaventures.com/portfolio",
@@ -1671,7 +1762,8 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Revalue accompagne les industriels dans la digitalisation de leurs activités de maintenance, de réparation, de réemploi de pièces et de seconde vie pour faire de la circularité un nouveau levier de croissance. Grâce à une expertise terrain et une technologie créée sur mesure pour les besoins et secteurs du client, Revalue permet aux entreprises d’identifier le potentiel d’un équipement et de ses composants pour prendre la décision de revalorisation vers la meilleure filière de réemploi. Plus de 100 000 produits sont revalorisés par an chez les clients de Revalue."
   },
   {
     "id": "kima-sericyne",

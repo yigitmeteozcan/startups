@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:03:07.152Z",
+  "generatedAt": "2026-12-23T23:32:00.953Z",
   "sources": [
     {
       "name": "500",
@@ -383,7 +383,7 @@
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
   "total": 39254,
-  "startups": 36451,
+  "startups": 36353,
   "endpoints": {
     "all": {
       "count": 39254,
@@ -396,7 +396,7 @@
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/unicorns.json"
     },
     "exits": {
-      "count": 3708,
+      "count": 3709,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/exits.json"
     },
     "bCorps": {
@@ -439,10 +439,10 @@
       "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu"
     },
     "raises": {
-      "count": 671,
+      "count": 828,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json",
-      "credit": "Headlines startups list on their pages at Y Combinator, and Hacker News",
-      "note": "Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story"
+      "credit": "Headlines startups list on their pages at Y Combinator, Hacker News, and the Barcelona & Catalonia Startup Hub (Government of Catalonia)",
+      "note": "Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story. With month: true only the month is known"
     },
     "events": {
       "count": 105,
@@ -450,7 +450,7 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
     },
     "projects": {
-      "count": 786,
+      "count": 788,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/projects.json",
       "note": "Hackathon results as the teams state them on GitHub"
     },
@@ -474,7 +474,7 @@
       "note": "Horizon Europe and Horizon 2020 projects these startups take part in, with the money each one gets. Matched by us: by number for EIC startups, on name, country and field for all others"
     },
     "movers": {
-      "count": 317,
+      "count": 351,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json",
       "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, FDA clearances and new clinical studies; counted several times a day"
     },
@@ -484,7 +484,7 @@
       "note": "Would you have backed it? Five old startups a day, with the answers"
     },
     "indie": {
-      "count": 1943,
+      "count": 1921,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/indie.json",
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
@@ -495,7 +495,7 @@
       "note": "Companies with an office in technoparks in Turkey and the US, from the parks’ own lists (`parks[].country`). Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in the same country (Tech.eu Funding Explorer, CC BY 4.0)"
     },
     "launches": {
-      "count": 112,
+      "count": 110,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/launches.json",
       "note": "Products shown on Hacker News that sound like a company, in the makers’ own words"
     },
@@ -516,7 +516,7 @@
       "log": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json",
       "model": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-model.json",
       "tested": {
-        "ranked": 8487,
+        "ranked": 8486,
         "months": 6,
         "days": 7,
         "top": 100,
@@ -524,14 +524,14 @@
         "usual": 5.2,
         "rateYear": 32,
         "usualYear": 9.8,
-        "learnedFrom": 52896
+        "learnedFrom": 52916
       },
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
     "alumni": {
       "count": 2137,
       "places": 159,
-      "read": 9731,
+      "read": 9725,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json",
       "note": "Founders who worked at companies like Palantir, Stripe or Google, read from what they write about themselves on their accelerator’s page, with the words it was read from; for companies outside the US, like Peak, Careem or Klarna, also from startup news, with the article (`by`); `thin` marks founders of whom the startup’s text, year, country or profile is not known, they are not counted"
     },
@@ -5847,7 +5847,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 15804,
+        "count": 15970,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json"
       },
       {
@@ -5865,7 +5865,7 @@
       {
         "name": "United Kingdom",
         "slug": "united-kingdom",
-        "count": 1747,
+        "count": 1755,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-kingdom.json"
       },
       {
@@ -5877,19 +5877,19 @@
       {
         "name": "Canada",
         "slug": "canada",
-        "count": 1219,
+        "count": 1221,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/canada.json"
       },
       {
         "name": "Germany",
         "slug": "germany",
-        "count": 808,
+        "count": 811,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/germany.json"
       },
       {
         "name": "India",
         "slug": "india",
-        "count": 573,
+        "count": 574,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/india.json"
       },
       {
@@ -5907,13 +5907,13 @@
       {
         "name": "Israel",
         "slug": "israel",
-        "count": 398,
+        "count": 400,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/israel.json"
       },
       {
         "name": "Netherlands",
         "slug": "netherlands",
-        "count": 375,
+        "count": 377,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/netherlands.json"
       },
       {
@@ -5937,7 +5937,7 @@
       {
         "name": "Turkey",
         "slug": "turkey",
-        "count": 284,
+        "count": 285,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/turkey.json"
       },
       {
@@ -5949,7 +5949,7 @@
       {
         "name": "Mexico",
         "slug": "mexico",
-        "count": 261,
+        "count": 262,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/mexico.json"
       },
       {
@@ -5973,7 +5973,7 @@
       {
         "name": "Ireland",
         "slug": "ireland",
-        "count": 170,
+        "count": 171,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ireland.json"
       },
       {
@@ -6003,13 +6003,13 @@
       {
         "name": "Switzerland",
         "slug": "switzerland",
-        "count": 144,
+        "count": 146,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/switzerland.json"
       },
       {
         "name": "Brazil",
         "slug": "brazil",
-        "count": 140,
+        "count": 143,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/brazil.json"
       },
       {
@@ -6045,7 +6045,7 @@
       {
         "name": "Colombia",
         "slug": "colombia",
-        "count": 97,
+        "count": 98,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/colombia.json"
       },
       {
@@ -6055,16 +6055,16 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/portugal.json"
       },
       {
+        "name": "Argentina",
+        "slug": "argentina",
+        "count": 90,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/argentina.json"
+      },
+      {
         "name": "Austria",
         "slug": "austria",
         "count": 89,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/austria.json"
-      },
-      {
-        "name": "Argentina",
-        "slug": "argentina",
-        "count": 89,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/argentina.json"
       },
       {
         "name": "Egypt",
@@ -6087,7 +6087,7 @@
       {
         "name": "Lithuania",
         "slug": "lithuania",
-        "count": 65,
+        "count": 66,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/lithuania.json"
       },
       {
@@ -6175,16 +6175,22 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/greece.json"
       },
       {
+        "name": "Ukraine",
+        "slug": "ukraine",
+        "count": 22,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ukraine.json"
+      },
+      {
         "name": "Latvia",
         "slug": "latvia",
         "count": 22,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/latvia.json"
       },
       {
-        "name": "Ukraine",
-        "slug": "ukraine",
-        "count": 21,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ukraine.json"
+        "name": "Iceland",
+        "slug": "iceland",
+        "count": 20,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/iceland.json"
       },
       {
         "name": "Czechia",
@@ -6203,12 +6209,6 @@
         "slug": "ghana",
         "count": 19,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/ghana.json"
-      },
-      {
-        "name": "Iceland",
-        "slug": "iceland",
-        "count": 19,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/iceland.json"
       },
       {
         "name": "Romania",
@@ -6349,6 +6349,12 @@
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/kuwait.json"
       },
       {
+        "name": "British Virgin Islands",
+        "slug": "british-virgin-islands",
+        "count": 6,
+        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/british-virgin-islands.json"
+      },
+      {
         "name": "Lebanon",
         "slug": "lebanon",
         "count": 5,
@@ -6371,12 +6377,6 @@
         "slug": "serbia",
         "count": 5,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/serbia.json"
-      },
-      {
-        "name": "British Virgin Islands",
-        "slug": "british-virgin-islands",
-        "count": 5,
-        "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/british-virgin-islands.json"
       },
       {
         "name": "Jamaica",
@@ -6623,7 +6623,7 @@
       {
         "name": "Healthcare",
         "slug": "healthcare",
-        "count": 1899,
+        "count": 1898,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-industry/healthcare.json"
       },
       {

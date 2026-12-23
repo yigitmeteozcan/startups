@@ -1,7 +1,7 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-23 21:56 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -13,6 +13,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **Algodin** (Kongens Lyngby, Denmark, Energy) raised €1.7M, from Kasper Andersen, PSV Hafnium, Ehsanullah Ekhlas. [source](https://funding.tech.eu/deals/20634C30-C0BD-4E11-AD96-0E1C9B028216)
 - 2026-12-17: **Powersize** (Leamington Spa, United Kingdom, Energy and Defence) raised €529K. [source](https://funding.tech.eu/deals/F939816A-A164-4B0D-B545-03568770DF94)
 - 2026-12-17: **Lightswing Solar** (Geneva, Switzerland, Energy) raised €108K, from FIF Seed Tech. [source](https://funding.tech.eu/deals/5AC96553-BE93-4883-9D4D-814D79B9A8F2)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+Nothing new.
 
 ## US startups that won a government grant (last 30 days)
 
@@ -32,8 +36,8 @@ Nothing new.
 - **Fuse Energy** (London, United Kingdom): 23% chance of a new round within 6 months, 4.4 times the usual. Last: Series B, €25M, 2026-06-04. [source](https://funding.tech.eu/deals/3E535B2C-365D-44C3-AA78-9F9FC27BEE50)
 - **Proxima Fusion** (Munich, Germany): 22% chance of a new round within 6 months, 4.3 times the usual. Last: a round, €409M, 2026-07-07. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-proxima-fusion) · [source](https://funding.tech.eu/deals/66F0D078-D2B4-4EF9-BBDF-0A7D856113D5)
 - **Sunly** (Tallinn, Estonia): 22% chance of a new round within 6 months, 4.2 times the usual. Last: a round, €85M, 2025-08-05. [source](https://funding.tech.eu/deals/C7231DFB-2920-4718-A849-FFDDFE17F73E)
-- **Aira** (Stockholm, Sweden): 21% chance of a new round within 6 months, 4.1 times the usual. Last: a round, €150M, 2025-08-12. [source](https://funding.tech.eu/deals/82A1DA7A-5699-4937-AE2B-3240986F5877)
-- And 45 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Enpal** (Berlin, Germany): 21% chance of a new round within 6 months, 4.1 times the usual. Last: a round, €110M, 2025-04-07. [source](https://funding.tech.eu/deals/BD11879E-C9EE-488A-AA29-0712F0DE0BBB)
+- And 46 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

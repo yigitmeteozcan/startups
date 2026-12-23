@@ -80,13 +80,43 @@ test('a round goes to the startup it is about, once', () => {
   assert.equal(later.length, rows.length, 'what was found once stays');
 });
 
+test('rounds a directory writes on a startup\'s page: by month, once, and not a neighbour\'s', () => {
+  const at = (id, name, raised, more = {}) => ({ id, name, source: 'catalonia', country: 'Spain', location: 'Barcelona, Spain', tags: ['AI'], website: `https://${id}.com`, sourceUrl: `https://hub.test/${id}`, extra: { raised }, ...more });
+  const round = (date, amountEur, ...investors) => ({ date, stage: '', amountEur, investors });
+  const companies = [
+    at('one', 'One Labs', [round('2026-10', 900000, 'Nara Capital'), round('2026-03', 2e6, 'K Fund'), round('2021-05', 1e5, 'Friends Fund')]),
+    at('two', 'Two Labs', [round('2024-05', 2e6, 'K Fund', 'LifeX Ventures')]),
+    at('three', 'Three Labs', [round('2024-05', 2e6, 'K Fund', 'LifeX Ventures')]),
+  ];
+  const tech = (company, date, amountEur) => ({ id: `${company}${date}`, company, date, amountEur, amount: amountEur, currency: 'EUR', investors: [], sectors: [] });
+  const funding = [tech('One Labs', '2026-05-20', 2.1e6), tech('Two Labs', '2024-05-02', 2e6)];
+  const rows = buildRaises({ companies, funding });
+  // March is at Tech.eu in May; the round of Two Labs was copied to Three Labs.
+  assert.deepEqual(rows.map((r) => [r.company, r.date, r.month, r.amountEur, r.reportedBy]), [['One Labs', '2026-10-01', true, 900000, 'Barcelona & Catalonia Startup Hub']]);
+  applyRaises(companies, rows);
+  assert.deepEqual(companies[0].rounds.map((r) => r.date), ['2026-10-01', '2021-05-01']);
+  // Corrected on the page: gone from the list.
+  companies[0].extra.raised = [];
+  assert.equal(buildRaises({ companies, funding, before: rows }).length, 0);
+});
+
 test('committed rounds from headlines: every line can be checked', () => {
   const rows = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/raises.json'), 'utf8'));
   assert.ok(rows.length > 500);
   assert.equal(new Set(rows.map((r) => r.id)).size, rows.length);
   for (const r of rows) {
-    assert.ok(r.company && /^20\d\d-\d\d-\d\d$/.test(r.date) && /^https?:\/\//.test(r.url) && r.reportedBy && r.title && r.title.length <= 160, r.id);
-    assert.ok(r.amount || r.stage, `${r.id}: neither a sum nor a stage`);
+    assert.ok(r.company && /^20\d\d-\d\d-\d\d$/.test(r.date) && /^https?:\/\//.test(r.url) && r.reportedBy && (r.month ? r.date.endsWith('-01') : r.title) && r.title.length <= 160, r.id);
+    assert.ok(r.amount || r.stage || r.investors.length, `${r.id}: nothing about the round`);
     assert.ok(!/\b(startup|firm|CEO)$/i.test(r.company) && r.company.length < 60, r.company);
   }
+});
+
+test('the rounds of the directory are still there after a rebuild', () => {
+  const { finalizeCompanies } = require('../src/finalize');
+  const raised = [{ date: '2025-03', stage: 'Seed', amountEur: 1000000, investors: ['Inveready'] }];
+  const [c] = finalizeCompanies([{ source: 'catalonia', name: 'Acme', website: 'https://acme.cat', country: 'Spain', tags: [], extra: { country: 'Spain', raised } }]);
+  assert.deepEqual(c.extra.raised, raised);
+  const all = require('../data/all.json').filter((x) => ((x.extra || {}).raised || []).length);
+  const rows = require('../data/raises.json').filter((r) => r.source === require('../src/raises').HUB);
+  assert.ok(all.length > 400 && rows.length > 100, `${all.length} startups, ${rows.length} rounds`);
 });

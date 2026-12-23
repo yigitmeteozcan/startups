@@ -86,6 +86,21 @@ test('a startup listed under an old name is shown under the one it uses, with th
   }
 });
 
+test('the kind of company leaves the name, and stays beside it', () => {
+  const { withoutForm } = require('../src/clean');
+  for (const [a, b] of [['NovaResp Technologies Inc.', 'NovaResp Technologies'], ['Polar Star Space CO.,Ltd', 'Polar Star Space'], ['Codigital 360 Solutions Sociedad Limitada.', 'Codigital 360 Solutions'], ['Halophase Pty Ltd', 'Halophase'],
+    ['Vermoonagi S.L.', 'Vermoonagi'], ['IB Inc', 'IB Inc'], ['Pair Co', 'Pair Co'], ['Slice', 'Slice'], ['Visas', 'Visas'], ['Zinc', 'Zinc'], ['Life is Tech', 'Life is Tech']]) assert.equal(withoutForm(a), b);
+  const once = correct([{ id: 'x-1', name: 'Zolvers SRL', tags: [] }]);
+  assert.deepEqual([once[0].name, once[0].nameOriginal], ['Zolvers', 'Zolvers SRL']);
+  const twice = correct([{ ...once[0] }]);
+  assert.deepEqual([twice[0].name, twice[0].nameOriginal], ['Zolvers', 'Zolvers SRL'], 'and tomorrow again');
+  // Tomorrow's fetch finds the same record, and "Telly" and "Telly Inc" stay two.
+  const { mergeLiveWithCommitted } = require('../src/sources');
+  const prior = [{ id: 'x-telly', name: 'Telly', website: 'https://telly.com' }, { id: 'x-telly-inc', name: 'Telly', nameOriginal: 'Telly Inc', website: 'https://telly.com' }, { id: 'x-old', name: 'New Name', nameOriginal: 'Old Name' }];
+  const { companies } = mergeLiveWithCommitted(prior, [{ name: 'Telly', website: 'https://telly.com' }, { name: 'Old Name' }]);
+  assert.deepEqual(companies.map((c) => c.id).sort(), ['x-old', 'x-telly', 'x-telly-inc']);
+});
+
 test('a misspelled town gets its name, a programme in the place of a sector moves aside', () => {
   const [a, b, c] = correct([
     { id: 'x-1', name: 'A', location: 'Okmoes, Michigan, United States', tags: ['Climate tech'] },

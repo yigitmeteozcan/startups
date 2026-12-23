@@ -55,7 +55,9 @@
     },
     "teamSize": 16,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-albora",
@@ -137,7 +139,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-arboleda-intelligence",
@@ -176,7 +180,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-astrea-materials",
@@ -218,7 +224,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-beamagine",
@@ -267,7 +275,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/beamagine",
       "twitter": "https://twitter.com/beamagine",
       "facebook": "",
       "crunchbase": "",
@@ -278,7 +286,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@beamagine.com"
   },
   {
     "id": "catalonia-cactus",
@@ -351,7 +362,11 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@cactusiot.com"
   },
   {
     "id": "catalonia-celestia-aerospace",
@@ -391,10 +406,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-04",
+          "stage": "",
+          "amountEur": 100000000,
+          "investors": [
+            "Invema LTD"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@celestiaaerospace.com",
+    "rounds": [
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000000,
+        "investors": [
+          "Invema LTD"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/celestia-aerospace/5752",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-cosymbio-labs",
@@ -449,7 +490,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-dribia",
@@ -519,7 +562,10 @@
     },
     "teamSize": 47,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dribia.com"
   },
   {
     "id": "catalonia-earthpulse",
@@ -565,11 +611,37 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-02",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "GoHub"
+          ]
+        }
+      ]
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@earthpulse.ai",
+    "rounds": [
+      {
+        "date": "2022-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "GoHub"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/earthpulse/5039",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-emc-barcelona",
@@ -621,7 +693,9 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-fregata-space",
@@ -659,10 +733,29 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-01",
+          "stage": "",
+          "amountEur": 800000,
+          "investors": []
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/fregata-space/5381",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-geoskop",
@@ -711,7 +804,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-kimedes",
@@ -752,7 +847,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/kimedes/",
-      "twitter": "",
+      "twitter": "https://x.com/kimedesai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -761,7 +856,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@kimedes.ai"
   },
   {
     "id": "catalonia-kreios-space",
@@ -796,7 +894,39 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-09",
+          "stage": "Seed",
+          "amountEur": 8000000,
+          "investors": [
+            "EUSPA",
+            "SpaceQuest Ventures",
+            "CASSINI Initiative",
+            "ENISA",
+            "Grow Venture Partners",
+            "XesGalicia",
+            "Startupxplore",
+            "Tasivia Global",
+            "CDTI",
+            "Join Capital",
+            "NATO Innovation Fund - NIF"
+          ]
+        },
+        {
+          "date": "2024-07",
+          "stage": "",
+          "amountEur": 1200000,
+          "investors": [
+            "Grow Venture Partners",
+            "XesGalicia",
+            "SpaceQuest Ventures",
+            "Tasivia Global",
+            "Startupxplore"
+          ]
+        }
+      ]
     },
     "teamSize": 8,
     "country": "Spain",
@@ -840,8 +970,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 11,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -873,7 +1003,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://linkedin.com/search/results/all/?keywords=Murmuration&origin=RICH_QUERY_TYP",
-      "twitter": "",
+      "twitter": "https://x.com/murmurationsas",
       "facebook": "",
       "crunchbase": ""
     },
@@ -882,7 +1012,10 @@
     },
     "teamSize": 20,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@murmuration.earth"
   },
   {
     "id": "catalonia-mwse",
@@ -923,7 +1056,9 @@
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-nautasignals",
@@ -1004,7 +1139,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/palroc",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1014,7 +1149,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-pangea-propulsion",
@@ -1054,11 +1191,128 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-04",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Avançsa"
+          ]
+        },
+        {
+          "date": "2025-03",
+          "stage": "Series A",
+          "amountEur": 23000000,
+          "investors": [
+            "The Crowd Angel",
+            "European Innovation Council",
+            "Inveready",
+            "Dozen Investments",
+            "E2MC Ventures",
+            "Primo Capital",
+            "SpaceFounders",
+            "Astropreneurs",
+            "EUSPA",
+            "CASSINI Initiative",
+            "Cassini Business Accelerator",
+            "CDTI Innvierte",
+            "André-Hubert Roussel",
+            "Hyperion Fund"
+          ]
+        },
+        {
+          "date": "2021-05",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "Inveready",
+            "Primo Space",
+            "Dozen Investments",
+            "E2MC",
+            "CDTI"
+          ]
+        },
+        {
+          "date": "2020-01",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "The Crowd Angel"
+          ]
+        }
+      ]
     },
     "teamSize": 102,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pangeapropulsion.com",
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Avançsa"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pangea-propulsion/4344",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2025-03-01",
+        "month": true,
+        "stage": "Series A",
+        "amountEur": 23000000,
+        "investors": [
+          "The Crowd Angel",
+          "European Innovation Council",
+          "Inveready",
+          "Dozen Investments",
+          "E2MC Ventures",
+          "Primo Capital",
+          "SpaceFounders",
+          "Astropreneurs",
+          "EUSPA",
+          "CASSINI Initiative",
+          "Cassini Business Accelerator",
+          "CDTI Innvierte",
+          "André-Hubert Roussel",
+          "Hyperion Fund"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pangea-propulsion/4344",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "Inveready",
+          "Primo Space",
+          "Dozen Investments",
+          "E2MC",
+          "CDTI"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pangea-propulsion/4344",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "The Crowd Angel"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pangea-propulsion/4344",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-patin-parks-l",
@@ -1101,7 +1355,9 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-placenet",
@@ -1151,7 +1407,9 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-planetai",
@@ -1193,7 +1451,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@planetai.space"
   },
   {
     "id": "catalonia-pulsensing",
@@ -1237,7 +1498,10 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@pulsensing.com"
   },
   {
     "id": "catalonia-realy",
@@ -1283,7 +1547,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-sateliot",
@@ -1322,11 +1588,146 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-04",
+          "stage": "",
+          "amountEur": 100000000,
+          "investors": []
+        },
+        {
+          "date": "2025-03",
+          "stage": "",
+          "amountEur": 70000000,
+          "investors": [
+            "Hyperion Fund",
+            "SETT"
+          ]
+        },
+        {
+          "date": "2024-09",
+          "stage": "",
+          "amountEur": 30000000,
+          "investors": [
+            "Global Porfolio Investments"
+          ]
+        },
+        {
+          "date": "2022-11",
+          "stage": "",
+          "amountEur": 10000000,
+          "investors": []
+        },
+        {
+          "date": "2022-04",
+          "stage": "",
+          "amountEur": 1500000,
+          "investors": [
+            "SEPIDES Gestión"
+          ]
+        },
+        {
+          "date": "2020-03",
+          "stage": "",
+          "amountEur": 1400000,
+          "investors": [
+            "Capitana Venture Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 37,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/sateliot/4620",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2025-03-26",
+        "stage": "Series B",
+        "amountEur": 70000000,
+        "investors": [
+          "Cellnex Telecom",
+          "European Investment Bank (EIB)",
+          "Global Portfolio Investments",
+          "Hyperion Fund",
+          "Indra",
+          "Sepides",
+          "Sociedad Española de Transformación Tecnológica (SETT)"
+        ],
+        "url": "https://funding.tech.eu/deals/55BF76F5-07E7-4789-8A6F-CEEC9865BE0D"
+      },
+      {
+        "date": "2024-12-04",
+        "stage": "Debt",
+        "amountEur": 30000000,
+        "investors": [
+          "European Investment Bank (EIB)"
+        ],
+        "url": "https://funding.tech.eu/deals/A964B99B-1326-436C-83E4-3293CD7B9E1D"
+      },
+      {
+        "date": "2024-09-23",
+        "stage": "Series B",
+        "amountEur": 10000000,
+        "investors": [
+          "Global Portfolio Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/DC5C76C1-F2F6-4FEB-888C-A5D877243B51"
+      },
+      {
+        "date": "2024-01-11",
+        "stage": "",
+        "amountEur": 6000000,
+        "investors": [
+          "Banco Santander"
+        ],
+        "url": "https://funding.tech.eu/deals/E3174C30-526A-4F9A-9621-9ABFC3CB8799"
+      },
+      {
+        "date": "2022-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/sateliot/4620",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "SEPIDES Gestión"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/sateliot/4620",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-03-30",
+        "stage": "",
+        "amountEur": 1400000,
+        "investors": [
+          "Capitana Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/432F85E5-CD29-4BB5-E9A5-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 16,
+      "times": 3.1,
+      "phase": "later"
+    }
   },
   {
     "id": "catalonia-sector-cnc",
@@ -1367,7 +1768,10 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@sectorcnc.com"
   },
   {
     "id": "catalonia-slimop-space",
@@ -1400,8 +1804,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/slimop",
+      "twitter": "https://x.com/SlimopSpace",
       "facebook": "",
       "crunchbase": "",
       "person": "https://www.linkedin.com/in/eduardoferrerpuig/"
@@ -1411,7 +1815,10 @@
     },
     "teamSize": 12,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@slimop.space"
   },
   {
     "id": "catalonia-spascat",
@@ -1462,7 +1869,10 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@spascat.com"
   },
   {
     "id": "catalonia-systellar",
@@ -1552,7 +1962,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "sameAs": [
+      "catalonia-tracksco2"
+    ]
   },
   {
     "id": "catalonia-vermut",
@@ -1592,11 +2005,55 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-10",
+          "stage": "",
+          "amountEur": 1500000,
+          "investors": [
+            "Gaingels",
+            "BITKRAFT Ventures"
+          ]
+        },
+        {
+          "date": "2021-03",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Traction"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "Gaingels",
+          "BITKRAFT Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/vermut/5325",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Traction"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/vermut/5325",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-vico",

@@ -49,8 +49,9 @@ function idSlug(s) {
 
 // Keep `extra` to a small whitelist. The full raw record (YC long_description,
 // Q&A, duplicate urls, etc.) bloats all.json past jsDelivr's 20 MB per-file
-// limit; these are the only raw fields the CSV/stats/explorer read.
-const EXTRA_KEEP = ['city', 'state_province', 'country', 'investor', 'eicId', 'award'];
+// limit; these are the only raw fields the CSV/stats/explorer read, and the rounds
+// a public directory tells (src/raises.js builds its list from them every time).
+const EXTRA_KEEP = ['city', 'state_province', 'country', 'investor', 'eicId', 'award', 'raised'];
 function slimExtra(extra) {
   const e = extra || {};
   const kept = {};

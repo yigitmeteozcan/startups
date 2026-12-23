@@ -39,6 +39,7 @@ const { domainOf } = require('../data/unicorns');
 const { SHARED_HOSTS } = require('../finalize');
 const { withoutLoans } = require('../twins');
 const { cleanName } = require('../finalize');
+const { withoutForm } = require('../clean');
 const { isForeign, toEnglish } = require('../corrections');
 
 const DEFAULT_COMMITTED_FILE = path.resolve(__dirname, '../../data/all.json');
@@ -140,7 +141,7 @@ function vetLiveResult(name, fetched, prior, { minRatio = MIN_RATIO } = {}) {
 //   4. the source names the old name, same year -> a new name and website
 // One-to-one matters: sources list some companies twice (Plug and Play has
 // two "folio" entries), and duplicates must not borrow each other's data.
-const norm = (name) => cleanName(name).toLowerCase();
+const norm = (name) => withoutForm(cleanName(name)).toLowerCase();
 const flat = (s) => collapseSpaces(String(s || ''));
 
 function matchPrior(prior, live) {
@@ -165,6 +166,7 @@ function matchPrior(prior, live) {
     [index((p) => `${norm(p.name)}|${dom(p)}`), (c) => `${norm(c.name)}|${dom(c)}`],
     [index((p) => dom(p)), (c) => dom(c)],
     [index((p) => norm(p.name)), (c) => norm(c.name)],
+    [index((p) => (p.nameOriginal ? norm(p.nameOriginal) : '')), (c) => norm(c.name)], // shown under another name than the source's
   ];
   for (const [map, keyOf] of tiers) {
     live.forEach((c, li) => {
@@ -211,7 +213,7 @@ const BACKFILL_FIELDS = [
   'status', 'teamSize', 'teamSizeRange', 'totalRaised', 'stage', 'firstSeen',
 ];
 const SOCIAL_FIELDS = ['linkedin', 'twitter', 'facebook', 'crunchbase', 'github'];
-const EXTRA_FIELDS = ['city', 'state_province', 'country', 'investor'];
+const EXTRA_FIELDS = ['city', 'state_province', 'country', 'investor', 'raised'];
 const empty = (v) => v == null || v === '' || (Array.isArray(v) && v.length === 0);
 
 // Merge one committed record (`match`) into one live record (`c`).
@@ -260,7 +262,8 @@ function mergeWithPrior(prior, live) {
 function mergeLiveWithCommitted(prior, live, now = new Date()) {
   const twinKey = (c) => {
     const d = domainOf(c.website);
-    return `${norm(c.name)}|${d && !SHARED_HOSTS.has(d) ? d : ''}`;
+    // The name as the source has it: "Telly" and "Telly Inc" are two entries there.
+    return `${cleanName(c.nameOriginal || c.name).toLowerCase()}|${d && !SHARED_HOSTS.has(d) ? d : ''}`;
   };
   // A source that returns the very same record twice (Plug and Play's API
   // did, through overlapping pages) must not create duplicate companies.

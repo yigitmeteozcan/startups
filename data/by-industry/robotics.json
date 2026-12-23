@@ -1799,7 +1799,7 @@
   },
   {
     "source": "yc",
-    "name": "Volta Labs, Inc.",
+    "name": "Volta Labs",
     "description": "Unlocking the utility of genomics for the world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/373e91d473569c304899f7cec638ddc0b46d10d6.png",
     "website": "http://voltalabs.com",
@@ -1859,7 +1859,8 @@
       "date": "2024-02-07"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Volta Labs, Inc."
   },
   {
     "source": "yc",
@@ -4949,7 +4950,7 @@
   },
   {
     "source": "yc",
-    "name": "Spaceium Inc",
+    "name": "Spaceium",
     "description": "In-Space Refueling. We have secured $86.1 million in binding commercial contracts and have an additional $230 million in the pipeline.",
     "oneLiner": "In-Space Refueling",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0afea0e3a81a3c4895401d9a1e4f5620a04a076b.png",
@@ -5015,6 +5016,7 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@spaceium.com",
+    "nameOriginal": "Spaceium Inc",
     "rounds": [
       {
         "date": "2025-01-23",
@@ -5618,7 +5620,7 @@
   },
   {
     "source": "yc",
-    "name": "Proception Inc",
+    "name": "Proception",
     "description": "Making humanoids dexterous enough to thread a needle",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9bbd5c88222cf5eb971b76232ac40284413785f0.png",
     "website": "https://proception.ai/",
@@ -5682,7 +5684,8 @@
       "date": "2026-12-01"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Proception Inc"
   },
   {
     "source": "yc",
@@ -8017,7 +8020,7 @@
   },
   {
     "source": "yc",
-    "name": "PerfectBit, Inc.",
+    "name": "PerfectBit",
     "description": "Robotics. We train manipulation and control policies that hold up outside the lab, in the unstructured environments where real tasks actually happen.",
     "oneLiner": "Robotics",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/900c210e3f57ee42221dbb5ea21f81418b553e70.png",
@@ -8047,8 +8050,7 @@
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
-      "Gikl, Inc",
-      "PerfectBit"
+      "Gikl, Inc"
     ],
     "founders": [
       {
@@ -8080,7 +8082,8 @@
     "partner": "Garry Tan",
     "openRoles": 1,
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "PerfectBit, Inc."
   },
   {
     "source": "yc",
@@ -9193,7 +9196,7 @@
   },
   {
     "source": "yc",
-    "name": "DeepReach Inc.",
+    "name": "DeepReach",
     "description": "Network for Physical AI Data Business",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/165caaebecbd3f0b9470bb5817a0a1817520c935.png",
     "website": "http://www.deepreach.ai",
@@ -9252,7 +9255,8 @@
     "partner": "Brad Flora",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@deepreach.ai"
+    "contactEmail": "info@deepreach.ai",
+    "nameOriginal": "DeepReach Inc."
   },
   {
     "source": "yc",
@@ -10227,7 +10231,7 @@
   },
   {
     "source": "yc",
-    "name": "Salem Robotics Inc",
+    "name": "Salem Robotics",
     "description": "Deploying robots to replace workers in hazardous spaces",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fbf386dc8fa91340ed1cce1b80613f66e88ee12d.png",
     "website": "https://salemroboticsinc.com",
@@ -10286,7 +10290,8 @@
     "founded": 2026,
     "partner": "Jon Xu",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Salem Robotics Inc"
   },
   {
     "source": "yc",
@@ -13479,7 +13484,7 @@
   {
     "id": "alchemist-volans-i-inc",
     "source": "alchemist",
-    "name": "Volans-i, Inc.",
+    "name": "Volans-i",
     "description": "Autonomous Aerial Delivery Solutions",
     "logo": "",
     "website": "https://flyvoly.com/",
@@ -13530,7 +13535,8 @@
     ],
     "websiteFrom": "yc-volansi",
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Volans-i, Inc."
   },
   {
     "id": "alchemist-nomadic-drones",
@@ -13579,7 +13585,7 @@
     "name": "Walaris",
     "description": "Designs and Develops Autonomous EO/IR-based Drone Detection, Tracking, and Identification Systems for Counter-UAS, Perimeter Surveillance, and Critical Infrastructure Protection.",
     "logo": "",
-    "website": "",
+    "website": "https://walaris.com/",
     "location": "Atlanta, GA, USA",
     "region": "",
     "subregion": "",
@@ -13627,8 +13633,16 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "sbir"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "sbir-walaris"
+    ],
+    "websiteFrom": "sbir-walaris",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "alchemist-uvl-robotics",
@@ -13801,7 +13815,7 @@
   {
     "id": "alchemist-lineer-robotics-inc",
     "source": "alchemist",
-    "name": "Lineer Robotics, Inc.",
+    "name": "Lineer Robotics",
     "description": "Drone-deployed robots for unmanned live powerline maintenance",
     "logo": "",
     "website": "",
@@ -13853,7 +13867,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Lineer Robotics, Inc."
   },
   {
     "id": "alchemist-illumo-robotics",
@@ -14061,7 +14076,7 @@
   {
     "id": "alchemist-sunnybotics-inc",
     "source": "alchemist",
-    "name": "Sunnybotics inc",
+    "name": "Sunnybotics",
     "description": "Sunnybotics uses robots and software to automate field work for energy operators, starting with utility-scale solar.",
     "logo": "",
     "website": "",
@@ -14106,7 +14121,8 @@
     },
     "country": "United States",
     "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "nameOriginal": "Sunnybotics inc"
   },
   {
     "id": "alchemist-flyhound",
@@ -14643,7 +14659,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Hivebotics Pte Ltd",
+    "name": "Hivebotics",
     "description": "Autonomous commercial bathroom cleaning robots",
     "logo": "",
     "website": "https://www.hivebotics.tech",
@@ -14683,11 +14699,12 @@
       "plugandplay-hivebotics-pte-ltd-hivebotics-tech-2"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Hivebotics Pte Ltd"
   },
   {
     "source": "plugandplay",
-    "name": "Hivebotics Pte Ltd",
+    "name": "Hivebotics",
     "description": "Develops robots that clean toilets in commercial buildings.",
     "logo": "",
     "website": "https://www.hivebotics.tech",
@@ -14728,11 +14745,12 @@
       "plugandplay-hivebotics-pte-ltd-hivebotics-tech"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Hivebotics Pte Ltd"
   },
   {
     "source": "plugandplay",
-    "name": "KALMAN Inc",
+    "name": "KALMAN",
     "description": "Rugged autonomous robots and underwater vehicles that take over dangerous work in industry.",
     "logo": "",
     "website": "https://www.kalman.kr/",
@@ -14770,7 +14788,8 @@
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "KALMAN Inc"
   },
   {
     "source": "sosv",
@@ -16822,7 +16841,7 @@
   },
   {
     "source": "sosv",
-    "name": "Forward Robotics Inc.",
+    "name": "Forward Robotics",
     "description": "High-productivity, precision aerial-spraying VTOL drones",
     "logo": "https://res.cloudinary.com/sosv-development/image/upload/v1781223465/muqmguxr1va1vuetwqnw.png?_a=BACMTiGT",
     "website": "http://www.forwardrobotics.com",
@@ -16873,7 +16892,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "sales@forwardrobotics.com"
+    "contactEmail": "sales@forwardrobotics.com",
+    "nameOriginal": "Forward Robotics Inc."
   },
   {
     "source": "sosv",
@@ -19590,7 +19610,7 @@
   },
   {
     "source": "founderinstitute",
-    "name": "Ceres Robotics Inc",
+    "name": "Ceres Robotics",
     "description": "Ceres Robotics designs and builds robotic landers for lunar and planetary surface space missions. The company is approved by NASA to participate in commercial lunar payload Artemis missions.",
     "logo": "https://fi-hatchbox-production-active-storage-blobs.s3.amazonaws.com/of0dh63qi9mth42lvfnpcb4ji2j6",
     "website": "http://www.ceresrobotics.com",
@@ -19637,6 +19657,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Ceres Robotics Inc",
     "wikidata": "Q85751327",
     "founded": 2017,
     "foundedVia": "Wikidata"
@@ -19683,7 +19704,7 @@
   },
   {
     "source": "cdl",
-    "name": "Dispension Industries Inc.",
+    "name": "Dispension Industries",
     "description": "Dispension Industries (Dispension) has developed a suite of secure and intelligent Smart Robots powered by proprietary enterprise resource planning (ERP) software and security controls to distribute restricted products without direct supervision. Following the COVID-19 pandemic, consumers and retailers increasingly seek low-contact, frictionless solutions that reduce overhead while expanding means to generate more revenue.",
     "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Dispension-Industries-Inc.-CDL.jpg",
     "website": "http://www.dispension.com",
@@ -19717,7 +19738,8 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Dispension Industries Inc."
   },
   {
     "source": "cdl",
@@ -20232,7 +20254,7 @@
   },
   {
     "source": "startx",
-    "name": "Andromeda Surgical, Inc.",
+    "name": "Andromeda Surgical",
     "description": "Autonomous surgical robots",
     "logo": "https://startx.com/system/companies/logos/000/001/304/medium/logo_Andromeda_Surgical_final_2.png?1705004083",
     "website": "http://andromedasurgical.com",
@@ -20291,6 +20313,7 @@
     "foundersFrom": "yc-andromeda-surgical",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Andromeda Surgical, Inc.",
     "milestones": [
       {
         "kind": "trial",
@@ -20865,7 +20888,7 @@
   },
   {
     "source": "jstartup",
-    "name": "AGRIST Inc.",
+    "name": "AGRIST",
     "description": "AGRIST Inc. is a startup company that solves agricultural problems with technology. The average age of Japanese farmers is 67 years old. We solve issues of agricultural labor shortages through our automatic harvesting robots.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_008.png",
     "website": "https://agrist.com/",
@@ -20904,11 +20927,12 @@
       "plugandplay-agrist"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "AGRIST Inc."
   },
   {
     "source": "jstartup",
-    "name": "ugo, Inc.",
+    "name": "ugo",
     "description": "ugo, Inc. is a robotics startup dedicated to its mission of \"integrating humans and robotics to build new social systems and create new values.\" The company develops, manufactures, and sells the \"ugo\" series of business DX robots and the \"ugo Platform\" for integrated robot management. By introducing \"ugo\" in workplaces facing severe labor shortages, such as security, facility inspection, and reception services, we help achieve labor-saving, digital transformation (DX), and operational efficiency. Leveraging robotics and AI, we contribute to improving corporate productivity.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_210a.png",
     "website": "https://ugo.plus/",
@@ -20947,7 +20971,8 @@
       "plugandplay-ugo"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "ugo, Inc."
   },
   {
     "source": "jstartup",
@@ -21030,7 +21055,7 @@
   },
   {
     "source": "jstartup",
-    "name": "Connected Robotics Inc",
+    "name": "Connected Robotics",
     "description": "Connected Robotics Inc. is a startup which develops specialized robot systems for cooking in restaurant kitchens under vision:\"innovating the kitchen by robots\". As currently labor shortages become increasingly serious, labor-saving and automation of cooking have become hot topics. CR provides solutions by combining robot control know-how accumulated from robot product development experience in manufacturing along with sensing and learning technology using deep learning to make robots in the kitchen intelligent.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_084.png",
     "website": "https://connected-robotics.com/",
@@ -21077,11 +21102,12 @@
       "plugandplay-connected-robotics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "Connected Robotics Inc"
   },
   {
     "source": "jstartup",
-    "name": "CYBERDYNE, INC.",
+    "name": "CYBERDYNE",
     "description": "CYBERDYNE was established as a university-originated venture company in 2004. Aiming to tackle various issues that society faces, the company comprehensively develops and socially implements various \"Cybernics\" Systems and related products, such as Cybernics Interface and Cybernics Devices. For instance, the company is best known for its Wearable Cyborg HAL, which is now used in multiple fields, such as medicine, nursing care, workplaces and in daily life.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_085.jpg",
     "website": "https://www.cyberdyne.jp/english/",
@@ -21122,6 +21148,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "CYBERDYNE, INC.",
     "wikidata": "Q5197777",
     "milestones": [
       {
@@ -21135,7 +21162,7 @@
   },
   {
     "source": "jstartup",
-    "name": "Closer, Inc.",
+    "name": "Closer",
     "description": "Closer developed a versatile robot package to automate manufacturing lines in industries with heavy reliance on human labor, such as food, cosmetics, and pharmaceuticals. This solution enables the introduction of robots into production lines that were previously difficult to automate. By automating repetitive tasks, we aim to address the challenges of labor shortages and production capacity in factories.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_109.png",
     "website": "https://close-r.com/",
@@ -21174,11 +21201,12 @@
       "plugandplay-closer"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Closer, Inc."
   },
   {
     "source": "jstartup",
-    "name": "SENSYN ROBOTICS, Inc.",
+    "name": "SENSYN ROBOTICS",
     "description": "We, Sensyn Robotics, define our corporate mission as \"Evolve the social common sense by robotics technology\". As a leading DaaS(Drone as a Service) provider, taking on a challenge to solve the social issues inherently like labor population decline, disaster countermeasure, and aging infrastructure inspection etc. We are providing the various drone solution such as automation platform \"SENSYN FLIGHT CORE\", and fully-autonomous drone base \"SENSYN DRONE HUB\" which can resolve the each industrial business issues.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_128.png",
     "website": "https://www.sensyn-robotics.com/",
@@ -21217,11 +21245,12 @@
       "plugandplay-sensyn-robotics"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "SENSYN ROBOTICS, Inc."
   },
   {
     "source": "jstartup",
-    "name": "Turing Inc.",
+    "name": "Turing",
     "description": "Turing is a tech-startup company for mass-producing fully autonomous EVs. Our core technology lies in fully autonomous driving with end-to-end deep learning. The founders are Issei Yamamoto, the main developer of the Shogi AI \"Ponanza\" that is the first software to beat Shogi title holders, and Shunsuke Aoki, a researcher for autonomous driving technology with Ph.D. from Carnegie Mellon University. The mission of the company is to overtake Tesla and develop the next generation of vehicles from Japan.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_138.png",
     "website": "https://www.turing-motors.com/",
@@ -21256,11 +21285,12 @@
     "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "tur.ing"
+    "websiteMovedTo": "tur.ing",
+    "nameOriginal": "Turing Inc."
   },
   {
     "source": "jstartup",
-    "name": "Telexistence Inc.",
+    "name": "Telexistence",
     "description": "In the current robot industry, FA robots occupy a large market share. However, Telexistence Inc. has a clear vision to create new markets that utilize the Telexistence®, VR, telecom, haptics, and AI to pass down businesses and technologies that would become assets for the next generation. Augmentation of human capabilities and the presence of new connectivity are indispensable for the dramatic improvement of human life and sophistication of industries.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_142.jpg",
     "website": "https://tx-inc.com/",
@@ -21299,11 +21329,12 @@
       "plugandplay-telexistence-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Telexistence Inc."
   },
   {
     "source": "jstartup",
-    "name": "FingerVision Inc.",
+    "name": "FingerVision",
     "description": "We provide an robotic automation system that utilizes a tactile sensor which was originally developed at Carnegie Mellon University (CMU). Prospective application area is very broad including food, cosmetics, agriculture, logistics, recycle line and so on. With our vision, \"Create and popularize cutting-edge technologies\", Yuki Nono (Ex-Boston Consulting Group) and Akihiko Yamaguchi (Ex-researcher at CMU) started up a business in 2021.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_171.png",
     "website": "http://www.fingervision.jp/",
@@ -21342,11 +21373,12 @@
       "plugandplay-fingervision"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "FingerVision Inc."
   },
   {
     "source": "jstartup",
-    "name": "Homura Heavy Industries Corporation.",
+    "name": "Homura Heavy Industries",
     "description": "Maker of water-surface drones in Iwate, Japan: autonomous boats for inspection, surveying, rescue and cleaning.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_180.png",
     "website": "https://www.hmrc.co.jp/",
@@ -21381,11 +21413,12 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@hmrc.co.jp"
+    "contactEmail": "info@hmrc.co.jp",
+    "nameOriginal": "Homura Heavy Industries Corporation."
   },
   {
     "source": "jstartup",
-    "name": "Mu Lab, LTD.",
+    "name": "Mu Lab",
     "description": "We were established in 2015 as a venture of Fukushima University. We have developed the technology of the 3D Cam Mechanism and the Crown Gear Reducer, which are the technological seeds of the university, and have led to product sales. The 3D Cam Mechanism and the Crown Gear Reducer are suitable for downsizing, and have an extremely small backlash. The millimeter-size precision transmission mechanism is an essential technology for realizing the next-generation robot, and we will widely support the robotization of society with this technology.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_194.jpg",
     "website": "http://mu-lab.com/",
@@ -21419,11 +21452,12 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Mu Lab, LTD."
   },
   {
     "source": "jstartup",
-    "name": "Mujin, Inc.",
+    "name": "Mujin",
     "description": "MUJIN has remained committed to the field of industrial robotics. This is because we are confident that our teachingless technology, which makes robots more intelligent and easier to use, extends their range of practical applications, expands their market, improves the productivity and quality in production sites, and, in the near future, creates valuable solutions to the problems of declining birthrates and aging populations in developed countries.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_197.jpg",
     "website": "https://mujin.co.jp/en/",
@@ -21462,7 +21496,8 @@
       "plugandplay-mujin-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Mujin, Inc."
   },
   {
     "source": "jstartup",
@@ -21509,7 +21544,7 @@
   },
   {
     "source": "jstartup",
-    "name": "Yukai Engineering Inc.",
+    "name": "Yukai Engineering",
     "description": "YUKAI Engineering is a robotics startup that develops and sells products that make the world more \"yukai\" (fun) place to live. YUKAI's award-winning products include Necomimi, a headband with fake cat ears that move in sync with the user's brain waves (selected for Time magazine's \"The World's 50 Best Innovations 2011\" list), and BOCCO, a communication robot that keeps family members in touch with each other.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_213.png",
     "website": "https://www.ux-xu.com/",
@@ -21543,7 +21578,8 @@
     "country": "Japan",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Yukai Engineering Inc."
   },
   {
     "source": "jstartup",
@@ -21612,7 +21648,7 @@
   },
   {
     "source": "jstartup",
-    "name": "Linkwiz Incorporated",
+    "name": "Linkwiz",
     "description": "LINKWIZ Inc. is one of the global ventures involved in the development, sales and technical consulting of industrial robot systems software. We currently focus on incorporating a 3D scanner and 3D shape processing into an industrial robot, and developing software that acts like a brain for the robot that recognizes the target work and adjusts its operation accordingly. For our products, the robot self-corrects its movement according to the target work with our \"L-ROBOT\" system. We also have in our lineup \"L-QUALIFY\", which allows 0 defects, outperforming manual inspection.",
     "logo": "https://www.j-startup.go.jp/en/startups/images/sta_226.jpg",
     "website": "https://linkwiz.co.jp/",
@@ -21651,7 +21687,8 @@
       "plugandplay-linkwiz"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Linkwiz Incorporated"
   },
   {
     "source": "iterative",
@@ -22471,7 +22508,7 @@
     "id": "svangel-atoms",
     "source": "svangel",
     "name": "Atoms",
-    "description": "",
+    "description": "Atoms builds physical automation for food, mining, and transport — transforming industry and moving the world.",
     "logo": "",
     "website": "http://atoms.co",
     "sourceUrl": "https://svangel.com/portfolio",
@@ -22493,7 +22530,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/atomsco/",
-      "twitter": "",
+      "twitter": "https://x.com/AtomsHQ",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22507,6 +22544,8 @@
     "sameAs": [
       "a16z-atoms"
     ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "rounds": [
       {
         "date": "2026-07-23",
@@ -23125,6 +23164,28 @@
           "VU Venture Partners"
         ],
         "url": "https://funding.tech.eu/deals/0F2087E3-A7A7-4632-A08B-EB2A556A32C3"
+      },
+      {
+        "date": "2021-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "NEOTEC Capital Riesgo"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/novameat/4597",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2019-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "New Crop Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/novameat/4597",
+        "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
   },
@@ -23965,13 +24026,7 @@
         "amountEur": 506048,
         "url": "https://cordis.europa.eu/project/id/101139972"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -28636,7 +28691,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 25,
-      "times": 4.9,
+      "times": 4.8,
       "phase": "later"
     }
   },
@@ -29306,7 +29361,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "a"
     }
   },
@@ -32464,7 +32519,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.8,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -39666,8 +39721,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/crypto-quantique",
+      "twitter": "https://x.com/cryptoquantique",
       "facebook": "",
       "crunchbase": ""
     },
@@ -39695,7 +39750,9 @@
       "ef-crypto-quantique",
       "kima-crypto-quantique"
     ],
-    "foundersFrom": "ef-crypto-quantique"
+    "foundersFrom": "ef-crypto-quantique",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",

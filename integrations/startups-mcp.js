@@ -911,7 +911,7 @@ modules["find.js"] = (module, exports, load) => {
   function once(companies) {
     const seen = new Set();
     return companies.filter((c) => {
-      if (c.notStartup) return false; // a bank that supports the accelerator, a venture fund
+      if (c.notStartup) return false; // a bank that supports the accelerator, a venture fund, an agency
       for (const id of c.sameAs || []) if (id !== c.id && !seen.has(c.id)) seen.add(id);
       return !seen.has(c.id);
     });
@@ -1163,7 +1163,7 @@ modules["note.js"] = (module, exports, load) => {
       lines.push("", `## ${title}`, ...people.map((f) => `- ${[f.name, [f.role, f.active === false && "former"].filter(Boolean).join(", ")].filter(Boolean).join(", ")}${http(f.linkedin) ? `: ${f.linkedin}` : ""}`));
     }
     if ((c.rounds || []).length) {
-      lines.push("", "## Known rounds", ...c.rounds.map((r) => `- ${roundText(r).replace(/^Raised /, "")}${(r.investors || []).length ? `, with ${r.investors.join(", ")}` : ""}`), "Rounds: Tech.eu Funding Explorer, CC BY 4.0");
+      lines.push("", "## Known rounds", ...c.rounds.map((r) => `- ${roundText(r).replace(/^Raised /, "")}${(r.investors || []).length ? `, with ${r.investors.join(", ")}` : ""}`), `Rounds: ${and([...new Set(c.rounds.map((r) => r.by || "Tech.eu Funding Explorer, CC BY 4.0"))])}`);
     }
     const record = (c.milestones || []).slice(0, 8);
     if (record.length) lines.push("", "## On record", ...record.map((x) => `- ${stepText(x)}${x.title ? `: ${x.title}` : ""}`), `From ${and([...new Set(record.map((x) => ({ fda: "openFDA", trial: "ClinicalTrials.gov", grant: "NSF and NIH award data", eu: "CORDIS, © European Union, CC BY 4.0" })[x.kind]))])}`);
@@ -1427,7 +1427,7 @@ function line(c, extra = '') {
   ].filter(Boolean).join('\n');
 }
 function roundLine(r) {
-  return `- ${r.date}: **${r.company}** (${[r.country, (r.sectors || []).join('/')].filter(Boolean).join(', ')}) raised ${eur(r.amountEur)}${r.stage ? `, ${r.stage}` : ''}${(r.investors || []).length ? `, from ${r.investors.slice(0, 8).join(', ')}` : ''}${(r.accelerators || []).length ? `. In the portfolio of ${r.accelerators.map(N.accelerator).join(', ')}${(r.portfolio || []).length ? ` (id: ${r.portfolio.join(', ')})` : ''}` : ''}. ${r.url || ''}`.trim();
+  return `- ${r.month ? r.date.slice(0, 7) : r.date}: **${r.company}**${r.country || (r.sectors || []).length ? ` (${[r.country, (r.sectors || []).join('/')].filter(Boolean).join(', ')})` : ''} raised ${r.amountUsd && r.currency !== 'EUR' ? eur(r.amountUsd).replace('€', '$') : eur(r.amountEur)}${r.stage ? `, ${r.stage}` : ''}${(r.investors || []).length ? `, from ${r.investors.slice(0, 8).join(', ')}` : ''}${(r.accelerators || []).length ? `. In the portfolio of ${r.accelerators.map(N.accelerator).join(', ')}${(r.portfolio || []).length ? ` (id: ${r.portfolio.join(', ')})` : ''}` : ''}. ${r.url || ''}`.trim();
 }
 const shown = (from, n, total) => (total > from + n ? `Showing ${num(from + 1)}–${num(from + n)} of ${num(total)}; pass offset: ${from + n} for more.` : from ? `Showing ${num(from + 1)}–${num(from + n)} of ${num(total)}.` : `${num(total)} found.`);
 
@@ -1602,7 +1602,7 @@ const TOOLS = [
   {
     name: 'funding_rounds',
     title: 'Search funding rounds',
-    description: 'European startup funding rounds since 2024, newest first, with amount, stage and investors.',
+    description: 'Startup funding rounds since 2024, newest first, with amount, stage and investors: Europe in full, the US and the rest of the world as far as headlines tell.',
     input: {
       company: str('Company name'), investor: str('Investor name'), country: str('Country or region'), sector: str('Sector as Tech.eu names it: "Fintech", "Healthtech", "AI", "Cleantech"'),
       stage: { type: 'string', enum: ['Pre-Seed', 'Seed', 'Series A', 'Series B', 'Series C', 'Series D+', 'Growth/Late', 'Grant', 'Debt'], description: 'Round stage' },
@@ -1611,7 +1611,8 @@ const TOOLS = [
       sort: { type: 'string', enum: ['newest', 'largest'], description: 'Default: newest' }, limit: LIMIT, offset: OFFSET,
     },
     async run(a, load) {
-      const rounds = await load('funding.json');
+      const [europe, told] = await Promise.all([load('funding.json'), load('raises.json').catch(() => [])]);
+      const rounds = [...europe, ...told];
       const places = placesOf(a.country);
       const since = date(a.since, 'since');
       const [company, investor, sector] = [a.company, a.investor, a.sector].map((x) => M.fold(text(x)));
@@ -1623,7 +1624,8 @@ const TOOLS = [
       const n = whole(a.limit, 1, 50, 10), skip = whole(a.offset, 0, 1e6, 0);
       const part = hits.slice(skip, skip + n);
       const total = hits.reduce((s, r) => s + (r.amountEur || 0), 0);
-      return [`${shown(skip, part.length, hits.length)} ${eur(total)} disclosed in all.`, '', ...part.map(roundLine), '', TECH_EU].join('\n');
+      const others = part.some((r) => r.reportedBy && !/^Tech\.eu/.test(r.source));
+      return [`${shown(skip, part.length, hits.length)} ${eur(total)} disclosed in all.`, '', ...part.map(roundLine), '', TECH_EU, ...(others ? ['Rounds with another source named come from headlines or a public directory; not every round makes the news.'] : [])].join('\n');
     },
   },
   {

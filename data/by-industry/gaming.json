@@ -10570,7 +10570,7 @@
   },
   {
     "source": "yc",
-    "name": "DreamCraft Entertainment, Inc.",
+    "name": "DreamCraft Entertainment",
     "description": "Platform that allows anyone to create and monetize video games.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e5350e1545dde29c153c2bb23ad5d1fdb3f3bf68.png",
     "website": "https://www.dreamcraft.com/",
@@ -10598,7 +10598,6 @@
     "isHiring": true,
     "stage": "Growth",
     "formerNames": [
-      "DreamCraft Entertainment",
       "Inc.",
       "DreamCraft"
     ],
@@ -10635,7 +10634,8 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "founders@dreamcraft.com"
+    "contactEmail": "founders@dreamcraft.com",
+    "nameOriginal": "DreamCraft Entertainment, Inc."
   },
   {
     "source": "yc",
@@ -13321,7 +13321,7 @@
   },
   {
     "source": "yc",
-    "name": "coil inc.",
+    "name": "coil",
     "description": "ai",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e6c153f42ee447023427b8aa22135a23bd90bba8.png",
     "website": "http://www.trycoil.com",
@@ -13349,8 +13349,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Coil",
-      "coil"
+      "Coil"
     ],
     "founders": [
       {
@@ -13374,7 +13373,8 @@
     "founded": 2022,
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "nameOriginal": "coil inc."
   },
   {
     "source": "yc",
@@ -22720,7 +22720,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-acute-xr",
@@ -22764,7 +22767,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-aillera-technologies",
@@ -22809,7 +22814,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-aimentia",
@@ -22853,11 +22860,30 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-02",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/aimentia/4744",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-amigo-gaming",
@@ -22897,7 +22923,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-animal-hero",
@@ -22989,7 +23017,18 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-03",
+          "stage": "",
+          "amountEur": 4200000,
+          "investors": [
+            "Laton Ventures",
+            "a16z speedrun"
+          ]
+        }
+      ]
     },
     "teamSize": 1,
     "country": "Spain",
@@ -23056,7 +23095,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@appnormals.com"
   },
   {
     "id": "catalonia-arrowfist",
@@ -23097,7 +23139,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-axelia-cybersecurity",
@@ -23146,7 +23190,10 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "axeliacybersecurity.com"
   },
   {
     "id": "catalonia-bespoke-pixel-studio",
@@ -23181,10 +23228,31 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-06",
+          "stage": "",
+          "amountEur": 22700000,
+          "investors": []
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 22700000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/bespoke-pixel-studio/7120",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-bitbitbla-com",
@@ -23243,7 +23311,10 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@bitbitbla.com"
   },
   {
     "id": "catalonia-causal-foundry",
@@ -23292,7 +23363,9 @@
     },
     "teamSize": 15,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-collectibol",
@@ -23333,7 +23406,9 @@
     },
     "teamSize": 17,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-cryptosnacks",
@@ -23363,15 +23438,41 @@
     "founders": [],
     "social": {
       "linkedin": "https://es.linkedin.com/company/crypto-snacks",
-      "twitter": "",
+      "twitter": "https://x.com/cryptosnack_",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-07",
+          "stage": "",
+          "amountEur": 50000000,
+          "investors": [
+            "GEM Digital"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "cryptosnack.com",
+    "rounds": [
+      {
+        "date": "2022-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 50000000,
+        "investors": [
+          "GEM Digital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/cryptosnacks/6599",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-dabadu-games",
@@ -23482,7 +23583,10 @@
     },
     "teamSize": 47,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@dribia.com"
   },
   {
     "id": "catalonia-droyz",
@@ -23526,7 +23630,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-dust-games",
@@ -23570,12 +23676,15 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@dustgames.es"
   },
   {
     "id": "catalonia-e-health-technical-solutions-sl",
     "source": "catalonia",
-    "name": "E Health Technical Solutions SL",
+    "name": "E Health Technical Solutions",
     "description": "The vision of E-Health Technical Solutions focuses on visual and cognitive improvement. The system offers complete evaluation 10 minutes and cognitive training of visual function, providing a personalized plan for each patient affected by visual dysfunctions recovered in less than 3 months. Training and evaluation are possible with freedom of movement, high precision and real -time measurement at an affordable price using 3D technologies,videogames and AI Class IIa",
     "logo": "",
     "website": "https://wivivision.com",
@@ -23607,17 +23716,53 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/wivi-vision",
       "twitter": "https://twitter.com/WIVIvision",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-02",
+          "stage": "",
+          "amountEur": 4000000,
+          "investors": [
+            "Adara Ventures",
+            "Hearstlab",
+            "Avançsa",
+            "Caixabank DayOne",
+            "Bbva Spark",
+            "Banco Santander"
+          ]
+        }
+      ]
     },
     "teamSize": 13,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "E Health Technical Solutions SL",
+    "rounds": [
+      {
+        "date": "2024-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 4000000,
+        "investors": [
+          "Adara Ventures",
+          "Hearstlab",
+          "Avançsa",
+          "Caixabank DayOne",
+          "Bbva Spark",
+          "Banco Santander"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/e-health-technical-solutions-sl/4461",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-emogg-analytics",
@@ -23668,7 +23813,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@emogg.com"
   },
   {
     "id": "catalonia-enigmas-tour",
@@ -23710,7 +23858,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-epickbets",
@@ -23785,7 +23935,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/epictellers-entertainment/",
-      "twitter": "",
+      "twitter": "https://x.com/epictellers",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23793,7 +23943,9 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-escena-4-0",
@@ -23850,7 +24002,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-eshodo",
@@ -23902,7 +24056,9 @@
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-explorins",
@@ -23949,7 +24105,10 @@
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "pers.ninja"
   },
   {
     "id": "catalonia-fremmenn-dynamics",
@@ -24010,7 +24169,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-future-genius-play-big",
@@ -24050,7 +24211,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-galaxy-foes",
@@ -24130,7 +24293,10 @@
     },
     "teamSize": 11,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "geek.live"
   },
   {
     "id": "catalonia-gamium",
@@ -24166,10 +24332,54 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-07",
+          "stage": "",
+          "amountEur": null,
+          "investors": [
+            "Telefonica Digital",
+            "Wayra"
+          ]
+        },
+        {
+          "date": "2021-12",
+          "stage": "",
+          "amountEur": 3000000,
+          "investors": [
+            "DAOMaker"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Telefonica Digital",
+          "Wayra"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gamium/6018",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3000000,
+        "investors": [
+          "DAOMaker"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gamium/6018",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-garage51",
@@ -24209,7 +24419,9 @@
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-gazoom",
@@ -24245,10 +24457,35 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-03",
+          "stage": "",
+          "amountEur": 400000,
+          "investors": [
+            "Dozen"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Dozen"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gazoom/5156",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-gfal",
@@ -24284,11 +24521,54 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-04",
+          "stage": "Seed",
+          "amountEur": 2900000,
+          "investors": [
+            "Inveready",
+            "Bonsai Partners",
+            "Nuclio Venture Builder",
+            "Supercell",
+            "Mitch Lasky",
+            "Heinrich Zetlmayer",
+            "Kronos Research",
+            "Joaquim Soria",
+            "Jared Gil"
+          ]
+        },
+        {
+          "date": "2022-02",
+          "stage": "",
+          "amountEur": 1200000,
+          "investors": [
+            "Bonsai Partners",
+            "Inveready",
+            "Nuclio Venture Builder"
+          ]
+        }
+      ]
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-02-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [
+          "Bonsai Partners",
+          "Inveready",
+          "Nuclio Venture Builder"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/gfal/5773",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-groupb-live",
@@ -24336,7 +24616,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-hollymontt",
@@ -24375,11 +24657,32 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2025-07",
+          "stage": "",
+          "amountEur": 1200000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1200000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/hollymontt/6080",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-identify-travel",
@@ -24426,11 +24729,23 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-05",
+          "stage": "",
+          "amountEur": 400000,
+          "investors": [
+            "Alva House Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-imagine-to-create",
@@ -24517,7 +24832,9 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-inmersia",
@@ -24709,7 +25026,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-kartex",
@@ -24753,7 +25072,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-katoid-technology",
@@ -24793,7 +25114,10 @@
     },
     "teamSize": 6,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@katoid.com"
   },
   {
     "id": "catalonia-kvistly",
@@ -24826,7 +25150,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://es.linkedin.com/company/kvistly",
-      "twitter": "",
+      "twitter": "https://x.com/Kvistly",
       "facebook": "",
       "crunchbase": ""
     },
@@ -24835,7 +25159,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-lft",
@@ -24917,7 +25243,25 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-03",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "Startup Wise Guys"
+          ]
+        },
+        {
+          "date": "2024-11",
+          "stage": "",
+          "amountEur": 600000,
+          "investors": [
+            "Startup Wise Guys"
+          ]
+        }
+      ]
     },
     "teamSize": 3,
     "country": "Spain",
@@ -24928,6 +25272,17 @@
       "startupwiseguys-lizcore"
     ],
     "rounds": [
+      {
+        "date": "2026-03-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/lizcore/6393",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
       {
         "date": "2025-01-15",
         "stage": "Pre-Seed",
@@ -24974,11 +25329,32 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-08",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-08-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/loycom-games/6148",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-lupper",
@@ -25020,7 +25396,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-mega-studio",
@@ -25059,7 +25437,10 @@
     },
     "teamSize": 30,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@mega.studio"
   },
   {
     "id": "catalonia-melbot-studios",
@@ -25150,7 +25531,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-metasoccer",
@@ -25186,10 +25569,58 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-04",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": []
+        },
+        {
+          "date": "2021-11",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": [
+            "Play Ventures",
+            "Definance Capital",
+            "Kyros Ventures",
+            "DAOMaker",
+            "Peech Capital"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/metasoccer/6500",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2021-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Play Ventures",
+          "Definance Capital",
+          "Kyros Ventures",
+          "DAOMaker",
+          "Peech Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/metasoccer/6500",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-minicoders",
@@ -25226,11 +25657,38 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-10",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": [
+            "nVentures",
+            "Castiventures"
+          ]
+        }
+      ]
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-10-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "nVentures",
+          "Castiventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/minicoders/5939",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-mokens-league",
@@ -25267,11 +25725,45 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-11",
+          "stage": "",
+          "amountEur": 3700000,
+          "investors": []
+        },
+        {
+          "date": "2022-04",
+          "stage": "",
+          "amountEur": 2000000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 20,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3700000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/mokens-league/6588",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/mokens-league/6588",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-moobeat",
@@ -25313,7 +25805,9 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-mrplay",
@@ -25360,7 +25854,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-muvity",
@@ -25402,7 +25898,9 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-oceandex",
@@ -25447,7 +25945,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "thaliodive.com"
   },
   {
     "id": "catalonia-orion-convert",
@@ -25488,7 +25989,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@orion-convert.com"
   },
   {
     "id": "catalonia-petoons-studio",
@@ -25596,7 +26100,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-playstark",
@@ -25634,11 +26141,36 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2018-01",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": [
+            "Fitalent",
+            "Acrodwin Expansion"
+          ]
+        }
+      ]
     },
     "teamSize": 9,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2018-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Fitalent",
+          "Acrodwin Expansion"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/playstark/2921",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-playvisit",
@@ -25680,7 +26212,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-primeverze-com",
@@ -25773,7 +26307,10 @@
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@mangoprotocol.com"
   },
   {
     "id": "catalonia-punchlab",
@@ -25811,11 +26348,51 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2020-05",
+          "stage": "",
+          "amountEur": 300000,
+          "investors": []
+        },
+        {
+          "date": "2019-06",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Lventure Group"
+          ]
+        }
+      ]
     },
     "teamSize": 5,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2020-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/punchlab/4278",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2019-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Lventure Group"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/punchlab/4278",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-quside",
@@ -25858,11 +26435,44 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2022-12",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "TRUMPF Venture",
+            "Bullnet Capital",
+            "Demium Capital",
+            "Tech",
+            "Vision Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 46,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "TRUMPF Venture",
+          "Bullnet Capital",
+          "Demium Capital",
+          "Tech",
+          "Vision Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/quside/4689",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-remexperience",
@@ -25960,7 +26570,9 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-rockfit",
@@ -26043,7 +26655,9 @@
     },
     "teamSize": 10,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-simple-gameplay",
@@ -26082,7 +26696,9 @@
     },
     "teamSize": 1,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-skaleops",
@@ -26154,7 +26770,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-skyrocket-innovate-media",
@@ -26198,7 +26817,10 @@
     },
     "teamSize": 3,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@skyrocket.es"
   },
   {
     "id": "catalonia-smart-toys",
@@ -26238,12 +26860,15 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "sales@smarttoysandgames.com"
   },
   {
     "id": "catalonia-social-games-s-l",
     "source": "catalonia",
-    "name": "Social Games S.L.",
+    "name": "Social Games",
     "description": "A cross-game NFT platform to have fun & P&E. Watch & talk to your friends while playing",
     "logo": "",
     "website": "https://socialgames.com/",
@@ -26277,7 +26902,10 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "Social Games S.L."
   },
   {
     "id": "catalonia-stanga-games",
@@ -26314,10 +26942,54 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2018-06",
+          "stage": "",
+          "amountEur": 400000,
+          "investors": [
+            "Venture Capital"
+          ]
+        },
+        {
+          "date": "2017-12",
+          "stage": "",
+          "amountEur": 400000,
+          "investors": [
+            "Venture Capital"
+          ]
+        }
+      ]
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2018-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Venture Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/stanga-games/5617",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2017-12-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Venture Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/stanga-games/5617",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-starshot-software",
@@ -26371,7 +27043,10 @@
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "notStartup": "services",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-stepland",
@@ -26411,7 +27086,9 @@
     },
     "teamSize": 7,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-the-breach-studios",
@@ -26446,11 +27123,34 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2021-09",
+          "stage": "",
+          "amountEur": 3500000,
+          "investors": [
+            "Games Venture Capital"
+          ]
+        }
+      ]
     },
     "teamSize": 19,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 3500000,
+        "investors": [
+          "Games Venture Capital"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/the-breach-studios/5598",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-thegameforger",
@@ -26654,11 +27354,68 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-07",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": []
+        },
+        {
+          "date": "2022-06",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Startupxplore",
+            "Krishnan Menon",
+            "Guillem Segarra"
+          ]
+        },
+        {
+          "date": "2020-01",
+          "stage": "",
+          "amountEur": 500000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 4,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-07-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/united-gamers/5567",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2022-06-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Startupxplore",
+          "Krishnan Menon",
+          "Guillem Segarra"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/united-gamers/5567",
+        "by": "Barcelona & Catalonia Startup Hub"
+      },
+      {
+        "date": "2020-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/united-gamers/5567",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-video-games",
@@ -26741,11 +27498,46 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2026-01",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Grow Venture Partners",
+            "Woman TechEU",
+            "CDTI"
+          ]
+        },
+        {
+          "date": "2024-02",
+          "stage": "",
+          "amountEur": 100000,
+          "investors": [
+            "Grow Ventures Partners"
+          ]
+        }
+      ]
     },
     "teamSize": 8,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Grow Venture Partners",
+          "Woman TechEU",
+          "CDTI"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/virmedex/5943",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "id": "catalonia-virtualage",
@@ -27155,7 +27947,7 @@
   {
     "id": "catalonia-2112-corporation",
     "source": "catalonia",
-    "name": "2112 Corporation",
+    "name": "2112",
     "description": "The 2112 Corporation is creating the \"2112.run\" IP, an emerging cyberpunk narrative universe created along its community. The company focuses on creating immersive experiences by mixing different mediums and leveraging new technologies such as Blockchain. Their upcoming Roguelike Deckbuilder game \"2112: Into The Grid\" will be released in 2023.",
     "logo": "",
     "website": "https://2112.run",
@@ -27189,7 +27981,8 @@
       "country": "Spain"
     },
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "nameOriginal": "2112 Corporation"
   },
   {
     "id": "catalonia-2awesome-studio",
@@ -27569,7 +28362,30 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-11-07",
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [
+          "Arthur Kannas",
+          "Charles Philip",
+          "Dany Graells Lehoucq",
+          "Guillaume and Maxime Doki-Thonon",
+          "Hector Sohier",
+          "Jean-Guillaume Kleis",
+          "Johan Lelièvre",
+          "Kima Ventures",
+          "Mathias Salanon",
+          "Nicolas Steegmann",
+          "Owen Simonin",
+          "Romain Mussault",
+          "Sophie Noël"
+        ],
+        "url": "https://funding.tech.eu/deals/C85E0FE3-6168-4B7E-846D-39881E5EFDB7"
+      }
+    ]
   },
   {
     "id": "kima-jackpocket",
@@ -28515,7 +29331,7 @@
     "id": "indexventures-bit-odd",
     "source": "indexventures",
     "name": "BIT ODD",
-    "description": "",
+    "description": "Hand-crafted games from Helsinki, Finland. Jeux faits à la main, fabriqué à Helsinki, Finlande.",
     "logo": "",
     "website": "http://www.bit-odd.com",
     "sourceUrl": "https://www.indexventures.com/companies/bit-odd/",
@@ -28546,13 +29362,16 @@
       "country": "Finland"
     },
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "descriptionOriginal": "Hand-crafted games from Helsinki, Finland. Jeux faits à la main, fabriqué à Helsinki, Finlande. ヘルシンキ、フィンランドの厳選された職人達によって生み出されたゲーム",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-dream-games",
     "source": "indexventures",
     "name": "Dream Games",
-    "description": "",
+    "description": "Dream Games is a leading mobile gaming company focused on creating high-quality games with engaging characters and immersive gameplay. With offices in Istanbul and London, the company is dedicated to delivering the ultimate gaming experience to millions of players worldwide.",
     "logo": "",
     "website": "http://dreamgames.com",
     "sourceUrl": "https://www.indexventures.com/companies/dream-games/",
@@ -28574,16 +29393,62 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dreamgames",
+      "twitter": "https://x.com/dreamgames",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "country": "",
-    "alsoIn": []
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-05-02",
+        "stage": "Growth/Late",
+        "amountEur": null,
+        "investors": [
+          "CVC"
+        ],
+        "url": "https://funding.tech.eu/deals/DAE0660E-2BF2-4A5D-8AED-A0A6120EC847"
+      },
+      {
+        "date": "2022-01-18",
+        "stage": "Series C",
+        "amountEur": 197941409,
+        "investors": [
+          "Balderton Capital",
+          "BlackRock",
+          "Index Ventures",
+          "IVP",
+          "Kora",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/C68946C5-4863-4817-B833-D21DEA1CD88D"
+      },
+      {
+        "date": "2021-06-30",
+        "stage": "Series B",
+        "amountEur": 130427465,
+        "investors": [
+          "Index Ventures",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3C96E43B-F06A-4777-8AB1-9598F164A299"
+      },
+      {
+        "date": "2021-03-01",
+        "stage": "Series A",
+        "amountEur": 41250722,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/21B520A8-A8CF-4991-F7ED-08D91092C887"
+      }
+    ]
   },
   {
     "id": "indexventures-hutch-games",
@@ -28613,8 +29478,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hutch-games-ltd",
+      "twitter": "https://x.com/hutchgames",
       "facebook": "",
       "crunchbase": ""
     },
@@ -28622,13 +29487,16 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "hutch.io"
   },
   {
     "id": "indexventures-roblox",
     "source": "indexventures",
     "name": "Roblox",
-    "description": "",
+    "description": "Roblox is the ultimate virtual universe that lets you create, share experiences with friends, and be anything you can imagine. Join millions of people and discover an infinite variety of immersive experiences created by a global community!",
     "logo": "",
     "website": "http://roblox.com",
     "sourceUrl": "https://www.indexventures.com/companies/roblox/",
@@ -28659,13 +29527,15 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-super-evil-megacorp",
     "source": "indexventures",
     "name": "Super Evil Megacorp",
-    "description": "",
+    "description": "Super Evil Megacorp is an award-winning independent game studio building shared gaming experiences that push creative and technical boundaries.",
     "logo": "",
     "website": "http://superevilmegacorp.com",
     "sourceUrl": "https://www.indexventures.com/companies/super-evil-megacorp/",
@@ -28702,7 +29572,9 @@
     ],
     "sameAs": [
       "a16z-super-evil-megacorp"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-supersolid",
@@ -28743,7 +29615,9 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "indexventures-tactile-games",
@@ -28898,7 +29772,7 @@
     "id": "imec-venly-finance",
     "source": "imec",
     "name": "Venly Finance",
-    "description": "",
+    "description": "Let customers receive money, hold stablecoins and pay out inside your product. Venly coordinates supported partners, onboarding and payment routes.",
     "logo": "",
     "website": "https://venlyfinance.com/",
     "sourceUrl": "https://www.imecistart.com/portfolio/venly-finance",
@@ -28930,7 +29804,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-creative-therapy",
@@ -28968,7 +29844,9 @@
       "country": "Belgium"
     },
     "country": "Belgium",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "imec-adshot",
@@ -29962,8 +30840,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },

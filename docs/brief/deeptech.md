@@ -1,7 +1,7 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-23 22:25 UTC. Covers the last 7 days, newest first.
-Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
+Updated 2026-12-23 23:27 UTC. Covers the last 7 days, newest first.
+Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. Other rounds: the headlines linked. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
@@ -12,6 +12,13 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-17: **Vertical** (London, United Kingdom, Deeptech) raised €14M, Seed, from Liquid 2 Ventures, Creandum, House Capital, Seven Stars. [source](https://funding.tech.eu/deals/B2655A94-2289-4F51-8BEB-87EDC39DB03A)
 - 2026-12-17: **iSEE** (Munich, Germany, Space) raised €11M, Seed, from Findus Venture, TTTech, Spacetec Capital, Florian Seibel. [source](https://funding.tech.eu/deals/4838B047-3EE0-44A1-8487-AD9F9558E18E)
 - 2026-12-17: **Quantum Logic** (Delft, Netherlands, Deeptech) raised €1.1M, Pre-Seed, from BCGrowth Equity, QAI Ventures, Choi family office, Graduate Ventures. [source](https://funding.tech.eu/deals/1469F121-7D5C-4C07-A556-882877DF315A)
+
+## New rounds in the US and the world, from headlines (last 14 days)
+
+- 2026-12-21: **QuamCore** raised $34M. [source](https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph)
+- 2026-12-15: **Aktoria Robotics** (San Francisco, United States) raised $6M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-aktoria-robotics) · [source](https://www.business-standard.com/companies/start-ups/aktoria-raises-6-million-to-scale-real-world-data-collection-for-robots-126121501330_1.html)
+- 2026-12-15: **Grip** (Zürich, Switzerland) raised $3M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-grip) · [source](https://techfundingnews.com/grip-3m-pre-seed-food-waste-robots/)
+- 2026-12-14: **Kara** (San Francisco, United States) raised $8.2M. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kara) · [source](https://finance.yahoo.com/technology/ai/articles/kara-raises-8-2m-cool-170000892.html)
 
 ## US startups that won a government grant (last 30 days)
 
@@ -30,10 +37,10 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 ## May raise next (our estimate, not news)
 
 - **Iceye** (Espoo, Finland): 29% chance of a new round within 6 months, 5.6 times the usual. Last: Series D+, €450M, 2026-06-09. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-iceye) · [source](https://funding.tech.eu/deals/2602D1CD-61FA-4B72-B7B1-82EC292BC19F)
-- **Axelera AI** (Eindhoven, Netherlands): 25% chance of a new round within 6 months, 4.9 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
+- **Axelera AI** (Eindhoven, Netherlands): 25% chance of a new round within 6 months, 4.8 times the usual. Last: a round, €212M, 2026-02-25. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-axelera-ai) · [source](https://funding.tech.eu/deals/82527A87-A11C-4E10-8280-75A102A745DD)
 - **EnduroSat** (Sofia, Bulgaria): 25% chance of a new round within 6 months, 4.8 times the usual. Last: a round, €178M, 2026-09-16. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-endurosat) · [source](https://funding.tech.eu/deals/BBF5C484-DFCD-4A25-989D-69B9503C9752)
-- **Olix** (London, United Kingdom): 24% chance of a new round within 6 months, 4.6 times the usual. Last: Series B, €270M, 2026-08-03. [source](https://funding.tech.eu/deals/A40004B8-64E0-4CCC-953C-E335926B02F0)
-- **RobCo** (Gilching, Germany): 24% chance of a new round within 6 months, 4.6 times the usual. Last: a round, an undisclosed amount, 2026-10-05. [source](https://funding.tech.eu/deals/9851F85D-B9FB-4D38-A20E-094BD537475E)
+- **Olix** (London, United Kingdom): 24% chance of a new round within 6 months, 4.7 times the usual. Last: Series B, €270M, 2026-08-03. [source](https://funding.tech.eu/deals/A40004B8-64E0-4CCC-953C-E335926B02F0)
+- **Openchip** (Barcelona, Spain): 24% chance of a new round within 6 months, 4.6 times the usual. Last: a round, €115M, 2026-06-29. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=catalonia-openchip) · [source](https://funding.tech.eu/deals/1E5FCD06-DBC4-40ED-B78E-673C2FA310B5)
 - And 59 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)

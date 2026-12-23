@@ -303,3 +303,14 @@ test('websites without a country are looked at once more, with the address page'
   const picked = pickSites([c('a.io'), c('b.io'), c('c.io', { country: 'Turkey' }), c('d.io')], state, { batch: 100, now: NOW });
   assert.deepEqual(picked.map((s) => [s.domain, s.want.place]), [['c.io', true], ['a.io', true]], 'c.io: country known, a test of what we read');
 });
+
+test('the words of a betting page never become the text of a startup, the name alone says nothing', () => {
+  const award = { title: 'Novel Membranes', agency: 'NASA', phase: 'Phase II', year: 2020 };
+  const text = 'Working on “Novel Membranes” with a research award from NASA (Phase II, 2020).';
+  const run = (description, r) => { const c = { id: 'x-a', source: 'x', name: 'Acme Fibers', website: 'https://acme.io', description, extra: { award } }; applyWebsites([c], { 'acme.io': { at: '2026-12-23', s: 'ok', ...r } }); return c; };
+  const taken = run('bat365正版唯一官网', { t: 'bat·365(中文)在线平台官方网站', d: 'bat365正版唯一官网' });
+  assert.deepEqual([taken.websiteStatus, taken.description], ['parked', text]);
+  assert.equal(run('Compare crypto casino options', { t: 'Crypto Casino Singapore', d: 'Compare crypto casino options' }).description, text);
+  assert.equal(run('Acme Fibers', { d: 'Acme Fibers' }).description, text);
+  assert.equal(run('Acme Fibers', { d: 'Fibers for filters and sensors.' }).description, 'Fibers for filters and sensors.');
+});

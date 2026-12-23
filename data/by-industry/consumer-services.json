@@ -251,7 +251,7 @@
     "name": "Dishpatch",
     "description": "Chef-prepared meal kits for home delivery.",
     "logo": "",
-    "website": "",
+    "website": "https://dishpatch.co.uk/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -264,7 +264,7 @@
     "programSlugs": [
       "ef"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -281,8 +281,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/dishpatch/",
+      "twitter": "https://twitter.com/thedishpatch",
       "facebook": "",
       "crunchbase": ""
     },
@@ -292,7 +292,16 @@
     },
     "id": "ef-dishpatch",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-dishpatch"
+    ],
+    "websiteFrom": "a16z-dishpatch",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "ef",
