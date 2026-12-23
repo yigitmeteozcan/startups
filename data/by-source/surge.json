@@ -4767,7 +4767,7 @@
     "programSlugs": [
       "surge"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -4794,7 +4794,11 @@
     },
     "id": "surge-pingsafe",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "SentinelOne",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://surge.peakxv.com/companies/pingsafe"
   },
   {
     "source": "surge",

@@ -63,6 +63,9 @@
       "500"
     ],
     "founded": 2011,
+    "acquirer": "Knotel",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://www.ycombinator.com/companies/42floors",
     "sameAs": [
       "500-42-floors"
     ]
@@ -70,7 +73,7 @@
   {
     "source": "yc",
     "name": "Rentobo",
-    "description": "The easiest way to find a tenant.\r\n\r\nRentobo is a tool that makes it…",
+    "description": "The easiest way to find a tenant. Rentobo is a new tool built for landlords, managers, and agents of all sizes to simplify the process of finding and signing a new tenant for your rental property.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://rentobo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rentobo",
@@ -137,7 +140,8 @@
     "extra": {},
     "id": "yc-rentobo",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "The easiest way to find a tenant. Rentobo is a tool that makes it…"
   },
   {
     "source": "yc",
@@ -327,7 +331,7 @@
   {
     "source": "yc",
     "name": "Movity",
-    "description": "Real estate data visualization. Sold to Trulia Dec…",
+    "description": "Real estate data visualization. Movity.com surfaces geodata (crime, noise, pricing, etc) to help home buyers make better decisions.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/movity",
@@ -390,7 +394,10 @@
     "extra": {},
     "id": "yc-movity",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Trulia",
+    "acquiredSource": "https://www.ycombinator.com/companies/movity",
+    "oneLiner": "Real estate data visualization. Sold to Trulia Dec…"
   },
   {
     "source": "yc",
@@ -451,7 +458,7 @@
   {
     "source": "yc",
     "name": "BuildZoom",
-    "description": "BuildZoom is a better way to remodel. We connect homeowners to the…",
+    "description": "BuildZoom is a better way to remodel.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa4cae75b1ea33cb97e24469d7bae5435b230e2f.png",
     "website": "https://www.buildzoom.com",
     "sourceUrl": "https://www.ycombinator.com/companies/buildzoom",
@@ -503,7 +510,8 @@
     "id": "yc-buildzoom",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "oneLiner": "BuildZoom is a better way to remodel. We connect homeowners to the…"
   },
   {
     "source": "yc",
@@ -762,7 +770,10 @@
     "id": "yc-open-listings",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "acquirer": "Opendoor",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://www.ycombinator.com/companies/open-listings"
   },
   {
     "source": "yc",
@@ -931,7 +942,7 @@
   {
     "source": "yc",
     "name": "Starcity",
-    "description": "Starcity was one of the largest co-living brands. Exit to Common in…",
+    "description": "Starcity was one of the largest co-living brands.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/573d2b808f8f09ef46ab8547f94821c886a32647.png",
     "website": "https://starcity.com",
     "sourceUrl": "https://www.ycombinator.com/companies/starcity",
@@ -1002,7 +1013,8 @@
     "id": "yc-starcity",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "oneLiner": "Starcity was one of the largest co-living brands. Exit to Common in…"
   },
   {
     "source": "yc",
@@ -1408,7 +1420,7 @@
   {
     "source": "yc",
     "name": "ZiffyHomes",
-    "description": "ZiffyHomes is managed corporate housing for white collar employees in…",
+    "description": "ZiffyHomes is a living solace for young professionals with beautiful living spaces, vibrant community, excellent services and full time support to all our customers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7dd61e2b44bb90e6f9b4169365ff16e3a68009d4.png",
     "website": "https://www.ziffyhomes.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
@@ -1462,6 +1474,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2016,
+    "oneLiner": "ZiffyHomes is managed corporate housing for white collar employees in…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1532,7 +1545,7 @@
   {
     "source": "yc",
     "name": "Hutsy",
-    "description": "Home Buying on Autopilot",
+    "description": "Home Buying on Autopilot. Hutsy is a new way to buy a home for the modern home buyer.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d5f984daf01843ad24f9bdb200e128b031fe3cb.png",
     "website": "http://www.hutsy.co",
     "sourceUrl": "https://www.ycombinator.com/companies/hutsy",
@@ -1580,12 +1593,13 @@
     "id": "yc-hutsy",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "oneLiner": "Home Buying on Autopilot"
   },
   {
     "source": "yc",
     "name": "Accept.inc (formerly BoardRE)",
-    "description": "BoardRE is a new type of mortgage company that upgrades any offer…",
+    "description": "We act as an intermediary buyer of a home, using our cash to buy homes for the 80% of homebuyers who need and qualify for a mortgage.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.accept.inc",
     "sourceUrl": "https://www.ycombinator.com/companies/accept-inc",
@@ -1644,6 +1658,7 @@
     "id": "yc-accept-inc-formerly-boardre",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "BoardRE is a new type of mortgage company that upgrades any offer…",
     "latestNews": {
       "title": "Amid real estate tech industry layoffs, HomeLight raises $60M and acquires lending startup Accept.inc – TechCrunch",
       "url": "https://techcrunch.com/2022/06/16/while-other-real-estate-tech-companies-are-laying-off-homelight-raises-60m-more-and-acquires-lending-startup-accept-inc/",
@@ -3069,6 +3084,9 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Aaron Epstein",
+    "acquirer": "Vantaca",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://www.ycombinator.com/companies/hoai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3140,7 +3158,7 @@
   {
     "source": "yc",
     "name": "Trusty",
-    "description": "Limitless Real Estate",
+    "description": "Limitless Real Estate. Trusty is an agent-to-agent matchmaking network that searches every home, regardless of whether it's on the market.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a59458e8f506838724f8360325fccbc3925e3cff.png",
     "website": "https://trustyhomes.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/trusty",
@@ -3196,6 +3214,7 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Aaron Epstein",
+    "oneLiner": "Limitless Real Estate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3858,7 +3877,7 @@
   {
     "source": "yc",
     "name": "Cobblestone",
-    "description": "Delinquency reduction and automation software for institutional…",
+    "description": "We're building software to help institutional landlords reduce delinquency starting with fraud reduction.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6cf240361cd25bc54d8ed95f6708c9750de6531f.png",
     "website": "https://getcobblestone.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cobblestone",
@@ -3914,6 +3933,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Delinquency reduction and automation software for institutional…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4166,7 +4186,7 @@
   {
     "source": "yc",
     "name": "Foundation",
-    "description": "Shopify for Homebuilders",
+    "description": "Shopify for Homebuilders. Foundation is the buyer experience platform for homebuilders.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9dd20033ab143f980f73115add9045604e7e9b6b.png",
     "website": "https://buildwithfoundation.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/foundation-2",
@@ -4223,13 +4243,14 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Garry Tan",
+    "oneLiner": "Shopify for Homebuilders",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Goldbridge",
-    "description": "Ramp for Real Estate",
+    "description": "Ramp for Real Estate. Goldbridge is building the financial operating system for the largest asset class in the world – real estate.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d6bc2a399aaabb43bac34995b9a37125e0e1426.png",
     "website": "https://www.goldbridgebanking.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/goldbridge",
@@ -4292,6 +4313,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
+    "oneLiner": "Ramp for Real Estate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "trygoldbridge.com"
@@ -4991,7 +5013,7 @@
   {
     "source": "yc",
     "name": "Spotlight Realty",
-    "description": "AI powered brokerage reducing residential rental commissions in NYC…",
+    "description": "We are a full-service sell-side residential brokerage that lists and markets your properties.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/677917fd980b1f33bfa85125a5b4023b60d9fa41.png",
     "website": "https://www.spotlight.realty",
     "sourceUrl": "https://www.ycombinator.com/companies/spotlight-realty",
@@ -5051,6 +5073,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
+    "oneLiner": "AI powered brokerage reducing residential rental commissions in NYC…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

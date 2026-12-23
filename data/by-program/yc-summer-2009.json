@@ -291,6 +291,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2009,
+    "acquirer": "Google",
+    "acquiredYear": 2013,
+    "acquiredSource": "https://www.ycombinator.com/companies/bump",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -344,6 +347,9 @@
       "500"
     ],
     "founded": 2008,
+    "acquirer": "JPMorgan Chase",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://www.ycombinator.com/companies/wepay",
     "sameAs": [
       "500-wepay"
     ],
@@ -356,7 +362,7 @@
   {
     "source": "yc",
     "name": "Directed Edge",
-    "description": "Product recommendations.",
+    "description": "Product recommendations. Directed Edge delivers Amazon-like \"People who bought this also bought...\" and \"We think you'd also like\"-style recommendations to other sites, using existing data being collected such as purchase or click histories.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://directededge.com",
     "sourceUrl": "https://www.ycombinator.com/companies/directed-edge",
@@ -402,6 +408,7 @@
     "id": "yc-directed-edge",
     "country": "Germany",
     "alsoIn": [],
+    "oneLiner": "Product recommendations.",
     "rounds": [
       {
         "date": "2009-06-01",
@@ -851,7 +858,7 @@
   {
     "source": "yc",
     "name": "Fanchatter",
-    "description": "FanChatter aggregates, amplifies and empowers fan content on every…",
+    "description": "FanChatter fuels your fans so they can promote you better than any ad ever could.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://fanchatter.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fanchatter",
@@ -909,7 +916,8 @@
     "extra": {},
     "id": "yc-fanchatter",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "FanChatter aggregates, amplifies and empowers fan content on every…"
   },
   {
     "source": "yc",
@@ -1214,7 +1222,7 @@
   {
     "source": "yc",
     "name": "Lingt",
-    "description": "Lingt provided a web-based platform for learning languages leveraging…",
+    "description": "Lingt empowers teachers to speak more with their students.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.lingt.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/lingt",
@@ -1255,6 +1263,7 @@
     "id": "yc-lingt",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Lingt provided a web-based platform for learning languages leveraging…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

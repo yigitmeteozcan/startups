@@ -69,7 +69,7 @@
   {
     "source": "yc",
     "name": "Zenbox",
-    "description": "Brings dozens of SaaS's (Mailchimp, Stripe, Shopify, Salesforce,…",
+    "description": "Zenbox is a browser extension that connects all of your SaaS services.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/44083b67fef2161f2a65963962a2e9aa86f80e50.png",
     "website": "http://zenboxapp.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zenbox",
@@ -124,13 +124,14 @@
     "id": "yc-zenbox",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Brings dozens of SaaS's (Mailchimp, Stripe, Shopify, Salesforce,…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Mailgun",
-    "description": "Email API service.",
+    "description": "Email API service. Mailgun is a developer-focused email delivery platform that empowers companies to send, receive, and track transactional and marketing emails through an API.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mailgun.net",
     "sourceUrl": "https://www.ycombinator.com/companies/mailgun",
@@ -185,6 +186,7 @@
     "id": "yc-mailgun",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Email API service.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mailgun.com"
@@ -192,7 +194,7 @@
   {
     "source": "yc",
     "name": "Rapportive",
-    "description": "Add profiles to email.",
+    "description": "Add profiles to email. Rapportive shows you everything about your contacts right inside your inbox.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://rapportive.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rapportive",
@@ -254,6 +256,7 @@
     "alsoIn": [
       "500"
     ],
+    "oneLiner": "Add profiles to email.",
     "sameAs": [
       "500-rapportive"
     ],
@@ -375,7 +378,10 @@
     "id": "yc-remail",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2008
+    "founded": 2008,
+    "acquirer": "Google",
+    "acquiredYear": 2010,
+    "acquiredSource": "https://www.ycombinator.com/companies/remail"
   },
   {
     "source": "yc",
@@ -509,7 +515,7 @@
   {
     "source": "yc",
     "name": "Threadable",
-    "description": "Mailing lists 2.0. \r\nThreadable makes group email less noisy and more…",
+    "description": "Mailing lists 2.0. Threadable is a mailing list management solution that makes group email less noisy and more actionable.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://threadable.com",
     "sourceUrl": "https://www.ycombinator.com/companies/threadable",
@@ -576,7 +582,8 @@
     "extra": {},
     "id": "yc-threadable",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Mailing lists 2.0. Threadable makes group email less noisy and more…"
   },
   {
     "source": "yc",
@@ -1172,7 +1179,7 @@
   {
     "source": "yc",
     "name": "Zaymo",
-    "description": "Tools for AI agents to run marketing for the world's biggest…",
+    "description": "Zaymo builds the tools AI agents use to do marketing, for the largest ecommerce brands in the world. ~500 brands, including Grüns, Harry's, AG1 and Liquid I.V. (Unilever), run on Zaymo.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b5f257204d98f9d544a5265e0aac1efeeae4f1f3.png",
     "website": "https://zaymo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zaymo",
@@ -1232,6 +1239,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "oneLiner": "Tools for AI agents to run marketing for the world's biggest…",
     "openRoles": 3,
     "latestNews": {
       "title": "Gozney Increases Abandoned Cart Revenue 27% with Zaymo",
@@ -1626,7 +1634,7 @@
   {
     "source": "yc",
     "name": "Slashy",
-    "description": "Cursor for Email",
+    "description": "Cursor for Email. Slashy works with Gmail, Google Workspace, Outlook.com, and Microsoft 365, on web, Mac, and iOS.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e6667cfdd83f59c43fda8940767ec6748fe44b96.png",
     "website": "https://www.slashy.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/slashy",
@@ -1685,6 +1693,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
+    "oneLiner": "Cursor for Email",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   }

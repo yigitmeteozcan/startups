@@ -78,7 +78,7 @@
   {
     "source": "yc",
     "name": "CleverDeck",
-    "description": "Collaborate with an artist to commission original artwork you'll live…",
+    "description": "CleverDeck is a customizable-spaced repetition flashcard application for learning foreign language vocabulary.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://cleverdeck.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cleverdeck",
@@ -123,13 +123,14 @@
     "id": "yc-cleverdeck",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Collaborate with an artist to commission original artwork you'll live…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Make School",
-    "description": "Make School is redesigning college for the 21st century. Students…",
+    "description": "Make School is redesigning college for the 21st century.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/557da125a8094c87218283cd0858b20228d67826.png",
     "website": "http://www.makeschool.com",
     "sourceUrl": "https://www.ycombinator.com/companies/make-school",
@@ -184,6 +185,7 @@
     "id": "yc-make-school",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Make School is redesigning college for the 21st century. Students…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "makeschool.org"
@@ -394,7 +396,10 @@
     "id": "yc-launchpad-toys",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2010
+    "founded": 2010,
+    "acquirer": "Google",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://www.ycombinator.com/companies/launchpad-toys"
   },
   {
     "source": "yc",
@@ -632,7 +637,7 @@
   {
     "source": "yc",
     "name": "Lingt",
-    "description": "Lingt provided a web-based platform for learning languages leveraging…",
+    "description": "Lingt empowers teachers to speak more with their students.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.lingt.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/lingt",
@@ -673,13 +678,14 @@
     "id": "yc-lingt",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Lingt provided a web-based platform for learning languages leveraging…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Knowmia",
-    "description": "Pandora meets Yelp for K-12 educational videos. We match each…",
+    "description": "Pandora meets Yelp for K-12 educational videos. Knowmia is a destination for learning that features short video lessons from great teachers everywhere.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://knowmia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/knowmia",
@@ -730,12 +736,13 @@
     "extra": {},
     "id": "yc-knowmia",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Pandora meets Yelp for K-12 educational videos. We match each…"
   },
   {
     "source": "yc",
     "name": "Fullstack Academy",
-    "description": "Pioneer in immersive code education. Acquired by Zovio (NASDAQ: ZVO)…",
+    "description": "Pioneer in immersive code education. Fullstack Academy's JavaScript-driven curriculum immerses you in the latest web technologies including Node.js, React and MongoDB.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/eeb2ad7ced858606eca70b49c48de9f791e4b000.png",
     "website": "http://fullstackacademy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fullstack-academy",
@@ -791,6 +798,9 @@
       "500"
     ],
     "founded": 2012,
+    "acquirer": "Zovio",
+    "acquiredSource": "https://www.ycombinator.com/companies/fullstack-academy",
+    "oneLiner": "Pioneer in immersive code education. Acquired by Zovio (NASDAQ: ZVO)…",
     "sameAs": [
       "500-yealthy"
     ],
@@ -865,7 +875,7 @@
   {
     "source": "yc",
     "name": "Vayable",
-    "description": "We're building a marketplace for unique travel experiences (it's…",
+    "description": "Vayable makes it easy to discover and book unique experiences and activities worldwide offered by independent companies and local experts.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8f63e349953348633f283cb26cdc0d8b2237b0fe.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/vayable",
@@ -910,7 +920,8 @@
     "id": "yc-vayable",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "oneLiner": "We're building a marketplace for unique travel experiences (it's…"
   },
   {
     "source": "yc",
@@ -961,6 +972,8 @@
       "500"
     ],
     "founded": 2011,
+    "acquirer": "Carlyle",
+    "acquiredSource": "https://www.ycombinator.com/companies/study-edge",
     "sameAs": [
       "500-studyedge"
     ]
@@ -1139,7 +1152,7 @@
   {
     "source": "yc",
     "name": "One Month",
-    "description": "One Month's affordable online bootcamps teach people how to code in…",
+    "description": "One Month is an accelerated learning platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb795f4d206814372388c1af8f7e40384ccb424f.png",
     "website": "http://onemonth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/one-month",
@@ -1194,7 +1207,8 @@
     "id": "yc-one-month",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "oneLiner": "One Month's affordable online bootcamps teach people how to code in…"
   },
   {
     "source": "yc",
@@ -1469,7 +1483,7 @@
   {
     "source": "yc",
     "name": "CodeNow",
-    "description": "Our mission is to diversify the talent pipeline of students who…",
+    "description": "CodeNow is a 501(c)(3) nonprofit transforming high school students into coders, designers, and product managers.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://codenow.org",
     "sourceUrl": "https://www.ycombinator.com/companies/codenow",
@@ -1513,6 +1527,7 @@
     "id": "yc-codenow",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Our mission is to diversify the talent pipeline of students who…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1851,7 +1866,7 @@
   {
     "source": "yc",
     "name": "Leada",
-    "description": "Online enterprise training in data science and analytics.…",
+    "description": "Leada offers a data training program that companies utilize to on-board their employees in the company's data.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.teamleada.com",
     "sourceUrl": "https://www.ycombinator.com/companies/leada",
@@ -1893,12 +1908,13 @@
     "extra": {},
     "id": "yc-leada",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Online enterprise training in data science and analytics.…"
   },
   {
     "source": "yc",
     "name": "Mimir",
-    "description": "A platform for STEM courses featuring automated grading, plagiarism…",
+    "description": "We don’t need (or want) you to be perfect, but we expect you to work hard, move fast, and constantly iterate until we get it right.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/45439b8801fbe19cfcd13d3cf9f544652ce1d3ec.png",
     "website": "https://mimirhq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mimir",
@@ -1955,7 +1971,8 @@
     "id": "yc-mimir",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "oneLiner": "A platform for STEM courses featuring automated grading, plagiarism…"
   },
   {
     "source": "yc",
@@ -2239,7 +2256,7 @@
   {
     "source": "yc",
     "name": "Vidcode",
-    "description": "Coding for teens",
+    "description": "Coding for teens. Vidcode is computer science courses for tweens and teens.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://vidcode.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vidcode",
@@ -2285,7 +2302,8 @@
     "extra": {},
     "id": "yc-vidcode",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Coding for teens"
   },
   {
     "source": "yc",
@@ -2347,7 +2365,7 @@
   {
     "source": "yc",
     "name": "Ready Education",
-    "description": "Ready Education is building the mobile OS for higher education. We…",
+    "description": "Ready Education is building the mobile OS for higher education. Ready Education, the preferred choice of over 350 higher ed institutions, offers custom mobile app solutions that enable colleges and universities to personalize the student experience and support engagement.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.readyeducation.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ready-education",
@@ -2408,7 +2426,8 @@
     "extra": {},
     "id": "yc-ready-education",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Ready Education is building the mobile OS for higher education. We…"
   },
   {
     "source": "yc",
@@ -2980,7 +2999,7 @@
   {
     "source": "yc",
     "name": "Pathrise",
-    "description": "YC for your career",
+    "description": "YC for your career. Pathrise is a career accelerator where you don't pay unless you land a job.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a74b87209f0fef292c8365d6ab6e926fb4c740c6.png",
     "website": "https://www.pathrise.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pathrise",
@@ -3035,7 +3054,8 @@
     "id": "yc-pathrise",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "oneLiner": "YC for your career"
   },
   {
     "source": "yc",
@@ -3447,7 +3467,7 @@
   {
     "source": "yc",
     "name": "Hunter2",
-    "description": "Hunter2 trains engineering teams in application security through…",
+    "description": "Hunter2 teaches modern appsec to engineering teams through interactive labs.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://hunter2.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hunter2",
@@ -3489,7 +3509,8 @@
     "extra": {},
     "id": "yc-hunter2",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Hunter2 trains engineering teams in application security through…"
   },
   {
     "source": "yc",
@@ -3787,7 +3808,7 @@
   {
     "source": "yc",
     "name": "CSPA",
-    "description": "The Computer Science Proficiency Assessment (CSPA™) is a…",
+    "description": "The Computer Science Proficiency Assessment (CSPA™) is a comprehensive standardized exam for software engineers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/df269d054283def1701cadd70dbd3e84f8ffa32f.png",
     "website": "https://cspa.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cspa",
@@ -3838,7 +3859,8 @@
     "id": "yc-cspa",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "oneLiner": "The Computer Science Proficiency Assessment (CSPA™) is a…"
   },
   {
     "source": "yc",
@@ -3952,7 +3974,7 @@
   {
     "source": "yc",
     "name": "Kunduz",
-    "description": "Kunduz provides instant answers to students' questions and makes…",
+    "description": "Kunduz is making test prep resources 10x faster and cheaper for students who prepare for university entrance tests.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f4aa5d347be6e7c59289b2b79a76f9271de78f1c.png",
     "website": "https://kunduz.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/kunduz",
@@ -4011,6 +4033,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "founded": 2016,
+    "oneLiner": "Kunduz provides instant answers to students' questions and makes…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -4283,6 +4306,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2013,
+    "oneLiner": "Research and data to make progress against the world’s largest…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q23680080"
@@ -4290,7 +4314,7 @@
   {
     "source": "yc",
     "name": "Skill-lync",
-    "description": "Online engineering college for India. Learn technical skills & get…",
+    "description": "Online engineering college for India. Skill-Lync provides job leading engineering education online.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/93debe185cf01796dca3de42aa2f07d3e37fbab2.png",
     "website": "http://skill-lync.com",
     "sourceUrl": "https://www.ycombinator.com/companies/skill-lync",
@@ -4340,6 +4364,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "Online engineering college for India. Learn technical skills & get…",
     "latestNews": {
       "title": "Flipkart mafia-funded edtech start-up Crio acquired by Y Combinator-backed Skill-Lync - BusinessToday",
       "url": "https://www.businesstoday.in/latest/corporate/story/flipkart-mafia-funded-edtech-start-up-crio-acquired-by-y-combinator-backed-skill-lync-353573-2022-11-21",
@@ -4426,7 +4451,7 @@
   {
     "source": "yc",
     "name": "Edyst",
-    "description": "Edyst is a peer-to-peer online learning platform where students learn…",
+    "description": "Edyst is a Y Combinator-funded company (W19) working in the online learning & employability space.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a1ce9903fd51750823677b9306832c5a1884050f.png",
     "website": "https://edyst.com",
     "sourceUrl": "https://www.ycombinator.com/companies/edyst",
@@ -4470,12 +4495,13 @@
     "id": "yc-edyst",
     "country": "India",
     "alsoIn": [],
-    "founded": 2019
+    "founded": 2019,
+    "oneLiner": "Edyst is a peer-to-peer online learning platform where students learn…"
   },
   {
     "source": "yc",
     "name": "Tailor-ED",
-    "description": "AI-powered corporate learning for accelerated employee growth & skill…",
+    "description": "We are reshaping workplace training to meet the demands of a world where technology shifts rapidly and the race for new skills never ends.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ab9744c36435e029ec728b6ba7c10d295082ecb.png",
     "website": "https://www.tailor-ed.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/tailor-ed",
@@ -4532,6 +4558,7 @@
     "country": "Israel",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "AI-powered corporate learning for accelerated employee growth & skill…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4845,7 +4872,7 @@
   {
     "source": "yc",
     "name": "Fynn",
-    "description": "SoFi for trade students",
+    "description": "SoFi for trade students. Fynn helps people afford trade school in the US.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2130bc9129d6903e966a14272a2916b912d00d2e.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/fynn",
@@ -4910,6 +4937,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
+    "oneLiner": "SoFi for trade students",
     "latestNews": {
       "title": "Trade School for All",
       "url": "https://www.contractormag.com/training/article/21270209/trade-school-for-all",
@@ -4919,7 +4947,7 @@
   {
     "source": "yc",
     "name": "Outtalent",
-    "description": "We help top engineers from emerging markets get jobs abroad at…",
+    "description": "We have already helped software engineers from Russia, Ukraine and Central Asia get jobs at Google, Amazon, Microsoft and many other companies in the US, Canada, and Europe.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3b4026f586058af29898fc57e3d2e84bdfcb4a09.png",
     "website": "http://outtalent.com",
     "sourceUrl": "https://www.ycombinator.com/companies/outtalent",
@@ -4970,6 +4998,7 @@
     "country": "Kyrgyzstan",
     "alsoIn": [],
     "founded": 2019,
+    "oneLiner": "We help top engineers from emerging markets get jobs abroad at…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5999,7 +6028,7 @@
   {
     "source": "yc",
     "name": "Scrimba",
-    "description": "We turn people into hireable devs for 1% of the price of code…",
+    "description": "Scrimba is a coding course platform with over 120K monthly active students.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b4d293bb82fbcecd4ed3961acb48f34bb29f5003.png",
     "website": "https://scrimba.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scrimba",
@@ -6062,6 +6091,7 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Aaron Epstein",
+    "oneLiner": "We turn people into hireable devs for 1% of the price of code…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -7794,7 +7824,7 @@
   {
     "source": "yc",
     "name": "KaiPod Learning",
-    "description": "A national network of microschools bringing school choice to every…",
+    "description": "KaiPod Learning is a national network of microschools bringing school choice to every community in America.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/28860fcff17e55e8b541e927d50fb68f63ca9d5a.png",
     "website": "http://www.kaipodlearning.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kaipod-learning",
@@ -7840,6 +7870,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "A national network of microschools bringing school choice to every…",
     "openRoles": 1,
     "latestNews": {
       "title": "How Microschool Networks Are Activating Education Entrepreneurs",
@@ -8209,7 +8240,7 @@
   {
     "source": "yc",
     "name": "Novatr",
-    "description": "Online cohort based courses for architects, engineers and designers…",
+    "description": "We serve learners from 45+ countries including India, MENA, USA, Europe, and SEA.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1179f00a3ef3a6f09115a94a3727c10f972e55a4.png",
     "website": "https://www.novatr.com",
     "sourceUrl": "https://www.ycombinator.com/companies/novatr",
@@ -8273,6 +8304,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "Online cohort based courses for architects, engineers and designers…",
     "latestNews": {
       "title": "Oneistox Secures Funding From YC To Upskill AEC Professionals",
       "url": "https://inc42.com/buzz/upskilling-edtech-startup-oneistox-secures-funding-to-make-professionals-future-ready/",
@@ -8681,7 +8713,7 @@
   {
     "source": "yc",
     "name": "Koala",
-    "description": "Minecraft for Teachers",
+    "description": "Minecraft for Teachers. Koala Go, the award-winning interactive platform for online teaching businesses.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b5d5c67d898170e24a0111b4d2de9a5cffb5ca25.png",
     "website": "https://www.teachwithkoala.com",
     "sourceUrl": "https://www.ycombinator.com/companies/koala",
@@ -8733,6 +8765,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "oneLiner": "Minecraft for Teachers",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8896,7 +8929,7 @@
   {
     "source": "yc",
     "name": "Toko",
-    "description": "AI English Tutor",
+    "description": "AI English Tutor. Toko helps English learners in East Asia achieve speaking fluency.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/27e4f86a5dfe2f9b052160388e2aeeacf844e019.png",
     "website": "https://tokotutor.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/toko",
@@ -8943,6 +8976,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "AI English Tutor",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@tokotutor.com"
@@ -10297,7 +10331,7 @@
   {
     "source": "yc",
     "name": "General Learning",
-    "description": "AI tutors for students.",
+    "description": "AI tutors for students. General Learning builds AI-powered learning platforms for the world's major curricula.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c81f81e9e5f5c52a1f75270cb3b6af99f88496e.png",
     "website": "https://generallearning.com",
     "sourceUrl": "https://www.ycombinator.com/companies/general-learning",
@@ -10360,6 +10394,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "AI tutors for students.",
     "latestNews": {
       "title": "RevisionDojo (formerly StudyDojo) raises $3.4M to supercharge AI-first learning | RevisionDojo",
       "url": "https://www.revisiondojo.com/fundraise",
@@ -10505,7 +10540,7 @@
   {
     "source": "yc",
     "name": "Alice.tech",
-    "description": "AI-driven exam prep",
+    "description": "AI-driven exam prep. We’re Duolingo for exams, and more than 10k college students have already used Alice.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d58e9c6646fcf2c8783dc4e02f6ae0189039d29d.png",
     "website": "https://www.alice.tech/",
     "sourceUrl": "https://www.ycombinator.com/companies/alice-tech",
@@ -10556,6 +10591,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "oneLiner": "AI-driven exam prep",
     "latestNews": {
       "title": "Pitch Deck: Alice.Tech Raises $4.8 Million for AI Edtech Platform - Business Insider",
       "url": "https://www.businessinsider.com/pitch-deck-alice-tech-funding-ai-edtech-2025-5",
@@ -10642,7 +10678,7 @@
   {
     "source": "yc",
     "name": "Miyagi Labs",
-    "description": "AI tutors for exam prep",
+    "description": "AI tutors for exam prep. Miyagi Labs is an AI-powered exam preparation platform built to unlock human intelligence and democratize world-class education globally.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e5465f36b202134eec8628c9e4cf35661e125dbd.png",
     "website": "https://miyagilabs.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/miyagi-labs",
@@ -10697,6 +10733,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Harj Taggar",
+    "oneLiner": "AI tutors for exam prep",
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -10839,7 +10876,7 @@
   {
     "source": "yc",
     "name": "Chiron",
-    "description": "Grammarly for Math ✏️",
+    "description": "Grammarly for Math ✏️. Chiron is an iPad app that understands math as it’s written - like Grammarly for algebra.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/413bccd180b2d3b183e43292dcbda31f7c7beaf3.png",
     "website": "https://projectchiron.org",
     "sourceUrl": "https://www.ycombinator.com/companies/chiron",
@@ -10895,6 +10932,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "David Lieb",
+    "oneLiner": "Grammarly for Math ✏️",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11024,7 +11062,7 @@
   {
     "source": "yc",
     "name": "Frizzle",
-    "description": "AI Grading for Teachers",
+    "description": "AI Grading for Teachers. Frizzle uses AI to grade handwritten math assignments for teachers and transform them into rich analytics and differentiated assessment to help personalize instruction for every student.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3daf2d29bc3da3d9f526ade87b3daa93b0d6a6cd.png",
     "website": "https://www.frizzle.com",
     "sourceUrl": "https://www.ycombinator.com/companies/frizzle",
@@ -11079,6 +11117,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "AI Grading for Teachers",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

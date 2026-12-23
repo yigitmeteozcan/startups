@@ -13004,7 +13004,7 @@
   {
     "source": "yc",
     "name": "Amiato",
-    "description": "The BI bridge for unstructured data. We automatically bridge the gap…",
+    "description": "The BI bridge for unstructured data. Amiato's real-time integration service moves your data to where it's",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://noudata.com",
     "sourceUrl": "https://www.ycombinator.com/companies/amiato",
@@ -13049,7 +13049,8 @@
     "extra": {},
     "id": "yc-amiato",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "The BI bridge for unstructured data. We automatically bridge the gap…"
   },
   {
     "source": "yc",
@@ -13108,7 +13109,7 @@
   {
     "source": "yc",
     "name": "Brace",
-    "description": "Backlift allows front-end only developers to build entire websites…",
+    "description": "Brace is the new way to host your website.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://brace.io",
     "sourceUrl": "https://www.ycombinator.com/companies/brace",
@@ -13146,6 +13147,7 @@
     "id": "yc-brace",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Backlift allows front-end only developers to build entire websites…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13277,7 +13279,7 @@
   {
     "source": "yc",
     "name": "Proxino",
-    "description": "Javascript proxy.",
+    "description": "Javascript proxy. Proxino is a cloud platform for monitoring and debugging client-side JavaScript.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://proxino.com",
     "sourceUrl": "https://www.ycombinator.com/companies/proxino",
@@ -13329,7 +13331,8 @@
     "id": "yc-proxino",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "oneLiner": "Javascript proxy."
   },
   {
     "source": "yc",
@@ -13395,7 +13398,7 @@
   {
     "source": "yc",
     "name": "Cryptoseal",
-    "description": "Server key management, VPN as a Service, Privacy VPN. Sold to…",
+    "description": "Server key management, VPN as a Service, Privacy VPN. CryptoSeal provides Virtual Private Networks (VPNs) as a service.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f01716372f6f7ee7618920ade7a25141ed7d5274.png",
     "website": "http://cryptoseal.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cryptoseal",
@@ -13458,7 +13461,8 @@
     "id": "yc-cryptoseal",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "oneLiner": "Server key management, VPN as a Service, Privacy VPN. Sold to…"
   },
   {
     "source": "yc",
@@ -13636,7 +13640,10 @@
     "extra": {},
     "id": "yc-firebase",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Google",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://www.ycombinator.com/companies/firebase"
   },
   {
     "source": "yc",
@@ -13695,7 +13702,7 @@
   {
     "source": "yc",
     "name": "Compose",
-    "description": "We make it easy to run databases.\r\nPostgreSQL, Redis, MongoDB,…",
+    "description": "We make it easy to run databases. Compose is a fully-managed platform used by developers to deploy, host, and scale databases to help you conquer the data layer. www.compose.io",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mongohq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/compose",
@@ -13748,6 +13755,7 @@
     "id": "yc-compose",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "We make it easy to run databases. PostgreSQL, Redis, MongoDB,…",
     "latestNews": {
       "title": "Compose.ai raises $2.1M to help everyone write faster – TechCrunch",
       "url": "https://techcrunch.com/2021/06/08/compose-ai-raises-2-1m-to-help-everyone-write-faster/",
@@ -13889,7 +13897,7 @@
   {
     "source": "yc",
     "name": "Apportable",
-    "description": "iOS porting",
+    "description": "iOS porting. Apportable allows developers to cross-compile Objective-C apps to Android, without maintaining a separate code base in Java.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://apportable.com",
     "sourceUrl": "https://www.ycombinator.com/companies/apportable",
@@ -13925,6 +13933,7 @@
     "alsoIn": [
       "startx"
     ],
+    "oneLiner": "iOS porting",
     "sameAs": [
       "startx-apportable"
     ],
@@ -14233,7 +14242,7 @@
   {
     "source": "yc",
     "name": "Cloudant",
-    "description": "NoSQL Database-aaS. Acquired by IBM in 2014. Now IBM Cloud Data…",
+    "description": "NoSQL Database-aaS. Acquired by IBM in 2014. Cloudant's distributed database-as-a-service (DBaaS) allows developers of fast-growing web and mobile apps to focus on building and improving their products, instead of worrying about scaling and managing their databases on their own.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://cloudant.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cloudant",
@@ -14290,6 +14299,10 @@
     "id": "yc-cloudant",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "IBM",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://www.ycombinator.com/companies/cloudant",
+    "oneLiner": "NoSQL Database-aaS. Acquired by IBM in 2014. Now IBM Cloud Data…",
     "wikidata": "Q5135721",
     "founded": 2008,
     "foundedVia": "Wikidata"
@@ -14613,7 +14626,10 @@
     "extra": {},
     "id": "yc-parakey",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Facebook",
+    "acquiredYear": 2007,
+    "acquiredSource": "https://www.ycombinator.com/companies/parakey"
   },
   {
     "source": "yc",
@@ -14671,6 +14687,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
+    "acquirer": "Google",
+    "acquiredSource": "https://www.ycombinator.com/companies/pixate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15018,7 +15036,7 @@
   {
     "source": "yc",
     "name": "Logiblock",
-    "description": "Logiblock engineers electronics and development tools to dramatically…",
+    "description": "Logiblock makes electronic product development faster for startups and established firms alike.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://logiblock.com",
     "sourceUrl": "https://www.ycombinator.com/companies/logiblock",
@@ -15062,6 +15080,7 @@
     "id": "yc-logiblock",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Logiblock engineers electronics and development tools to dramatically…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15172,6 +15191,8 @@
     "id": "yc-coreos",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Red Hat",
+    "acquiredSource": "https://www.ycombinator.com/companies/coreos",
     "latestNews": {
       "title": "Red Hat acquires CoreOS for $250 million to double down on Kubernetes | VentureBeat",
       "url": "https://venturebeat.com/business/red-hat-acquires-coreos-for-250-million-to-double-down-on-kubernetes/",
@@ -15276,7 +15297,9 @@
     "id": "yc-vidpresso",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "acquirer": "Facebook",
+    "acquiredSource": "https://www.ycombinator.com/companies/vidpresso"
   },
   {
     "source": "yc",
@@ -15653,7 +15676,7 @@
   {
     "source": "yc",
     "name": "Nextop",
-    "description": "Nextop optimizes the path between your app and backend. Client…",
+    "description": "Nextop optimizes the path between your app and backend. Nextop IO is a mobile content delivery network (CDN) that optimizes the path between mobile applications and back ends.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://nextop.io",
     "sourceUrl": "https://www.ycombinator.com/companies/nextop",
@@ -15697,12 +15720,13 @@
     "extra": {},
     "id": "yc-nextop",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Nextop optimizes the path between your app and backend. Client…"
   },
   {
     "source": "yc",
     "name": "Raven Tech",
-    "description": "Our vision is to build the next generation of iOS or Android, to…",
+    "description": "Raven Tech is a startup which focus on artificial intelligent, big data and the next generation operating system.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/478b0d63f1d899f9ce8c0bb8ba1bb2a8a7a42392.png",
     "website": "http://raventech.com",
     "sourceUrl": "https://www.ycombinator.com/companies/raven-tech",
@@ -15742,7 +15766,8 @@
     "extra": {},
     "id": "yc-raven-tech",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Our vision is to build the next generation of iOS or Android, to…"
   },
   {
     "source": "yc",
@@ -15825,7 +15850,7 @@
   {
     "source": "yc",
     "name": "Convox",
-    "description": "Open-source tools for deploying, managing, and monitoring cloud…",
+    "description": "Convox provides an unparalleled development and deployment platform for apps.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://convox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/convox",
@@ -15884,7 +15909,8 @@
     "id": "yc-convox",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "oneLiner": "Open-source tools for deploying, managing, and monitoring cloud…"
   },
   {
     "source": "yc",
@@ -16523,7 +16549,7 @@
   {
     "source": "yc",
     "name": "Terark",
-    "description": "Fastest Storage Engine with the Best Compression, we enables direct…",
+    "description": "Terark built a new storage engine for Database and Data Systems.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.terark.com",
     "sourceUrl": "https://www.ycombinator.com/companies/terark",
@@ -16571,7 +16597,8 @@
     "extra": {},
     "id": "yc-terark",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Fastest Storage Engine with the Best Compression, we enables direct…"
   },
   {
     "source": "yc",
@@ -17502,7 +17529,7 @@
   {
     "source": "yc",
     "name": "Narrator",
-    "description": "The only platform that can prep data to answer EVERY question you…",
+    "description": "Narrator is an end-to-end platform built on top of the data standard, the Activity Schema and starting at $500/mo.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/18139ce5e1ad199f99ea66921af1fd68a63f6e95.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/narrator",
@@ -17572,6 +17599,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "The only platform that can prep data to answer EVERY question you…",
     "latestNews": {
       "title": "Narrator raises $6.2M for a new approach to data modelling that replaces star schema – TechCrunch",
       "url": "https://techcrunch.com/2020/09/17/narrator-raises-6-2m-for-a-new-approach-to-data-modelling-that-replaces-star-schema/",
@@ -17712,7 +17740,10 @@
     "country": "France",
     "alsoIn": [],
     "founded": 2019,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "acquirer": "NetApp",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.ycombinator.com/companies/data-mechanics"
   },
   {
     "source": "yc",
@@ -18485,7 +18516,7 @@
   {
     "source": "yc",
     "name": "Cortex",
-    "description": "Cortex is the Internal Developer Portal eliminating “developer tax”…",
+    "description": "Cortex is an internal developer portal built to accelerate the path to engineering excellence.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/334fdf89897dc1641cf6d80e9665116ef3aed664.png",
     "website": "https://cortex.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/cortex",
@@ -18544,6 +18575,7 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Jared Friedman",
+    "oneLiner": "Cortex is the Internal Developer Portal eliminating “developer tax”…",
     "latestNews": {
       "title": "Sequoia Backs Developer Startup Cortex at $470 Million Valuation - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2024-09-04/sequoia-backs-developer-startup-cortex-at-470-million-valuation",
@@ -18858,7 +18890,7 @@
   {
     "source": "yc",
     "name": "Shuttle",
-    "description": "Build Backends. Fast.",
+    "description": "Build Backends. Fast. We are open source community-driven and loved by thousands of engineers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c189cabb560e9c254a44aff2d8e3ff94ea9d36e.png",
     "website": "https://www.shuttle.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/shuttle",
@@ -18921,6 +18953,7 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
+    "oneLiner": "Build Backends. Fast.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -19065,7 +19098,7 @@
   {
     "source": "yc",
     "name": "Speedscale",
-    "description": "Accelerate development by simulating production conditions with real…",
+    "description": "Speedscale helps engineers validate their code with real, sanitized traffic.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/40d5aa656f3eeb2e41246071bedc530116c5eea8.png",
     "website": "https://speedscale.com",
     "sourceUrl": "https://www.ycombinator.com/companies/speedscale",
@@ -19118,7 +19151,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "oneLiner": "Accelerate development by simulating production conditions with real…"
   },
   {
     "source": "yc",
@@ -19451,7 +19485,7 @@
   {
     "source": "yc",
     "name": "Ready",
-    "description": "Ensuring AI delivers what people need, when and where they need it,…",
+    "description": "Ready builds AI-ready enclosures to ensure AI delivers what people need, when and where they need it.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ac7d4d42d82d2423bb634e41e990a6d65348212.png",
     "website": "https://ready.net",
     "sourceUrl": "https://www.ycombinator.com/companies/ready",
@@ -19507,6 +19541,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "oneLiner": "Ensuring AI delivers what people need, when and where they need it,…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -21079,7 +21114,7 @@
   {
     "source": "yc",
     "name": "Rootly",
-    "description": "AI-native on-call and incident response carefully crafted to help…",
+    "description": "Rootly is a modern on-call and incident management platform used by top YC companies like Dropbox, Lattice, Webflow, Faire, but also Figma, LinkedIn, NVIDIA and 100s more.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/458bec513b681478458c39da4795bf6502d09edb.png",
     "website": "https://rootly.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rootly",
@@ -21137,6 +21172,7 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Brad Flora",
+    "oneLiner": "AI-native on-call and incident response carefully crafted to help…",
     "latestNews": {
       "title": "Incident response management platform Rootly secures $12M | TechCrunch",
       "url": "https://techcrunch.com/2023/08/10/incident-response-management-platform-rootly-secures-12m/",
@@ -21669,7 +21705,7 @@
   {
     "source": "yc",
     "name": "Sieve",
-    "description": "The multimodal data lab",
+    "description": "The multimodal data lab. Sieve builds the data and environments frontier AI labs use to train the next generation of multimodal systems.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b247c36fd7cd016d5bb505d32429cd07b9acfcbb.png",
     "website": "https://sievedata.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/sieve",
@@ -21727,6 +21763,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
+    "oneLiner": "The multimodal data lab",
     "openRoles": 8,
     "latestNews": {
       "title": "Sieve's Video AI API Beta and ~$4M Raise | Sieve Blog - Video AI | Sieve",
@@ -22127,7 +22164,7 @@
   {
     "source": "yc",
     "name": "Beam",
-    "description": "AI-Native Cloud Platform",
+    "description": "AI-Native Cloud Platform. Beam is cloud platform for AI inference, sandboxes, and agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cf7324872fe6b37d7579334928f7018d2099483b.png",
     "website": "https://beam.cloud",
     "sourceUrl": "https://www.ycombinator.com/companies/beam",
@@ -22186,6 +22223,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "AI-Native Cloud Platform",
     "openRoles": 11,
     "latestNews": {
       "title": "Slai makes intelligent choices around machine learning setups for developers – TechCrunch",
@@ -23505,7 +23543,7 @@
   {
     "source": "yc",
     "name": "Slauth.io",
-    "description": "The IAM Policy Copilot",
+    "description": "The IAM Policy Copilot. Slauth.io generates and rightsizes IAM policies in order to save engineering time and secure the organization.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/004f2f17d69c6a7d9b09c060c1c5711e24251d97.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/slauth-io",
@@ -23570,7 +23608,8 @@
     "country": "Israel",
     "alsoIn": [],
     "founded": 2022,
-    "partner": "Nicolas Dessaigne"
+    "partner": "Nicolas Dessaigne",
+    "oneLiner": "The IAM Policy Copilot"
   },
   {
     "source": "yc",
@@ -23693,7 +23732,7 @@
   {
     "source": "yc",
     "name": "Coris",
-    "description": "AI risk and ops platform for Payment Processors, Banks, SaaS…",
+    "description": "Coris is the AI platform for payments risk and operations.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f8d68f694a6b7f9bb0fb7015ac9814c591f45f5d.png",
     "website": "https://coris.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/coris",
@@ -23752,6 +23791,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "AI risk and ops platform for Payment Processors, Banks, SaaS…",
     "openRoles": 2,
     "latestNews": {
       "title": "Coris raises $3.7M, sets sights on AI-driven paradigm shift in SMB risk management | VentureBeat",
@@ -23955,7 +23995,7 @@
   {
     "source": "yc",
     "name": "Plutto",
-    "description": "Supply-chain risk management and compliance platform for Latin…",
+    "description": "Plutto is a supply-chain risk management and compliance platform for Latin America.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/73b6704b442fafacacd64a71fafe1899c3d11a6c.png",
     "website": "https://getplutto.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/plutto",
@@ -24019,6 +24059,7 @@
     ],
     "founded": 2022,
     "partner": "Brad Flora",
+    "oneLiner": "Supply-chain risk management and compliance platform for Latin…",
     "sameAs": [
       "platanus-plutto"
     ],
@@ -24784,7 +24825,7 @@
   {
     "source": "yc",
     "name": "Omnistrate",
-    "description": "Build your control plane to deploy your product in your customer VPC…",
+    "description": "Omnistrate helps software companies to build their own private-label control plane to deliver your product as vendor-hosted SaaS, inside customer cloud accounts/VPCs/Kubernetes clusters, on-premises, in air-gapped environments, and through cloud marketplaces.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/428feb2a5e495458be88abd1793ebca289d4798b.png",
     "website": "http://www.omnistrate.com",
     "sourceUrl": "https://www.ycombinator.com/companies/omnistrate",
@@ -24839,6 +24880,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Build your control plane to deploy your product in your customer VPC…",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -27124,7 +27166,7 @@
   {
     "source": "yc",
     "name": "Celest",
-    "description": "The Vercel of Flutter",
+    "description": "The Vercel of Flutter. Celest is a backend-as-a-service for Flutter and Dart developers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/708de5f70d1c62cfdbd2dc173bb1fb905166fb19.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/celest",
@@ -27174,7 +27216,8 @@
     "id": "yc-celest",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "oneLiner": "The Vercel of Flutter"
   },
   {
     "source": "yc",
@@ -28452,7 +28495,7 @@
   {
     "source": "yc",
     "name": "Hyrex",
-    "description": "The COLD Task Framework",
+    "description": "The COLD Task Framework. Hyrex is a task orchestration framework that uses PostgreSQL (or Hyrex Cloud) as a durable task queue.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c33003b33c54f32f641d1dd6956b58f331c3842d.png",
     "website": "https://www.hyrex.io",
     "sourceUrl": "https://www.ycombinator.com/companies/hyrex",
@@ -28510,7 +28553,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "oneLiner": "The COLD Task Framework"
   },
   {
     "source": "yc",
@@ -28758,7 +28802,7 @@
   {
     "source": "yc",
     "name": "Thunder Compute",
-    "description": "The GPU cloud for agents",
+    "description": "Thunder Compute is the GPU cloud for agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2623539c5a9dddb54681db96f38cf2be0f9428d9.png",
     "website": "https://www.thundercompute.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thunder-compute",
@@ -28817,6 +28861,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Aaron Epstein",
+    "oneLiner": "The GPU cloud for agents",
     "openRoles": 1,
     "latestNews": {
       "title": "Thunder Compute raises $13M to squeeze more work out of idle GPUs - SiliconANGLE",
@@ -29541,7 +29586,7 @@
   {
     "source": "yc",
     "name": "Surge",
-    "description": "Stripe for telephony",
+    "description": "Surge is Stripe for telephony.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1f4a489f75647f08676e6de181d0f4d27016b18f.png",
     "website": "https://surge.app",
     "sourceUrl": "https://www.ycombinator.com/companies/surge",
@@ -29599,6 +29644,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "oneLiner": "Stripe for telephony",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@surge.app"
@@ -29843,7 +29889,7 @@
   {
     "source": "yc",
     "name": "Dexto",
-    "description": "AWS for AI Agents",
+    "description": "AWS for AI Agents. Dexto makes it easy for developers to integrate AI agents into any software application.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/151976ce07fb22bf59209dda8531a283a9eeda58.png",
     "website": "https://www.dexto.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/dexto",
@@ -29903,6 +29949,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "oneLiner": "AWS for AI Agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@dexto.ai"
@@ -30373,7 +30420,7 @@
   {
     "source": "yc",
     "name": "AfterQuery",
-    "description": "Applied research lab curating data solutions for foundation model…",
+    "description": "AfterQuery is an applied research lab curating data solutions for frontier foundation model development.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b63e52a3ec831660a5917dbb85f52cfd61f714e9.png",
     "website": "https://afterquery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/afterquery",
@@ -30432,6 +30479,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Applied research lab curating data solutions for foundation model…",
     "openRoles": 11,
     "latestNews": {
       "title": "AfterQuery Becomes YC’s Fastest Unicorn At $3.2 Billion",
@@ -32068,7 +32116,7 @@
   {
     "source": "yc",
     "name": "Playgent",
-    "description": "Sandboxes for AI agents",
+    "description": "Sandboxes for AI agents. Playgent provides infrastructure to create high-fidelity sandbox environments for AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ad8d62052816b9ab3349fc92ba2137b2b1edb02.png",
     "website": "https://useplaygent.com",
     "sourceUrl": "https://www.ycombinator.com/companies/playgent",
@@ -32126,6 +32174,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
+    "oneLiner": "Sandboxes for AI agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -33410,7 +33459,7 @@
   {
     "source": "yc",
     "name": "Hyperspell",
-    "description": "Your Company Brain",
+    "description": "Hyperspell is your Company Brain.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4149c6afc651c9770fc182e08dde776e24f88554.png",
     "website": "https://hyperspell.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hyperspell",
@@ -33468,6 +33517,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "oneLiner": "Your Company Brain",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -33919,7 +33969,7 @@
   {
     "source": "yc",
     "name": "Metorial",
-    "description": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
+    "description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP).",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7d6cf9656ff81c358bc8acc1f8b0221e2f963a06.png",
     "website": "https://metorial.com",
     "sourceUrl": "https://www.ycombinator.com/companies/metorial",
@@ -33983,6 +34033,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Andrew Miklas",
+    "oneLiner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
     "openRoles": 3,
     "latestNews": {
       "title": "The Top Startups To Watch From Y Combinator’s Fall 2025 Batch",
@@ -34191,7 +34242,7 @@
   {
     "source": "yc",
     "name": "Mantis",
-    "description": "Digital Twins of humans",
+    "description": "Digital Twins of humans. Mantis is a digital twin company that combines LLMs with high-fidelity physics simulations in order to convert rare and difficult-to-access human behavior data into predictive models.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d2b5bfa4fe3cce9bf181ad8d59612747b7903c6d.png",
     "website": "https://mantisbiotech.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/mantis",
@@ -34239,6 +34290,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Digital Twins of humans",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -34523,6 +34575,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
+    "oneLiner": "Inference research at the frontier. Faster, cheaper frontier models…",
     "latestNews": {
       "title": "MetalRT brings the first unified AI inference engine to Apple Silicon",
       "url": "https://www.msn.com/en-us/news/other/metalrt-brings-the-first-unified-ai-inference-engine-to-apple-silicon/ar-AA1YLTt1",
@@ -35154,7 +35207,7 @@
   {
     "source": "yc",
     "name": "Chamber",
-    "description": "Building the infra layer that makes fragmented GPU resources feel…",
+    "description": "Chamber puts your AI infrastructure on autopilot, and saves your machine learning engineers hours of manual effort.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a1fc77901b81373bfd2cdb4b4fd70816597bb561.png",
     "website": "https://www.usechamber.io",
     "sourceUrl": "https://www.ycombinator.com/companies/chamber",
@@ -35229,6 +35282,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
+    "oneLiner": "Building the infra layer that makes fragmented GPU resources feel…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -38160,7 +38214,7 @@
   {
     "source": "yc",
     "name": "Context.dev",
-    "description": "Web data API for agents",
+    "description": "Web data API for agents. Context.dev gives AI agents structured data from any website through a single API.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fe20b06c889ed9f1a1b7d9b0ecf522c8e057d68b.png",
     "website": "https://context.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/contextdev",
@@ -38207,6 +38261,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
+    "oneLiner": "Web data API for agents",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -38397,7 +38452,7 @@
   {
     "source": "yc",
     "name": "machine0",
-    "description": "AWS for Agents",
+    "description": "AWS for Agents. machine0 is a CLI for agent compute: `machine0 new mybox` gives your agent a full cloud VM, billed by the minute, from small up to 60 vCPU / 240 GB and 8×H100s.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0eb24a85015d2fd30115c143876496fed0a17210.png",
     "website": "https://machine0.io",
     "sourceUrl": "https://www.ycombinator.com/companies/machine0",
@@ -38444,13 +38499,14 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
+    "oneLiner": "AWS for Agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Click",
-    "description": "Managed Agents API",
+    "description": "Click is the Managed Agents API you can use with any model.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ed30d715c1d9c492a56975e2eb6c95ba888810e.png",
     "website": "https://www.useclick.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/click",
@@ -38500,6 +38556,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Harshita Arora",
+    "oneLiner": "Managed Agents API",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39120,7 +39177,7 @@
   {
     "source": "yc",
     "name": "OneCLI",
-    "description": "The vault for AI agents.",
+    "description": "OneCLI is the vault for AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e27780d9b15ce1d3fa816c41252545bb371d4ede.png",
     "website": "https://onecli.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/onecli",
@@ -39179,6 +39236,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
+    "oneLiner": "The vault for AI agents.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -39507,7 +39565,7 @@
   {
     "source": "yc",
     "name": "Runtime",
-    "description": "Agentic Robotics",
+    "description": "Agentic Robotics. Runtime is building a fast, reliable agentic robot brain that helps robots learn new tasks without fine-tuning.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/461a9d05728add7a3449b82167ac418e94d301eb.png",
     "website": "https://runtime.si/",
     "sourceUrl": "https://www.ycombinator.com/companies/runtime-si",
@@ -39574,6 +39632,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Aaron Epstein",
+    "oneLiner": "Agentic Robotics",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -39816,7 +39875,7 @@
   {
     "source": "yc",
     "name": "Orgo",
-    "description": "Computers for Agents",
+    "description": "Computers for Agents. Orgo is the simplest way to give your AI employees their own secure, persistent cloud computers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2e545998082b7c19d428d475144fca56ffb388bb.png",
     "website": "https://www.orgo.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/orgo",
@@ -39878,6 +39937,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Andrew Miklas",
+    "oneLiner": "Computers for Agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -40009,7 +40069,7 @@
   {
     "source": "yc",
     "name": "Aviern",
-    "description": "Unmanned cargo airplanes",
+    "description": "Aviern makes unmanned cargo airplanes for commercial operations and defense logistics.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/302621a8b92887e1cdfce4c15b8a8d39e2dcdddf.png",
     "website": "https://aviern.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/aviern",
@@ -40066,6 +40126,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
+    "oneLiner": "Unmanned cargo airplanes",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@aviern.com"

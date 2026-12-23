@@ -72,7 +72,9 @@
     "extra": {},
     "id": "yc-loom",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Dropbox",
+    "acquiredSource": "https://www.ycombinator.com/companies/loom"
   },
   {
     "source": "yc",
@@ -213,7 +215,7 @@
   {
     "source": "yc",
     "name": "Genius",
-    "description": "Music Intelligence",
+    "description": "Music Intelligence. Genius is the world's biggest encyclopedia of music.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22f70a1747582c2bb1d490082ec34e1607eca028.png",
     "website": "https://genius.com",
     "sourceUrl": "https://www.ycombinator.com/companies/genius",
@@ -263,12 +265,13 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2009,
+    "oneLiner": "Music Intelligence",
     "wikidata": "Q1009217"
   },
   {
     "source": "yc",
     "name": "Snapjoy",
-    "description": "Photo library.",
+    "description": "Photo library. Snapjoy is an online photo storage service that imports photos from anywhere and organizes them in a meaningful way.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://snapjoy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/snapjoy",
@@ -321,6 +324,7 @@
     "id": "yc-snapjoy",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Photo library.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -876,7 +880,10 @@
     "extra": {},
     "id": "yc-justspotted",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Google",
+    "acquiredYear": 2011,
+    "acquiredSource": "https://www.ycombinator.com/companies/justspotted"
   },
   {
     "source": "yc",
@@ -949,7 +956,7 @@
   {
     "source": "yc",
     "name": "Popcuts",
-    "description": "Popcuts is an online music store where fans participate in the…",
+    "description": "Popcuts is a unique online music store.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://popcuts.com",
     "sourceUrl": "https://www.ycombinator.com/companies/popcuts",
@@ -993,12 +1000,13 @@
     "extra": {},
     "id": "yc-popcuts",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Popcuts is an online music store where fans participate in the…"
   },
   {
     "source": "yc",
     "name": "Slinkset",
-    "description": "Votable lists",
+    "description": "Votable lists. Slinkset is a white label social news platform that allows anyone to start a social news site and integrate it into their own website.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://slinkset.com",
     "sourceUrl": "https://www.ycombinator.com/companies/slinkset",
@@ -1052,6 +1060,7 @@
     "id": "yc-slinkset",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Votable lists",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1101,12 +1110,15 @@
     "extra": {},
     "id": "yc-omnisio",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Google",
+    "acquiredYear": 2008,
+    "acquiredSource": "https://www.ycombinator.com/companies/omnisio"
   },
   {
     "source": "yc",
     "name": "Mixwit",
-    "description": "Online mixtape service (create and share mixtapes). Launched as part…",
+    "description": "Online mixtape service (create and share mixtapes). Mixwit describes itself as a combination of Slide and iTunes.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://cloud.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/mixwit",
@@ -1157,7 +1169,8 @@
     "extra": {},
     "id": "yc-mixwit",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Online mixtape service (create and share mixtapes). Launched as part…"
   },
   {
     "source": "yc",
@@ -1216,7 +1229,7 @@
   {
     "source": "yc",
     "name": "Reble",
-    "description": "P2P Music Sharing",
+    "description": "P2P Music Sharing. Reble offers a software download, only for windows, that allows users to stream music from your friends who also have installed Reble.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://reble.fm",
     "sourceUrl": "https://www.ycombinator.com/companies/reble",
@@ -1261,7 +1274,8 @@
     "id": "yc-reble",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2006
+    "founded": 2006,
+    "oneLiner": "P2P Music Sharing"
   },
   {
     "source": "yc",
@@ -1843,7 +1857,7 @@
   {
     "source": "yc",
     "name": "Streem",
-    "description": "Acquired by Box in June 2014. We built: (1) a native win/mac…",
+    "description": "Acquired by Box in June 2014. Streem (https://www.streem.com) offers unlimited cloud storage for your media.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2049850051a3ec57117c5b9047ec860b912f8bf6.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/streem",
@@ -1903,12 +1917,16 @@
     "id": "yc-streem",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "acquirer": "Box",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://www.ycombinator.com/companies/streem",
+    "oneLiner": "Acquired by Box in June 2014. We built: (1) a native win/mac…"
   },
   {
     "source": "yc",
     "name": "Framebase",
-    "description": "API for video.",
+    "description": "API for video. Framebase is programmatic video.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://framebase.io",
     "sourceUrl": "https://www.ycombinator.com/companies/framebase",
@@ -1979,6 +1997,7 @@
     "id": "yc-framebase",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "API for video.",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2099,7 +2118,7 @@
   {
     "source": "yc",
     "name": "Svbtle",
-    "description": "A publishing platform.",
+    "description": "A publishing platform designed to work the same way your brain does.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e95820162990dcc07b2965037e9232015b67bd64.png",
     "website": "https://svbtle.com",
     "sourceUrl": "https://www.ycombinator.com/companies/svbtle",
@@ -2144,6 +2163,7 @@
     "id": "yc-svbtle",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "A publishing platform.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2257,7 +2277,7 @@
   {
     "source": "yc",
     "name": "Women.com",
-    "description": "Quora/Cosmo for women",
+    "description": "Quora/Cosmo for women. We aim to support and promote women who are creating wonderful and beautiful things.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e4f8ed932c2e721ea98443339d0a57370a4299d5.png",
     "website": "http://women.com",
     "sourceUrl": "https://www.ycombinator.com/companies/women-com",
@@ -2299,12 +2319,13 @@
     "extra": {},
     "id": "yc-women-com",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Quora/Cosmo for women"
   },
   {
     "source": "yc",
     "name": "Tech in Asia",
-    "description": "Tech in Asia (YC W15) is the largest English-language technology…",
+    "description": "Tech in Asia (YC W15) is the largest English-language technology media company that focuses on Asia.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/054014714327c1ca4a89093ff488ef0e91f04649.png",
     "website": "http://techinasia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tech-in-asia",
@@ -2354,12 +2375,13 @@
     "id": "yc-tech-in-asia",
     "country": "Singapore",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "oneLiner": "Tech in Asia (YC W15) is the largest English-language technology…"
   },
   {
     "source": "yc",
     "name": "Replika",
-    "description": "Replika is an AI friend that you can talk to designed to make you…",
+    "description": "The company created Luka app, a new messenger with AI-powered chatbots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8bb8d74afb0e05a227b84f8652f03f05258ec34b.png",
     "website": "https://replika.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/replika",
@@ -2407,6 +2429,7 @@
     "id": "yc-replika",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Replika is an AI friend that you can talk to designed to make you…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "replika.com",
@@ -2431,7 +2454,7 @@
   {
     "source": "yc",
     "name": "Posthaven",
-    "description": "Blog site.",
+    "description": "Blog site. Posthaven is a importer for your Posterous blogs.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dadfd893cb8a2bb5204d99ca26213f9c31bc5378.png",
     "website": "http://posthaven.com",
     "sourceUrl": "https://www.ycombinator.com/companies/posthaven",
@@ -2476,13 +2499,14 @@
     "firstSeen": "2026-12-04",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Blog site.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Afrostream",
-    "description": "AFROSTREAM is Netflix for African-American and African content…",
+    "description": "Afrostream brings you the best black shows, films, web series and more, streaming online anytime, anywhere.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/23bac7bdf8fa6ab458a9ef96ac2eb95deda6eb0a.png",
     "website": "http://afrostream.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/afrostream",
@@ -2538,6 +2562,7 @@
     "country": "France",
     "alsoIn": [],
     "founded": 2015,
+    "oneLiner": "AFROSTREAM is Netflix for African-American and African content…",
     "rounds": [
       {
         "date": "2015-10-01",
@@ -2555,7 +2580,7 @@
   {
     "source": "yc",
     "name": "Shred Video",
-    "description": "Shred Video builds automated video & photo systems that allow…",
+    "description": "Shred Video, a new startup launching out of Y Combinator, allows users to take footage from their iPhone, GoPro or drone and simply match it with a song from the user’s iTunes library.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3d612516760a137f36f04de94b593835d2a101f5.png",
     "website": "https://shredvideo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shred-video",
@@ -2606,13 +2631,14 @@
     "id": "yc-shred-video",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Shred Video builds automated video & photo systems that allow…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Blitz Esports",
-    "description": "Blitz breaks down the complex world of esports and offers new…",
+    "description": "Blitz Esports is a tech and media startup focused on bridging the gap between esports fandom and personal gameplay.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://blitzesports.com",
     "sourceUrl": "https://www.ycombinator.com/companies/blitz-esports",
@@ -2664,7 +2690,8 @@
     "extra": {},
     "id": "yc-blitz-esports",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Blitz breaks down the complex world of esports and offers new…"
   },
   {
     "source": "yc",
@@ -2849,7 +2876,7 @@
   {
     "source": "yc",
     "name": "Breaker",
-    "description": "A podcast company.",
+    "description": "A podcast company. Breaker is a podcast listening and discovery application.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0de1ada3b980a4a08329c7a36f155e659b1b377c.png",
     "website": "https://www.breaker.audio",
     "sourceUrl": "https://www.ycombinator.com/companies/breaker",
@@ -2896,12 +2923,13 @@
     "id": "yc-breaker",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "oneLiner": "A podcast company."
   },
   {
     "source": "yc",
     "name": "Audm",
-    "description": "Audm is a subscription service providing mini-audiobooks —…",
+    "description": "Audm is a mobile app that turns long-form print journalism into professionally narrated digital audio.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/08af81b6a3d390826e292425721b229750993e4c.png",
     "website": "https://www.audm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/audm",
@@ -2954,6 +2982,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
+    "oneLiner": "Audm is a subscription service providing mini-audiobooks —…",
     "wikidata": "Q115136826"
   },
   {
@@ -3123,7 +3152,7 @@
   {
     "source": "yc",
     "name": "Evolve (makers of Podcast App & Rest)",
-    "description": "Rest is an AI sleep coach that helps you fix your sleep for good,…",
+    "description": "We're a YC W18 company with two products.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7f40763c81d68b874181ebfd712ca663ff02c577.png",
     "website": "https://getrest.app",
     "sourceUrl": "https://www.ycombinator.com/companies/evolve-makers-of-podcast-app-and-rest",
@@ -3177,7 +3206,8 @@
     "id": "yc-evolve-makers-of-podcast-app-rest",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "oneLiner": "Rest is an AI sleep coach that helps you fix your sleep for good,…"
   },
   {
     "source": "yc",
@@ -3294,7 +3324,7 @@
   {
     "source": "yc",
     "name": "OpenSea",
-    "description": "This isn't just a marketplace; we're shaping the future of digital…",
+    "description": "OpenSea is your home for trading everything onchain.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/be12a7a3bea106077960a6e544db5840291bb150.png",
     "website": "https://opensea.io",
     "sourceUrl": "https://www.ycombinator.com/companies/opensea",
@@ -3346,6 +3376,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "This isn't just a marketplace; we're shaping the future of digital…",
     "latestNews": {
       "title": "OpenSea launches NFT marketplace on Avalanche • TechCrunch",
       "url": "https://techcrunch.com/2022/10/11/opensea-launches-nft-marketplace-on-avalanche/",
@@ -3487,7 +3518,7 @@
   {
     "source": "yc",
     "name": "rct AI",
-    "description": "build AI NPCs",
+    "description": "build AI NPCs. rct AI is providing AI solutions to the game industry and building the true Metaverse with AI generated content.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c512748c3ff81d34f08d930a9b0d1edc1f08e8d5.png",
     "website": "http://rct.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/rct-studio",
@@ -3568,6 +3599,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "build AI NPCs",
     "latestNews": {
       "title": "AI-powered AAA Web3 game Delysium nets US$10M strategic funding | e27",
       "url": "https://e27.co/ai-powered-aaa-web3-game-delysium-nets-us10m-strategic-funding-20221107/",
@@ -3653,7 +3685,7 @@
   {
     "source": "yc",
     "name": "Pillar",
-    "description": "All-In-One Creator Store",
+    "description": "All-In-One Creator Store. Pillar is the all-in-one business platform for content creators and talent managers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cdaeb00321297594ea0ea51e4350a607c361c3c5.png",
     "website": "https://www.pillar.io",
     "sourceUrl": "https://www.ycombinator.com/companies/pillar-2",
@@ -3701,6 +3733,7 @@
     "id": "yc-pillar-pillar-io",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "All-In-One Creator Store",
     "openRoles": 1,
     "latestNews": {
       "title": "Pillar Emerges as a Dynamic Enabler of NIL | Sports Litigation Alert",
@@ -4967,7 +5000,7 @@
   {
     "source": "yc",
     "name": "Quest",
-    "description": "Audio career advice",
+    "description": "Audio career advice. Quest is a Q&A app where experts answer questions in short audio clips.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/827232df906ec6a636d71bc1ef5836dd4518ae2b.png",
     "website": "http://gaal.co/quest",
     "sourceUrl": "https://www.ycombinator.com/companies/quest",
@@ -5022,6 +5055,7 @@
     "country": "Netherlands",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "Audio career advice",
     "latestNews": {
       "title": "Say hello to Quest, the career Q&A audio app backed by Y Combinator",
       "url": "https://sifted.eu/articles/quest-audio-app/",
@@ -5832,7 +5866,7 @@
   {
     "source": "yc",
     "name": "Shortbread",
-    "description": "Read romance comics.",
+    "description": "Read romance comics. Shortbread app is Netflix for romance comics built by a team of women writers, artists and engineers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/078f1845141c235e73d8a7d865841150d50fcf92.png",
     "website": "https://www.shortbread.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/shortbread",
@@ -5891,6 +5925,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
+    "oneLiner": "Read romance comics.",
     "latestNews": {
       "title": "Our favorite startups from YC's Winter 2023 Demo Day — Part 1 | TechCrunch",
       "url": "https://techcrunch.com/2023/04/05/y-combinator-demo-day-favorites-part-one/",
@@ -5902,7 +5937,7 @@
   {
     "source": "yc",
     "name": "Decohere",
-    "description": "Real-time generative AI",
+    "description": "Decohere is building product and infrastructure for real-time generative AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c8b52d23619be197ec836547295f0d1ac0bf36b9.png",
     "website": "https://decohere.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/decohere",
@@ -5962,6 +5997,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
+    "oneLiner": "Real-time generative AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "decohere.co"
@@ -5969,7 +6005,7 @@
   {
     "source": "yc",
     "name": "Y/n",
-    "description": "Play your story",
+    "description": "Play your story. Y/n is the most entertaining app in the world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0e36b8395f7d2041a4dee857e320994716af5a66.png",
     "website": "https://yn.app",
     "sourceUrl": "https://www.ycombinator.com/companies/yn",
@@ -6027,6 +6063,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
+    "oneLiner": "Play your story",
     "openRoles": 2,
     "latestNews": {
       "title": "To Bring Socializing Back to Social Networks, Apps Try A.I. Imagery - The New York Times",
@@ -6039,7 +6076,7 @@
   {
     "source": "yc",
     "name": "Wuri",
-    "description": "App to read fiction stories as visual novels with images, videos,…",
+    "description": "Wuri is an app for reading fiction stories that transforms stories into visual novels having audio, images & video.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/da5827bd47852ceb65b1428cce6a5ed5fca36c18.png",
     "website": "https://www.wuri.in/",
     "sourceUrl": "https://www.ycombinator.com/companies/wuri",
@@ -6093,7 +6130,8 @@
     "country": "",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "oneLiner": "App to read fiction stories as visual novels with images, videos,…"
   },
   {
     "source": "yc",
@@ -6365,7 +6403,7 @@
   {
     "source": "yc",
     "name": "Treblo",
-    "description": "Create hit songs with AI",
+    "description": "Create hit songs with AI. Treblo is an AI music editor that turns prompts, lyrics, or melodies into full songs in any style.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/06f5522b7fa85084b0dbcbf4b215da1780123f6f.png",
     "website": "https://treblo.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/treblo",
@@ -6425,6 +6463,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Create hit songs with AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6699,7 +6738,7 @@
   {
     "source": "yc",
     "name": "Mosaic",
-    "description": "Frontier Video Agents",
+    "description": "Mosaic builds frontier video agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c8413f69be9e2f1c16114a6a958c34a98655042.png",
     "website": "https://mosaic.so",
     "sourceUrl": "https://www.ycombinator.com/companies/mosaic-2",
@@ -6757,6 +6796,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "oneLiner": "Frontier Video Agents",
     "openRoles": 1,
     "latestNews": {
       "title": "Mosaic Raises $3.8M to Build Video Editing Agents | Mosaic Blog",
@@ -6769,7 +6809,7 @@
   {
     "source": "yc",
     "name": "Kestroll",
-    "description": "AI video editor",
+    "description": "AI video editor with taste.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7a2c085f8445d928a1f0f379cb3bc64ffb604707.png",
     "website": "https://www.kestroll.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/kestroll",
@@ -6826,6 +6866,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Brad Flora",
+    "oneLiner": "AI video editor",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6957,7 +6998,7 @@
   {
     "source": "yc",
     "name": "Koyal",
-    "description": "The AI Film Company",
+    "description": "The AI Film Company. Koyal is an AI research lab purpose-built for filmmaking.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d6be5eec5520358437374d48ae33d4a26eadd56.png",
     "website": "https://koyal.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/koyal",
@@ -7016,6 +7057,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "The AI Film Company",
     "openRoles": 1,
     "latestNews": {
       "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
@@ -7303,7 +7345,7 @@
   {
     "source": "yc",
     "name": "YouArt",
-    "description": "Codex for creative team",
+    "description": "Codex for creative team. YouArt is your AI creative teammate that lives on your computer.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b7bf5ef49531e304338226fa7947782386f95b91.png",
     "website": "https://youart.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/youart",
@@ -7356,13 +7398,14 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
+    "oneLiner": "Codex for creative team",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Mochi",
-    "description": "Watch and create anime",
+    "description": "Watch and create anime. We're the #1 app for AI anime, where fans make the stories.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5a4ff579d9f8641bf83c3972b8109496f901b4ac.png",
     "website": "https://www.mochi.tv/",
     "sourceUrl": "https://www.ycombinator.com/companies/mochi",
@@ -7419,6 +7462,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "oneLiner": "Watch and create anime",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

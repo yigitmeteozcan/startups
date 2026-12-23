@@ -26,7 +26,7 @@ const EMPTY = new Set(`about access across advanced allow allows application app
   network offer offering offers online operator order organizations other people performance personal personalized platform platforms powered process product products provide provider provides providing quality quickly
   reduce right seamless service services simple single smart software solution solutions startup startups support system systems teams technologies technology their there these through today tools track
   transform turning unique united users using value where which while within without world would artificial machine company's company’s`.split(/\s+/));
-const about = (c) => new Set((M.fold(c.description || '').match(/[a-z]{5,}/g) || []).filter((w) => !EMPTY.has(w)).map((w) => w.slice(0, 7)));
+const about = (c) => new Set((M.fold(`${c.description || ''} ${c.oneLiner || ''}`).match(/[a-z]{5,}/g) || []).filter((w) => !EMPTY.has(w)).map((w) => w.slice(0, 7)));
 // How much two texts have in common: "quantum" says more than "analytics", so a
 // word counts for more the fewer startups use it (its information, in bits).
 function weigher(companies) {

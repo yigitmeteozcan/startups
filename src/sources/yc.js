@@ -7,6 +7,7 @@
 
 const { toArray, addHttps } = require('../normalize');
 const { fetchWithTimeout } = require('../http');
+const { cleanText } = require('../clean');
 
 const YC_URL =
   process.env.YC_API_URL ||
@@ -34,6 +35,51 @@ function ycStatus(s) {
   return ['active', 'inactive', 'acquired', 'public'].includes(v) ? v : '';
 }
 
+// YC cuts a one-liner after 70 characters ("We run background checks on businesses
+// using data from public records…"), and some are two words ("AI tooling"). The
+// company's own longer text says it in full: the first sentence there that is
+// about the company, after what the one-liner had already finished saying. No such
+// sentence: the one-liner stays as it is.
+const CUT = /\s*(?:\.\.\.|…)\s*$/;
+const flat = (v) => cleanText(v).replace(/\s+/g, ' ').trim();
+const bare = (v) => String(v || '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+const NO_END = /(?:\b(?:Inc|Ltd|Corp|Co|Dr|Mr|Mrs|Ms|St|vs|e\.g|i\.e|U\.S|U\.K|No|approx|etc)|\b\p{L})\.$/u;
+function sentences(text) {
+  const out = [];
+  let from = 0;
+  for (const m of text.matchAll(/[.!?](?=\s+["“(*]?[\p{Lu}\p{N}]|\s*$)/gu)) {
+    const s = text.slice(from, m.index + 1);
+    if (NO_END.test(s)) continue;
+    out.push(s.trim());
+    from = m.index + 1;
+  }
+  if (text.slice(from).trim()) out.push(text.slice(from).trim());
+  return out;
+}
+function describe(d) {
+  const one = flat(d.one_liner), name = bare(d.name);
+  const cut = CUT.test(one), empty = bare(one) === name;
+  if (!one || (!cut && !empty && one.length >= 25)) return d.one_liner || d.long_description || '';
+  const said = cut ? one.slice(0, one.search(CUT)) : one;
+  // The first two paragraphs that are texts, not headings or lines of links.
+  const long = cleanText(d.long_description).split('\n')
+    .map((p) => p.replace(/^[\s#*•-]+/, '').replace(/([a-z]{3}[.!?])(?=[A-Z][a-z])/g, '$1 ').replace(/\s+/g, ' ').trim())
+    .filter((p) => p.length >= 25 && /\s\S+\s\S+\s/.test(p) && !/https?:\/\/\S+$/.test(p) && !/[:?]$/.test(p)).slice(0, 2);
+  const lines = long.flatMap(sentences).slice(0, 4);
+  const own = (t) => bare(t).startsWith(name.slice(0, 12)) || /^(?:We(?:['’]re| are| have|['’]ve)? |At \S+, we |The company |Our (?:product|platform|software|app|technology|mission|team) )/.test(t);
+  const tells = (t) => !/\b(?:founded|started|based|headquartered|acquired|backed|raised|incorporated|graduated|excited|passionate|believe|love|founders?|hiring|dream|worked|graduate|announced|this problem)\b/i.test(t);
+  const best = lines.find((t) => t.length >= 25 && t.length <= 260 && bare(said).length > 12 && bare(t).startsWith(bare(said))) ||
+    lines.find((t) => t.length >= 25 && t.length <= 260 && own(t) && tells(t));
+  if (!best) return d.one_liner;
+  if (empty || (bare(said).length > 12 && bare(best).startsWith(bare(said)))) return best;
+  // "Real estate data visualization.  Sold to Trulia Dec…": the first half is whole.
+  const whole = cut ? (/^.*[.!?](?=\s)/.exec(said) || [''])[0] : said.replace(/[\s.]+$/, '') + (/[!?]$/.test(said) ? '' : '.');
+  return whole && !bare(best).includes(bare(whole)) ? `${whole} ${best}` : best;
+}
+
+// The one-liner itself, where the description is no longer just that.
+const oneLiner = (d) => (d.one_liner && describe(d) !== d.one_liner ? { oneLiner: flat(d.one_liner) } : {});
+
 function normalizeYc(d) {
   const tags = [...new Set([...toArray(d.industries), ...toArray(d.tags)])];
   const batch = d.batch && d.batch !== 'Unspecified' ? d.batch : '';
@@ -41,7 +87,8 @@ function normalizeYc(d) {
   return {
     source: 'yc',
     name: d.name || '',
-    description: d.one_liner || d.long_description || '',
+    description: describe(d),
+    ...oneLiner(d),
     logo: absoluteLogo(d.small_logo_thumb_url || ''),
     website: addHttps(d.website || ''),
     // The company's page on ycombinator.com (founders are read from it).
@@ -93,4 +140,4 @@ async function fetchYc({ url = YC_URL } = {}) {
   return raw.map(normalizeYc);
 }
 
-module.exports = { fetchYc, normalizeYc, absoluteLogo, ycStatus, YC_URL };
+module.exports = { fetchYc, normalizeYc, absoluteLogo, ycStatus, YC_URL, describe };

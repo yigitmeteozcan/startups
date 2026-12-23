@@ -229,7 +229,7 @@
   function once(companies) {
     const seen = new Set();
     return companies.filter((c) => {
-      if (c.notStartup) return false; // a bank or a law firm that supports the accelerator
+      if (c.notStartup) return false; // a bank that supports the accelerator, a venture fund
       for (const id of c.sameAs || []) if (id !== c.id && !seen.has(c.id)) seen.add(id);
       return !seen.has(c.id);
     });

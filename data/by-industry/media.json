@@ -72,7 +72,9 @@
     "extra": {},
     "id": "yc-loom",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Dropbox",
+    "acquiredSource": "https://www.ycombinator.com/companies/loom"
   },
   {
     "source": "yc",
@@ -263,7 +265,7 @@
   {
     "source": "yc",
     "name": "LaunchHear",
-    "description": "LaunchHear was a startup attempting to make PR scale in the same way…",
+    "description": "LaunchHear is a way for bloggers to get early review copies of new products.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/launchhear",
@@ -315,12 +317,13 @@
     "extra": {},
     "id": "yc-launchhear",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "LaunchHear was a startup attempting to make PR scale in the same way…"
   },
   {
     "source": "yc",
     "name": "Slinkset",
-    "description": "Votable lists",
+    "description": "Votable lists. Slinkset is a white label social news platform that allows anyone to start a social news site and integrate it into their own website.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://slinkset.com",
     "sourceUrl": "https://www.ycombinator.com/companies/slinkset",
@@ -374,6 +377,7 @@
     "id": "yc-slinkset",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Votable lists",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -423,7 +427,10 @@
     "extra": {},
     "id": "yc-omnisio",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Google",
+    "acquiredYear": 2008,
+    "acquiredSource": "https://www.ycombinator.com/companies/omnisio"
   },
   {
     "source": "yc",
@@ -602,7 +609,7 @@
   {
     "source": "yc",
     "name": "Svbtle",
-    "description": "A publishing platform.",
+    "description": "A publishing platform designed to work the same way your brain does.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e95820162990dcc07b2965037e9232015b67bd64.png",
     "website": "https://svbtle.com",
     "sourceUrl": "https://www.ycombinator.com/companies/svbtle",
@@ -647,6 +654,7 @@
     "id": "yc-svbtle",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "A publishing platform.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -698,7 +706,9 @@
     "id": "yc-vidpresso",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "acquirer": "Facebook",
+    "acquiredSource": "https://www.ycombinator.com/companies/vidpresso"
   },
   {
     "source": "yc",
@@ -754,7 +764,7 @@
   {
     "source": "yc",
     "name": "Tech in Asia",
-    "description": "Tech in Asia (YC W15) is the largest English-language technology…",
+    "description": "Tech in Asia (YC W15) is the largest English-language technology media company that focuses on Asia.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/054014714327c1ca4a89093ff488ef0e91f04649.png",
     "website": "http://techinasia.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tech-in-asia",
@@ -804,12 +814,13 @@
     "id": "yc-tech-in-asia",
     "country": "Singapore",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "oneLiner": "Tech in Asia (YC W15) is the largest English-language technology…"
   },
   {
     "source": "yc",
     "name": "Blitz Esports",
-    "description": "Blitz breaks down the complex world of esports and offers new…",
+    "description": "Blitz Esports is a tech and media startup focused on bridging the gap between esports fandom and personal gameplay.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://blitzesports.com",
     "sourceUrl": "https://www.ycombinator.com/companies/blitz-esports",
@@ -861,7 +872,8 @@
     "extra": {},
     "id": "yc-blitz-esports",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Blitz breaks down the complex world of esports and offers new…"
   },
   {
     "source": "yc",
@@ -1003,7 +1015,7 @@
   {
     "source": "yc",
     "name": "Breaker",
-    "description": "A podcast company.",
+    "description": "A podcast company. Breaker is a podcast listening and discovery application.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0de1ada3b980a4a08329c7a36f155e659b1b377c.png",
     "website": "https://www.breaker.audio",
     "sourceUrl": "https://www.ycombinator.com/companies/breaker",
@@ -1050,12 +1062,13 @@
     "id": "yc-breaker",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2016
+    "founded": 2016,
+    "oneLiner": "A podcast company."
   },
   {
     "source": "yc",
     "name": "Audm",
-    "description": "Audm is a subscription service providing mini-audiobooks —…",
+    "description": "Audm is a mobile app that turns long-form print journalism into professionally narrated digital audio.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/08af81b6a3d390826e292425721b229750993e4c.png",
     "website": "https://www.audm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/audm",
@@ -1108,6 +1121,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
+    "oneLiner": "Audm is a subscription service providing mini-audiobooks —…",
     "wikidata": "Q115136826"
   },
   {
@@ -1916,7 +1930,7 @@
   {
     "source": "yc",
     "name": "Shortbread",
-    "description": "Read romance comics.",
+    "description": "Read romance comics. Shortbread app is Netflix for romance comics built by a team of women writers, artists and engineers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/078f1845141c235e73d8a7d865841150d50fcf92.png",
     "website": "https://www.shortbread.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/shortbread",
@@ -1975,6 +1989,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
+    "oneLiner": "Read romance comics.",
     "latestNews": {
       "title": "Our favorite startups from YC's Winter 2023 Demo Day — Part 1 | TechCrunch",
       "url": "https://techcrunch.com/2023/04/05/y-combinator-demo-day-favorites-part-one/",
@@ -2478,7 +2493,7 @@
   {
     "source": "yc",
     "name": "Koyal",
-    "description": "The AI Film Company",
+    "description": "The AI Film Company. Koyal is an AI research lab purpose-built for filmmaking.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0d6be5eec5520358437374d48ae33d4a26eadd56.png",
     "website": "https://koyal.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/koyal",
@@ -2537,6 +2552,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "The AI Film Company",
     "openRoles": 1,
     "latestNews": {
       "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",

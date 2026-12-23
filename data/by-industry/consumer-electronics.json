@@ -50,7 +50,7 @@
   {
     "source": "yc",
     "name": "Pebble",
-    "description": "Watch that helps you get shit done and limit the mayhem of…",
+    "description": "Pebble is a customizable watch.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://getpebble.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pebble",
@@ -96,6 +96,7 @@
     "id": "yc-pebble",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Watch that helps you get shit done and limit the mayhem of…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "store.google.com"
@@ -103,7 +104,7 @@
   {
     "source": "yc",
     "name": "Leftronic",
-    "description": "Business dashboards",
+    "description": "Leftronic business dashboards retrieve a company's metrics from popular services such as Google Analytics, Twitter, Zendesk and others, as well as receive custom metrics through a super-simple API.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/leftronic",
@@ -160,7 +161,8 @@
     "extra": {},
     "id": "yc-leftronic",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Business dashboards"
   },
   {
     "source": "yc",
@@ -989,7 +991,7 @@
   {
     "source": "yc",
     "name": "Bluesmart",
-    "description": "Bluesmart makes smart luggage powered by an app to empower people to…",
+    "description": "Bluesmart is a global travel company that became famous for creating the world's first smart connected luggage.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://bluesmart.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bluesmart",
@@ -1032,12 +1034,13 @@
     "extra": {},
     "id": "yc-bluesmart",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Bluesmart makes smart luggage powered by an app to empower people to…"
   },
   {
     "source": "yc",
     "name": "Vanhawks",
-    "description": "We are making the smart carbon fibre commuting bike and platform for…",
+    "description": "Our product is the Valour, a connected, carbon fibre, commuter bicycle with built in GPS, blind-spot sensors, integrated front and back lights, and more.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://vanhawks.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vanhawks",
@@ -1093,7 +1096,8 @@
     "extra": {},
     "id": "yc-vanhawks",
     "country": "Canada",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "We are making the smart carbon fibre commuting bike and platform for…"
   },
   {
     "source": "yc",
@@ -1239,7 +1243,7 @@
   {
     "source": "yc",
     "name": "Magic Instruments",
-    "description": "Magic Instruments makes a high-tech guitar that is easier and more…",
+    "description": "Magic Instruments (YC W2016 and Highway1 F2015) is the maker of the MI Guitar.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/magic-instruments",
@@ -1299,12 +1303,13 @@
     "extra": {},
     "id": "yc-magic-instruments",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Magic Instruments makes a high-tech guitar that is easier and more…"
   },
   {
     "source": "yc",
     "name": "Petcube",
-    "description": "Petcube is on the mission to improve lives of pets and pet owners…",
+    "description": "Petcube is a company reimagining pet care, and using technology to keep people connected with their pets.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4465bafb8a4cbc6c32c43f81430c3a0b42fecf0f.png",
     "website": "http://petcube.com",
     "sourceUrl": "https://www.ycombinator.com/companies/petcube",
@@ -1365,6 +1370,7 @@
       "sosv"
     ],
     "founded": 2012,
+    "oneLiner": "Petcube is on the mission to improve lives of pets and pet owners…",
     "sameAs": [
       "sosv-petcube"
     ],
@@ -1655,6 +1661,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "Oura",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://www.ycombinator.com/companies/proxy",
     "latestNews": {
       "title": "ŌURA ring make to buy Digital Identity Startup Proxy",
       "url": "https://www.bloomberg.com/news/articles/2023-05-09/oura-ring-maker-to-buy-digital-identification-startup-proxy",
@@ -1721,7 +1730,7 @@
   {
     "source": "yc",
     "name": "Fat Llama",
-    "description": "Fat Llama is the first fully insured peer-to-peer rental marketplace.…",
+    "description": "Fat Llama is a peer-to-peer rental marketplace which allows people to rent spare items to others nearby, fully insured.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cacf8d9bcbb73491020dec66593dc1caf7a26073.png",
     "website": "https://fatllama.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fat-llama",
@@ -1783,6 +1792,7 @@
     "country": "United Kingdom",
     "acquirer": "Hygglo",
     "alsoIn": [],
+    "oneLiner": "Fat Llama is the first fully insured peer-to-peer rental marketplace.…",
     "latestNews": {
       "title": "‘A cricket bat to the face’: The story of one startup’s 'gruelling' road to acquisition | Sifted",
       "url": "https://sifted.eu/articles/fat-llama-acquisition/",
@@ -1795,7 +1805,7 @@
   {
     "source": "yc",
     "name": "KubeSail",
-    "description": "The Self-Hosting Company",
+    "description": "The Self-Hosting Company. KubeSail is the home hosting company.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c2e3a8f4929a9f756478ae9c2bd3b24c02489411.png",
     "website": "https://kubesail.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kubesail",
@@ -1852,6 +1862,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "The Self-Hosting Company",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2344,7 +2355,7 @@
   {
     "source": "yc",
     "name": "Innate",
-    "description": "Personal AI Robots",
+    "description": "We make personal AI robots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/374e6b2cd282f5fe31c64fcc82aaebb3105153c9.png",
     "website": "https://innate.bot",
     "sourceUrl": "https://www.ycombinator.com/companies/innate",
@@ -2401,6 +2412,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "Personal AI Robots",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

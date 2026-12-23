@@ -176,7 +176,7 @@
   {
     "source": "yc",
     "name": "LeadGenius",
-    "description": "LeadGenius is an account-based marketing and lead generation…",
+    "description": "LeadGenius is the most efficient way to equip sales and marketing teams with custom B2B lead data at scale.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://leadgenius.com",
     "sourceUrl": "https://www.ycombinator.com/companies/leadgenius",
@@ -249,6 +249,7 @@
     "alsoIn": [
       "500"
     ],
+    "oneLiner": "LeadGenius is an account-based marketing and lead generation…",
     "sameAs": [
       "500-leadgenius"
     ],
@@ -446,7 +447,7 @@
   {
     "source": "yc",
     "name": "Partnered",
-    "description": "Partnered is a digital platform automating business development…",
+    "description": "Partnered is the exclusive digital network connecting leading brands and emerging tech companies.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/partnered",
@@ -513,12 +514,13 @@
     "extra": {},
     "id": "yc-partnered",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Partnered is a digital platform automating business development…"
   },
   {
     "source": "yc",
     "name": "Mattermark",
-    "description": "Big Data Meets Startup Investing\r\n\r\nThe best tool for tracking and…",
+    "description": "Mattermark collects and organizes comprehensive information on the world’s fastest growing companies.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mattermark.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mattermark",
@@ -584,6 +586,7 @@
     "alsoIn": [
       "500"
     ],
+    "oneLiner": "Big Data Meets Startup Investing The best tool for tracking and…",
     "sameAs": [
       "500-referly"
     ]
@@ -725,7 +728,7 @@
   {
     "source": "yc",
     "name": "Next Caller",
-    "description": "Next Caller creates a positive customer experience through real-time…",
+    "description": "We create a positive customer experience through real time call verification technology.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://nextcaller.com",
     "sourceUrl": "https://www.ycombinator.com/companies/next-caller",
@@ -767,6 +770,7 @@
     "country": "United States",
     "acquirer": "Pindrop",
     "alsoIn": [],
+    "oneLiner": "Next Caller creates a positive customer experience through real-time…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "pindrop.com"
@@ -774,7 +778,7 @@
   {
     "source": "yc",
     "name": "StackLead",
-    "description": "Lead intelligence as a service. We want to be your personal lead…",
+    "description": "Lead intelligence as a service. StackLead automatically analyzes sales leads.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://stacklead.com",
     "sourceUrl": "https://www.ycombinator.com/companies/stacklead",
@@ -826,12 +830,13 @@
     "extra": {},
     "id": "yc-stacklead",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Lead intelligence as a service. We want to be your personal lead…"
   },
   {
     "source": "yc",
     "name": "PersistIQ",
-    "description": "PersistIQ is a free email automation platform to send a small batch…",
+    "description": "PersistIQ is a free email automation platform to send a small batch of personalized emails.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6ac43c20fc7f26776b3ffae37509dfecb60b9ef2.png",
     "website": "http://www.persistiq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/persistiq",
@@ -884,6 +889,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
+    "oneLiner": "PersistIQ is a free email automation platform to send a small batch…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1277,7 +1283,7 @@
   {
     "source": "yc",
     "name": "Elucify",
-    "description": "Elucify is an API that plugs into your CRM which automatically cleans…",
+    "description": "Elucify believes that good data is the foundation of effective sales organizations.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/elucify",
@@ -1293,11 +1299,11 @@
     "programSlugs": [
       "yc-winter-2016"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "status": "inactive",
+    "status": "acquired",
     "teamSize": 11,
     "isHiring": false,
     "stage": "Early",
@@ -1332,7 +1338,11 @@
     "id": "yc-elucify",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "acquirer": "Circleback",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://www.ycombinator.com/companies/elucify",
+    "oneLiner": "Elucify is an API that plugs into your CRM which automatically cleans…"
   },
   {
     "source": "yc",
@@ -1389,7 +1399,7 @@
   {
     "source": "yc",
     "name": "Nova",
-    "description": "Nova puts the power of AI to work for you, enabling a more continuous…",
+    "description": "Nova helps sellers focus their time where it will have the greatest impact, by identifying next best actions across the entire pipeline.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e5b5f4f9cecde6a25ed38c833a80f9949aae6575.png",
     "website": "http://www.nova.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/nova",
@@ -1437,13 +1447,14 @@
     "id": "yc-nova-nova-ai",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Nova puts the power of AI to work for you, enabling a more continuous…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Saleswhale",
-    "description": "Saleswhale is an automated sales assistant that follows up with your…",
+    "description": "Saleswhale is an AI Sales Assistant that scales lead qualification via two-way email conversation.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f3e1d2e189bfe1bf79821761ab3019c3f1921ff3.png",
     "website": "https://www.saleswhale.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/saleswhale",
@@ -1500,6 +1511,7 @@
     "id": "yc-saleswhale",
     "country": "Singapore",
     "alsoIn": [],
+    "oneLiner": "Saleswhale is an automated sales assistant that follows up with your…",
     "latestNews": {
       "title": "Saleswhale + 6sense: Our next play begins",
       "url": "https://blog.saleswhale.com/saleswhale-6sense-our-next-play-begins",
@@ -1679,7 +1691,7 @@
   {
     "source": "yc",
     "name": "Scribe",
-    "description": "Scribe is an AI based Sales Development Representative that you can…",
+    "description": "Scribe is an AI-Powered Sales Assistant for your inside sales team, that you can hire in <10 minutes.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://tryscribe.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/scribe",
@@ -1732,6 +1744,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2016,
+    "oneLiner": "Scribe is an AI based Sales Development Representative that you can…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2195,7 +2208,9 @@
     "id": "yc-hatch",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "acquirer": "Yelp",
+    "acquiredSource": "https://www.ycombinator.com/companies/hatch"
   },
   {
     "source": "yc",
@@ -3098,6 +3113,9 @@
     ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "acquirer": "HubSpot",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.ycombinator.com/companies/warmly",
     "sameAs": [
       "techstars-warmly"
     ],
@@ -3302,7 +3320,7 @@
   {
     "source": "yc",
     "name": "Vogent",
-    "description": "Build Voice AI Agents",
+    "description": "Build Voice AI Agents. Vogent is an all-in-one platform for building voice agents by using intelligent building blocks, including IVR detection models, custom phone-ready LLMs, drag-and-drop conversational flow builders, and more.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b16347eb61c894b16643b846e1734b737dee7d65.png",
     "website": "https://vogent.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/vogent",
@@ -3363,7 +3381,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "partner": "Diana Hu"
+    "partner": "Diana Hu",
+    "oneLiner": "Build Voice AI Agents"
   },
   {
     "source": "yc",
@@ -3532,6 +3551,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "MindTickle",
+    "acquiredSource": "https://www.ycombinator.com/companies/enable-us",
     "latestNews": {
       "title": "Mindtickle Announces Acquisition of Enable Us to Combine Sales and Buyer Enablement in One Platform | Mindtickle",
       "url": "https://www.mindtickle.com/news/mindtickle-announces-acquisition-of-enable-us-to-combine-sales-and-buyer-enablement-in-one-platform/",
@@ -5211,7 +5232,7 @@
   {
     "source": "yc",
     "name": "Kular",
-    "description": "AI Lead Generator",
+    "description": "Kular is an AI Lead Generator, generating leads for busy professionals and business owners and only charging for results.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c20d11e986368dc6d97c924d4d62583ec9585a01.png",
     "website": "https://www.kular.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/kular",
@@ -5263,6 +5284,7 @@
     ],
     "founded": 2021,
     "partner": "Harj Taggar",
+    "oneLiner": "AI Lead Generator",
     "sameAs": [
       "ef-kular"
     ]
@@ -5807,7 +5829,7 @@
   {
     "source": "yc",
     "name": "Impractical",
-    "description": "Your autonomous motion designer that turns every feature into a…",
+    "description": "Impractical is your team's autonomous motion designer - trained off of hours of motion design courses, examples - built to ship stunning videos while your team ships features.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/496a25e4233f08a9c98a89b4cb57a9e0a977427e.png",
     "website": "https://impractical.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/impractical",
@@ -5867,6 +5889,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "oneLiner": "Your autonomous motion designer that turns every feature into a…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "team@impractical.ai"
@@ -6139,7 +6162,7 @@
   {
     "source": "yc",
     "name": "Manatee",
-    "description": "DocSend for demos.",
+    "description": "DocSend for demos. We let you see everything about how prospects interact with your demos, then convert them into paying customers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0a9a0e0f91f37996c715485c30911b32768c3466.png",
     "website": "https://www.trymanatee.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/manatee",
@@ -6197,6 +6220,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Brad Flora",
+    "oneLiner": "DocSend for demos.",
     "latestNews": {
       "title": "Manatee Joins Forces with Navattic",
       "url": "https://www.navattic.com/blog/manatee-joins-navattic",
@@ -7701,7 +7725,7 @@
   {
     "source": "yc",
     "name": "Surface Labs",
-    "description": "We deploy agent teams that run critical business operations on your…",
+    "description": "Surface Labs is an applied AI lab that enables autonomous companies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d1c735d9ba6a64fce2c94cba6690c524ea7f778.png",
     "website": "https://withsurface.com",
     "sourceUrl": "https://www.ycombinator.com/companies/surface-labs",
@@ -7760,6 +7784,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Garry Tan",
+    "oneLiner": "We deploy agent teams that run critical business operations on your…",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7767,7 +7792,7 @@
   {
     "source": "yc",
     "name": "Sendblue",
-    "description": "iMessage for Sales",
+    "description": "iMessage for Sales. Sendblue provides businesses with virtual iMessage lines to text prospects and nurture leads.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c34e2e7cee5cb8a890e2123c1f9f8621bd9f7e45.png",
     "website": "https://www.sendblue.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sendblue",
@@ -7822,6 +7847,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Pete Koomen",
+    "oneLiner": "iMessage for Sales",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -7968,7 +7994,7 @@
   {
     "source": "yc",
     "name": "Cargo",
-    "description": "Build your GTM workforce",
+    "description": "Build your GTM workforce. We’re redefining how teams execute GTM by making them leaner, faster and engineer-driven.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d0d8cb5eeb1f59caf6bbe0cc250f3653dd62358d.png",
     "website": "https://getcargo.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cargo",
@@ -8022,6 +8048,7 @@
     ],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "Build your GTM workforce",
     "sameAs": [
       "plugandplay-cargo"
     ],
@@ -8534,7 +8561,7 @@
   {
     "source": "yc",
     "name": "Meticulate",
-    "description": "Indexing the physical world for AI agents, starting with industrial…",
+    "description": "Meticulate is building a continuously updated knowledge graph of the physical world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c3761b435e24919662b3cb0d2c5381a1f5398ba3.png",
     "website": "https://meticulate.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/meticulate",
@@ -8587,6 +8614,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "oneLiner": "Indexing the physical world for AI agents, starting with industrial…",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -9376,7 +9404,7 @@
   {
     "source": "yc",
     "name": "Simple AI",
-    "description": "AI voice that sells",
+    "description": "Simple AI is building AI voice that sells.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bdc2c60d479b7ebde0f22e07c40db2956ad5ff6c.png",
     "website": "https://www.usesimple.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/simple-ai",
@@ -9435,6 +9463,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Diana Hu",
+    "oneLiner": "AI voice that sells",
     "openRoles": 9,
     "latestNews": {
       "title": "This AI Startup Is Taking Over Phone Sales",
@@ -9517,7 +9546,7 @@
   {
     "source": "yc",
     "name": "Unusual",
-    "description": "Win your AI audience",
+    "description": "Win your AI audience. Unusual is a research-driven growth consultancy that helps companies build a program to win AI recommendations at scale.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png",
     "website": "https://unusual.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/unusual",
@@ -9574,6 +9603,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "oneLiner": "Win your AI audience",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -10243,7 +10273,7 @@
   {
     "source": "yc",
     "name": "Fuse AI",
-    "description": "Agentic Sales Platform",
+    "description": "Agentic Sales Platform. FuseAI is the AI-native sales platform for modern revenue teams.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3867f5ddc00eb6796cf0b3718c7f1e735656fe4b.png",
     "website": "https://fuseai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/fuse-ai",
@@ -10298,6 +10328,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "oneLiner": "Agentic Sales Platform",
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -12296,7 +12327,7 @@
   {
     "source": "yc",
     "name": "Frontrunner",
-    "description": "Infra + agents for GTM",
+    "description": "Infra + agents for GTM. Frontrunner is infrastructure for GTM agents, powered by our demand index that identifies who needs a product, when, and why.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a9d85abe63d98ee4de2bf8d852d5f9cf4ad82e21.png",
     "website": "https://usefr.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/frontrunner",
@@ -12351,6 +12382,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
+    "oneLiner": "Infra + agents for GTM",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@usefr.com"

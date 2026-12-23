@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 29,456 startups funded by the world's top accelerators.</b><br>
+  <b>The free, open API for 29,448 startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · EIC Accelerator<br>
   JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. Refreshed daily. No key, no rate limits.
@@ -104,7 +104,7 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 
 | Accelerator | Companies | Exits | Exit rate | Unicorns | Countries | Top country | Years | Founder profiles |
 |---|--:|--:|--:|--:|--:|---|---|--:|
-| [Y Combinator](https://www.ycombinator.com/companies) | 6,469 | 900 | 13.9% | 117 | 85 | United States | 2005–2027 | 12,230 |
+| [Y Combinator](https://www.ycombinator.com/companies) | 6,469 | 906 | 14.0% | 117 | 85 | United States | 2005–2027 | 12,230 |
 | [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | 573 | 10.1% | 53 | 76 | Japan | — | 0 |
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | 659 | 12.7% | 27 | 83 | United States | 2007–2026 | 0 |
 | [500 Global](https://500.co/portfolio) | 2,244 | 697 | 31.1% | 19 | 77 | United States | 2009–2026 | 5,220 |
@@ -125,11 +125,11 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | 0 | 0.0% | 0 | 2 | Turkey | — | 0 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | 2 | 1.0% | 1 | 11 | Singapore | 2020–2026 | 0 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 196 |
-| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 0 | 0.0% | 1 | 12 | India | — | 330 |
+| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 1 | 0.7% | 1 | 12 | India | — | 330 |
 | [Astana Hub](https://astanahub.com/en/) | 122 | 0 | 0.0% | 0 | 11 | Kazakhstan | 2022–2026 | 0 |
 | [Founder Institute](https://fi.co/graduates) | 101 | 20 | 19.8% | 2 | 33 | United States | — | 119 |
 | [Platanus](https://platan.us/portafolio) | 93 | 0 | 0.0% | 0 | 10 | Chile | 2020–2025 | 0 |
-| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | 0 | 0.0% | 0 | 16 | Nigeria | — | 0 |
+| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | 3 | 4.8% | 0 | 16 | Nigeria | — | 0 |
 | [Village Global](https://www.villageglobal.com/portfolio) | 54 | 2 | 3.7% | 1 | 6 | United States | — | 24 |
 | [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | 1 | 3.4% | 0 | 6 | United Kingdom | — | 0 |
 | [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | 0 | 0.0% | 1 | 3 | Chile | — | 8 |
@@ -140,11 +140,11 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-23**
 
-- **29,456** startups across **29** portfolio sources, in 31,268 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **29,448** startups across **29** portfolio sources, in 31,268 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **688** accelerator programs / cohorts
 - **709** industry verticals
 - **126** countries · **104** world regions, across **31** cohort years
-- 🦄 **200** unicorns · 💰 **2,972** exits · 🌱 **29** B Corps · 👤 **23,975** founder profiles
+- 🦄 **200** unicorns · 💰 **2,979** exits · 🌱 **29** B Corps · 👤 **23,975** founder profiles
 - 📦 **192** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
@@ -2198,7 +2198,8 @@ Each company is an object with the following fields:
 | `websiteFrom` | string | Id of the startup’s other record that lists its website; it is repeated here |
 | `websiteVia` | string | Who told us the website, where no portfolio names one: `Tech.eu`, from the funding round of the company with the same name, country and work |
 | `countryVia` | string | `website`: no portfolio says the country, the startup's own home page does (its postal address, registration or phone number); `grant`: it won a US government grant that only goes to companies there; `fda`: its address on a device cleared by the FDA; `Wikidata` |
-| `notStartup` | string | `partner`: a bank, law firm or investor that supports the accelerator and stands in the same list. Not counted as a startup |
+| `oneLiner` | string | What the company wrote in YC's one-line field, where that is cut off or only a few words and `description` comes from its longer text |
+| `notStartup` | string | `partner`: a bank, law firm or investor that supports the accelerator and stands in the same list. `fund`: a venture fund among the investments. Neither is counted as a startup |
 | `teamNotes` | string[] | Lines a source listed as founders that aren’t people |
 | `social` | object | `linkedin`, `twitter`, `facebook`, `crunchbase`, `github` URLs. `post`: a post about it (often its launch), `person`: a founder's profile, where the portfolio links to one of those instead of the company's page |
 | `alsoIn` | string[] | Other portfolios the same company is in |

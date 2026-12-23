@@ -1096,6 +1096,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2009,
+    "acquirer": "Google",
+    "acquiredYear": 2013,
+    "acquiredSource": "https://www.ycombinator.com/companies/bump",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1149,6 +1152,9 @@
       "500"
     ],
     "founded": 2008,
+    "acquirer": "JPMorgan Chase",
+    "acquiredYear": 2018,
+    "acquiredSource": "https://www.ycombinator.com/companies/wepay",
     "sameAs": [
       "500-wepay"
     ],
@@ -1161,7 +1167,7 @@
   {
     "source": "yc",
     "name": "Directed Edge",
-    "description": "Product recommendations.",
+    "description": "Product recommendations. Directed Edge delivers Amazon-like \"People who bought this also bought...\" and \"We think you'd also like\"-style recommendations to other sites, using existing data being collected such as purchase or click histories.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://directededge.com",
     "sourceUrl": "https://www.ycombinator.com/companies/directed-edge",
@@ -1207,6 +1213,7 @@
     "id": "yc-directed-edge",
     "country": "Germany",
     "alsoIn": [],
+    "oneLiner": "Product recommendations.",
     "rounds": [
       {
         "date": "2009-06-01",
@@ -1656,7 +1663,7 @@
   {
     "source": "yc",
     "name": "Fanchatter",
-    "description": "FanChatter aggregates, amplifies and empowers fan content on every…",
+    "description": "FanChatter fuels your fans so they can promote you better than any ad ever could.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://fanchatter.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fanchatter",
@@ -1714,7 +1721,8 @@
     "extra": {},
     "id": "yc-fanchatter",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "FanChatter aggregates, amplifies and empowers fan content on every…"
   },
   {
     "source": "yc",
@@ -2019,7 +2027,7 @@
   {
     "source": "yc",
     "name": "Lingt",
-    "description": "Lingt provided a web-based platform for learning languages leveraging…",
+    "description": "Lingt empowers teachers to speak more with their students.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.lingt.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/lingt",
@@ -2060,6 +2068,7 @@
     "id": "yc-lingt",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Lingt provided a web-based platform for learning languages leveraging…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2445,7 +2454,7 @@
   {
     "source": "yc",
     "name": "Heyzap",
-    "description": "Heyzap (acquired by Fyber for $45m in 2016) is one of the largest…",
+    "description": "Heyzap’s SDK for Android and iOS apps allows both well-established app producers and innovative indie developers to monetize and bring their apps to a wide audience.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f23a0e60878f243a227ecdd0b96b41960b5ee37f.png",
     "website": "http://heyzap.com",
     "sourceUrl": "https://www.ycombinator.com/companies/heyzap",
@@ -2499,13 +2508,17 @@
     "id": "yc-heyzap",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Fyber",
+    "acquiredYear": 2016,
+    "acquiredSource": "https://www.ycombinator.com/companies/heyzap",
+    "oneLiner": "Heyzap (acquired by Fyber for $45m in 2016) is one of the largest…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
     "name": "Wattvision",
-    "description": "Sensors and software for energy tracking. Like 'fitbit' for your…",
+    "description": "Sensors and software for energy tracking. Wattvision offers a simple idea: Monitor your energy consumption in realtime from the web.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2a004a5ad1f98a7b8df8b18dc5438fe0e6b22acd.png",
     "website": "http://www.wattvision.com",
     "sourceUrl": "https://www.ycombinator.com/companies/wattvision",
@@ -2551,6 +2564,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2009,
+    "oneLiner": "Sensors and software for energy tracking. Like 'fitbit' for your…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2605,7 +2619,7 @@
   {
     "source": "yc",
     "name": "Volantio",
-    "description": "Post-booking revenue and capacity optimization for airlines…",
+    "description": "Volantio is a leader in travel technology software focused on revenue and capacity optimization for airlines.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cf9bb5e6e2675a17e58680fdafb1e6a3bef6c968.png",
     "website": "http://www.volantio.com",
     "sourceUrl": "https://www.ycombinator.com/companies/volantio",
@@ -2657,6 +2671,7 @@
     "id": "yc-volantio",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Post-booking revenue and capacity optimization for airlines…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@volantio.com"
@@ -2851,7 +2866,10 @@
     "id": "yc-remail",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2008
+    "founded": 2008,
+    "acquirer": "Google",
+    "acquiredYear": 2010,
+    "acquiredSource": "https://www.ycombinator.com/companies/remail"
   },
   {
     "source": "yc",

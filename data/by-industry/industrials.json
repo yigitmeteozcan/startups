@@ -5841,7 +5841,7 @@
   {
     "source": "yc",
     "name": "Airware",
-    "description": "Airware provides end-to-end solutions that enable enterprises to…",
+    "description": "Airware offers commercial drone solutions, enabling enterprises to take full advantage of aerial data for any business application.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://airware.com",
     "sourceUrl": "https://www.ycombinator.com/companies/airware",
@@ -5896,6 +5896,7 @@
     "id": "yc-airware",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Airware provides end-to-end solutions that enable enterprises to…",
     "wikidata": "Q16970586",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -5903,7 +5904,7 @@
   {
     "source": "yc",
     "name": "Cruise",
-    "description": "Self-driving cars.",
+    "description": "Self-driving cars will help save lives, reimagine cities, redefine time in transit, and restore freedom of movement for individuals who live in dense urban settings.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b9aae9ad065dcf8b7a07d47b45a0667c6953810b.png",
     "website": "http://getcruise.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cruise",
@@ -5960,6 +5961,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "acquirer": "General Motors",
+    "acquiredYear": 2016,
+    "acquiredSource": "https://www.ycombinator.com/companies/cruise",
+    "oneLiner": "Self-driving cars.",
     "latestNews": {
       "title": "Cruise's CEO says self-driving cars will soon take over roads | Fortune",
       "url": "https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/",
@@ -6081,7 +6086,7 @@
   {
     "source": "yc",
     "name": "Terravion",
-    "description": "Real time Google Earth for agriculture -- imagery collected weekly…",
+    "description": "TerrAvion provides high revisit rate aerial imagery for agriculture.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://terravion.com",
     "sourceUrl": "https://www.ycombinator.com/companies/terravion",
@@ -6125,12 +6130,13 @@
     "extra": {},
     "id": "yc-terravion",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Real time Google Earth for agriculture -- imagery collected weekly…"
   },
   {
     "source": "yc",
     "name": "GBatteries",
-    "description": "Enabling li-ion batteries to charge ultra fast without compromising…",
+    "description": "Our technology enables li-ion batteries to charge extremely fast while retaining long cycle life using smart control algorithms.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/79847364e215c69a3ff37ac2ae702dfa827a647b.png",
     "website": "https://www.gbatteries.com",
     "sourceUrl": "https://www.ycombinator.com/companies/gbatteries",
@@ -6182,6 +6188,7 @@
       "plugandplay"
     ],
     "founded": 2014,
+    "oneLiner": "Enabling li-ion batteries to charge ultra fast without compromising…",
     "sameAs": [
       "plugandplay-gbatteries",
       "cdl-gbatteries"
@@ -6968,7 +6975,7 @@
   {
     "source": "yc",
     "name": "Thrive Agritech",
-    "description": "We design and manufacture energy efficient LED lighting fixtures for…",
+    "description": "Thrive Agritech designs and manufactures advanced lighting fixtures for indoor agriculture.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/36ed02c8fd97dc887a62befb811f54de6a64ba08.png",
     "website": "http://www.thriveagritech.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thrive-agritech",
@@ -7015,7 +7022,8 @@
     "id": "yc-thrive-agritech",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "oneLiner": "We design and manufacture energy efficient LED lighting fixtures for…"
   },
   {
     "source": "yc",
@@ -7190,7 +7198,7 @@
   {
     "source": "yc",
     "name": "Reduced Energy Microsystems",
-    "description": "Building the lowest-power silicon for embedded deep learning and…",
+    "description": "Reduced Energy Microsystems is building the most power-efficient silicon for embedded computer vision to bring visual intelligence to a whole new range of devices.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://remicro.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reduced-energy-microsystems",
@@ -7248,7 +7256,8 @@
     "extra": {},
     "id": "yc-reduced-energy-microsystems",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Building the lowest-power silicon for embedded deep learning and…"
   },
   {
     "source": "yc",
@@ -7570,7 +7579,7 @@
   {
     "source": "yc",
     "name": "Open Motors",
-    "description": "Open Motors (formerly OSVehicle) is a B2B company that is developing…",
+    "description": "Open Motors (formerly OSVehicle): open, modular, electric vehicle platforms allow new and existing car manufacturers to develop their own models saving up to two years of R&D and millions of dollars in investments.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d48728d2bd5556dcfa025a664608f1a7e310cb5d.png",
     "website": "https://www.openmotors.co",
     "sourceUrl": "https://www.ycombinator.com/companies/open-motors",
@@ -7626,6 +7635,7 @@
     "id": "yc-open-motors",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Open Motors (formerly OSVehicle) is a B2B company that is developing…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7702,7 +7712,7 @@
   {
     "source": "yc",
     "name": "Carbic",
-    "description": "using ultrasonics + ml to analyze fluid behavior at infrastructure…",
+    "description": "We are a sensor company that aims to accurately capture the behavior of high throughput fluid systems.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/21c3986cf5375618111e8e0dd2fe8e1f0a784f09.png",
     "website": "http://carbic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/carbic",
@@ -7760,7 +7770,8 @@
     "id": "yc-carbic",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2015
+    "founded": 2015,
+    "oneLiner": "using ultrasonics + ml to analyze fluid behavior at infrastructure…"
   },
   {
     "source": "yc",
@@ -8015,7 +8026,7 @@
   {
     "source": "yc",
     "name": "Prime Lightworks",
-    "description": "Prime Lightworks Inc. manufactures electric propulsion systems for…",
+    "description": "Prime Lightworks Inc. manufactures electric propulsion systems for space satellites.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4f4a3331b2b4e5de8d59a95e3221b7b470564f0d.png",
     "website": "http://www.primelightworks.com",
     "sourceUrl": "https://www.ycombinator.com/companies/prime-lightworks",
@@ -8057,7 +8068,8 @@
     "extra": {},
     "id": "yc-prime-lightworks",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Prime Lightworks Inc. manufactures electric propulsion systems for…"
   },
   {
     "source": "yc",
@@ -8238,7 +8250,7 @@
   {
     "source": "yc",
     "name": "Robby Technologies",
-    "description": "We are building a fleet of autonomous mobile robots that travel on…",
+    "description": "Robby Technologies is building self-driving robots for last-mile delivery of food, groceries and packages.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://robby.io",
     "sourceUrl": "https://www.ycombinator.com/companies/robby-technologies",
@@ -8289,7 +8301,8 @@
     "extra": {},
     "id": "yc-robby-technologies",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "We are building a fleet of autonomous mobile robots that travel on…"
   },
   {
     "source": "yc",
@@ -8514,7 +8527,7 @@
   {
     "source": "yc",
     "name": "Reebeez",
-    "description": "Reebeez creates powerful microengines for UAVs. With a 2hr + flight…",
+    "description": "Reebeez creates powerful microengines for UAVs. Reebeez develops efficient solid-state thermoelectrophotovoltaic microengines for UAVs that achieve flight times and payloads unrivaled by batteries and fuel cells.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.reebeez.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/reebeez",
@@ -8564,7 +8577,8 @@
     "extra": {},
     "id": "yc-reebeez",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Reebeez creates powerful microengines for UAVs. With a 2hr + flight…"
   },
   {
     "source": "yc",
@@ -8679,7 +8693,7 @@
   {
     "source": "yc",
     "name": "Cowlar",
-    "description": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
+    "description": "Cowlar, a fitbit for dairy cows provides data as a service to help dairy producers optimize operations and improve herd health.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.cowlar.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cowlar",
@@ -8730,6 +8744,7 @@
     "id": "yc-cowlar",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Fitbit for dairy cows. Farms use cowlar's alerts & recommendations to…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9308,7 +9323,7 @@
   {
     "source": "yc",
     "name": "Passerine Aircraft",
-    "description": "Passerine Aircraft is building the next generation of dronesWe are…",
+    "description": "Passerine Aircraft develops electric-powered aircraft that can attain flight speed using a jumping mechanism.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c95842a8ebd992360790565045dc0b9949e8dea8.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/passerine-aircraft",
@@ -9350,7 +9365,8 @@
     "extra": {},
     "id": "yc-passerine-aircraft",
     "country": "South Africa",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Passerine Aircraft is building the next generation of dronesWe are…"
   },
   {
     "source": "yc",
@@ -9417,7 +9433,7 @@
   {
     "source": "yc",
     "name": "Sunfolding",
-    "description": "Sunfolding builds next generation infrastructure for solar farms. By…",
+    "description": "Sunfolding builds next generation infrastructure for solar farms. Sunfolding designs, manufactures and sells balance of system products that offer cost and performance breakthroughs to stakeholders across the solar industry.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d2a2011cd8d88972eec582c9fa98805864f2373f.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/sunfolding",
@@ -9461,7 +9477,8 @@
     "extra": {},
     "id": "yc-sunfolding",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Sunfolding builds next generation infrastructure for solar farms. By…"
   },
   {
     "source": "yc",
@@ -10056,7 +10073,7 @@
   {
     "source": "yc",
     "name": "WATERFX",
-    "description": "The world's first 100% sustainable water provider (aka alternative…",
+    "description": "Our mission is to use technology to develop a new source of fresh water and make access to water affordable and abundant for every human being on the planet.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/057f67420dcdeb51981d4cda67b81fbfec2c2de2.png",
     "website": "http://www.wacomet.com",
     "sourceUrl": "https://www.ycombinator.com/companies/waterfx",
@@ -10105,6 +10122,7 @@
     "id": "yc-waterfx",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "The world's first 100% sustainable water provider (aka alternative…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10170,7 +10188,7 @@
   {
     "source": "yc",
     "name": "Zendar",
-    "description": "We make high definition radar allowing self-driving cars to see in…",
+    "description": "Zendar develops high-definition radar for autonomous vehicles.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8e99074d8ec6a536a46c9e9d49930a0170197bb1.png",
     "website": "http://www.zendar.io",
     "sourceUrl": "https://www.ycombinator.com/companies/zendar",
@@ -10227,6 +10245,7 @@
       "plugandplay"
     ],
     "founded": 2017,
+    "oneLiner": "We make high definition radar allowing self-driving cars to see in…",
     "sameAs": [
       "plugandplay-zendar"
     ],
@@ -10237,7 +10256,7 @@
   {
     "source": "yc",
     "name": "NextDrop",
-    "description": "NextDrop is the water marketplace for urban India. We connect water…",
+    "description": "NextDrop is the water marketplace for urban India. NextDrop is a for-profit enterprise with a social mission- we want to rid the world of its water problems.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/67360132b1680f560e9b085055d4bff122269265.png",
     "website": "https://thenextdrop.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/nextdrop",
@@ -10290,6 +10309,7 @@
     "id": "yc-nextdrop",
     "country": "India",
     "alsoIn": [],
+    "oneLiner": "NextDrop is the water marketplace for urban India. We connect water…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10355,7 +10375,7 @@
   {
     "source": "yc",
     "name": "Ovipost",
-    "description": "Automated insect farming",
+    "description": "Automated insect farming. Ovipost builds automated insect farms.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e02035f8a52b75f92fad791bafe6e88fb705655d.png",
     "website": "https://ovipost.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ovipost",
@@ -10412,7 +10432,8 @@
     "extra": {},
     "id": "yc-ovipost",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Automated insect farming"
   },
   {
     "source": "yc",
@@ -10867,7 +10888,7 @@
   {
     "source": "yc",
     "name": "Phiar",
-    "description": "We are developing a revolutionary AI-powered augmented reality…",
+    "description": "Our mission is to enhance driving safety, facilitate more intuitive wayfinding, and connect drivers with their surrounding environments.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bb16323014c9e8250a467c58cc43f377d1919cf9.png",
     "website": "https://www.phiar.net",
     "sourceUrl": "https://www.ycombinator.com/companies/phiar",
@@ -10918,6 +10939,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "We are developing a revolutionary AI-powered augmented reality…",
     "latestNews": {
       "title": "Google acquires Taiwanese-founded AI startup Phiar, strengthening their ambition for the automotive business | Meet Global",
       "url": "https://meet-global.bnext.com.tw/articles/view/47794",
@@ -11548,7 +11570,7 @@
   {
     "source": "yc",
     "name": "Intelline",
-    "description": "Intelline makes the world's most efficient fuel agnostic engines for…",
+    "description": "Intelline makes fuel agnostic engines for practical, clean, and low-cost industrial power.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/00d76c09d68459b13ffc2910fece040246c89806.png",
     "website": "https://www.intelline.ca/",
     "sourceUrl": "https://www.ycombinator.com/companies/intelline",
@@ -11603,6 +11625,7 @@
     "country": "Canada",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "Intelline makes the world's most efficient fuel agnostic engines for…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -11736,7 +11759,7 @@
   {
     "source": "yc",
     "name": "Green Energy Exchange",
-    "description": "We deliver affordable renewable energy direct to customers and are…",
+    "description": "The company offers the most affordable green energy plans in the market and is dedicated to increasing the demand for renewable energy by offering to clean energy at affordable prices.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/253be8486b2bbfaea7a77b6072dee0232ce5445a.png",
     "website": "http://getgex.com",
     "sourceUrl": "https://www.ycombinator.com/companies/green-energy-exchange",
@@ -11779,7 +11802,8 @@
     "extra": {},
     "id": "yc-green-energy-exchange",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "We deliver affordable renewable energy direct to customers and are…"
   },
   {
     "source": "yc",
@@ -13369,7 +13393,7 @@
   {
     "source": "yc",
     "name": "RoboTire",
-    "description": "Robotire is automating vehicle maintenance for today and future…",
+    "description": "ROBOTIRE will bring manufacturing-level automation to vehicle servicing.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/07e8ffa81c10eb2269c2c3a93e56b98e17f2aef9.png",
     "website": "http://www.robotire.com",
     "sourceUrl": "https://www.ycombinator.com/companies/robotire",
@@ -13426,6 +13450,7 @@
     "id": "yc-robotire",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Robotire is automating vehicle maintenance for today and future…",
     "latestNews": {
       "title": "VIDEO: Arlington Discount Tire uses tire-changing robot to help speed process",
       "url": "https://www.dallasnews.com/video/2023/03/03/video-arlington-discount-tire-uses-tire-changing-robot-to-help-speed-process/",
@@ -13505,7 +13530,7 @@
   {
     "source": "yc",
     "name": "SINAI",
-    "description": "Enterprise software to quantify cost-effective decarbonization…",
+    "description": "SINAI Technologies is an enterprise software that helps carbon-intensive companies to price carbon emissions, manage carbon taxes, and reduce emissions in the most cost-effective way.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ca1b3c58048a0b3af5e5c4bc4ff2d42a9b11ff0a.png",
     "website": "http://www.sinai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sinai",
@@ -13559,6 +13584,7 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Enterprise software to quantify cost-effective decarbonization…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13960,7 +13986,7 @@
   {
     "source": "yc",
     "name": "Avion",
-    "description": "Avion builds and operates autonomous eVTOL drones that deliver vital…",
+    "description": "Avion ensures the rapid, safe, and efficient delivery of vital medical supplies and clinical samples, even to the most hard-to-reach locations.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/027a381dc7bf9fa4c0f68b1e2c46b8a768c43327.png",
     "website": "http://www.avion.health",
     "sourceUrl": "https://www.ycombinator.com/companies/avion",
@@ -14007,6 +14033,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "Avion builds and operates autonomous eVTOL drones that deliver vital…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -14334,7 +14361,7 @@
   {
     "source": "yc",
     "name": "Nextera Robotics | DIDGE.ai",
-    "description": "AI-native Robotics",
+    "description": "AI-native Robotics and Industrial Automation.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/98038d3f6de4865c9f869822e2af32391f49256e.png",
     "website": "https://nexterarobotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/nextera-robotics-didgeai",
@@ -14396,6 +14423,7 @@
     "alsoIn": [],
     "founded": 2015,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "AI-native Robotics",
     "openRoles": 6
   },
   {
@@ -15404,7 +15432,7 @@
   {
     "source": "yc",
     "name": "Remora",
-    "description": "Modular carbon capture",
+    "description": "We’re building modular carbon capture systems, turning exhaust into beverage-grade CO₂ sold to breweries and greenhouses.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22b6829346a08e83b56852b94f5e8748a17be818.png",
     "website": "https://www.remoracarbon.com",
     "sourceUrl": "https://www.ycombinator.com/companies/remora",
@@ -15451,6 +15479,7 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Modular carbon capture",
     "latestNews": {
       "title": "Carbon-Capture Startup Remora Sets Sights on Freight Rail",
       "url": "https://www.wsj.com/articles/carbon-capture-startup-remora-sets-sights-on-freight-rail-3d550192?st=y4CRPu&reflink=desktopwebshare_permalink",
@@ -15673,7 +15702,7 @@
   {
     "source": "yc",
     "name": "Stoke Space",
-    "description": "Seamless mobility to, through, and from space. It starts with 100%…",
+    "description": "Seamless mobility to, through, and from space. We’re unlocking the space economy by harnessing the power of full and rapid reusability with Nova, our 100% reusable rocket.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/930cdbab49fcc209d66a86a198f3f5d1afe0f9a8.png",
     "website": "https://www.stokespace.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/stoke-space",
@@ -15729,6 +15758,7 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Aaron Epstein",
+    "oneLiner": "Seamless mobility to, through, and from space. It starts with 100%…",
     "openRoles": 1,
     "latestNews": {
       "title": "Stoke Space ships Nova Pathfinder rocket booster to Cape Canaveral",
@@ -17048,7 +17078,7 @@
   {
     "source": "yc",
     "name": "Buoyant Aero",
-    "description": "Bringing back blimps",
+    "description": "Bringing back blimps. Buoyant Aero builds zero-emissions autonomous drone blimps to break free from existing advertising paradigms and reach new audiences in new places.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8a7ac8d28bd5a2bea4410ab6e9333809385e98d9.png",
     "website": "https://www.buoyant.aero",
     "sourceUrl": "https://www.ycombinator.com/companies/buoyant-aero",
@@ -17098,6 +17128,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "oneLiner": "Bringing back blimps",
     "openRoles": 2,
     "latestNews": {
       "title": "YC grad Buoyant wants to solve middle-mile delivery with cargo airships – TechCrunch",
@@ -17757,7 +17788,7 @@
   {
     "source": "yc",
     "name": "AstroForge",
-    "description": "We Mine Asteroids",
+    "description": "We Mine Asteroids. AstroForge is an asteroid mining company.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/082bfcbfaacfcf7fb550c29a3ff76a83bf574e79.png",
     "website": "https://www.astroforge.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/astroforge",
@@ -17809,6 +17840,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Garry Tan",
+    "oneLiner": "We Mine Asteroids",
     "openRoles": 2,
     "latestNews": {
       "title": "AstroForge Prepares a $10 Million Mission to Mine an Asteroid - Bloomberg",
@@ -17833,7 +17865,7 @@
   {
     "source": "yc",
     "name": "Hubble Network",
-    "description": "Bluetooth to Space",
+    "description": "Bluetooth to Space. Our mission in life is to get a billion devices connected to the network and unlock a new era of human-machine collaboration.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/aefe4f7726442a9f955d83b27dd66013c7a0b1a5.png",
     "website": "https://hubble.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hubble-network",
@@ -17894,6 +17926,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Diana Hu",
+    "oneLiner": "Bluetooth to Space",
     "latestNews": {
       "title": "Hubble Network Raises $200 Million, Hits Unicorn Status for Space Bluetooth - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-09-23/startup-hubble-reaches-unicorn-status-for-space-based-bluetooth",
@@ -17965,7 +17998,7 @@
   {
     "source": "yc",
     "name": "Fleetzero",
-    "description": "Making all ships robots.",
+    "description": "Making all ships robots. Fleetzero builds robot ships to deliver cargo for customers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/72afaac30b2857360fd2c20810a8d2c00083b39a.png",
     "website": "https://www.fleetzero.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fleetzero",
@@ -18021,6 +18054,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Making all ships robots.",
     "latestNews": {
       "title": "Fleetzero begins its search for the first giant ship to convert to battery power – TechCrunch",
       "url": "https://techcrunch.com/2022/06/30/fleetzero-begins-its-search-for-the-first-giant-ship-to-convert-to-battery-power/",
@@ -18107,7 +18141,7 @@
   {
     "source": "yc",
     "name": "Industrial Next",
-    "description": "IndustrialNext builds the AI brain for manufacturing –…",
+    "description": "We're building the brain for the factory floor, developing AI-driven robotic systems powered by a proprietary foundation model for the difficult, contact-rich manufacturing tasks where conventional automation falls short.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f77b3fae4e9032c53ab1dabf92d2dde1c13be9a0.png",
     "website": "https://www.industrialnext.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/industrial-next",
@@ -18165,6 +18199,7 @@
     ],
     "founded": 2021,
     "partner": "Diana Hu",
+    "oneLiner": "IndustrialNext builds the AI brain for manufacturing –…",
     "sameAs": [
       "plugandplay-industrial-next"
     ],
@@ -18466,7 +18501,7 @@
   {
     "source": "yc",
     "name": "Posh",
-    "description": "Turning power into AI compute at speed with modular data centers at…",
+    "description": "Posh develops AI-ready modular data centers at existing, qualified power sites, turning pockets of available power into GPU compute.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7ca6f3906b5aba33dcfb179d47661f5c03647f14.png",
     "website": "https://www.poshenergy.com",
     "sourceUrl": "https://www.ycombinator.com/companies/posh",
@@ -18515,6 +18550,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
+    "oneLiner": "Turning power into AI compute at speed with modular data centers at…",
     "openRoles": 5,
     "latestNews": {
       "title": "Posh raises $3.8M seed round to automate EV battery recycling",
@@ -19682,7 +19718,7 @@
   {
     "source": "yc",
     "name": "Voltic",
-    "description": "Electric cargo ships",
+    "description": "Electric cargo ships. Voltic is launching US-built cargo ships that are 4x more profitable than diesel vessels.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/10ff722eceb550e5d2356209069344867f3e3b39.png",
     "website": "https://volticshipping.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/voltic",
@@ -19732,6 +19768,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "oneLiner": "Electric cargo ships",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -21272,7 +21309,7 @@
   {
     "source": "yc",
     "name": "Navier AI",
-    "description": "Agent-Driven Engineering",
+    "description": "Navier AI is building the first Agent-Driven Engineering platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/013b05510174120a0b1551eb38a764500bbd5525.png",
     "website": "http://navier.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/navier-ai",
@@ -21332,6 +21369,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Agent-Driven Engineering",
     "latestNews": {
       "title": "AI engineering startup Navier raises $5.6M seed for hardware design",
       "url": "https://www.axios.com/pro/enterprise-software-deals/2025/12/15/navier-ai-engineering-hardware-design",
@@ -22084,7 +22122,7 @@
   {
     "source": "yc",
     "name": "Spaceium Inc",
-    "description": "In-Space Refueling",
+    "description": "In-Space Refueling. We have secured $86.1 million in binding commercial contracts and have an additional $230 million in the pipeline.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0afea0e3a81a3c4895401d9a1e4f5620a04a076b.png",
     "website": "https://spaceium.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spaceium-inc",
@@ -22139,6 +22177,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Brad Flora",
+    "oneLiner": "In-Space Refueling",
     "openRoles": 1,
     "latestNews": {
       "title": "Y Combinator grad Spaceium raises oversubscribed $6.3M for space re-fueling | TechCrunch",
@@ -23596,7 +23635,7 @@
   {
     "source": "yc",
     "name": "Starcloud",
-    "description": "Data centers in space",
+    "description": "Starcloud is building data centers in space, initially to provide GPU compute to other satellites, and later to address the rapidly growing demand for energy caused by the deployment of AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e9c9b9996bb500ee171134f1e1a0a83f5d48bec3.png",
     "website": "https://www.starcloud.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/starcloud",
@@ -23668,6 +23707,7 @@
     ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "oneLiner": "Data centers in space",
     "sameAs": [
       "plugandplay-starcloud"
     ],
@@ -23870,6 +23910,8 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Pete Koomen",
+    "acquirer": "Inspiration Mobility Group",
+    "acquiredSource": "https://www.ycombinator.com/companies/curo",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24116,7 +24158,7 @@
   {
     "source": "yc",
     "name": "Enhanced Radar",
-    "description": "AI systems for aviation",
+    "description": "AI systems for aviation. Enhanced Radar is building systems to deliver safety and efficiency to aviation organizations",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e10734051ac91f13f36d26eb75fc983d06a0c0f6.png",
     "website": "https://www.enhancedradar.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/enhanced-radar",
@@ -24174,6 +24216,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Garry Tan",
+    "oneLiner": "AI systems for aviation",
     "latestNews": {
       "title": "United Airlines Ventures Backs Startup Enhanced Radar",
       "url": "https://www.flyingmag.com/united-airlines-startup-enhanced-radar/",
@@ -24691,7 +24734,7 @@
   {
     "source": "yc",
     "name": "Pave Robotics",
-    "description": "Robots that repair roads",
+    "description": "Robots that repair roads. Pave Robotics builds robots that seal cracks in asphalt, helping paving companies save time and money.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/928589de1c658eafaba5d1b3f60eee04d58ffa36.png",
     "website": "https://pave-robotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pave-robotics",
@@ -24737,6 +24780,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "oneLiner": "Robots that repair roads",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24929,7 +24973,7 @@
   {
     "source": "yc",
     "name": "Reditus Space",
-    "description": "Reusable Satellites",
+    "description": "We are making reusable satellites for zero-g manufacturing & Hypersonic Technology Development.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f567bf243e624ac80b841cec50ec05ef7e87c1ac.png",
     "website": "https://www.reditus.space/",
     "sourceUrl": "https://www.ycombinator.com/companies/reditus-space",
@@ -24988,6 +25032,7 @@
     ],
     "founded": 2024,
     "partner": "Tyler Bosmeny",
+    "oneLiner": "Reusable Satellites",
     "sameAs": [
       "antler-reditus-space",
       "cdl-reditus-space"
@@ -25341,7 +25386,7 @@
   {
     "source": "yc",
     "name": "Almond",
-    "description": "America's robot factory",
+    "description": "America's robot factory. We build robots for physical AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37312e12dc6f12e2470a531052ec0e30ee697a75.png",
     "website": "https://almond.bot/",
     "sourceUrl": "https://www.ycombinator.com/companies/almond-2",
@@ -25400,6 +25445,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
+    "oneLiner": "America's robot factory",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -26901,7 +26947,7 @@
   {
     "source": "yc",
     "name": "Albacore Inc.",
-    "description": "Drone submarines",
+    "description": "Albacore Inc. builds mass-producible long-range drone submarines.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/136331286874ea99fbd7e2a7b2acfee659b0c7bf.png",
     "website": "https://www.albacore.inc",
     "sourceUrl": "https://www.ycombinator.com/companies/albacore-inc",
@@ -26958,6 +27004,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
+    "oneLiner": "Drone submarines",
     "latestNews": {
       "title": "Exclusive: YC-Backed Albacore Swims Into $6.5M Seed Round",
       "url": "https://www.tectonicdefense.com/exclusive-yc-backed-albacore-swims-into-6-5m-seed-round/",
@@ -27291,7 +27338,7 @@
   {
     "source": "yc",
     "name": "Flywheel AI",
-    "description": "Waymo for excavators",
+    "description": "Waymo for excavators. Flywheel AI converts any existing excavators for contractors to enable remote ops to increase safety and productivity, and use robotics context dataset to train autonomous policies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20c7285daed594e49818c41dd7e677796b8e4b61.png",
     "website": "https://useflywheel.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/flywheel-ai",
@@ -27339,7 +27386,8 @@
     "country": "Singapore",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Ankit Gupta"
+    "partner": "Ankit Gupta",
+    "oneLiner": "Waymo for excavators"
   },
   {
     "source": "yc",
@@ -27408,7 +27456,7 @@
   {
     "source": "yc",
     "name": "NOSO LABS",
-    "description": "AGI for home service",
+    "description": "AGI for home service. We build AI agents to support technicians by improving diagnostic accuracy and helping them capture sales opportunities.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/65242d9e142c66d4afe70eb47ebf05c1dcff789c.png",
     "website": "https://noso.so",
     "sourceUrl": "https://www.ycombinator.com/companies/noso-labs",
@@ -27466,6 +27514,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
+    "oneLiner": "AGI for home service",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -28170,7 +28219,7 @@
   {
     "source": "yc",
     "name": "Lightberry",
-    "description": "Robots with soul",
+    "description": "Robots with soul. We build brains for robots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e293e7e459ca366271fd5317cd8af37ed2cd6625.png",
     "website": "https://lightberry.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lightberry",
@@ -28228,6 +28277,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Garry Tan",
+    "oneLiner": "Robots with soul",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -28810,7 +28860,7 @@
   {
     "source": "yc",
     "name": "Hlabs",
-    "description": "US-Made Parts for Robots",
+    "description": "US-Made Parts for Robots. HLabs is making an industrial supply chain for building robots in the USA including electronics and actuators, with a focus on in-house manufacturing.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2007aefe34bda2618000c044128494ad2cb4af5f.png",
     "website": "https://www.hlaboratories.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hlabs",
@@ -28855,6 +28905,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "oneLiner": "US-Made Parts for Robots",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -29093,7 +29144,7 @@
   {
     "source": "yc",
     "name": "OctaPulse",
-    "description": "OctaPulse builds computer vision and robotics for fish farms and…",
+    "description": "OctaPulse is building the robotics layer for seafood production.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b3e0172397f4c3479d08f16556c96343e2d1c9b1.png",
     "website": "https://www.tryoctapulse.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/octapulse",
@@ -29146,6 +29197,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
+    "oneLiner": "OctaPulse builds computer vision and robotics for fish farms and…",
     "openRoles": 3,
     "latestNews": {
       "title": "The Top Bio and Health Startups in YC W26 - The Silicon Valley Post",
@@ -29890,7 +29942,7 @@
   {
     "source": "yc",
     "name": "Libra Robotics",
-    "description": "Robot Deployment Engine",
+    "description": "Robot Deployment Engine. Libra Robotics is building the deployment engine for robots, turning customer requirements into deployable robotic solutions - from hardware configuration to executable software.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e588f98ac537da3d55ea3c2b43b0bd505524c7f8.png",
     "website": "https://www.librabots.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/libra-robotics",
@@ -29947,6 +29999,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
+    "oneLiner": "Robot Deployment Engine",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@librabots.com"
@@ -30147,7 +30200,7 @@
   {
     "source": "yc",
     "name": "Control Seat",
-    "description": "AI that runs factories.",
+    "description": "AI that runs factories. Control Seat builds the hardware and software that helps industrial teams see, understand, and run their operations.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9fbf6b23216653c383d7f0caea2def1b673a3a5.png",
     "website": "https://www.controlseat.com",
     "sourceUrl": "https://www.ycombinator.com/companies/control-seat",
@@ -30205,6 +30258,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
+    "oneLiner": "AI that runs factories.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@controlseat.com"
@@ -30724,7 +30778,7 @@
   {
     "source": "yc",
     "name": "PerfectBit, Inc.",
-    "description": "Robotics",
+    "description": "Robotics. We train manipulation and control policies that hold up outside the lab, in the unstructured environments where real tasks actually happen.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/900c210e3f57ee42221dbb5ea21f81418b553e70.png",
     "website": "https://perfectbit.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/perfectbit-inc",
@@ -30783,6 +30837,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Garry Tan",
+    "oneLiner": "Robotics",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -30790,7 +30845,7 @@
   {
     "source": "yc",
     "name": "Most Robotic",
-    "description": "Robotics research lab",
+    "description": "Most Robotic is a robotics research lab testing physical AI in the real world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/16ccadcbd2ec474ed470efbc872763f4a7984ec0.png",
     "website": "https://mostrobotic.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/most-robotic",
@@ -30849,6 +30904,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
+    "oneLiner": "Robotics research lab",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -32504,7 +32560,7 @@
   {
     "source": "yc",
     "name": "Edgerun",
-    "description": "Military exoskeletons",
+    "description": "Edgerun builds military exoskeletons.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8fb84bc8b7f8d02b776dec7685bbaf102fdadf1c.png",
     "website": "https://edgerun.com",
     "sourceUrl": "https://www.ycombinator.com/companies/edgerun",
@@ -32556,6 +32612,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tyler Bosmeny",
+    "oneLiner": "Military exoskeletons",
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -32629,7 +32686,7 @@
   {
     "source": "yc",
     "name": "HERA",
-    "description": "Agents for Industrials",
+    "description": "Agents for Industrials. At Hera, we build physical AI tools that help heavy engineering teams bring products to market up to 20× faster.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/caa902826145e78311e27007937976e8663a9265.png",
     "website": "https://www.manufacturingintelligence.org",
     "sourceUrl": "https://www.ycombinator.com/companies/manufacturingintelligence",
@@ -32686,6 +32743,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Diana Hu",
+    "oneLiner": "Agents for Industrials",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -34118,7 +34176,7 @@
   {
     "source": "yc",
     "name": "Moving Atoms",
-    "description": "AI Scan to BIM",
+    "description": "AI Scan to BIM. Moving Atoms turns laser scans into editable BIM with AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ee4bd602221f77fc05dda940b7202523dd2b9d10.png",
     "website": "https://movingatoms.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/moving-atoms",
@@ -34184,6 +34242,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
+    "oneLiner": "AI Scan to BIM",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -35419,7 +35478,7 @@
   {
     "source": "yc",
     "name": "Robocurve",
-    "description": "Evals for robots",
+    "description": "Evals for robots. Robocurve builds open-source tools and independent benchmarks to measure how well robots can do real-world jobs.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1cfdafb2f71eef92d986496e842d5218b330742b.png",
     "website": "https://robocurve.org",
     "sourceUrl": "https://www.ycombinator.com/companies/robocurve",
@@ -35474,6 +35533,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
+    "oneLiner": "Evals for robots",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -35609,7 +35669,7 @@
   {
     "source": "yc",
     "name": "Runtime",
-    "description": "Agentic Robotics",
+    "description": "Agentic Robotics. Runtime is building a fast, reliable agentic robot brain that helps robots learn new tasks without fine-tuning.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/461a9d05728add7a3449b82167ac418e94d301eb.png",
     "website": "https://runtime.si/",
     "sourceUrl": "https://www.ycombinator.com/companies/runtime-si",
@@ -35676,6 +35736,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Aaron Epstein",
+    "oneLiner": "Agentic Robotics",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -36196,7 +36257,7 @@
   {
     "source": "yc",
     "name": "Aviern",
-    "description": "Unmanned cargo airplanes",
+    "description": "Aviern makes unmanned cargo airplanes for commercial operations and defense logistics.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/302621a8b92887e1cdfce4c15b8a8d39e2dcdddf.png",
     "website": "https://aviern.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/aviern",
@@ -36253,6 +36314,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
+    "oneLiner": "Unmanned cargo airplanes",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@aviern.com"
@@ -37601,7 +37663,7 @@
   {
     "source": "yc",
     "name": "Archgen Labs",
-    "description": "AI native chip design to stack transistors in 3D to build 40% faster…",
+    "description": "Archgen Labs builds AI-powered chip design tools for the next generation of 3D semiconductors.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/859bb4acfd797a8066a3332a29dbfc4ee42fcb0e.png",
     "website": "https://www.archgenlabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/archgen-labs",
@@ -37661,6 +37723,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Kulveer Taggar",
+    "oneLiner": "AI native chip design to stack transistors in 3D to build 40% faster…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -38203,7 +38266,7 @@
   {
     "source": "yc",
     "name": "Axonnic",
-    "description": "Capturing Human Skill",
+    "description": "Capturing Human Skill. Axonnic captures human intent, effort and force directly from muscle activity as people demonstrate physical tasks.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f269fdfc703083f216ecc708a1d72e1eec821657.png",
     "website": "https://www.axonnic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/axonnic",
@@ -38259,6 +38322,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
+    "oneLiner": "Capturing Human Skill",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@axonnic.com"
@@ -39492,7 +39556,7 @@
   {
     "source": "yc",
     "name": "HIRO Industries",
-    "description": "We’re building an American robotics platform, starting with Origin,…",
+    "description": "HIRO Industries builds affordable, easy-to-use robots for real work.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2e0c2c89eb8bcf5a06953ea5523edc986f1b286a.png",
     "website": "https://hiroindustries.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hiro-industries",
@@ -39550,6 +39614,7 @@
     "alsoIn": [],
     "partner": "Gustaf Alstromer",
     "newSince": "2026-11-19",
+    "oneLiner": "We’re building an American robotics platform, starting with Origin,…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@hiroindustries.com"

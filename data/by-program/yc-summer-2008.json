@@ -180,7 +180,7 @@
   {
     "source": "yc",
     "name": "Cloudant",
-    "description": "NoSQL Database-aaS. Acquired by IBM in 2014. Now IBM Cloud Data…",
+    "description": "NoSQL Database-aaS. Acquired by IBM in 2014. Cloudant's distributed database-as-a-service (DBaaS) allows developers of fast-growing web and mobile apps to focus on building and improving their products, instead of worrying about scaling and managing their databases on their own.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://cloudant.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cloudant",
@@ -237,6 +237,10 @@
     "id": "yc-cloudant",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "IBM",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://www.ycombinator.com/companies/cloudant",
+    "oneLiner": "NoSQL Database-aaS. Acquired by IBM in 2014. Now IBM Cloud Data…",
     "wikidata": "Q5135721",
     "founded": 2008,
     "foundedVia": "Wikidata"
@@ -494,7 +498,10 @@
     "extra": {},
     "id": "yc-justspotted",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Google",
+    "acquiredYear": 2011,
+    "acquiredSource": "https://www.ycombinator.com/companies/justspotted"
   },
   {
     "source": "yc",
@@ -614,6 +621,9 @@
       "500"
     ],
     "founded": 2008,
+    "acquirer": "Twitter",
+    "acquiredYear": 2011,
+    "acquiredSource": "https://www.ycombinator.com/companies/backtype",
     "sameAs": [
       "500-backtype"
     ],
@@ -968,7 +978,7 @@
   {
     "source": "yc",
     "name": "Popcuts",
-    "description": "Popcuts is an online music store where fans participate in the…",
+    "description": "Popcuts is a unique online music store.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://popcuts.com",
     "sourceUrl": "https://www.ycombinator.com/companies/popcuts",
@@ -1012,7 +1022,8 @@
     "extra": {},
     "id": "yc-popcuts",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Popcuts is an online music store where fans participate in the…"
   },
   {
     "source": "yc",
@@ -1166,7 +1177,7 @@
   {
     "source": "yc",
     "name": "Slinkset",
-    "description": "Votable lists",
+    "description": "Votable lists. Slinkset is a white label social news platform that allows anyone to start a social news site and integrate it into their own website.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://slinkset.com",
     "sourceUrl": "https://www.ycombinator.com/companies/slinkset",
@@ -1220,6 +1231,7 @@
     "id": "yc-slinkset",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Votable lists",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   }

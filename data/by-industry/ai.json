@@ -2,7 +2,7 @@
   {
     "source": "yc",
     "name": "LeadGenius",
-    "description": "LeadGenius is an account-based marketing and lead generation…",
+    "description": "LeadGenius is the most efficient way to equip sales and marketing teams with custom B2B lead data at scale.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://leadgenius.com",
     "sourceUrl": "https://www.ycombinator.com/companies/leadgenius",
@@ -75,6 +75,7 @@
     "alsoIn": [
       "500"
     ],
+    "oneLiner": "LeadGenius is an account-based marketing and lead generation…",
     "sameAs": [
       "500-leadgenius"
     ],
@@ -87,7 +88,7 @@
   {
     "source": "yc",
     "name": "Directed Edge",
-    "description": "Product recommendations.",
+    "description": "Product recommendations. Directed Edge delivers Amazon-like \"People who bought this also bought...\" and \"We think you'd also like\"-style recommendations to other sites, using existing data being collected such as purchase or click histories.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://directededge.com",
     "sourceUrl": "https://www.ycombinator.com/companies/directed-edge",
@@ -133,6 +134,7 @@
     "id": "yc-directed-edge",
     "country": "Germany",
     "alsoIn": [],
+    "oneLiner": "Product recommendations.",
     "rounds": [
       {
         "date": "2009-06-01",
@@ -241,12 +243,15 @@
     "extra": {},
     "id": "yc-justspotted",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Google",
+    "acquiredYear": 2011,
+    "acquiredSource": "https://www.ycombinator.com/companies/justspotted"
   },
   {
     "source": "yc",
     "name": "Canopy Labs",
-    "description": "Canopy Labs automates customer analytics for small and medium-sized…",
+    "description": "Our platform is currently being used in a variety of industries, including sports, ticket sales, daily deals, and online retail, and customers ranging from $10B retailers to small online businesses.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://canopylabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/canopy-labs",
@@ -296,6 +301,7 @@
     "id": "yc-canopy-labs",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Canopy Labs automates customer analytics for small and medium-sized…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q17183370",
@@ -305,7 +311,7 @@
   {
     "source": "yc",
     "name": "Plivo",
-    "description": "Voice AI Agents for customer engagement, including WhatsApp, SMS &…",
+    "description": "Plivo's platform helps businesses create and deploy Voice AI Agents for various roles like customer support, marketing engagement, lead qualification including channels like WhatsApp, Chat & SMS.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7786f1c9837ea6e7696e60b95c00273cccbf9723.png",
     "website": "https://plivo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/plivo",
@@ -358,7 +364,8 @@
     "id": "yc-plivo",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "oneLiner": "Voice AI Agents for customer engagement, including WhatsApp, SMS &…"
   },
   {
     "source": "yc",
@@ -596,7 +603,7 @@
   {
     "source": "yc",
     "name": "Cruise",
-    "description": "Self-driving cars.",
+    "description": "Self-driving cars will help save lives, reimagine cities, redefine time in transit, and restore freedom of movement for individuals who live in dense urban settings.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b9aae9ad065dcf8b7a07d47b45a0667c6953810b.png",
     "website": "http://getcruise.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cruise",
@@ -653,6 +660,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "acquirer": "General Motors",
+    "acquiredYear": 2016,
+    "acquiredSource": "https://www.ycombinator.com/companies/cruise",
+    "oneLiner": "Self-driving cars.",
     "latestNews": {
       "title": "Cruise's CEO says self-driving cars will soon take over roads | Fortune",
       "url": "https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/",
@@ -663,7 +674,7 @@
   {
     "source": "yc",
     "name": "MixerBox",
-    "description": "AI Super-Apps to Live Easier | The anything anytime superapps…",
+    "description": "MixerBox is an AI Super-Apps technology company that helps people live easier through its 24/7 daily-essential mobile apps platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/074cd05efbc63f7a13cbb794c1df90f03162dc58.png",
     "website": "http://mixerbox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mixerbox",
@@ -707,7 +718,8 @@
     "extra": {},
     "id": "yc-mixerbox",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "AI Super-Apps to Live Easier | The anything anytime superapps…"
   },
   {
     "source": "yc",
@@ -1173,7 +1185,7 @@
   {
     "source": "yc",
     "name": "Paperspace",
-    "description": "Paperspace is a cloud platform for building and scaling AI…",
+    "description": "Paperspace is a cloud computing company creating simple and scalable accelerated computing applications.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/71d8fe724bf62445db1e2f76ff63e411c7f74f2c.png",
     "website": "https://www.paperspace.com",
     "sourceUrl": "https://www.ycombinator.com/companies/paperspace",
@@ -1229,6 +1241,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
+    "oneLiner": "Paperspace is a cloud platform for building and scaling AI…",
     "latestNews": {
       "title": "DigitalOcean acquires cloud computing startup Paperspace for $111M in cash | TechCrunch",
       "url": "https://techcrunch.com/2023/07/06/digitalocean-acquires-cloud-computing-startup-paperspace-for-111m-in-cash/",
@@ -1420,7 +1433,9 @@
     "id": "yc-yhat",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "acquirer": "Alteryx",
+    "acquiredSource": "https://www.ycombinator.com/companies/yhat"
   },
   {
     "source": "yc",
@@ -1497,7 +1512,7 @@
   {
     "source": "yc",
     "name": "SigOpt",
-    "description": "SigOpt is an Optimization-as-a-Service platform that seamlessly tunes…",
+    "description": "SigOpt is the optimization platform that amplifies your research.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8587155629554384fccbdcf060b0568e458358d4.png",
     "website": "https://sigopt.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigopt",
@@ -1542,6 +1557,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
+    "oneLiner": "SigOpt is an Optimization-as-a-Service platform that seamlessly tunes…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "sigopt.org"
@@ -1680,7 +1696,7 @@
   {
     "source": "yc",
     "name": "ROSS Intelligence",
-    "description": "ROSS is an AI-powered legal research platform that can read and…",
+    "description": "We are going after the $8B legal research market with our AI-powered legal research platform that allows lawyers to research in 80% less time and find cases they would have otherwise missed.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e3214e5b63f02d78b040b5d2b3b07eb77155020f.png",
     "website": "http://rossintelligence.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ross-intelligence",
@@ -1735,7 +1751,8 @@
     "extra": {},
     "id": "yc-ross-intelligence",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "ROSS is an AI-powered legal research platform that can read and…"
   },
   {
     "source": "yc",
@@ -1861,7 +1878,7 @@
   {
     "source": "yc",
     "name": "Reduced Energy Microsystems",
-    "description": "Building the lowest-power silicon for embedded deep learning and…",
+    "description": "Reduced Energy Microsystems is building the most power-efficient silicon for embedded computer vision to bring visual intelligence to a whole new range of devices.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://remicro.com",
     "sourceUrl": "https://www.ycombinator.com/companies/reduced-energy-microsystems",
@@ -1919,7 +1936,8 @@
     "extra": {},
     "id": "yc-reduced-energy-microsystems",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Building the lowest-power silicon for embedded deep learning and…"
   },
   {
     "source": "yc",
@@ -2737,7 +2755,7 @@
   {
     "source": "yc",
     "name": "Nova",
-    "description": "Nova puts the power of AI to work for you, enabling a more continuous…",
+    "description": "Nova helps sellers focus their time where it will have the greatest impact, by identifying next best actions across the entire pipeline.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e5b5f4f9cecde6a25ed38c833a80f9949aae6575.png",
     "website": "http://www.nova.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/nova",
@@ -2785,6 +2803,7 @@
     "id": "yc-nova-nova-ai",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Nova puts the power of AI to work for you, enabling a more continuous…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3401,7 +3420,7 @@
   {
     "source": "yc",
     "name": "Saleswhale",
-    "description": "Saleswhale is an automated sales assistant that follows up with your…",
+    "description": "Saleswhale is an AI Sales Assistant that scales lead qualification via two-way email conversation.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f3e1d2e189bfe1bf79821761ab3019c3f1921ff3.png",
     "website": "https://www.saleswhale.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/saleswhale",
@@ -3458,6 +3477,7 @@
     "id": "yc-saleswhale",
     "country": "Singapore",
     "alsoIn": [],
+    "oneLiner": "Saleswhale is an automated sales assistant that follows up with your…",
     "latestNews": {
       "title": "Saleswhale + 6sense: Our next play begins",
       "url": "https://blog.saleswhale.com/saleswhale-6sense-our-next-play-begins",
@@ -3768,7 +3788,7 @@
   {
     "source": "yc",
     "name": "Scribe",
-    "description": "Scribe is an AI based Sales Development Representative that you can…",
+    "description": "Scribe is an AI-Powered Sales Assistant for your inside sales team, that you can hire in <10 minutes.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://tryscribe.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/scribe",
@@ -3821,6 +3841,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2016,
+    "oneLiner": "Scribe is an AI based Sales Development Representative that you can…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4080,7 +4101,7 @@
   {
     "source": "yc",
     "name": "Ambient.ai",
-    "description": "AI company transforming enterprise physical security to prevent…",
+    "description": "Ambient.ai is a computer vision intelligence company transforming enterprise security operations to prevent security incidents before they happen.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/624d0ce6f387431048bed692cfded210ffc7d139.png",
     "website": "https://ambient.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/ambient-ai",
@@ -4139,6 +4160,7 @@
     ],
     "founded": 2017,
     "partner": "Jared Friedman",
+    "oneLiner": "AI company transforming enterprise physical security to prevent…",
     "sameAs": [
       "startx-ambient"
     ],
@@ -4155,7 +4177,7 @@
   {
     "source": "yc",
     "name": "Penny",
-    "description": "Penny makes keeping track of your finances as easy as having a…",
+    "description": "Penny is a personal finance app that helps you track your income and spending.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.pennyapp.io",
     "sourceUrl": "https://www.ycombinator.com/companies/penny",
@@ -4209,6 +4231,7 @@
     "id": "yc-penny",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Penny makes keeping track of your finances as easy as having a…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4284,7 +4307,7 @@
   {
     "source": "yc",
     "name": "AlemHealth",
-    "description": "AI Radiologist in a Box - We provide a vertically integrated AI…",
+    "description": "AlemHealth connects hospitals and diagnostic centres in emerging markets to a global network of diagnostic imaging services.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/48fa317046a8258e93fd5a9fb962f92a1dd83daf.png",
     "website": "https://www.alemhealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/alemhealth",
@@ -4337,6 +4360,7 @@
     "id": "yc-alemhealth",
     "country": "Singapore",
     "alsoIn": [],
+    "oneLiner": "AI Radiologist in a Box - We provide a vertically integrated AI…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -4720,7 +4744,7 @@
   {
     "source": "yc",
     "name": "ScopeAI",
-    "description": "Automatically extract valuable insights from customer service…",
+    "description": "ScopeAI automates the process of communicating user insights to product and operation teams.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2ef928ade4bf8ee9ed7a1a6f031e860f272f0a2b.png",
     "website": "https://www.getscopeai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scopeai",
@@ -4774,6 +4798,7 @@
     "id": "yc-scopeai",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Automatically extract valuable insights from customer service…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5058,7 +5083,7 @@
   {
     "source": "yc",
     "name": "Mystro",
-    "description": "Mystro is an app that makes rideshare drivers up to 30% more money by…",
+    "description": "Mystro is an automation app that makes on-demand drivers up to 30% more money.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.mystrodriver.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mystro",
@@ -5107,6 +5132,7 @@
     "id": "yc-mystro",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Mystro is an app that makes rideshare drivers up to 30% more money by…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5829,7 +5855,7 @@
   {
     "source": "yc",
     "name": "10 By 10",
-    "description": "10by10 is a unique marketplace in the recruiting agency industry for…",
+    "description": "10by10 is a marketplace to instantly match qualified candidates with companies by pooling candidates across recruitment agencies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0f3baff26589296bfbecd152fe3a887fd60a04b0.png",
     "website": "https://10by10.io",
     "sourceUrl": "https://www.ycombinator.com/companies/10-by-10",
@@ -5880,13 +5906,14 @@
     "id": "yc-10-by-10",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "10by10 is a unique marketplace in the recruiting agency industry for…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Thematic",
-    "description": "Customer intelligence for Enterprise CX teams. The grounded…",
+    "description": "Customer intelligence for Enterprise CX teams. Thematic is the customer intelligence layer for enterprise CX.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9fdfd6d76b44b6fa6fbb40a4e9c99072a13924b8.png",
     "website": "http://www.getthematic.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thematic",
@@ -5938,6 +5965,7 @@
     "country": "New Zealand",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "Customer intelligence for Enterprise CX teams. The grounded…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@getthematic.com"
@@ -5945,7 +5973,7 @@
   {
     "source": "yc",
     "name": "FollowUpThen",
-    "description": "FollowUpThen is an email-based personal assistant that sends you…",
+    "description": "FollowUpThen is a personal assistant that sends you exactly what you need at exactly the right moment to get something done.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/793024bcad049e570384ad1ef56b89ad94fe10db.png",
     "website": "https://www.followupthen.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/followupthen",
@@ -5995,6 +6023,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2010,
+    "oneLiner": "FollowUpThen is an email-based personal assistant that sends you…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6124,7 +6153,7 @@
   {
     "source": "yc",
     "name": "Spellbrush",
-    "description": "Making Anime Real",
+    "description": "Making Anime Real. We also happen to be the world's leading generative AI studio — we're the team behind niji・journey.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb441dcc9519c0cc22e2464b6b1c3b1ca462403b.png",
     "website": "https://spellbrush.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spellbrush",
@@ -6193,6 +6222,7 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Diana Hu",
+    "oneLiner": "Making Anime Real",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7166,7 +7196,7 @@
   {
     "source": "yc",
     "name": "Point API",
-    "description": "Point stores things you send over and over again and helps you re-use…",
+    "description": "Point stores things you send over and over again and helps you re-use them instantly.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/24a1b10ecd88a95d991b58dfef7185c0450e3ce6.png",
     "website": "https://pointapi.com",
     "sourceUrl": "https://www.ycombinator.com/companies/point-api",
@@ -7215,7 +7245,8 @@
     "id": "yc-point-api",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "oneLiner": "Point stores things you send over and over again and helps you re-use…"
   },
   {
     "source": "yc",
@@ -7434,7 +7465,7 @@
   {
     "source": "yc",
     "name": "Phiar",
-    "description": "We are developing a revolutionary AI-powered augmented reality…",
+    "description": "Our mission is to enhance driving safety, facilitate more intuitive wayfinding, and connect drivers with their surrounding environments.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bb16323014c9e8250a467c58cc43f377d1919cf9.png",
     "website": "https://www.phiar.net",
     "sourceUrl": "https://www.ycombinator.com/companies/phiar",
@@ -7485,6 +7516,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "We are developing a revolutionary AI-powered augmented reality…",
     "latestNews": {
       "title": "Google acquires Taiwanese-founded AI startup Phiar, strengthening their ambition for the automotive business | Meet Global",
       "url": "https://meet-global.bnext.com.tw/articles/view/47794",
@@ -8013,7 +8045,7 @@
   {
     "source": "yc",
     "name": "LabelFlow",
-    "description": "GitHub for visual data",
+    "description": "At LabelFlow, we build GitHub for visual data.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/799423cdb14bc1fbe4eb1d647eedf74d0a22e8c7.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/labelflow",
@@ -8077,7 +8109,8 @@
     "id": "yc-labelflow",
     "country": "France",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "oneLiner": "GitHub for visual data"
   },
   {
     "source": "yc",
@@ -8148,7 +8181,7 @@
   {
     "source": "yc",
     "name": "Quickchat AI",
-    "description": "Conversation Design platform to build Al Assistants tailored to your…",
+    "description": "Quickchat AI empowers companies to build their own Multilingual AI Assistants powered by generative AI models such as GPT.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cd166d2e1d19120e911f2639492f073fb0275541.png",
     "website": "https://quickchat.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/quickchat-ai",
@@ -8201,6 +8234,7 @@
     "country": "Poland",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "Conversation Design platform to build Al Assistants tailored to your…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -8278,7 +8312,7 @@
   {
     "source": "yc",
     "name": "Alpha Vantage",
-    "description": "Developer-friendly and enterprise-grade APIs for financial market…",
+    "description": "Alpha Vantage provides enterprise-grade financial market data through a set of powerful and developer-friendly data APIs and spreadsheets.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fccb7b1e6dbde25d668a442439b79122df4f20cd.png",
     "website": "https://www.alphavantage.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/alpha-vantage",
@@ -8335,6 +8369,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "Developer-friendly and enterprise-grade APIs for financial market…",
     "openRoles": 2,
     "latestNews": {
       "title": "The Best MCP Servers for Stock Market Data in 2026 | API.market",
@@ -8943,7 +8978,7 @@
   {
     "source": "yc",
     "name": "Kunduz",
-    "description": "Kunduz provides instant answers to students' questions and makes…",
+    "description": "Kunduz is making test prep resources 10x faster and cheaper for students who prepare for university entrance tests.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f4aa5d347be6e7c59289b2b79a76f9271de78f1c.png",
     "website": "https://kunduz.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/kunduz",
@@ -9002,6 +9037,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "founded": 2016,
+    "oneLiner": "Kunduz provides instant answers to students' questions and makes…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -9397,12 +9433,14 @@
     "id": "yc-hatch",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "acquirer": "Yelp",
+    "acquiredSource": "https://www.ycombinator.com/companies/hatch"
   },
   {
     "source": "yc",
     "name": "BrainKey",
-    "description": "Brain Longevity",
+    "description": "Brain Longevity. BrainKey is an AI-driven digital healthcare company with a mission to create a world free from dementia.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37ef137c0b25704bcbf6c8a2e9e8910944567fe6.png",
     "website": "https://www.brainkey.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/brainkey",
@@ -9455,6 +9493,7 @@
       "startx"
     ],
     "founded": 2018,
+    "oneLiner": "Brain Longevity",
     "sameAs": [
       "startx-brainkey"
     ],
@@ -9897,7 +9936,7 @@
   {
     "source": "yc",
     "name": "Askdata",
-    "description": "Frictionless Data",
+    "description": "Frictionless Data. Askdata lets users interact with data through natural language.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c26caaf0db429752af5070f2f77e3958c651c707.png",
     "website": "http://www.askdata.com",
     "sourceUrl": "https://www.ycombinator.com/companies/askdata",
@@ -9944,6 +9983,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
+    "oneLiner": "Frictionless Data",
     "latestNews": {
       "title": "SAP Acquires Askdata | Search-Driven Analytics | SAP News Center",
       "url": "https://news.sap.com/2022/07/sap-acquires-askdata/",
@@ -10660,6 +10700,9 @@
       "iterative"
     ],
     "founded": 2017,
+    "acquirer": "Farfetch",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.ycombinator.com/companies/allure-systems",
     "sameAs": [
       "iterative-allure-systems"
     ]
@@ -10667,7 +10710,7 @@
   {
     "source": "yc",
     "name": "Tailor-ED",
-    "description": "AI-powered corporate learning for accelerated employee growth & skill…",
+    "description": "We are reshaping workplace training to meet the demands of a world where technology shifts rapidly and the race for new skills never ends.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ab9744c36435e029ec728b6ba7c10d295082ecb.png",
     "website": "https://www.tailor-ed.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/tailor-ed",
@@ -10724,6 +10767,7 @@
     "country": "Israel",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "AI-powered corporate learning for accelerated employee growth & skill…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11375,6 +11419,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "Palo Alto Networks",
+    "acquiredSource": "https://www.ycombinator.com/companies/embrace",
     "latestNews": {
       "title": "Palo Alto Networks to Extend Leading Observability Platform with Innovative Digital Experience Monitoring - Palo Alto Networks",
       "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-extend-leading-observability-platform",
@@ -11568,7 +11614,7 @@
   {
     "source": "yc",
     "name": "Milo",
-    "description": "The Family AI - a copilot for parents to tackle the invisible load of…",
+    "description": "We give busy parents back time + mindshare by tackling the daily details with a behind the scenes co-pilot.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f077c8b6cd781f4ee1702dc34cee59ceb845e8bd.png",
     "website": "http://www.joinmilo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/milo",
@@ -11613,6 +11659,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
+    "oneLiner": "The Family AI - a copilot for parents to tackle the invisible load of…",
     "latestNews": {
       "title": "Meet the OpenAI-Backed Startup Milo, an AI-Powered Personal Assistant for Parents",
       "url": "https://www.businessinsider.com/milo-ai-personal-assistant-for-parents-kids-openai-2023-8",
@@ -12195,7 +12242,7 @@
   {
     "source": "yc",
     "name": "Wonderly",
-    "description": "Closed-loop end-to-end AI System that recursively improves on…",
+    "description": "Wonderly is a closed-loop, end-to-end system that self-improves on our customers’ revenue.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/952fa3d3926bb1dcb323e457833579b03581d697.png",
     "website": "https://www.wonderly.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/wonderly",
@@ -12267,6 +12314,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Aaron Epstein",
+    "oneLiner": "Closed-loop end-to-end AI System that recursively improves on…",
     "openRoles": 1,
     "latestNews": {
       "title": "Motion: Redefining How Work Gets Done",
@@ -12663,7 +12711,7 @@
   {
     "source": "yc",
     "name": "Taiv",
-    "description": "AI-powered tech that makes business TV smarter, engaging, and…",
+    "description": "Taiv puts business TVs on autopilot, automatically switching between cable, our own streaming channels, digital signage, and trivia.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/86c32f1abe7d2cba987238d8fbcc9048fc815dfe.png",
     "website": "https://taiv.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/taiv",
@@ -12723,6 +12771,7 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Jared Friedman",
+    "oneLiner": "AI-powered tech that makes business TV smarter, engaging, and…",
     "openRoles": 20,
     "latestNews": {
       "title": "Ad Tech Companies Are Trying To Make CTV Out-Of-Home Happen | AdExchanger",
@@ -15130,7 +15179,7 @@
   {
     "source": "yc",
     "name": "Shuttle",
-    "description": "Build Backends. Fast.",
+    "description": "Build Backends. Fast. We are open source community-driven and loved by thousands of engineers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c189cabb560e9c254a44aff2d8e3ff94ea9d36e.png",
     "website": "https://www.shuttle.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/shuttle",
@@ -15193,6 +15242,7 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Brad Flora",
+    "oneLiner": "Build Backends. Fast.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15616,7 +15666,7 @@
   {
     "source": "yc",
     "name": "Nextera Robotics | DIDGE.ai",
-    "description": "AI-native Robotics",
+    "description": "AI-native Robotics and Industrial Automation.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/98038d3f6de4865c9f869822e2af32391f49256e.png",
     "website": "https://nexterarobotics.com",
     "sourceUrl": "https://www.ycombinator.com/companies/nextera-robotics-didgeai",
@@ -15678,6 +15728,7 @@
     "alsoIn": [],
     "founded": 2015,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "AI-native Robotics",
     "openRoles": 6
   },
   {
@@ -16086,7 +16137,7 @@
   {
     "source": "yc",
     "name": "Ready",
-    "description": "Ensuring AI delivers what people need, when and where they need it,…",
+    "description": "Ready builds AI-ready enclosures to ensure AI delivers what people need, when and where they need it.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ac7d4d42d82d2423bb634e41e990a6d65348212.png",
     "website": "https://ready.net",
     "sourceUrl": "https://www.ycombinator.com/companies/ready",
@@ -16142,6 +16193,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "oneLiner": "Ensuring AI delivers what people need, when and where they need it,…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -16274,7 +16326,7 @@
   {
     "source": "yc",
     "name": "Mito",
-    "description": "Cursor for data analysis",
+    "description": "Cursor for data analysis. Mito is Cursor for data science.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f1806ed31ccae256cd4739f203e4b05a30a49eea.png",
     "website": "http://trymito.io",
     "sourceUrl": "https://www.ycombinator.com/companies/mito",
@@ -16334,6 +16386,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "oneLiner": "Cursor for data analysis",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -16624,6 +16677,9 @@
     ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "acquirer": "HubSpot",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.ycombinator.com/companies/warmly",
     "sameAs": [
       "techstars-warmly"
     ],
@@ -17482,7 +17538,7 @@
   {
     "source": "yc",
     "name": "Vogent",
-    "description": "Build Voice AI Agents",
+    "description": "Build Voice AI Agents. Vogent is an all-in-one platform for building voice agents by using intelligent building blocks, including IVR detection models, custom phone-ready LLMs, drag-and-drop conversational flow builders, and more.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b16347eb61c894b16643b846e1734b737dee7d65.png",
     "website": "https://vogent.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/vogent",
@@ -17543,7 +17599,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
-    "partner": "Diana Hu"
+    "partner": "Diana Hu",
+    "oneLiner": "Build Voice AI Agents"
   },
   {
     "source": "yc",
@@ -17677,7 +17734,7 @@
   {
     "source": "yc",
     "name": "Avocado",
-    "description": "AI-Native Restaurant POS",
+    "description": "AI-Native Restaurant POS. Avocado is a modern point-of-sale system for restaurants, powered by a built-in AI agent.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ee598c4bd559ee64f6fb65373d9e54f75eda4260.png",
     "website": "https://avocadopos.com",
     "sourceUrl": "https://www.ycombinator.com/companies/avocado",
@@ -17737,6 +17794,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "oneLiner": "AI-Native Restaurant POS",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@avocadopos.com"
@@ -19310,6 +19368,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "acquirer": "MindTickle",
+    "acquiredSource": "https://www.ycombinator.com/companies/enable-us",
     "latestNews": {
       "title": "Mindtickle Announces Acquisition of Enable Us to Combine Sales and Buyer Enablement in One Platform | Mindtickle",
       "url": "https://www.mindtickle.com/news/mindtickle-announces-acquisition-of-enable-us-to-combine-sales-and-buyer-enablement-in-one-platform/",
@@ -19914,7 +19974,7 @@
   {
     "source": "yc",
     "name": "Codeball",
-    "description": "AI-Powered Code Review",
+    "description": "AI-Powered Code Review. Codeball finds bugs in your Pull Requests, lets you ship faster and with higher confidence.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7d62c585a9fe59e3c1219d6a92a0309a2fee857d.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/codeball",
@@ -19971,7 +20031,8 @@
     "id": "yc-codeball",
     "country": "Sweden",
     "alsoIn": [],
-    "founded": 2020
+    "founded": 2020,
+    "oneLiner": "AI-Powered Code Review"
   },
   {
     "source": "yc",
@@ -21215,7 +21276,7 @@
   {
     "source": "yc",
     "name": "Legion Health",
-    "description": "Autonomous medical care",
+    "description": "Legion Health is building autonomous medical care, starting with psychiatry.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d3ae3f109ad60ca8a6a5c6055ffa946a4d30cd38.png",
     "website": "https://legionhealth.com",
     "sourceUrl": "https://www.ycombinator.com/companies/legion-health",
@@ -21280,6 +21341,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Garry Tan",
+    "oneLiner": "Autonomous medical care",
     "openRoles": 154,
     "latestNews": {
       "title": "Legion Health raises $17M Series A for insurer-covered virtual psychiatry",
@@ -22367,7 +22429,7 @@
   {
     "source": "yc",
     "name": "MobileBoost",
-    "description": "AI SDET for mobile apps",
+    "description": "AI SDET for mobile apps. MobileBoost is an AI SDET for iOS and Android apps.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4fdfe6ee3e3551142b62a5144a0c5d6494e9c0ac.png",
     "website": "https://www.mobileboost.io/yc",
     "sourceUrl": "https://www.ycombinator.com/companies/mobileboost",
@@ -22425,6 +22487,7 @@
     "alsoIn": [],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "AI SDET for mobile apps",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -22510,7 +22573,7 @@
   {
     "source": "yc",
     "name": "Soco",
-    "description": "Visual AI shopping",
+    "description": "Visual AI shopping. Soco: You talk to it, it brings you hundreds of products.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/48360413020d2b744e8c5f969d2f31d5390b1957.png",
     "website": "https://socosearch.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/soco",
@@ -22560,7 +22623,8 @@
     "id": "yc-soco",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2021
+    "founded": 2021,
+    "oneLiner": "Visual AI shopping"
   },
   {
     "source": "yc",
@@ -23133,7 +23197,7 @@
   {
     "source": "yc",
     "name": "SalaryBox",
-    "description": "Gusto for India",
+    "description": "Gusto for India. Salarybox is a payroll app for small businesses in India.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bfea3ef1c729dbc6ec5526da896c404d28fa550f.png",
     "website": "https://salarybox.in/",
     "sourceUrl": "https://www.ycombinator.com/companies/salarybox",
@@ -23190,6 +23254,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "Gusto for India",
     "latestNews": {
       "title": "SalaryBox gets $4 million in seed funding from Y Combinator, others - The Economic Times",
       "url": "https://economictimes.indiatimes.com/tech/funding/salarybox-gets-4-million-in-seed-funding-from-y-combinator-others/articleshow/87755076.cms",
@@ -23323,7 +23388,7 @@
   {
     "source": "yc",
     "name": "Hyperbrowser",
-    "description": "Web infra for AI agents",
+    "description": "Web infra for AI agents. Hyperbrowser.ai is the internet infrastructure for AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f3b213c6492ebfd585bec4644b94f381db09e0e4.png",
     "website": "https://hyperbrowser.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/hyperbrowser",
@@ -23383,6 +23448,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Diana Hu",
+    "oneLiner": "Web infra for AI agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24193,7 +24259,7 @@
   {
     "source": "yc",
     "name": "GetDot",
-    "description": "Your AI Data Analyst",
+    "description": "Your AI Data Analyst. Our mission is to help everybody in an organization to take data-driven decisions, by democratizing access to trusted high-quality data and metrics.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a36b7c96b74a0599b17814e9f0a758e676fd706a.png",
     "website": "https://getdot.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/getdot",
@@ -24258,6 +24324,7 @@
     "country": "Germany",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "Your AI Data Analyst",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -25541,7 +25608,7 @@
   {
     "source": "yc",
     "name": "ContraForce",
-    "description": "Security Delivery Platform to orchestrate AI agents for Service…",
+    "description": "ContraForce delivers a first-of-its-kind Security Delivery Platform that automates security engineering, AI-operator workflows, and multi-tenant incident response for Service Providers and Teams.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/432a4f78b4ff1733ad967eccea1a465f5a83c959.png",
     "website": "https://www.contraforce.com",
     "sourceUrl": "https://www.ycombinator.com/companies/contraforce",
@@ -25586,6 +25653,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "Security Delivery Platform to orchestrate AI agents for Service…",
     "latestNews": {
       "title": "ContraForce Announces $2M Seed Investment from DataTribe | Business Wire",
       "url": "https://www.businesswire.com/news/home/20211221005065/en/ContraForce-Announces-2M-Seed-Investment-from-DataTribe",
@@ -25734,7 +25802,7 @@
   {
     "source": "yc",
     "name": "Spoken",
-    "description": "Never overpay online",
+    "description": "Never overpay online. Spoken is a website where users compare buying options for the exact same product across multiple stores.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb68ef89a464af9a6400e5fd08ed7a7f92342b66.png",
     "website": "http://www.spoken.io",
     "sourceUrl": "https://www.ycombinator.com/companies/spoken",
@@ -25797,6 +25865,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Never overpay online",
     "latestNews": {
       "title": "Why do retailers white label certain products? - Marketplace",
       "url": "https://www.marketplace.org/2024/10/01/white-label-retailers-furniture-decor-home-online-shopping-e-commerce/",
@@ -26385,7 +26454,7 @@
   {
     "source": "yc",
     "name": "TigerEye",
-    "description": "AI for Construction",
+    "description": "AI for Construction. TigerEye eliminates bullsh*t so construction professionals can focus",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb773861a8ee7d9c8f9ea1ad72eeeb3cc4a2283e.png",
     "website": "http://tigereye.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/tigereye",
@@ -26438,6 +26507,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Garry Tan",
+    "oneLiner": "AI for Construction",
     "latestNews": {
       "title": "TigerEye releases open-source DuckDB.dart to simplify data-intensive application development - SiliconANGLE",
       "url": "https://siliconangle.com/2024/08/15/tigereye-releases-open-source-duckdb-dart-simplify-data-intensive-application-development/",
@@ -26704,7 +26774,7 @@
   {
     "source": "yc",
     "name": "Sieve",
-    "description": "The multimodal data lab",
+    "description": "The multimodal data lab. Sieve builds the data and environments frontier AI labs use to train the next generation of multimodal systems.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b247c36fd7cd016d5bb505d32429cd07b9acfcbb.png",
     "website": "https://sievedata.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/sieve",
@@ -26762,6 +26832,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
+    "oneLiner": "The multimodal data lab",
     "openRoles": 8,
     "latestNews": {
       "title": "Sieve's Video AI API Beta and ~$4M Raise | Sieve Blog - Video AI | Sieve",
@@ -27806,7 +27877,7 @@
   {
     "source": "yc",
     "name": "Industrial Next",
-    "description": "IndustrialNext builds the AI brain for manufacturing –…",
+    "description": "We're building the brain for the factory floor, developing AI-driven robotic systems powered by a proprietary foundation model for the difficult, contact-rich manufacturing tasks where conventional automation falls short.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f77b3fae4e9032c53ab1dabf92d2dde1c13be9a0.png",
     "website": "https://www.industrialnext.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/industrial-next",
@@ -27864,6 +27935,7 @@
     ],
     "founded": 2021,
     "partner": "Diana Hu",
+    "oneLiner": "IndustrialNext builds the AI brain for manufacturing –…",
     "sameAs": [
       "plugandplay-industrial-next"
     ],
@@ -28669,7 +28741,7 @@
   {
     "source": "yc",
     "name": "Beam",
-    "description": "AI-Native Cloud Platform",
+    "description": "AI-Native Cloud Platform. Beam is cloud platform for AI inference, sandboxes, and agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cf7324872fe6b37d7579334928f7018d2099483b.png",
     "website": "https://beam.cloud",
     "sourceUrl": "https://www.ycombinator.com/companies/beam",
@@ -28728,6 +28800,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "AI-Native Cloud Platform",
     "openRoles": 11,
     "latestNews": {
       "title": "Slai makes intelligent choices around machine learning setups for developers – TechCrunch",
@@ -30985,7 +31058,7 @@
   {
     "source": "yc",
     "name": "Rome AI",
-    "description": "AI lab in San Francisco",
+    "description": "AI lab in San Francisco. We helped 80+ drivers earn up to 40% more by finding 10x more loads.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b3ce533baa712c5f3600e9396283ebfae0b33da7.png",
     "website": "https://rome.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/rome-ai",
@@ -31035,6 +31108,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
+    "oneLiner": "AI lab in San Francisco",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q141626529"
@@ -31622,6 +31696,9 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Aaron Epstein",
+    "acquirer": "Vantaca",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://www.ycombinator.com/companies/hoai",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -31689,7 +31766,7 @@
   {
     "source": "yc",
     "name": "Status",
-    "description": "Sims but Social Media",
+    "description": "Sims but Social Media. Status allows users to live in immersive fantasy worlds through the familiar lens of social media.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/66b261d06ec27d85efae10b1912e47d9eb0ee4c6.png",
     "website": "https://www.statusai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/status",
@@ -31739,6 +31816,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Brad Flora",
+    "oneLiner": "Sims but Social Media",
     "latestNews": {
       "title": "Forget the feed: Status AI raises $17M to turn social media into interactive entertainment | TechCrunch",
       "url": "https://techcrunch.com/2026/05/19/gamified-social-media-network-status-announces-17m-funding-to-help-usher-in-new-era-of-social-networking/",
@@ -31812,7 +31890,7 @@
   {
     "source": "yc",
     "name": "Ploomber",
-    "description": "Heroku for AI",
+    "description": "Heroku for AI. We are building a cloud platform to help companies deploy and scale AI applications.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b5abaea13a47b9e7cb04c8d183b6a2056824f626.png",
     "website": "https://ploomber.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/ploomber",
@@ -31869,7 +31947,8 @@
     "id": "yc-ploomber",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2022
+    "founded": 2022,
+    "oneLiner": "Heroku for AI"
   },
   {
     "source": "yc",
@@ -34118,7 +34197,7 @@
   {
     "source": "yc",
     "name": "Bunting Labs",
-    "description": "AI Models for GIS",
+    "description": "AI Models for GIS. Bunting Labs researches and develops custom AI models for surveying and GIS.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/56779177435211428fc3b60658c5b05d7288f710.png",
     "website": "https://buntinglabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bunting-labs",
@@ -34176,6 +34255,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
+    "oneLiner": "AI Models for GIS",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -34400,7 +34480,7 @@
   {
     "source": "yc",
     "name": "Impractical",
-    "description": "Your autonomous motion designer that turns every feature into a…",
+    "description": "Impractical is your team's autonomous motion designer - trained off of hours of motion design courses, examples - built to ship stunning videos while your team ships features.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/496a25e4233f08a9c98a89b4cb57a9e0a977427e.png",
     "website": "https://impractical.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/impractical",
@@ -34460,6 +34540,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "oneLiner": "Your autonomous motion designer that turns every feature into a…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "team@impractical.ai"
@@ -34672,7 +34753,7 @@
   {
     "source": "yc",
     "name": "Trebu",
-    "description": "AI coworker that automates freight tendering and shipment monitoring…",
+    "description": "Trebu is an AI coworker for road freight.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f1ea718ab51ac3d5f67fb219123a1b48b224d48d.png",
     "website": "https://www.trebu.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/trebu",
@@ -34729,6 +34810,7 @@
       "plugandplay"
     ],
     "founded": 2022,
+    "oneLiner": "AI coworker that automates freight tendering and shipment monitoring…",
     "sameAs": [
       "plugandplay-trebu"
     ],
@@ -35326,7 +35408,7 @@
   {
     "source": "yc",
     "name": "Popsy",
-    "description": "AI tool that finds you leads on Reddit and sends them hyper…",
+    "description": "Popsy is an AI tool that finds you leads on Reddit and sends them hyper personalized DMs.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ada7a7ab505e37bb2de88fd9b81eb0bedd4997f2.png",
     "website": "https://popsy.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/popsy",
@@ -35381,12 +35463,13 @@
     "id": "yc-popsy",
     "country": "Slovenia",
     "alsoIn": [],
-    "founded": 2021
+    "founded": 2021,
+    "oneLiner": "AI tool that finds you leads on Reddit and sends them hyper…"
   },
   {
     "source": "yc",
     "name": "Juicebox",
-    "description": "AI Agents for Recruiting",
+    "description": "AI Agents for Recruiting. Juicebox is on a mission to help teams win the talent war.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2a2858087cb4a0409dfdf9550fd470d4f1798ec6.png",
     "website": "https://juicebox.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/juicebox",
@@ -35447,6 +35530,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "oneLiner": "AI Agents for Recruiting",
     "openRoles": 34,
     "latestNews": {
       "title": "Juicebox raises $80M at $850M valuation for AI hiring",
@@ -35459,7 +35543,7 @@
   {
     "source": "yc",
     "name": "Phind",
-    "description": "AI search engine",
+    "description": "Phind is an AI search engine.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8151bfb74b7fe2072291d1efc343fcf50f977bec.png",
     "website": "https://phind.com",
     "sourceUrl": "https://www.ycombinator.com/companies/phind",
@@ -35521,6 +35605,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
+    "oneLiner": "AI search engine",
     "wikidata": "Q137899681"
   },
   {
@@ -36029,7 +36114,7 @@
   {
     "source": "yc",
     "name": "Thera",
-    "description": "AI-Native Finance OS",
+    "description": "AI-Native Finance OS. Thera is an AI-native ecosystem of apps to run a modern business: global payroll, treasury, spend management, invoicing/payments.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7e4349496f6bae01d17c1074e4815ebae20787d3.png",
     "website": "https://www.getthera.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thera",
@@ -36079,6 +36164,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "AI-Native Finance OS",
     "openRoles": 11,
     "latestNews": {
       "title": "Thera scores $4M to make it easier to hire, pay global employees | VentureBeat",
@@ -36158,7 +36244,7 @@
   {
     "source": "yc",
     "name": "Coris",
-    "description": "AI risk and ops platform for Payment Processors, Banks, SaaS…",
+    "description": "Coris is the AI platform for payments risk and operations.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f8d68f694a6b7f9bb0fb7015ac9814c591f45f5d.png",
     "website": "https://coris.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/coris",
@@ -36217,6 +36303,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "AI risk and ops platform for Payment Processors, Banks, SaaS…",
     "openRoles": 2,
     "latestNews": {
       "title": "Coris raises $3.7M, sets sights on AI-driven paradigm shift in SMB risk management | VentureBeat",
@@ -37887,7 +37974,7 @@
   {
     "source": "yc",
     "name": "Oneleet",
-    "description": "YC's most popular security compliance platform (SOC 2, ISO 27001,…",
+    "description": "Oneleet helps companies become secure and compliant through an all-in-one solution that combines automated tools and human expertise.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/35b93ab2671a1397037aa92e0703d5f6c2ec0fba.png",
     "website": "https://www.oneleet.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/oneleet",
@@ -37942,6 +38029,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "YC's most popular security compliance platform (SOC 2, ISO 27001,…",
     "openRoles": 9,
     "latestNews": {
       "title": "Oneleet raises $33M to shake up the world of security compliance | TechCrunch",
@@ -38702,7 +38790,7 @@
   {
     "source": "yc",
     "name": "Landeed",
-    "description": "Landeed is India’s digital infrastructure for property intelligence,…",
+    "description": "Landeed is the AI-native digital infrastructure for property intelligence, verification, and transactions in India.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0810eca0d686750cb529fa49d82db4a6ef2d2a5b.png",
     "website": "https://www.landeed.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/landeed",
@@ -38757,6 +38845,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "oneLiner": "Landeed is India’s digital infrastructure for property intelligence,…",
     "openRoles": 25,
     "latestNews": {
       "title": "Landeed, Fractal Analytics: The AI start-ups fixing India's broken roads and messy land records",
@@ -38769,7 +38858,7 @@
   {
     "source": "yc",
     "name": "Chima",
-    "description": "Building infrastructure tools to help large companies customize their…",
+    "description": "Chima solves for this through a sleek, interoperable layer before the standard generative AI models are applied.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/73b01925c3fe10e55b7ea30eed61c9a2d82f29d3.png",
     "website": "https://www.withchima.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/chima",
@@ -38820,6 +38909,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
+    "oneLiner": "Building infrastructure tools to help large companies customize their…",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -39393,6 +39483,9 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "acquirer": "Asana",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.ycombinator.com/companies/stackai",
     "latestNews": {
       "title": "Asana acquires no-code agent-builder StackAI | TechCrunch",
       "url": "https://techcrunch.com/2026/05/28/asana-acquires-no-code-agent-builder-stack-ai/",
@@ -39470,7 +39563,7 @@
   {
     "source": "yc",
     "name": "Blyss",
-    "description": "End-to-end encrypted AI.",
+    "description": "End-to-end encrypted AI. Blyss is an AI model provider built on strong security guarantees.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a070a3276443496b8e98455f7edba47028991034.png",
     "website": "https://blyss.dev/",
     "sourceUrl": "https://www.ycombinator.com/companies/blyss",
@@ -39529,6 +39622,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "oneLiner": "End-to-end encrypted AI.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@blyss.dev"
@@ -39607,7 +39701,7 @@
   {
     "source": "yc",
     "name": "Linum",
-    "description": "type text, dream video",
+    "description": "type text, dream video. Linum builds generative video models.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dfa8ece84ef2c7a7d1d679ee7a41f9d4e488ac86.png",
     "website": "https://www.linum.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/linum",
@@ -39664,6 +39758,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Jared Friedman",
+    "oneLiner": "type text, dream video",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -41045,7 +41140,7 @@
   {
     "source": "yc",
     "name": "Salient",
-    "description": "AI Servicing for Lenders",
+    "description": "AI Servicing for Lenders. Salient is an AI workflow automation tool for lenders.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f78d48c4c1feae2f8495a8a4df57cd2b6fe14153.png",
     "website": "https://www.trysalient.com",
     "sourceUrl": "https://www.ycombinator.com/companies/salient",
@@ -41103,6 +41198,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
+    "oneLiner": "AI Servicing for Lenders",
     "openRoles": 9,
     "latestNews": {
       "title": "How Salient, an AI loan processing startup valued at $500M, grew ARR to $25M",
@@ -41180,7 +41276,7 @@
   {
     "source": "yc",
     "name": "Omnistrate",
-    "description": "Build your control plane to deploy your product in your customer VPC…",
+    "description": "Omnistrate helps software companies to build their own private-label control plane to deliver your product as vendor-hosted SaaS, inside customer cloud accounts/VPCs/Kubernetes clusters, on-premises, in air-gapped environments, and through cloud marketplaces.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/428feb2a5e495458be88abd1793ebca289d4798b.png",
     "website": "http://www.omnistrate.com",
     "sourceUrl": "https://www.ycombinator.com/companies/omnistrate",
@@ -41235,6 +41331,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Build your control plane to deploy your product in your customer VPC…",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -41528,7 +41625,7 @@
   {
     "source": "yc",
     "name": "Scanbase",
-    "description": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
+    "description": "Scanbase makes it easy for medical companies to convert photos of rapid diagnostic tests into results.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c9177f461ffabba1796fab772ec9f376ad91bf4e.png",
     "website": "https://www.scanbase.com",
     "sourceUrl": "https://www.ycombinator.com/companies/scanbase",
@@ -41588,6 +41685,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Tom Blomfield",
+    "oneLiner": "The API for Diagnostic Test Analysis (COVID-19, FLU, RSV, STD,…",
     "latestNews": {
       "title": "Y Combinator’s Most Recent Winter 2023 Batch Shows A Shift To AI, DevTools And B2B",
       "url": "https://news.crunchbase.com/venture/y-combinator-winter-2023-shift-ai-devtools-b2b/",
@@ -43798,7 +43896,7 @@
   {
     "source": "yc",
     "name": "Shortbread",
-    "description": "Read romance comics.",
+    "description": "Read romance comics. Shortbread app is Netflix for romance comics built by a team of women writers, artists and engineers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/078f1845141c235e73d8a7d865841150d50fcf92.png",
     "website": "https://www.shortbread.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/shortbread",
@@ -43857,6 +43955,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
+    "oneLiner": "Read romance comics.",
     "latestNews": {
       "title": "Our favorite startups from YC's Winter 2023 Demo Day — Part 1 | TechCrunch",
       "url": "https://techcrunch.com/2023/04/05/y-combinator-demo-day-favorites-part-one/",
@@ -44969,7 +45068,7 @@
   {
     "source": "yc",
     "name": "Decohere",
-    "description": "Real-time generative AI",
+    "description": "Decohere is building product and infrastructure for real-time generative AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c8b52d23619be197ec836547295f0d1ac0bf36b9.png",
     "website": "https://decohere.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/decohere",
@@ -45029,6 +45128,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Diana Hu",
+    "oneLiner": "Real-time generative AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "decohere.co"
@@ -45481,7 +45581,7 @@
   {
     "source": "yc",
     "name": "Metal",
-    "description": "The AI context platform for private capital. Everything your firm…",
+    "description": "The AI context platform for private capital. Metal is the context platform for private capital.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0bdcc8475801e999a95ad750970c80614d23f5c4.png",
     "website": "https://metal.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/metal",
@@ -45548,6 +45648,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Aaron Epstein",
+    "oneLiner": "The AI context platform for private capital. Everything your firm…",
     "openRoles": 1,
     "latestNews": {
       "title": "Metal Raises $5M from Base10 Partners to Transform Private Market Investing with AI",
@@ -46276,7 +46377,7 @@
   {
     "source": "yc",
     "name": "Vaero",
-    "description": "AI for Human Writing",
+    "description": "AI for Human Writing. Vaero's AI produces the most human sounding writing in the world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e8880a43b4d78bdcd9007972307a7188143b601c.png",
     "website": "https://vaero.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/vaero",
@@ -46322,6 +46423,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "AI for Human Writing",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "vaero.co"
@@ -47020,6 +47122,9 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "acquirer": "Collibra",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.ycombinator.com/companies/deasy-labs",
     "latestNews": {
       "title": "Data governance platform Deasie raises $2.9 million in seed funding - Business Leader News",
       "url": "https://www.businessleader.co.uk/deasie-raises-2-9-million-seed-funding/",
@@ -47381,7 +47486,7 @@
   {
     "source": "yc",
     "name": "Casca",
-    "description": "Make Banking Magical",
+    "description": "Make Banking Magical. Casca is building AGI for Banking.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/db0a05cec73fa1efa5d096d33cfcc210c8930955.png",
     "website": "https://www.cascading.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/casca",
@@ -47435,6 +47540,7 @@
     ],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Make Banking Magical",
     "sameAs": [
       "plugandplay-cascading-ai"
     ],
@@ -47952,7 +48058,7 @@
   {
     "source": "yc",
     "name": "CORE",
-    "description": "Your AI butler that understands you really well and proactively acts…",
+    "description": "CORE is your AI personal assistant that learns who you are, connects to your apps, and does the work before you ask.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9d0fae4f448de789e718cb96878197c7ecc29e2f.png",
     "website": "https://getcore.me",
     "sourceUrl": "https://www.ycombinator.com/companies/heysol",
@@ -48014,6 +48120,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2025,
+    "oneLiner": "Your AI butler that understands you really well and proactively acts…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -48981,7 +49088,7 @@
   {
     "source": "yc",
     "name": "Serra",
-    "description": "Your 24/7 AI Sourcer",
+    "description": "Your 24/7 AI Sourcer. Serra is an AI sourcer that fully automates candidate sourcing and outreach, finding ideal talent from LinkedIn, GitHub, Crunchbase, and your ATS.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/57d670fdbee5d76264df1f401a8df996bf2097ac.png",
     "website": "https://www.serra.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/serra",
@@ -49039,7 +49146,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "oneLiner": "Your 24/7 AI Sourcer"
   },
   {
     "source": "yc",
@@ -50031,7 +50139,7 @@
   {
     "source": "yc",
     "name": "Surface Labs",
-    "description": "We deploy agent teams that run critical business operations on your…",
+    "description": "Surface Labs is an applied AI lab that enables autonomous companies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d1c735d9ba6a64fce2c94cba6690c524ea7f778.png",
     "website": "https://withsurface.com",
     "sourceUrl": "https://www.ycombinator.com/companies/surface-labs",
@@ -50090,6 +50198,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Garry Tan",
+    "oneLiner": "We deploy agent teams that run critical business operations on your…",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -50583,6 +50692,8 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "acquirer": "Cursor",
+    "acquiredSource": "https://www.ycombinator.com/companies/continue",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -54407,7 +54518,7 @@
   {
     "source": "yc",
     "name": "Goldbridge",
-    "description": "Ramp for Real Estate",
+    "description": "Ramp for Real Estate. Goldbridge is building the financial operating system for the largest asset class in the world – real estate.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d6bc2a399aaabb43bac34995b9a37125e0e1426.png",
     "website": "https://www.goldbridgebanking.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/goldbridge",
@@ -54470,6 +54581,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
+    "oneLiner": "Ramp for Real Estate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "trygoldbridge.com"
@@ -54477,7 +54589,7 @@
   {
     "source": "yc",
     "name": "Onyx",
-    "description": "Open Source AI Chat",
+    "description": "Open Source AI Chat. Onyx is the open source chat UI connected to your company’s docs, apps, and people.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/def9ae8f0c06685a28e8184b828d9de7e1232ad3.png",
     "website": "https://www.onyx.app/",
     "sourceUrl": "https://www.ycombinator.com/companies/onyx",
@@ -54530,6 +54642,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Open Source AI Chat",
     "latestNews": {
       "title": "This Pitch Deck Landed AI Agent Startup Onyx a $10 Million Seed Round - Business Insider",
       "url": "https://www.businessinsider.com/pitch-deck-ai-agent-startup-onyx-seed-round-2025-3",
@@ -54791,7 +54904,7 @@
   {
     "source": "yc",
     "name": "Navier AI",
-    "description": "Agent-Driven Engineering",
+    "description": "Navier AI is building the first Agent-Driven Engineering platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/013b05510174120a0b1551eb38a764500bbd5525.png",
     "website": "http://navier.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/navier-ai",
@@ -54851,6 +54964,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Agent-Driven Engineering",
     "latestNews": {
       "title": "AI engineering startup Navier raises $5.6M seed for hardware design",
       "url": "https://www.axios.com/pro/enterprise-software-deals/2025/12/15/navier-ai-engineering-hardware-design",
@@ -54987,7 +55101,7 @@
   {
     "source": "yc",
     "name": "RadMate AI",
-    "description": "Copilot for radiologists",
+    "description": "We’re building the AI copilot for radiologists, powered by a foundational model for medical imaging.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c98f937de28a21f554069f7c5f1175449869819.png",
     "website": "https://www.radmate.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/radmate-ai",
@@ -55046,7 +55160,8 @@
     "id": "yc-radmate-ai",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "oneLiner": "Copilot for radiologists"
   },
   {
     "source": "yc",
@@ -55334,7 +55449,7 @@
   {
     "source": "yc",
     "name": "Cora",
-    "description": "AI Fitness Coach",
+    "description": "AI Fitness Coach. Cora is a mobile app that provides personalized fitness coaching using health and wearable data.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c4d875b70b030b8234a9895a54859da447f55d2e.png",
     "website": "https://www.corahealth.app/download",
     "sourceUrl": "https://www.ycombinator.com/companies/cora",
@@ -55401,7 +55516,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "oneLiner": "AI Fitness Coach"
   },
   {
     "source": "yc",
@@ -58179,7 +58295,7 @@
   {
     "source": "yc",
     "name": "Attunement",
-    "description": "Attunement turns fragmented behavioral health records into structured…",
+    "description": "Attunement extracts, reconciles, and structures behavioral health records from any source, giving operators, clinicians, and AI systems a single, accurate picture of the patient.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/167203f3b5d690947159f8db21fd55fc9e145e72.png",
     "website": "http://attunement.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/attunement",
@@ -58228,6 +58344,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "oneLiner": "Attunement turns fragmented behavioral health records into structured…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "attunementclinical.com"
@@ -58298,7 +58415,7 @@
   {
     "source": "yc",
     "name": "Meticulate",
-    "description": "Indexing the physical world for AI agents, starting with industrial…",
+    "description": "Meticulate is building a continuously updated knowledge graph of the physical world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c3761b435e24919662b3cb0d2c5381a1f5398ba3.png",
     "website": "https://meticulate.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/meticulate",
@@ -58351,6 +58468,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "oneLiner": "Indexing the physical world for AI agents, starting with industrial…",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -58418,7 +58536,7 @@
   {
     "source": "yc",
     "name": "Zaymo",
-    "description": "Tools for AI agents to run marketing for the world's biggest…",
+    "description": "Zaymo builds the tools AI agents use to do marketing, for the largest ecommerce brands in the world. ~500 brands, including Grüns, Harry's, AG1 and Liquid I.V. (Unilever), run on Zaymo.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b5f257204d98f9d544a5265e0aac1efeeae4f1f3.png",
     "website": "https://zaymo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zaymo",
@@ -58478,6 +58596,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "oneLiner": "Tools for AI agents to run marketing for the world's biggest…",
     "openRoles": 3,
     "latestNews": {
       "title": "Gozney Increases Abandoned Cart Revenue 27% with Zaymo",
@@ -59412,7 +59531,7 @@
   {
     "source": "yc",
     "name": "PandasAI",
-    "description": "PandasAI is an open-source conversational data analysis platform with…",
+    "description": "PandasAI is an open-source library for conversational data analysis.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6eea04f473e3424dc0c2177031cb6829296ee867.png",
     "website": "https://pandas-ai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pandasai",
@@ -59460,6 +59579,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
+    "oneLiner": "PandasAI is an open-source conversational data analysis platform with…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -62209,7 +62329,7 @@
   {
     "source": "yc",
     "name": "Ligo Biosciences",
-    "description": "Enzyme design models.",
+    "description": "Enzyme design models. We are building the next generation of deep-learning models for enzyme design to slash the cost of chemical manufacturing.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bd381079ddb420940e9b57512009e6b5bc73e27a.png",
     "website": "https://www.ligo.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/ligo-biosciences",
@@ -62278,6 +62398,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Diana Hu",
+    "oneLiner": "Enzyme design models.",
     "latestNews": {
       "title": "Show HN: An open-source implementation of AlphaFold3 | Hacker News",
       "url": "https://news.ycombinator.com/item?id=41448439",
@@ -62737,7 +62858,7 @@
   {
     "source": "yc",
     "name": "Treblo",
-    "description": "Create hit songs with AI",
+    "description": "Create hit songs with AI. Treblo is an AI music editor that turns prompts, lyrics, or melodies into full songs in any style.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/06f5522b7fa85084b0dbcbf4b215da1780123f6f.png",
     "website": "https://treblo.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/treblo",
@@ -62797,6 +62918,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Create hit songs with AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -64141,7 +64263,7 @@
   {
     "source": "yc",
     "name": "Spur",
-    "description": "Spur is the validation infrastructure enterprises use to ship at the…",
+    "description": "Spur runs specialized agents against the real product the way a customer would use it: functional, visual, content, native iOS and Android on real devices, and accessibility and compliance.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b63801706e3874e4f1017433f3c6a3ce0dddbca.png",
     "website": "https://www.spurtest.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/spur",
@@ -64195,6 +64317,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "oneLiner": "Spur is the validation infrastructure enterprises use to ship at the…",
     "openRoles": 3,
     "latestNews": {
       "title": "YC Alumni Spur Just Raised $4.5M for Their AI Agent Qa Startup - Business Insider",
@@ -64595,7 +64718,7 @@
   {
     "source": "yc",
     "name": "Latted",
-    "description": "Automated Content Engine",
+    "description": "Automated Content Engine. Latted is an all-in one tool to generate and edit professional AI video projects.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9b29e2d502cf6d25b0468bc3a78f72aad18346f8.png",
     "website": "https://latted.com",
     "sourceUrl": "https://www.ycombinator.com/companies/latted",
@@ -64653,6 +64776,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "oneLiner": "Automated Content Engine",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -64964,7 +65088,7 @@
   {
     "source": "yc",
     "name": "InspectMind AI",
-    "description": "AI that catches costly errors in construction plans before they're…",
+    "description": "We find the gaps, savings and change orders that would otherwise show up in the field.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/380201f9cadb6a3d51cb0328080b2378d425269f.png",
     "website": "https://www.inspectmind.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/inspectmind-ai",
@@ -65011,13 +65135,14 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Pete Koomen",
+    "oneLiner": "AI that catches costly errors in construction plans before they're…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "GetCrux",
-    "description": "AI Creative Strategist",
+    "description": "GetCrux is the AI Creative Strategist to launch winning ads.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e441803edd599221aeb0cd1571b07115de1320cb.png",
     "website": "http://getcrux.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/getcrux",
@@ -65084,6 +65209,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "oneLiner": "AI Creative Strategist",
     "openRoles": 3,
     "latestNews": {
       "title": "Crux is building GenAI-powered business intelligence tools | TechCrunch",
@@ -67304,7 +67430,7 @@
   {
     "source": "yc",
     "name": "Decisional AI",
-    "description": "AI Agents for the Trades",
+    "description": "AI Agents for the Trades. We are the fastest and most reliable way to build automations across every app you use.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/41aabc8daca51e7697f6edfa19e6601f54841485.png",
     "website": "https://www.decisional.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/decisional-ai",
@@ -67369,6 +67495,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Aaron Epstein",
+    "oneLiner": "AI Agents for the Trades",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -69620,7 +69747,7 @@
   {
     "source": "yc",
     "name": "Aluna",
-    "description": "Data for biomedical AI",
+    "description": "Data for biomedical AI. We work with health organizations, to build curated datasets and evals for health AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22ca86b49c410bca80db8c2184748994b96230ae.png",
     "website": "https://alunadata.com",
     "sourceUrl": "https://www.ycombinator.com/companies/aluna",
@@ -69682,7 +69809,8 @@
     "id": "yc-aluna",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2024
+    "founded": 2024,
+    "oneLiner": "Data for biomedical AI"
   },
   {
     "source": "yc",
@@ -70014,7 +70142,7 @@
   {
     "source": "yc",
     "name": "Anara",
-    "description": "AI for researchers",
+    "description": "AI for researchers. Anara is AI for scientific advancement.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c200677edb53d6070e302f09d7f34173e19a46f2.png",
     "website": "https://anara.com",
     "sourceUrl": "https://www.ycombinator.com/companies/anara",
@@ -70064,6 +70192,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Tom Blomfield",
+    "oneLiner": "AI for researchers",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -71092,7 +71221,7 @@
   {
     "source": "yc",
     "name": "Thunder Compute",
-    "description": "The GPU cloud for agents",
+    "description": "Thunder Compute is the GPU cloud for agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2623539c5a9dddb54681db96f38cf2be0f9428d9.png",
     "website": "https://www.thundercompute.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thunder-compute",
@@ -71151,6 +71280,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Aaron Epstein",
+    "oneLiner": "The GPU cloud for agents",
     "openRoles": 1,
     "latestNews": {
       "title": "Thunder Compute raises $13M to squeeze more work out of idle GPUs - SiliconANGLE",
@@ -71794,7 +71924,7 @@
   {
     "source": "yc",
     "name": "Simple AI",
-    "description": "AI voice that sells",
+    "description": "Simple AI is building AI voice that sells.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bdc2c60d479b7ebde0f22e07c40db2956ad5ff6c.png",
     "website": "https://www.usesimple.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/simple-ai",
@@ -71853,6 +71983,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Diana Hu",
+    "oneLiner": "AI voice that sells",
     "openRoles": 9,
     "latestNews": {
       "title": "This AI Startup Is Taking Over Phone Sales",
@@ -72629,7 +72760,7 @@
   {
     "source": "yc",
     "name": "Starcloud",
-    "description": "Data centers in space",
+    "description": "Starcloud is building data centers in space, initially to provide GPU compute to other satellites, and later to address the rapidly growing demand for energy caused by the deployment of AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e9c9b9996bb500ee171134f1e1a0a83f5d48bec3.png",
     "website": "https://www.starcloud.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/starcloud",
@@ -72701,6 +72832,7 @@
     ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "oneLiner": "Data centers in space",
     "sameAs": [
       "plugandplay-starcloud"
     ],
@@ -72906,7 +73038,7 @@
   {
     "source": "yc",
     "name": "Polymet",
-    "description": "AI Product Designer",
+    "description": "AI Product Designer. Polymet uses AI to help non-designers create production-ready designs and front-end code.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9b83146cb0e374a41a184f24deaad8d74f27ad10.png",
     "website": "https://polymet.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/polymet",
@@ -72952,6 +73084,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "AI Product Designer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@polymet.ai"
@@ -73236,7 +73369,7 @@
   {
     "source": "yc",
     "name": "Draft The Record",
-    "description": "AI For Litigation",
+    "description": "AI For Litigation. We are on a mission to provide faster and affordable access to the justice system - starting with depositions and trials.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c84a03d0d402a34192f801bf5c20f40407fa3c88.png",
     "website": "https://www.drafttherecord.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/draft-the-record",
@@ -73296,6 +73429,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
+    "oneLiner": "AI For Litigation",
     "openRoles": 1
   },
   {
@@ -74407,7 +74541,7 @@
   {
     "source": "yc",
     "name": "Ficra",
-    "description": "Automating workflows.",
+    "description": "Automating workflows. Ficra automates workflows for SMBs and Mid-sized businesses and firms.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0dc17fe22b167d4939fbd99c8dd3dcf2bb877cd0.png",
     "website": "https://ficra.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/ficra",
@@ -74463,6 +74597,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Aaron Epstein",
+    "oneLiner": "Automating workflows.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -77082,7 +77217,7 @@
   {
     "source": "yc",
     "name": "Freebuff",
-    "description": "The free coding agent",
+    "description": "The free coding agent. We're making consumer agent products completely free, using the best open source models, and funded by ads.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/75a10846675d9542c49737fd455547758618fbb4.png",
     "website": "https://freebuff.com",
     "sourceUrl": "https://www.ycombinator.com/companies/freebuff",
@@ -77157,6 +77292,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "oneLiner": "The free coding agent",
     "openRoles": 8,
     "latestNews": {
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -77245,7 +77381,7 @@
   {
     "source": "yc",
     "name": "Unusual",
-    "description": "Win your AI audience",
+    "description": "Win your AI audience. Unusual is a research-driven growth consultancy that helps companies build a program to win AI recommendations at scale.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png",
     "website": "https://unusual.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/unusual",
@@ -77302,6 +77438,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "oneLiner": "Win your AI audience",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -77922,7 +78059,7 @@
   {
     "source": "yc",
     "name": "Innate",
-    "description": "Personal AI Robots",
+    "description": "We make personal AI robots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/374e6b2cd282f5fe31c64fcc82aaebb3105153c9.png",
     "website": "https://innate.bot",
     "sourceUrl": "https://www.ycombinator.com/companies/innate",
@@ -77979,6 +78116,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "Personal AI Robots",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -78243,7 +78381,7 @@
   {
     "source": "yc",
     "name": "ArchiLabs",
-    "description": "AI Data Center Design",
+    "description": "AI Data Center Design. ArchiLabs is building the data center project OS.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb2a3cdbbb6f4b0b97cc737484c96197f2cb06a5.png",
     "website": "https://archilabs.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/archilabs",
@@ -78298,6 +78436,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "AI Data Center Design",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -78933,7 +79072,7 @@
   {
     "source": "yc",
     "name": "Enhanced Radar",
-    "description": "AI systems for aviation",
+    "description": "AI systems for aviation. Enhanced Radar is building systems to deliver safety and efficiency to aviation organizations",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e10734051ac91f13f36d26eb75fc983d06a0c0f6.png",
     "website": "https://www.enhancedradar.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/enhanced-radar",
@@ -78991,6 +79130,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Garry Tan",
+    "oneLiner": "AI systems for aviation",
     "latestNews": {
       "title": "United Airlines Ventures Backs Startup Enhanced Radar",
       "url": "https://www.flyingmag.com/united-airlines-startup-enhanced-radar/",
@@ -79374,7 +79514,7 @@
   {
     "source": "yc",
     "name": "Alice.tech",
-    "description": "AI-driven exam prep",
+    "description": "AI-driven exam prep. We’re Duolingo for exams, and more than 10k college students have already used Alice.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d58e9c6646fcf2c8783dc4e02f6ae0189039d29d.png",
     "website": "https://www.alice.tech/",
     "sourceUrl": "https://www.ycombinator.com/companies/alice-tech",
@@ -79425,6 +79565,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "oneLiner": "AI-driven exam prep",
     "latestNews": {
       "title": "Pitch Deck: Alice.Tech Raises $4.8 Million for AI Edtech Platform - Business Insider",
       "url": "https://www.businessinsider.com/pitch-deck-alice-tech-funding-ai-edtech-2025-5",
@@ -79939,7 +80080,7 @@
   {
     "source": "yc",
     "name": "Dexto",
-    "description": "AWS for AI Agents",
+    "description": "AWS for AI Agents. Dexto makes it easy for developers to integrate AI agents into any software application.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/151976ce07fb22bf59209dda8531a283a9eeda58.png",
     "website": "https://www.dexto.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/dexto",
@@ -79999,6 +80140,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "oneLiner": "AWS for AI Agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@dexto.ai"
@@ -81090,7 +81232,7 @@
   {
     "source": "yc",
     "name": "Swerve",
-    "description": "AI Chat & Stories",
+    "description": "AI Chat & Stories. Swerve is an interactive fiction app where AI characters respond to what you say and do.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fff60eea85b9ade2d36bcbadce6b69ecf3141b25.png",
     "website": "https://www.getswerve.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/swerve",
@@ -81149,6 +81291,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "oneLiner": "AI Chat & Stories",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@getswerve.com"
@@ -81792,7 +81935,7 @@
   {
     "source": "yc",
     "name": "Stillwind",
-    "description": "PCB component librarian",
+    "description": "PCB component librarian. Stillwind is a fractional librarian for startups.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c1b36aa3102c0461123d8bc84ffc46b58b33f3a9.png",
     "website": "https://stillwind.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/stillwind",
@@ -81859,6 +82002,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "PCB component librarian",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@stillwind.ai"
@@ -81988,7 +82132,7 @@
   {
     "source": "yc",
     "name": "Lopus",
-    "description": "Headless Data Team",
+    "description": "Headless Data Team. We build a self-healing semantic layer that captures your business logic.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5463151bfe24c55a37e65a12d8f89b62dcef5c86.png",
     "website": "https://lopus.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/lopus",
@@ -82045,6 +82189,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "oneLiner": "Headless Data Team",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -82498,7 +82643,7 @@
   {
     "source": "yc",
     "name": "Riviera",
-    "description": "AI Employees for Hotels",
+    "description": "Riviera builds AI Employees for Hotels.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/790dbe46b89475fab7c527c1403f9dcbd5c92c33.png",
     "website": "https://www.withriviera.com",
     "sourceUrl": "https://www.ycombinator.com/companies/riviera",
@@ -82557,6 +82702,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Brad Flora",
+    "oneLiner": "AI Employees for Hotels",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -83224,7 +83370,7 @@
   {
     "source": "yc",
     "name": "AfterQuery",
-    "description": "Applied research lab curating data solutions for foundation model…",
+    "description": "AfterQuery is an applied research lab curating data solutions for frontier foundation model development.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b63e52a3ec831660a5917dbb85f52cfd61f714e9.png",
     "website": "https://afterquery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/afterquery",
@@ -83283,6 +83429,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Applied research lab curating data solutions for foundation model…",
     "openRoles": 11,
     "latestNews": {
       "title": "AfterQuery Becomes YC’s Fastest Unicorn At $3.2 Billion",
@@ -83839,7 +83986,7 @@
   {
     "source": "yc",
     "name": "Waffle",
-    "description": "AI Video Editor",
+    "description": "AI video editor with hundreds of templates for reels, shorts, and tiktoks.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2861a984e502a76a5886684436e1887e14b08c0f.png",
     "website": "https://www.waffle.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/waffle",
@@ -83894,12 +84041,13 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tom Blomfield"
+    "partner": "Tom Blomfield",
+    "oneLiner": "AI Video Editor"
   },
   {
     "source": "yc",
     "name": "Bluebook",
-    "description": "AI for accounting",
+    "description": "AI for accounting. Bluebook is building AI agents for accounting firms to accelerate research, reconciliations and monthly closings.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ab67c5f36b05352c3fb1a5fa4f7fc41d1908c664.png",
     "website": "https://getbluebook.com",
     "sourceUrl": "https://www.ycombinator.com/companies/bluebook",
@@ -83946,6 +84094,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "AI for accounting",
     "latestNews": {
       "title": "Y Combinator alumni Bluebook raises $3M to build AI agents for accounting firms - Tech.eu",
       "url": "https://tech.eu/2025/02/13/y-combinator-alumni-bluebook-raises-3m-to-build-ai-agents-for-accounting-firms/",
@@ -85483,7 +85632,7 @@
   {
     "source": "yc",
     "name": "Almond",
-    "description": "America's robot factory",
+    "description": "America's robot factory. We build robots for physical AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/37312e12dc6f12e2470a531052ec0e30ee697a75.png",
     "website": "https://almond.bot/",
     "sourceUrl": "https://www.ycombinator.com/companies/almond-2",
@@ -85542,6 +85691,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "David Lieb",
+    "oneLiner": "America's robot factory",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -85752,7 +85902,7 @@
   {
     "source": "yc",
     "name": "Method",
-    "description": "Agents that improve",
+    "description": "Agents that improve. Method turns repeated work into workflows your coding agent can run, check, and improve.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9706bbce9dc3489f8db897884b3967bde457e6ca.png",
     "website": "https://withmethod.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/method",
@@ -85804,6 +85954,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Pete Koomen",
+    "oneLiner": "Agents that improve",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -86788,7 +86939,7 @@
   {
     "source": "yc",
     "name": "Freesolo",
-    "description": "Product Native Models",
+    "description": "Product Native Models. Freesolo works with companies to encode user-trajectory knowledge into specialized models that outperform the state of the art at much lower latency and cost.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/45d118ce06f810c00f7b1f3105cf4f7906bd0d55.png",
     "website": "https://freesolo.co",
     "sourceUrl": "https://www.ycombinator.com/companies/freesolo",
@@ -86847,6 +86998,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Pete Koomen",
+    "oneLiner": "Product Native Models",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -87799,7 +87951,7 @@
   {
     "source": "yc",
     "name": "Besimple AI",
-    "description": "Voice data for AI",
+    "description": "Voice data for AI. We are building the data layer for AI, starting with audio.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8305d688995d7c8f184d463f02f3ded6947c12e7.png",
     "website": "https://besimple.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/besimple-ai",
@@ -87856,6 +88008,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "Voice data for AI",
     "openRoles": 5,
     "latestNews": {
       "title": "Announcing our seed round led by YCombinator - Besimple AI",
@@ -88222,7 +88375,7 @@
   {
     "source": "yc",
     "name": "Eloquent AI",
-    "description": "AI Operators for financial services, from the front office to the…",
+    "description": "AI Operators for financial services, from the front office to the back office.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/af87e3855cde7932b789b7149e717ec9f587f704.png",
     "website": "https://eloquentai.co",
     "sourceUrl": "https://www.ycombinator.com/companies/eloquent-ai",
@@ -88283,6 +88436,7 @@
     ],
     "founded": 2025,
     "partner": "Tom Blomfield",
+    "oneLiner": "AI Operators for financial services, from the front office to the…",
     "sameAs": [
       "plugandplay-eloquent-ai"
     ],
@@ -89487,7 +89641,7 @@
   {
     "source": "yc",
     "name": "StarSling",
-    "description": "Self-improving CI",
+    "description": "Self-improving CI. StarSling Runners continuously improve your CI to make it up to 10x faster and 13x cheaper.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fae29a98d132c4b435b336dbb5d6cf4a1aaf5de7.png",
     "website": "https://starsling.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/starsling",
@@ -89544,6 +89698,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tom Blomfield",
+    "oneLiner": "Self-improving CI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@starsling.dev"
@@ -90764,7 +90919,7 @@
   {
     "source": "yc",
     "name": "Playgent",
-    "description": "Sandboxes for AI agents",
+    "description": "Sandboxes for AI agents. Playgent provides infrastructure to create high-fidelity sandbox environments for AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5ad8d62052816b9ab3349fc92ba2137b2b1edb02.png",
     "website": "https://useplaygent.com",
     "sourceUrl": "https://www.ycombinator.com/companies/playgent",
@@ -90822,6 +90977,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
+    "oneLiner": "Sandboxes for AI agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -91338,7 +91494,7 @@
   {
     "source": "yc",
     "name": "Monarcha",
-    "description": "Turn maps into data",
+    "description": "Turn maps into data. Monarcha is an AI-powered georeferencing platform built for mining, infrastructure, and land intelligence teams.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/38fd308146451e43151aa665382eac217d1f3ccf.png",
     "website": "https://monarcha.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/monarcha",
@@ -91390,6 +91546,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Turn maps into data",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@monarcha.ai"
@@ -91441,7 +91598,7 @@
   {
     "source": "yc",
     "name": "Wafer",
-    "description": "AI that makes AI fast",
+    "description": "AI that makes AI fast. Wafer builds AI agents that work as autonomous performance engineers, optimizing GPU kernels for AI inference.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d73d3d68555ca97a0b7fa88945cb6c577d872c4c.png",
     "website": "https://www.wafer.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/wafer",
@@ -91499,6 +91656,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
+    "oneLiner": "AI that makes AI fast",
     "latestNews": {
       "title": "Building AI That Optimizes AI - YouTube",
       "url": "https://www.youtube.com/watch?v=7JoqmM5EPXo&t=9s",
@@ -91756,7 +91914,7 @@
   {
     "source": "yc",
     "name": "Frizzle",
-    "description": "AI Grading for Teachers",
+    "description": "AI Grading for Teachers. Frizzle uses AI to grade handwritten math assignments for teachers and transform them into rich analytics and differentiated assessment to help personalize instruction for every student.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3daf2d29bc3da3d9f526ade87b3daa93b0d6a6cd.png",
     "website": "https://www.frizzle.com",
     "sourceUrl": "https://www.ycombinator.com/companies/frizzle",
@@ -91811,6 +91969,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "AI Grading for Teachers",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -92207,7 +92366,7 @@
   {
     "source": "yc",
     "name": "Kestroll",
-    "description": "AI video editor",
+    "description": "AI video editor with taste.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7a2c085f8445d928a1f0f379cb3bc64ffb604707.png",
     "website": "https://www.kestroll.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/kestroll",
@@ -92264,6 +92423,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Brad Flora",
+    "oneLiner": "AI video editor",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -94536,7 +94696,7 @@
   {
     "source": "yc",
     "name": "SigmanticAI",
-    "description": "The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…",
+    "description": "SigmanticAI is building an AI-native hardware development assistant that automates the entire RTL design flow, from natural language to synthesizable HDL and testbenches, inside a seamless VSCode fork.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/551c81e2cf1198e6431c7a170e74ee43deff6f61.png",
     "website": "https://www.sigmanticai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sigmanticai",
@@ -94594,6 +94754,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
+    "oneLiner": "The Cursor for Chip Design - Delivering Silicon-Ready Chip Designs…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@sigmanticai.com"
@@ -95557,7 +95718,7 @@
   {
     "source": "yc",
     "name": "NOSO LABS",
-    "description": "AGI for home service",
+    "description": "AGI for home service. We build AI agents to support technicians by improving diagnostic accuracy and helping them capture sales opportunities.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/65242d9e142c66d4afe70eb47ebf05c1dcff789c.png",
     "website": "https://noso.so",
     "sourceUrl": "https://www.ycombinator.com/companies/noso-labs",
@@ -95615,6 +95776,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
+    "oneLiner": "AGI for home service",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -96748,7 +96910,7 @@
   {
     "source": "yc",
     "name": "Sylvian",
-    "description": "Specialized AI Agents.",
+    "description": "Sylvian helps companies build specialized AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9ce6100b0248b0cf8f017986931a26cfe36046f3.png",
     "website": "https://sylvian.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/sylvian",
@@ -96803,7 +96965,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Aaron Epstein"
+    "partner": "Aaron Epstein",
+    "oneLiner": "Specialized AI Agents."
   },
   {
     "source": "yc",
@@ -96959,7 +97122,7 @@
   {
     "source": "yc",
     "name": "Hyperspell",
-    "description": "Your Company Brain",
+    "description": "Hyperspell is your Company Brain.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4149c6afc651c9770fc182e08dde776e24f88554.png",
     "website": "https://hyperspell.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hyperspell",
@@ -97017,6 +97180,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "oneLiner": "Your Company Brain",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -99297,7 +99461,7 @@
   {
     "source": "yc",
     "name": "Radius",
-    "description": "The super-app for work",
+    "description": "The super-app for work. Radius brings your apps, projects, and AI agents together in one app for macOS.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png",
     "website": "https://radius.computer/",
     "sourceUrl": "https://www.ycombinator.com/companies/radiusbrowser",
@@ -99361,6 +99525,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Aaron Epstein",
+    "oneLiner": "The super-app for work",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -100029,7 +100194,7 @@
   {
     "source": "yc",
     "name": "Relaw",
-    "description": "AI Legal OS",
+    "description": "AI Legal OS. Relaw powers leading AI-native law firms.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bb0260bafa98dc299797de55569bc9898b1505c1.png",
     "website": "https://www.relaw.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/relaw",
@@ -100078,6 +100243,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Aaron Epstein",
+    "oneLiner": "AI Legal OS",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -100146,7 +100312,7 @@
   {
     "source": "yc",
     "name": "Metorial",
-    "description": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
+    "description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP).",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7d6cf9656ff81c358bc8acc1f8b0221e2f963a06.png",
     "website": "https://metorial.com",
     "sourceUrl": "https://www.ycombinator.com/companies/metorial",
@@ -100210,6 +100376,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Andrew Miklas",
+    "oneLiner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
     "openRoles": 3,
     "latestNews": {
       "title": "The Top Startups To Watch From Y Combinator’s Fall 2025 Batch",
@@ -101008,7 +101175,7 @@
   {
     "source": "yc",
     "name": "Fastshot",
-    "description": "Lovable for mobile apps",
+    "description": "Lovable for mobile apps. Fastshot is a no-code mobile development platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bac15cb365c68f8004b888ffdda5946e5ec65b76.png",
     "website": "https://www.fastshot.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/fastshot",
@@ -101065,6 +101232,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tom Blomfield",
+    "oneLiner": "Lovable for mobile apps",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -102319,6 +102487,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
+    "oneLiner": "Inference research at the frontier. Faster, cheaper frontier models…",
     "latestNews": {
       "title": "MetalRT brings the first unified AI inference engine to Apple Silicon",
       "url": "https://www.msn.com/en-us/news/other/metalrt-brings-the-first-unified-ai-inference-engine-to-apple-silicon/ar-AA1YLTt1",
@@ -102840,7 +103009,7 @@
   {
     "source": "yc",
     "name": "RamAIn",
-    "description": "RamAIn - AI Employees with a computer to perform business tasks just…",
+    "description": "RamAIn Employees join your team just like a human.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1a10a6d3695c38f916de546238a447f1633ea982.png",
     "website": "https://ramain.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/ramain",
@@ -102895,6 +103064,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
+    "oneLiner": "RamAIn - AI Employees with a computer to perform business tasks just…",
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -103523,7 +103693,7 @@
   {
     "source": "yc",
     "name": "Fenrock AI",
-    "description": "AI agents for banks",
+    "description": "AI agents for banks. We're building the Legora for traditional financial services, working closely with US bank CEOs to transform their businesses.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/49628c649d0cbcd7910ecb380ad944b7613d8242.png",
     "website": "https://fenrock.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/fenrock-ai",
@@ -103582,6 +103752,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
+    "oneLiner": "AI agents for banks",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -103707,7 +103878,7 @@
   {
     "source": "yc",
     "name": "SideKit",
-    "description": "Consumer app studio.",
+    "description": "SideKit is a consumer app studio that makes Island, a different kind of screen time app.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3f92328a175964c6444951d5ecf374ac25667dab.png",
     "website": "https://appsidekit.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sidekit",
@@ -103766,6 +103937,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
+    "oneLiner": "Consumer app studio.",
     "latestNews": {
       "title": "Island is a new screen-time app that turns staying off your phone into a game | TechCrunch",
       "url": "https://techcrunch.com/2026/11/16/island-is-a-new-screen-time-app-that-turns-staying-off-your-phone-into-a-game/",
@@ -104444,7 +104616,7 @@
   {
     "source": "yc",
     "name": "Libra Robotics",
-    "description": "Robot Deployment Engine",
+    "description": "Robot Deployment Engine. Libra Robotics is building the deployment engine for robots, turning customer requirements into deployable robotic solutions - from hardware configuration to executable software.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e588f98ac537da3d55ea3c2b43b0bd505524c7f8.png",
     "website": "https://www.librabots.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/libra-robotics",
@@ -104501,6 +104673,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Tyler Bosmeny",
+    "oneLiner": "Robot Deployment Engine",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@librabots.com"
@@ -105733,7 +105906,7 @@
   {
     "source": "yc",
     "name": "Wideframe",
-    "description": "AI video editor",
+    "description": "AI video editor. We help video teams deliver better edits, faster.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/18022eca0289ec27600e4e7461ba17298b397ffa.png",
     "website": "https://wideframe.com",
     "sourceUrl": "https://www.ycombinator.com/companies/wideframe",
@@ -105791,6 +105964,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "oneLiner": "AI video editor",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -106047,7 +106221,7 @@
   {
     "source": "yc",
     "name": "PerfectBit, Inc.",
-    "description": "Robotics",
+    "description": "Robotics. We train manipulation and control policies that hold up outside the lab, in the unstructured environments where real tasks actually happen.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/900c210e3f57ee42221dbb5ea21f81418b553e70.png",
     "website": "https://perfectbit.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/perfectbit-inc",
@@ -106106,6 +106280,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Garry Tan",
+    "oneLiner": "Robotics",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -106265,7 +106440,7 @@
   {
     "source": "yc",
     "name": "Most Robotic",
-    "description": "Robotics research lab",
+    "description": "Most Robotic is a robotics research lab testing physical AI in the real world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/16ccadcbd2ec474ed470efbc872763f4a7984ec0.png",
     "website": "https://mostrobotic.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/most-robotic",
@@ -106324,6 +106499,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
+    "oneLiner": "Robotics research lab",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -107952,7 +108128,7 @@
   {
     "source": "yc",
     "name": "Ontora",
-    "description": "AI agents that speak to every employee to hand undocumented knowledge…",
+    "description": "Ontora is an AI Agent that speaks to every employee in a company to map how work actually gets done and identify bottlenecks.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/51ba58b94e0a45c3a3cc270067fe72dcf1f9027e.png",
     "website": "https://ontora.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ontora",
@@ -108017,6 +108193,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tom Blomfield",
+    "oneLiner": "AI agents that speak to every employee to hand undocumented knowledge…",
     "latestNews": {
       "title": "Y Combinator P26: Ontora KI-Agenten, Verborgenes Wissen – Ieon Iwanowitsch, Maximilian Arnold, David Korn",
       "url": "https://startup-insider.com/podcast/y-combinator-p26-zwei-monate-alt-ki-agenten-weltweiter-inbound-ieon-iwanowitsch-maximilian-arnold-david-korn/",
@@ -108682,7 +108859,7 @@
   {
     "source": "yc",
     "name": "Amboras",
-    "description": "AI Native Shopify",
+    "description": "AI Native Shopify. Amboras puts your entire e-commerce on autopilot.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/815e274304e4cafa6d5b5dc4a3e60443d6da3251.png",
     "website": "https://amboras.com",
     "sourceUrl": "https://www.ycombinator.com/companies/amboras",
@@ -108737,6 +108914,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Aaron Epstein",
+    "oneLiner": "AI Native Shopify",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -108744,7 +108922,7 @@
   {
     "source": "yc",
     "name": "Tolmo",
-    "description": "Tolmo is the AI security platform that secures every layer of cloud…",
+    "description": "Tolmo is an agent-driven security platform that secures every layer — code, CI, cloud applications at the speed of AI changes.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8b1fe60a254c3f83e0d218298337418aad753714.png",
     "website": "https://www.tolmo.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tolmo",
@@ -108803,6 +108981,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "Tolmo is the AI security platform that secures every layer of cloud…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -112189,7 +112368,7 @@
   {
     "source": "yc",
     "name": "Mochi",
-    "description": "Watch and create anime",
+    "description": "Watch and create anime. We're the #1 app for AI anime, where fans make the stories.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5a4ff579d9f8641bf83c3972b8109496f901b4ac.png",
     "website": "https://www.mochi.tv/",
     "sourceUrl": "https://www.ycombinator.com/companies/mochi",
@@ -112246,6 +112425,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "oneLiner": "Watch and create anime",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -112737,7 +112917,7 @@
   {
     "source": "yc",
     "name": "Context.dev",
-    "description": "Web data API for agents",
+    "description": "Web data API for agents. Context.dev gives AI agents structured data from any website through a single API.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fe20b06c889ed9f1a1b7d9b0ecf522c8e057d68b.png",
     "website": "https://context.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/contextdev",
@@ -112784,6 +112964,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jon Xu",
+    "oneLiner": "Web data API for agents",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -113443,7 +113624,7 @@
   {
     "source": "yc",
     "name": "Standard Machines",
-    "description": "Automating Chip Design",
+    "description": "Automating Chip Design. We're a new kind of chip company focused on autonomy.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/20aa62fc0a930e7bfdba7047f185bab421afd2b2.png",
     "website": "https://standardmachines.com",
     "sourceUrl": "https://www.ycombinator.com/companies/standard-machines",
@@ -113488,6 +113669,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
+    "oneLiner": "Automating Chip Design",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -113540,7 +113722,7 @@
   {
     "source": "yc",
     "name": "Elite",
-    "description": "Healthcare AI",
+    "description": "Healthcare AI. Elite builds AI voice agents that run the front office for healthcare practices.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/950a2e88427ff9cd0ec85f5da8c2e8bd7d8333df.png",
     "website": "https://elitehq.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/elite",
@@ -113599,6 +113781,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "oneLiner": "Healthcare AI",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "elitecompany.co",
@@ -113935,7 +114118,7 @@
   {
     "source": "yc",
     "name": "Click",
-    "description": "Managed Agents API",
+    "description": "Click is the Managed Agents API you can use with any model.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ed30d715c1d9c492a56975e2eb6c95ba888810e.png",
     "website": "https://www.useclick.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/click",
@@ -113985,6 +114168,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Harshita Arora",
+    "oneLiner": "Managed Agents API",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -114184,7 +114368,7 @@
   {
     "source": "yc",
     "name": "Omanta",
-    "description": "A research lab for one",
+    "description": "A research lab for one. Omanta is a personalized research lab for patients who have exhausted standard options, want to prepare proactively for recurrence, or are living with an unresolved diagnosis.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ae1812a6e6a806880355a25e542d3970bd58deb5.png",
     "website": "https://omanta.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/omanta",
@@ -114243,6 +114427,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Diana Hu",
+    "oneLiner": "A research lab for one",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -114771,7 +114956,7 @@
   {
     "source": "yc",
     "name": "Moving Atoms",
-    "description": "AI Scan to BIM",
+    "description": "AI Scan to BIM. Moving Atoms turns laser scans into editable BIM with AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ee4bd602221f77fc05dda940b7202523dd2b9d10.png",
     "website": "https://movingatoms.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/moving-atoms",
@@ -114837,6 +115022,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
+    "oneLiner": "AI Scan to BIM",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -115567,7 +115753,7 @@
   {
     "source": "yc",
     "name": "Lumeria",
-    "description": "Oura Ring for Skin",
+    "description": "Oura Ring for Skin. Our software then reads that history, connects flare-ups to causes you'd never suspect, and matches products to what your own data shows works.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5911b0640b4a7b63825ae466fa73c1fc1b24c0a3.png",
     "website": "https://lumeria.com",
     "sourceUrl": "https://www.ycombinator.com/companies/lumeria",
@@ -115626,6 +115812,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tyler Bosmeny",
+    "oneLiner": "Oura Ring for Skin",
     "latestNews": {
       "title": "HER HUSTLE EXCLUSIVE: Meet the YC Female Founders Building the “Oura Ring for Your Skin”",
       "url": "https://www.herhustle.telilabs.com/p/her-hustle-exclusive-meet-the-yc",
@@ -117434,7 +117621,7 @@
   {
     "source": "yc",
     "name": "OneCLI",
-    "description": "The vault for AI agents.",
+    "description": "OneCLI is the vault for AI agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e27780d9b15ce1d3fa816c41252545bb371d4ede.png",
     "website": "https://onecli.sh",
     "sourceUrl": "https://www.ycombinator.com/companies/onecli",
@@ -117493,6 +117680,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
+    "oneLiner": "The vault for AI agents.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -117625,7 +117813,7 @@
   {
     "source": "yc",
     "name": "Robocurve",
-    "description": "Evals for robots",
+    "description": "Evals for robots. Robocurve builds open-source tools and independent benchmarks to measure how well robots can do real-world jobs.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1cfdafb2f71eef92d986496e842d5218b330742b.png",
     "website": "https://robocurve.org",
     "sourceUrl": "https://www.ycombinator.com/companies/robocurve",
@@ -117680,6 +117868,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Ankit Gupta",
+    "oneLiner": "Evals for robots",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -117811,7 +118000,7 @@
   {
     "source": "yc",
     "name": "hardware intelligence",
-    "description": "make sense of silicon",
+    "description": "make sense of silicon. Hardware Intelligence makes chip design tools to cut development by months.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3c2193e7412febe2e812491e1a73617bb09eb897.png",
     "website": "https://hardwareintelligence.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/hardware-intelligence",
@@ -117873,6 +118062,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jon Xu",
+    "oneLiner": "make sense of silicon",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -118604,7 +118794,7 @@
   {
     "source": "yc",
     "name": "Runtime",
-    "description": "Agentic Robotics",
+    "description": "Agentic Robotics. Runtime is building a fast, reliable agentic robot brain that helps robots learn new tasks without fine-tuning.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/461a9d05728add7a3449b82167ac418e94d301eb.png",
     "website": "https://runtime.si/",
     "sourceUrl": "https://www.ycombinator.com/companies/runtime-si",
@@ -118671,6 +118861,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Aaron Epstein",
+    "oneLiner": "Agentic Robotics",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -119715,7 +119906,7 @@
   {
     "source": "yc",
     "name": "Orgo",
-    "description": "Computers for Agents",
+    "description": "Computers for Agents. Orgo is the simplest way to give your AI employees their own secure, persistent cloud computers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2e545998082b7c19d428d475144fca56ffb388bb.png",
     "website": "https://www.orgo.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/orgo",
@@ -119777,6 +119968,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Andrew Miklas",
+    "oneLiner": "Computers for Agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -122798,7 +122990,7 @@
   {
     "source": "yc",
     "name": "Archgen Labs",
-    "description": "AI native chip design to stack transistors in 3D to build 40% faster…",
+    "description": "Archgen Labs builds AI-powered chip design tools for the next generation of 3D semiconductors.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/859bb4acfd797a8066a3332a29dbfc4ee42fcb0e.png",
     "website": "https://www.archgenlabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/archgen-labs",
@@ -122858,6 +123050,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Kulveer Taggar",
+    "oneLiner": "AI native chip design to stack transistors in 3D to build 40% faster…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -123819,7 +124012,7 @@
   {
     "source": "yc",
     "name": "Index Law",
-    "description": "Your company's AI lawyer",
+    "description": "Your company's AI lawyer. Index Law is building Mike-1, a superhuman AI lawyer*!",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/99054101faacf0b3423d66ef387cb3cbb6f0339e.png",
     "website": "https://indexlaw.com",
     "sourceUrl": "https://www.ycombinator.com/companies/index-law",
@@ -123866,6 +124059,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "David Lieb",
+    "oneLiner": "Your company's AI lawyer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -124803,7 +124997,7 @@
   {
     "source": "yc",
     "name": "Frontrunner",
-    "description": "Infra + agents for GTM",
+    "description": "Infra + agents for GTM. Frontrunner is infrastructure for GTM agents, powered by our demand index that identifies who needs a product, when, and why.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a9d85abe63d98ee4de2bf8d852d5f9cf4ad82e21.png",
     "website": "https://usefr.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/frontrunner",
@@ -124858,6 +125052,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Aaron Epstein",
+    "oneLiner": "Infra + agents for GTM",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@usefr.com"
@@ -127130,7 +127325,7 @@
   {
     "source": "yc",
     "name": "HIRO Industries",
-    "description": "We’re building an American robotics platform, starting with Origin,…",
+    "description": "HIRO Industries builds affordable, easy-to-use robots for real work.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2e0c2c89eb8bcf5a06953ea5523edc986f1b286a.png",
     "website": "https://hiroindustries.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hiro-industries",
@@ -127188,6 +127383,7 @@
     "alsoIn": [],
     "partner": "Gustaf Alstromer",
     "newSince": "2026-11-19",
+    "oneLiner": "We’re building an American robotics platform, starting with Origin,…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@hiroindustries.com"

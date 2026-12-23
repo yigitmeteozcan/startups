@@ -516,7 +516,8 @@ Each company is an object with the following fields:
 | \`websiteFrom\` | string | Id of the startup’s other record that lists its website; it is repeated here |
 | \`websiteVia\` | string | Who told us the website, where no portfolio names one: \`Tech.eu\`, from the funding round of the company with the same name, country and work |
 | \`countryVia\` | string | \`website\`: no portfolio says the country, the startup's own home page does (its postal address, registration or phone number); \`grant\`: it won a US government grant that only goes to companies there; \`fda\`: its address on a device cleared by the FDA; \`Wikidata\` |
-| \`notStartup\` | string | \`partner\`: a bank, law firm or investor that supports the accelerator and stands in the same list. Not counted as a startup |
+| \`oneLiner\` | string | What the company wrote in YC's one-line field, where that is cut off or only a few words and \`description\` comes from its longer text |
+| \`notStartup\` | string | \`partner\`: a bank, law firm or investor that supports the accelerator and stands in the same list. \`fund\`: a venture fund among the investments. Neither is counted as a startup |
 | \`teamNotes\` | string[] | Lines a source listed as founders that aren’t people |
 | \`social\` | object | \`linkedin\`, \`twitter\`, \`facebook\`, \`crunchbase\`, \`github\` URLs. \`post\`: a post about it (often its launch), \`person\`: a founder's profile, where the portfolio links to one of those instead of the company's page |
 | \`alsoIn\` | string[] | Other portfolios the same company is in |

@@ -11,7 +11,7 @@
 //                            bought them, which the portfolio doesn't say. Each
 //                            one was looked up: buyer, year, and where it says so.
 //                            Without a source: the portfolio says it was sold, and
-//                            its address leads to the buyer.
+//                            its own text or its address names the buyer.
 
 const CORRECTIONS = require('./data/corrections.json');
 const TRANSLATIONS = new Map(Object.entries(require('./data/translations.json')).map(([k, v]) => [flat(k), v]));
@@ -64,7 +64,8 @@ function correct(companies) {
       c.isExit = true;
       c.status = 'acquired';
       c.acquirer = c.acquirer || sale.acquirer;
-      if (sale.source) Object.assign(c, { acquiredYear: sale.year, acquiredSource: sale.source });
+      if (sale.year) c.acquiredYear = sale.year;
+      if (sale.source) c.acquiredSource = sale.source;
     }
     const english = toEnglish(c.description);
     if (english) { c.descriptionOriginal = c.description; c.description = english; }

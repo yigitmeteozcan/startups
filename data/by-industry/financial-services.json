@@ -2847,7 +2847,7 @@
     "programSlugs": [
       "baobab"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2863,7 +2863,11 @@
     },
     "id": "baobab-pennysmart",
     "country": "Ghana",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Flutterwave",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://thebaobabnetwork.com/portfolio"
   },
   {
     "source": "baobab",
@@ -2926,7 +2930,7 @@
     "programSlugs": [
       "baobab"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2943,6 +2947,10 @@
     "id": "baobab-shago-payments",
     "country": "Nigeria",
     "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Alerzo",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://thebaobabnetwork.com/portfolio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

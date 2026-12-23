@@ -617,7 +617,7 @@
   {
     "source": "yc",
     "name": "FastJVM",
-    "description": "Making the JVM faster",
+    "description": "Making the JVM faster. FastJVM analyzes JVM bytecode and applies provably safe optimizations such as automatic parallelization.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d20c1dd1d05527f51041212802e5e737587823ff.png",
     "website": "https://fastjvm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fastjvm",
@@ -674,6 +674,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "oneLiner": "Making the JVM faster",
     "latestNews": {
       "title": "How Inboxbooster Plans To Keep Your Emails Out Of The Spam Folder",
       "url": "https://www.forbes.com/sites/davidprosser/2023/04/18/how-inboxbooster-plans-to-keep-your-emails-out-of-the-spam-folder/",
@@ -686,7 +687,7 @@
   {
     "source": "yc",
     "name": "Terark",
-    "description": "Fastest Storage Engine with the Best Compression, we enables direct…",
+    "description": "Terark built a new storage engine for Database and Data Systems.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.terark.com",
     "sourceUrl": "https://www.ycombinator.com/companies/terark",
@@ -734,7 +735,8 @@
     "extra": {},
     "id": "yc-terark",
     "country": "China",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Fastest Storage Engine with the Best Compression, we enables direct…"
   },
   {
     "source": "yc",
@@ -1114,7 +1116,7 @@
   {
     "source": "yc",
     "name": "Beam",
-    "description": "AI-Native Cloud Platform",
+    "description": "AI-Native Cloud Platform. Beam is cloud platform for AI inference, sandboxes, and agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cf7324872fe6b37d7579334928f7018d2099483b.png",
     "website": "https://beam.cloud",
     "sourceUrl": "https://www.ycombinator.com/companies/beam",
@@ -1173,6 +1175,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "AI-Native Cloud Platform",
     "openRoles": 11,
     "latestNews": {
       "title": "Slai makes intelligent choices around machine learning setups for developers – TechCrunch",
@@ -1629,7 +1632,7 @@
   {
     "source": "yc",
     "name": "Omnistrate",
-    "description": "Build your control plane to deploy your product in your customer VPC…",
+    "description": "Omnistrate helps software companies to build their own private-label control plane to deliver your product as vendor-hosted SaaS, inside customer cloud accounts/VPCs/Kubernetes clusters, on-premises, in air-gapped environments, and through cloud marketplaces.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/428feb2a5e495458be88abd1793ebca289d4798b.png",
     "website": "http://www.omnistrate.com",
     "sourceUrl": "https://www.ycombinator.com/companies/omnistrate",
@@ -1684,6 +1687,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Build your control plane to deploy your product in your customer VPC…",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1887,7 +1891,7 @@
   {
     "source": "yc",
     "name": "Celest",
-    "description": "The Vercel of Flutter",
+    "description": "The Vercel of Flutter. Celest is a backend-as-a-service for Flutter and Dart developers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/708de5f70d1c62cfdbd2dc173bb1fb905166fb19.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/celest",
@@ -1937,12 +1941,13 @@
     "id": "yc-celest",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2023
+    "founded": 2023,
+    "oneLiner": "The Vercel of Flutter"
   },
   {
     "source": "yc",
     "name": "Hyrex",
-    "description": "The COLD Task Framework",
+    "description": "The COLD Task Framework. Hyrex is a task orchestration framework that uses PostgreSQL (or Hyrex Cloud) as a durable task queue.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c33003b33c54f32f641d1dd6956b58f331c3842d.png",
     "website": "https://www.hyrex.io",
     "sourceUrl": "https://www.ycombinator.com/companies/hyrex",
@@ -2000,7 +2005,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "oneLiner": "The COLD Task Framework"
   },
   {
     "source": "yc",
@@ -2124,7 +2130,7 @@
   {
     "source": "yc",
     "name": "Thunder Compute",
-    "description": "The GPU cloud for agents",
+    "description": "Thunder Compute is the GPU cloud for agents.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2623539c5a9dddb54681db96f38cf2be0f9428d9.png",
     "website": "https://www.thundercompute.com",
     "sourceUrl": "https://www.ycombinator.com/companies/thunder-compute",
@@ -2183,6 +2189,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Aaron Epstein",
+    "oneLiner": "The GPU cloud for agents",
     "openRoles": 1,
     "latestNews": {
       "title": "Thunder Compute raises $13M to squeeze more work out of idle GPUs - SiliconANGLE",
@@ -2196,7 +2203,7 @@
   {
     "source": "yc",
     "name": "Starcloud",
-    "description": "Data centers in space",
+    "description": "Starcloud is building data centers in space, initially to provide GPU compute to other satellites, and later to address the rapidly growing demand for energy caused by the deployment of AI.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e9c9b9996bb500ee171134f1e1a0a83f5d48bec3.png",
     "website": "https://www.starcloud.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/starcloud",
@@ -2268,6 +2275,7 @@
     ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "oneLiner": "Data centers in space",
     "sameAs": [
       "plugandplay-starcloud"
     ],
@@ -3377,7 +3385,7 @@
   {
     "source": "yc",
     "name": "machine0",
-    "description": "AWS for Agents",
+    "description": "AWS for Agents. machine0 is a CLI for agent compute: `machine0 new mybox` gives your agent a full cloud VM, billed by the minute, from small up to 60 vCPU / 240 GB and 8×H100s.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0eb24a85015d2fd30115c143876496fed0a17210.png",
     "website": "https://machine0.io",
     "sourceUrl": "https://www.ycombinator.com/companies/machine0",
@@ -3424,13 +3432,14 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Brad Flora",
+    "oneLiner": "AWS for Agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Click",
-    "description": "Managed Agents API",
+    "description": "Click is the Managed Agents API you can use with any model.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ed30d715c1d9c492a56975e2eb6c95ba888810e.png",
     "website": "https://www.useclick.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/click",
@@ -3480,6 +3489,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Harshita Arora",
+    "oneLiner": "Managed Agents API",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3672,7 +3682,7 @@
   {
     "source": "yc",
     "name": "Orgo",
-    "description": "Computers for Agents",
+    "description": "Computers for Agents. Orgo is the simplest way to give your AI employees their own secure, persistent cloud computers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2e545998082b7c19d428d475144fca56ffb388bb.png",
     "website": "https://www.orgo.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/orgo",
@@ -3734,6 +3744,7 @@
     "country": "United States",
     "alsoIn": [],
     "partner": "Andrew Miklas",
+    "oneLiner": "Computers for Agents",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

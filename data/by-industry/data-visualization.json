@@ -68,7 +68,7 @@
   {
     "source": "yc",
     "name": "Movity",
-    "description": "Real estate data visualization. Sold to Trulia Dec…",
+    "description": "Real estate data visualization. Movity.com surfaces geodata (crime, noise, pricing, etc) to help home buyers make better decisions.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/movity",
@@ -131,7 +131,10 @@
     "extra": {},
     "id": "yc-movity",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Trulia",
+    "acquiredSource": "https://www.ycombinator.com/companies/movity",
+    "oneLiner": "Real estate data visualization. Sold to Trulia Dec…"
   },
   {
     "source": "yc",
@@ -1359,7 +1362,7 @@
   {
     "source": "yc",
     "name": "PandasAI",
-    "description": "PandasAI is an open-source conversational data analysis platform with…",
+    "description": "PandasAI is an open-source library for conversational data analysis.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6eea04f473e3424dc0c2177031cb6829296ee867.png",
     "website": "https://pandas-ai.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pandasai",
@@ -1407,6 +1410,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Diana Hu",
+    "oneLiner": "PandasAI is an open-source conversational data analysis platform with…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

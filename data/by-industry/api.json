@@ -139,7 +139,7 @@
   {
     "source": "yc",
     "name": "Mailgun",
-    "description": "Email API service.",
+    "description": "Email API service. Mailgun is a developer-focused email delivery platform that empowers companies to send, receive, and track transactional and marketing emails through an API.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://mailgun.net",
     "sourceUrl": "https://www.ycombinator.com/companies/mailgun",
@@ -194,6 +194,7 @@
     "id": "yc-mailgun",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Email API service.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "mailgun.com"
@@ -344,7 +345,7 @@
   {
     "source": "yc",
     "name": "Framebase",
-    "description": "API for video.",
+    "description": "API for video. Framebase is programmatic video.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://framebase.io",
     "sourceUrl": "https://www.ycombinator.com/companies/framebase",
@@ -415,6 +416,7 @@
     "id": "yc-framebase",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "API for video.",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -483,7 +485,10 @@
     "id": "yc-standard-treasury",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "acquirer": "Silicon Valley Bank",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://www.ycombinator.com/companies/standard-treasury"
   },
   {
     "source": "yc",
@@ -614,7 +619,7 @@
   {
     "source": "yc",
     "name": "Moltin",
-    "description": "eCommerce building blocks through simple APIs for websites & apps.…",
+    "description": "Moltin is an API-first digital commerce solution that enables retailers to build distinctive shopping experiences and embed them into any consumer touchpoint.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f839e103f7e1028b0f7e89364155b4822a02357c.png",
     "website": "https://moltin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/moltin",
@@ -666,7 +671,8 @@
     "id": "yc-moltin",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "oneLiner": "eCommerce building blocks through simple APIs for websites & apps.…"
   },
   {
     "source": "yc",
@@ -1009,7 +1015,7 @@
   {
     "source": "yc",
     "name": "Scaphold.io",
-    "description": "The Universal API",
+    "description": "The Universal API. We’re convinced that it’s the future of APIs and we want to make it readily accessible to everyone else.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://scaphold.io",
     "sourceUrl": "https://www.ycombinator.com/companies/scaphold-io",
@@ -1058,6 +1064,7 @@
     "id": "yc-scaphold-io",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "The Universal API",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1567,7 +1574,10 @@
     "id": "yc-onegraph",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "acquirer": "Netlify",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.ycombinator.com/companies/onegraph"
   },
   {
     "source": "yc",
@@ -1660,7 +1670,7 @@
   {
     "source": "yc",
     "name": "Alpha Vantage",
-    "description": "Developer-friendly and enterprise-grade APIs for financial market…",
+    "description": "Alpha Vantage provides enterprise-grade financial market data through a set of powerful and developer-friendly data APIs and spreadsheets.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fccb7b1e6dbde25d668a442439b79122df4f20cd.png",
     "website": "https://www.alphavantage.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/alpha-vantage",
@@ -1717,6 +1727,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "Developer-friendly and enterprise-grade APIs for financial market…",
     "openRoles": 2,
     "latestNews": {
       "title": "The Best MCP Servers for Stock Market Data in 2026 | API.market",
@@ -2597,7 +2608,7 @@
   {
     "source": "yc",
     "name": "Seam",
-    "description": "API for IoT Devices",
+    "description": "API for IoT Devices. Seam lets developers connect and control 3rd-party connected devices like door locks, thermostats, and more.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dbd6b903d554c68c4aa51a62e4ba89b6e7fdd13c.png",
     "website": "https://seam.co",
     "sourceUrl": "https://www.ycombinator.com/companies/seam",
@@ -2656,6 +2667,7 @@
     "alsoIn": [],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "API for IoT Devices",
     "openRoles": 1
   },
   {
@@ -3159,7 +3171,7 @@
   {
     "source": "yc",
     "name": "FlowEQ",
-    "description": "No-code workflow tool",
+    "description": "No-code workflow tool. FlowEQ is the trusted provider of workflow automation for teams that need to accelerate their work, especially complex processes and high-volume workflows that require human judgment.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cfd0f94346de726cfd01e25c4942e8cca6b59cb6.png",
     "website": "https://www.floweq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/floweq",
@@ -3211,6 +3223,7 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "No-code workflow tool",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4101,7 +4114,7 @@
   {
     "source": "yc",
     "name": "Pelm",
-    "description": "Plaid for utilities",
+    "description": "Plaid for utilities. Pelm is building an API that allows companies to access their user's energy data from utilities.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ec1571f3246ed5e45247c5142d50e87d795561c5.png",
     "website": "https://www.pelm.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pelm",
@@ -4151,6 +4164,7 @@
     "alsoIn": [],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Plaid for utilities",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4392,7 +4406,7 @@
   {
     "source": "yc",
     "name": "SnapTrade",
-    "description": "Plaid for trading",
+    "description": "Plaid for trading. SnapTrade is an API to connect retail brokerage accounts to any fintech app.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b885be266500441faed35bf0a42f335c62c60b2.png",
     "website": "https://snaptrade.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/snaptrade",
@@ -4449,6 +4463,7 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Aaron Epstein",
+    "oneLiner": "Plaid for trading",
     "latestNews": {
       "title": "Passiv Joins Y Combinator Accelerator Cohort - Huddle.Today",
       "url": "https://huddle.today/2022/02/07/passiv-joins-american-startup-accelerator-cohort/",
@@ -5386,7 +5401,7 @@
   {
     "source": "yc",
     "name": "Bridgecard",
-    "description": "Card issuer for Africa",
+    "description": "Card issuer for Africa. Bridgecard makes it easy for fintechs to issue MasterCard or Visa cards that work anywhere in the world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c5e1b47cd7ecdbae56cbc14240cd9bee1aa76d22.png",
     "website": "https://bridgecard.cards",
     "sourceUrl": "https://www.ycombinator.com/companies/bridgecard",
@@ -5442,6 +5457,7 @@
     "country": "Nigeria",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "Card issuer for Africa",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5848,7 +5864,7 @@
   {
     "source": "yc",
     "name": "MovingLake",
-    "description": "Realtime Data Connectors",
+    "description": "Realtime Data Connectors. MovingLake is Fivetran for event-driven architectures.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ca7dff480b4b49f376fc3b90d1adc3c17872277f.png",
     "website": "https://movinglake.com",
     "sourceUrl": "https://www.ycombinator.com/companies/movinglake",
@@ -5910,6 +5926,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "oneLiner": "Realtime Data Connectors",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6566,7 +6583,7 @@
   {
     "source": "yc",
     "name": "Fastgen",
-    "description": "Webflow for the Backend",
+    "description": "Webflow for the Backend. Fastgen is a low-code API and workflow builder with an integrated Postgres DB.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e3d017d6b2932b5d62965a60b41ea099e46ea0c1.png",
     "website": "https://fastgen.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fastgen",
@@ -6630,7 +6647,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "oneLiner": "Webflow for the Backend"
   },
   {
     "source": "yc",
@@ -8621,7 +8639,7 @@
   {
     "source": "yc",
     "name": "Surge",
-    "description": "Stripe for telephony",
+    "description": "Surge is Stripe for telephony.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1f4a489f75647f08676e6de181d0f4d27016b18f.png",
     "website": "https://surge.app",
     "sourceUrl": "https://www.ycombinator.com/companies/surge",
@@ -8679,6 +8697,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
+    "oneLiner": "Stripe for telephony",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@surge.app"
@@ -9536,7 +9555,7 @@
   {
     "source": "yc",
     "name": "Metorial",
-    "description": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
+    "description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP).",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7d6cf9656ff81c358bc8acc1f8b0221e2f963a06.png",
     "website": "https://metorial.com",
     "sourceUrl": "https://www.ycombinator.com/companies/metorial",
@@ -9600,6 +9619,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Andrew Miklas",
+    "oneLiner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
     "openRoles": 3,
     "latestNews": {
       "title": "The Top Startups To Watch From Y Combinator’s Fall 2025 Batch",
@@ -9858,7 +9878,7 @@
   {
     "source": "yc",
     "name": "Click",
-    "description": "Managed Agents API",
+    "description": "Click is the Managed Agents API you can use with any model.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1ed30d715c1d9c492a56975e2eb6c95ba888810e.png",
     "website": "https://www.useclick.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/click",
@@ -9908,6 +9928,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Harshita Arora",
+    "oneLiner": "Managed Agents API",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

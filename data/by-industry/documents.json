@@ -67,7 +67,7 @@
   {
     "source": "yc",
     "name": "Draft",
-    "description": "Making Draft. Super simple version control and collaboration for…",
+    "description": "Making Draft. Draft is a streamlined online word processor with version control.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://draftin.com",
     "sourceUrl": "https://www.ycombinator.com/companies/draft",
@@ -115,7 +115,8 @@
     "id": "yc-draft",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "oneLiner": "Making Draft. Super simple version control and collaboration for…"
   },
   {
     "source": "yc",
@@ -253,7 +254,10 @@
     "id": "yc-zenter",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2007
+    "founded": 2007,
+    "acquirer": "Google",
+    "acquiredYear": 2007,
+    "acquiredSource": "https://www.ycombinator.com/companies/zenter"
   },
   {
     "source": "yc",
@@ -317,6 +321,8 @@
       "500"
     ],
     "founded": 2014,
+    "acquirer": "MetLife",
+    "acquiredSource": "https://www.ycombinator.com/companies/willing",
     "sameAs": [
       "500-willing"
     ]
@@ -690,7 +696,7 @@
   {
     "source": "yc",
     "name": "Handl",
-    "description": "Handl converts documents (invoices, income stabs, custom forms, etc.)…",
+    "description": "Handl converts documents (invoices, income stabs, custom forms, etc.) into structured data through simple API.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3900f12b2f8432e71839e72a5168f6cb6ad06454.png",
     "website": "https://handl.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/handl",
@@ -745,6 +751,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "Handl converts documents (invoices, income stabs, custom forms, etc.)…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1329,7 +1336,7 @@
   {
     "source": "yc",
     "name": "Landeed",
-    "description": "Landeed is India’s digital infrastructure for property intelligence,…",
+    "description": "Landeed is the AI-native digital infrastructure for property intelligence, verification, and transactions in India.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0810eca0d686750cb529fa49d82db4a6ef2d2a5b.png",
     "website": "https://www.landeed.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/landeed",
@@ -1384,6 +1391,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "oneLiner": "Landeed is India’s digital infrastructure for property intelligence,…",
     "openRoles": 25,
     "latestNews": {
       "title": "Landeed, Fractal Analytics: The AI start-ups fixing India's broken roads and messy land records",

@@ -180,7 +180,7 @@
   {
     "source": "yc",
     "name": "AirHelp",
-    "description": "AirHelp helps air passengers get compensation for delayed, cancelled…",
+    "description": "We help get compensation for air passengers that have experienced delayed, cancelled, and overbooked flights.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4e0dee02b88310ef4536fac2221c79633010d047.png",
     "website": "http://www.airhelp.com",
     "sourceUrl": "https://www.ycombinator.com/companies/airhelp",
@@ -241,12 +241,13 @@
     "country": "Portugal",
     "alsoIn": [],
     "founded": 2013,
+    "oneLiner": "AirHelp helps air passengers get compensation for delayed, cancelled…",
     "wikidata": "Q17108237"
   },
   {
     "source": "yc",
     "name": "Two Tap",
-    "description": "Two Tap connects retailers to companies that want to sell their…",
+    "description": "Two Tap is the first e-commerce gateway built to make online shopping experiences seamless across the entire web.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://twotap.com",
     "sourceUrl": "https://www.ycombinator.com/companies/two-tap",
@@ -298,7 +299,8 @@
     "id": "yc-two-tap",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "oneLiner": "Two Tap connects retailers to companies that want to sell their…"
   },
   {
     "source": "yc",
@@ -681,6 +683,8 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
+    "acquirer": "PayPal",
+    "acquiredSource": "https://www.ycombinator.com/companies/chargehound",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -902,7 +906,7 @@
   {
     "source": "yc",
     "name": "CodeNow",
-    "description": "Our mission is to diversify the talent pipeline of students who…",
+    "description": "CodeNow is a 501(c)(3) nonprofit transforming high school students into coders, designers, and product managers.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://codenow.org",
     "sourceUrl": "https://www.ycombinator.com/companies/codenow",
@@ -946,13 +950,14 @@
     "id": "yc-codenow",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Our mission is to diversify the talent pipeline of students who…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Threadable",
-    "description": "Mailing lists 2.0. \r\nThreadable makes group email less noisy and more…",
+    "description": "Mailing lists 2.0. Threadable is a mailing list management solution that makes group email less noisy and more actionable.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://threadable.com",
     "sourceUrl": "https://www.ycombinator.com/companies/threadable",
@@ -1019,12 +1024,13 @@
     "extra": {},
     "id": "yc-threadable",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Mailing lists 2.0. Threadable makes group email less noisy and more…"
   },
   {
     "source": "yc",
     "name": "Cruise",
-    "description": "Self-driving cars.",
+    "description": "Self-driving cars will help save lives, reimagine cities, redefine time in transit, and restore freedom of movement for individuals who live in dense urban settings.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b9aae9ad065dcf8b7a07d47b45a0667c6953810b.png",
     "website": "http://getcruise.com",
     "sourceUrl": "https://www.ycombinator.com/companies/cruise",
@@ -1081,6 +1087,10 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "acquirer": "General Motors",
+    "acquiredYear": 2016,
+    "acquiredSource": "https://www.ycombinator.com/companies/cruise",
+    "oneLiner": "Self-driving cars.",
     "latestNews": {
       "title": "Cruise's CEO says self-driving cars will soon take over roads | Fortune",
       "url": "https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/",
@@ -1091,7 +1101,7 @@
   {
     "source": "yc",
     "name": "Dating Ring",
-    "description": "In person matchmaking meets group dating. We do the work. You go on…",
+    "description": "In person matchmaking meets group dating. We do the work. We're a Y Combinator W'14 class.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.datingring.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dating-ring",
@@ -1151,6 +1161,7 @@
     "id": "yc-dating-ring",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "In person matchmaking meets group dating. We do the work. You go on…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1426,7 +1437,7 @@
   {
     "source": "yc",
     "name": "Kimono Labs",
-    "description": "Create APIs where they don't exist. With kimono you can quickly…",
+    "description": "Create APIs where they don't exist. Kimono Labs lets people turn websites into structured APIs from their browsers in seconds.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://kimonolabs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/kimono-labs",
@@ -1467,7 +1478,8 @@
     "extra": {},
     "id": "yc-kimono-labs",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Create APIs where they don't exist. With kimono you can quickly…"
   },
   {
     "source": "yc",
@@ -1767,7 +1779,7 @@
   {
     "source": "yc",
     "name": "Motionlead",
-    "description": "Animated mobile ads.",
+    "description": "Animated mobile ads. Motionlead empowers advertisers and publishers to reach their audience through a unique advertising experience thanks to transparent, animated and interactive ads that come on top of native and web apps without stopping user navigation",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://motionlead.com",
     "sourceUrl": "https://www.ycombinator.com/companies/motionlead",
@@ -1811,13 +1823,14 @@
     "id": "yc-motionlead",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Animated mobile ads.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Move Loot",
-    "description": "Move Loot is the most convenient and economical way to buy and sell…",
+    "description": "Move Loot offers a much-needed service to individuals buying and selling used furniture.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://moveloot.com",
     "sourceUrl": "https://www.ycombinator.com/companies/move-loot",
@@ -1861,6 +1874,7 @@
     "id": "yc-move-loot",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Move Loot is the most convenient and economical way to buy and sell…",
     "wikidata": "Q22907075",
     "founded": 2013,
     "foundedVia": "Wikidata"
@@ -1868,7 +1882,7 @@
   {
     "source": "yc",
     "name": "Next Caller",
-    "description": "Next Caller creates a positive customer experience through real-time…",
+    "description": "We create a positive customer experience through real time call verification technology.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://nextcaller.com",
     "sourceUrl": "https://www.ycombinator.com/companies/next-caller",
@@ -1910,6 +1924,7 @@
     "country": "United States",
     "acquirer": "Pindrop",
     "alsoIn": [],
+    "oneLiner": "Next Caller creates a positive customer experience through real-time…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "pindrop.com"
@@ -1983,7 +1998,7 @@
   {
     "source": "yc",
     "name": "One Degree",
-    "description": "One Degree is a nonprofit organization that makes it easy for…",
+    "description": "One Degree is a technology driven nonprofit organization that helps individuals and families access the resources they need to improve their lives and achieve social and economic mobility.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4daa7fd21d65b981692645ee375dffdb06b67d0e.png",
     "website": "http://1degree.org",
     "sourceUrl": "https://www.ycombinator.com/companies/one-degree",
@@ -2029,13 +2044,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2012,
+    "oneLiner": "One Degree is a nonprofit organization that makes it easy for…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "StackLead",
-    "description": "Lead intelligence as a service. We want to be your personal lead…",
+    "description": "Lead intelligence as a service. StackLead automatically analyzes sales leads.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://stacklead.com",
     "sourceUrl": "https://www.ycombinator.com/companies/stacklead",
@@ -2087,12 +2103,13 @@
     "extra": {},
     "id": "yc-stacklead",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Lead intelligence as a service. We want to be your personal lead…"
   },
   {
     "source": "yc",
     "name": "Theorem",
-    "description": "The mission of Theorem is to make credit safe and available. We use…",
+    "description": "The mission of Theorem is to make credit safe and available. Theorem conducts independent underwriting of consumer loans originated by banks, credit cards companies and other lenders.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a07fab3a68d06eb74f5105810d2d86f8ba404c4d.png",
     "website": "http://theoremlp.com",
     "sourceUrl": "https://www.ycombinator.com/companies/theorem",
@@ -2148,13 +2165,14 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "oneLiner": "The mission of Theorem is to make credit safe and available. We use…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Liftigniter",
-    "description": "Machine Learning personalization for dynamic digital properties -…",
+    "description": "LiftIgniter uses cutting edge data science to help publishers and retailers optimize their websites and mobile apps in real-time.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://liftigniter.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/liftigniter",
@@ -2209,6 +2227,7 @@
     "id": "yc-liftigniter",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Machine Learning personalization for dynamic digital properties -…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "paradium.ai"
@@ -2506,7 +2525,7 @@
   {
     "source": "yc",
     "name": "Rocketrip",
-    "description": "Rocketrip helps companies save money on travel expenses by aligning…",
+    "description": "Rocketrip cuts a company’s travel costs by incentivizing employees to spend less on their trips.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/68f0dc07afa30d8d9567bca45465b77295c80321.png",
     "website": "http://rocketrip.com",
     "sourceUrl": "https://www.ycombinator.com/companies/rocketrip",
@@ -2543,6 +2562,7 @@
     "id": "yc-rocketrip",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Rocketrip helps companies save money on travel expenses by aligning…",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "tabhi.com"
@@ -2550,7 +2570,7 @@
   {
     "source": "yc",
     "name": "Shoobs",
-    "description": "We help you find and book tickets to great entertainment events that…",
+    "description": "Shoobs offers event organisers with a convenient and powerful platform to sell tickets to their events.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dda940094cc649edf58b04dda7792493eccc4179.png",
     "website": "http://shoobs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/shoobs",
@@ -2594,6 +2614,7 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2013,
+    "oneLiner": "We help you find and book tickets to great entertainment events that…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2704,7 +2725,7 @@
   {
     "source": "yc",
     "name": "Snapdocs",
-    "description": "digital mortgage closing",
+    "description": "digital mortgage closing. We're building digital infrastructure and workflow tools to connect the many parties involved in real estate transactions.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c7da56bebc37ff80b767431aa81d082980d4c1a.png",
     "website": "http://snapdocs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/snapdocs",
@@ -2753,6 +2774,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
+    "oneLiner": "digital mortgage closing",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3001,7 +3023,7 @@
   {
     "source": "yc",
     "name": "Terravion",
-    "description": "Real time Google Earth for agriculture -- imagery collected weekly…",
+    "description": "TerrAvion provides high revisit rate aerial imagery for agriculture.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://terravion.com",
     "sourceUrl": "https://www.ycombinator.com/companies/terravion",
@@ -3045,7 +3067,8 @@
     "extra": {},
     "id": "yc-terravion",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Real time Google Earth for agriculture -- imagery collected weekly…"
   },
   {
     "source": "yc",
@@ -3100,7 +3123,7 @@
   {
     "source": "yc",
     "name": "Unicornly",
-    "description": "Unicorn.ly makes fundraising more efficient for both angel investors…",
+    "description": "Unicorn.ly is an angel investing platform to help angels collaborate to source, evaluate, mentor, and invest in the most promising startups.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/unicornly",
@@ -3153,7 +3176,8 @@
     "extra": {},
     "id": "yc-unicornly",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Unicorn.ly makes fundraising more efficient for both angel investors…"
   },
   {
     "source": "yc",
@@ -3232,7 +3256,7 @@
   {
     "source": "yc",
     "name": "Wit.ai",
-    "description": "Natural Language for Developers --Wit is an API that makes it easy…",
+    "description": "Wit.ai is an API that makes it easy for developers to build applications and devices that you can talk to.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9a24800a3244c11aac600b6958821d920becd8ea.png",
     "website": "http://wit.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/wit-ai",
@@ -3293,13 +3317,14 @@
     "id": "yc-wit-ai",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Natural Language for Developers --Wit is an API that makes it easy…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Zesty",
-    "description": "Zesty serves delicious, healthy meals from the best local restaurants…",
+    "description": "Zesty empowers companies to be healthier and more productive.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://zesty.com",
     "sourceUrl": "https://www.ycombinator.com/companies/zesty",
@@ -3353,6 +3378,7 @@
     "alsoIn": [
       "500"
     ],
+    "oneLiner": "Zesty serves delicious, healthy meals from the best local restaurants…",
     "sameAs": [
       "500-zesty"
     ],
@@ -3699,7 +3725,7 @@
   {
     "source": "yc",
     "name": "AirPair",
-    "description": "Instant access to the world's best software experts via video chat…",
+    "description": "AirPair is an extensive network of experts with deep knowledge across many technology stacks and solutions.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://airpair.com",
     "sourceUrl": "https://www.ycombinator.com/companies/airpair",
@@ -3756,12 +3782,13 @@
     "id": "yc-airpair",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Instant access to the world's best software experts via video chat…",
     "wikidata": "Q21233412"
   },
   {
     "source": "yc",
     "name": "GBatteries",
-    "description": "Enabling li-ion batteries to charge ultra fast without compromising…",
+    "description": "Our technology enables li-ion batteries to charge extremely fast while retaining long cycle life using smart control algorithms.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/79847364e215c69a3ff37ac2ae702dfa827a647b.png",
     "website": "https://www.gbatteries.com",
     "sourceUrl": "https://www.ycombinator.com/companies/gbatteries",
@@ -3813,6 +3840,7 @@
       "plugandplay"
     ],
     "founded": 2014,
+    "oneLiner": "Enabling li-ion batteries to charge ultra fast without compromising…",
     "sameAs": [
       "plugandplay-gbatteries",
       "cdl-gbatteries"
@@ -3984,7 +4012,7 @@
   {
     "source": "yc",
     "name": "MixerBox",
-    "description": "AI Super-Apps to Live Easier | The anything anytime superapps…",
+    "description": "MixerBox is an AI Super-Apps technology company that helps people live easier through its 24/7 daily-essential mobile apps platform.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/074cd05efbc63f7a13cbb794c1df90f03162dc58.png",
     "website": "http://mixerbox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/mixerbox",
@@ -4028,7 +4056,8 @@
     "extra": {},
     "id": "yc-mixerbox",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "AI Super-Apps to Live Easier | The anything anytime superapps…"
   },
   {
     "source": "yc",
@@ -4140,7 +4169,7 @@
   {
     "source": "yc",
     "name": "Whirlscape",
-    "description": "Mobile keyboards + emoji + deep learning. We make Dango. We also made…",
+    "description": "Mobile keyboards + emoji + deep learning. We make Dango. Whirlscape high-tech startup with roots in human-computer interaction (HCI) and advanced machine learning/computational linguistics.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3cc04b8a638bb1593e2663d97582844316a033cb.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/whirlscape",
@@ -4192,7 +4221,8 @@
     "id": "yc-whirlscape",
     "country": "Canada",
     "alsoIn": [],
-    "founded": 2014
+    "founded": 2014,
+    "oneLiner": "Mobile keyboards + emoji + deep learning. We make Dango. We also made…"
   },
   {
     "source": "yc",
@@ -4300,13 +4330,15 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "acquirer": "Block",
+    "acquiredSource": "https://www.ycombinator.com/companies/framed-data",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "yc",
     "name": "Immunity Project",
-    "description": "The free HIV vaccine.",
+    "description": "The free HIV vaccine. We're developing a free vaccine to cure HIV and AIDs.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/immunity-project",
@@ -4364,7 +4396,8 @@
     "extra": {},
     "id": "yc-immunity-project",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "The free HIV vaccine."
   },
   {
     "source": "yc",
@@ -4414,6 +4447,8 @@
     "id": "yc-vidpresso",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "acquirer": "Facebook",
+    "acquiredSource": "https://www.ycombinator.com/companies/vidpresso"
   }
 ]

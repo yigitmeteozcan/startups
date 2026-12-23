@@ -6695,7 +6695,10 @@
     },
     "id": "techstars-sawa",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "status": "acquired",
+    "acquirer": "Mailchimp",
+    "acquiredYear": 2019
   },
   {
     "source": "techstars",
@@ -15520,7 +15523,7 @@
   {
     "source": "yc",
     "name": "Sketchbox",
-    "description": "Wordpress for AR & VR",
+    "description": "Wordpress for AR & VR. Sketchbox is like WordPress for VR training simulations, we’ve built the underlying infrastructure that makes creating and updating VR training simulations fast.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2df5faaf3a1b84d44ea388d53291a399c7f6c297.png",
     "website": "https://www.sketchbox3d.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sketchbox",
@@ -15574,6 +15577,7 @@
     "id": "yc-sketchbox",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Wordpress for AR & VR",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15689,6 +15693,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
+    "acquirer": "Niantic",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://www.ycombinator.com/companies/mayhem",
     "latestNews": {
       "title": "Niantic buys competitive gaming platform Mayhem • TechCrunch",
       "url": "https://techcrunch.com/2021/01/05/niantic-buys-competitive-gaming-platform-mayhem/",
@@ -15819,7 +15826,7 @@
   {
     "source": "yc",
     "name": "Spellbrush",
-    "description": "Making Anime Real",
+    "description": "Making Anime Real. We also happen to be the world's leading generative AI studio — we're the team behind niji・journey.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fb441dcc9519c0cc22e2464b6b1c3b1ca462403b.png",
     "website": "https://spellbrush.com",
     "sourceUrl": "https://www.ycombinator.com/companies/spellbrush",
@@ -15888,6 +15895,7 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Diana Hu",
+    "oneLiner": "Making Anime Real",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -16216,7 +16224,7 @@
   {
     "source": "yc",
     "name": "Ovipost",
-    "description": "Automated insect farming",
+    "description": "Automated insect farming. Ovipost builds automated insect farms.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e02035f8a52b75f92fad791bafe6e88fb705655d.png",
     "website": "https://ovipost.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ovipost",
@@ -16273,7 +16281,8 @@
     "extra": {},
     "id": "yc-ovipost",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Automated insect farming"
   },
   {
     "source": "yc",
@@ -16525,7 +16534,7 @@
   {
     "source": "yc",
     "name": "Pulse",
-    "description": "We're crowdsourced Gartner so IT executives can learn directly from…",
+    "description": "Pulse is a startup building a crowdsourced knowledge marketplace for C-Suite Technology executives and the vendors that work with them.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/25d86eb03156941574fe6ae1c6503e39212d3030.png",
     "website": "https://www.pulse.qa",
     "sourceUrl": "https://www.ycombinator.com/companies/pulse-2",
@@ -16571,7 +16580,8 @@
     "extra": {},
     "id": "yc-pulse-pulse-qa",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "We're crowdsourced Gartner so IT executives can learn directly from…"
   },
   {
     "source": "yc",
@@ -17718,7 +17728,7 @@
   {
     "source": "yc",
     "name": "onederful",
-    "description": "Dental Insurance API",
+    "description": "Dental Insurance API. Onederful is an API for dental insurance.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/415f38a87a17fc0cfa4d081aff6eac5f9f09d510.png",
     "website": "http://www.onederful.co",
     "sourceUrl": "https://www.ycombinator.com/companies/onederful",
@@ -17763,6 +17773,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "Dental Insurance API",
     "latestNews": {
       "title": "Vyne Dental Acquires Dental Plan Eligibility Software Maker Onederful",
       "url": "https://www.prnewswire.com/news-releases/vyne-dental-acquires-dental-plan-eligibility-software-maker-onederful-301443979.html",
@@ -17885,7 +17896,7 @@
   {
     "source": "yc",
     "name": "CodeStream",
-    "description": "CodeStream is a Developer Collaboration Platform designed to…",
+    "description": "CodeStream's IDE plugins take the pain out of code reviews.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/162cbcf64286492bd4d396c89184015bac491ca1.png",
     "website": "http://codestream.com",
     "sourceUrl": "https://www.ycombinator.com/companies/codestream",
@@ -17933,6 +17944,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "CodeStream is a Developer Collaboration Platform designed to…",
     "latestNews": {
       "title": "NewRelic acquires CodeStream to provide chat in developer environments, inks Microsoft IDE partnership – TechCrunch",
       "url": "https://techcrunch.com/2021/10/21/newrelic-acquires-codestream-to-provide-chat-in-developer-environments-inks-microsoft-ide-partnership/",
@@ -18642,7 +18654,7 @@
   {
     "source": "yc",
     "name": "Dear Brightly",
-    "description": "Dear Brightly makes personalized prescription skincare products,…",
+    "description": "Dear Brightly offers prescription skin products online.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c32d165d91cfa6f986d3b77764a91c313b23744b.png",
     "website": "https://www.dearbrightly.com",
     "sourceUrl": "https://www.ycombinator.com/companies/dear-brightly",
@@ -18695,12 +18707,13 @@
     "id": "yc-dear-brightly",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "oneLiner": "Dear Brightly makes personalized prescription skincare products,…"
   },
   {
     "source": "yc",
     "name": "Squad",
-    "description": "Squad is an app for live communities to have shared experiences…",
+    "description": "Squad adds screen sharing to video chats so you can use any app with friends",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/19a9dff8066f2bf839ae7e07c10b32a4bac944d1.png",
     "website": "http://squadapp.io",
     "sourceUrl": "https://www.ycombinator.com/companies/squad",
@@ -18750,6 +18763,7 @@
     "alsoIn": [
       "cdl"
     ],
+    "oneLiner": "Squad is an app for live communities to have shared experiences…",
     "sameAs": [
       "cdl-squad"
     ]
@@ -18757,7 +18771,7 @@
   {
     "source": "yc",
     "name": "Vanta",
-    "description": "Vanta—the proven leader in automated compliance helping startups…",
+    "description": "Vanta: the trust infrastructure for YC companies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0660fb546ece5e50a895e790c299dcaaeeefad32.png",
     "website": "https://vanta.com",
     "sourceUrl": "https://www.ycombinator.com/companies/vanta",
@@ -18804,6 +18818,7 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Jared Friedman",
+    "oneLiner": "Vanta—the proven leader in automated compliance helping startups…",
     "openRoles": 2,
     "latestNews": {
       "title": "Exclusive: Vanta hits $300 million ARR as ‘shadow AI’ explodes across corporate America | Fortune",
@@ -19873,7 +19888,7 @@
   {
     "source": "yc",
     "name": "Evolve (makers of Podcast App & Rest)",
-    "description": "Rest is an AI sleep coach that helps you fix your sleep for good,…",
+    "description": "We're a YC W18 company with two products.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7f40763c81d68b874181ebfd712ca663ff02c577.png",
     "website": "https://getrest.app",
     "sourceUrl": "https://www.ycombinator.com/companies/evolve-makers-of-podcast-app-and-rest",
@@ -19927,7 +19942,8 @@
     "id": "yc-evolve-makers-of-podcast-app-rest",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "oneLiner": "Rest is an AI sleep coach that helps you fix your sleep for good,…"
   },
   {
     "source": "yc",
@@ -20803,7 +20819,7 @@
   {
     "source": "yc",
     "name": "Hunter2",
-    "description": "Hunter2 trains engineering teams in application security through…",
+    "description": "Hunter2 teaches modern appsec to engineering teams through interactive labs.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://hunter2.com",
     "sourceUrl": "https://www.ycombinator.com/companies/hunter2",
@@ -20845,7 +20861,8 @@
     "extra": {},
     "id": "yc-hunter2",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Hunter2 trains engineering teams in application security through…"
   },
   {
     "source": "yc",
@@ -21366,6 +21383,9 @@
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2017,
+    "acquirer": "Google Cloud",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://www.ycombinator.com/companies/dataform",
     "rounds": [
       {
         "date": "2019-07-01",
@@ -21381,7 +21401,7 @@
   {
     "source": "yc",
     "name": "Pagedraw",
-    "description": "Pagedraw is a platform for productionizing designs into code. Thanks…",
+    "description": "Pagedraw is a platform for productionizing designs into code. Pagedraw turns UI drawings into code, bringing your app's look to life, and ready to deploy to production",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d3bf96698ab83d289203f5d057793a42c2bf6e4.png",
     "website": "https://pagedraw.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/pagedraw",
@@ -21433,6 +21453,7 @@
     "id": "yc-pagedraw",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Pagedraw is a platform for productionizing designs into code. Thanks…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -22277,7 +22298,7 @@
   {
     "source": "yc",
     "name": "OpenSea",
-    "description": "This isn't just a marketplace; we're shaping the future of digital…",
+    "description": "OpenSea is your home for trading everything onchain.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/be12a7a3bea106077960a6e544db5840291bb150.png",
     "website": "https://opensea.io",
     "sourceUrl": "https://www.ycombinator.com/companies/opensea",
@@ -22329,6 +22350,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "This isn't just a marketplace; we're shaping the future of digital…",
     "latestNews": {
       "title": "OpenSea launches NFT marketplace on Avalanche • TechCrunch",
       "url": "https://techcrunch.com/2022/10/11/opensea-launches-nft-marketplace-on-avalanche/",
@@ -22510,7 +22532,7 @@
   {
     "source": "yc",
     "name": "Voicery",
-    "description": "Automated voice acting and emotive speech synthesis with deep neural…",
+    "description": "Voicery synthesizes the most realistic human voices using deep neural networks.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d304f1473be86d423a2e762c1011d2016d56c04b.png",
     "website": "http://www.voicery.com",
     "sourceUrl": "https://www.ycombinator.com/companies/voicery",
@@ -22557,6 +22579,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "Automated voice acting and emotive speech synthesis with deep neural…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -22866,7 +22889,7 @@
   {
     "source": "yc",
     "name": "Point API",
-    "description": "Point stores things you send over and over again and helps you re-use…",
+    "description": "Point stores things you send over and over again and helps you re-use them instantly.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/24a1b10ecd88a95d991b58dfef7185c0450e3ce6.png",
     "website": "https://pointapi.com",
     "sourceUrl": "https://www.ycombinator.com/companies/point-api",
@@ -22915,7 +22938,8 @@
     "id": "yc-point-api",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "oneLiner": "Point stores things you send over and over again and helps you re-use…"
   },
   {
     "source": "yc",
@@ -23101,6 +23125,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "acquirer": "CLEAR Global",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.ycombinator.com/companies/tarjimly-acquired",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24587,7 +24614,7 @@
   {
     "source": "yc",
     "name": "Phiar",
-    "description": "We are developing a revolutionary AI-powered augmented reality…",
+    "description": "Our mission is to enhance driving safety, facilitate more intuitive wayfinding, and connect drivers with their surrounding environments.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bb16323014c9e8250a467c58cc43f377d1919cf9.png",
     "website": "https://www.phiar.net",
     "sourceUrl": "https://www.ycombinator.com/companies/phiar",
@@ -24638,6 +24665,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "We are developing a revolutionary AI-powered augmented reality…",
     "latestNews": {
       "title": "Google acquires Taiwanese-founded AI startup Phiar, strengthening their ambition for the automotive business | Meet Global",
       "url": "https://meet-global.bnext.com.tw/articles/view/47794",
@@ -24823,7 +24851,7 @@
   {
     "source": "yc",
     "name": "C16 Biosciences",
-    "description": "Next-gen ingredients to decarbonize consumer products, starting w/…",
+    "description": "C16 Biosciences is decarbonizing consumer products supply chains by producing next-generation ingredients.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c1ec14e5944503b574c2783312bcb19bad730fc.png",
     "website": "https://www.c16bio.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/c16-biosciences",
@@ -24883,6 +24911,7 @@
       "plugandplay"
     ],
     "founded": 2018,
+    "oneLiner": "Next-gen ingredients to decarbonize consumer products, starting w/…",
     "sameAs": [
       "plugandplay-c16-biosciences"
     ],
@@ -25348,6 +25377,8 @@
     "id": "yc-lowkey",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Niantic",
+    "acquiredSource": "https://www.ycombinator.com/companies/lowkey",
     "latestNews": {
       "title": "Niantic buys gameplay recording app Lowkey to improve its in-game social experience – TechCrunch",
       "url": "https://techcrunch.com/2021/12/01/niantic-buys-gameplay-recording-app-lowkey-to-improve-its-in-game-social-experience/",
@@ -25416,7 +25447,7 @@
   {
     "source": "yc",
     "name": "FREY",
-    "description": "FREY is a line of exceptional laundry and clothing care products.…",
+    "description": "FREY is a line premium clothing care products meticulously designed to smell better, treat clothing better, and generally be better: for the user, for others, for the planet.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0eadacbc7552902aff7514591899ed4a238c068b.png",
     "website": "https://frey.com",
     "sourceUrl": "https://www.ycombinator.com/companies/frey",
@@ -25473,6 +25504,7 @@
     "id": "yc-frey",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "FREY is a line of exceptional laundry and clothing care products.…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -25606,7 +25638,7 @@
   {
     "source": "yc",
     "name": "OpenWrench",
-    "description": "We help retailers and restaurant chains manage repairs and…",
+    "description": "We helps retail and restaurant chains big and small deliver great customer experiences, putting money back in their budget and time back in their day.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5f836a5277913ddee3992bbdddad781155bb8eaf.png",
     "website": "https://www.useopenwrench.com",
     "sourceUrl": "https://www.ycombinator.com/companies/openwrench",
@@ -25658,6 +25690,7 @@
     "id": "yc-openwrench",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "We help retailers and restaurant chains manage repairs and…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -25899,7 +25932,7 @@
   {
     "source": "yc",
     "name": "Titan",
-    "description": "Titan is an award-winning wealth manager with a mission to increase…",
+    "description": "Titan is an award-winning wealth manager with a mission to increase our generation’s compound growth rate.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/19f24c2787f58320fe1255e16516516512e17575.png",
     "website": "http://www.titan.com",
     "sourceUrl": "https://www.ycombinator.com/companies/titan",
@@ -25952,6 +25985,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "Titan is an award-winning wealth manager with a mission to increase…",
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -26221,7 +26255,7 @@
   {
     "source": "yc",
     "name": "Mylk Guys",
-    "description": "Amazon for Vegans",
+    "description": "Amazon for Vegans. We are a national vegan specialty store.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/ba5aba95e2650735ce66141f5a8e408c53f4f7c3.png",
     "website": "http://www.mylkguys.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/mylk-guys",
@@ -26274,6 +26308,7 @@
     "id": "yc-mylk-guys",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Amazon for Vegans",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -26734,7 +26769,7 @@
   {
     "source": "yc",
     "name": "Rebellyous Foods",
-    "description": "Rebellyous Foods is a food manufacturing technology and production…",
+    "description": "Rebellyous Foods is a food manufacturing technology and production company defined solely to catapult meat alternative production toward price parity with animal-based meat.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa274e976e92095b797b9e82efa82ff1863ea237.png",
     "website": "https://rebellyous.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/rebellyous-foods",
@@ -26785,6 +26820,7 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Rebellyous Foods is a food manufacturing technology and production…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -27517,7 +27553,7 @@
   {
     "source": "yc",
     "name": "Pocket Worlds",
-    "description": "Our platform enables creators to build experiences, games, and worlds…",
+    "description": "We're the creators of Highrise, now featured in the iOS App Store with 50 million users and rapidly growing.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cb33e87a2697a70c09d13511e8b5a86ca7d0ef84.png",
     "website": "https://pocketworlds.com",
     "sourceUrl": "https://www.ycombinator.com/companies/pocket-worlds",
@@ -27575,6 +27611,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
+    "oneLiner": "Our platform enables creators to build experiences, games, and worlds…",
     "latestNews": {
       "title": "Pocket Worlds acquires Hotel Hideaway, expanding its social world ecosystem to over 80 million registered players - GamesBeat",
       "url": "https://gamesbeat.com/pocket-worlds-acquires-hotel-hideaway-expanding-its-social-world-ecosystem/",
@@ -27700,7 +27737,7 @@
   {
     "source": "yc",
     "name": "LabelFlow",
-    "description": "GitHub for visual data",
+    "description": "At LabelFlow, we build GitHub for visual data.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/799423cdb14bc1fbe4eb1d647eedf74d0a22e8c7.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/labelflow",
@@ -27764,12 +27801,13 @@
     "id": "yc-labelflow",
     "country": "France",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "oneLiner": "GitHub for visual data"
   },
   {
     "source": "yc",
     "name": "Easol",
-    "description": "Shopify for experiences",
+    "description": "Shopify for experiences. Easol is the all-in-one platform for managing your entire experience business, on your terms.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9ced7b33328e934d0dba3f16b4bd312b431da86b.png",
     "website": "http://www.easol.com",
     "sourceUrl": "https://www.ycombinator.com/companies/easol",
@@ -27825,6 +27863,7 @@
     "alsoIn": [],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "Shopify for experiences",
     "latestNews": {
       "title": "Experience Commerce Platform Easol Raises $30 Million, Launches Total AI Solution For Experience Businesses.",
       "url": "https://www.prnewswire.com/news-releases/experience-commerce-platform-easol-raises-30-million-launches-total-ai-solution-for-experience-businesses-302921596.html",
@@ -27918,7 +27957,10 @@
     "id": "yc-onegraph",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2018
+    "founded": 2018,
+    "acquirer": "Netlify",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://www.ycombinator.com/companies/onegraph"
   },
   {
     "source": "yc",
@@ -28165,7 +28207,7 @@
   {
     "source": "yc",
     "name": "The Buttermilk Company",
-    "description": "Instant, fresh ethnic food that actually taste homemade. We're…",
+    "description": "Instant, fresh ethnic food that actually taste homemade. The Buttermilk Company is a direct-to-consumer business focused on bringing authentic and simple recipes from different cuisines to an American audience.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "",
     "sourceUrl": "https://www.ycombinator.com/companies/the-buttermilk-company",
@@ -28209,7 +28251,8 @@
     "extra": {},
     "id": "yc-the-buttermilk-company",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Instant, fresh ethnic food that actually taste homemade. We're…"
   },
   {
     "source": "yc",
@@ -28357,7 +28400,7 @@
   {
     "source": "yc",
     "name": "CSPA",
-    "description": "The Computer Science Proficiency Assessment (CSPA™) is a…",
+    "description": "The Computer Science Proficiency Assessment (CSPA™) is a comprehensive standardized exam for software engineers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/df269d054283def1701cadd70dbd3e84f8ffa32f.png",
     "website": "https://cspa.io",
     "sourceUrl": "https://www.ycombinator.com/companies/cspa",
@@ -28408,7 +28451,8 @@
     "id": "yc-cspa",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2017
+    "founded": 2017,
+    "oneLiner": "The Computer Science Proficiency Assessment (CSPA™) is a…"
   },
   {
     "source": "yc",
@@ -28479,7 +28523,7 @@
   {
     "source": "yc",
     "name": "Quickchat AI",
-    "description": "Conversation Design platform to build Al Assistants tailored to your…",
+    "description": "Quickchat AI empowers companies to build their own Multilingual AI Assistants powered by generative AI models such as GPT.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cd166d2e1d19120e911f2639492f073fb0275541.png",
     "website": "https://quickchat.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/quickchat-ai",
@@ -28532,6 +28576,7 @@
     "country": "Poland",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "Conversation Design platform to build Al Assistants tailored to your…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -29165,7 +29210,7 @@
   {
     "source": "yc",
     "name": "Alpha Vantage",
-    "description": "Developer-friendly and enterprise-grade APIs for financial market…",
+    "description": "Alpha Vantage provides enterprise-grade financial market data through a set of powerful and developer-friendly data APIs and spreadsheets.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fccb7b1e6dbde25d668a442439b79122df4f20cd.png",
     "website": "https://www.alphavantage.co/",
     "sourceUrl": "https://www.ycombinator.com/companies/alpha-vantage",
@@ -29222,6 +29267,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
+    "oneLiner": "Developer-friendly and enterprise-grade APIs for financial market…",
     "openRoles": 2,
     "latestNews": {
       "title": "The Best MCP Servers for Stock Market Data in 2026 | API.market",
@@ -29397,7 +29443,7 @@
   {
     "source": "yc",
     "name": "HeyDoctor",
-    "description": "HeyDoctor provides online primary care (like refilling birth control,…",
+    "description": "We are a team of doctors, developers, lawyers, designers, and more working to try to fix it.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c51a4292c8ee46fff30d7035682e6a1c5761f58d.png",
     "website": "https://heydoctor.com",
     "sourceUrl": "https://www.ycombinator.com/companies/heydoctor",
@@ -29450,7 +29496,8 @@
     "extra": {},
     "id": "yc-heydoctor",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "HeyDoctor provides online primary care (like refilling birth control,…"
   },
   {
     "source": "yc",
@@ -30047,7 +30094,7 @@
   {
     "source": "yc",
     "name": "Fintual",
-    "description": "Wealth manager",
+    "description": "Wealth manager. We allow people to invest.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cbf5d38f9bacbb95da30894913569c413307b19d.png",
     "website": "https://fintual.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fintual",
@@ -30113,6 +30160,7 @@
     "country": "Chile",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "Wealth manager",
     "latestNews": {
       "title": "Sequoia Capital Leads $39 Million Round to Back Chilean Fintech Startup",
       "url": "https://www.bloomberg.com/news/articles/2021-11-02/sequoia-leads-39-million-round-to-back-chile-asset-manager",
@@ -30259,7 +30307,7 @@
   {
     "source": "yc",
     "name": "ZiffyHomes",
-    "description": "ZiffyHomes is managed corporate housing for white collar employees in…",
+    "description": "ZiffyHomes is a living solace for young professionals with beautiful living spaces, vibrant community, excellent services and full time support to all our customers.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7dd61e2b44bb90e6f9b4169365ff16e3a68009d4.png",
     "website": "https://www.ziffyhomes.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/ziffyhomes",
@@ -30313,6 +30361,7 @@
     "country": "India",
     "alsoIn": [],
     "founded": 2016,
+    "oneLiner": "ZiffyHomes is managed corporate housing for white collar employees in…",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -31253,7 +31302,7 @@
   {
     "source": "yc",
     "name": "dNovo",
-    "description": "The cure for hair loss.",
+    "description": "The cure for hair loss. At dNovo, we are curing hair loss by creating new hair, de novo.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/22ea7b2ff1e1af9ded028f1c3a9d1ad91f17021f.png",
     "website": "http://dnovobio.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dnovo",
@@ -31298,6 +31347,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
+    "oneLiner": "The cure for hair loss.",
     "latestNews": {
       "title": "Hope for your hairline may be coming as biotech startups try to reverse balding | Fortune",
       "url": "https://fortune.com/2022/01/18/hope-for-your-hairline-may-be-coming-as-biotech-startups-try-to-reverse-balding/",
@@ -31482,7 +31532,7 @@
   {
     "source": "yc",
     "name": "Perception Biosystems",
-    "description": "Democratizing gene therapy by reinventing its manufacturing and…",
+    "description": "Perception Biosystems is democratizing gene therapy through lab automation.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6725a216e652408a9448418d0067920052e512a2.png",
     "website": "https://www.perception.bio",
     "sourceUrl": "https://www.ycombinator.com/companies/perception-biosystems",
@@ -31529,7 +31579,8 @@
     "extra": {},
     "id": "yc-perception-biosystems",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "Democratizing gene therapy by reinventing its manufacturing and…"
   },
   {
     "source": "yc",
@@ -32368,7 +32419,7 @@
   {
     "source": "yc",
     "name": "Kunduz",
-    "description": "Kunduz provides instant answers to students' questions and makes…",
+    "description": "Kunduz is making test prep resources 10x faster and cheaper for students who prepare for university entrance tests.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f4aa5d347be6e7c59289b2b79a76f9271de78f1c.png",
     "website": "https://kunduz.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/kunduz",
@@ -32427,6 +32478,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "founded": 2016,
+    "oneLiner": "Kunduz provides instant answers to students' questions and makes…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [

@@ -61,7 +61,7 @@ function steady(list, test, now, before) {
 }
 
 function cohorts(companies, thisYear) {
-  companies = companies.map((c) => ({ source: c.source, year: c.year, country: c.country, sameAs: c.sameAs, id: c.id, tags: c.tags, description: c.description, said: Boolean((c.tags || []).length || c.description), ids: sectorsOf(c) }));
+  companies = companies.map((c) => ({ source: c.source, year: c.year, country: c.country, sameAs: c.sameAs, notStartup: c.notStartup, id: c.id, tags: c.tags, description: c.description, said: Boolean((c.tags || []).length || c.description), ids: sectorsOf(c) }));
   const years = range(FIRST_YEAR, thisYear);
   // Three cohorts now against three cohorts five years earlier.
   const now = [thisYear - 2, thisYear];

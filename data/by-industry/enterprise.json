@@ -361,12 +361,14 @@
     "id": "yc-meldium",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2012
+    "founded": 2012,
+    "acquirer": "LogMeIn",
+    "acquiredSource": "https://www.ycombinator.com/companies/meldium"
   },
   {
     "source": "yc",
     "name": "Airware",
-    "description": "Airware provides end-to-end solutions that enable enterprises to…",
+    "description": "Airware offers commercial drone solutions, enabling enterprises to take full advantage of aerial data for any business application.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://airware.com",
     "sourceUrl": "https://www.ycombinator.com/companies/airware",
@@ -421,6 +423,7 @@
     "id": "yc-airware",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Airware provides end-to-end solutions that enable enterprises to…",
     "wikidata": "Q16970586",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -428,7 +431,7 @@
   {
     "source": "yc",
     "name": "Snapdocs",
-    "description": "digital mortgage closing",
+    "description": "digital mortgage closing. We're building digital infrastructure and workflow tools to connect the many parties involved in real estate transactions.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0c7da56bebc37ff80b767431aa81d082980d4c1a.png",
     "website": "http://snapdocs.com",
     "sourceUrl": "https://www.ycombinator.com/companies/snapdocs",
@@ -477,6 +480,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
+    "oneLiner": "digital mortgage closing",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -538,7 +542,9 @@
     "id": "yc-yhat",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2013
+    "founded": 2013,
+    "acquirer": "Alteryx",
+    "acquiredSource": "https://www.ycombinator.com/companies/yhat"
   },
   {
     "source": "yc",
@@ -668,7 +674,7 @@
   {
     "source": "yc",
     "name": "Metapacket",
-    "description": "Metapacket is the first selective web gateway that stops malware by…",
+    "description": "Metapacket is a proxy platform that detects & prevents malwares from exfiltration.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.metapacket.com",
     "sourceUrl": "https://www.ycombinator.com/companies/metapacket",
@@ -719,6 +725,7 @@
     "id": "yc-metapacket",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Metapacket is the first selective web gateway that stops malware by…",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1068,7 +1075,7 @@
   {
     "source": "yc",
     "name": "Pulse",
-    "description": "We're crowdsourced Gartner so IT executives can learn directly from…",
+    "description": "Pulse is a startup building a crowdsourced knowledge marketplace for C-Suite Technology executives and the vendors that work with them.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/25d86eb03156941574fe6ae1c6503e39212d3030.png",
     "website": "https://www.pulse.qa",
     "sourceUrl": "https://www.ycombinator.com/companies/pulse-2",
@@ -1114,7 +1121,8 @@
     "extra": {},
     "id": "yc-pulse-pulse-qa",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "We're crowdsourced Gartner so IT executives can learn directly from…"
   },
   {
     "source": "yc",
@@ -1183,7 +1191,7 @@
   {
     "source": "yc",
     "name": "OpenWrench",
-    "description": "We help retailers and restaurant chains manage repairs and…",
+    "description": "We helps retail and restaurant chains big and small deliver great customer experiences, putting money back in their budget and time back in their day.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5f836a5277913ddee3992bbdddad781155bb8eaf.png",
     "website": "https://www.useopenwrench.com",
     "sourceUrl": "https://www.ycombinator.com/companies/openwrench",
@@ -1235,6 +1243,7 @@
     "id": "yc-openwrench",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "We help retailers and restaurant chains manage repairs and…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2114,7 +2123,7 @@
   {
     "source": "yc",
     "name": "FlowEQ",
-    "description": "No-code workflow tool",
+    "description": "No-code workflow tool. FlowEQ is the trusted provider of workflow automation for teams that need to accelerate their work, especially complex processes and high-volume workflows that require human judgment.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cfd0f94346de726cfd01e25c4942e8cca6b59cb6.png",
     "website": "https://www.floweq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/floweq",
@@ -2166,6 +2175,7 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Gustaf Alstromer",
+    "oneLiner": "No-code workflow tool",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2298,7 +2308,7 @@
   {
     "source": "yc",
     "name": "GetDot",
-    "description": "Your AI Data Analyst",
+    "description": "Your AI Data Analyst. Our mission is to help everybody in an organization to take data-driven decisions, by democratizing access to trusted high-quality data and metrics.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a36b7c96b74a0599b17814e9f0a758e676fd706a.png",
     "website": "https://getdot.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/getdot",
@@ -2363,6 +2373,7 @@
     "country": "Germany",
     "alsoIn": [],
     "founded": 2021,
+    "oneLiner": "Your AI Data Analyst",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -3718,6 +3729,9 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "acquirer": "Asana",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.ycombinator.com/companies/stackai",
     "latestNews": {
       "title": "Asana acquires no-code agent-builder StackAI | TechCrunch",
       "url": "https://techcrunch.com/2026/05/28/asana-acquires-no-code-agent-builder-stack-ai/",
@@ -4766,7 +4780,7 @@
   {
     "source": "yc",
     "name": "Metalware",
-    "description": "Firmware cybersecurity",
+    "description": "Firmware cybersecurity. Metalware is the first AI-native platform that finds security and reliability flaws in embedded systems across aerospace, defense, medical devices, critical infrastructure, and more.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/17a2d106f9cdebdba12fd6e7d00d9e948e77f5be.png",
     "website": "https://www.metalware.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/metalware",
@@ -4826,6 +4840,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
+    "oneLiner": "Firmware cybersecurity",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -5092,7 +5107,7 @@
   {
     "source": "yc",
     "name": "Onyx",
-    "description": "Open Source AI Chat",
+    "description": "Open Source AI Chat. Onyx is the open source chat UI connected to your company’s docs, apps, and people.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/def9ae8f0c06685a28e8184b828d9de7e1232ad3.png",
     "website": "https://www.onyx.app/",
     "sourceUrl": "https://www.ycombinator.com/companies/onyx",
@@ -5145,6 +5160,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "oneLiner": "Open Source AI Chat",
     "latestNews": {
       "title": "This Pitch Deck Landed AI Agent Startup Onyx a $10 Million Seed Round - Business Insider",
       "url": "https://www.businessinsider.com/pitch-deck-ai-agent-startup-onyx-seed-round-2025-3",
@@ -6239,7 +6255,7 @@
   {
     "source": "yc",
     "name": "Eloquent AI",
-    "description": "AI Operators for financial services, from the front office to the…",
+    "description": "AI Operators for financial services, from the front office to the back office.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/af87e3855cde7932b789b7149e717ec9f587f704.png",
     "website": "https://eloquentai.co",
     "sourceUrl": "https://www.ycombinator.com/companies/eloquent-ai",
@@ -6300,6 +6316,7 @@
     ],
     "founded": 2025,
     "partner": "Tom Blomfield",
+    "oneLiner": "AI Operators for financial services, from the front office to the…",
     "sameAs": [
       "plugandplay-eloquent-ai"
     ],
@@ -6980,7 +6997,7 @@
   {
     "source": "yc",
     "name": "Ontora",
-    "description": "AI agents that speak to every employee to hand undocumented knowledge…",
+    "description": "Ontora is an AI Agent that speaks to every employee in a company to map how work actually gets done and identify bottlenecks.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/51ba58b94e0a45c3a3cc270067fe72dcf1f9027e.png",
     "website": "https://ontora.com",
     "sourceUrl": "https://www.ycombinator.com/companies/ontora",
@@ -7045,6 +7062,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Tom Blomfield",
+    "oneLiner": "AI agents that speak to every employee to hand undocumented knowledge…",
     "latestNews": {
       "title": "Y Combinator P26: Ontora KI-Agenten, Verborgenes Wissen – Ieon Iwanowitsch, Maximilian Arnold, David Korn",
       "url": "https://startup-insider.com/podcast/y-combinator-p26-zwei-monate-alt-ki-agenten-weltweiter-inbound-ieon-iwanowitsch-maximilian-arnold-david-korn/",

@@ -127,7 +127,9 @@
     "id": "yc-tapengage",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2011
+    "founded": 2011,
+    "acquirer": "Dropbox",
+    "acquiredSource": "https://www.ycombinator.com/companies/tapengage"
   },
   {
     "source": "yc",
@@ -319,12 +321,15 @@
     "extra": {},
     "id": "yc-adgrok",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Twitter",
+    "acquiredYear": 2011,
+    "acquiredSource": "https://www.ycombinator.com/companies/adgrok"
   },
   {
     "source": "yc",
     "name": "Heyzap",
-    "description": "Heyzap (acquired by Fyber for $45m in 2016) is one of the largest…",
+    "description": "Heyzap’s SDK for Android and iOS apps allows both well-established app producers and innovative indie developers to monetize and bring their apps to a wide audience.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f23a0e60878f243a227ecdd0b96b41960b5ee37f.png",
     "website": "http://heyzap.com",
     "sourceUrl": "https://www.ycombinator.com/companies/heyzap",
@@ -378,6 +383,10 @@
     "id": "yc-heyzap",
     "country": "United States",
     "alsoIn": [],
+    "acquirer": "Fyber",
+    "acquiredYear": 2016,
+    "acquiredSource": "https://www.ycombinator.com/companies/heyzap",
+    "oneLiner": "Heyzap (acquired by Fyber for $45m in 2016) is one of the largest…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -435,7 +444,7 @@
   {
     "source": "yc",
     "name": "OmniVirt",
-    "description": "OmniVirt is the leading VR Advertising platform for brands and…",
+    "description": "OmniVirt is 360° Virtual Reality advertising platform for brands and publishers.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "https://www.omnivirt.com",
     "sourceUrl": "https://www.ycombinator.com/companies/omnivirt",
@@ -481,12 +490,13 @@
     "extra": {},
     "id": "yc-omnivirt",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "oneLiner": "OmniVirt is the leading VR Advertising platform for brands and…"
   },
   {
     "source": "yc",
     "name": "Mth Sense",
-    "description": "We're a mobile on-device profiling and ad-serving platform initially…",
+    "description": "mth sense focuses on finding solutions to \"blind\" ads. mth sense offers its users an audience library to target certain demographics and psychographics.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://www.mthsense.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/mth-sense",
@@ -537,6 +547,7 @@
     "id": "yc-mth-sense",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "We're a mobile on-device profiling and ad-serving platform initially…",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -606,7 +617,7 @@
   {
     "source": "yc",
     "name": "Virool",
-    "description": "Virool provides native video advertising experience for the biggest…",
+    "description": "Virool is a video distribution platform for brand marketers that leverages programmatic technology to reach key influencers, making content more engaging and the ability to share easier than ever.",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://virool.com",
     "sourceUrl": "https://www.ycombinator.com/companies/virool",
@@ -653,6 +664,7 @@
     "alsoIn": [
       "500"
     ],
+    "oneLiner": "Virool provides native video advertising experience for the biggest…",
     "sameAs": [
       "500-virool"
     ]
@@ -703,7 +715,10 @@
     "extra": {},
     "id": "yc-urx",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [],
+    "acquirer": "Pinterest",
+    "acquiredYear": 2016,
+    "acquiredSource": "https://www.ycombinator.com/companies/urx"
   },
   {
     "source": "yc",
@@ -770,7 +785,7 @@
   {
     "source": "yc",
     "name": "Motionlead",
-    "description": "Animated mobile ads.",
+    "description": "Animated mobile ads. Motionlead empowers advertisers and publishers to reach their audience through a unique advertising experience thanks to transparent, animated and interactive ads that come on top of native and web apps without stopping user navigation",
     "logo": "https://www.ycombinator.com/company/thumb/missing.png",
     "website": "http://motionlead.com",
     "sourceUrl": "https://www.ycombinator.com/companies/motionlead",
@@ -814,6 +829,7 @@
     "id": "yc-motionlead",
     "country": "United States",
     "alsoIn": [],
+    "oneLiner": "Animated mobile ads.",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1438,7 +1454,7 @@
   {
     "source": "yc",
     "name": "Taiv",
-    "description": "AI-powered tech that makes business TV smarter, engaging, and…",
+    "description": "Taiv puts business TVs on autopilot, automatically switching between cable, our own streaming channels, digital signage, and trivia.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/86c32f1abe7d2cba987238d8fbcc9048fc815dfe.png",
     "website": "https://taiv.tv",
     "sourceUrl": "https://www.ycombinator.com/companies/taiv",
@@ -1498,6 +1514,7 @@
     "alsoIn": [],
     "founded": 2018,
     "partner": "Jared Friedman",
+    "oneLiner": "AI-powered tech that makes business TV smarter, engaging, and…",
     "openRoles": 20,
     "latestNews": {
       "title": "Ad Tech Companies Are Trying To Make CTV Out-Of-Home Happen | AdExchanger",
@@ -1511,7 +1528,7 @@
   {
     "source": "yc",
     "name": "Buoyant Aero",
-    "description": "Bringing back blimps",
+    "description": "Bringing back blimps. Buoyant Aero builds zero-emissions autonomous drone blimps to break free from existing advertising paradigms and reach new audiences in new places.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8a7ac8d28bd5a2bea4410ab6e9333809385e98d9.png",
     "website": "https://www.buoyant.aero",
     "sourceUrl": "https://www.ycombinator.com/companies/buoyant-aero",
@@ -1561,6 +1578,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
+    "oneLiner": "Bringing back blimps",
     "openRoles": 2,
     "latestNews": {
       "title": "YC grad Buoyant wants to solve middle-mile delivery with cargo airships – TechCrunch",
@@ -1950,7 +1968,7 @@
   {
     "source": "yc",
     "name": "Kular",
-    "description": "AI Lead Generator",
+    "description": "Kular is an AI Lead Generator, generating leads for busy professionals and business owners and only charging for results.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c20d11e986368dc6d97c924d4d62583ec9585a01.png",
     "website": "https://www.kular.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/kular",
@@ -2002,6 +2020,7 @@
     ],
     "founded": 2021,
     "partner": "Harj Taggar",
+    "oneLiner": "AI Lead Generator",
     "sameAs": [
       "ef-kular"
     ]
@@ -2432,7 +2451,7 @@
   {
     "source": "yc",
     "name": "Surface Labs",
-    "description": "We deploy agent teams that run critical business operations on your…",
+    "description": "Surface Labs is an applied AI lab that enables autonomous companies.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/4d1c735d9ba6a64fce2c94cba6690c524ea7f778.png",
     "website": "https://withsurface.com",
     "sourceUrl": "https://www.ycombinator.com/companies/surface-labs",
@@ -2491,6 +2510,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Garry Tan",
+    "oneLiner": "We deploy agent teams that run critical business operations on your…",
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
