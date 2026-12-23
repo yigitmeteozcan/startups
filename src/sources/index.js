@@ -31,6 +31,7 @@ const { fetchSparkLabs } = require('./sparklabs');
 const { fetchFounderInstitute } = require('./founderinstitute');
 const { WORLDWIDE } = require('./worldwide');
 const { CHINA } = require('./china');
+const { BACKERS } = require('./backers');
 const { fetchEic } = require('./eic');
 const { isPlausibleCompany, collapseSpaces } = require('../normalize');
 const { withTimeout } = require('../http');
@@ -79,10 +80,11 @@ const SOURCES = {
   founderinstitute: fetchFounderInstitute,
   ...WORLDWIDE,
   ...CHINA,
+  ...BACKERS,
   eic: fetchEic,
 };
 
-const DEFAULT_SOURCES = ['techstars', 'yc', 'antler', '500', 'ef', 'alchemist', 'plugandplay', 'sosv', 'speedrun', 'itucekirdek', 'sparklabs', 'founderinstitute', ...Object.keys(WORLDWIDE), ...Object.keys(CHINA), 'eic'];
+const DEFAULT_SOURCES = ['techstars', 'yc', 'antler', '500', 'ef', 'alchemist', 'plugandplay', 'sosv', 'speedrun', 'itucekirdek', 'sparklabs', 'founderinstitute', ...Object.keys(WORLDWIDE), ...Object.keys(CHINA), ...Object.keys(BACKERS), 'eic'];
 // How many sources are read at the same time. Each is a different website.
 const PARALLEL = 5;
 

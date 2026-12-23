@@ -899,10 +899,12 @@
     "country": "United States",
     "acquirer": "LinkedIn",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "sameAs": [
-      "500-rapportive"
+      "500-rapportive",
+      "kima-rapportive"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -1515,11 +1517,13 @@
     "id": "yc-dropbox",
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "svangel"
     ],
     "founded": 2008,
     "sameAs": [
-      "plugandplay-dropbox"
+      "plugandplay-dropbox",
+      "svangel-dropbox"
     ],
     "latestNews": {
       "title": "Dropbox buys form management platform FormSwift for $95M in cash • TechCrunch",
@@ -2166,8 +2170,13 @@
     "extra": {},
     "id": "yc-zapier",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2011,
+    "sameAs": [
+      "svangel-zapier"
+    ],
     "latestNews": {
       "title": "Building APIs for AI: An Interview with Zapier’s Bryan Helmig | Y Combinator",
       "url": "https://www.ycombinator.com/blog/building-apis-for-ai-an-interview-with-zapiers-bryan-helmig",
@@ -4534,8 +4543,13 @@
     "extra": {},
     "id": "yc-retool",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "partner": "Brad Flora",
+    "sameAs": [
+      "svangel-retool"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "Retool expands its low-code platform for creating internal apps to support external apps, too | TechCrunch",
@@ -6013,7 +6027,7 @@
     "subregion": "",
     "tags": [
       "Productivity",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2019,
     "program": "YC Winter 2019",
@@ -6069,8 +6083,13 @@
     "extra": {},
     "id": "yc-keynua",
     "country": "Peru",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "pointnine-keynua"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7568,9 +7587,14 @@
     "extra": {},
     "id": "yc-stacker",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2017,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-stacker"
+    ],
     "latestNews": {
       "title": "Stacker raises $20M from a16z to create the future of software",
       "url": "https://blog.stackerhq.com/p/f41934f3-5795-4e00-9eec-d69d3c52ee8d/",
@@ -12935,9 +12959,14 @@
     "extra": {},
     "id": "yc-rollstack",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "kima-rollstack"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Rollstack Raises $11M Series A to Automate Your Presentations with AI",
@@ -14116,9 +14145,14 @@
     "extra": {},
     "id": "yc-upstream",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-upstream"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -15010,9 +15044,14 @@
     "extra": {},
     "id": "yc-toma",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "a16z-toma"
+    ],
     "latestNews": {
       "title": "Car Dealerships Are Replacing Phone Staff With AI Voice Agents",
       "url": "https://futurism.com/car-dealerships-ai-voice",
@@ -19202,9 +19241,14 @@
     "extra": {},
     "id": "yc-unisson",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Diana Hu",
+    "sameAs": [
+      "kima-unisson"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@unisson.ai"
@@ -23078,8 +23122,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/superhuman-co/",
+      "twitter": "https://twitter.com/superhuman",
       "facebook": "",
       "crunchbase": ""
     },
@@ -23088,7 +23132,12 @@
     },
     "id": "500-superhuman",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-superhuman"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24466,7 +24515,12 @@
     },
     "id": "500-avocode",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-avocode"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -24516,9 +24570,14 @@
       "country": "United Kingdom"
     },
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "listed": false,
     "delistedAt": "2026-12-17",
+    "sameAs": [
+      "pointnine-geckoboard"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [

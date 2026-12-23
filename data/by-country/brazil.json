@@ -1184,9 +1184,14 @@
     "extra": {},
     "id": "yc-belvo",
     "country": "Brazil",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "catalonia-belvo"
+    ],
     "latestNews": {
       "title": "Belvo secures $15 million in new round of funding to power the next phase of Open Finance growth in Latin America - Belvo",
       "url": "https://belvo.com/blog/belvo-secures-15-million-in-new-round-of-funding-open-finance-latin-america/",
@@ -2148,11 +2153,13 @@
     "id": "yc-pluggy",
     "country": "Brazil",
     "alsoIn": [
+      "catalonia",
       "plugandplay"
     ],
     "founded": 2020,
     "sameAs": [
-      "plugandplay-pluggy"
+      "plugandplay-pluggy",
+      "catalonia-pluggy"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -2740,7 +2747,7 @@
     "tags": [
       "Legal",
       "Machine Learning",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2022,
     "program": "YC Winter 2022",
@@ -5704,10 +5711,12 @@
     "id": "plugandplay-pluggy",
     "country": "Brazil",
     "alsoIn": [
+      "catalonia",
       "yc"
     ],
     "sameAs": [
-      "yc-pluggy"
+      "yc-pluggy",
+      "catalonia-pluggy"
     ],
     "foundersFrom": "yc-pluggy",
     "websiteStatus": "ok",
@@ -6963,6 +6972,171 @@
       "country": ""
     },
     "id": "parallel18-timokids-timolico-produtos-customizados-ltda",
+    "country": "Brazil",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-mandae",
+    "source": "kima",
+    "name": "Mandae",
+    "description": "The simplest way for Brazilians to ship their stuff",
+    "logo": "",
+    "website": "http://mandae.com.br",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Brazil"
+    },
+    "country": "Brazil",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-camu",
+    "source": "a16z",
+    "name": "Camu",
+    "description": "",
+    "logo": "",
+    "website": "https://www.camu.com.br/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/camubr/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Brazil",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-inventa",
+    "source": "a16z",
+    "name": "Inventa",
+    "description": "",
+    "logo": "",
+    "website": "https://inventa.com.br/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Fernando Carrasco",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Laura Camargo",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marcos Salama",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/inventashop/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Brazil",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-loft",
+    "source": "a16z",
+    "name": "Loft",
+    "description": "",
+    "logo": "",
+    "website": "https://loft.com.br",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Florian Hagenbuch",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mate Pencz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/loftbr/",
+      "twitter": "https://twitter.com/loft_br",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
     "country": "Brazil",
     "alsoIn": []
   }

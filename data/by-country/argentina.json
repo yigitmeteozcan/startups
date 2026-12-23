@@ -2419,9 +2419,14 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "listed": false,
     "delistedAt": "2026-12-17",
+    "sameAs": [
+      "catalonia-brandtrack"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "brandtrack.ai"
@@ -2883,7 +2888,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tapi-latam/",
       "twitter": "https://x.com/Tapi_Latam",
       "facebook": "",
       "crunchbase": ""
@@ -2895,7 +2900,12 @@
     },
     "id": "plugandplay-tapi",
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-tapi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4913,5 +4923,46 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "founders@bircle.ai"
+  },
+  {
+    "id": "a16z-tapi",
+    "source": "a16z",
+    "name": "Tapi",
+    "description": "Tapi is a fintech firm that helps and supports companies provide simple and regional payment solutions.",
+    "logo": "",
+    "website": "https://tapi.la/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tapi-latam/",
+      "twitter": "https://twitter.com/tapi_latam",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Argentina",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-tapi"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

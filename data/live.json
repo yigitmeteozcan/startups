@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-23T19:15:18.497Z",
+ "generatedAt": "2026-12-23T21:11:19.797Z",
  "days": 7,
  "totals": {
-  "companies": 31397,
+  "companies": 39254,
   "growth": {
-   "startups": 29548,
-   "week": 134,
-   "added": 113,
-   "at": "2026-12-23T09:36:08.494Z"
+   "startups": 36457,
+   "week": 7049,
+   "added": 6915,
+   "at": "2026-12-23T21:11:10.431Z"
   },
   "companiesAdded": 7,
   "rounds": 51,
   "raisedEur": 613724492,
-  "upcomingEvents": 103
+  "upcomingEvents": 105
  },
  "items": [
   {
@@ -32,12 +32,12 @@
    "url": "./?country=United%20Kingdom&isNew=1"
   },
   {
-   "type": "play",
-   "date": "2026-12-23",
-   "country": "",
+   "type": "round",
+   "date": "2026-12-22",
+   "country": "Spain",
    "count": 1,
-   "text": "2019: “Disney meets Airbnb Experiences.” Would you have backed it?",
-   "url": "play.html"
+   "text": "Kintai from Spain raised €250M (Debt)",
+   "url": "funding.html?q=Kintai"
   },
   {
    "type": "grant",
@@ -73,12 +73,12 @@
    "url": "projects.html?list=launches&q=lilt.work"
   },
   {
-   "type": "round",
-   "date": "2026-12-17",
+   "type": "raise",
+   "date": "2026-12-23",
    "country": "United Kingdom",
    "count": 1,
-   "text": "ORCA Computing from the United Kingdom raised €38.2M (Series B)",
-   "url": "funding.html?q=ORCA%20Computing"
+   "text": "Runware from the United Kingdom may raise soon: 3.2 times the usual chance",
+   "url": "raise.html?q=Runware"
   },
   {
    "type": "morning",
@@ -87,14 +87,6 @@
    "count": 1,
    "text": "Have your own ChatGPT read this to you every morning",
    "url": "today.html?morning=all"
-  },
-  {
-   "type": "raise",
-   "date": "2026-12-23",
-   "country": "United Kingdom",
-   "count": 1,
-   "text": "Runware from the United Kingdom may raise soon: 3.2 times the usual chance",
-   "url": "raise.html?q=Runware"
   },
   {
    "type": "event",
@@ -121,6 +113,14 @@
    "url": "startup.html?id=yc-paper-instruments"
   },
   {
+   "type": "added",
+   "date": "2026-12-23",
+   "country": "United States",
+   "count": 1,
+   "text": "SESA from the United States added via Y Combinator",
+   "url": "./?country=United%20States&isNew=1"
+  },
+  {
    "type": "card",
    "date": "2026-12-23",
    "country": "",
@@ -129,12 +129,12 @@
    "url": "funding.html?recap=year"
   },
   {
-   "type": "added",
-   "date": "2026-12-23",
-   "country": "United States",
+   "type": "round",
+   "date": "2026-12-17",
+   "country": "United Kingdom",
    "count": 1,
-   "text": "SESA from the United States added via Y Combinator",
-   "url": "./?country=United%20States&isNew=1"
+   "text": "ORCA Computing from the United Kingdom raised €38.2M (Series B)",
+   "url": "funding.html?q=ORCA%20Computing"
   },
   {
    "type": "grant",
@@ -168,14 +168,6 @@
    "count": 1,
    "text": "What kind of fund are you? Get your card: rank, type and who you back",
    "url": "investors.html?card="
-  },
-  {
-   "type": "round",
-   "date": "2026-12-23",
-   "country": "Sweden",
-   "count": 1,
-   "text": "Einride from Sweden raised €18.7M",
-   "url": "funding.html?q=Einride"
   },
   {
    "type": "raise",
@@ -218,6 +210,14 @@
    "url": "./?country=United%20States&isNew=1"
   },
   {
+   "type": "round",
+   "date": "2026-12-23",
+   "country": "Sweden",
+   "count": 1,
+   "text": "Einride from Sweden raised €18.7M",
+   "url": "funding.html?q=Einride"
+  },
+  {
    "type": "grant",
    "date": "2026-12-18",
    "country": "United States",
@@ -241,14 +241,6 @@
    "count": 1,
    "text": "Agentsplit.net: Open-source agent-native Splitwise alternative",
    "url": "projects.html?list=launches&q=Agentsplit.net"
-  },
-  {
-   "type": "round",
-   "date": "2026-12-18",
-   "country": "Germany",
-   "count": 1,
-   "text": "Solar Materials from Germany raised €10M",
-   "url": "funding.html?q=Solar%20Materials"
   },
   {
    "type": "raise",
@@ -291,6 +283,14 @@
    "url": "./?country=United%20States&isNew=1"
   },
   {
+   "type": "round",
+   "date": "2026-12-18",
+   "country": "Germany",
+   "count": 1,
+   "text": "Solar Materials from Germany raised €10M",
+   "url": "funding.html?q=Solar%20Materials"
+  },
+  {
    "type": "grant",
    "date": "2026-12-18",
    "country": "United States",
@@ -316,14 +316,6 @@
    "url": "projects.html?list=launches&q=Whiteboard"
   },
   {
-   "type": "round",
-   "date": "2026-12-18",
-   "country": "United Kingdom",
-   "count": 1,
-   "text": "Sablefell from the United Kingdom raised €6.5M (Pre-Seed)",
-   "url": "funding.html?q=Sablefell"
-  },
-  {
    "type": "raise",
    "date": "2026-12-23",
    "country": "Sweden",
@@ -338,6 +330,14 @@
    "count": 1,
    "text": "CapacityBench, a winner of 2026 Frontier AI Evals Hackathon, is still building",
    "url": "projects.html?q=CapacityBench"
+  },
+  {
+   "type": "mover",
+   "date": "2026-12-23",
+   "country": "",
+   "count": 1,
+   "text": "Salient from the United States grew from 40 to 90 people",
+   "url": "startup.html?id=yc-salient"
   }
  ]
 }

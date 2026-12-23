@@ -823,7 +823,12 @@
     },
     "id": "500-boxc",
     "country": "China",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-boxc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1542,7 +1547,12 @@
     },
     "id": "500-easyship",
     "country": "China",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-easyship"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3373,7 +3383,12 @@
     },
     "id": "500-oddup",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-oddup"
+    ]
   },
   {
     "source": "500",
@@ -3977,14 +3992,14 @@
     "country": "Japan",
     "alsoIn": [
       "jstartup",
+      "khosla",
       "plugandplay"
     ],
     "sameAs": [
       "plugandplay-sakana-ai",
-      "jstartup-sakana-ai"
+      "jstartup-sakana-ai",
+      "khosla-sakana"
     ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q126691075",
     "founded": 2023,
     "foundedVia": "Wikidata"
@@ -4076,7 +4091,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shippioinc",
-      "twitter": "",
+      "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4085,7 +4100,14 @@
     },
     "id": "500-shippio",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [
+      "jstartup",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-shippio",
+      "jstartup-shippio-inc"
+    ]
   },
   {
     "source": "500",

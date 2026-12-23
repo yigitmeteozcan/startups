@@ -168,7 +168,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/2980808",
       "twitter": "https://x.com/caviar",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/caviar"
@@ -176,7 +176,12 @@
     "extra": {},
     "id": "yc-caviar",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-caviar"
+    ]
   },
   {
     "source": "yc",
@@ -377,7 +382,12 @@
     "extra": {},
     "id": "yc-soylent",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-soylent"
+    ],
     "latestNews": {
       "title": "Soylent acquired by Starco Brands as nutrition company shifts into its 'natural next stage' | TechCrunch",
       "url": "https://techcrunch.com/2023/02/21/soylent-acquired-starco-brands-nutrition/",
@@ -453,9 +463,18 @@
     "extra": {},
     "id": "yc-instacart",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "khosla",
+      "svangel"
+    ],
     "founded": 2012,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-instacart",
+      "svangel-instacart",
+      "khosla-instacart"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "DoorDash to acquire Instacart for about $17 billion",
@@ -603,8 +622,15 @@
     "extra": {},
     "id": "yc-doordash",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla",
+      "svangel"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "svangel-doordash",
+      "khosla-doordash"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "How DoorDash became an $85 billion behemoth and won the delivery wars | Fortune",
@@ -716,7 +742,12 @@
     "extra": {},
     "id": "yc-gobble",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-gobble"
+    ],
     "latestNews": {
       "title": "Intelligent Foods Acquires Gobble In A Nine-Figure Deal Naming Ooshma Garg CEO",
       "url": "https://www.forbes.com/sites/yolarobert1/2022/12/07/intelligent-foods-acquires-gobble-in-a-nine-figure-deal-naming-ooshma-garg-ceo/",
@@ -839,8 +870,13 @@
     "extra": {},
     "id": "yc-flaviar",
     "country": "Slovenia",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "kima-flaviar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1041,11 +1077,13 @@
     "id": "yc-labdoor",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "founded": 2012,
     "sameAs": [
-      "500-labdoor"
+      "500-labdoor",
+      "kima-labdoor"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1302,10 +1340,12 @@
     "id": "yc-platejoy",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "sbir"
     ],
     "sameAs": [
-      "500-platejoy"
+      "500-platejoy",
+      "sbir-platejoy"
     ]
   },
   {
@@ -1424,11 +1464,13 @@
     "id": "yc-rappi",
     "country": "Colombia",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2015,
     "sameAs": [
-      "plugandplay-rappi"
+      "plugandplay-rappi",
+      "a16z-rappi"
     ],
     "latestNews": {
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",
@@ -1716,8 +1758,13 @@
     "extra": {},
     "id": "yc-nobell-foods",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "a16z-alpine-bio"
+    ],
     "latestNews": {
       "title": "Non-dairy queen: Magi Richani's vegan cheese tastes like the real thing",
       "url": "https://www.redbull.com/gb-en/theredbulletin/nobell-foods-vegan-cheese",
@@ -2189,8 +2236,13 @@
     "extra": {},
     "id": "yc-snackpass",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "a16z-snackpass"
+    ],
     "latestNews": {
       "title": "Snackpass gobbles up $70M at a $400M+ valuation as its social food ordering platform crosses 500K users – TechCrunch",
       "url": "https://techcrunch.com/2021/06/23/snackpass-gobbles-up-70m-at-a-400m-valuation-as-its-social-food-ordering-platform-crosses-500k-users/?tpcc=ECTW2020",
@@ -3089,8 +3141,13 @@
     "extra": {},
     "id": "yc-shef",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "a16z-shef"
+    ],
     "latestNews": {
       "title": "Culinary marketplace Shef whips up nationwide expansion with new funding, growth ingredients | TechCrunch",
       "url": "https://techcrunch.com/2023/03/01/food-marketplace-shef-series-b/",
@@ -4707,9 +4764,14 @@
     "extra": {},
     "id": "yc-locale",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2020,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "a16z-locale"
+    ],
     "latestNews": {
       "title": "Locale Raises $14 Million For Its Curated Food Delivery Platform",
       "url": "https://www.forbes.com/sites/jonathankeane/2022/05/17/locale-raises-14-million-for-its-curated-food-delivery-platform/?sh=692fc28b51cc",

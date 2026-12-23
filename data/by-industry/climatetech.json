@@ -263,8 +263,13 @@
     "extra": {},
     "id": "yc-nobell-foods",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "a16z-alpine-bio"
+    ],
     "latestNews": {
       "title": "Non-dairy queen: Magi Richani's vegan cheese tastes like the real thing",
       "url": "https://www.redbull.com/gb-en/theredbulletin/nobell-foods-vegan-cheese",
@@ -790,7 +795,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/solarmente",
-      "twitter": "",
+      "twitter": "https://twitter.com/SolarmenteS",
       "facebook": "",
       "crunchbase": ""
     },
@@ -798,12 +803,14 @@
     "id": "yc-solarmente",
     "country": "Spain",
     "alsoIn": [
+      "catalonia",
       "plugandplay"
     ],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
     "sameAs": [
-      "plugandplay-solarmente"
+      "plugandplay-solarmente",
+      "catalonia-solarmente"
     ],
     "latestNews": {
       "title": "SolarMente reached EBITDA profitability with a 300% revenue increase YoY.",
@@ -2444,5 +2451,1000 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "imec-abnoba",
+    "source": "imec",
+    "name": "Abnoba",
+    "description": "Computer vision for the recycling industry",
+    "logo": "",
+    "website": "https://abnoba-systems.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/abnoba",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ClimateTech",
+      "AI - Computer Vision"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-ioncentric",
+    "source": "imec",
+    "name": "ioncentric",
+    "description": "Predictive maintenance for batteries.",
+    "logo": "",
+    "website": "https://ioncentric.com/en",
+    "sourceUrl": "https://www.imecistart.com/portfolio/ioncentric",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ClimateTech",
+      "Manufacturing",
+      "IoT"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-rotion",
+    "source": "imec",
+    "name": "Rotion",
+    "description": "Track, manage and recover returnable packaging across your supply chain.",
+    "logo": "",
+    "website": "https://www.rotion.eu/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/rotion",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "ClimateTech",
+      "Digital Twins",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-ecomoni",
+    "source": "imec",
+    "name": "Ecomoni",
+    "description": "Making biodiversity measurable",
+    "logo": "",
+    "website": "https://www.ecomoni.nl/en",
+    "sourceUrl": "https://www.imecistart.com/portfolio/ecomoni",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ClimateTech",
+      "AI - Data Mining"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-rebin",
+    "source": "imec",
+    "name": "Rebin",
+    "description": "The nr.1 platform for efficient asset management",
+    "logo": "",
+    "website": "https://www.rebin.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/rebin",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "ClimateTech",
+      "IoT"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-karomia",
+    "source": "imec",
+    "name": "Karomia",
+    "description": "Double Materiality Assessments made Simple",
+    "logo": "",
+    "website": "https://www.karomia.eu/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/karomia",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "ClimateTech",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-jump-energy",
+    "source": "imec",
+    "name": "Jump Energy",
+    "description": "Elevating Electric Mobility in Africa",
+    "logo": "",
+    "website": "https://jumpenergy.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/jump-energy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "ClimateTech",
+      "IoT",
+      "Digital Twins"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-borro",
+    "source": "imec",
+    "name": "Borro",
+    "description": "A cashless deposit system",
+    "logo": "",
+    "website": "https://www.borro.one/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/borro",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "ClimateTech",
+      "Blockchain"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-05-28",
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "bluesnipe",
+          "butterfly & elephant",
+          "imec.istart",
+          "PMV",
+          "Seeder Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/69EBB7E8-415E-41FF-8DC6-E02B3F2C967B"
+      },
+      {
+        "date": "2024-11-08",
+        "stage": "",
+        "amountEur": 350000,
+        "investors": [
+          "imec.istart",
+          "Seeder Fund"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/6FFDEC02-D6B5-4D87-A843-47DDF9034A05"
+      }
+    ]
+  },
+  {
+    "id": "imec-aerocount",
+    "source": "imec",
+    "name": "AeroCount",
+    "description": "Achieving clean air for all",
+    "logo": "",
+    "website": "https://aerocount.nl/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/aerocount",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ClimateTech",
+      "IoT"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-enfoil",
+    "source": "imec",
+    "name": "Enfoil",
+    "description": "EnFoil (B2B) blends in the manufacturing process and supply chain of its customers to enable integrated PV",
+    "logo": "",
+    "website": "https://www.enfoil.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/enfoil",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction",
+      "ClimateTech"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-companion-energy",
+    "source": "imec",
+    "name": "Companion.energy",
+    "description": "Companion.energy delivers industrial energy management in the age of renewables.",
+    "logo": "",
+    "website": "https://carbon2zero.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/companion-energy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Utilities",
+      "ClimateTech",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-uze",
+    "source": "imec",
+    "name": "UZE",
+    "description": "We unburden people from the hassle of EV charging!",
+    "logo": "",
+    "website": "https://uze.energy/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/uze",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "ClimateTech",
+      "IoT"
+    ],
+    "year": 2022,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-smartgrid-one",
+    "source": "imec",
+    "name": "Smartgrid One",
+    "description": "Control Energy with One Device",
+    "logo": "",
+    "website": "https://smartgridone.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/smartgrid-one",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Utilities",
+      "ClimateTech",
+      "IoT",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2022,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-optioryx",
+    "source": "imec",
+    "name": "Optioryx",
+    "description": "Pack, stack and transport less air",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/optioryx",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "ClimateTech",
+      "AR/VR/XR"
+    ],
+    "year": 2022,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-dyamand",
+    "source": "imec",
+    "name": "DYAMAND",
+    "description": "The SaaS infrastructure platform that bridges the gap between IoT/digital equipment and digital cloud infrastructure.",
+    "logo": "",
+    "website": "https://www.dyamand.tech/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/dyamand",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "ClimateTech",
+      "IoT",
+      "Digital Twins"
+    ],
+    "year": 2022,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-streetwaves",
+    "source": "imec",
+    "name": "Streetwaves",
+    "description": "Where mobility meets everyday life",
+    "logo": "",
+    "website": "https://www.streetwaves.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/streetwaves",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "ClimateTech",
+      "IoT"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-polyperception",
+    "source": "imec",
+    "name": "PolyPerception",
+    "description": "AI-powered waste flow monitoring",
+    "logo": "",
+    "website": "https://polyperception.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/polyperception",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Utilities",
+      "ClimateTech",
+      "AI - Computer Vision",
+      "Digital Twins"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-octave",
+    "source": "imec",
+    "name": "Octave",
+    "description": "A sustainable, cost-effective and reliable energy storage system with second-life batteries from electric vehicles.",
+    "logo": "",
+    "website": "https://octave.energy/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/octave",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Utilities",
+      "ClimateTech",
+      "AI - Other",
+      "IoT",
+      "Digital Twins"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-octave"
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2023-12-08",
+        "title": "NextGeneration of Battery Management Systems to increase Interoperability, bridge the Gap between 1st and SL-BESS, Extend Adaptability and emPower battery value chains.",
+        "step": "Horizon Europe",
+        "amountEur": 419775,
+        "url": "https://cordis.europa.eu/project/id/101137815"
+      },
+      {
+        "kind": "eu",
+        "date": "2023-11-14",
+        "title": "Progress towards industry 5-0: a smart study on analysis and identification of practices, drivers, success factors and obstacles of transitions towards industry 5.0.",
+        "step": "Horizon Europe",
+        "amountEur": 76063,
+        "url": "https://cordis.europa.eu/project/id/101135948"
+      }
+    ]
+  },
+  {
+    "id": "imec-cosh",
+    "source": "imec",
+    "name": "COSH!",
+    "description": "Conscious Shopping made Easy",
+    "logo": "",
+    "website": "https://cosh.eco/en/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/cosh",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "FashionTech",
+      "ClimateTech"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-toqua",
+    "source": "imec",
+    "name": "Toqua",
+    "description": "AI-powered Digital Twins to inscrease maritime efficiency and decrease shipping emissions",
+    "logo": "",
+    "website": "https://toqua.ai/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/toqua",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Maritime",
+      "ClimateTech",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-brighterbins",
+    "source": "imec",
+    "name": "BrighterBins",
+    "description": "World’s simplest and most cost effective solution to manage municipal waste",
+    "logo": "",
+    "website": "https://www.brighterbins.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/brighterbins",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Utilities",
+      "ClimateTech",
+      "IoT",
+      "Digital Twins"
+    ],
+    "year": 2019,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-shayp",
+    "source": "imec",
+    "name": "Shayp",
+    "description": "Eliminating water leaks in buildings with IoT enabled maintenance",
+    "logo": "",
+    "website": "https://www.shayp.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/shayp",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Utilities",
+      "ClimateTech",
+      "IoT"
+    ],
+    "year": 2018,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-turbulent",
+    "source": "imec",
+    "name": "Turbulent",
+    "description": "Creating game-changing hydro technology to make electricity available to everyone.",
+    "logo": "",
+    "website": "https://www.turbulent.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/turbulent",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Utilities",
+      "ClimateTech"
+    ],
+    "year": 2015,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": [
+      "eic",
+      "parallel18"
+    ],
+    "sameAs": [
+      "parallel18-turbulent-hydro",
+      "eic-turbulent"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2020-07-29",
+        "title": "CREATing cOmmunity eneRgy Systems",
+        "step": "Horizon 2020",
+        "amountEur": 133875,
+        "url": "https://cordis.europa.eu/project/id/957815"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-04-17",
+        "title": "Accelerating Water Smartness in Coastal Europe",
+        "step": "Horizon 2020",
+        "amountEur": 131381,
+        "url": "https://cordis.europa.eu/project/id/869171"
+      }
+    ]
+  },
+  {
+    "id": "imec-enprove",
+    "source": "imec",
+    "name": "Enprove",
+    "description": "Helping companies reduce their energy costs by improving their energy efficiency.",
+    "logo": "",
+    "website": "https://enprove.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/enprove",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Utilities",
+      "ClimateTech",
+      "IoT"
+    ],
+    "year": 2013,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   }
 ]

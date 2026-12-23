@@ -228,7 +228,12 @@
     },
     "id": "techstars-smore",
     "country": "Israel",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-smore"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4056,7 +4061,7 @@
     "name": "Robinhood",
     "description": "Robinhood's vision is to enable each and every one of us to better manage his retirement plans.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58eb9dab9c66a909dc00001e/original/robinhood.png",
-    "website": "",
+    "website": "https://robinhood.com",
     "location": "Tel Aviv, Israel",
     "region": "Middle East",
     "subregion": "Middle East",
@@ -4067,11 +4072,22 @@
     "year": 2017,
     "program": "Barclays Accelerator, Powered by Techstars - Tel Aviv",
     "programSlugs": [],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlad Tenev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Baiju Bhatt",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/robinhood",
       "twitter": "https://twitter.com/robinhoodapp",
@@ -4084,7 +4100,17 @@
     },
     "id": "techstars-robinhood",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z",
+      "indexventures"
+    ],
+    "status": "public",
+    "sameAs": [
+      "a16z-robinhood",
+      "indexventures-robinhood"
+    ],
+    "websiteFrom": "a16z-robinhood",
+    "foundersFrom": "a16z-robinhood"
   },
   {
     "source": "techstars",
@@ -5644,7 +5670,7 @@
     "subregion": "",
     "tags": [
       "Legal",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -7861,7 +7887,12 @@
     },
     "id": "500-storemaven",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-storemaven"
+    ]
   },
   {
     "source": "500",
@@ -12213,6 +12244,664 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mize.tech"
+  },
+  {
+    "id": "kima-caja-systems",
+    "source": "kima",
+    "name": "Caja Systems",
+    "description": "Cost-effective solution for e-commerce retailers, using a software-driven robotic elastic fullfiment solution",
+    "logo": "",
+    "website": "http://cajasystems.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-mapme",
+    "source": "kima",
+    "name": "Mapme",
+    "description": "Community Map Platform",
+    "logo": "",
+    "website": "http://mapme.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-self-point",
+    "source": "kima",
+    "name": "Self Point",
+    "description": "Online grocery with full POS integration",
+    "logo": "",
+    "website": "http://self-point.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-sensibo",
+    "source": "kima",
+    "name": "Sensibo",
+    "description": "Making air conditioners smart",
+    "logo": "",
+    "website": "http://sensibo.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-smore",
+    "source": "kima",
+    "name": "Smore",
+    "description": "Online promotions platform, allowing its users to design single-page websites for marketing an app or more",
+    "logo": "",
+    "website": "http://smore.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/smore",
+      "twitter": "https://twitter.com/SmoreNewsletter",
+      "facebook": "https://facebook.com/smorepages",
+      "crunchbase": "https://crunchbase.com/organization/smore"
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-smore"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-storemaven",
+    "source": "kima",
+    "name": "StoreMaven",
+    "description": "AB testing for your mobile app store product page",
+    "logo": "",
+    "website": "http://storemaven.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Adam Rakib",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eldad Abel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Gad Maor",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-storemaven"
+    ],
+    "foundersFrom": "500-storemaven"
+  },
+  {
+    "id": "kima-wibbitz",
+    "source": "kima",
+    "name": "Wibbitz",
+    "description": "Text-to-video technology platform that automatically creates premium, short-form videos using text content",
+    "logo": "",
+    "website": "http://wibbitz.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing / Adtech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-zooz",
+    "source": "kima",
+    "name": "ZooZ",
+    "description": "Payments platform designed to help merchants maximize their payments performance",
+    "logo": "",
+    "website": "http://zooz.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Finance"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-robinhood",
+    "source": "a16z",
+    "name": "Robinhood",
+    "description": "Robinhood's vision is to enable each and every one of us to better manage his retirement plans.",
+    "logo": "",
+    "website": "https://robinhood.com",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "founded": 2013,
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Vlad Tenev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Baiju Bhatt",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/robinhood/",
+      "twitter": "https://twitter.com/robinhoodapp",
+      "facebook": "https://facebook.com/RobinhoodproAPP",
+      "crunchbase": "https://crunchbase.com/organization/robin-hood-pro"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "indexventures",
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-robinhood",
+      "indexventures-robinhood"
+    ]
+  },
+  {
+    "id": "a16z-wiz",
+    "source": "a16z",
+    "name": "Wiz",
+    "description": "",
+    "logo": "",
+    "website": "https://wiz.io",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/wizsecurity",
+      "twitter": "https://twitter.com/wiz_io",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-wiz"
+    ]
+  },
+  {
+    "id": "indexventures-myheritage",
+    "source": "indexventures",
+    "name": "MyHeritage",
+    "description": "",
+    "logo": "",
+    "website": "http://myheritage.com",
+    "sourceUrl": "https://www.indexventures.com/companies/myheritage/",
+    "location": "Tel Aviv, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "Saas / Subscription",
+      "Freemium",
+      "Entertainment",
+      "Social"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-outbrain",
+    "source": "indexventures",
+    "name": "Outbrain",
+    "description": "",
+    "logo": "",
+    "website": "http://outbrain.com",
+    "sourceUrl": "https://www.indexventures.com/companies/outbrain/",
+    "location": "Tel Aviv, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "Publishing",
+      "Marketing Services",
+      "Transaction Fees",
+      "Adtech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-robinhood",
+    "source": "indexventures",
+    "name": "Robinhood",
+    "description": "Robinhood's vision is to enable each and every one of us to better manage his retirement plans.",
+    "logo": "",
+    "website": "http://robinhood.com",
+    "sourceUrl": "https://www.indexventures.com/companies/robinhood/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Analytics",
+      "Mobile",
+      "Transaction Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Vlad Tenev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Baiju Bhatt",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/robinhood",
+      "twitter": "https://twitter.com/robinhoodapp",
+      "facebook": "https://facebook.com/RobinhoodproAPP",
+      "crunchbase": "https://crunchbase.com/organization/robin-hood-pro"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "a16z",
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-robinhood",
+      "a16z-robinhood"
+    ],
+    "status": "public",
+    "foundersFrom": "a16z-robinhood"
+  },
+  {
+    "id": "indexventures-wiz",
+    "source": "indexventures",
+    "name": "Wiz",
+    "description": "",
+    "logo": "",
+    "website": "https://wiz.io",
+    "sourceUrl": "https://www.indexventures.com/companies/wizio/",
+    "location": "Tel Aviv, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Security"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/wizsecurity",
+      "twitter": "https://twitter.com/wiz_io",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-wiz"
+    ],
+    "status": "acquired"
+  },
+  {
+    "id": "indexventures-wonderful",
+    "source": "indexventures",
+    "name": "Wonderful",
+    "description": "",
+    "logo": "",
+    "website": "https://www.wonderful.ai/",
+    "sourceUrl": "https://www.indexventures.com/companies/wonderful/",
+    "location": "Tel Aviv, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-02",
+        "stage": "Series C",
+        "amountEur": 475038867,
+        "investors": [
+          "9Yards",
+          "Bessemer Venture Partners",
+          "Index Ventures",
+          "Insight Partners",
+          "IVP",
+          "Salesforce",
+          "Vine Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/20608326-1340-419B-B79A-28E664FB5571"
+      },
+      {
+        "date": "2026-03-13",
+        "stage": "Series B",
+        "amountEur": 130707564,
+        "investors": [
+          "Bessemer Venture Partners",
+          "Index Ventures",
+          "Insight Partners",
+          "IVP",
+          "Vine Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4318838C-1949-4C2F-9DC2-A94653D999B9"
+      }
+    ]
   },
   {
     "source": "eic",

@@ -885,7 +885,7 @@ a.gp-co:hover { border-color: var(--ink); }
 .pipe-x:hover { border-color: var(--line2); color: var(--ink); }
 .pipe-sub { color: var(--text2); margin: 0 0 16px; }
 .pipe-tools { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-.exp .pipe-tools { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.exp .pipe-tools { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .pipe-tool {
   display: grid; gap: 2px; padding: 13px 12px; text-align: left; font: inherit; cursor: pointer;
   background: var(--card); color: var(--ink); border: 1px solid var(--line2); transition: border-color .2s var(--ease), background .2s var(--ease);
@@ -1987,3 +1987,16 @@ table.ck { width: 100%; border-collapse: collapse; background: var(--card); bord
   .td-feed { display: flex; flex-direction: column; }
   .td-feed .wk-post { order: 9; margin-top: 24px; }
 }
+
+/* What is new since the last download, right above the list. */
+.since-at:empty { display: none; }
+.since-at { margin: 0 0 12px; }
+.since { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin: 0; padding: 10px 14px; border: 1px solid var(--line2); border-left: 3px solid var(--accent); border-radius: 8px; background: var(--card); font-size: 14px; }
+.since p { margin: 0; }
+p.since { display: block; }
+
+/* google.html: one short message while the sheet is made. */
+.gs { min-height: 100vh; display: grid; place-items: center; }
+.gs-box { max-width: 420px; padding: 32px 24px; text-align: center; }
+.gs-box h1 { font-size: 24px; line-height: 1.25; margin: 16px 0 8px; }
+.gs-box p { margin: 0 0 16px; font-size: 15px; line-height: 1.5; }

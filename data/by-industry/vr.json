@@ -23,10 +23,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Timmu Tõke",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rainer Selvet",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kaspar Tiri",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Haver Järveoja",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/readyplayerme",
+      "twitter": "https://twitter.com/readyplayerme",
       "facebook": "",
       "crunchbase": ""
     },
@@ -35,7 +56,13 @@
     },
     "id": "startupwiseguys-wolf3d-ready-player-me",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-ready-player-me"
+    ],
+    "foundersFrom": "a16z-ready-player-me"
   },
   {
     "source": "startupwiseguys",

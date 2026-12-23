@@ -46,6 +46,8 @@ const DIFFERENT = new Set(LOOKED_UP.filter((x) => x.different).map((x) => [...x.
 const apart = (a, b) => DIFFERENT.has([a.id, b.id].sort().join(' '));
 
 const alike = (a, b) => plain(a) === plain(b);
+const host = (c) => { try { return new URL(c.website).hostname.replace(/^www\./, ''); } catch (_) { return ''; } };
+const label = (c) => host(c).split('.')[0].replace(/^(?:get|try|use|join|hello|with)-?(?=.{4})|-/g, '');
 const agree = (a, b) => !a || !b || a === b;
 
 // How sure: 2 = a fact fits (founder, text), 1 = name, place and trade fit.
@@ -53,12 +55,16 @@ function sameStartup(a, b, shared) {
   const theirs = people(b);
   if (people(a).some((n) => theirs.includes(n))) return 2;
   if (text(a).length > 25 && text(a) === text(b)) return 2;
+  // One name at one address, also where many have their page (github.com, notion.so).
+  if (host(a) && host(a) === host(b) && alike(a, b)) return 2;
   const { words, bits } = shared(a, b);
   // One LinkedIn page under one name, and no other founders: pivots and all.
   if (page(a) && page(a) === page(b) && (words || (alike(a, b) && !(people(a).length && theirs.length)))) return 2;
   if (!agree(a.country, b.country) || plain(a).length < 5) return 0;
   // Two addresses: at least the country has to be known to be the same.
   if (domainOf(a.website) && domainOf(b.website) && (!a.country || a.country !== b.country)) return 0;
+  // designlab.com and trydesignlab.com: a long name that is also both addresses needs less.
+  if (words && bits >= ENOUGH / 2 && plain(a).length >= 8 && label(a) === plain(a) && label(b) === plain(b)) return 1;
   return words >= 2 && bits >= ENOUGH ? 1 : 0;
 }
 

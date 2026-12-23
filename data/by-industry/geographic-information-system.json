@@ -47,8 +47,13 @@
     "extra": {},
     "id": "yc-geosite",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2019
+    "alsoIn": [
+      "sbir"
+    ],
+    "founded": 2019,
+    "sameAs": [
+      "sbir-geosite"
+    ]
   },
   {
     "source": "yc",
@@ -404,8 +409,13 @@
     "extra": {},
     "id": "yc-ageospatial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-ageospatial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   }

@@ -127,6 +127,87 @@
 
   // open({ page, file, noun, picked, all, columns, presets, people, ready, line, links, pickThem, send })
   // `also`: [[label, run]], other lists to go to. `parts`: [[label, items]], instead of "All in this list". `note`: a line under them.
+  // ── Google Sheets ───────────────────────────────────────────────────────────
+  // The site's name at Google, a public label and not a password: it only works
+  // from this address. Empty: the list is copied, ready to paste (up to COPY_MAX rows).
+  const GOOGLE_ID = "";
+  const GOOGLE_BOX = "google-sheets"; // the list waits here, in the browser, for google.html
+
+  // Must be called in the click itself, or the browser keeps the new tab from opening.
+  // make(): { head, rows }. Resolves to what to say on the page.
+  async function toGoogle(name, make) {
+    const { h } = root.UI;
+    const mac = /Mac|iPhone|iPad/.test(navigator.platform || "");
+    if (!api.GOOGLE_ID || !root.caches) {
+      const t = await make(), cut = t.rows.length > COPY_MAX;
+      await navigator.clipboard.writeText(tsv({ head: t.head, rows: t.rows.slice(0, COPY_MAX) }));
+      return [`${cut ? `The first ${nf(COPY_MAX)} rows are` : `${nf(t.rows.length)} ${t.rows.length === 1 ? "row is" : "rows are"}`} copied. `,
+        h("a", { href: "https://sheets.new", target: "_blank", rel: "noopener", class: "btn btn-sm btn-ink" }, "Open a new Google Sheet"), ` and press ${mac ? "⌘V" : "Ctrl+V"}.${cut ? " For all of them take Excel and open it in Google Sheets." : ""}`];
+    }
+    const tab = root.open("google.html", "_blank");
+    if (!tab) throw new Error("your browser did not open the new tab. Allow pop-ups for this page");
+    const tell = (q) => { tab.location.replace(new URL(`google.html#${new URLSearchParams(q)}`, location.href).href); };
+    try {
+      const id = `./google-sheet-${Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join("")}`;
+      const file = await xlsx(await make(), "Startups");
+      await caches.delete(GOOGLE_BOX); // an earlier list nobody finished
+      await (await caches.open(GOOGLE_BOX)).put(id, new Response(file));
+      tell({ list: id, name });
+    } catch (err) { tell({ stop: err.message }); throw err; }
+    return "The new tab makes a Google Sheet in your own Drive. Google asks you once.";
+  }
+
+  // ── What is new since your last download ────────────────────────────────────
+  // A file is out of date the day after. This device keeps which rows were in it
+  // (a short number for each, nothing that can be read back), so the next visit
+  // can say what came in, who raised and who was bought, and hand over only that.
+  const PAST = "exports", PAST_MAX = 4;
+  const hash = (s) => { let n = 0x811c9dc5; for (const ch of String(s)) n = Math.imul(n ^ ch.codePointAt(0), 0x01000193) >>> 0; return n; };
+  const pack32 = (list) => { const b = new Uint8Array(Uint32Array.from(list).buffer); let s = ""; for (let i = 0; i < b.length; i += 8192) s += String.fromCharCode(...b.subarray(i, i + 8192)); return btoa(s); };
+  const unpack32 = (s) => new Uint32Array(Uint8Array.from(atob(s), (x) => x.charCodeAt(0)).buffer);
+  const past = () => { try { const l = JSON.parse(localStorage.getItem(PAST)); return Array.isArray(l) ? l : []; } catch (_) { return []; } };
+  // The filters in the address say which list it was.
+  const asked = () => { const q = new URLSearchParams(root.location ? root.location.search : ""); for (const k of [...q.keys()]) if (/^(utm_|c$|id$|ref$|page$|view$)/.test(k)) q.delete(k); q.sort(); return q.toString(); };
+  const keyOf = (o, x) => (o.key ? o.key(x) : x.id);
+  const factOf = (o, x) => (o.fact ? o.fact(x) : "");
+  function remember(o, items, picked) {
+    if (!items.length) return;
+    const e = { page: o.page, q: picked ? "picked" : asked(), name: o.first || o.file, at: root.UI.iso(root.UI.today()), k: pack32(items.map((x) => hash(keyOf(o, x)))), ...(o.fact ? { f: pack32(items.map((x) => hash(factOf(o, x)))) } : {}) };
+    const list = [e, ...past().filter((x) => x.page !== e.page || x.q !== e.q)].slice(0, PAST_MAX);
+    // Full: the oldest go first.
+    while (list.length) { try { localStorage.setItem(PAST, JSON.stringify(list)); return; } catch (_) { list.pop(); } }
+  }
+  // e: what remember() kept. now: the same list today. Rows that are new, and rows with news.
+  function compare(o, e, now) {
+    const k = unpack32(e.k), f = e.f ? unpack32(e.f) : null, had = new Map();
+    k.forEach((x, i) => had.set(x, f ? f[i] : 0));
+    const fresh = [], news = [];
+    for (const x of now) {
+      const n = hash(keyOf(o, x));
+      if (!had.has(n)) { if (e.q !== "picked") fresh.push(x); } else if (f && had.get(n) !== hash(factOf(o, x))) news.push(x);
+    }
+    return { fresh, news };
+  }
+
+  // The line above a list: "Since your download on 12 Dec: 84 new, 9 raised."
+  function since(o, now, everything) {
+    const { h, fmt, iso, today } = root.UI;
+    const q = asked(), mine = past().filter((x) => x.page === o.page), e = mine.find((x) => x.q === q) || (q ? null : mine.find((x) => x.q === "picked"));
+    if (!e) {
+      const others = q ? [] : mine.filter((x) => x.q && x.q !== "picked").slice(0, 3);
+      return others.length ? h("p", { class: "since" }, "Lists you downloaded: ", others.flatMap((x, i) => [i ? ", " : "", h("a", { href: `?${x.q}` }, `${x.name.replace(/-/g, " ")} (${fmt(x.at)})`)]), ". Open one to see what is new in it.") : null;
+    }
+    const { fresh, news } = compare(o, e, e.q === "picked" ? everything : now), all = [...fresh, ...news];
+    if (!all.length) return null;
+    const [one, many] = o.noun || ["startup", "startups"], kinds = new Map();
+    for (const x of news) { const w = o.what(x, e.at); kinds.set(w, (kinds.get(w) || 0) + 1); }
+    const said = [...(fresh.length ? [`${nf(fresh.length)} new ${fresh.length === 1 ? one : many}`] : []), ...[...kinds].map(([w, n]) => `${nf(n)} ${w}`)];
+    const b = h("button", { type: "button", class: "btn btn-sm btn-ink" }, "↓ Only what is new");
+    const isNew = new Set(fresh);
+    b.addEventListener("click", () => open({ ...o, all, picked: null, also: null, pickThem: null, send: null, file: `${o.file}-since-${e.at}`, columns: [["What is new", (x) => (isNew.has(x) ? `new ${one}` : o.what(x, e.at)), "News"], ...o.columns], presets: (o.presets || []).map(([id, label, cols]) => [id, label, ["What is new", ...cols]]), first: e.name, keepAs: e.q === "picked" ? null : now }));
+    return h("div", { class: "since" }, h("p", {}, `Since your ${e.at === iso(today()) ? "download today" : `download on ${fmt(e.at)}`}: `, h("b", {}, said.join(", ")), "."), b);
+  }
+
   function open(o) {
     const { h, download, menu } = root.UI;
     const [one, many] = o.noun || ["startup", "startups"];
@@ -170,18 +251,19 @@
     const sub = h("p", { class: "pipe-sub" });
 
     const make = [
-      ["xlsx", "↓ Excel", "Also for Sheets"], ["csv", "↓ CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["link", "Online sheet", "A link to share"], ["json", "↓ JSON", "For code"],
+      ["xlsx", "↓ Excel", "All rows, one file"], ["google", "Google Sheets", api.GOOGLE_ID ? "In your own Drive" : "Copy, then paste"], ["csv", "↓ CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["link", "Online sheet", "A link to share"], ["json", "↓ JSON", "For code"],
     ].map(([id, label, note]) => {
       const b = h("button", { type: "button", class: `pipe-tool${id === "xlsx" ? " is-main" : ""}`, dataset: { as: id } }, h("b", {}, label), h("span", {}, note));
-      b.addEventListener("click", () => (id === "copy" ? copyMenu(b) : run(b, () => (id === "link" ? online(b) : file(id)))));
+      b.addEventListener("click", () => (id === "copy" ? copyMenu(b) : run(b, () => (id === "link" ? online(b) : id === "google" ? toGoogle(title(), full) : file(id)))));
       return b;
     });
 
+    const title = () => o.title || o.file.replace(/-?\d{4}-\d\d-\d\d$/, "").replace(/-/g, " ").replace(/^./, (x) => x.toUpperCase());
     async function run(b, act) {
       const label = b.firstChild.textContent;
       make.forEach((x) => { x.disabled = true; });
       b.firstChild.textContent = "One moment…";
-      try { said.replaceChildren(...[].concat(await act())); said.className = "exp-said is-done"; } catch (err) { said.textContent = `That didn’t work: ${err.message}.${b.dataset.as === "link" ? "" : " Check your connection and try again."}`; said.className = "exp-said is-bad"; }
+      try { said.replaceChildren(...[].concat(await act())); said.className = "exp-said is-done"; if (!o.parts) remember(o, o.keepAs || items(), !o.keepAs && (which === "picked" || first > 0)); } catch (err) { said.textContent = `That didn’t work: ${err.message}.${b.dataset.as === "link" ? "" : " Check your connection and try again."}`; said.className = "exp-said is-bad"; }
       b.firstChild.textContent = label;
       draw(true);
     }
@@ -201,7 +283,7 @@
       const n = rows(items()).length;
       if (n > ROWS_MAX) throw new Error(`an online sheet takes ${nf(ROWS_MAX)} rows, this list has ${nf(n)}. Choose fewer in step 1`);
       const t = await full(), used = t.head.map((_, i) => t.rows.some((r) => r[i] !== "")); // no empty columns
-      const url = new URL(`sheet.html#${await pack({ t: o.title || o.file.replace(/-?\d{4}-\d\d-\d\d$/, "").replace(/-/g, " ").replace(/^./, (x) => x.toUpperCase()), d: root.UI.iso(root.UI.today()), h: t.head.filter((_, i) => used[i]), r: t.rows.map((r) => r.filter((_, i) => used[i])) })}`, location.href).href;
+      const url = new URL(`sheet.html#${await pack({ t: title(), d: root.UI.iso(root.UI.today()), h: t.head.filter((_, i) => used[i]), r: t.rows.map((r) => r.filter((_, i) => used[i])) })}`, location.href).href;
       if (url.length > LINK_MAX) throw new Error("this is too much for one link. Choose fewer rows or fewer columns");
       const copied = await navigator.clipboard.writeText(url).then(() => true, () => false);
       const a = h("a", { href: url, target: "_blank", rel: "noopener", class: "btn btn-sm btn-ink" }, "Open the sheet");
@@ -420,7 +502,7 @@
   // A page with one list: its tick boxes, "Select" and "Export".
   // list({ page, results, list, all, shown, key, noun, file, columns, ready, line, save, ... })
   function list(o) {
-    const { $, toast } = root.UI;
+    const { $, h, toast } = root.UI;
     const also = () => (pick.others() ? [[`Everything you selected (${nf(pick.set.size + pick.others())})`, () => pick.everything(here)]] : null);
     const here = () => open({ ...o, also: also(), noun: typeof o.noun === "function" ? o.noun() : o.noun, file: o.file(), columns: typeof o.columns === "function" ? o.columns() : o.columns, picked: pick.set.size ? pick.picked() : null, all: o.list(), pickThem: () => pick.start() });
     const go = () => (pick.set.size ? pick.exportAll(here) : here());
@@ -433,8 +515,13 @@
     const sync = pick.sync;
     // The button says what it takes: the whole list, or what is ticked.
     function name() { const n = o.list().length, t = pick.set.size && pick.set.size + pick.others(); $("btn-export").textContent = t ? `Export ${nf(t)} selected` : n > 1 ? `Export all ${nf(n)}` : "Export"; }
-    return { ...pick, sync() { for (const id of ["btn-export", "btn-select"]) if ($(id)) $(id).disabled = !o.list().length && !pick.set.size; name(); sync(); } };
+    // The line about the last download, once the whole list is there.
+    const line = h("div", { class: "since-at" });
+    $("results").before(line);
+    const behind = () => { const all = o.all ? o.all() : o.list(); line.replaceChildren(...[all.length ? since({ ...o, noun: typeof o.noun === "function" ? o.noun() : o.noun, file: o.file(), columns: typeof o.columns === "function" ? o.columns() : o.columns }, o.list(), all) : null].filter(Boolean)); };
+    return { ...pick, sync() { behind(); for (const id of ["btn-export", "btn-select"]) if ($(id)) $(id).disabled = !o.list().length && !pick.set.size; name(); sync(); } };
   }
 
-  return { table, csv, tsv, json, markdown, xlsx, pack, unpack, LINK_MAX, ROWS_MAX, everyone, open, picker, list };
+  const api = { table, csv, tsv, json, markdown, xlsx, pack, unpack, LINK_MAX, ROWS_MAX, everyone, open, picker, list, since, remember, compare, toGoogle, GOOGLE_ID, GOOGLE_BOX };
+  return api;
 });

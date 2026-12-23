@@ -671,11 +671,13 @@
     "id": "yc-opentrons",
     "country": "United States",
     "alsoIn": [
+      "khosla",
       "sosv"
     ],
     "founded": 2014,
     "sameAs": [
-      "sosv-opentrons"
+      "sosv-opentrons",
+      "khosla-opentrons"
     ],
     "latestNews": {
       "title": "Exclusive: Opentrons Labworks raises $40M Series E",
@@ -920,9 +922,16 @@
     "extra": {},
     "id": "yc-skyways",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "sbir"
+    ],
     "founded": 2017,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-skyways-air-transportation",
+      "kima-skyways"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "L3Harris Invests in Skyways, Signs Autonomous VTOL Deal",
@@ -1208,7 +1217,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Robotics",
       "Health Tech",
       "3D printing"
@@ -1524,8 +1533,13 @@
     "extra": {},
     "id": "yc-corvus-robotics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "sbir-corvus-robotics"
+    ],
     "latestNews": {
       "title": "Corvus Robotics soars to new heights with Series A round for drone inventory",
       "url": "https://www.therobotreport.com/corvus-robotics-series-a-round-drone-inventory/",
@@ -2217,7 +2231,12 @@
     "extra": {},
     "id": "yc-robotire",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-robotire"
+    ],
     "latestNews": {
       "title": "VIDEO: Arlington Discount Tire uses tire-changing robot to help speed process",
       "url": "https://www.dallasnews.com/video/2023/03/03/video-arlington-discount-tire-uses-tire-changing-robot-to-help-speed-process/",
@@ -2236,7 +2255,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Robotics",
       "Health Tech",
       "AI"
@@ -2372,7 +2391,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hardware",
       "Robotics",
       "Health Tech",
@@ -5337,9 +5356,14 @@
     "extra": {},
     "id": "yc-innate",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-innate"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7122,8 +7146,13 @@
     "extra": {},
     "id": "yc-tornyol",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-tornyol"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7242,9 +7271,14 @@
     "extra": {},
     "id": "yc-lightberry",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Garry Tan",
+    "sameAs": [
+      "kima-lightberry"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -8236,9 +8270,14 @@
     "extra": {},
     "id": "yc-hub-labs",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "kima-hub-data"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -11164,7 +11203,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Neurotechnology",
       "Robotics",
       "Robotic Surgery",
@@ -12930,10 +12969,12 @@
     "id": "ef-sensmore",
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "pointnine"
     ],
     "sameAs": [
-      "cdl-sensmore"
+      "cdl-sensmore",
+      "pointnine-sensmore"
     ],
     "websiteFrom": "cdl-sensmore",
     "websiteStatus": "ok",
@@ -16343,10 +16384,12 @@
     "id": "sosv-labrador-systems",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "sameAs": [
-      "cdl-labrador-systems"
+      "cdl-labrador-systems",
+      "sbir-labrador-systems"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -16417,7 +16460,12 @@
     },
     "id": "sosv-cleanrobotics",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-cleanrobotics"
+    ]
   },
   {
     "source": "sosv",
@@ -17647,7 +17695,12 @@
     },
     "id": "sosv-dispatch",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-dispatch"
+    ]
   },
   {
     "source": "sosv",
@@ -17701,7 +17754,12 @@
     },
     "id": "sosv-vertiq",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-iqinetics-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -17895,10 +17953,12 @@
     "id": "sosv-opentrons",
     "country": "United States",
     "alsoIn": [
+      "khosla",
       "yc"
     ],
     "sameAs": [
-      "yc-opentrons"
+      "yc-opentrons",
+      "khosla-opentrons"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -18466,7 +18526,12 @@
     "extra": {},
     "id": "speedrun-axon",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-axon"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19364,8 +19429,13 @@
     },
     "id": "founderinstitute-easy-aerial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "sbir-easy-aerial"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "ezaerial.com"
@@ -19470,8 +19540,13 @@
     },
     "id": "founderinstitute-ceres-robotics-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "sbir-ceres-robotics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q85751327",
@@ -22305,6 +22380,47 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
+    "id": "svangel-atoms",
+    "source": "svangel",
+    "name": "Atoms",
+    "description": "",
+    "logo": "",
+    "website": "http://atoms.co",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/atomsco/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-atoms"
+    ]
+  },
+  {
     "source": "eic",
     "name": "Akara Robotics",
     "description": "Akara Violet Robotic Infection Control System",
@@ -22853,8 +22969,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/novameat/",
+      "twitter": "https://twitter.com/nova_meat",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22873,9 +22989,14 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "id": "eic-novameat-tech",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "catalonia-novameat"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -29019,9 +29140,14 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "id": "eic-luxquanta-technologies",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "catalonia-luxquanta"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -29980,9 +30106,14 @@
       }
     ],
     "country": "Belgium",
-    "alsoIn": [],
+    "alsoIn": [
+      "imec"
+    ],
     "id": "eic-voxelsensors",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "imec-voxelsensors"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@voxelsensors.com",
@@ -30296,11 +30427,13 @@
     ],
     "country": "Sweden",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "northzone"
     ],
     "id": "eic-airforestry",
     "sameAs": [
-      "cdl-airforestry"
+      "cdl-airforestry",
+      "northzone-airforestry"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -34021,7 +34154,7 @@
     "name": "Asetek",
     "description": "Asetek’s Direct-To-Chip liquid cooling solutions are based on the fact that water absorbs and conducts heat much more efficiently than air.",
     "logo": "",
-    "website": "",
+    "website": "http://www.asetek.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/768264",
     "location": "Aalborg, Denmark",
     "region": "",
@@ -34036,7 +34169,7 @@
     "programSlugs": [
       "eic"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -34062,8 +34195,14 @@
       }
     ],
     "country": "Denmark",
-    "alsoIn": [],
-    "id": "eic-asetek"
+    "alsoIn": [
+      "northzone"
+    ],
+    "id": "eic-asetek",
+    "status": "public",
+    "sameAs": [
+      "northzone-asetek"
+    ]
   },
   {
     "source": "eic",
@@ -39397,7 +39536,7 @@
     "name": "Crypto Quantique",
     "description": "Crypto Quantique has developed a unique Key Provisioning Architecture, underpinned by a true Physically Unclonable Function (PUF) that exploits the phenomenon of quantum tunnelling to generate unforgeable cryptographic keys to secure data communications.",
     "logo": "",
-    "website": "",
+    "website": "http://cryptoquantique.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/946280",
     "location": "London, United Kingdom",
     "region": "",
@@ -39449,11 +39588,13 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [
-      "ef"
+      "ef",
+      "kima"
     ],
     "id": "eic-crypto-quantique",
     "sameAs": [
-      "ef-crypto-quantique"
+      "ef-crypto-quantique",
+      "kima-crypto-quantique"
     ],
     "foundersFrom": "ef-crypto-quantique"
   },

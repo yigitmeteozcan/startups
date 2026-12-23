@@ -1894,9 +1894,14 @@
     "extra": {},
     "id": "yc-topkey",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-topkey"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "Hospitality expense management startup raises $5.2M",
@@ -2683,9 +2688,14 @@
     "extra": {},
     "id": "yc-zuma",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Brad Flora",
+    "sameAs": [
+      "a16z-zuma"
+    ],
     "latestNews": {
       "title": "Zuma takes in fresh capital to convert your next apartment tenant lead into a contract – TechCrunch",
       "url": "https://techcrunch.com/2021/11/19/zuma-takes-in-fresh-capital-to-convert-your-next-apartment-tenant-lead-into-a-contract/",
@@ -4116,9 +4126,14 @@
     "extra": {},
     "id": "yc-aldara",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2022,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "catalonia-aldara"
+    ],
     "rounds": [
       {
         "date": "2024-01-31",
@@ -6106,7 +6121,7 @@
     "programSlugs": [
       "500"
     ],
-    "isExit": false,
+    "isExit": true,
     "stage": "Series B",
     "isUnicorn": false,
     "isBCorp": false,
@@ -6150,10 +6165,13 @@
     "id": "500-happyco",
     "country": "United States",
     "alsoIn": [
+      "pointnine",
       "startmate"
     ],
+    "status": "acquired",
     "sameAs": [
-      "startmate-happy-inspector"
+      "startmate-happy-inspector",
+      "pointnine-happyco"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7285,6 +7303,502 @@
       "Hirio"
     ],
     "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-permipro",
+    "source": "imec",
+    "name": "Permipro",
+    "description": "Discover the potential of every plot.",
+    "logo": "",
+    "website": "https://permipro.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/permipro",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "Construction",
+      "AI - Reasoning & decision support",
+      "AI - Natural Language Processing"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-homy",
+    "source": "imec",
+    "name": "Homy",
+    "description": "Agents work better with Homy.",
+    "logo": "",
+    "website": "https://tellhomy.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/homy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "AI - Reasoning & decision support",
+      "AI - Search & Recommendations"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-alia",
+    "source": "imec",
+    "name": "Alia",
+    "description": "Emails get lost. WhatsApp gets replies.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/alia",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "Business Services",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-bimprofit",
+    "source": "imec",
+    "name": "BIMPROFIT",
+    "description": "Model Less. Deliver More. Build Smarter.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/bimprofit",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "Construction",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-hoobler",
+    "source": "imec",
+    "name": "Hoobler",
+    "description": "Sell your home with Hoobler by your side.",
+    "logo": "",
+    "website": "https://hoobler.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/hoobler",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-bimefy",
+    "source": "imec",
+    "name": "Bimefy",
+    "description": "Making construction more efficient through data",
+    "logo": "",
+    "website": "https://www.bimefy.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/bimefy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction",
+      "Proptech",
+      "AI - Computer Vision",
+      "AR/VR/XR"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-sfinx-inside",
+    "source": "imec",
+    "name": "Sfinx Inside",
+    "description": "Access made Smart",
+    "logo": "",
+    "website": "https://www.sfinxinside.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/sfinx-inside",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Proptech",
+      "IoT",
+      "Cybersecurity"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-walkly",
+    "source": "imec",
+    "name": "Walkly",
+    "description": "Create stunning video walkthroughs in minutes",
+    "logo": "",
+    "website": "https://walkly.app/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/walkly",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "MediaTech",
+      "AI - Computer Vision"
+    ],
+    "year": 2022,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-dyamand",
+    "source": "imec",
+    "name": "DYAMAND",
+    "description": "The SaaS infrastructure platform that bridges the gap between IoT/digital equipment and digital cloud infrastructure.",
+    "logo": "",
+    "website": "https://www.dyamand.tech/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/dyamand",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "ClimateTech",
+      "IoT",
+      "Digital Twins"
+    ],
+    "year": 2022,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-fixform",
+    "source": "imec",
+    "name": "FixForm",
+    "description": "At FixForm we aim to keep buildings and spaces in good, safe and clean condition.",
+    "logo": "",
+    "website": "https://www.fixform.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/fixform",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "AI - Natural Language Processing",
+      "AI - Computer Vision",
+      "AI - Search & Recommendations"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-smooved",
+    "source": "imec",
+    "name": "Smooved",
+    "description": "Smooved takes the hassle out of moving homes so that you can settle in.",
+    "logo": "",
+    "website": "https://smooved.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/smooved",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech"
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-setle",
+    "source": "imec",
+    "name": "Setle",
+    "description": "The first financial app in real estate",
+    "logo": "",
+    "website": "https://www.setle.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/setle",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech"
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-3state",
+    "source": "imec",
+    "name": "3State",
+    "description": "Visualize. Stylize. Sell!",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/3state",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech",
+      "AR/VR/XR"
+    ],
+    "year": 2018,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
     "alsoIn": []
   }
 ]

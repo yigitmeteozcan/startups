@@ -477,8 +477,15 @@
     "extra": {},
     "id": "yc-flexport",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-flexport",
+      "svangel-flexport"
+    ],
     "latestNews": {
       "title": "Flexport raises $260M from Shopify - FreightWaves",
       "url": "https://www.freightwaves.com/news/flexport-raises-260m-from-shopify",
@@ -599,8 +606,13 @@
     "extra": {},
     "id": "yc-shipbob",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "svangel-shipbob"
+    ],
     "latestNews": {
       "title": "ShipBob nabs $200M at a $1B+ valuation to help e-commerce companies run logistics like Amazon’s – TechCrunch",
       "url": "https://techcrunch.com/2021/06/29/shipbob-nabs-200m-at-a-1b-valuation-to-help-e-commerce-companies-run-logistics-like-amazons/",
@@ -1920,8 +1932,13 @@
     "extra": {},
     "id": "yc-corvus-robotics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "sbir-corvus-robotics"
+    ],
     "latestNews": {
       "title": "Corvus Robotics soars to new heights with Series A round for drone inventory",
       "url": "https://www.therobotreport.com/corvus-robotics-series-a-round-drone-inventory/",
@@ -1982,9 +1999,14 @@
     "extra": {},
     "id": "yc-bluecargo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-bluecargo"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "BlueCargo reduces logistics late fees by tracking containers in port terminals | TechCrunch",
@@ -3191,11 +3213,13 @@
     "id": "yc-talyn-air",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "founded": 2019,
     "sameAs": [
-      "cdl-talyn-air"
+      "cdl-talyn-air",
+      "sbir-talyn-air"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -4421,9 +4445,14 @@
     "extra": {},
     "id": "yc-nash-usenash-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-nash"
+    ],
     "openRoles": 24,
     "latestNews": {
       "title": "This Startup Provides Economic Opportunity By Giving Local Businesses A Better Way To Manage Delivery",
@@ -5563,8 +5592,13 @@
     "extra": {},
     "id": "yc-rever",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "catalonia-rever"
+    ],
     "openRoles": 15,
     "latestNews": {
       "title": "Y Combinator-backed Rever aims to modernize refunds and returns | TechCrunch",
@@ -6350,12 +6384,14 @@
     "id": "yc-happyrobot",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2022,
     "partner": "Diana Hu",
     "sameAs": [
-      "plugandplay-happyrobot"
+      "plugandplay-happyrobot",
+      "a16z-happyrobot"
     ],
     "openRoles": 19,
     "latestNews": {
@@ -9576,7 +9612,12 @@
     },
     "id": "500-mightyfly",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-mightyfly"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -16289,10 +16330,26 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathon Barkl",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Chelsea Border",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Scott Fitsimones",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/airgarage",
+      "twitter": "https://twitter.com/airgarageinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -16301,7 +16358,13 @@
     },
     "id": "villageglobal-airgarage",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-airgarage"
+    ],
+    "foundersFrom": "a16z-airgarage",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -16488,6 +16551,79 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "indexventures-cargo-one",
+    "source": "indexventures",
+    "name": "cargo.one",
+    "description": "cargo.one is a digital marketplace for booking and marketing air cargo capacity. Founded in 2017, it lets freight forwarders search, compare, and instantly book real-time rates across 60+ airlines, and is trusted by 20,000+ forwarders in 134 countries.",
+    "logo": "",
+    "website": "http://www.cargo.one",
+    "sourceUrl": "https://www.indexventures.com/companies/cargoone/",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Business Services",
+      "Marketplace",
+      "Logistics"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-cargo-one"
+    ],
+    "rounds": [
+      {
+        "date": "2026-03-02",
+        "stage": "",
+        "amountEur": 17096940,
+        "investors": [
+          "Bessemer Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/3FECAF72-7395-4D7D-845D-947483CAABE8"
+      },
+      {
+        "date": "2020-12-17",
+        "stage": "Series B",
+        "amountEur": 34457298,
+        "investors": [
+          "Bessemer Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/8005154A-AF45-4FB4-F41C-08D91092C887"
+      },
+      {
+        "date": "2020-07-27",
+        "stage": "Series A",
+        "amountEur": 15506547,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EA8DE8B1-923F-4F7E-F41B-08D91092C887"
+      }
+    ]
   },
   {
     "source": "eic",

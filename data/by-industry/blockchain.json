@@ -6279,7 +6279,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ecoproto",
-      "twitter": "",
+      "twitter": "https://twitter.com/Eco",
       "facebook": "",
       "crunchbase": ""
     },
@@ -6288,8 +6288,13 @@
     },
     "id": "startx-eco",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-eco"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -6417,11 +6422,13 @@
     "id": "startx-protocol-labs",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "yc-protocol-labs"
+      "yc-protocol-labs",
+      "a16z-protocol-labs"
     ],
     "foundersFrom": "yc-protocol-labs",
     "websiteStatus": "moved",
@@ -6668,7 +6675,12 @@
     },
     "id": "startupwiseguys-exonicus",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-exonicus"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@exonicus.com"
@@ -7328,5 +7340,337 @@
     "sameAs": [
       "techstars-sharpshark"
     ]
+  },
+  {
+    "id": "imec-dockflow",
+    "source": "imec",
+    "name": "Dockflow",
+    "description": "The world's first logistics enablement platform",
+    "logo": "",
+    "website": "https://dockflow.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/dockflow",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Maritime",
+      "Supply Chain",
+      "Blockchain"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-borro",
+    "source": "imec",
+    "name": "Borro",
+    "description": "A cashless deposit system",
+    "logo": "",
+    "website": "https://www.borro.one/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/borro",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "ClimateTech",
+      "Blockchain"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-05-28",
+        "stage": "",
+        "amountEur": 1300000,
+        "investors": [
+          "bluesnipe",
+          "butterfly & elephant",
+          "imec.istart",
+          "PMV",
+          "Seeder Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/69EBB7E8-415E-41FF-8DC6-E02B3F2C967B"
+      },
+      {
+        "date": "2024-11-08",
+        "stage": "",
+        "amountEur": 350000,
+        "investors": [
+          "imec.istart",
+          "Seeder Fund"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/6FFDEC02-D6B5-4D87-A843-47DDF9034A05"
+      }
+    ]
+  },
+  {
+    "id": "imec-healthblocks",
+    "source": "imec",
+    "name": "Healthblocks",
+    "description": "Helping people living healthier and longer lives by unlocking the value of health data.",
+    "logo": "",
+    "website": "https://www.healthblocks.ai/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/healthblocks",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "SportsTech",
+      "Blockchain"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-gratiago",
+    "source": "imec",
+    "name": "Gratiago",
+    "description": "A tool to help you become a more proactive patient",
+    "logo": "",
+    "website": "https://en.gratiago.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/gratiago",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "Blockchain"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-inlable",
+    "source": "imec",
+    "name": "InLable",
+    "description": "We provide customers with means to trust the products they buy and brand owners / manufacturers with tools to make it happen.",
+    "logo": "",
+    "website": "https://inlable.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/inlable",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Security",
+      "Blockchain"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-venly-finance",
+    "source": "imec",
+    "name": "Venly Finance",
+    "description": "",
+    "logo": "",
+    "website": "https://venlyfinance.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/venly-finance",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Gaming",
+      "Blockchain"
+    ],
+    "year": 2019,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-ngrave",
+    "source": "imec",
+    "name": "Ngrave",
+    "description": "Ultra secure cryptocurrency hardware wallet.",
+    "logo": "",
+    "website": "https://www.ngrave.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/ngrave",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Security",
+      "Cybersecurity",
+      "Blockchain"
+    ],
+    "year": 2018,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-t-mining",
+    "source": "imec",
+    "name": "T-Mining",
+    "description": "Blockchain technology for logistics and transport to share data and secure transfer of ownership of goods.",
+    "logo": "",
+    "website": "https://www.t-mining.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/t-mining",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Maritime",
+      "Blockchain"
+    ],
+    "year": 2017,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   }
 ]

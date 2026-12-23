@@ -34,7 +34,14 @@
     },
     "id": "techstars-chainalysis",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine",
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-chainalysis",
+      "pointnine-chainalysis"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -539,7 +546,12 @@
     },
     "id": "techstars-twelve-labs",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-twelve-labs"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1025,7 +1037,12 @@
     },
     "id": "techstars-vitally",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-vitally"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1047,7 +1064,7 @@
     "programSlugs": [
       "nyc"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1065,7 +1082,13 @@
     },
     "id": "techstars-datacamp",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "imec"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "imec-datacamp"
+    ],
     "rounds": [
       {
         "date": "2017-07-07",
@@ -1213,7 +1236,12 @@
     },
     "id": "techstars-rasa",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-rasa"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1570,7 +1598,12 @@
     },
     "id": "techstars-cutover",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-cutover"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1993,7 +2026,12 @@
     },
     "id": "techstars-hydrosat",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-hydrosat"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -2957,7 +2995,12 @@
     },
     "id": "techstars-sketchfab",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-sketchfab"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -4181,7 +4224,12 @@
     },
     "id": "techstars-vermeer",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-aerocine-ventures"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@getvermeer.com"
@@ -4422,7 +4470,12 @@
     },
     "id": "techstars-target-arm",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-target-arm"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4801,10 +4854,12 @@
     "id": "techstars-haas-alert",
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "sbir"
     ],
     "sameAs": [
-      "plugandplay-haas-alert"
+      "plugandplay-haas-alert",
+      "sbir-haas"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -4995,7 +5050,12 @@
     "status": "acquired",
     "country": "United States",
     "acquirer": "CleverTap",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-leanplum"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "clevertap.com"
@@ -5518,7 +5578,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Sincavage",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sean Pinegar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/tenfold-brand",
       "twitter": "https://twitter.com/growtenfold",
@@ -5534,7 +5605,13 @@
     "status": "acquired",
     "country": "United States",
     "acquirer": "LivePerson",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-tenfold"
+    ],
+    "foundersFrom": "a16z-tenfold",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "liveperson.com"
@@ -6959,7 +7036,12 @@
     },
     "id": "techstars-jiobit",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-jio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -7092,7 +7174,12 @@
     },
     "id": "techstars-pack",
     "country": "Italy",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-pack"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "the-pack.ai",
@@ -7170,7 +7257,12 @@
     },
     "id": "techstars-peakmetrics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-peakmetrics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9372,10 +9464,12 @@
     "id": "techstars-kayhan-space",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "sameAs": [
-      "cdl-kayhan-space-corp"
+      "cdl-kayhan-space-corp",
+      "sbir-kayhan-space"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -10952,7 +11046,12 @@
     },
     "id": "techstars-scout",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-scout-space"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -11243,10 +11342,12 @@
     "id": "techstars-cognitive-space",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "sameAs": [
-      "cdl-cognitive-space"
+      "cdl-cognitive-space",
+      "sbir-cognitive-space"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -12633,7 +12734,12 @@
     },
     "id": "techstars-retrocausal",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-retrocausal"
+    ]
   },
   {
     "source": "techstars",
@@ -13286,7 +13392,12 @@
     },
     "id": "techstars-pitch-aeronautics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-pitch-aeronautics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "milestones": [
@@ -13381,7 +13492,12 @@
     },
     "id": "techstars-aiva",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-aiva"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -15618,7 +15734,12 @@
     },
     "id": "techstars-kilsar",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-kilsar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -16749,7 +16870,12 @@
     "status": "acquired",
     "country": "France",
     "acquirer": "Naqi Logix",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-wisear"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "naqilogix.com",
@@ -18827,7 +18953,12 @@
     },
     "id": "techstars-lauretta-io",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-lauretta-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -20255,10 +20386,12 @@
     "id": "techstars-final",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-final"
+      "yc-final",
+      "kima-final"
     ],
     "foundersFrom": "yc-final",
     "websiteStatus": "ok",
@@ -21838,7 +21971,12 @@
     },
     "id": "techstars-omnipresense-corporation",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-omnipresense"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -22445,7 +22583,12 @@
     },
     "id": "techstars-systellar-space",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-systellar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@systellar-space.com"
@@ -22995,7 +23138,12 @@
     },
     "id": "techstars-notch",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-notch"
+    ]
   },
   {
     "source": "techstars",
@@ -29941,7 +30089,12 @@
     },
     "id": "techstars-hyperkelp",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-hyperkelp"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "milestones": [
@@ -33498,7 +33651,12 @@
     },
     "id": "techstars-ursa",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-ursa"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -34276,7 +34434,12 @@
     },
     "id": "techstars-tether-ev",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-tether"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "general@tetherev.io"
@@ -34650,7 +34813,12 @@
     },
     "id": "techstars-artial",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-artial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -34687,7 +34855,12 @@
     },
     "id": "techstars-msbai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-microsurgeonbot"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "microsurgeonbot.com"
@@ -36552,7 +36725,12 @@
     },
     "id": "techstars-alpha-drive",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-alpha-drive"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -36794,7 +36972,12 @@
     },
     "id": "techstars-wingxpand",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-wingxpand"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -36872,10 +37055,12 @@
     "id": "techstars-thermoai",
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "sameAs": [
-      "cdl-thermoai"
+      "cdl-thermoai",
+      "sbir-thermoai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -37242,7 +37427,12 @@
     },
     "id": "techstars-moonai",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-moonai"
+    ]
   },
   {
     "source": "techstars",
@@ -39828,7 +40018,12 @@
     },
     "id": "techstars-allosense",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-allosense"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -42720,10 +42915,12 @@
     "id": "techstars-infranergy",
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "sbir"
     ],
     "sameAs": [
-      "plugandplay-infranergy"
+      "plugandplay-infranergy",
+      "sbir-infranergy"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -45527,7 +45724,12 @@
     },
     "id": "techstars-iambic",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-iambic"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "milestones": [
@@ -50386,7 +50588,12 @@
     },
     "id": "techstars-little-place-labs",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-little-place-labs"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -64082,14 +64289,19 @@
     },
     "id": "techstars-smiletronix",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-smiletronix"
+    ]
   },
   {
     "source": "techstars",
     "name": "smileML",
     "description": "Making emotion recognition an exact science.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5e8cd115a36c115d3b000001/original/Smile_Profile_Square_20190123.png",
-    "website": "",
+    "website": "https://www.smile-ml.com/",
     "location": "Indianapolis, Indiana, United States",
     "region": "Americas",
     "subregion": "North America",
@@ -64117,7 +64329,13 @@
     },
     "id": "techstars-smileml",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-smileml"
+    ],
+    "websiteFrom": "sbir-smileml"
   },
   {
     "source": "techstars",

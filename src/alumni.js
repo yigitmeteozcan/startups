@@ -298,7 +298,7 @@ function alumni(companies, { funding = [], press = { startups: [], places: {} } 
   const seen = new Set();
   let read = 0;
   for (const c of companies) {
-    if (c.sameAs || c.foundersFrom) continue; // the same startup from a second accelerator
+    if (c.foundersFrom) continue; // founders repeated from the startup’s other record; `seen` catches the rest
     for (const f of c.founders || []) {
       if (!f.bio) continue;
       const key = `${plain(f.name)}|${plain(c.name)}`;

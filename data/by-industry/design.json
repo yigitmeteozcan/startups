@@ -243,8 +243,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "http://www.linkedin.com/company/3140407",
+      "twitter": "http://twitter.com/Pixate",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/pixate"
     },
@@ -253,8 +253,13 @@
     "country": "United States",
     "acquirer": "Google",
     "acquiredSource": "https://www.ycombinator.com/companies/pixate",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "a16z-pixate"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1514,11 +1519,14 @@
     "id": "yc-intelligence",
     "firstSeen": "2026-12-12",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2025,
     "partner": "Ankit Gupta",
     "sameAs": [
-      "yc-design-arena"
+      "yc-design-arena",
+      "indexventures-intelligence"
     ],
     "latestNews": {
       "title": "DesignArena creators raise $7.9 million to bring taste to AI models | TechCrunch",
@@ -1722,9 +1730,14 @@
     "extra": {},
     "id": "yc-lightberry",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Garry Tan",
+    "sameAs": [
+      "kima-lightberry"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -2231,11 +2244,14 @@
     },
     "extra": {},
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "listed": false,
     "delistedAt": "2026-12-12",
     "sameAs": [
-      "yc-intelligence"
+      "yc-intelligence",
+      "indexventures-intelligence"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
@@ -2568,5 +2584,108 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "indexventures-figma",
+    "source": "indexventures",
+    "name": "Figma",
+    "description": "",
+    "logo": "",
+    "website": "http://figma.com",
+    "sourceUrl": "https://www.indexventures.com/companies/figma/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Saas / Subscription",
+      "Software",
+      "Freemium",
+      "Mobile",
+      "Design",
+      "Photos"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Dylan Field",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Evan Wallace",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/figma/",
+      "twitter": "https://twitter.com/figma",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-figma"
+    ],
+    "status": "public",
+    "foundersFrom": "a16z-figma"
+  },
+  {
+    "id": "indexventures-typeform",
+    "source": "indexventures",
+    "name": "Typeform",
+    "description": "",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.indexventures.com/companies/typeform/",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Future of work",
+      "Saas / Subscription",
+      "Software",
+      "Freemium",
+      "Websites",
+      "Design",
+      "Marketing Services"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "country": "Spain",
+    "alsoIn": []
   }
 ]

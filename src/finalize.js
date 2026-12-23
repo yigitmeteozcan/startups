@@ -50,7 +50,7 @@ function idSlug(s) {
 // Keep `extra` to a small whitelist. The full raw record (YC long_description,
 // Q&A, duplicate urls, etc.) bloats all.json past jsDelivr's 20 MB per-file
 // limit; these are the only raw fields the CSV/stats/explorer read.
-const EXTRA_KEEP = ['city', 'state_province', 'country', 'investor', 'eicId'];
+const EXTRA_KEEP = ['city', 'state_province', 'country', 'investor', 'eicId', 'award'];
 function slimExtra(extra) {
   const e = extra || {};
   const kept = {};
@@ -321,7 +321,9 @@ function repairCompany(c) {
   if (NO_PICTURE.test(out.logo || '')) out.logo = '';
   out.social = repairSocial(c.social || {}, out.website);
   // Its LinkedIn, X or Crunchbase page is not its website.
-  if (['linkedin', 'twitter', 'crunchbase'].includes(readSocial(out.website)) || /^https?:\/\/(?:www\.)?(?:x|twitter|facebook|linkedin|instagram|google)\.com\/?$/i.test(out.website)) out.website = '';
+  // (Instagram itself is in a portfolio: there the front page is its website.)
+  const front = (/^https?:\/\/(?:www\.)?(x|twitter|facebook|linkedin|instagram|google)\.com\/?$/i.exec(out.website) || [])[1];
+  if (['linkedin', 'twitter', 'crunchbase'].includes(readSocial(out.website)) || (front && front.toLowerCase() !== String(out.name).toLowerCase())) out.website = '';
   // Nor is the profile of the person who runs it; the link is kept under its name.
   if (PERSON.test(out.website)) { if (!out.social.person && !(c.founders || []).some((f) => PERSON.test(f.linkedin || ''))) out.social.person = out.website; out.website = ''; }
   const notes = [...(c.teamNotes || [])];

@@ -646,9 +646,14 @@
     "extra": {},
     "id": "yc-beacons",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "a16z-beacons"
+    ]
   },
   {
     "source": "yc",
@@ -1077,11 +1082,13 @@
     "id": "yc-vouch-vouch-us",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "indexventures"
     ],
     "founded": 2018,
     "sameAs": [
-      "500-vouch"
+      "500-vouch",
+      "indexventures-vouch"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -2050,8 +2057,15 @@
     "extra": {},
     "id": "yc-method-financial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "a16z-method",
+      "svangel-method"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "Method is helping fintech companies like SoFi build repayment functionality into their apps | TechCrunch",
@@ -3220,7 +3234,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hardware",
       "Neurotechnology"
     ],
@@ -4015,7 +4029,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Deep Learning",
       "Hardware"
     ],
@@ -4400,7 +4414,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Health Tech",
       "Telehealth",
       "Digital health",
@@ -4717,11 +4731,13 @@
     "id": "yc-lumineye",
     "country": "United States",
     "alsoIn": [
-      "iterative"
+      "iterative",
+      "sbir"
     ],
     "founded": 2017,
     "sameAs": [
-      "iterative-lumineye"
+      "iterative-lumineye",
+      "sbir-lumineye"
     ]
   },
   {
@@ -5253,7 +5269,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Medical Robotics",
       "Augmented reality",
       "AI"
@@ -5982,7 +5998,7 @@
       "Recruiting and Talent",
       "Marketplace",
       "Legal",
-      "LegalTech",
+      "Legaltech",
       "HR Tech",
       "Talent Acquisition"
     ],
@@ -6631,8 +6647,13 @@
     "extra": {},
     "id": "yc-rutter",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "a16z-rutter"
+    ],
     "latestNews": {
       "title": "a16z backs Rutter’s goal of being ‘Plaid for commerce’ – TechCrunch",
       "url": "https://techcrunch.com/2022/03/15/a16z-backs-rutters-goal-of-being-plaid-for-commerce/",
@@ -7036,7 +7057,12 @@
     "extra": {},
     "id": "yc-microverse",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-microverse"
+    ],
     "latestNews": {
       "title": "Gmail creator backed edtech startup Microverse bags €3.9M, doubles its valuation | Silicon Canals",
       "url": "https://siliconcanals.com/news/startups/edtech-microverse-bags-3-9m/",
@@ -10148,7 +10174,12 @@
     "extra": {},
     "id": "yc-deepnote",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-deepnote"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Deepnote raises $20M for its collaborative data science notebooks – TechCrunch",
@@ -11123,8 +11154,13 @@
     "extra": {},
     "id": "yc-gather-gather-town",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "indexventures-gather"
+    ],
     "latestNews": {
       "title": "Forget Meta's Sleek Virtual Reality. Maybe The Metaverse Is Fun, Friendly, 8-Bit -- And Already Here",
       "url": "https://www.forbes.com/sites/kenrickcai/2022/02/02/the-future-is-low-res",

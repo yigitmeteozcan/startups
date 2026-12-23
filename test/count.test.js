@@ -28,3 +28,9 @@ test('a press link keeps the article, not the pass of the person who shared it',
   assert.equal(make('https://news.test/a?accessToken=abc.def&id=3&utm_source=x'), 'https://news.test/a?id=3');
   assert.equal(make('https://news.test/a?story=5'), 'https://news.test/a?story=5');
 });
+
+test('count: a big update is not hidden for hours', () => {
+  const at = '2026-12-23T12:00:00.000Z', now = Date.parse(at);
+  assert.equal(paced({ startups: 36457, added: 6915, at }, now), 36307);
+  assert.equal(paced({ startups: 36457, added: 6915, at }, now + 3 * 3600000), 36457);
+});

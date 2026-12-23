@@ -4,12 +4,12 @@ _Auto-generated from the dataset on 2026-12-23._
 
 | Metric | Count |
 |---|---|
-| Startups | **29,548** |
-| Portfolio entries (a startup in two accelerators has two) | **31,397** |
-| 🦄 Unicorns ($1B+) | **242** |
-| 💰 Exits | **3230** |
+| Startups | **36,457** |
+| Portfolio entries (a startup in two accelerators has two) | **39,254** |
+| 🦄 Unicorns ($1B+) | **408** |
+| 💰 Exits | **3708** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **24,123** |
+| 👤 Founder profiles | **24,780** |
 | Current session | **0** |
 
 ## By source
@@ -19,16 +19,22 @@ _Auto-generated from the dataset on 2026-12-23._
 | yc | 6,469 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
+| catalonia | 2,465 |
 | 500 | 2,244 |
 | eic | 2,214 |
+| sbir | 2,128 |
 | cdl | 1,923 |
 | antler | 1,119 |
+| kima | 1,015 |
+| a16z | 900 |
 | startx | 876 |
 | sosv | 793 |
 | ef | 546 |
 | parallel18 | 527 |
 | alchemist | 515 |
+| imec | 396 |
 | era | 384 |
+| indexventures | 335 |
 | seedcamp | 326 |
 | speedrun | 323 |
 | startmate | 317 |
@@ -36,9 +42,13 @@ _Auto-generated from the dataset on 2026-12-23._
 | jstartup | 267 |
 | itucekirdek | 229 |
 | iterative | 199 |
+| pointnine | 198 |
 | sparklabs | 187 |
+| svangel | 162 |
 | surge | 149 |
+| northzone | 143 |
 | astanahub | 122 |
+| khosla | 115 |
 | founderinstitute | 101 |
 | platanus | 93 |
 | aef | 84 |
@@ -62,45 +72,45 @@ _Auto-generated from the dataset on 2026-12-23._
 2004  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 1
 2005  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 9
 2006  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 19
-2007  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 49
-2008  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 57
-2009  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 71
-2010  ██░░░░░░░░░░░░░░░░░░░░░░░░░░ 162
-2011  ███░░░░░░░░░░░░░░░░░░░░░░░░░ 278
-2012  █████░░░░░░░░░░░░░░░░░░░░░░░ 416
-2013  █████░░░░░░░░░░░░░░░░░░░░░░░ 411
-2014  ██████░░░░░░░░░░░░░░░░░░░░░░ 560
-2015  ████████████░░░░░░░░░░░░░░░░ 1040
-2016  █████████████░░░░░░░░░░░░░░░ 1143
-2017  ███████████████░░░░░░░░░░░░░ 1302
-2018  █████████████████░░░░░░░░░░░ 1463
-2019  ████████████████████░░░░░░░░ 1728
-2020  █████████████████████░░░░░░░ 1789
-2021  ██████████████████████░░░░░░ 1946
-2022  ████████████████████████████ 2397
-2023  ████████████████████████████ 2432
-2024  ████████████████████████████ 2399
-2025  ██████████████████████░░░░░░ 1898
-2026  █████████████████░░░░░░░░░░░ 1473
+2007  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 49
+2008  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 60
+2009  █░░░░░░░░░░░░░░░░░░░░░░░░░░░ 76
+2010  ██░░░░░░░░░░░░░░░░░░░░░░░░░░ 175
+2011  ███░░░░░░░░░░░░░░░░░░░░░░░░░ 296
+2012  ████░░░░░░░░░░░░░░░░░░░░░░░░ 443
+2013  ████░░░░░░░░░░░░░░░░░░░░░░░░ 442
+2014  ██████░░░░░░░░░░░░░░░░░░░░░░ 589
+2015  ███████████░░░░░░░░░░░░░░░░░ 1085
+2016  ████████████░░░░░░░░░░░░░░░░ 1172
+2017  █████████████░░░░░░░░░░░░░░░ 1327
+2018  ███████████████░░░░░░░░░░░░░ 1502
+2019  ███████████████████████░░░░░ 2301
+2020  ████████████████████████░░░░ 2344
+2021  █████████████████████████░░░ 2487
+2022  ███████████████████████████░ 2710
+2023  ████████████████████████████ 2770
+2024  █████████████████████████░░░ 2452
+2025  ████████████████████░░░░░░░░ 1939
+2026  ███████████████░░░░░░░░░░░░░ 1517
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 39
 ```
 
 ## Top countries
-1. **United States** — 12967
-2. **Japan** — 3132
-3. **United Kingdom** — 1585
-4. **Canada** — 1204
-5. **Germany** — 705
-6. **France** — 671
-7. **India** — 572
-8. **Singapore** — 521
-9. **Spain** — 453
-10. **Israel** — 383
-11. **South Korea** — 371
-12. **Australia** — 341
-13. **Netherlands** — 316
-14. **Italy** — 309
-15. **Turkey** — 282
+1. **United States** — 15803
+2. **Japan** — 3135
+3. **Spain** — 2939
+4. **United Kingdom** — 1747
+5. **France** — 1330
+6. **Canada** — 1219
+7. **Germany** — 808
+8. **India** — 573
+9. **Singapore** — 524
+10. **Belgium** — 442
+11. **Israel** — 398
+12. **Netherlands** — 375
+13. **South Korea** — 371
+14. **Australia** — 343
+15. **Italy** — 317
 
 ## Top cities
 1. **Tokyo** — 2880
@@ -121,42 +131,42 @@ _Auto-generated from the dataset on 2026-12-23._
 
 ## Top programs
 1. **Plug and Play** — 5668
-2. **500 Global** — 1403
-3. **SME Instrument Phase 2** — 1150
-4. **Antler** — 1119
-5. **StartX** — 876
-6. **EIC Accelerator** — 777
-7. **Entrepreneur First** — 546
-8. **Creative Destruction Lab Toronto** — 496
-9. **parallel18** — 456
-10. **YC Winter 2022** — 401
-11. **YC Summer 2021** — 390
-12. **YC Winter 2021** — 337
-13. **Seedcamp** — 326
-14. **EIC Accelerator pilot** — 287
-15. **Techstars New York City Accelerator** — 279
+2. **Barcelona & Catalonia Startup Hub** — 2465
+3. **US SBIR awards** — 2128
+4. **500 Global** — 1403
+5. **SME Instrument Phase 2** — 1150
+6. **Antler** — 1119
+7. **Kima Ventures** — 1015
+8. **Andreessen Horowitz portfolio** — 900
+9. **StartX** — 876
+10. **EIC Accelerator** — 777
+11. **Entrepreneur First** — 546
+12. **Creative Destruction Lab Toronto** — 496
+13. **parallel18** — 456
+14. **YC Winter 2022** — 401
+15. **imec.istart** — 396
 
 ## Top industries
-1. **Fintech** — 3408
-2. **AI** — 3334
-3. **SaaS** — 2152
-4. **Healthcare** — 1881
+1. **AI** — 4598
+2. **Fintech** — 3511
+3. **SaaS** — 2451
+4. **Healthcare** — 1899
 5. **Artificial intelligence and machine learning** — 1686
-6. **Consumer** — 1343
-7. **Mobile** — 1165
-8. **Climate** — 1028
-9. **Developer Tools** — 926
-10. **Health** — 907
-11. **Industrials** — 873
-12. **Infrastructure** — 790
-13. **Manufacturing** — 768
-14. **Energy** — 728
-15. **E-commerce** — 712
-16. **Robotics** — 676
-17. **Health & Longevity** — 660
-18. **Engineering, Product and Design** — 641
-19. **Biotech** — 617
-20. **Insurtech** — 577
+6. **Consumer** — 1426
+7. **Mobile** — 1249
+8. **Data** — 1249
+9. **Healthtech** — 1197
+10. **E-commerce** — 1094
+11. **Climate** — 1028
+12. **Health** — 962
+13. **Developer Tools** — 937
+14. **Industrials** — 873
+15. **B2B Software** — 843
+16. **Manufacturing** — 810
+17. **Infrastructure** — 800
+18. **Energy** — 789
+19. **Robotics** — 677
+20. **Health & Longevity** — 660
 
 ## By region
 1. **Americas** — 5698

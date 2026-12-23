@@ -2313,10 +2313,12 @@
     "id": "antler-amino-chain",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-aminochain"
+      "plugandplay-aminochain",
+      "a16z-aminochain"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -9209,7 +9211,7 @@
     "programSlugs": [
       "antler"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -9225,7 +9227,13 @@
     },
     "id": "antler-deliverect",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "imec"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "imec-deliverect"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -21486,7 +21494,12 @@
     },
     "id": "antler-lovable",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-lovable"
+    ],
     "rounds": [
       {
         "date": "2026-08-12",
@@ -34631,10 +34644,12 @@
     "id": "antler-sloyd",
     "country": "Norway",
     "alsoIn": [
+      "a16z",
       "speedrun"
     ],
     "sameAs": [
-      "speedrun-sloyd"
+      "speedrun-sloyd",
+      "a16z-sloyd"
     ],
     "foundersFrom": "speedrun-sloyd",
     "websiteStatus": "ok",
@@ -35192,7 +35207,12 @@
     },
     "id": "antler-sona",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-sona"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "sona.ai",

@@ -5,7 +5,7 @@
 
 (() => {
   const { $, h, extLink, copy, download, toast } = window.UI;
-  const { pack, unpack, tsv, xlsx, LINK_MAX } = window.Export;
+  const { pack, unpack, xlsx, toGoogle, GOOGLE_ID, LINK_MAX } = window.Export;
   const NOTES = "My notes";
   const LIVE = [
     ["New startups, every day", "new.csv"], ["Startups that are hiring", "hiring.csv"], ["Hackathons, competitions and calls", "events.csv"],
@@ -68,11 +68,10 @@
     document.title = title.value;
     $("os-said").textContent = `${nf(data.r.length)} ${data.r.length === 1 ? "row" : "rows"}${data.d ? `, made on ${data.d}` : ""}`;
     $("os-link").addEventListener("click", async () => copy($("os-link"), await keep(), "Copied, notes too"));
-    $("os-google").addEventListener("click", async () => {
-      await navigator.clipboard.writeText(tsv(filled())).then(() => window.open("https://sheets.new", "_blank", "noopener"), () => toast("Could not copy", "Your browser did not allow it. Download the Excel file: Google Sheets opens it."));
-    });
+    $("os-google").addEventListener("click", () => toGoogle(data.t || "Startups", async () => filled())
+      .then(() => { if (!GOOGLE_ID) window.open("https://sheets.new", "_blank", "noopener"); }, () => toast("Could not do that", "Your browser did not allow it. Download the Excel file: Google Sheets opens it.")));
     $("os-xlsx").addEventListener("click", async () => download(fileName(), "", await xlsx(filled(), "Startups")));
-    if (/Mac|iPhone|iPad/.test(navigator.platform)) $("os-paste").textContent = "then press ⌘V";
+    if (GOOGLE_ID) $("os-paste").textContent = "in your own Drive"; else if (/Mac|iPhone|iPad/.test(navigator.platform)) $("os-paste").textContent = "then press ⌘V";
     draw();
     keep();
   }

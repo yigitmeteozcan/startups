@@ -962,8 +962,13 @@
     "extra": {},
     "id": "yc-titan",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "a16z-titan"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1338,9 +1343,14 @@
     "extra": {},
     "id": "yc-finary-com",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-finary"
+    ],
     "latestNews": {
       "title": "Parisian fintech Finary picks up €2.1 million from its community in 21 minutes - Tech.eu",
       "url": "https://tech.eu/2022/03/30/parisian-fintech-finary-picks-up-eur21-million-from-its-community-in-21-minutes",
@@ -3735,5 +3745,93 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@asterlinetrading.com"
+  },
+  {
+    "id": "indexventures-novus",
+    "source": "indexventures",
+    "name": "Novus",
+    "description": "",
+    "logo": "",
+    "website": "http://novus.com",
+    "sourceUrl": "https://www.indexventures.com/companies/novus/",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Saas / Subscription",
+      "Analytics",
+      "Bi",
+      "Asset Management"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-wealthfront",
+    "source": "indexventures",
+    "name": "Wealthfront",
+    "description": "Wealthfront is a next-gen banking service that helps in managing the money for both the short term and long term.",
+    "logo": "",
+    "website": "http://wealthfront.com",
+    "sourceUrl": "https://www.indexventures.com/companies/wealthfront/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Transaction Fees",
+      "Asset Management"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/wealthfront"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-wealthfront"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q18394708",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
   }
 ]

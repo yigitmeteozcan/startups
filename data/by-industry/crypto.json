@@ -1510,7 +1510,12 @@
     },
     "id": "seedcamp-sorare",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-sorare"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -1799,6 +1804,525 @@
         ],
         "url": "https://funding.tech.eu/deals/39F7A4ED-DBB9-4D29-E5B5-08D91092C887"
       }
+    ]
+  },
+  {
+    "id": "svangel-anchorage-digital",
+    "source": "svangel",
+    "name": "Anchorage Digital",
+    "description": "",
+    "logo": "",
+    "website": "https://www.anchorage.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Nathan McCauley",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Diogo Monica",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/anchorage",
+      "twitter": "https://twitter.com/Anchorage",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-anchorage"
+    ],
+    "foundersFrom": "a16z-anchorage"
+  },
+  {
+    "id": "svangel-aztec",
+    "source": "svangel",
+    "name": "Aztec",
+    "description": "",
+    "logo": "",
+    "website": "https://aztec.network/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/aztec-protocol/",
+      "twitter": "https://twitter.com/aztecnetwork",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-aztec"
+    ]
+  },
+  {
+    "id": "svangel-chainalysis",
+    "source": "svangel",
+    "name": "Chainalysis",
+    "description": "Founded in 2014, Chainalysis maps blockchain activity to real‑world entities so organizations can detect and prevent crypto crime, recover funds, and meet AML requirements. Its investigation, risk, and compliance products are trusted by law enforcement, regulators, and exchanges globally.",
+    "logo": "",
+    "website": "https://www.chainalysis.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/chainalysis",
+      "twitter": "https://twitter.com/chainalysis",
+      "facebook": "https://facebook.com/Chainalysis",
+      "crunchbase": "https://crunchbase.com/organization/chainalysis"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "pointnine",
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-chainalysis",
+      "pointnine-chainalysis"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2019-01-01",
+        "stage": "Series B",
+        "amountEur": 26783442,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/9754AF15-AF9D-4ECF-D807-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "svangel-coinbase",
+    "source": "svangel",
+    "name": "Coinbase",
+    "description": "Buy, sell, and manage cryptocurrencies.",
+    "logo": "",
+    "website": "https://www.coinbase.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto",
+      "Consumer"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Brian Armstrong",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Fred Ehrsam",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/coinbase",
+      "twitter": "https://x.com/coinbase",
+      "facebook": "https://www.facebook.com/Coinbase",
+      "crunchbase": "https://www.crunchbase.com/organization/coinbase"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-coinbase",
+      "a16z-coinbase"
+    ],
+    "status": "public",
+    "foundersFrom": "a16z-coinbase",
+    "wikidata": "Q16972754",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "svangel-dapper-labs",
+    "source": "svangel",
+    "name": "Dapper Labs",
+    "description": "",
+    "logo": "",
+    "website": "https://www.dapperlabs.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto",
+      "Consumer"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Roham Gharegozlou",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/dapper-labs",
+      "twitter": "https://twitter.com/dapperlabs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-dapper-labs"
+    ],
+    "foundersFrom": "a16z-dapper-labs"
+  },
+  {
+    "id": "svangel-near-protocol",
+    "source": "svangel",
+    "name": "NEAR Protocol",
+    "description": "",
+    "logo": "",
+    "website": "https://near.org/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/near-protocol/",
+      "twitter": "https://twitter.com/NEARProtocol",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-near"
+    ]
+  },
+  {
+    "id": "svangel-opensea",
+    "source": "svangel",
+    "name": "OpenSea",
+    "description": "OpenSea is your home for trading everything onchain.",
+    "logo": "",
+    "website": "https://opensea.io/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto",
+      "Consumer",
+      "Marketplace"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Devin Finzer",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alex Atallah",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/opensea-io",
+      "twitter": "https://x.com/opensea",
+      "facebook": "https://www.facebook.com/projectopensea",
+      "crunchbase": "https://www.crunchbase.com/organization/opensea",
+      "github": "https://github.com/ProjectOpenSea"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-opensea",
+      "a16z-opensea"
+    ],
+    "foundersFrom": "a16z-opensea",
+    "wikidata": "Q106650129",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "svangel-polymarket",
+    "source": "svangel",
+    "name": "Polymarket",
+    "description": "",
+    "logo": "",
+    "website": "https://polymarket.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Crypto",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-square",
+    "source": "svangel",
+    "name": "Square",
+    "description": "",
+    "logo": "",
+    "website": "https://squareup.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Crypto"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-uniswap",
+    "source": "svangel",
+    "name": "Uniswap",
+    "description": "",
+    "logo": "",
+    "website": "https://uniswap.org/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/uniswaporg/",
+      "twitter": "https://twitter.com/Uniswap",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-uniswap"
+    ]
+  },
+  {
+    "id": "svangel-yuga-labs",
+    "source": "svangel",
+    "name": "Yuga Labs",
+    "description": "",
+    "logo": "",
+    "website": "https://www.yuga.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Crypto",
+      "Consumer"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/yuga-labs/",
+      "twitter": "https://twitter.com/BoredApeYC",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-yuga-labs-bayc"
     ]
   }
 ]

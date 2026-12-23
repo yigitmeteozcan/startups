@@ -3953,9 +3953,14 @@
     "extra": {},
     "id": "yc-duplo",
     "country": "Nigeria",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2021,
     "partner": "Brad Flora",
+    "sameAs": [
+      "pointnine-duplo"
+    ],
     "latestNews": {
       "title": "How Nigeria’s Duplo makes B2B payments easier in Africa - Disrupt Africa",
       "url": "https://disrupt-africa.com/2022/12/13/how-nigerias-duplo-makes-b2b-payments-easier-in-africa/",
@@ -7556,5 +7561,62 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "pointnine-duplo",
+    "source": "pointnine",
+    "name": "Duplo",
+    "description": "Duplo builds the financial operating system for African enterprises – combining domestic and cross-border payments, vendor management, cards, and reporting in one platform.",
+    "logo": "",
+    "website": "https://tryduplo.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Lagos, Nigeria",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2024,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Yele Oyekola",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/yelew/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/21e76306997a78d6da6001bfd8bbc389000d010e.jpg"
+      },
+      {
+        "name": "Tunde Akinnuwa",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bbtunde",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/14cc38c5e3b9d2d5c57919a1378abe65514cec8c.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tryduplo",
+      "twitter": "https://x.com/tryduplo",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Nigeria"
+    },
+    "country": "Nigeria",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-duplo"
+    ],
+    "foundersFrom": "yc-duplo",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   }
 ]

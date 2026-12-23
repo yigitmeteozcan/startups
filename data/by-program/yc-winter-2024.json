@@ -906,7 +906,7 @@
     "tags": [
       "Legal",
       "Generative AI",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2024,
@@ -951,9 +951,14 @@
     "extra": {},
     "id": "yc-legora",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2023,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "svangel-legora"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Legora opens a Tokyo office and partners with Bengo4.com to enter Japan",
@@ -2142,9 +2147,14 @@
     "extra": {},
     "id": "yc-reducto",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-reducto"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Reducto: AI document parsing & extraction software",
@@ -4027,12 +4037,14 @@
     "id": "yc-furtherai",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2023,
     "partner": "Tom Blomfield",
     "sameAs": [
-      "plugandplay-further-ai"
+      "plugandplay-further-ai",
+      "a16z-furtherai"
     ],
     "openRoles": 14,
     "latestNews": {
@@ -5400,7 +5412,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2024,
     "program": "YC Winter 2024",
@@ -7247,9 +7259,14 @@
     "extra": {},
     "id": "yc-parallel",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "indexventures-parallel"
+    ],
     "openRoles": 11,
     "latestNews": {
       "title": "Parallel raises $20M to scale AI solutions for hospital administration - Tech.eu",
@@ -8444,9 +8461,14 @@
     "extra": {},
     "id": "yc-astro-mechanica",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "a16z-astro-mechanica"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Exclusive: Astro Mechanica Raises $27.1M for Supersonic Flight - Tectonic Defense",
@@ -8898,9 +8920,14 @@
     "extra": {},
     "id": "yc-toma",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2024,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "a16z-toma"
+    ],
     "latestNews": {
       "title": "Car Dealerships Are Replacing Phone Staff With AI Voice Agents",
       "url": "https://futurism.com/car-dealerships-ai-voice",
@@ -9614,7 +9641,7 @@
     "tags": [
       "Legal",
       "Generative AI",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2024,
@@ -12176,8 +12203,13 @@
     "extra": {},
     "id": "yc-stacksync",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "kima-stacksync"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Stacksync on the rise",
@@ -12937,7 +12969,7 @@
     "name": "Fileforge",
     "description": "API For PDF Document Workflows",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6a97af94f2a8e762d28add9f85502c5647837362.png",
-    "website": "",
+    "website": "http://fileforge.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fileforge",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -13003,9 +13035,15 @@
     "extra": {},
     "id": "yc-fileforge",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
-    "partner": "Pete Koomen"
+    "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-fileforge"
+    ],
+    "websiteFrom": "kima-fileforge"
   },
   {
     "source": "yc",
@@ -13466,9 +13504,14 @@
     "extra": {},
     "id": "yc-marblism",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-marblism"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15378,7 +15421,7 @@
     "tags": [
       "Legal",
       "Workflow Automation",
-      "LegalTech",
+      "Legaltech",
       "AI",
       "AI Assistant"
     ],

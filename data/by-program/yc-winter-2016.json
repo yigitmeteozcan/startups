@@ -71,8 +71,15 @@
     "extra": {},
     "id": "yc-mux",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "a16z-mux",
+      "svangel-mux"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q55624256"
@@ -131,8 +138,13 @@
     "extra": {},
     "id": "yc-lattice",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "svangel-lattice"
+    ],
     "latestNews": {
       "title": "The Next Chapter",
       "url": "https://lattice.com/blog/the-next-chapter",
@@ -913,7 +925,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Consumer Health Services",
       "AI"
     ],
@@ -2203,7 +2215,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2016,
     "program": "YC Winter 2016",
@@ -2396,7 +2408,7 @@
     "tags": [
       "Healthcare",
       "Diagnostics",
-      "Medical Devices",
+      "Medical devices",
       "Genomics"
     ],
     "year": 2016,
@@ -3347,11 +3359,13 @@
     "id": "yc-opentrons",
     "country": "United States",
     "alsoIn": [
+      "khosla",
       "sosv"
     ],
     "founded": 2014,
     "sameAs": [
-      "sosv-opentrons"
+      "sosv-opentrons",
+      "khosla-opentrons"
     ],
     "latestNews": {
       "title": "Exclusive: Opentrons Labworks raises $40M Series E",
@@ -3487,7 +3501,12 @@
     "extra": {},
     "id": "yc-castle-castle-io",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-castle"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -4258,11 +4277,13 @@
     "id": "yc-apollo-io",
     "country": "United States",
     "alsoIn": [
+      "svangel",
       "zhenfund"
     ],
     "founded": 2015,
     "sameAs": [
-      "zhenfund-apollo-io"
+      "zhenfund-apollo-io",
+      "svangel-apollo-io"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -5996,7 +6017,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2016,
     "program": "YC Winter 2016",
@@ -6394,9 +6415,14 @@
     "extra": {},
     "id": "yc-boom",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "svangel-boom"
+    ],
     "latestNews": {
       "title": "Boom fires first Superpower engine core prototype",
       "url": "https://aviationweek.com/aerospace/emerging-technologies/boom-fires-first-superpower-engine-core-prototype",
@@ -6989,8 +7015,15 @@
     "extra": {},
     "id": "yc-astranis",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-astranis",
+      "svangel-astranis"
+    ],
     "openRoles": 147,
     "latestNews": {
       "title": "Startup Astranis expands SpaceX launch deal to deploy 6 satellites",
@@ -7481,11 +7514,13 @@
     "id": "yc-rappi",
     "country": "Colombia",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2015,
     "sameAs": [
-      "plugandplay-rappi"
+      "plugandplay-rappi",
+      "a16z-rappi"
     ],
     "latestNews": {
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",

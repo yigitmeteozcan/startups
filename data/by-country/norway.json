@@ -2831,10 +2831,12 @@
     "id": "antler-sloyd",
     "country": "Norway",
     "alsoIn": [
+      "a16z",
       "speedrun"
     ],
     "sameAs": [
-      "speedrun-sloyd"
+      "speedrun-sloyd",
+      "a16z-sloyd"
     ],
     "foundersFrom": "speedrun-sloyd",
     "websiteStatus": "ok",
@@ -4778,6 +4780,671 @@
         "url": "https://cordis.europa.eu/project/id/836238"
       }
     ]
+  },
+  {
+    "id": "kima-brightarch",
+    "source": "kima",
+    "name": "BrightArch",
+    "description": "OrgWeaver org chart visualizations. Create, publish, and share easily. Manage org changes and workforce planning.",
+    "logo": "",
+    "website": "http://brightarch.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-sloyd",
+    "source": "a16z",
+    "name": "Sloyd",
+    "description": "Sloyd is a platform where creators can generate 3D models fast and in a easy way.",
+    "logo": "",
+    "website": "https://sloyd.ai/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Andreas Edesberg",
+        "role": "Co-Founder, CEO",
+        "linkedin": "https://linkedin.com/in/edesberg",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/15e6bbc4-30a1-4432-8183-0902bca5f8c2/images/Andreas_Edesberg3-kopi_2.jpg"
+      },
+      {
+        "name": "Avi Latner",
+        "role": "Cofounder, CPO",
+        "linkedin": "https://linkedin.com/in/avilatner",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/157d3026-5169-4659-9659-e75e69118c23/images/avi-latner-sloyd.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/sloyd",
+      "twitter": "https://x.com/sloydai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Norway",
+    "alsoIn": [
+      "antler",
+      "speedrun"
+    ],
+    "sameAs": [
+      "antler-sloyd",
+      "speedrun-sloyd"
+    ],
+    "foundersFrom": "speedrun-sloyd",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@sloyd.ai",
+    "rounds": [
+      {
+        "date": "2024-06-06",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "a16z",
+          "Acecap",
+          "Antler",
+          "Autodesk",
+          "FreshFund",
+          "Hartmann Capital",
+          "Skyfall"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/D16A4726-D167-48A1-B5E7-B555B49E5047"
+      }
+    ]
+  },
+  {
+    "id": "northzone-energy-micro",
+    "source": "northzone",
+    "name": "Energy Micro",
+    "description": "",
+    "logo": "",
+    "website": "http://www.energymicro.com",
+    "sourceUrl": "https://northzone.com/portfolio/energy-micro",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-funcom",
+    "source": "northzone",
+    "name": "Funcom",
+    "description": "",
+    "logo": "",
+    "website": "https://www.funcom.com/",
+    "sourceUrl": "https://northzone.com/portfolio/funcom",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media & Gaming"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-kahoot",
+    "source": "northzone",
+    "name": "Kahoot!",
+    "description": "",
+    "logo": "",
+    "website": "https://kahoot.com/",
+    "sourceUrl": "https://northzone.com/portfolio/kahoot",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media & Gaming"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-mamut",
+    "source": "northzone",
+    "name": "Mamut",
+    "description": "",
+    "logo": "",
+    "website": "http://www.mamut.com",
+    "sourceUrl": "https://northzone.com/portfolio/mamut",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-nextgentel",
+    "source": "northzone",
+    "name": "NextGenTel",
+    "description": "",
+    "logo": "",
+    "website": "https://www.nextgentel.no/",
+    "sourceUrl": "https://northzone.com/portfolio/nextgentel",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-nimsoft",
+    "source": "northzone",
+    "name": "Nimsoft",
+    "description": "",
+    "logo": "",
+    "website": "http://www.nimsoft.com",
+    "sourceUrl": "https://northzone.com/portfolio/nimsoft",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-qt",
+    "source": "northzone",
+    "name": "Qt",
+    "description": "",
+    "logo": "",
+    "website": "https://www.qt.io",
+    "sourceUrl": "https://northzone.com/portfolio/qt",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-riff",
+    "source": "northzone",
+    "name": "Riff",
+    "description": "",
+    "logo": "",
+    "website": "https://riff.new/",
+    "sourceUrl": "https://northzone.com/portfolio/riff",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-spacemaker",
+    "source": "northzone",
+    "name": "Spacemaker",
+    "description": "",
+    "logo": "",
+    "website": "http://spacemaker.ai",
+    "sourceUrl": "https://northzone.com/portfolio/spacemaker",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-stepstone",
+    "source": "northzone",
+    "name": "StepStone",
+    "description": "",
+    "logo": "",
+    "website": "https://www.thestepstonegroup.com/",
+    "sourceUrl": "https://northzone.com/portfolio/stepstone",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-tana",
+    "source": "northzone",
+    "name": "Tana",
+    "description": "",
+    "logo": "",
+    "website": "https://tana.inc",
+    "sourceUrl": "https://northzone.com/portfolio/tana",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-confrere",
+    "source": "pointnine",
+    "name": "Confrere",
+    "description": "Confrere was a Norwegian video-consultation platform for healthcare and other professionals, enabling secure, user-friendly, and GDPR-compliant video appointments. It was acquired by Daily in 2022 to bolster their telehealth-focused video API, with parts of its brand and customer contracts later transferred to Carasent.",
+    "logo": "",
+    "website": "https://confrere.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Bio & Health"
+    ],
+    "year": 2018,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-findable",
+    "source": "pointnine",
+    "name": "Findable",
+    "description": "Findable is an AI-powered building intelligence platform that automatically digitizes, organizes, and retrieves building documentation, helping owners, managers, and contractors stay compliant and in control across real estate portfolios.",
+    "logo": "",
+    "website": "https://www.findable.no/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2024,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-whereby",
+    "source": "pointnine",
+    "name": "Whereby",
+    "description": "Whereby provides secure, no-download video meetings and a developer-friendly video API used across telehealth, education, and customer support. Founded in Norway as appear.in in 2013 and rebranded in 2019, the company focuses on simplicity, customization, and privacy-first design.",
+    "logo": "",
+    "website": "https://whereby.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2020,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-xeneta",
+    "source": "pointnine",
+    "name": "Xeneta",
+    "description": "Xeneta is the leading ocean and air freight rate benchmarking and market intelligence platform, using crowdsourced data to deliver real-time pricing, capacity, and index insights that help shippers, forwarders, and carriers benchmark, plan, and negotiate better.",
+    "logo": "",
+    "website": "https://www.xeneta.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
   },
   {
     "source": "eic",

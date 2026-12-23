@@ -810,11 +810,13 @@
     "id": "yc-rappi",
     "country": "Colombia",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2015,
     "sameAs": [
-      "plugandplay-rappi"
+      "plugandplay-rappi",
+      "a16z-rappi"
     ],
     "latestNews": {
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",
@@ -3752,10 +3754,12 @@
     "id": "plugandplay-rappi",
     "country": "Colombia",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "sameAs": [
-      "yc-rappi"
+      "yc-rappi",
+      "a16z-rappi"
     ],
     "foundersFrom": "yc-rappi",
     "websiteStatus": "ok",
@@ -4980,5 +4984,72 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "a16z-rappi",
+    "source": "a16z",
+    "name": "Rappi",
+    "description": "Rappi is a marketplace that connects users who want to purchase prepared foods, groceries, clothes, and more.",
+    "logo": "",
+    "website": "https://rappi.com",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Simon Borrero",
+        "role": "Founder/CEO",
+        "linkedin": "https://co.linkedin.com/in/simonborrero",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7ce14cc0ff3ad1d967559b3c6189ffe21202e321.jpg"
+      },
+      {
+        "name": "Sebastian Mejia",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/sebastianmejia",
+        "twitter": "https://twitter.com/mejiasebas",
+        "bio": "Rappi founder. Rappi is the category leader in e-commerce + delivery across Latin America. Rappi has played an essential role in the transformation of the tech ecosystem in the region. Builder at heart and investor in +100 companies.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b9484114348a2dd4b3914e3917a5943b5dcf47da.jpg"
+      },
+      {
+        "name": "Felipe Villamarin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/felipe-villamarin-85518161",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cb2124cc19bb3a7dc4925afde6479be38bf16afc.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rappi/",
+      "twitter": "https://twitter.com/rappicolombia",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/rappi",
+      "github": "https://github.com/rappiinc"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Colombia",
+    "alsoIn": [
+      "plugandplay",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-rappi",
+      "plugandplay-rappi"
+    ],
+    "foundersFrom": "yc-rappi",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rappi.com.mx"
   }
 ]

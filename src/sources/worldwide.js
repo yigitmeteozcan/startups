@@ -139,7 +139,7 @@ function knownPages(source, dir = BY_SOURCE) {
   }
 }
 
-const KEEP = ['description', 'logo', 'website', 'tags', 'year', 'founded', 'program', 'status', 'isExit', 'founders', 'social', 'location', 'extra'];
+const KEEP = ['stage', 'teamSize', 'description', 'logo', 'website', 'tags', 'year', 'founded', 'program', 'status', 'isExit', 'founders', 'social', 'location', 'extra'];
 
 // Add to each item what its own page says. New startups are always read; the
 // others take turns, so a daily run reads a small part of the pages. An item
@@ -152,7 +152,10 @@ async function withPages(source, items, read, { fetchFn, known = knownPages(sour
     if (!old || turn(item.sourceUrl) === day) {
       try {
         const facts = read(await page(item.sourceUrl, fetchFn), item.sourceUrl);
-        if (facts) return record(source, { ...item, ...Object.fromEntries(Object.entries(facts).filter(([, v]) => v && (!Array.isArray(v) || v.length))) });
+        if (facts) {
+          const f = { ...item, ...Object.fromEntries(Object.entries(facts).filter(([, v]) => v && (!Array.isArray(v) || v.length))) };
+          return Object.assign(record(source, f), f.stage && { stage: f.stage }, f.teamSize && { teamSize: f.teamSize });
+        }
       } catch (_) {
         // The list entry still counts.
       }
@@ -739,6 +742,9 @@ module.exports = {
   parseFactory,
   record,
   shorten,
+  HEADERS,
+  first,
+  clean,
   page,
   knownPages,
   withPages,

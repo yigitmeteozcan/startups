@@ -404,7 +404,10 @@ async function checkEither(url, opts) {
 
 // ── Which sites, and when ─────────────────────────────────────────────────────
 const cutOff = (s) => /(\.\.\.|…)$/.test(String(s || '').trim());
-const wantsText = (c) => !c.description || cutOff(c.description) || c.description.trim().toLowerCase() === c.name.trim().toLowerCase();
+// What a US research award is for (src/sources/backers.js) stands in until the
+// startup's own site says what the startup does.
+const AWARD_TEXT = /^Working on “.+” with a research award from /;
+const wantsText = (c) => !c.description || cutOff(c.description) || AWARD_TEXT.test(c.description) || c.description.trim().toLowerCase() === c.name.trim().toLowerCase();
 
 // "Clara (joinansel.com)" and "Ansel Health, Inc." without what isn't the name.
 const bare = (name) => letters(String(name).replace(/\s*\(.*?\)|,?\s+(inc|ltd|llc|gmbh|corp|limited|co)\.?$/gi, ''));
@@ -564,7 +567,7 @@ function applyWebsites(companies, state) {
     if (r.d && wantsText(c) && !UNSURE_SITES.has(own.get(c)) && !EMPTY_TEXT.test(r.d.trim()) && !NEWS_PAGE.test(c.website)) {
       const start = letters(String(c.description).replace(/(\.\.\.|…)$/, '')).slice(0, 25);
       // A cut-off text is only completed by the same text in full.
-      if (!start || start === letters(c.name) || (cutOff(c.description) && letters(r.d).startsWith(start) && r.d.length > c.description.length)) { c.description = r.d; count.description++; }
+      if (!start || AWARD_TEXT.test(c.description) || start === letters(c.name) || (cutOff(c.description) && letters(r.d).startsWith(start) && r.d.length > c.description.length)) { c.description = r.d; count.description++; }
     }
   }
   return count;

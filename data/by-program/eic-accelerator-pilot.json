@@ -4626,7 +4626,7 @@
     "name": "Crypto Quantique",
     "description": "Crypto Quantique has developed a unique Key Provisioning Architecture, underpinned by a true Physically Unclonable Function (PUF) that exploits the phenomenon of quantum tunnelling to generate unforgeable cryptographic keys to secure data communications.",
     "logo": "",
-    "website": "",
+    "website": "http://cryptoquantique.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/946280",
     "location": "London, United Kingdom",
     "region": "",
@@ -4678,11 +4678,13 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [
-      "ef"
+      "ef",
+      "kima"
     ],
     "id": "eic-crypto-quantique",
     "sameAs": [
-      "ef-crypto-quantique"
+      "ef-crypto-quantique",
+      "kima-crypto-quantique"
     ],
     "foundersFrom": "ef-crypto-quantique"
   },
@@ -6478,7 +6480,7 @@
     "name": "Karos",
     "description": "Karos was founded in 2014 to leverage collaborative consumption and artificial intelligence in order to revolutionize suburban areas commuting services and offer a disruptive transportation service to commuters.",
     "logo": "",
-    "website": "",
+    "website": "http://karos.fr",
     "sourceUrl": "https://cordis.europa.eu/project/id/954654",
     "location": "Paris, France",
     "region": "",
@@ -6520,8 +6522,13 @@
       }
     ],
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "id": "eic-karos",
+    "sameAs": [
+      "kima-karos"
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -9711,7 +9718,7 @@
     "name": "Aidence",
     "description": "AI software for the automated detection of covid-19 infection on chest CT",
     "logo": "",
-    "website": "",
+    "website": "http://aidence.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/961522",
     "location": "Amsterdam, Netherlands",
     "region": "",
@@ -9725,7 +9732,7 @@
     "programSlugs": [
       "eic"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -9751,8 +9758,14 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": [],
-    "id": "eic-aidence"
+    "alsoIn": [
+      "northzone"
+    ],
+    "id": "eic-aidence",
+    "status": "acquired",
+    "sameAs": [
+      "northzone-aidence"
+    ]
   },
   {
     "source": "eic",
@@ -9883,7 +9896,7 @@
     "name": "Gravity Sketch",
     "description": "Gravity Sketch plans to build the world’s first collaborative 3D design tool for professional designers in which cross-functional teams can work together in real-time.",
     "logo": "",
-    "website": "",
+    "website": "https://www.gravitysketch.com/",
     "sourceUrl": "https://cordis.europa.eu/project/id/961843",
     "location": "London, United Kingdom",
     "region": "",
@@ -9922,8 +9935,13 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "id": "eic-gravity-sketch",
+    "sameAs": [
+      "pointnine-gravity-sketch"
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -14802,7 +14820,7 @@
     "name": "Unblur",
     "description": "UNBLUR believes Artificial Intelligence is one viable option that can potentially prevent massive loss of lives and properties while at the same time make emergency response easy and efficient.",
     "logo": "",
-    "website": "",
+    "website": "https://unblur.co",
     "sourceUrl": "https://cordis.europa.eu/project/id/101010486",
     "location": "Sant Cugat Del Valles, Spain",
     "region": "",
@@ -14822,7 +14840,7 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://twitter.com/unblurco",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14841,8 +14859,13 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
-    "id": "eic-unblur"
+    "alsoIn": [
+      "catalonia"
+    ],
+    "id": "eic-unblur",
+    "sameAs": [
+      "catalonia-unblur"
+    ]
   },
   {
     "source": "eic",

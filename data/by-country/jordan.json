@@ -637,7 +637,12 @@
     },
     "id": "500-tamatem",
     "country": "Jordan",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-tamatem"
+    ]
   },
   {
     "source": "500",
@@ -911,5 +916,80 @@
     "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "kima-tamatem",
+    "source": "kima",
+    "name": "Tamatem",
+    "description": "Tamatem is the leading mobile games publisher in the Arabic speaking market. Tamatem localizes mobile games and make them culturally relevant before marketing them in the MENA market. Tamatem published 40 games with over 40M downloads to date. Tamatem is growing 150% YoY",
+    "logo": "",
+    "website": "http://tamatem.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Mobile",
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Hussam Hammo",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sohaib Thiab",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Amer Qutaishat",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rami Hammad",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Lamia Shreim",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Abdullah Marie",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tamatem-inc-/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Jordan"
+    },
+    "country": "Jordan",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-tamatem"
+    ],
+    "foundersFrom": "500-tamatem"
   }
 ]

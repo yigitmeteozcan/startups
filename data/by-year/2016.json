@@ -990,10 +990,12 @@
     "id": "techstars-haas-alert",
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "sbir"
     ],
     "sameAs": [
-      "plugandplay-haas-alert"
+      "plugandplay-haas-alert",
+      "sbir-haas"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1342,7 +1344,12 @@
     },
     "id": "techstars-jiobit",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-jio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1418,7 +1425,12 @@
     },
     "id": "techstars-truecoach",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-fitbot"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -8756,8 +8768,15 @@
     "extra": {},
     "id": "yc-mux",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "a16z-mux",
+      "svangel-mux"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q55624256"
@@ -8816,8 +8835,13 @@
     "extra": {},
     "id": "yc-lattice",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "svangel-lattice"
+    ],
     "latestNews": {
       "title": "The Next Chapter",
       "url": "https://lattice.com/blog/the-next-chapter",
@@ -9598,7 +9622,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Consumer Health Services",
       "AI"
     ],
@@ -10888,7 +10912,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2016,
     "program": "YC Winter 2016",
@@ -11081,7 +11105,7 @@
     "tags": [
       "Healthcare",
       "Diagnostics",
-      "Medical Devices",
+      "Medical devices",
       "Genomics"
     ],
     "year": 2016,
@@ -12032,11 +12056,13 @@
     "id": "yc-opentrons",
     "country": "United States",
     "alsoIn": [
+      "khosla",
       "sosv"
     ],
     "founded": 2014,
     "sameAs": [
-      "sosv-opentrons"
+      "sosv-opentrons",
+      "khosla-opentrons"
     ],
     "latestNews": {
       "title": "Exclusive: Opentrons Labworks raises $40M Series E",
@@ -12172,7 +12198,12 @@
     "extra": {},
     "id": "yc-castle-castle-io",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-castle"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -12943,11 +12974,13 @@
     "id": "yc-apollo-io",
     "country": "United States",
     "alsoIn": [
+      "svangel",
       "zhenfund"
     ],
     "founded": 2015,
     "sameAs": [
-      "zhenfund-apollo-io"
+      "zhenfund-apollo-io",
+      "svangel-apollo-io"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -14681,7 +14714,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2016,
     "program": "YC Winter 2016",
@@ -15079,9 +15112,14 @@
     "extra": {},
     "id": "yc-boom",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "svangel-boom"
+    ],
     "latestNews": {
       "title": "Boom fires first Superpower engine core prototype",
       "url": "https://aviationweek.com/aerospace/emerging-technologies/boom-fires-first-superpower-engine-core-prototype",
@@ -15674,8 +15712,15 @@
     "extra": {},
     "id": "yc-astranis",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-astranis",
+      "svangel-astranis"
+    ],
     "openRoles": 147,
     "latestNews": {
       "title": "Startup Astranis expands SpaceX launch deal to deploy 6 satellites",
@@ -16166,11 +16211,13 @@
     "id": "yc-rappi",
     "country": "Colombia",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2015,
     "sameAs": [
-      "plugandplay-rappi"
+      "plugandplay-rappi",
+      "a16z-rappi"
     ],
     "latestNews": {
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",
@@ -16448,9 +16495,14 @@
     "extra": {},
     "id": "yc-vetcove",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2015,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "svangel-vetcove"
+    ],
     "openRoles": 2
   },
   {
@@ -17336,7 +17388,7 @@
       "Civic Tech",
       "GovTech",
       "Legal",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2016,
     "program": "YC Summer 2016",
@@ -17381,8 +17433,13 @@
     "extra": {},
     "id": "yc-simplecitizen",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-simplecitizen"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -17949,12 +18006,14 @@
     "id": "yc-nova-credit",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "startx"
     ],
     "founded": 2016,
     "partner": "Jared Friedman",
     "sameAs": [
-      "startx-nova-credit"
+      "startx-nova-credit",
+      "indexventures-nova-credit"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -18611,7 +18670,7 @@
       "Hard Tech",
       "Hardware",
       "Health Tech",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2016,
     "program": "YC Summer 2016",
@@ -19383,7 +19442,7 @@
     "tags": [
       "Fintech",
       "Credit and Lending",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2016,
     "program": "YC Summer 2016",
@@ -19711,8 +19770,13 @@
     "extra": {},
     "id": "yc-bulldozair",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "kima-bulldozair"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mezzoteam.fr"
@@ -19969,8 +20033,13 @@
     "extra": {},
     "id": "yc-squire-technologies",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "kima-squire"
+    ],
     "latestNews": {
       "title": "Squire Co-Founder Shares That The Barbershop Scheduling App Has Surpassed $1B In Payments Processed - AfroTech",
       "url": "https://afrotech.com/squire-celebrates-1-billion-in-payments-processed",
@@ -20405,8 +20474,13 @@
     "extra": {},
     "id": "yc-curtsy",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "indexventures-curtsy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20867,8 +20941,13 @@
     "extra": {},
     "id": "yc-crowdai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "sbir-crowdai"
+    ],
     "latestNews": {
       "title": "Saab completes acquisition of CrowdAI in the U.S.",
       "url": "https://www.saab.com/markets/united-states/us-newsroom/news-and-press-releases/2023/saab-completes-acquisition-of-crowdai-in-the-u.s",
@@ -21172,9 +21251,14 @@
     "extra": {},
     "id": "yc-scale-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2016,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "indexventures-scale"
+    ],
     "openRoles": 6,
     "latestNews": {
       "title": "NVIDIA's new, open Nemotron 3.5 Super VL with post-training beats Claude Opus 5, GPT-6.1 Sol on specialized task benchmarks",
@@ -21907,8 +21991,13 @@
     "extra": {},
     "id": "yc-suiteness",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "kima-suiteness"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -22671,7 +22760,12 @@
     },
     "id": "500-bigfinite",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-aizon"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Bigfinite"
@@ -23936,7 +24030,12 @@
     },
     "id": "500-z1",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-bunch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -27476,10 +27575,12 @@
     "id": "500-long-term-stock-exchange",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "sameAs": [
-      "yc-long-term-stock-exchange"
+      "yc-long-term-stock-exchange",
+      "a16z-ltse-services-inc"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -28458,7 +28559,12 @@
     },
     "id": "500-oddup",
     "country": "Hong Kong",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-oddup"
+    ]
   },
   {
     "source": "500",
@@ -28766,10 +28872,12 @@
     "id": "500-outsite",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "parallel18"
     ],
     "sameAs": [
-      "parallel18-outsite"
+      "parallel18-outsite",
+      "kima-outsite"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -29234,7 +29342,12 @@
     },
     "id": "500-printify",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-printify"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -31127,7 +31240,12 @@
     },
     "id": "500-trustiq",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-trustingsocial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@trustingsocial.com",
@@ -31733,7 +31851,14 @@
     },
     "id": "500-zentist",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "pointnine"
+    ],
+    "sameAs": [
+      "kima-zentist",
+      "pointnine-zentist"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -32656,7 +32781,12 @@
     },
     "id": "500-storemaven",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-storemaven"
+    ]
   },
   {
     "source": "500",
@@ -33457,7 +33587,12 @@
     },
     "id": "500-voxeet",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-voxeet"
+    ],
     "wikidata": "Q7942371",
     "founded": 2009,
     "foundedVia": "Wikidata"
@@ -34148,7 +34283,12 @@
     },
     "id": "500-voya",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-voya-travel"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "voya.de",
@@ -34499,7 +34639,12 @@
     },
     "id": "500-avocode",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-avocode"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -35370,7 +35515,7 @@
     "name": "Crypto Quantique",
     "description": "Quantum-secure root of trust for IoT.",
     "logo": "",
-    "website": "",
+    "website": "http://cryptoquantique.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -35411,11 +35556,14 @@
     "id": "ef-crypto-quantique",
     "country": "United Kingdom",
     "alsoIn": [
-      "eic"
+      "eic",
+      "kima"
     ],
     "sameAs": [
+      "kima-crypto-quantique",
       "eic-crypto-quantique"
-    ]
+    ],
+    "websiteFrom": "kima-crypto-quantique"
   },
   {
     "source": "ef",
@@ -39558,7 +39706,12 @@
     },
     "id": "sosv-bitome-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-bitome"
+    ]
   },
   {
     "source": "sosv",
@@ -40726,7 +40879,12 @@
     },
     "id": "sosv-flow-neuroscience",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-flow-neuroscience"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -41814,7 +41972,12 @@
     },
     "id": "sosv-vertiq",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-iqinetics-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -44528,12 +44691,16 @@
     },
     "id": "cdl-kyndi",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-kyndi"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "qlik.com",
-    "wikidata": "Q91146443",
-    "countryVia": "Wikidata"
+    "wikidata": "Q91146443"
   },
   {
     "source": "cdl",
@@ -47258,8 +47425,13 @@
       "country": ""
     },
     "id": "seedcamp-juro",
-    "country": "",
-    "alsoIn": [],
+    "country": "United Kingdom",
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-juro"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -47509,10 +47681,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Timmu Tõke",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rainer Selvet",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kaspar Tiri",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Haver Järveoja",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/readyplayerme",
+      "twitter": "https://twitter.com/readyplayerme",
       "facebook": "",
       "crunchbase": ""
     },
@@ -47521,7 +47714,13 @@
     },
     "id": "startupwiseguys-wolf3d-ready-player-me",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-ready-player-me"
+    ],
+    "foundersFrom": "a16z-ready-player-me"
   },
   {
     "source": "startupwiseguys",
@@ -47778,7 +47977,12 @@
     },
     "id": "startupwiseguys-exonicus",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-exonicus"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@exonicus.com"
@@ -48181,6 +48385,1127 @@
     "status": "inactive",
     "id": "aef-yeechoo",
     "country": "Hong Kong",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-enjoyhq",
+    "source": "pointnine",
+    "name": "EnjoyHQ",
+    "description": "EnjoyHQ (formerly NomNom Insights) provides a centralized hub for qualitative and quantitative research, enabling faster synthesis, tagging, and collaboration across teams. The company was acquired by UserZoom in 2021 and today operates within UserTesting.",
+    "logo": "",
+    "website": "https://getenjoyhq.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/enjoyhq",
+      "twitter": "https://twitter.com/heyenjoyhq",
+      "facebook": "https://facebook.com/enjoyhq",
+      "crunchbase": "https://crunchbase.com/organization/nomnom-insights"
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-enjoyhq"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "usertesting.com"
+  },
+  {
+    "id": "pointnine-finiata",
+    "source": "pointnine",
+    "name": "Finiata",
+    "description": "Finiata is a Berlin-born fintech providing fast, flexible working capital to small businesses and freelancers, particularly in Poland.",
+    "logo": "",
+    "website": "https://www.finiata.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-gitbook",
+    "source": "pointnine",
+    "name": "GitBook",
+    "description": "Founded in 2014 in Lyon, GitBook is a leading platform for technical documentation and knowledge bases. With Markdown-first editing, Git integrations, and built-in AI tools, it helps teams share and maintain accurate, discoverable documentation at scale.",
+    "logo": "",
+    "website": "https://www.gitbook.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Lyon, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Infra & Dev Tools"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-hull",
+    "source": "pointnine",
+    "name": "Hull",
+    "description": "Hull was a real-time customer data platform that unified, synchronized, and enriched customer profiles across tools to power marketing and sales operations. The company was acquired by MessageBird.",
+    "logo": "",
+    "website": "http://www.hull.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Infra & Dev Tools"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/hull-io",
+      "twitter": "https://twitter.com/hull",
+      "facebook": "https://facebook.com/hullapp/",
+      "crunchbase": "https://crunchbase.com/organization/hull"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima",
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-hull",
+      "kima-hull"
+    ]
+  },
+  {
+    "id": "pointnine-lemoncat",
+    "source": "pointnine",
+    "name": "Lemoncat",
+    "description": "Lemoncat was a Berlin-based marketplace for corporate catering, helping companies book curated caterers for meetings and events. Founded in 2016, it was acquired by Rocket Internet’s Caterwings in 2019 and integrated into the B2B Food Group.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/lemoncat-gmbh"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-ontruck",
+    "source": "pointnine",
+    "name": "Ontruck",
+    "description": "Ontruck is a European digital road‑freight platform that connects shippers with vetted carriers for full and part‑load palletized goods. Founded in Madrid in 2016, it uses real‑time tracking and route optimization to reduce empty miles, cut CO2, and deliver reliable, cost‑efficient transport across Spain and neighboring markets.",
+    "logo": "",
+    "website": "https://www.ontruck.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Madrid, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-qwilr",
+    "source": "pointnine",
+    "name": "Qwilr",
+    "description": "Qwilr is a modern proposal and quoting platform that turns sales documents into interactive web pages with e‑signature, payments, and detailed analytics, connected to CRMs like Salesforce and HubSpot. Founded in Sydney in 2014, it helps B2B teams move faster and win more deals.",
+    "logo": "",
+    "website": "https://qwilr.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Sydney, Australia",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Australia"
+    },
+    "country": "Australia",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-rekki",
+    "source": "pointnine",
+    "name": "REKKI",
+    "description": "REKKI connects restaurants with their suppliers, letting chefs browse products, place and track orders, chat in real time, and handle payments in one place. Suppliers use REKKI to streamline order intake and get paid faster, with AI‑powered tools that reduce errors and bad debt.",
+    "logo": "",
+    "website": "https://rekki.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-sqreen",
+    "source": "pointnine",
+    "name": "Sqreen",
+    "description": "Founded in 2015, Sqreen built developer-friendly AppSec, combining in-app monitoring and protection to surface vulnerabilities and stop attacks in real time. The company was acquired by Datadog in 2021; Point Nine was an early backer.",
+    "logo": "",
+    "website": "https://www.sqreen.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Infra & Dev Tools"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-sqreen"
+    ]
+  },
+  {
+    "id": "pointnine-storefront",
+    "source": "pointnine",
+    "name": "Storefront",
+    "description": "Storefront, founded in 2014, is an online marketplace that makes offline retail accessible on demand by connecting brands with short-term retail spaces for pop-ups and experiential stores across major global cities. Acquired by PopUp Immo, a company specializing in short-term retail space rentals.",
+    "logo": "",
+    "website": "https://www.thestorefront.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Adrien Kerbrat",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Erik Eliason",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tristan Pollock",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mohamed Haouache",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/storefront",
+      "twitter": "https://x.com/Storefront",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/storefront"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "500",
+      "kima"
+    ],
+    "sameAs": [
+      "500-storefront",
+      "kima-storefront"
+    ],
+    "foundersFrom": "500-storefront",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142380508",
+    "founded": 2016,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "pointnine-tripaneer",
+    "source": "pointnine",
+    "name": "Tripaneer",
+    "description": "Tripaneer is a leading marketplace for multi-day, themed travel experiences, spanning yoga and meditation retreats, surf camps, safaris, culinary vacations, and more. Founded in 2013 and based in Amsterdam, it helps travelers discover and safely book unforgettable trips worldwide.",
+    "logo": "",
+    "website": "https://www.tripaneer.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Amsterdam, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-zype",
+    "source": "pointnine",
+    "name": "Zype",
+    "description": "Zype provides an API-first video infrastructure solution that lets media companies manage, monetize, and distribute video content across web, mobile, and other platforms.",
+    "logo": "",
+    "website": "http://www.zype.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "New York CIty, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Infra & Dev Tools"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-tengu",
+    "source": "imec",
+    "name": "Tengu",
+    "description": "The Big Data framework tailored to your needs.",
+    "logo": "",
+    "website": "https://www.tengu.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/tengu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "AI - Data Mining"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-sympl",
+    "source": "imec",
+    "name": "Sympl",
+    "description": "Sympl curates talent pools for more efficient recruitment.",
+    "logo": "",
+    "website": "https://sympl.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/sympl",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HRtech"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-sparker",
+    "source": "imec",
+    "name": "Sparker",
+    "description": "Sparker facilitates face to face communication in your organisation and conferences around topics that matter.",
+    "logo": "",
+    "website": "https://sparker.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/sparker",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "Consumer"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-sitemanager",
+    "source": "imec",
+    "name": "SiteManager",
+    "description": "Webdesign in the cloud.",
+    "logo": "",
+    "website": "https://sitemanager.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/sitemanager",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-plann3r",
+    "source": "imec",
+    "name": "Plann3r",
+    "description": "Find the perfect moment to meet with customers, colleagues, business partners and friends.",
+    "logo": "",
+    "website": "https://plann3r.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/plann3r",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "AI - Search & Recommendations"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-optibuild",
+    "source": "imec",
+    "name": "OptiBuild",
+    "description": "Make it possible to build energy neutral buildings in a cost effective way.",
+    "logo": "",
+    "website": "http://www.bouw-energie.be/nl/optibuild/info",
+    "sourceUrl": "https://www.imecistart.com/portfolio/optibuild",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-nephroflow",
+    "source": "imec",
+    "name": "NephroFlow",
+    "description": "Optimize operational and medical processes of dialysis, for a better and more efficient patient care.",
+    "logo": "",
+    "website": "https://nephroflow.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/nephroflow",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-medical-robots",
+    "source": "imec",
+    "name": "Medical Robots",
+    "description": "Medical Robots seeks to develop and manufacture smart, innovative, mechanical robots and tools that enhance the life of people with disabilities worldwide.",
+    "logo": "",
+    "website": "http://www.medical-robots.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/medical-robots",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "Wearables"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-knowledgeflow",
+    "source": "imec",
+    "name": "KnowledgeFlow",
+    "description": "Maximizing the impact of organizational knowledge",
+    "logo": "",
+    "website": "https://www.knowledgeflow.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/knowledgeflow",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Consumer"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-intuo",
+    "source": "imec",
+    "name": "Intuo",
+    "description": "Bringing all people to a thriving state of mind at work.",
+    "logo": "",
+    "website": "https://www.unit4.com/brand-heritage/intuo",
+    "sourceUrl": "https://www.imecistart.com/portfolio/intuo",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Edtech"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-idronect",
+    "source": "imec",
+    "name": "idronect",
+    "description": "IDRONECT is the connecting platform that makes drone flight management easy, fast and safe for everybody involved.",
+    "logo": "",
+    "website": "https://www.idronect.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/idronect",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "Business Services"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-go-vocal",
+    "source": "imec",
+    "name": "Go Vocal",
+    "description": "The only tool you need to engage your community and make better decisions.",
+    "logo": "",
+    "website": "https://www.govocal.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/go-vocal",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "AI - Natural Language Processing"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-fan-arena",
+    "source": "imec",
+    "name": "Fan Arena",
+    "description": "Level-up the way fans experience sports digitally.",
+    "logo": "",
+    "website": "https://fanarena.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/fan-arena",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SportsTech",
+      "Gaming"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-equicty",
+    "source": "imec",
+    "name": "Equicty",
+    "description": "Online software solution that delivers comprehensive, accurate and actionable equine intelligence to horse riders, owners and stable managers.",
+    "logo": "",
+    "website": "https://www.equicty.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/equicty",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "SportsTech"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-clouds-of-care",
+    "source": "imec",
+    "name": "Clouds of Care",
+    "description": "Effective EEG analysis to guide epilepsy diagnosis.",
+    "logo": "",
+    "website": "https://www.cloudsofcare.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/clouds-of-care",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-buildeye",
+    "source": "imec",
+    "name": "BuildEye",
+    "description": "Keeping an eye on your construction project",
+    "logo": "",
+    "website": "https://build-eye.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/buildeye",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-azumuta",
+    "source": "imec",
+    "name": "Azumuta",
+    "description": "Giving companies control over their work instructions.",
+    "logo": "",
+    "website": "https://azumuta.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/azumuta",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
     "alsoIn": []
   },
   {
@@ -56574,12 +57899,14 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "id": "eic-reedsy",
     "tagsVia": "description",
     "sameAs": [
-      "seedcamp-reedsy"
+      "seedcamp-reedsy",
+      "kima-reedsy"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"

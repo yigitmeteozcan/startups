@@ -843,7 +843,12 @@
     },
     "id": "techstars-lauretta-io",
     "country": "Singapore",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-lauretta-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -42454,7 +42459,7 @@
       "linkedin": "",
       "twitter": "https://x.com/akippa_official",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/akippa"
     },
     "extra": {
       "city": "Tokyo",
@@ -42467,6 +42472,7 @@
       "jstartup"
     ],
     "sameAs": [
+      "plugandplay-akippa-akippa-com",
       "jstartup-akippa-inc"
     ],
     "websiteStatus": "ok",
@@ -68613,10 +68619,12 @@
     "id": "plugandplay-gengo",
     "country": "Japan",
     "alsoIn": [
-      "500"
+      "500",
+      "pointnine"
     ],
     "sameAs": [
-      "500-gengo"
+      "500-gengo",
+      "pointnine-gengo"
     ],
     "foundersFrom": "500-gengo",
     "websiteStatus": "ok",
@@ -75041,9 +75049,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Takanori Sato",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Tsuchiya",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tsuyoshi Niwa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shippioinc",
       "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
@@ -75056,11 +75080,14 @@
     "id": "plugandplay-shippio",
     "country": "Japan",
     "alsoIn": [
+      "500",
       "jstartup"
     ],
     "sameAs": [
+      "500-shippio",
       "jstartup-shippio-inc"
     ],
+    "foundersFrom": "500-shippio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -102361,7 +102388,13 @@
     },
     "id": "plugandplay-akippa-akippa-com",
     "country": "Japan",
-    "alsoIn": [],
+    "alsoIn": [
+      "jstartup"
+    ],
+    "sameAs": [
+      "plugandplay-akippa-akippa-co-jp",
+      "jstartup-akippa-inc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q97311712",
@@ -114676,7 +114709,7 @@
     "region": "Asia",
     "subregion": "",
     "tags": [
-      "Sportstech"
+      "SportsTech"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -116618,15 +116651,15 @@
     "country": "Japan",
     "alsoIn": [
       "500",
-      "jstartup"
+      "jstartup",
+      "khosla"
     ],
     "sameAs": [
       "500-sakana-ai-kabushiki-kaisha",
-      "jstartup-sakana-ai"
+      "jstartup-sakana-ai",
+      "khosla-sakana"
     ],
     "foundersFrom": "500-sakana-ai-kabushiki-kaisha",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q126691075",
     "founded": 2023,
     "foundedVia": "Wikidata"
@@ -123622,7 +123655,7 @@
     "region": "Asia",
     "subregion": "",
     "tags": [
-      "Sportstech"
+      "SportsTech"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -123679,7 +123712,7 @@
     "subregion": "",
     "tags": [
       "Deeptech",
-      "Sportstech"
+      "SportsTech"
     ],
     "year": "",
     "program": "Plug and Play",

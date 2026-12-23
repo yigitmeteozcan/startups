@@ -12,7 +12,7 @@
     "tags": [
       "Legal",
       "Documents",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2011,
     "program": "YC Summer 2011",
@@ -275,7 +275,7 @@
       "Consumer",
       "Home and Personal",
       "Documents",
-      "LegalTech",
+      "Legaltech",
       "Insurance"
     ],
     "year": 2015,
@@ -1700,7 +1700,7 @@
     "tags": [
       "Legal",
       "Documents",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2023,
@@ -1811,9 +1811,14 @@
     "extra": {},
     "id": "yc-reducto",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-reducto"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Reducto: AI document parsing & extraction software",
@@ -1891,7 +1896,7 @@
     "name": "Fileforge",
     "description": "API For PDF Document Workflows",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6a97af94f2a8e762d28add9f85502c5647837362.png",
-    "website": "",
+    "website": "http://fileforge.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fileforge",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -1957,9 +1962,15 @@
     "extra": {},
     "id": "yc-fileforge",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
-    "partner": "Pete Koomen"
+    "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-fileforge"
+    ],
+    "websiteFrom": "kima-fileforge"
   },
   {
     "source": "yc",

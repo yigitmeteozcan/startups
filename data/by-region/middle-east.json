@@ -266,7 +266,12 @@
     },
     "id": "techstars-smore",
     "country": "Israel",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-smore"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5438,7 +5443,7 @@
     "name": "Robinhood",
     "description": "Robinhood's vision is to enable each and every one of us to better manage his retirement plans.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58eb9dab9c66a909dc00001e/original/robinhood.png",
-    "website": "",
+    "website": "https://robinhood.com",
     "location": "Tel Aviv, Israel",
     "region": "Middle East",
     "subregion": "Middle East",
@@ -5449,11 +5454,22 @@
     "year": 2017,
     "program": "Barclays Accelerator, Powered by Techstars - Tel Aviv",
     "programSlugs": [],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlad Tenev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Baiju Bhatt",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/robinhood",
       "twitter": "https://twitter.com/robinhoodapp",
@@ -5466,7 +5482,17 @@
     },
     "id": "techstars-robinhood",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z",
+      "indexventures"
+    ],
+    "status": "public",
+    "sameAs": [
+      "a16z-robinhood",
+      "indexventures-robinhood"
+    ],
+    "websiteFrom": "a16z-robinhood",
+    "foundersFrom": "a16z-robinhood"
   },
   {
     "source": "techstars",

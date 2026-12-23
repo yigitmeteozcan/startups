@@ -223,8 +223,15 @@
     "extra": {},
     "id": "yc-flexport",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-flexport",
+      "svangel-flexport"
+    ],
     "latestNews": {
       "title": "Flexport raises $260M from Shopify - FreightWaves",
       "url": "https://www.freightwaves.com/news/flexport-raises-260m-from-shopify",
@@ -822,7 +829,7 @@
     "tags": [
       "Healthcare",
       "Healthcare Services",
-      "Medical Devices",
+      "Medical devices",
       "Supply Chain"
     ],
     "year": 2018,
@@ -923,8 +930,13 @@
     "extra": {},
     "id": "yc-corvus-robotics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "sbir-corvus-robotics"
+    ],
     "latestNews": {
       "title": "Corvus Robotics soars to new heights with Series A round for drone inventory",
       "url": "https://www.therobotreport.com/corvus-robotics-series-a-round-drone-inventory/",
@@ -985,9 +997,14 @@
     "extra": {},
     "id": "yc-bluecargo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-bluecargo"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "BlueCargo reduces logistics late fees by tracking containers in port terminals | TechCrunch",
@@ -4303,9 +4320,14 @@
     "extra": {},
     "id": "yc-the-forecasting-company",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "kima-the-forecasting-company"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -5616,7 +5638,7 @@
     "subregion": "",
     "tags": [
       "Supply Chain and Logistics",
-      "LegalTech",
+      "Legaltech",
       "Supply Chain"
     ],
     "year": 2026,
@@ -6510,7 +6532,12 @@
     },
     "id": "500-boxc",
     "country": "China",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-boxc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -6950,7 +6977,12 @@
     },
     "id": "500-easyship",
     "country": "China",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-easyship"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8194,7 +8226,12 @@
     },
     "id": "500-printify",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-printify"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -8532,7 +8569,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shippioinc",
-      "twitter": "",
+      "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8541,7 +8578,14 @@
     },
     "id": "500-shippio",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [
+      "jstartup",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-shippio",
+      "jstartup-shippio-inc"
+    ]
   },
   {
     "source": "500",
@@ -9922,7 +9966,12 @@
     },
     "id": "plugandplay-spectrohm",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-spectrohm"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10808,7 +10857,12 @@
     },
     "id": "plugandplay-sparta-science",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-sparta-software"
+    ]
   },
   {
     "source": "plugandplay",
@@ -11929,7 +11983,12 @@
     },
     "id": "plugandplay-rapidfort",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-rapidfort"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12507,10 +12566,16 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jude Gomila",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/golden-recursion-inc",
-      "twitter": "",
+      "twitter": "https://twitter.com/Golden",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/golden-2cb6"
     },
@@ -12521,7 +12586,13 @@
     },
     "id": "plugandplay-golden",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-golden"
+    ],
+    "foundersFrom": "a16z-golden",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q71017011",
@@ -18455,9 +18526,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Takanori Sato",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Tsuchiya",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tsuyoshi Niwa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shippioinc",
       "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
@@ -18470,11 +18557,14 @@
     "id": "plugandplay-shippio",
     "country": "Japan",
     "alsoIn": [
+      "500",
       "jstartup"
     ],
     "sameAs": [
+      "500-shippio",
       "jstartup-shippio-inc"
     ],
+    "foundersFrom": "500-shippio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19237,7 +19327,12 @@
     "id": "plugandplay-field-ai-inc",
     "firstSeen": "2026-12-04",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-fieldai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -21395,10 +21490,14 @@
     },
     "id": "cdl-resilienx",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-resilienx"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -21868,10 +21967,12 @@
     "id": "cdl-talyn-air",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "yc"
     ],
     "sameAs": [
-      "yc-talyn-air"
+      "yc-talyn-air",
+      "sbir-talyn-air"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -22076,10 +22177,12 @@
     "id": "cdl-thermoai",
     "country": "Canada",
     "alsoIn": [
+      "sbir",
       "techstars"
     ],
     "sameAs": [
-      "techstars-thermoai"
+      "techstars-thermoai",
+      "sbir-thermoai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -22678,5 +22781,738 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "sales@neolink.co"
+  },
+  {
+    "id": "imec-valento",
+    "source": "imec",
+    "name": "Valento",
+    "description": "Which customers cost you margin next quarter?",
+    "logo": "",
+    "website": "https://www.valento.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/valento",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Supply Chain",
+      "AI - Reasoning & decision support",
+      "AI - Other"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-tivtav",
+    "source": "imec",
+    "name": "Tivtav",
+    "description": "The help dental practices were missing.",
+    "logo": "",
+    "website": "https://tivtav.com/nl",
+    "sourceUrl": "https://www.imecistart.com/portfolio/tivtav",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "Supply Chain",
+      "AI - Reasoning & decision support",
+      "AI - Data Mining"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-summo",
+    "source": "imec",
+    "name": "Summo",
+    "description": "Quoting and rate intelligence for logistics companies.",
+    "logo": "",
+    "website": "https://summo.eu/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/summo",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Maritime",
+      "AI - Data Mining",
+      "AI - Other"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-flockscore",
+    "source": "imec",
+    "name": "Flockscore",
+    "description": "FlockScore makes supplier performance transparent. Procurement teams can finally see how suppliers really deliver, across the ecosystem.",
+    "logo": "",
+    "website": "https://flockscore.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/flockscore",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Manufacturing",
+      "AI - Data Mining",
+      "AI - Search & Recommendations"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-rotion",
+    "source": "imec",
+    "name": "Rotion",
+    "description": "Track, manage and recover returnable packaging across your supply chain.",
+    "logo": "",
+    "website": "https://www.rotion.eu/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/rotion",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "ClimateTech",
+      "Digital Twins",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-nextsds",
+    "source": "imec",
+    "name": "NextSDS",
+    "description": "Uncomplicate Chemical Compliance",
+    "logo": "",
+    "website": "https://nextsds.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/nextsds",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "Supply Chain",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-e-torch",
+    "source": "imec",
+    "name": "E-Torch",
+    "description": "Software company for events and festivals",
+    "logo": "",
+    "website": "https://www.e-torch.eu/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/e-torch",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-dockflow",
+    "source": "imec",
+    "name": "Dockflow",
+    "description": "The world's first logistics enablement platform",
+    "logo": "",
+    "website": "https://dockflow.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/dockflow",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Maritime",
+      "Supply Chain",
+      "Blockchain"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-zeal-robotics",
+    "source": "imec",
+    "name": "Zeal Robotics",
+    "description": "Creating the next generation of autonomous mobile robots for warehouses",
+    "logo": "",
+    "website": "https://www.zealrobotics.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/zeal-robotics",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Manufacturing",
+      "AI - Autonomous Driving/Flying/...",
+      "AI - Robotics"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-optioryx",
+    "source": "imec",
+    "name": "Optioryx",
+    "description": "Pack, stack and transport less air",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/optioryx",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "ClimateTech",
+      "AR/VR/XR"
+    ],
+    "year": 2022,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-rentaga",
+    "source": "imec",
+    "name": "Rentaga",
+    "description": "B2B comparison and booking of construction rental equipment.",
+    "logo": "",
+    "website": "https://rentaga.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/rentaga",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Construction",
+      "Supply Chain"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-inlable",
+    "source": "imec",
+    "name": "InLable",
+    "description": "We provide customers with means to trust the products they buy and brand owners / manufacturers with tools to make it happen.",
+    "logo": "",
+    "website": "https://inlable.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/inlable",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Security",
+      "Blockchain"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-fullup",
+    "source": "imec",
+    "name": "Fullup",
+    "description": "Strengthen the relationship with your customers and optimize your logistics",
+    "logo": "",
+    "website": "https://fullup.io/nl/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/fullup",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Utilities",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-westray",
+    "source": "imec",
+    "name": "Westray",
+    "description": "Creating the first virtual watchkeeper for the merchant fleet",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/westray",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Maritime",
+      "Supply Chain",
+      "AI - Autonomous Driving/Flying/...",
+      "AI - Computer Vision"
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-tractonomy-robotics",
+    "source": "imec",
+    "name": "Tractonomy Robotics",
+    "description": "Autonomous Mobile Robots for Flexible Intralogistics",
+    "logo": "",
+    "website": "https://tractonomy.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/tractonomy-robotics",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Manufacturing",
+      "AI - Robotics",
+      "AI - Autonomous Driving/Flying/..."
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-foresightee",
+    "source": "imec",
+    "name": "Foresightee",
+    "description": "Machine learning sales forecasting for fresh foods",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/foresightee",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "Supply Chain",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-t-mining",
+    "source": "imec",
+    "name": "T-Mining",
+    "description": "Blockchain technology for logistics and transport to share data and secure transfer of ownership of goods.",
+    "logo": "",
+    "website": "https://www.t-mining.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/t-mining",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "Maritime",
+      "Blockchain"
+    ],
+    "year": 2017,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-fermet",
+    "source": "imec",
+    "name": "Fermet",
+    "description": "An online platform that enables farmers to sell their products directly to end consumers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/fermet",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "Supply Chain"
+    ],
+    "year": 2015,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-track4c",
+    "source": "imec",
+    "name": "Track4C",
+    "description": "Track4C specializes in end-to-end container and cargo tracking, providing the hardware, software and service to add security and transparency.",
+    "logo": "",
+    "website": "http://www.track4c.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/track4c",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Supply Chain",
+      "IoT"
+    ],
+    "year": 2012,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   }
 ]

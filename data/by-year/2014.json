@@ -2286,10 +2286,12 @@
     "id": "techstars-final",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-final"
+      "yc-final",
+      "kima-final"
     ],
     "foundersFrom": "yc-final",
     "websiteStatus": "ok",
@@ -3212,7 +3214,12 @@
     },
     "id": "techstars-cloud-66",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-cloud-66"
+    ],
     "rounds": [
       {
         "date": "2014-09-01",
@@ -7304,8 +7311,13 @@
     "extra": {},
     "id": "yc-codecombat",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-codecombat"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q25024981"
@@ -7496,8 +7508,13 @@
     "acquirer": "General Motors",
     "acquiredYear": 2016,
     "acquiredSource": "https://www.ycombinator.com/companies/cruise",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "svangel-cruise"
+    ],
     "latestNews": {
       "title": "Cruise's CEO says self-driving cars will soon take over roads | Fortune",
       "url": "https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/",
@@ -7764,8 +7781,15 @@
     "extra": {},
     "id": "yc-flexport",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-flexport",
+      "svangel-flexport"
+    ],
     "latestNews": {
       "title": "Flexport raises $260M from Shopify - FreightWaves",
       "url": "https://www.freightwaves.com/news/flexport-raises-260m-from-shopify",
@@ -7831,8 +7855,13 @@
     "extra": {},
     "id": "yc-axoni",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-axoni"
+    ],
     "latestNews": {
       "title": "Axoni Announces $20 Million Equity Financing Led by EJF Ventures with Participation from Laurion Capital, Communitas Capital, and Existing Investors - A X O N I",
       "url": "https://www.axoni.com/press/axoni-announces-20-million-equity-financing-led-by-ejf-ventures-with-participation-from-laurion-capital-communitas-capital-and-existing-investors/",
@@ -9180,8 +9209,13 @@
     "extra": {},
     "id": "yc-snapdocs",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "svangel-snapdocs"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9716,15 +9750,20 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/wit-ai",
+      "twitter": "http://twitter.com/WitNL",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/wit-ai"
     },
     "extra": {},
     "id": "yc-wit-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-wit-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -10020,11 +10059,13 @@
     "id": "yc-algolia",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "pointnine"
     ],
     "founded": 2012,
     "sameAs": [
-      "500-algolia"
+      "500-algolia",
+      "pointnine-algolia"
     ],
     "latestNews": {
       "title": "Search API startup Algolia raises $150 million at $2.25 billion valuation – TechCrunch",
@@ -10120,7 +10161,12 @@
     "extra": {},
     "id": "yc-gobble",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-gobble"
+    ],
     "latestNews": {
       "title": "Intelligent Foods Acquires Gobble In A Nine-Figure Deal Naming Ooshma Garg CEO",
       "url": "https://www.forbes.com/sites/yolarobert1/2022/12/07/intelligent-foods-acquires-gobble-in-a-nine-figure-deal-naming-ooshma-garg-ceo/",
@@ -11491,8 +11537,13 @@
     "extra": {},
     "id": "yc-checkr",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "svangel-checkr"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Announcing Checkr.org - Committed to Accelerating the Fair Chance Movement",
@@ -11736,8 +11787,13 @@
     "extra": {},
     "id": "yc-persistiq",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "pointnine-persistiq"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -11876,7 +11932,7 @@
     "tags": [
       "Consumer",
       "Transportation Services",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2014,
     "program": "YC Summer 2014",
@@ -11969,8 +12025,13 @@
     "extra": {},
     "id": "yc-flaviar",
     "country": "Slovenia",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "kima-flaviar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -12281,16 +12342,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/blockspring",
+      "twitter": "https://www.twitter.com/blockspring",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/blockspring"
     },
     "extra": {},
     "id": "yc-blockspring",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-blockspring"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12578,11 +12644,13 @@
     "id": "yc-protocol-labs",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "startx"
     ],
     "founded": 2014,
     "sameAs": [
-      "startx-protocol-labs"
+      "startx-protocol-labs",
+      "a16z-protocol-labs"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -13424,7 +13492,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/producthunt/",
       "twitter": "https://x.com/producthunt",
       "facebook": "https://www.facebook.com/producthunt",
       "crunchbase": "https://www.crunchbase.com/organization/product-hunt"
@@ -13432,8 +13500,13 @@
     "extra": {},
     "id": "yc-product-hunt",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013
+    "alsoIn": [
+      "a16z"
+    ],
+    "founded": 2013,
+    "sameAs": [
+      "a16z-producthunt"
+    ]
   },
   {
     "source": "yc",
@@ -13543,10 +13616,14 @@
     "id": "yc-rigetti-computing",
     "country": "United States",
     "alsoIn": [
+      "a16z",
+      "alchemist",
       "cdl"
     ],
     "sameAs": [
-      "cdl-rigetti"
+      "alchemist-rigetti-quantum-computing",
+      "cdl-rigetti",
+      "a16z-rigetti-quantum-computing"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -13834,8 +13911,13 @@
     "extra": {},
     "id": "yc-shipbob",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "svangel-shipbob"
+    ],
     "latestNews": {
       "title": "ShipBob nabs $200M at a $1B+ valuation to help e-commerce companies run logistics like Amazon’s – TechCrunch",
       "url": "https://techcrunch.com/2021/06/29/shipbob-nabs-200m-at-a-1b-valuation-to-help-e-commerce-companies-run-logistics-like-amazons/",
@@ -14008,7 +14090,12 @@
     "extra": {},
     "id": "yc-spotangels",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-spotangels"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -16589,11 +16676,13 @@
     "country": "United States",
     "alsoIn": [
       "alchemist",
+      "kima",
       "plugandplay"
     ],
     "sameAs": [
       "alchemist-cobalt",
-      "plugandplay-cobalt"
+      "plugandplay-cobalt",
+      "kima-cobalt"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -18938,10 +19027,16 @@
     "id": "500-stripe",
     "country": "United States",
     "alsoIn": [
+      "a16z",
+      "khosla",
+      "svangel",
       "yc"
     ],
     "sameAs": [
-      "yc-stripe"
+      "yc-stripe",
+      "a16z-stripe",
+      "svangel-stripe",
+      "khosla-stripe"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -20082,7 +20177,12 @@
     },
     "id": "500-swychd",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-gradible"
+    ]
   },
   {
     "source": "500",
@@ -20643,10 +20743,12 @@
     "id": "500-predictionio",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "startx"
     ],
     "sameAs": [
-      "startx-predictionio"
+      "startx-predictionio",
+      "kima-predictionio"
     ]
   },
   {
@@ -20790,7 +20892,12 @@
     },
     "id": "500-makeleaps",
     "country": "Japan",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-makeleaps"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "makeleaps.com"
@@ -22573,9 +22680,14 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "listed": false,
     "delistedAt": "2026-12-17",
+    "sameAs": [
+      "catalonia-brandtrack"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "brandtrack.ai"
@@ -23234,7 +23346,7 @@
     "name": "Rigetti Quantum Computing",
     "description": "General-Purpose, Commercial Quantum Supercomputing Systems.",
     "logo": "",
-    "website": "",
+    "website": "https://rigetti.com",
     "location": "Berkeley, CA, USA",
     "region": "",
     "subregion": "",
@@ -23247,7 +23359,7 @@
       "alchemist"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -23262,17 +23374,29 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rigetti-computing",
+      "twitter": "https://x.com/rigetti",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rigetti-computing"
     },
     "extra": {
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "a16z",
+      "cdl",
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-rigetti-computing",
+      "cdl-rigetti",
+      "a16z-rigetti-quantum-computing"
+    ],
+    "websiteFrom": "a16z-rigetti-quantum-computing",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "alchemist-moengage-inc",
@@ -23509,12 +23633,14 @@
     "country": "United States",
     "alsoIn": [
       "500",
+      "kima",
       "plugandplay"
     ],
     "tagsVia": "description",
     "sameAs": [
       "500-cobalt",
-      "plugandplay-cobalt"
+      "plugandplay-cobalt",
+      "kima-cobalt"
     ],
     "websiteFrom": "500-cobalt",
     "websiteStatus": "ok",
@@ -24756,7 +24882,12 @@
     },
     "id": "sosv-looking-glass-factory",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-looking-glass-factory"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q64167920"
@@ -28622,9 +28753,11 @@
     "id": "seedcamp-reedsy",
     "country": "United Kingdom",
     "alsoIn": [
-      "eic"
+      "eic",
+      "kima"
     ],
     "sameAs": [
+      "kima-reedsy",
       "eic-reedsy"
     ],
     "websiteStatus": "ok",
@@ -29092,5 +29225,1145 @@
         "url": "https://funding.tech.eu/deals/CF669FC1-F148-466C-C39D-08D91092C887"
       }
     ]
+  },
+  {
+    "id": "pointnine-chartmogul",
+    "source": "pointnine",
+    "name": "ChartMogul",
+    "description": "ChartMogul is a subscription analytics platform that unifies billing data to track key SaaS metrics like MRR, churn, LTV, and cohorts, helping thousands of subscription businesses worldwide measure and grow their recurring revenue.",
+    "logo": "",
+    "website": "https://chartmogul.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-front",
+    "source": "pointnine",
+    "name": "Front",
+    "description": "Front is a modern customer service platform that unifies email, SMS, chat, and more in a collaborative inbox, enriched with CRM data, automation, and AI to deliver fast, personal support at scale. Founded in 2013, it now powers customer operations for thousands of teams worldwide.",
+    "logo": "",
+    "website": "http://frontapp.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-frontapp"
+    ]
+  },
+  {
+    "id": "pointnine-happyco",
+    "source": "pointnine",
+    "name": "HappyCo",
+    "description": "HappyCo is a leading PropTech platform for multifamily operators, offering AI-powered software that streamlines property operations across inspections, maintenance, and asset management.",
+    "logo": "",
+    "website": "https://happy.co/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jindou Lee",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andrew Mackenzie-Ross",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Justin Morrison",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Matt Jacobson",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Simon Ru",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/happyco/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500",
+      "startmate"
+    ],
+    "sameAs": [
+      "500-happyco",
+      "startmate-happy-inspector"
+    ],
+    "foundersFrom": "500-happyco",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "pointnine-helpling",
+    "source": "pointnine",
+    "name": "Helpling",
+    "description": "Helpling is a Berlin-based marketplace for home cleaning and household services, connecting customers with vetted, insured cleaners via web and app. Founded in 2014, the company operates across Europe and handles scheduling, cashless payments, and customer support for a seamless experience.",
+    "logo": "",
+    "website": "https://www.helpling.de/de_en",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-kisi",
+    "source": "pointnine",
+    "name": "KISI",
+    "description": "Kisi is a cloud-based access control and security platform that lets organizations manage doors, credentials, and badges from anywhere via mobile and web. Founded in 2012, it pairs smart readers and controllers with deep integrations to unify physical access with modern IT.",
+    "logo": "",
+    "website": "https://getkisi.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "New York City, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy & Industrial"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-kitchen-stories",
+    "source": "pointnine",
+    "name": "Kitchen Stories",
+    "description": "Kitchen Stories is a Berlin-born digital cooking platform offering step-by-step recipes, HD video tutorials, and smart-appliance integrations to help anyone cook with confidence. Founded in 2013, it was majority-acquired by BSH Home Appliances in 2018.",
+    "logo": "",
+    "website": "http://kitchenstories.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-marley-spoon",
+    "source": "pointnine",
+    "name": "Marley Spoon",
+    "description": "Founded in Berlin in 2014, Marley Spoon is a global meal-kit company delivering chef-designed recipes and pre-portioned ingredients to home cooks across Australia, the United States, and Europe. Marley Spoon went public on the Australian Securities Exchange (ASX) in 2018.",
+    "logo": "",
+    "website": "http://www.marleyspoon.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-persistiq",
+    "source": "pointnine",
+    "name": "PersistIQ",
+    "description": "PersistIQ is a sales engagement and prospecting platform that helps small and mid-sized teams find new customers, personalize multi-channel outreach, and automate tasks across email, calls, and CRM. Acquired by Wishpond in 2021.",
+    "logo": "",
+    "website": "https://persistiq.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Pouyan Salehi",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/pouyansalehi/",
+        "twitter": "https://twitter.com/psalehi",
+        "bio": "CEO and Cofounder at Scratchpad. Previously, CEO and Cofounder at PersistIQ (YC S14).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c02bbd9af4bc779b4dc8a71d8254c8abe59b3c83.jpg",
+        "active": false
+      },
+      {
+        "name": "Cyrus Karbassiyoon",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/ckarbass/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6c9ced8c23a2616a0d9508b4caa52923929c9ed8.jpg",
+        "active": false
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/persistiq"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-persistiq"
+    ],
+    "foundersFrom": "yc-persistiq",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "pointnine-remerge",
+    "source": "pointnine",
+    "name": "Remerge",
+    "description": "Remerge is a leading demand-side platform (DSP) for high-performing app marketing campaigns. Founded in Berlin in 2014, the company operates globally with a strong privacy-first approach.",
+    "logo": "",
+    "website": "https://www.remerge.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-savedo",
+    "source": "pointnine",
+    "name": "Savedo",
+    "description": "Savedo was a Berlin-based marketplace for retail investment products, letting savers access competitive term deposits from partner banks across Europe. Acquired by Deposit Solutions in 2017, it was later integrated into the combined Raisin/Deposit Solutions group.",
+    "logo": "",
+    "website": "https://www.savedo.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-superpopcorn",
+    "source": "pointnine",
+    "name": "Superpopcorn",
+    "description": "Superpopcorn was a Germany-based mobile platform that helped users browse showtimes and reserve or buy cinema tickets quickly and securely.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/superpopcorn"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-xeneta",
+    "source": "pointnine",
+    "name": "Xeneta",
+    "description": "Xeneta is the leading ocean and air freight rate benchmarking and market intelligence platform, using crowdsourced data to deliver real-time pricing, capacity, and index insights that help shippers, forwarders, and carriers benchmark, plan, and negotiate better.",
+    "logo": "",
+    "website": "https://www.xeneta.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Oslo, Norway",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Norway"
+    },
+    "country": "Norway",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-wirelens",
+    "source": "imec",
+    "name": "Wirelens",
+    "description": "Wirelens aims to deploy the future of communicative camera-systems in a retail environment.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/wirelens",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-waylay",
+    "source": "imec",
+    "name": "waylay",
+    "description": "Bringing smart reasoning to the Internet of Things.",
+    "logo": "",
+    "website": "https://www.waylay.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/waylay",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "IoT",
+      "AI - Data Mining"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-ugentec",
+    "source": "imec",
+    "name": "UgenTec",
+    "description": "Universal Software for PCR Analysis.",
+    "logo": "",
+    "website": "https://www.ugentec.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/ugentec",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-tripfair",
+    "source": "imec",
+    "name": "Tripfair",
+    "description": "A revolutionary way to book your next trip online: fast, easy and fair.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/tripfair",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel",
+      "Consumer"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-solvice",
+    "source": "imec",
+    "name": "Solvice",
+    "description": "Simplifying complex planning solutions towards Planning-as-a-Service.",
+    "logo": "",
+    "website": "https://www.solvice.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/solvice",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-predicube",
+    "source": "imec",
+    "name": "PrediCube",
+    "description": "State-of-the-art Data Science for more effective online advertising.",
+    "logo": "",
+    "website": "http://www.predicube.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/predicube",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI - Data Mining",
+      "AI - Search & Recommendations"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-pillas",
+    "source": "imec",
+    "name": "Pillas",
+    "description": "A multi-dose medication dispenser that notifies the patient/client and his (in)formal caregiver(s) based on the medication scheme in order to increase the medication adherence.",
+    "logo": "",
+    "website": "https://www.pillas.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/pillas",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "IoT"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-pathomation",
+    "source": "imec",
+    "name": "Pathomation",
+    "description": "Improving diagnostic medicine, patient care and safety through digitization in the pathology lab.",
+    "logo": "",
+    "website": "https://pathomation.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/pathomation",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "Digital Twins"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-kadonation",
+    "source": "imec",
+    "name": "KadoNation",
+    "description": "Kadonation lets friends and family chip in for one big gift.",
+    "logo": "",
+    "website": "https://www.kadonation.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/kadonation",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-hyghlyne",
+    "source": "imec",
+    "name": "Hyghlyne",
+    "description": "Transforming Retail into Entertainment",
+    "logo": "",
+    "website": "https://hyghlyne.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/hyghlyne",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "MediaTech",
+      "AI - Search & Recommendations"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-graphine",
+    "source": "imec",
+    "name": "Graphine",
+    "description": "Graphine delivers state-of-the-art graphics middleware for the games and visualization industries.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/graphine",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-evapp",
+    "source": "imec",
+    "name": "EVapp",
+    "description": "Aiming to save lives in emergency situations by using new digital technology.",
+    "logo": "",
+    "website": "https://www.evapp.org/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/evapp",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-endare",
+    "source": "imec",
+    "name": "Endare",
+    "description": "Helping you build great digital experiences.",
+    "logo": "",
+    "website": "https://www.endare.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/endare",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-dimension4",
+    "source": "imec",
+    "name": "Dimension4",
+    "description": "With high-volume customized 3D production, Dimension4 adds a new dimension to the 3DP industry.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/dimension4",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "3D printing"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-digital-driving-pass",
+    "source": "imec",
+    "name": "Digital Driving Pass",
+    "description": "Intelligent road safety through AI and engagement.",
+    "logo": "",
+    "website": "http://www.digitaldrivingpass.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/digital-driving-pass",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "IoT"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-cloud-ninjas",
+    "source": "imec",
+    "name": "Cloud Ninjas",
+    "description": "An engaging, social and gamified platform for training Google Apps users.",
+    "logo": "",
+    "website": "https://cloudninjas.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/cloud-ninjas",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Edtech"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-bookwidgets",
+    "source": "imec",
+    "name": "BookWidgets",
+    "description": "Offering teachers a tool to develop engaging excercises for tablets.",
+    "logo": "",
+    "website": "https://www.bookwidgets.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/bookwidgets",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "MediaTech",
+      "Edtech"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   }
 ]

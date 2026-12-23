@@ -37,7 +37,7 @@ test('where founders worked: only what says they worked there', () => {
 
 test('founder mafias: each founder once, newest first, with what became of the startup', () => {
   const co = (id, more) => ({ id, name: id, description: 'Does things', year: 2026, country: 'United States', founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }], ...more });
-  const d = alumni([co('old', { year: 2015, status: 'acquired' }), co('new', { founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }, { name: 'Di', bio: 'ex-Stripe', linkedin: 'https://www.linkedin.com/in/di/' }] }), co('Rippling', { year: 2017, founders: [{ name: 'Di D.', bio: 'Worked at Google.', linkedin: 'https://linkedin.com/in/di' }] }), co('copy', { sameAs: 'new' }), co('none', { founders: [{ name: 'Bo' }] }), co('intern', { year: 2020, founders: [{ name: 'Cy', bio: 'Interned at Stripe.', linkedin: 'https://linkedin.com/in/cy' }] })]);
+  const d = alumni([co('old', { year: 2015, status: 'acquired' }), co('new', { founders: [{ name: 'Ann', bio: 'ex-Stripe', linkedin: 'https://linkedin.com/in/ann' }, { name: 'Di', bio: 'ex-Stripe', linkedin: 'https://www.linkedin.com/in/di/' }] }), co('Rippling', { year: 2017, founders: [{ name: 'Di D.', bio: 'Worked at Google.', linkedin: 'https://linkedin.com/in/di' }] }), co('copy', { foundersFrom: 'new' }), co('none', { founders: [{ name: 'Bo' }] }), co('intern', { year: 2020, founders: [{ name: 'Cy', bio: 'Interned at Stripe.', linkedin: 'https://linkedin.com/in/cy' }] })]);
   assert.deepEqual(d.people.map((p) => p.id), ['new', 'new', 'intern'], 'one row for each person');
   assert.deepEqual(d.people[0].also, [{ id: 'old', startup: 'old', year: 2015 }]);
   assert.deepEqual(d.people[1].at.map((a) => a.slug), ['stripe', 'google']);
@@ -79,4 +79,13 @@ test('the list from the news: every place is known, every startup has its articl
       assert.ok(p.said || s.said, `${s.startup}: ${p.name}`);
     }
   }
+});
+
+test('alumni: a startup in two portfolios keeps its founders, once', () => {
+  const founders = [{ name: 'Ann Two', bio: 'Previously at Stripe.', linkedin: 'https://linkedin.com/in/ann-two' }];
+  const twin = { name: 'Twin', year: 2024, country: 'France', description: 'Tools for ships.', founders };
+  const d = alumni([{ ...twin, id: 'a', source: 'yc', sameAs: ['b'] }, { ...twin, id: 'b', source: 'kima', sameAs: ['a'], foundersFrom: 'a' }]);
+  assert.deepEqual(d.people.map((p) => [p.name, p.id]), [['Ann Two', 'a']]);
+  const both = alumni([{ ...twin, id: 'a', source: 'yc', sameAs: ['b'] }, { ...twin, id: 'b', source: 'kima', sameAs: ['a'] }]);
+  assert.equal(both.people.length, 1);
 });

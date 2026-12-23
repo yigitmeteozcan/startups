@@ -1,6 +1,6 @@
 # Startup brief: Everything
 
-Updated 2026-12-23 18:34 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 20:58 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -10,7 +10,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - 2026-12-23: **Davant** (Girona, Spain, Fintech) raised €205K, Pre-Seed. [source](https://funding.tech.eu/deals/4366AB70-72C0-443E-803D-0286096FE64E)
 - 2026-12-23: **Enact Intelligence** (Zurich, Switzerland, Robotics) raised an undisclosed amount, Growth/Late, from DIC D2S Ventures AG. [source](https://funding.tech.eu/deals/40DD2409-5FE4-4403-8B64-09EDB4553599)
 - 2026-12-23: **Ultimate Hockey** (Rotkreuz, Switzerland, Sports) raised an undisclosed amount, from Joachim Hilke. [source](https://funding.tech.eu/deals/62C6A8E1-F00B-4E09-B971-12A676633894)
-- 2026-12-22: **Kintai** (Barcelo, Spain, Fintech) raised €250M, Debt, from Pollen Street Capital. [source](https://funding.tech.eu/deals/40363CFB-1FDE-497B-8213-7E3B3A01E0DB)
+- 2026-12-22: **Kintai** (Barcelo, Spain, Fintech) raised €250M, Debt, from Pollen Street Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=catalonia-kintai) · [source](https://funding.tech.eu/deals/40363CFB-1FDE-497B-8213-7E3B3A01E0DB)
 - 2026-12-22: **Bionit Labs** (Lecce, Italy, Healthtech) raised €6.7M, Debt, from RIF-T, Fondo per la Ricerca e l’Innovazione and Fondazione Tech and Biomedical, Sefea Impact SGR, SIMEST. [source](https://funding.tech.eu/deals/ECBEA2AB-4F49-453E-89F8-18131CFE5FFC)
 - 2026-12-22: **CytaCoat** (Stockholm, Sweden, Healthtech) raised €6.2M, from Segulah Medical. [source](https://funding.tech.eu/deals/42D62783-D621-4477-B859-B8CB245321A8)
 - 2026-12-22: **OASYS NOW** (Delft, Netherlands, Legaltech) raised €3M, Seed, from Egas Holding, TenNine.vc, Carmen van Vilsteren, AtVenture. [source](https://funding.tech.eu/deals/5F03BC99-2162-4B6E-AF52-EA7F4DEF67A6)
@@ -59,7 +59,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **ElevenLabs** (London, United Kingdom): 40% chance of a new round within 6 months, 7.7 times the usual. Last: Series D+, €471M, 2026-05-05. [source](https://funding.tech.eu/deals/EDD053E8-EC11-4F8F-BD00-AEA83D79D98F)
+- **ElevenLabs** (London, United Kingdom): 40% chance of a new round within 6 months, 7.7 times the usual. Last: Series D+, €471M, 2026-05-05. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=a16z-elevenlabs) · [source](https://funding.tech.eu/deals/EDD053E8-EC11-4F8F-BD00-AEA83D79D98F)
 - **PhysicsX** (London, United Kingdom): 37% chance of a new round within 6 months, 7.1 times the usual. Last: a round, €260M, 2026-06-08. [source](https://funding.tech.eu/deals/F0A2BBE3-F199-4B03-A07D-D1FFB8800BF5)
 - **Parloa** (Berlin, Germany): 34% chance of a new round within 6 months, 6.5 times the usual. Last: a round, an undisclosed amount, 2026-05-12. [source](https://funding.tech.eu/deals/A7D0BD57-0B8D-4F37-892F-48E687663173)
 - **Xoople** (Madrid, Spain): 34% chance of a new round within 6 months, 6.5 times the usual. Last: Series B, €112M, 2026-04-07. [source](https://funding.tech.eu/deals/E195488D-231D-45EC-BC19-AC954C7CA59D)

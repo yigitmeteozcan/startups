@@ -10,12 +10,13 @@
 })(typeof self !== "undefined" ? self : this, () => {
   const PACE = 3 * 3600000;
   const RUN = 1100; // ms, the run up
+  const HELD = 150; // most startups held back; the rest of a big update shows at once
 
   // How many to show now: the total, less those still on their way.
   function paced({ startups, added, at }, now = Date.now()) {
     const left = 1 - (now - Date.parse(at)) / PACE;
     if (!(added > 0) || !(left > 0)) return startups;
-    return startups - Math.ceil(added * Math.min(1, left));
+    return startups - Math.ceil(Math.min(added, HELD) * Math.min(1, left));
   }
 
   // The element for the row of numbers; growth can come later, and again.

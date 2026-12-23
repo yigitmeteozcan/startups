@@ -112,7 +112,7 @@
       "linkedin": "",
       "twitter": "https://x.com/akippa_official",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/akippa"
     },
     "extra": {
       "country": "Japan"
@@ -123,7 +123,8 @@
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-akippa-akippa-co-jp"
+      "plugandplay-akippa-akippa-co-jp",
+      "plugandplay-akippa-akippa-com"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -776,9 +777,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Takanori Sato",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Tsuchiya",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tsuyoshi Niwa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shippioinc",
       "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
@@ -789,11 +806,14 @@
     "id": "jstartup-shippio-inc",
     "country": "Japan",
     "alsoIn": [
+      "500",
       "plugandplay"
     ],
     "sameAs": [
+      "500-shippio",
       "plugandplay-shippio"
     ],
+    "foundersFrom": "500-shippio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

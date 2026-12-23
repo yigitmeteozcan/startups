@@ -339,6 +339,8 @@
     seedcamp: "seedcamp", startmate: "startmate", startupwiseguys: "startup wise ?guys", jstartup: "j-startup|jstartup",
     iterative: "iterative(?: vc)", surge: "peak xv|surge accelerator", astanahub: "astana ?hub|silkway accelerator", platanus: "platanus",
     baobab: "baobab", startupchile: "start-?up chile", villageglobal: "village global", foundersfactory: "founders factory",
+    catalonia: "catalonia(?:n)? startup hub|barcelona (?:&|and) catalonia", sbir: "sbir|sttr", kima: "kima(?: ventures)?", a16z: "a16z(?! speedrun)|andreessen(?: horowitz)?", indexventures: "index ventures",
+    northzone: "northzone", svangel: "sv angel", pointnine: "point ?nine", khosla: "khosla(?: ventures)?", imec: "imec(?:.?istart)?",
     aef: "alibaba (?:hong kong )?entrepreneurs? fund|alibaba hk", zhenfund: "zhen ?fund", miracleplus: "miracle ?plus|yc china", eic: "eic accelerator|european innovation council|sme instrument",
   };
   const ACCELERATOR_NAMES = {
@@ -348,12 +350,14 @@
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
     baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
+    catalonia: "Barcelona & Catalonia Startup Hub", sbir: "US SBIR awards", kima: "Kima Ventures", a16z: "Andreessen Horowitz", indexventures: "Index Ventures",
+    northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla Ventures", imec: "imec.istart",
     aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
   // What a startup's year means: these accelerators publish when it was founded,
   // the others when it joined. SOSV does a bit of both.
-  const yearLabel = (source) => (["speedrun", "ef", "sparklabs"].includes(source) ? "Founded" : source === "sosv" ? "Joined or founded" : "Joined");
+  const yearLabel = (source) => (["speedrun", "ef", "sparklabs"].includes(source) ? "Founded" : source === "sosv" ? "Joined or founded" : source === "sbir" ? "First award" : "Joined");
 
   function clean(t = {}) {
     const arr = (v) => (Array.isArray(v) ? v : []).map(String);

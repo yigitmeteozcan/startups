@@ -20,7 +20,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ben Uretsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Moisey Uretsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mitch Wainer",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/digitalocean",
       "twitter": "https://twitter.com/digitalocean",
@@ -34,7 +50,13 @@
     },
     "id": "techstars-digitalocean",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-digitalocean"
+    ],
+    "foundersFrom": "a16z-digitalocean",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q17052116",
@@ -972,10 +994,12 @@
     "id": "techstars-gospotcheck",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "pointnine"
     ],
     "sameAs": [
-      "500-gospotcheck"
+      "500-gospotcheck",
+      "pointnine-gospotcheck"
     ],
     "foundersFrom": "500-gospotcheck",
     "websiteStatus": "ok",
@@ -2538,7 +2562,14 @@
     },
     "id": "techstars-hull",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "kima",
+      "pointnine"
+    ],
+    "sameAs": [
+      "kima-hull",
+      "pointnine-hull"
+    ]
   },
   {
     "source": "techstars",
@@ -2624,10 +2655,12 @@
     "id": "techstars-final",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-final"
+      "yc-final",
+      "kima-final"
     ],
     "foundersFrom": "yc-final",
     "websiteStatus": "ok",
@@ -3409,11 +3442,13 @@
     "country": "United States",
     "alsoIn": [
       "cdl",
-      "founderinstitute"
+      "founderinstitute",
+      "sbir"
     ],
     "sameAs": [
       "founderinstitute-atomos-space",
-      "cdl-atomos-nuclear-and-space-corporation"
+      "cdl-atomos-nuclear-and-space-corporation",
+      "sbir-atomos-nuclear-and-space"
     ],
     "foundersFrom": "founderinstitute-atomos-space"
   },
@@ -4050,7 +4085,12 @@
     },
     "id": "techstars-ramp-chair",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-ramp-usa"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

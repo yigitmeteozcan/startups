@@ -325,7 +325,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Dan Sincavage",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sean Pinegar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/tenfold-brand",
       "twitter": "https://twitter.com/growtenfold",
@@ -341,7 +352,13 @@
     "status": "acquired",
     "country": "United States",
     "acquirer": "LivePerson",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-tenfold"
+    ],
+    "foundersFrom": "a16z-tenfold",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "liveperson.com"
@@ -476,7 +493,12 @@
     },
     "id": "techstars-fantasmo",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-fantasmo-studios"
+    ]
   },
   {
     "source": "techstars",

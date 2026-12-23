@@ -21,7 +21,7 @@ test('committed dataset: every record is a real company with a unique id', () =>
 
 test('committed dataset: every source is present', () => {
   const sources = new Set(read('all.json').map((c) => c.source));
-  for (const s of ['techstars', 'yc', 'antler', '500', 'ef', 'alchemist', 'plugandplay', 'sosv', 'speedrun', 'itucekirdek', 'sparklabs', 'founderinstitute', 'cdl', 'startx', 'parallel18', 'era', 'seedcamp', 'startmate', 'startupwiseguys', 'jstartup', 'iterative', 'surge', 'astanahub', 'platanus', 'baobab', 'startupchile', 'villageglobal', 'foundersfactory', 'aef', 'zhenfund', 'miracleplus', 'eic']) {
+  for (const s of ['techstars', 'yc', 'antler', '500', 'ef', 'alchemist', 'plugandplay', 'sosv', 'speedrun', 'itucekirdek', 'sparklabs', 'founderinstitute', 'cdl', 'startx', 'parallel18', 'era', 'seedcamp', 'startmate', 'startupwiseguys', 'jstartup', 'iterative', 'surge', 'astanahub', 'platanus', 'baobab', 'startupchile', 'villageglobal', 'foundersfactory', 'aef', 'zhenfund', 'miracleplus', 'eic', 'catalonia', 'sbir', 'kima', 'a16z', 'indexventures', 'northzone', 'svangel', 'pointnine', 'khosla', 'imec']) {
     assert.ok(sources.has(s), `missing source ${s}`);
   }
 });

@@ -1,12 +1,12 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 18:34 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 20:58 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
 
 - 2026-12-23: **Davant** (Girona, Spain, Fintech) raised €205K, Pre-Seed. [source](https://funding.tech.eu/deals/4366AB70-72C0-443E-803D-0286096FE64E)
-- 2026-12-22: **Kintai** (Barcelo, Spain, Fintech) raised €250M, Debt, from Pollen Street Capital. [source](https://funding.tech.eu/deals/40363CFB-1FDE-497B-8213-7E3B3A01E0DB)
+- 2026-12-22: **Kintai** (Barcelo, Spain, Fintech) raised €250M, Debt, from Pollen Street Capital. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=catalonia-kintai) · [source](https://funding.tech.eu/deals/40363CFB-1FDE-497B-8213-7E3B3A01E0DB)
 - 2026-12-22: **Friday** (Berlin, Germany, Fintech) raised an undisclosed amount, from KMSD Holding. [source](https://funding.tech.eu/deals/4BA5855E-4E7E-4883-AE86-2DC2DB7871A2)
 - 2026-12-18: **Turnleaf Analytics** (London, United Kingdom, Fintech) raised €4.8M, Seed, from BrightCap Ventures, Fuel Ventures. [source](https://funding.tech.eu/deals/C1B603D6-0E5D-40F9-B478-DD373A8F6ABB)
 - 2026-12-18: **Selma Finance** (Helsinki, Switzerland, Fintech) raised €1.3M, from Republic Europe. [source](https://funding.tech.eu/deals/A109FBC4-AE2E-48FC-92E8-03C68FEFD692)
@@ -31,7 +31,7 @@ Nothing new.
 - **SolarisBank** (Berlin, Germany): 22% chance of a new round within 6 months, 4.2 times the usual. Last: Series D+, €140M, 2025-02-03. [source](https://funding.tech.eu/deals/842848C1-CE9D-4A06-8131-F43FF26BC8FA)
 - **Zopa** (London, United Kingdom): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €95M, 2025-05-14. [source](https://funding.tech.eu/deals/8AA67DF9-3EC0-47BC-9360-6BFC2C455689)
 - **Upvest** (Berlin, Germany): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €108M, 2026-03-17. [source](https://funding.tech.eu/deals/B009C61F-F530-43ED-9A1F-7AF98AC3C86E)
-- **Finom** (Amsterdam, Netherlands): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series C, €115M, 2025-06-23. [source](https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655)
+- **Finom** (Amsterdam, Netherlands): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series C, €115M, 2025-06-23. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-finom) · [source](https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655)
 - And 50 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)

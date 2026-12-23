@@ -47,9 +47,14 @@
     "extra": {},
     "id": "yc-boom",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "svangel-boom"
+    ],
     "latestNews": {
       "title": "Boom fires first Superpower engine core prototype",
       "url": "https://aviationweek.com/aerospace/emerging-technologies/boom-fires-first-superpower-engine-core-prototype",
@@ -361,8 +366,13 @@
     "extra": {},
     "id": "yc-exosonic-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "sbir-exosonic"
+    ],
     "latestNews": {
       "title": "Exosonic Completes Quiet Supersonic Airliner Conceptual Review; Closes $4M+ Seed Round",
       "url": "https://www.exosonic.com/post/exosonic-completes-quiet-supersonic-airliner-conceptual-review-closes-4m-seed-round",
@@ -427,9 +437,14 @@
     "extra": {},
     "id": "yc-albedo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-albedo-space"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Albedo to loft Clarity to very low orbit in early 2025 - SpaceNews",
@@ -565,9 +580,14 @@
     "extra": {},
     "id": "yc-inversion-space",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2021,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "sbir-inversion-space-co"
+    ],
     "latestNews": {
       "title": "Startup raises $44 million to deliver items from space to anywhere on Earth",
       "url": "https://www.axios.com/2024/11/20/inversion-space",
@@ -785,9 +805,14 @@
     "extra": {},
     "id": "yc-beyond-aero",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-beyond-aero"
+    ],
     "latestNews": {
       "title": "Startup Beyond Aero Raises $20 Million for Its Hydrogen-Electric Private Jets",
       "url": "https://www.wsj.com/articles/startup-beyond-aero-raises-20-million-for-itshydrogen-electric-private-jets-009f52c1",
@@ -957,12 +982,14 @@
     "id": "yc-quindar",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "founded": 2022,
     "partner": "Harj Taggar",
     "sameAs": [
-      "cdl-quindar"
+      "cdl-quindar",
+      "sbir-quindar"
     ],
     "openRoles": 19,
     "latestNews": {
@@ -1024,9 +1051,14 @@
     "extra": {},
     "id": "yc-velontra",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2021,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "sbir-velontra"
+    ],
     "latestNews": {
       "title": "An Ohio Hypersonic Engine Manufacturer is Blasting Off — in Business and Into the Atmosphere – TechOhio",
       "url": "https://weare.techohio.ohio.gov/2022/10/31/an-ohio-hypersonic-engine-manufacturer-is-blasting-off-in-business-and-into-the-atmosphere/",
@@ -1174,12 +1206,14 @@
     "id": "yc-hylight",
     "country": "France",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "kima"
     ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "cdl-hylight"
+      "cdl-hylight",
+      "kima-hylight"
     ],
     "openRoles": 11,
     "latestNews": {
@@ -3289,9 +3323,14 @@
     },
     "extra": {},
     "id": "yc-viraj-aero",
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Kulveer Taggar",
+    "sameAs": [
+      "kima-viraj-aero"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@viraj-aero.com"
@@ -5034,8 +5073,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hadrianautomation/",
+      "twitter": "https://twitter.com/HadrianSpace",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5044,7 +5083,12 @@
     },
     "id": "villageglobal-hadrian-automation",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-hadrian"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -5086,7 +5130,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/apex-spacecraft",
-      "twitter": "",
+      "twitter": "https://twitter.com/apexspacecraft",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/apex-space"
     },
@@ -5095,11 +5139,17 @@
     },
     "id": "villageglobal-apex-space",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-apex-technology",
+      "a16z-apex-space"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142125152",
-    "countryVia": "Wikidata",
     "founded": 2022,
     "foundedVia": "Wikidata"
   },
@@ -5145,8 +5195,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/airspace-intelligence/",
+      "twitter": "https://twitter.com/AirSpaceIntel",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5155,7 +5205,12 @@
     },
     "id": "villageglobal-asi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-asi"
+    ]
   },
   {
     "source": "villageglobal",
@@ -5209,10 +5264,12 @@
     "id": "villageglobal-epsilon3",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "yc"
     ],
     "sameAs": [
-      "yc-epsilon3"
+      "yc-epsilon3",
+      "sbir-epsilon3"
     ],
     "foundersFrom": "yc-epsilon3",
     "websiteStatus": "ok",
@@ -5300,5 +5357,446 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "imec-orbion-technologies",
+    "source": "imec",
+    "name": "Orbion Technologies",
+    "description": "Radar Made Affordable",
+    "logo": "",
+    "website": "https://orbiontechnologies.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/orbion-technologies",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-deontic",
+    "source": "imec",
+    "name": "Deontic",
+    "description": "AI-driven engineering tools for the next generation of self-driving technology.",
+    "logo": "",
+    "website": "https://www.deontic.ai/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/deontic",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "Mobility",
+      "AI - Natural Language Processing",
+      "AI - Autonomous Driving/Flying/..."
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-nxgsat",
+    "source": "imec",
+    "name": "NXGSAT",
+    "description": "Connecting you to the future through satellite communication solutions based on 5G",
+    "logo": "",
+    "website": "https://nxgsat.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/nxgsat",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Telecom",
+      "Aerospace"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-foamprint3d",
+    "source": "imec",
+    "name": "FoamPrint3D",
+    "description": "Step into the future with 3D printed foam",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/foamprint3d",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "Manufacturing",
+      "FashionTech",
+      "Wearables"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-edgx",
+    "source": "imec",
+    "name": "EDGX",
+    "description": "Pioneering the next generation of onboard AI technology for space",
+    "logo": "",
+    "website": "https://www.edgx.space/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/edgx",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "AI - Other"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-o-boy",
+    "source": "imec",
+    "name": "O-BOY",
+    "description": "Build the smallest wearable containing a satellite emitter (hence working outside of cellular coverage)",
+    "logo": "",
+    "website": "https://o-boy.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/o-boy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SportsTech",
+      "Aerospace",
+      "Wearables",
+      "Nanotech"
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-senhive",
+    "source": "imec",
+    "name": "Senhive",
+    "description": "Sensing the world to improve your safety",
+    "logo": "",
+    "website": "https://senhive.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/senhive",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Security",
+      "Aerospace"
+    ],
+    "year": 2019,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-veoware",
+    "source": "imec",
+    "name": "Veoware",
+    "description": "Veoware designs, develops and commercializes a satellite attitude control equipment that will allow Earth Observation to increase their efficiency",
+    "logo": "",
+    "website": "https://www.veoware.space/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/veoware",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "AI - Autonomous Driving/Flying/..."
+    ],
+    "year": 2018,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-veoware"
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2026-05-20",
+        "title": "smart Configurable Adaptive Spacecraft and Spacecraft Extensions",
+        "step": "Horizon Europe",
+        "amountEur": 312000,
+        "url": "https://cordis.europa.eu/project/id/101296314"
+      },
+      {
+        "kind": "eu",
+        "date": "2019-02-05",
+        "title": "Disruptive Attitude Control Technology foR Earth Observation Competitiveness",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/855443"
+      }
+    ]
+  },
+  {
+    "id": "imec-airshaper",
+    "source": "imec",
+    "name": "AirShaper",
+    "description": "Online aerodynamics optimization.",
+    "logo": "",
+    "website": "https://www.airshaper.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/airshaper",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "Business Services",
+      "AI - Computer Vision",
+      "Digital Twins"
+    ],
+    "year": 2017,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-idronect",
+    "source": "imec",
+    "name": "idronect",
+    "description": "IDRONECT is the connecting platform that makes drone flight management easy, fast and safe for everybody involved.",
+    "logo": "",
+    "website": "https://www.idronect.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/idronect",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "Business Services"
+    ],
+    "year": 2016,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-airobot",
+    "source": "imec",
+    "name": "AiRobot",
+    "description": "Airobot develops intelligent safety components, specifically designed for drones.",
+    "logo": "",
+    "website": "https://airobot.eu/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/airobot",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Aerospace",
+      "Business Services",
+      "AI - Autonomous Driving/Flying/...",
+      "AI - Computer Vision"
+    ],
+    "year": 2015,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   }
 ]

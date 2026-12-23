@@ -378,8 +378,13 @@
     },
     "id": "ef-nivoda",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "northzone-nivoda"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -477,11 +482,13 @@
     "country": "France",
     "alsoIn": [
       "eic",
+      "kima",
       "plugandplay"
     ],
     "websiteVia": "Tech.eu",
     "sameAs": [
       "plugandplay-spore-biotechnologies",
+      "kima-spore-bio",
       "eic-spore-biotechnologies"
     ],
     "websiteStatus": "ok",
@@ -846,7 +853,7 @@
     "name": "Gensyn",
     "description": "Making compute for AI as accessible as oxygen for humans.",
     "logo": "",
-    "website": "",
+    "website": "https://gensyn.ai",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -875,8 +882,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/54109371",
+      "twitter": "https://twitter.com/gensynai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -886,7 +893,13 @@
     },
     "id": "ef-gensyn",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-gensyn"
+    ],
+    "websiteFrom": "a16z-gensyn"
   },
   {
     "source": "ef",
@@ -1206,8 +1219,13 @@
     },
     "id": "ef-omnea",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "pointnine-omnea"
+    ],
     "rounds": [
       {
         "date": "2025-09-18",
@@ -3402,7 +3420,7 @@
     "subregion": "",
     "tags": [
       "Enterprise Services",
-      "HR"
+      "Hr"
     ],
     "year": 2021,
     "program": "Entrepreneur First",
@@ -3583,8 +3601,13 @@
     },
     "id": "ef-scope",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "indexventures-scope"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -3925,8 +3948,13 @@
     },
     "id": "ef-tuza",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "northzone-tuza"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "tuza.ai",
@@ -5527,7 +5555,7 @@
     "name": "Neoplants",
     "description": "Bioengineered plants for indoor air purification.",
     "logo": "",
-    "website": "",
+    "website": "http://neoplants.co",
     "location": "Paris",
     "region": "",
     "subregion": "",
@@ -5567,7 +5595,13 @@
     },
     "id": "ef-neoplants",
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-neoplants"
+    ],
+    "websiteFrom": "kima-neoplants"
   },
   {
     "source": "ef",
@@ -5635,7 +5669,7 @@
     "region": "",
     "subregion": "",
     "tags": [
-      "HR"
+      "Hr"
     ],
     "year": 2025,
     "program": "Entrepreneur First",
@@ -6197,7 +6231,7 @@
     "name": "Crypto Quantique",
     "description": "Quantum-secure root of trust for IoT.",
     "logo": "",
-    "website": "",
+    "website": "http://cryptoquantique.com",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -6238,11 +6272,14 @@
     "id": "ef-crypto-quantique",
     "country": "United Kingdom",
     "alsoIn": [
-      "eic"
+      "eic",
+      "kima"
     ],
     "sameAs": [
+      "kima-crypto-quantique",
       "eic-crypto-quantique"
-    ]
+    ],
+    "websiteFrom": "kima-crypto-quantique"
   },
   {
     "source": "ef",
@@ -6518,10 +6555,12 @@
     "id": "ef-sensmore",
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "pointnine"
     ],
     "sameAs": [
-      "cdl-sensmore"
+      "cdl-sensmore",
+      "pointnine-sensmore"
     ],
     "websiteFrom": "cdl-sensmore",
     "websiteStatus": "ok",
@@ -6747,8 +6786,13 @@
     },
     "id": "ef-retab",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "kima-retab"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@retab.com",
@@ -8475,10 +8519,12 @@
     "status": "acquired",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-zeroentropy"
+      "yc-zeroentropy",
+      "kima-zeroentropy"
     ],
     "websiteFrom": "yc-zeroentropy"
   },
@@ -9532,7 +9578,7 @@
     "name": "LottieLab",
     "description": "Collaborative Lottie animation editor.",
     "logo": "",
-    "website": "",
+    "website": "https://www.lottielab.io/",
     "location": "London",
     "region": "",
     "subregion": "",
@@ -9573,7 +9619,13 @@
     },
     "id": "ef-lottielab",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-lottielab"
+    ],
+    "websiteFrom": "pointnine-lottielab"
   },
   {
     "source": "ef",
@@ -10532,7 +10584,7 @@
     "subregion": "",
     "tags": [
       "Enterprise Services",
-      "HR"
+      "Hr"
     ],
     "year": 2023,
     "program": "Entrepreneur First",
@@ -11277,8 +11329,13 @@
     },
     "id": "ef-seamflow",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "northzone-seamflow"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@seamflow.com",
@@ -15613,7 +15670,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "HR"
+      "Hr"
     ],
     "year": 2021,
     "program": "Entrepreneur First",
@@ -16056,7 +16113,7 @@
     "subregion": "",
     "tags": [
       "Enterprise Services",
-      "HR"
+      "Hr"
     ],
     "year": 2020,
     "program": "Entrepreneur First",
@@ -22633,7 +22690,7 @@
     "subregion": "",
     "tags": [
       "Enterprise Services",
-      "HR"
+      "Hr"
     ],
     "year": 2021,
     "program": "Entrepreneur First",
@@ -23563,7 +23620,7 @@
     "subregion": "",
     "tags": [
       "Enterprise Services",
-      "HR"
+      "Hr"
     ],
     "year": 2018,
     "program": "Entrepreneur First",

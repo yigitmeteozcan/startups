@@ -392,7 +392,12 @@
     "extra": {},
     "id": "yc-reach",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-reach-power"
+    ],
     "latestNews": {
       "title": "Silicon Valley startup beaming electricity wirelessly raises $30 million | Reuters",
       "url": "https://www.reuters.com/technology/silicon-valley-startup-beaming-electricity-wirelessly-raises-30-million-2022-12-02/",
@@ -1880,9 +1885,14 @@
     "extra": {},
     "id": "yc-gridware",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-gridware-technologies"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Gridware Raises $55 Million Growth Round to Accelerate U.S. Deployments and Support Global Expansion",
@@ -2779,9 +2789,14 @@
     "extra": {},
     "id": "yc-beyond-aero",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-beyond-aero"
+    ],
     "latestNews": {
       "title": "Startup Beyond Aero Raises $20 Million for Its Hydrogen-Electric Private Jets",
       "url": "https://www.wsj.com/articles/startup-beyond-aero-raises-20-million-for-itshydrogen-electric-private-jets-009f52c1",
@@ -3062,9 +3077,14 @@
     "extra": {},
     "id": "yc-evoly",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-evoly"
+    ],
     "rounds": [
       {
         "date": "2022-11-02",
@@ -3408,12 +3428,14 @@
     "id": "yc-hylight",
     "country": "France",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "kima"
     ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "cdl-hylight"
+      "cdl-hylight",
+      "kima-hylight"
     ],
     "openRoles": 11,
     "latestNews": {
@@ -3967,9 +3989,14 @@
     "extra": {},
     "id": "yc-plume",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "David Lieb",
+    "sameAs": [
+      "kima-plume"
+    ],
     "latestNews": {
       "title": "[L’acteur de la semaine] « Plume » facilite l’accès des développeurs au foncier – pv magazine France",
       "url": "https://www.pv-magazine.fr/2025/08/25/lacteur-de-la-semaine-plume-facilite-lacces-des-developpeurs-au-foncier/",
@@ -4051,12 +4078,16 @@
     "extra": {},
     "id": "yc-ionworks",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-ionworks"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "yc",
@@ -4804,9 +4835,14 @@
     "extra": {},
     "id": "yc-condor-energy",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "kima-condor-energy"
+    ],
     "latestNews": {
       "title": "Condor Energy scrute avec l'IA les coûts des entreprises énergivores - GreenUnivers",
       "url": "https://www.greenunivers.com/2026/04/condor-energy-scrute-avec-lia-les-couts-des-entreprises-energivores-421552/",
@@ -4995,8 +5031,13 @@
     "extra": {},
     "id": "yc-apollo-atomics-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "kima-apollo-atomics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5754,9 +5795,14 @@
     },
     "extra": {},
     "id": "yc-viraj-aero",
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Kulveer Taggar",
+    "sameAs": [
+      "kima-viraj-aero"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@viraj-aero.com"
@@ -8667,7 +8713,12 @@
     },
     "id": "plugandplay-sapient-industries",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-sapient-industries"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9683,7 +9734,12 @@
     },
     "id": "plugandplay-higherwire",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-higher-wire"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@higherwire.com"
@@ -12709,11 +12765,13 @@
     "country": "United States",
     "alsoIn": [
       "500",
-      "alchemist"
+      "alchemist",
+      "kima"
     ],
     "sameAs": [
       "500-cobalt",
-      "alchemist-cobalt"
+      "alchemist-cobalt",
+      "kima-cobalt"
     ],
     "foundersFrom": "500-cobalt",
     "websiteStatus": "ok",
@@ -13574,7 +13632,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/polaroo/",
       "twitter": "https://x.com/polarooai",
       "facebook": "",
       "crunchbase": ""
@@ -13586,7 +13644,12 @@
     },
     "id": "plugandplay-polaroo",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-polaroo"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@polaroo.com",
@@ -14198,8 +14261,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/brickbro/mycompany/",
+      "twitter": "https://twitter.com/brickbroes",
       "facebook": "",
       "crunchbase": ""
     },
@@ -14210,7 +14273,12 @@
     },
     "id": "plugandplay-brickbro",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-brickbro"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -14496,10 +14564,12 @@
     "id": "plugandplay-sylvera",
     "country": "United Kingdom",
     "alsoIn": [
+      "indexventures",
       "seedcamp"
     ],
     "sameAs": [
-      "seedcamp-sylvera"
+      "seedcamp-sylvera",
+      "indexventures-sylvera"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -14917,7 +14987,12 @@
     },
     "id": "plugandplay-zazume",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-zazume"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -15385,7 +15460,12 @@
     },
     "id": "plugandplay-anaflash",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-anaflash"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -16305,7 +16385,12 @@
     },
     "id": "plugandplay-nobel-works-corp",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-nobel-works"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -16383,9 +16468,14 @@
     },
     "id": "plugandplay-behaviosec",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "status": "acquired",
     "acquirer": "LexisNexis Risk Solutions",
+    "sameAs": [
+      "northzone-behaviosec"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "lexisnexisrisk.com",
@@ -16517,7 +16607,12 @@
     },
     "id": "plugandplay-cryptomove",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-cryptomove"
+    ],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -17294,7 +17389,12 @@
     },
     "id": "plugandplay-perceptive-sensor-technologies-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-perceptive-sensor-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -18841,7 +18941,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/clever-solar-devices",
-      "twitter": "",
+      "twitter": "https://twitter.com/solarclever",
       "facebook": "",
       "crunchbase": ""
     },
@@ -18852,7 +18952,12 @@
     },
     "id": "plugandplay-clever-solar-devices",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-clever-solar-devices"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@cleversd.com",
@@ -24070,11 +24175,13 @@
     "id": "sosv-yplasma",
     "country": "United States",
     "alsoIn": [
+      "catalonia",
       "plugandplay"
     ],
     "sameAs": [
       "plugandplay-yplasma-actuators-inc",
-      "plugandplay-yplasma"
+      "plugandplay-yplasma",
+      "catalonia-yplasma"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -26916,8 +27023,13 @@
       "country": ""
     },
     "id": "cdl-dynamhex",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-dynamhex"
+    ]
   },
   {
     "source": "cdl",
@@ -29732,10 +29844,14 @@
     },
     "id": "cdl-syzygy-plasmonics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-syzygy-plasmonics"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -31303,10 +31419,35 @@
       "country": ""
     },
     "id": "parallel18-turbulent-hydro",
-    "country": "",
-    "alsoIn": [],
+    "country": "Belgium",
+    "alsoIn": [
+      "eic",
+      "imec"
+    ],
+    "sameAs": [
+      "imec-turbulent",
+      "eic-turbulent"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2020-07-29",
+        "title": "CREATing cOmmunity eneRgy Systems",
+        "step": "Horizon 2020",
+        "amountEur": 133875,
+        "url": "https://cordis.europa.eu/project/id/957815"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-04-17",
+        "title": "Accelerating Water Smartness in Coastal Europe",
+        "step": "Horizon 2020",
+        "amountEur": 131381,
+        "url": "https://cordis.europa.eu/project/id/869171"
+      }
+    ]
   },
   {
     "source": "parallel18",
@@ -34211,6 +34352,2849 @@
     "country": "Colombia",
     "alsoIn": [],
     "tagsVia": "description"
+  },
+  {
+    "id": "catalonia-amelia",
+    "source": "catalonia",
+    "name": "Amelia",
+    "description": "Amelia develops technology that digitalises and automates quality control of pile driving in utility-scale solar PV plant construction. Its solution combines the Hincator field device with a cloud software platform to inspect, geolocate and document every pile, helping developers and EPC contractors cut inspection time and costs while improving traceability, safety and quality. Amelia already operates in more than 15 countries.",
+    "logo": "",
+    "website": "https://ameliahub.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/amelia/6746",
+    "location": "Sant Feliu de Llobregat, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Hardware",
+      "Construction",
+      "Real Estate",
+      "IoT & Sensors",
+      "Robotics & Collaborative Robotics",
+      "AI",
+      "Data",
+      "Cybersecurity",
+      "Cloud & Edge Computing",
+      "Connected & Autonomous Vehicle",
+      "Decarbonization",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/10410965",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 40,
+    "country": "Spain",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-03-13",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Actyus",
+          "Aureli Bou",
+          "CDTI",
+          "R&D support programs",
+          "Sabadell VC",
+          "Sergi Figueras"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/F6927209-85DF-49D5-8326-7E1F46B035C0"
+      }
+    ]
+  },
+  {
+    "id": "catalonia-amelia-lab",
+    "source": "catalonia",
+    "name": "Amelia Lab",
+    "description": "Amelia is a Catalan technology company that digitalises and automates quality control of pile driving in the construction of utility-scale solar photovoltaic plants. Its Hincator device and cloud platform capture and analyse field data in real time, replacing manual inspection. With a Hardware-as-a-Service subscription model, Amelia works with clients in Europe, the Americas, the Middle East, Africa and Australia.",
+    "logo": "",
+    "website": "https://ameliahub.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/amelia-lab/1089",
+    "location": "Sant Feliu de Llobregat, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Hardware",
+      "Electronics",
+      "Construction",
+      "Real Estate",
+      "IoT & Sensors",
+      "Robotics & Collaborative Robotics",
+      "AI",
+      "Data",
+      "Cloud & Edge Computing",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/10410965",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 40,
+    "country": "Spain",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-03-13",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Actyus",
+          "Aureli Bou",
+          "CDTI",
+          "R&D support programs",
+          "Sabadell VC",
+          "Sergi Figueras"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/F6927209-85DF-49D5-8326-7E1F46B035C0"
+      }
+    ]
+  },
+  {
+    "id": "catalonia-atomh2",
+    "source": "catalonia",
+    "name": "ATOMH2",
+    "description": "On-site hydrogen storage and generation system.",
+    "logo": "",
+    "website": "https://atomh2.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/atomh2/6710",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Greentech & Environment",
+      "Energy",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/atom-h2",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-bambooenergy",
+    "source": "catalonia",
+    "name": "Bambooenergy",
+    "description": "Bamboo Energy is a deep-tech company developing AI-powered software to control, optimize and monetize energy flexibility. Our technology orchestrates renewable generation, battery storage and flexible demand, transforming distributed energy assets into valuable resources for energy markets and grid services. We empower energy companies to unlock new revenues, reduce energy costs and accelerate the transition towards a more flexible, resilient and renewable energy system.",
+    "logo": "",
+    "website": "https://bambooenergy.tech",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/bambooenergy/5074",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Greentech & Environment",
+      "Sustainable mobility",
+      "AI",
+      "Data",
+      "Cloud & Edge Computing",
+      "Batteries & Storage",
+      "Clean Energy",
+      "Smart Building",
+      "Smart grid & Distributed networks",
+      "Smart City"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bambooenergy",
+      "twitter": "https://twitter.com/bamboo_platform",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 35,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-bechained",
+    "source": "catalonia",
+    "name": "BeChained",
+    "description": "BeChained AI reduces operational costs in manufacturing, by building Physics-Informed Digital Twins (with LLM+RAG) to rapidly digitize complex industrial assets (through ingesting schematics and telemetry). Powered by Reinforcement Learning, our platform executes real-time, closed-loop process optimization across heavy manufacturing & bio/chemical production?cutting energy use, scrap & downtime while boosting yield & OEE without risking operational safety.",
+    "logo": "",
+    "website": "https://bechained.ai",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/bechained/5110",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Healthtech",
+      "B2B Software",
+      "Food",
+      "Greentech & Environment",
+      "Sustainable mobility",
+      "AI",
+      "Data",
+      "Robotics & Collaborative Robotics",
+      "Additive manufacturing",
+      "Simulation & Digital Twins",
+      "IoT & Sensors",
+      "DLT/Blockchain",
+      "Automation",
+      "Digital health",
+      "Electric Vehicle & Micromobility",
+      "Decarbonization",
+      "Water cycle technologies",
+      "Batteries & Storage",
+      "Green chemistry",
+      "Smart grid & Distributed networks",
+      "Biotechnology"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/bechained",
+      "twitter": "https://twitter.com/be_chained",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/bechained"
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 5,
+    "country": "Spain",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-bechained"
+    ]
+  },
+  {
+    "id": "catalonia-clever-solar-devices",
+    "source": "catalonia",
+    "name": "Clever Solar Devices",
+    "description": "Photovoltaics 4.0: we digitalize the photovoltaic (pv) industry for sustainable and safer energy for everyone contributing to a better planet. We diagnose each pv module in the installation remotely thanks to our small patented plug-n-play hw device placed behind the pv module that is constantly retrieving the best and most accurate data for diagnosis on the module state (iv curves) and it's automatically and in real time sent and translated thru ai and deeplearning to our propriety platform.",
+    "logo": "",
+    "website": "https://cleversd.com",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/clever-solar-devices/5444",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Greentech & Environment",
+      "IoT & Sensors",
+      "AI",
+      "Data"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/clever-solar-devices",
+      "twitter": "https://twitter.com/solarclever",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 3,
+    "country": "Spain",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-clever-solar-devices"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@cleversd.com",
+    "rounds": [
+      {
+        "date": "2020-11-20",
+        "stage": "Seed",
+        "amountEur": 230000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/FD8533C3-BE1D-4922-F2BE-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "catalonia-cobovoltaica",
+    "source": "catalonia",
+    "name": "Cobovoltaica",
+    "description": "Designs, integrates and deploys industrial automation and renewable energy solutions, combining collaborative robotics, machine vision and photovoltaic systems to optimize manufacturing processes and energy efficiency. The company delivers turnkey solutions for SMEs, including custom automated production lines, robotic cells and industrial solar installations that improve productivity, reduce operational costs and enable sustainable energy consumption.",
+    "logo": "",
+    "website": "http://WWW.COBOVOLTAICA.COM",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/cobovoltaica/7542",
+    "location": "Sant Pere de Ribes, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Agriculture",
+      "Greentech & Environment",
+      "Sustainable mobility",
+      "Clean Energy",
+      "Decarbonization",
+      "Batteries & Storage",
+      "Energy Harvesting",
+      "Smart grid & Distributed networks",
+      "Agritech"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2025,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 1,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-cooling-photonics",
+    "source": "catalonia",
+    "name": "Cooling Photonics",
+    "description": "Cooling Photonics provides passive cooling solutions that reduce energy consumption, with zero carbon emissions, increasing systems performance whilst decreasing operating costs. Our products, applied on any surface hotter than the ambient, dissipate heat in form of infrared radiation in the most efficient manner, reducing its temperature, even under direct sunlight.",
+    "logo": "",
+    "website": "https://coolingphotonics.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/cooling-photonics/5406",
+    "location": "Cornellà de Llobregat, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Hardware",
+      "Frontier materials",
+      "Photonics & Quantum Sciences"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cooling-photonics/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 5,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-delfos-energy-sl",
+    "source": "catalonia",
+    "name": "Delfos Energy SL",
+    "description": "DELFOS offers a Software Platform detecting additional power generation opportunities in renewable energy assets. We identify energy optimization prospects with proprietary machine learning algorithms. DELFOS Platform SaaS comprises four main modules: Performance X-Ray and Certification Failure Prediction O&M Risk Mitigation and Energy Production Forecast. Our platform employs cloud-agnostic and hybrid cloud tech to remotely gather data from assets via industrial protocols.",
+    "logo": "",
+    "website": "https://delfos.energy/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/delfos-energy-sl/6495",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "AI",
+      "Data",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/delfos-energy/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 6,
+    "country": "Spain",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-delfos-energy"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-03-12",
+        "stage": "Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Contrarian Ventures",
+          "DOMO VC",
+          "EDP Ventures",
+          "Headline",
+          "Vox Capital COPEL"
+        ],
+        "url": "https://funding.tech.eu/deals/97C9E600-FE8B-4C06-BF9C-2E0655930E90"
+      },
+      {
+        "date": "2024-01-16",
+        "stage": "Seed",
+        "amountEur": 6300000,
+        "investors": [
+          "Contrarian Ventures",
+          "DOMO.VC",
+          "EDP Ventures",
+          "Headline"
+        ],
+        "url": "https://funding.tech.eu/deals/B09D5840-7DDF-40F4-802D-E0F48C3A4313"
+      }
+    ]
+  },
+  {
+    "id": "catalonia-doctorenergy",
+    "source": "catalonia",
+    "name": "Doctorenergy",
+    "description": "Doctor Energy is a company specializing in photovoltaic installations, electric mobility solutions, and renewable energy services. Operating since 2007, it combines engineering expertise with a commitment to sustainability.",
+    "logo": "",
+    "website": "https://doctorenergy.eu/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/doctorenergy/7320",
+    "location": "Granollers, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://es.linkedin.com/company/doctorenergyinstalamostuenergia",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 2,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-ear",
+    "source": "catalonia",
+    "name": "EAR",
+    "description": "EAR (Energy Aware Runtime) solves the data center energy bottleneck, turning energy into a resource that AI and HPC data centers can manage, rather than a ceiling they hit. This system software dynamically optimizes energy consumption and performance, delivering up to 20% energy savings and 30% throughput improvement. Delivering More Performance per Watt to leading supercomputers, EAR is proven at scale by optimizing over 21,562 servers and 22.3+ MW of power across global customers.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/ear/5976",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Supercomputing",
+      "AI",
+      "Data",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ear.energy",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 14,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-efis",
+    "source": "catalonia",
+    "name": "Efis",
+    "description": "EFIS is a digital platform that helps users optimize fixed expenses (utilities, telecom) and reinvest savings in financial growth. It automates expense management and switching.",
+    "logo": "",
+    "website": "https://efis.es/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/lleida/efis/7208",
+    "location": "Lleida, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Insurtech",
+      "Energy",
+      "AI",
+      "Data"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/efis-consulting/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 7,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-energiot",
+    "source": "catalonia",
+    "name": "Energiot",
+    "description": "Energiot is a start-up company that develops microgenerators to harvest ambient energy for smart wireless sensors, making possible a self-powered internet of things (iot).",
+    "logo": "",
+    "website": "https://energiot.com",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/energiot/4465",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "IoT & Sensors"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 6,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-enginy-automatica",
+    "source": "catalonia",
+    "name": "Enginy-Automatica",
+    "description": "Enginy Automàtica specializes in industrial electricity, electrical panel design, and network deployment, offering services to businesses and public administrations.",
+    "logo": "",
+    "website": "https://enginy-automatica.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/enginy-automatica/7081",
+    "location": "Llinars Del Vallès, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "GovTech",
+      "Security",
+      "IoT & Sensors"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://es.linkedin.com/company/enginy-automatica",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 6,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-eriainnohub",
+    "source": "catalonia",
+    "name": "Eriainnohub",
+    "description": "ERIA is the corporate venturing arm of Estabanell, focused on promoting innovation in sustainable energy, telecommunications, and smart home solutions. It collaborates with startups, research centers, and innovation ecosystems to support disruptive projects aligned with environmental and quality-of-life improvements. Backed by Estabanell?s 100+ years of experience, ERIA offers funding, tech resources, and strategic support.",
+    "logo": "",
+    "website": "https://eriainnohub.com/ca/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/eriainnohub/7344",
+    "location": "Granollers, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Electronics",
+      "Clean Energy",
+      "Simulation & Digital Twins",
+      "AI",
+      "Data",
+      "Batteries & Storage",
+      "Energy Harvesting",
+      "Smart Building",
+      "Smart grid & Distributed networks"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/eria-innohub/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 2,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-eroots",
+    "source": "catalonia",
+    "name": "eRoots",
+    "description": "eRoots Analytics develops breakthrough technologies for power grid analysis, control and operation. Our field of expertise is focused on power networks with high penetration of power electronics, such as those with a dominant presence of wind or solar photovoltaic generation. eRoots provides grid visibility and actionable insights through its advanced solutions.",
+    "logo": "",
+    "website": "https://www.eroots.tech/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/eroots/6481",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Fintech & Insurtech",
+      "Logistic Tech",
+      "Sustainable mobility",
+      "Clean Energy",
+      "Simulation & Digital Twins",
+      "Supercomputing",
+      "Smart grid & Distributed networks"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/eroots-analytics/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 20,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-flyboard",
+    "source": "catalonia",
+    "name": "Flyboard",
+    "description": "Evoltio is pioneering the next-generation energy supply for SMEs across Europe empowering them to manage energy use costs and emissions in the evolving landscape of renewable energy. We're building technology that simplifies energy procurement enhances transparency and enables demand flexibility for SMEs facing the complexities of decarbonization electrification and rising volatility in energy supply.",
+    "logo": "",
+    "website": "https://evoltio.es/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/flyboard/7313",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2024,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/evoltioenergy/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 6,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-genset",
+    "source": "catalonia",
+    "name": "Genset",
+    "description": "We manufacture our own photovoltaic solar technology with predictive AI-based energy audits, renewable asset tokenization (Blockchain), and dedicated data centers for energy surpluses to replace polluting lithium batteries.",
+    "logo": "",
+    "website": "https://genset.solar/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/tarragona/genset/7158",
+    "location": "La Galera, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Clean Energy",
+      "Decarbonization"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2024,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "",
+      "person": "https://www.linkedin.com/in/j-roy-82547736"
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 6,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-h2plt",
+    "source": "catalonia",
+    "name": "H2PLT",
+    "description": "H2PLT SA is a company specializing in the development of technologies and solutions for green hydrogen production, storage and distribution, as well as electric vehicle charging infrastructure.",
+    "logo": "",
+    "website": "https://h2plt.eu/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/lleida/h2plt/8035",
+    "location": "Lleida, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Hydrogen",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/h2plt/home/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-inteliflow",
+    "source": "catalonia",
+    "name": "Inteliflow",
+    "description": "Inteliflow is an industrial AI platform that analyzes real-time process data to detect variability, uncover root causes, and recommend actions that reduce scrap, micro-stoppages, and energy waste. We help manufacturing plants operate with greater stability, efficiency, and predictability?turning hidden losses into measurable gains.",
+    "logo": "",
+    "website": "https://inteliflow.co/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/inteliflow/6473",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "B2B Software",
+      "Food",
+      "Electronics",
+      "Energy",
+      "AI",
+      "Data",
+      "IoT & Sensors",
+      "Automation"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/inteliflow/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 2,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-jolt",
+    "source": "catalonia",
+    "name": "Jolt",
+    "description": "Jolt's mission is to accelerate the global transition to green hydrogen providing innovative solutions that will push the world towards a more sustainable future. Its vision is to become a key influencer in the green hydrogen economy and to create value for its stakeholders. Likewise, Jolt is continuously working to accelerate chlor-alkali processes and develop efficient, long-lasting electrodes...",
+    "logo": "",
+    "website": "https://jolt-solutions.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/jolt/5932",
+    "location": "L'Hospitalet de Llobregat, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Catalysis & biocatalysis",
+      "Green chemistry",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/jolt-green-hydrogen-solutions",
+      "twitter": "https://twitter.com/jolt_solutions",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 34,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-km0-energy",
+    "source": "catalonia",
+    "name": "KM0 Energy",
+    "description": "KM0 Energy promotes and constitutes energy communities, accompanying town councils and citizens throughout the energy transition process, empowering them and involving them in a new way of doing things.",
+    "logo": "",
+    "website": "https://km0.energy/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/km0-energy/6014",
+    "location": "Terrassa, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy",
+      "Electric Vehicle & Micromobility",
+      "Batteries & Storage",
+      "Agritech"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/km0-energy-eu/",
+      "twitter": "https://twitter.com/Km0Energy",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 13,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-magnetika",
+    "source": "catalonia",
+    "name": "Magnetika",
+    "description": "Their core business activity revolves around creating innovative solutions for efficiently charging electric vehicles and electronic devices without the need for physical cables. Magnetika's proprietary and patented technology utilizes magnetic resonance to enable efficient, safe and flexible wireless charging, making it applicable across various industries, from electric mobility to consumer electronics.",
+    "logo": "",
+    "website": "https://magnetika.tech/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/magnetika/6108",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware",
+      "Logistic Tech",
+      "Sustainable mobility",
+      "Energy",
+      "Energy Harvesting",
+      "Robotics & Collaborative Robotics",
+      "IoT & Sensors",
+      "Automation",
+      "Electric Vehicle & Micromobility",
+      "Batteries & Storage",
+      "Drones",
+      "Clean Energy",
+      "Smart City"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/magnetika-tech/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 7,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-megawatt",
+    "source": "catalonia",
+    "name": "Megawatt",
+    "description": "Megawatt is an online portal that allows the user to compare between different pv system offers from local suppliers. Everything happens seamlesly and in a very quick way.",
+    "logo": "",
+    "website": "https://megawatt.es",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/megawatt/5811",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/megawattes/",
+      "twitter": "https://twitter.com/Megawatt_es",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 2,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-methanolreformer",
+    "source": "catalonia",
+    "name": "Methanolreformer",
+    "description": "Methanol Reformer is a cleantech company specialising in the design, manufacture and sale of systems that generate hydrogen and electricity from methanol. It develops decentralised, flexible and competitive energy solutions for mobile and stationary applications in industrial and off-grid settings. It operates in sectors such as mining, maritime, energy and critical infrastructure, contributing to decarbonisation.",
+    "logo": "",
+    "website": "https://methanolreformer.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/methanolreformer/7323",
+    "location": "Molins De Rei, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Greentech & Environment",
+      "Sustainable mobility",
+      "Hydrogen",
+      "Decarbonization",
+      "Clean Energy",
+      "Blue Economy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://es.linkedin.com/company/methanolreformer",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 23,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-mettrical-360",
+    "source": "catalonia",
+    "name": "Mettrical 360",
+    "description": "Necada, one of our main products, is an optimization software designed to find optimal designs in compliance with the rules of sustainability, minimizing the environmental, economic and social impacts throughout the entire life cycle of the building. We are a team of passionate people whose goal is to improve everyone's life through disruptive products and services. Our products are designed for small to big size companies willing to optimize their performance.",
+    "logo": "",
+    "website": "https://metrical360.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/mettrical-360/4123",
+    "location": "Vic, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Agriculture",
+      "Healthtech",
+      "B2B Software",
+      "Sustainable mobility",
+      "Community & Social network",
+      "Smart Building",
+      "AI",
+      "Data",
+      "IoT & Sensors",
+      "Automation",
+      "Hydrogen",
+      "Electric Vehicle & Micromobility",
+      "Recycling & Recovery",
+      "Energy Harvesting",
+      "Smart grid & Distributed networks",
+      "Smart City",
+      "Sustainable materials"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2026,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://twitter.com/PolyhedraTech",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 1,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-myllox",
+    "source": "catalonia",
+    "name": "Myllox",
+    "description": "Myllox is a digital technology company that has developed its own platform to industrialize the creation of digital solutions. It automates administrative processes and helps businesses?especially SMEs?save time and reduce costs. With a strong commitment to equity, sustainability, and the SDGs, the company applies its tech to high-impact areas such as SME digitalization, energy efficiency, and real estate services.",
+    "logo": "",
+    "website": "https://myllox.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/myllox/7343",
+    "location": "Cornellà de Llobregat, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce & Marketplaces",
+      "Electronics",
+      "Construction",
+      "Real Estate",
+      "Beauty",
+      "Energy",
+      "E-commerce",
+      "AI",
+      "Data",
+      "Automation"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/myllox/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 4,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-nebbo",
+    "source": "catalonia",
+    "name": "Nebbo",
+    "description": "Nebbo is a climate-tech startup specialized in high-resolution, medium- and long-term weather forecasting (+15 days to 18 months). Bridging the gap between operational forecasts and climate projections, Nebbo uses advanced atmospheric modeling to deliver site-specific predictive intelligence for wind, solar, and hydro resources. The platform empowers clean energy operators to optimize production budgets, maintenance planning, and financial risk management.",
+    "logo": "",
+    "website": "https://nebbo-weather.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/nebbo/7042",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "AI",
+      "Data",
+      "Simulation & Digital Twins",
+      "Cloud & Edge Computing",
+      "Supercomputing"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/nebbo-weather",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 4,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-onesolar",
+    "source": "catalonia",
+    "name": "Onesolar",
+    "description": "At One Solar we specialise in optimising the value of energy. We have extensive experience in photovoltaic technology, energy storage and the electricity market. One Solar is a company that works at both ends of the electricity and renewable energy sectors, with both generators and large consumers, providing comprehensive services and benefits from one segment to the other.",
+    "logo": "",
+    "website": "https://onesolar.energy/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/onesolar/6618",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Energy Harvesting"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://es.linkedin.com/company/onesolar",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 16,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-optigen",
+    "source": "catalonia",
+    "name": "OptiGen",
+    "description": "We develop innovative drivetrains for large wind turbines. Our patented wheel-and-rail technology replaces conventional large bearings, making turbines lighter, more reliable, and easier to manufacture and maintain. The solution targets 35% lower drivetrain weight and 25% lower costs, while enabling in-situ maintenance and reducing offshore downtime. Through the Horizon Europe LIGHTWIND project, OptiGen is validating the technology for turbines of 15 MW and beyond.",
+    "logo": "",
+    "website": "https://www.optigen.org/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/optigen/6653",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Energy Harvesting",
+      "Decarbonization",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/optimized-generators/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 4,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-oxhyd",
+    "source": "catalonia",
+    "name": "Oxhyd",
+    "description": "Oxhyd develops hydrogen energy technologies designed to support the decarbonization of energy-intensive industries. The company commercializes solid-oxide fuel cells and electrolyzers manufactured using 3D-printed ceramic materials, enabling the same technology to generate electricity from hydrogen or produce hydrogen through electrolysis.",
+    "logo": "",
+    "website": "https://oxhyd.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/oxhyd/7792",
+    "location": "Sant Adrià de Besòs, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Hydrogen"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2026,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/111885101",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 2,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-paradox",
+    "source": "catalonia",
+    "name": "Paradox",
+    "description": "Innovative company dedicated to the research and development of technologies for the optimization and storage of electrical energy and power electronics.",
+    "logo": "",
+    "website": "https://paradoxenergy.tech/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/paradox/6649",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Greentech & Environment",
+      "Electronics",
+      "GovTech",
+      "Security",
+      "Batteries & Storage",
+      "Electric Vehicle & Micromobility",
+      "Micro & Nano electronics",
+      "Green chemistry",
+      "Clean Energy",
+      "Energy Harvesting"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/paradox-energytech/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 2,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-pvltra",
+    "source": "catalonia",
+    "name": "Pvltra",
+    "description": "PVLTRA provides CAD-integrated engineering software for the design and optimization of utility-scale photovoltaic plants. The platform enables engineering firms, EPC contractors and solar developers to analyze terrain, generate editable layouts, calculate earthworks, design civil and electrical infrastructure, validate technical constraints and produce construction-ready deliverables directly within AutoCAD, Civil 3D and ZWCAD.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/pvltra/7728",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Greentech & Environment",
+      "Simulation & Digital Twins",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2026,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pvltra",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 5,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-smarttower",
+    "source": "catalonia",
+    "name": "Smarttower",
+    "description": "Smart Tower provides a remote and autonomous monitoring service for electrical transmission towers and other structural assets. The company uses a patented Structure Health Monitoring (SHM) technology that enables real-time remote tracking of structural integrity, vibration, position and environmental conditions. Their system offers predictive diagnostics so clients can detect early signs of structural deterioration, prevent failures and avoid service interruptions or costly damages.",
+    "logo": "",
+    "website": "https://smarttower.tech/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/smarttower/7497",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Smart grid & Distributed networks",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-solarmente",
+    "source": "catalonia",
+    "name": "Solarmente",
+    "description": "Solarmente is a climate tech startup based in Barcelona. We integrate solar, battery, home electrification and energy management in one package for homeowners. They can pay upfront or thought our monthly subscription.",
+    "logo": "",
+    "website": "https://solarmente.es",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/solarmente/4753",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Fintech & Insurtech",
+      "Construction",
+      "Real Estate",
+      "Clean Energy",
+      "IoT & Sensors",
+      "DLT/Blockchain",
+      "Automation",
+      "Decarbonization",
+      "Batteries & Storage",
+      "Smart City"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Victor Gardrinier",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/victor-gardrinier/",
+        "twitter": "https://twitter.com/GrdrVictor",
+        "bio": "Co-founded @SolarMente, 0 to $10M ARR, raised $5M equity from YC, Leonardo di Caprio, Soma & more + $50M debt Next: RL env. + decision traces (I also love memory/context stuff)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/62879769a68077e09027143e08dafbdf82904357.jpg",
+        "active": false
+      },
+      {
+        "name": "Wouter Draijer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/wouterdraijer",
+        "bio": "Co-founder of SolarMente. Founder of BrutusBoot. Expansion @ Nerdalize, YES!Delft. Lecturer at ESADE MBA. Scaled SolarMente from 0 to $10M ARR; raised $5M in equity and $50M in debt. Angel investor. I also like old motorcycles.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/95e593d436086fd96443dae9cb66ad4dd11f9fd1.jpg",
+        "active": false
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/solarmente",
+      "twitter": "https://twitter.com/SolarmenteS",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 25,
+    "country": "Spain",
+    "alsoIn": [
+      "plugandplay",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-solarmente",
+      "plugandplay-solarmente"
+    ],
+    "foundersFrom": "yc-solarmente",
+    "rounds": [
+      {
+        "date": "2024-03-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Leonardo DiCaprio"
+        ],
+        "url": "https://funding.tech.eu/deals/43DD4757-03C0-44CB-9C6C-4E798F4DED08"
+      }
+    ]
+  },
+  {
+    "id": "catalonia-soleares",
+    "source": "catalonia",
+    "name": "Soleares",
+    "description": "Tele-control services by proprietary products to achieve REE Operation Procedures (Meters Fiscal Telemetry, SetPoints Telemetry, Real Time Telemetry and SRAP / SRAD, allowing our customers to MAXIMIZE their electrical production / consumption voiding REE first-level production limitations). We also offer our propietary Monitoring & Control Cloud Platform to manage all data adquired from the product/consum farms.",
+    "logo": "",
+    "website": "https://soleares.eu/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/soleares/6380",
+    "location": "Cornellà de Llobregat, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Healthtech",
+      "B2B Software",
+      "Hardware",
+      "Electronics",
+      "IoT & Sensors",
+      "AI",
+      "Data",
+      "Cybersecurity",
+      "Cloud & Edge Computing",
+      "Connectivity",
+      "Automation",
+      "Smart Building",
+      "Smart grid & Distributed networks",
+      "Smart City"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 3,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-solenver",
+    "source": "catalonia",
+    "name": "Solenver",
+    "description": "Solenver is a renewable energy company based in Torrefarrera (Lleida), active since 1992. It designs and installs solar photovoltaic systems for homes and industry (self-consumption and sale of energy to the grid), provides solar-powered adiabatic cooling systems for livestock farms, and offers energy efficiency studies for public bodies, buildings, industry and the IT sector.",
+    "logo": "",
+    "website": "https://solenver.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/lleida/solenver/5530",
+    "location": "Torrefarrera, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/solenver/about/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 31,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-solfy",
+    "source": "catalonia",
+    "name": "Solfy",
+    "description": "Revolutionizes the current energy model, offering each person and company the possibility of producing and self-consuming their own energy, saving money and contributing to a cleaner and more sustainable planet.",
+    "logo": "",
+    "website": "https://solfy.net/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/solfy/6048",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Sustainable mobility",
+      "Clean Energy",
+      "Energy Harvesting"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/solfynet/?originalSubdomain=es",
+      "twitter": "https://twitter.com/solfy_net",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 82,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-solit-energia",
+    "source": "catalonia",
+    "name": "Solit Energia",
+    "description": "At Solit they offer photovoltaic solutions to public, private and individual companies, providing a reliable energy generation and saving system. They are the comprehensive and trusted provider of all services associated with the installation of panels for self-consumption with the maximum guarantees",
+    "logo": "",
+    "website": "https://solitenergia.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/solit-energia/6508",
+    "location": "Viladecavalls, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy",
+      "Batteries & Storage"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/solit-energia/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 16,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-solutions-for-decarbonizing-enterprises",
+    "source": "catalonia",
+    "name": "Solutions for Decarbonizing Enterprises",
+    "description": "To offer thermal energy storage solutions grid flexibility solutions and renewable energy solutions for heating and cooling.",
+    "logo": "",
+    "website": "https://dcarbo.es/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/solutions-for-decarbonizing-enterprises/7307",
+    "location": "Sant Llorenç de Savall, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Greentech & Environment",
+      "Decarbonization",
+      "Simulation & Digital Twins",
+      "AI",
+      "Data",
+      "IoT & Sensors",
+      "Batteries & Storage",
+      "Clean Energy",
+      "Digital Assets"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://es.linkedin.com/company/dcarbo-109428504",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 3,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-solvat",
+    "source": "catalonia",
+    "name": "Solvat",
+    "description": "We specialize in photovoltaic installation projects for self-consumption of both companies and industrial buildings as well as private homes, in the implementation of solar parks and recharging points for electric vehicles.",
+    "logo": "",
+    "website": "https://solvat.es/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/solvat/6171",
+    "location": "Castellví de Rosanes, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 10,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-staria",
+    "source": "catalonia",
+    "name": "Staria",
+    "description": "Staria designs and manufactures in Spain the most efficient autonomous solar lighting on the market.",
+    "logo": "",
+    "website": "https://stariatechnologies.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/staria/6266",
+    "location": "Cerdanyola del Vallès, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/stariatechnologies/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 5,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-starke-energy",
+    "source": "catalonia",
+    "name": "Starke Energy",
+    "description": "Energy systems can be much cleaner, cheaper and more flexible to operate if integrated locally. Connectingbuilding owners, their tenants, network operators and energy providers can create added value for all.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/starke-energy/6509",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Semiconductors"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/starke-energy/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-tal",
+    "source": "catalonia",
+    "name": "TAL",
+    "description": "Design and development of unmanned aerial systems (drones) for cleaning hard-to-reach areas at height, and cleaning equipment for commercial drones. Consulting and R&D services for companies in the drone sector.",
+    "logo": "",
+    "website": "https://aeromocho.net/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/tal/6656",
+    "location": "Sant Feliu de Llobregat, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Hardware",
+      "Drones",
+      "Robotics & Collaborative Robotics",
+      "Additive manufacturing",
+      "Electric Vehicle & Micromobility",
+      "Connected & Autonomous Vehicle",
+      "Batteries & Storage",
+      "Clean Energy",
+      "Blue Economy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2024,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/aeromocho/home/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 2,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-tecnovelero",
+    "source": "catalonia",
+    "name": "Tecnovelero",
+    "description": "TECNOVELERO joins the ecological transition with its light vehicle powered by a hydrogen fuel cell engine, which allows instant recharging and offers 400 km of range, at a truly affordable price. The H2SW (Hydrogen Swap) system allows exchanged quickly two low-pressure hydrogen tanks offering instant authonomy. TECNOVELERO is attracting high interest in the AP market, where hydrogen development is highly advanced, now that it is clear that EVs only reach a specific customer target.",
+    "logo": "",
+    "website": "https://tecnovelero.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/tarragona/tecnovelero/5757",
+    "location": "Tarragona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Sustainable mobility",
+      "Logistic Tech",
+      "Energy",
+      "Electric Vehicle & Micromobility",
+      "Simulation & Digital Twins",
+      "Connectivity",
+      "Frontier materials",
+      "Hydrogen",
+      "Connected & Autonomous Vehicle",
+      "Decarbonization",
+      "Fintech & Insurtech",
+      "Clean Energy",
+      "Smart City",
+      "Sustainable materials"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2018,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/tecnovelero/?viewAsMember=true",
+      "twitter": "https://twitter.com/tecnovelero",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 1,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-tether",
+    "source": "catalonia",
+    "name": "Tether",
+    "description": "Tether is building advanced AI models that learn the behavior of millions of private EV users to predict & coordinate their individual charging patterns turning these cars into a critical - and clean - power reserve for the electric power grid. In other words Tether's mission is to turn electric vehicles into the world's largest battery - on wheels!",
+    "logo": "",
+    "website": "https://tetherev.io/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/tether/7312",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Sustainable mobility",
+      "AI",
+      "Data",
+      "Cloud & Edge Computing",
+      "Electric Vehicle & Micromobility",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/tetherev",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/tether-557c"
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 8,
+    "country": "Spain",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-tether-ev"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "general@tetherev.io"
+  },
+  {
+    "id": "catalonia-tetrax-ai",
+    "source": "catalonia",
+    "name": "Tetrax AI",
+    "description": "TetraxAI is a technology company that uses artificial intelligence to automate due diligence and risk assessment for renewable energy projects. Their AI-powered platform helps developers, investors, and stakeholders analyze data faster and more efficiently, significantly reducing the time and cost of evaluating energy transition infrastructure opportunities. The solution focuses on streamlining project evaluation and decision-making in the renewable energy sector.",
+    "logo": "",
+    "website": "https://tetrax.ai/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/tetrax-ai/7513",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Legaltech",
+      "Automation",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2024,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "",
+      "person": "https://www.linkedin.com/in/katyafilina/?originalSubdomain=de"
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 4,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-tlc-energy",
+    "source": "catalonia",
+    "name": "TLC Energy",
+    "description": "TLC Energy is an AI-powered energy management platform that automates and optimizes electricity consumption, generation and storage to reduce energy costs and improve efficiency in facilities with multiple energy sources and storage systems.",
+    "logo": "",
+    "website": "https://tlcenergy.es/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/tlc-energy/7642",
+    "location": "Badalona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "Greentech & Environment",
+      "AI",
+      "Data",
+      "Automation",
+      "Batteries & Storage",
+      "Smart grid & Distributed networks"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2025,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tlc-energy/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 6,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-venersol",
+    "source": "catalonia",
+    "name": "Venersol",
+    "description": "We implement photovoltaic systems to promote energy transition, reducing CO2 emissions and energy costs.",
+    "logo": "",
+    "website": "https://venersol.com/index.php/es/inicio/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/venersol/6705",
+    "location": "Granollers, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/venersol/about/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 1,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-vitsolc",
+    "source": "catalonia",
+    "name": "Vitsolc",
+    "description": "Develop, produce and supply organic transparent photovoltaic solutions for ev mobility, agrivoltaic and smart buildings.",
+    "logo": "",
+    "website": "https://vitsolc.com",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/vitsolc/5915",
+    "location": "Castelldefels, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Agriculture",
+      "Sustainable mobility",
+      "Photonics & Quantum Sciences",
+      "Electric Vehicle & Micromobility",
+      "Clean Energy",
+      "Smart Building",
+      "Smart City"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/vitsolc/?lipi=urn%3Ali%3Apage%3Ad_flagship",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 3,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-wattium",
+    "source": "catalonia",
+    "name": "Wattium",
+    "description": "Wattium is developing new, disruptive, fast-charging electric batteries that charge in less than 5 minutes and have a long lifespan.",
+    "logo": "",
+    "website": "https://wattium.tech/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/wattium/7712",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Greentech & Environment",
+      "Hardware",
+      "Batteries & Storage",
+      "Robotics & Collaborative Robotics",
+      "Electric Vehicle & Micromobility",
+      "Connected & Autonomous Vehicle",
+      "Decarbonization",
+      "Clean Energy",
+      "Energy Harvesting",
+      "Smart grid & Distributed networks"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wattium-tech/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 5,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-watts-at-home",
+    "source": "catalonia",
+    "name": "Watts at home",
+    "description": "Watts at home is a specialists company in renewable energy solutions, solar photovoltaic and electric vehicle charging for individuals, companies and public administrations.",
+    "logo": "",
+    "website": "https://wattsathome.com/ca/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/girona/watts-at-home/6015",
+    "location": "Celrà, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wattsathome/",
+      "twitter": "https://twitter.com/WattsAtHome",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 12,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-wtenergy",
+    "source": "catalonia",
+    "name": "WtEnergy",
+    "description": "WtEnergy Advanced Solutions provides clean-tech gasification solutions that convert biomass and non-recyclable waste into clean energy, renewable syngas and industrial heat. The company designs and implements waste-to-energy plants for sectors with high electricity and thermal demand, helping industrial clients reduce fossil fuel use, emissions and waste-management costs.",
+    "logo": "",
+    "website": "https://wte-as.com",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/wtenergy/7708",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/waste-to-energy-advanced-solutions/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "country": "Spain",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-02-11",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Cemex Ventures",
+          "SC Net Zero Ventures",
+          "Shell Ventures",
+          "Suma Capital’s Climate Tech fund"
+        ],
+        "url": "https://funding.tech.eu/deals/B597B78D-02BC-426D-8581-182D4176D289"
+      }
+    ]
+  },
+  {
+    "id": "catalonia-x1wind",
+    "source": "catalonia",
+    "name": "X1WIND",
+    "description": "X1 Wind is an innovative floating wind technology developer. Based in Barcelona Spain the team developed a unique floating wind platform through its patented PivotBuoy technology that allows the floating structure to passively weathervane in a downwind configuration enabling significant cost reductions to make floating wind competitive. After successfully validating its technology in the Canary Islands the team is focused on scaling and industrializing pre-commercial and commercial units.",
+    "logo": "",
+    "website": "https://x1wind.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/x1wind/4600",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Clean Energy",
+      "Blue Economy"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/x1-wind",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 45,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-yplasma",
+    "source": "catalonia",
+    "name": "YPlasma",
+    "description": "YPlasma, a spin-off from INTA, develops advanced plasma actuators for precise ionic flow control, with applications spanning deicing, cooling, disinfection, aerodynamics, electro-stimulation, and beyond, impacting sectors like Energy, Automotive, Aerospace, Electronics, Agriculture, and Health.",
+    "logo": "",
+    "website": "https://yplasma.tech/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/yplasma/6749",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware",
+      "Energy",
+      "Sustainable materials"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2024,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mario Sanchez",
+        "role": "Co-founder & CTO",
+        "linkedin": "",
+        "twitter": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1786973967/ttkjlzqeakorfkbee4dg.jpg?_a=BACMTiGT"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/yplasma/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 12,
+    "country": "Spain",
+    "alsoIn": [
+      "plugandplay",
+      "sosv"
+    ],
+    "sameAs": [
+      "plugandplay-yplasma-actuators-inc",
+      "plugandplay-yplasma",
+      "sosv-yplasma"
+    ],
+    "foundersFrom": "sosv-yplasma",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "catalonia-zenit",
+    "source": "catalonia",
+    "name": "Zenit",
+    "description": "Zenit's sdigital platform makes it possible to connect renewable energy producers with local consumers by creating intelligent energy communities that have tools based on AI & Big Data for management and monitoring.",
+    "logo": "",
+    "website": "https://zenitsolar.eu/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/zenit/6029",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "B2B Software",
+      "AI",
+      "Data",
+      "Simulation & Digital Twins",
+      "Cloud & Edge Computing",
+      "Clean Energy",
+      "Smart grid & Distributed networks"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/zenitsolar/",
+      "twitter": "https://twitter.com/zenitsolar",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 10,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-zertifier",
+    "source": "catalonia",
+    "name": "Zertifier",
+    "description": "Zertifier builds Web3 infrastructures that combine IoT, blockchain, smart contracts, and Gaia-X trust frameworks to create verifiable, interoperable, and monetizable data ecosystems. Our solutions go beyond traceability: they enable the tokenization of real-world assets (RWAs), foster regenerative finance (ReFi) models, and unlock new value streams from trusted data spaces.",
+    "logo": "",
+    "website": "https://zertifier.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/girona/zertifier/5706",
+    "location": "Cornellà del Terri, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "B2B Software",
+      "Agriculture",
+      "Edtech",
+      "Food",
+      "Greentech & Environment",
+      "Electronics",
+      "Legaltech",
+      "Energy",
+      "NBS (Nature Based Solutions)",
+      "IoT & Sensors",
+      "Cybersecurity",
+      "Decarbonization",
+      "Foodtech",
+      "Clean Energy",
+      "Smart grid & Distributed networks",
+      "Smart City",
+      "Agritech"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/zertifier",
+      "twitter": "https://twitter.com/zertifier",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 18,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "catalonia-4bluetech",
+    "source": "catalonia",
+    "name": "4BlueTech",
+    "description": "4BlueTech is redefining CO? capture with a patented modular system that absorbs 99.98% CO? from flue gas emissions. Powered by AI-optimized microalgae cultivation, our modular, low-maintenance units enable fast decarbonization + blockchain traceable carbon credit generation. Backed by scientists, investors, and the Catalan & Finnish government, we help industries reach net zero?sustainably and at scale. Contact us to build the future together.",
+    "logo": "",
+    "website": "https://4bluetech.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/4bluetech/7338",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Blue Economy",
+      "DLT/Blockchain",
+      "Decarbonization",
+      "Water cycle technologies",
+      "Catalysis & biocatalysis",
+      "Clean Energy",
+      "Smart City",
+      "Agritech",
+      "Biotechnology"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/4bluetech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 6,
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-kayrros",
+    "source": "indexventures",
+    "name": "Kayrros",
+    "description": "Combining deep sector (energy) and technology (data science, machine learning) expertise to provide new and valuable information for greater transparency in energy markets and operations, Kayrros ambitions to become the European tech champion in business intelligence and analytics.",
+    "logo": "",
+    "website": "http://kayrros.com",
+    "sourceUrl": "https://www.indexventures.com/companies/kayrros/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "Business Applications",
+      "Big Data",
+      "Fintech",
+      "Energy"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-kayrros"
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-05-29",
+        "title": "Predictive Analysis on the Worldwide Energy Sector",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/817331"
+      }
+    ]
+  },
+  {
+    "id": "svangel-base-power-company",
+    "source": "svangel",
+    "name": "Base Power Company",
+    "description": "",
+    "logo": "",
+    "website": "https://www.basepowercompany.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/basepowercompany/",
+      "twitter": "https://x.com/basepowerco",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-base-power"
+    ]
+  },
+  {
+    "id": "svangel-general-matter",
+    "source": "svangel",
+    "name": "General Matter",
+    "description": "",
+    "logo": "",
+    "website": "https://generalmatter.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
   },
   {
     "source": "eic",

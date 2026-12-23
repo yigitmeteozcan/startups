@@ -613,10 +613,12 @@
     "id": "plugandplay-infranergy",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "techstars"
     ],
     "sameAs": [
-      "techstars-infranergy"
+      "techstars-infranergy",
+      "sbir-infranergy"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -1095,7 +1097,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1113,7 +1115,13 @@
     },
     "id": "plugandplay-einride",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "status": "public",
+    "sameAs": [
+      "northzone-einride"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1227,13 +1235,7 @@
         "amountEur": 272500,
         "url": "https://cordis.europa.eu/project/id/861584"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 12,
-      "times": 2.3,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -1812,7 +1814,12 @@
     },
     "id": "plugandplay-bluespace",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-bluespace-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2606,7 +2613,12 @@
     },
     "id": "plugandplay-nodar",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-nodar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3815,10 +3827,12 @@
     "id": "plugandplay-haas-alert",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "techstars"
     ],
     "sameAs": [
-      "techstars-haas-alert"
+      "techstars-haas-alert",
+      "sbir-haas"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -4336,11 +4350,13 @@
     "country": "United States",
     "alsoIn": [
       "cdl",
+      "sbir",
       "techstars"
     ],
     "sameAs": [
       "techstars-leo-aerospace",
-      "cdl-leo-aerospace"
+      "cdl-leo-aerospace",
+      "sbir-leo-aerospace"
     ],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
@@ -4630,7 +4646,12 @@
     },
     "id": "plugandplay-superannotate-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-superannotate"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "superannotate.com"
@@ -6507,10 +6528,12 @@
     "id": "plugandplay-cargo",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-cargo"
+      "yc-cargo",
+      "kima-cargo"
     ],
     "foundersFrom": "yc-cargo",
     "websiteStatus": "ok",
@@ -7362,7 +7385,12 @@
     },
     "id": "plugandplay-polycharge",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-polycharge-america"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -7778,10 +7806,14 @@
     "id": "plugandplay-airbyte",
     "country": "United States",
     "alsoIn": [
+      "kima",
+      "svangel",
       "yc"
     ],
     "sameAs": [
-      "yc-airbyte"
+      "yc-airbyte",
+      "kima-airbyte",
+      "svangel-airbyte"
     ],
     "foundersFrom": "yc-airbyte",
     "websiteStatus": "ok",
@@ -8755,10 +8787,12 @@
     "id": "plugandplay-happyrobot",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "sameAs": [
-      "yc-happyrobot"
+      "yc-happyrobot",
+      "a16z-happyrobot"
     ],
     "foundersFrom": "yc-happyrobot",
     "websiteStatus": "ok",
@@ -9774,10 +9808,12 @@
     "id": "plugandplay-mesodyne",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "techstars"
     ],
     "sameAs": [
-      "techstars-mesodyne"
+      "techstars-mesodyne",
+      "sbir-mesodyne"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -12299,7 +12335,7 @@
       "linkedin": "",
       "twitter": "https://x.com/akippa_official",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/akippa"
     },
     "extra": {
       "city": "Tokyo",
@@ -12312,6 +12348,7 @@
       "jstartup"
     ],
     "sameAs": [
+      "plugandplay-akippa-akippa-com",
       "jstartup-akippa-inc"
     ],
     "websiteStatus": "ok",
@@ -15083,7 +15120,13 @@
     },
     "id": "plugandplay-akippa-akippa-com",
     "country": "Japan",
-    "alsoIn": [],
+    "alsoIn": [
+      "jstartup"
+    ],
+    "sameAs": [
+      "plugandplay-akippa-akippa-co-jp",
+      "jstartup-akippa-inc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q97311712",
@@ -17117,15 +17160,15 @@
     "country": "Japan",
     "alsoIn": [
       "500",
-      "jstartup"
+      "jstartup",
+      "khosla"
     ],
     "sameAs": [
       "500-sakana-ai-kabushiki-kaisha",
-      "jstartup-sakana-ai"
+      "jstartup-sakana-ai",
+      "khosla-sakana"
     ],
     "foundersFrom": "500-sakana-ai-kabushiki-kaisha",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q126691075",
     "founded": 2023,
     "foundedVia": "Wikidata"
@@ -18018,11 +18061,13 @@
     "firstSeen": "2026-12-04",
     "country": "Spain",
     "alsoIn": [
+      "catalonia",
       "sosv"
     ],
     "sameAs": [
       "plugandplay-yplasma-actuators-inc",
-      "sosv-yplasma"
+      "sosv-yplasma",
+      "catalonia-yplasma"
     ],
     "foundersFrom": "sosv-yplasma",
     "websiteStatus": "ok",

@@ -920,11 +920,17 @@
     "id": "yc-stripe",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z",
+      "khosla",
+      "svangel"
     ],
     "founded": 2009,
     "sameAs": [
-      "500-stripe"
+      "500-stripe",
+      "a16z-stripe",
+      "svangel-stripe",
+      "khosla-stripe"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -1104,8 +1110,13 @@
     "acquirer": "Google",
     "acquiredYear": 2013,
     "acquiredSource": "https://www.ycombinator.com/companies/bump",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2009,
+    "sameAs": [
+      "a16z-bump"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1409,8 +1420,13 @@
     "extra": {},
     "id": "yc-mixpanel",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2009,
+    "sameAs": [
+      "a16z-mixpanel"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q25048114"
@@ -2755,9 +2771,16 @@
     "extra": {},
     "id": "yc-airbnb",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2008,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-airbnb",
+      "svangel-airbnb"
+    ],
     "latestNews": {
       "title": "Airbnb’s Amex Travel Deal Puts It Inside a Key Expedia B2B Channel",
       "url": "https://skift.com/2026/10/23/what-the-amex-travel-airbnb-deal-means-for-expedia/",
@@ -3308,7 +3331,12 @@
     },
     "id": "500-twilio",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-twilio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7858039",
@@ -3769,5 +3797,188 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
+  },
+  {
+    "id": "pointnine-clio",
+    "source": "pointnine",
+    "name": "Clio",
+    "description": "Founded in 2008 as a Web-based practice management software for small law firms, Clio is the global leader in legal software, offering an intelligent, AI‑enabled platform for practice management, client intake, billing, and trusted legal research.",
+    "logo": "",
+    "website": "https://www.clio.com",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Vancouver, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2009,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-freeagent",
+    "source": "pointnine",
+    "name": "FreeAgent",
+    "description": "Founded in 2007 in Edinburgh, FreeAgent provides cloud accounting software that helps UK freelancers and small businesses manage invoicing, expenses, payroll, and taxes. FreeAgent was one of Christoph’s first angel investments. The company went public in 2016 and was later acquired by the Royal Bank of Scotland Group.",
+    "logo": "",
+    "website": "http://www.freeagent.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Edinburgh, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2009,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-misterspex",
+    "source": "pointnine",
+    "name": "MisterSpex",
+    "description": "Mister Spex combines a powerful digital platform with a growing network of brick-and-mortar stores to simplify buying eyewear across Europe. Founded in 2007 and listed in Frankfurt since 2021, the Berlin-based company offers eye exams, fittings, and a wide selection of frames, lenses, and contacts.",
+    "logo": "",
+    "website": "http://www.misterspex.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2009,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-momox",
+    "source": "pointnine",
+    "name": "Momox",
+    "description": "Momox (one of Christoph's angel investments before starting P9) is Europe’s leading re-commerce platform for used books, media, and fashion. Founded in 2004 in Berlin, it buys items online at fixed prices and resells them via storefronts like medimops, extending product lifecycles and promoting circular consumption.",
+    "logo": "",
+    "website": "http://www.momox.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2009,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-geosparc",
+    "source": "imec",
+    "name": "Geosparc",
+    "description": "Geosparc couples the innovation of open source with the reliability of a true enterprise-class platform.",
+    "logo": "",
+    "website": "https://www.geosparc.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/geosparc",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services"
+    ],
+    "year": 2009,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   }
 ]

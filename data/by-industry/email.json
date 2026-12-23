@@ -255,10 +255,12 @@
     "country": "United States",
     "acquirer": "LinkedIn",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "sameAs": [
-      "500-rapportive"
+      "500-rapportive",
+      "kima-rapportive"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -889,8 +891,13 @@
     "extra": {},
     "id": "yc-mailwarm",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "kima-mailwarm"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1706,5 +1713,89 @@
     "partner": "Jared Friedman",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "indexventures-intercom",
+    "source": "indexventures",
+    "name": "Intercom",
+    "description": "Developer of a conversational relationship platform designed to create personal connections with customers. The company's platform helps businesses to browse their customers, view their social profiles, and reach out to them, enabling businesses to track and filter customer data and grow their business.",
+    "logo": "",
+    "website": "http://intercom.com",
+    "sourceUrl": "https://www.indexventures.com/companies/intercom/",
+    "location": "Dublin, Ireland",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Saas / Subscription",
+      "Analytics",
+      "Customer Support",
+      "Email"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Des Traynor",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Eoghan McCabe",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ciaran Lee",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "David Barrett",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/intercom"
+    },
+    "extra": {
+      "country": "Ireland"
+    },
+    "country": "Ireland",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-intercom"
+    ],
+    "foundersFrom": "500-intercom",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2018-01-01",
+        "stage": "Series D+",
+        "amountEur": 104227466,
+        "investors": [
+          "Caufield & Byers",
+          "Kleiner Perkins"
+        ],
+        "url": "https://funding.tech.eu/deals/A7DB4254-96F2-4268-CD34-08D91092C887"
+      }
+    ],
+    "wikidata": "Q48965215",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   }
 ]

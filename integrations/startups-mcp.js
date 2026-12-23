@@ -359,6 +359,8 @@ modules["match.js"] = (module, exports, load) => {
     seedcamp: "seedcamp", startmate: "startmate", startupwiseguys: "startup wise ?guys", jstartup: "j-startup|jstartup",
     iterative: "iterative(?: vc)", surge: "peak xv|surge accelerator", astanahub: "astana ?hub|silkway accelerator", platanus: "platanus",
     baobab: "baobab", startupchile: "start-?up chile", villageglobal: "village global", foundersfactory: "founders factory",
+    catalonia: "catalonia(?:n)? startup hub|barcelona (?:&|and) catalonia", sbir: "sbir|sttr", kima: "kima(?: ventures)?", a16z: "a16z(?! speedrun)|andreessen(?: horowitz)?", indexventures: "index ventures",
+    northzone: "northzone", svangel: "sv angel", pointnine: "point ?nine", khosla: "khosla(?: ventures)?", imec: "imec(?:.?istart)?",
     aef: "alibaba (?:hong kong )?entrepreneurs? fund|alibaba hk", zhenfund: "zhen ?fund", miracleplus: "miracle ?plus|yc china", eic: "eic accelerator|european innovation council|sme instrument",
   };
   const ACCELERATOR_NAMES = {
@@ -368,12 +370,14 @@ modules["match.js"] = (module, exports, load) => {
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
     baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
+    catalonia: "Barcelona & Catalonia Startup Hub", sbir: "US SBIR awards", kima: "Kima Ventures", a16z: "Andreessen Horowitz", indexventures: "Index Ventures",
+    northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla Ventures", imec: "imec.istart",
     aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   // Whatever comes in (a link, a form, the API), only known values come out.
   // What a startup's year means: these accelerators publish when it was founded,
   // the others when it joined. SOSV does a bit of both.
-  const yearLabel = (source) => (["speedrun", "ef", "sparklabs"].includes(source) ? "Founded" : source === "sosv" ? "Joined or founded" : "Joined");
+  const yearLabel = (source) => (["speedrun", "ef", "sparklabs"].includes(source) ? "Founded" : source === "sosv" ? "Joined or founded" : source === "sbir" ? "First award" : "Joined");
 
   function clean(t = {}) {
     const arr = (v) => (Array.isArray(v) ? v : []).map(String);
@@ -646,7 +650,7 @@ modules["find.js"] = (module, exports, load) => {
 
   // ── The index file ──────────────────────────────────────────────────────────
   // Rows are arrays (see FIELDS); sources, countries and themes are positions in
-  // the lists at the top, which keeps 31,000 startups under 1 MB on the wire.
+  // the lists at the top, which keeps 39,000 startups under 1 MB on the wire.
   function build(companies) {
     const lists = { sources: [], countries: [], themes: [] };
     const seen = { sources: new Map(), countries: new Map(), themes: new Map() };
@@ -1436,7 +1440,7 @@ const TOOLS = [
   {
     name: 'search_startups',
     title: 'Search startups',
-    description: 'Search over 31,000 startups backed by 32 accelerators worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
+    description: 'Search over 36,000 startups backed by 42 accelerators and funds worldwide, among them Y Combinator, Techstars, 500 Global, Antler, Plug and Play, Entrepreneur First, SOSV, Alchemist, a16z speedrun, Creative Destruction Lab, StartX, Seedcamp, Startmate, SparkLabs, Astana Hub, Baobab Network and İTÜ Çekirdek. Combine words with filters. For "which startups fit this fund", use match_thesis instead.',
     input: {
       query: str('Words that must appear in the name, description, tags or founders, e.g. "payroll" or "Collison"'),
       accelerator: str('One or more, comma-separated: "Y Combinator, Antler"'),

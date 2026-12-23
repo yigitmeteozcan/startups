@@ -325,7 +325,7 @@
       "Hard Tech",
       "Hardware",
       "Health Tech",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2016,
     "program": "YC Summer 2016",
@@ -983,7 +983,7 @@
       "Manufacturing and Robotics",
       "Hard Tech",
       "Small Modular Reactors",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2019,
     "program": "YC Winter 2019",
@@ -1604,7 +1604,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Nanosensors",
       "Health Tech",
@@ -1937,9 +1937,14 @@
     "extra": {},
     "id": "yc-albedo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-albedo-space"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Albedo to loft Clarity to very low orbit in early 2025 - SpaceNews",
@@ -2077,12 +2082,14 @@
     "id": "yc-care-weather",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "founded": 2019,
     "partner": "Aaron Epstein",
     "sameAs": [
-      "cdl-care-weather-technologies"
+      "cdl-care-weather-technologies",
+      "sbir-care-weather-technologies"
     ],
     "latestNews": {
       "title": "YC’s latest Demo Day shows fascinating wagers on healthcare, chip design, AI and more | TechCrunch",
@@ -2345,7 +2352,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Neurotechnology",
       "Health Tech"
@@ -2422,7 +2429,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Hardware"
     ],
@@ -2532,9 +2539,14 @@
     "extra": {},
     "id": "yc-inversion-space",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2021,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "sbir-inversion-space-co"
+    ],
     "latestNews": {
       "title": "Startup raises $44 million to deliver items from space to anywhere on Earth",
       "url": "https://www.axios.com/2024/11/20/inversion-space",
@@ -3076,7 +3088,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Consumer Health Services"
     ],
@@ -3778,7 +3790,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Hardware",
       "SaaS",
@@ -4601,7 +4613,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Machine Learning",
       "Medical Robotics",
@@ -5764,9 +5776,14 @@
     "extra": {},
     "id": "yc-innate",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-innate"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -6954,9 +6971,14 @@
     "extra": {},
     "id": "yc-lightberry",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Garry Tan",
+    "sameAs": [
+      "kima-lightberry"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -9428,9 +9450,14 @@
     },
     "extra": {},
     "id": "yc-viraj-aero",
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Kulveer Taggar",
+    "sameAs": [
+      "kima-viraj-aero"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@viraj-aero.com"
@@ -11590,7 +11617,12 @@
     },
     "id": "sosv-mesh",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-mesh-plus-plus"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@meshplusplus.com"
@@ -11728,10 +11760,12 @@
     "id": "sosv-labrador-systems",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "sameAs": [
-      "cdl-labrador-systems"
+      "cdl-labrador-systems",
+      "sbir-labrador-systems"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -12310,7 +12344,12 @@
     },
     "id": "sosv-cleanrobotics",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-cleanrobotics"
+    ]
   },
   {
     "source": "sosv",
@@ -12436,7 +12475,12 @@
     },
     "id": "sosv-bitome-inc",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-bitome"
+    ]
   },
   {
     "source": "sosv",
@@ -14234,7 +14278,12 @@
     },
     "id": "sosv-strados-labs",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-strados-labs"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14298,7 +14347,12 @@
     },
     "id": "sosv-flow-neuroscience",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-flow-neuroscience"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15912,7 +15966,12 @@
     },
     "id": "sosv-dispatch",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-dispatch"
+    ]
   },
   {
     "source": "sosv",
@@ -16111,7 +16170,12 @@
     },
     "id": "sosv-vertiq",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-iqinetics-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -16365,10 +16429,12 @@
     "id": "sosv-opentrons",
     "country": "United States",
     "alsoIn": [
+      "khosla",
       "yc"
     ],
     "sameAs": [
-      "yc-opentrons"
+      "yc-opentrons",
+      "khosla-opentrons"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",

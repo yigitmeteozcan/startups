@@ -20,7 +20,23 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ben Uretsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Moisey Uretsky",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mitch Wainer",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/digitalocean",
       "twitter": "https://twitter.com/digitalocean",
@@ -34,7 +50,13 @@
     },
     "id": "techstars-digitalocean",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-digitalocean"
+    ],
+    "foundersFrom": "a16z-digitalocean",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q17052116",
@@ -206,7 +228,12 @@
     },
     "id": "techstars-rasa",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-rasa"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -337,7 +364,12 @@
     },
     "id": "techstars-cutover",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-cutover"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1681,7 +1713,12 @@
     },
     "id": "techstars-codspeed",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-codspeed"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@codspeed.io"
@@ -2584,7 +2621,12 @@
     },
     "id": "techstars-systellar-space",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-systellar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@systellar-space.com"
@@ -3037,7 +3079,12 @@
     },
     "id": "techstars-tether-ev",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-tether"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "general@tetherev.io"
@@ -4182,7 +4229,12 @@
     },
     "id": "techstars-cloud-66",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-cloud-66"
+    ],
     "rounds": [
       {
         "date": "2014-09-01",

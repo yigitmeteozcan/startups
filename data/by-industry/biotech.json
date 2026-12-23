@@ -48,8 +48,13 @@
     "extra": {},
     "id": "yc-science-exchange",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2011,
+    "sameAs": [
+      "indexventures-science-exchange"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q7433515",
@@ -109,8 +114,15 @@
     "extra": {},
     "id": "yc-benchling",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "a16z-benchling",
+      "svangel-benchling"
+    ],
     "latestNews": {
       "title": "He Left MIT At 22 To Solve A Problem Investors Didn’t Get. Now His Company Is Worth $6 Billion",
       "url": "https://www.forbes.com/sites/stevenli1/2022/03/21/he-left-mit-at-22-to-solve-a-problem-investors-didnt-get-now-his-company-is-worth-6-billion/",
@@ -588,7 +600,7 @@
     "tags": [
       "Healthcare",
       "Diagnostics",
-      "Medical Devices",
+      "Medical devices",
       "Biotech"
     ],
     "year": 2015,
@@ -817,11 +829,13 @@
     "id": "yc-opentrons",
     "country": "United States",
     "alsoIn": [
+      "khosla",
       "sosv"
     ],
     "founded": 2014,
     "sameAs": [
-      "sosv-opentrons"
+      "sosv-opentrons",
+      "khosla-opentrons"
     ],
     "latestNews": {
       "title": "Exclusive: Opentrons Labworks raises $40M Series E",
@@ -3063,9 +3077,14 @@
     "extra": {},
     "id": "yc-living-carbon",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "sbir-living-carbon"
+    ],
     "latestNews": {
       "title": "Living Carbon Announces Agreement with Microsoft for 1.4 Million Tonnes of Carbon Removal from Reforestation of Former Mine Lands in Appalachia",
       "url": "https://finance.yahoo.com/news/living-carbon-announces-agreement-microsoft-120000460.html",
@@ -3206,9 +3225,14 @@
     "extra": {},
     "id": "yc-ansa-biotechnologies",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2018,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "sbir-ansa-biotechnologies"
+    ],
     "latestNews": {
       "title": "Ansa Biotechnologies Closes $71.5M Series C Round to Scale DNA Synthesis",
       "url": "https://www.genomeweb.com/business-news/financial/financing/gnw-ansa-biotechnologies-series-c-20261118/",
@@ -4524,7 +4548,7 @@
       "Healthcare",
       "Drug Discovery and Delivery",
       "Health Tech",
-      "Medical Devices",
+      "Medical devices",
       "Biotech"
     ],
     "year": 2021,
@@ -5580,7 +5604,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Neurotechnology",
       "Biotech"
     ],
@@ -5776,7 +5800,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Health Tech",
       "Biotech"
     ],
@@ -8840,7 +8864,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Biotech"
     ],
     "year": 2025,
@@ -8883,8 +8907,15 @@
     "id": "yc-valkai",
     "firstSeen": "2026-12-10",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "indexventures"
+    ],
     "partner": "Harj Taggar",
+    "sameAs": [
+      "a16z-valkai",
+      "indexventures-valkai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@valkai.com"
@@ -10894,7 +10925,7 @@
     "name": "Frontier Bio",
     "description": "Creating Replacement Blood Vessels",
     "logo": "",
-    "website": "",
+    "website": "http://www.frontierbio.com",
     "location": "Hayward, CA, USA",
     "region": "",
     "subregion": "",
@@ -10956,8 +10987,18 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "sbir",
+      "startx"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "startx-frontier-bio",
+      "sbir-frontier-bio"
+    ],
+    "websiteFrom": "startx-frontier-bio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "alchemist-bigomics-analytics",
@@ -11586,8 +11627,13 @@
     },
     "id": "plugandplay-guardant-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "khosla-guardant-health"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q53308751",
@@ -13309,14 +13355,14 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/freenome",
-      "twitter": "",
+      "twitter": "https://twitter.com/freenome?lang=en",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/freenome"
     },
@@ -13325,8 +13371,14 @@
     },
     "id": "startx-freenome-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "public",
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-freenome"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -13356,7 +13408,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Bennett",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Zhipeng Liang",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Julia Schachenhofer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jonathan Morrison",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Church",
+        "role": "Advisor",
+        "linkedin": ""
+      },
+      {
+        "name": "Jennifer Doudna",
+        "role": "Investor",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -13367,9 +13450,17 @@
       "country": ""
     },
     "id": "startx-frontier-bio",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "alchemist",
+      "sbir"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "alchemist-frontier-bio",
+      "sbir-frontier-bio"
+    ],
+    "foundersFrom": "alchemist-frontier-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13725,8 +13816,13 @@
     },
     "id": "startx-inflammatix-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "khosla-inflammatix"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "fda",
@@ -13824,8 +13920,13 @@
     },
     "id": "startx-karius",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "khosla-karius"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -22972,7 +23073,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/gate2brain/about/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -22992,9 +23093,14 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "id": "eic-gate2brain",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "catalonia-gate2brain"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@gate2brain.com",
@@ -23692,7 +23798,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/inbrain-neuroelectronics/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -23712,9 +23818,14 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "id": "eic-inbrain-neuroelectronics",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "catalonia-inbrain"
+    ],
     "rounds": [
       {
         "date": "2025-05-06",
@@ -26790,9 +26901,14 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "id": "eic-integra-therapeutics",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "catalonia-integra-therapeutics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -27006,9 +27122,10 @@
     "founders": [],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://twitter.com/connectathx?lang=ca",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "person": "https://www.linkedin.com/in/fabregajordi/?originalSubdomain=es"
     },
     "extra": {
       "city": "Barcelona",
@@ -27025,9 +27142,14 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "id": "eic-connecta-therapeutics",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "catalonia-connecta-therapeutics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -28917,12 +29039,14 @@
     "country": "France",
     "alsoIn": [
       "ef",
+      "kima",
       "plugandplay"
     ],
     "id": "eic-spore-biotechnologies",
     "sameAs": [
       "ef-spore-bio",
-      "plugandplay-spore-biotechnologies"
+      "plugandplay-spore-biotechnologies",
+      "kima-spore-bio"
     ],
     "foundersFrom": "ef-spore-bio",
     "websiteStatus": "ok",

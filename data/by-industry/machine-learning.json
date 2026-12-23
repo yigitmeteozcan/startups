@@ -304,8 +304,13 @@
     "acquirer": "General Motors",
     "acquiredYear": 2016,
     "acquiredSource": "https://www.ycombinator.com/companies/cruise",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "svangel-cruise"
+    ],
     "latestNews": {
       "title": "Cruise's CEO says self-driving cars will soon take over roads | Fortune",
       "url": "https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/",
@@ -794,8 +799,13 @@
     "extra": {},
     "id": "yc-pachyderm",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "sbir-pachyderm"
+    ],
     "latestNews": {
       "title": "HPE acquires Pachyderm to boost AI dev | VentureBeat",
       "url": "https://venturebeat.com/ai/hpe-acquires-pachyderm-to-boost-ai-dev/",
@@ -1048,8 +1058,13 @@
     "extra": {},
     "id": "yc-sigopt",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "a16z-sigopt"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "sigopt.org"
@@ -1066,7 +1081,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Machine Learning",
       "Computer Vision",
       "Open Source"
@@ -1432,8 +1447,13 @@
     "extra": {},
     "id": "yc-crowdai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "sbir-crowdai"
+    ],
     "latestNews": {
       "title": "Saab completes acquisition of CrowdAI in the U.S.",
       "url": "https://www.saab.com/markets/united-states/us-newsroom/news-and-press-releases/2023/saab-completes-acquisition-of-crowdai-in-the-u.s",
@@ -1491,9 +1511,14 @@
     "extra": {},
     "id": "yc-scale-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2016,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "indexventures-scale"
+    ],
     "openRoles": 6,
     "latestNews": {
       "title": "NVIDIA's new, open Nemotron 3.5 Super VL with post-training beats Claude Opus 5, GPT-6.1 Sol on specialized task benchmarks",
@@ -1908,9 +1933,16 @@
     "extra": {},
     "id": "yc-flock-safety",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2017,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-flock",
+      "svangel-flock-safety"
+    ],
     "latestNews": {
       "title": "Accelerating Innovation: Flock Secures $275 Million to Advance Crime-Solving Technology",
       "url": "https://www.flocksafety.com/articles/flock-safety-secures-major-funding",
@@ -2999,8 +3031,13 @@
     "extra": {},
     "id": "yc-spate",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "kima-spate"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3257,7 +3294,7 @@
       "Legal",
       "Machine Learning",
       "SaaS",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2019,
     "program": "YC Winter 2019",
@@ -3865,7 +3902,12 @@
     "extra": {},
     "id": "yc-deepnote",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-deepnote"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Deepnote raises $20M for its collaborative data science notebooks – TechCrunch",
@@ -4213,9 +4255,14 @@
     "extra": {},
     "id": "yc-replicate",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-replicate"
+    ],
     "latestNews": {
       "title": "Replicate Raises $40 Million For Its Library Of Open Source AI Models",
       "url": "https://www.forbes.com/sites/rashishrivastava/2023/12/05/replicate-raises-40-million-for-its-library-of-open-source-ai-models/?sh=de345433eee4",
@@ -5183,9 +5230,14 @@
     "extra": {},
     "id": "yc-humanloop",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2020,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "indexventures-humanloop"
+    ],
     "latestNews": {
       "title": "How our AI Startup Grew 60x After a Pivot | Raza Habib, Jordan Burgess of Humanloop - YouTube",
       "url": "https://www.youtube.com/watch?v=TlUZrm2jlCw",
@@ -5441,12 +5493,14 @@
     "id": "yc-taktile",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "plugandplay"
     ],
     "founded": 2020,
     "partner": "Harj Taggar",
     "sameAs": [
-      "plugandplay-taktile"
+      "plugandplay-taktile",
+      "indexventures-taktile"
     ],
     "openRoles": 6,
     "latestNews": {
@@ -7791,7 +7845,7 @@
       "Healthcare",
       "Diagnostics",
       "Machine Learning",
-      "Medical Devices",
+      "Medical devices",
       "Digital health"
     ],
     "year": 2022,
@@ -8500,7 +8554,7 @@
     "tags": [
       "Legal",
       "Machine Learning",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2022,
     "program": "YC Winter 2022",
@@ -9159,9 +9213,14 @@
     "extra": {},
     "id": "yc-spade",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "a16z-spade"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Spade raises $40M for transaction data enrichment",
@@ -11651,7 +11710,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Machine Learning",
       "Medical Robotics",
@@ -13233,9 +13292,14 @@
     "extra": {},
     "id": "yc-metreecs",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-metreecs"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -14551,9 +14615,14 @@
     "extra": {},
     "id": "yc-brickanta",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "founded": 2025,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "northzone-brickanta"
+    ],
     "openRoles": 20,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",

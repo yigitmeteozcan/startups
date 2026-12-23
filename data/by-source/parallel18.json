@@ -3808,10 +3808,12 @@
     "id": "parallel18-chui-true-face-ai",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "sbir"
     ],
     "sameAs": [
-      "500-chui"
+      "500-chui",
+      "sbir-214-technologies"
     ],
     "foundersFrom": "500-chui",
     "websiteStatus": "ok",
@@ -4041,8 +4043,13 @@
       "country": ""
     },
     "id": "parallel18-cleancult",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-cleancult"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13102,10 +13109,12 @@
     "id": "parallel18-outsite",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "sameAs": [
-      "500-outsite"
+      "500-outsite",
+      "kima-outsite"
     ],
     "foundersFrom": "500-outsite",
     "websiteStatus": "ok",
@@ -17919,7 +17928,7 @@
   {
     "source": "parallel18",
     "name": "Transparent",
-    "description": "",
+    "description": "Transparent provides data analytics and intelligence on all forms of short-term rentals for the global travel, tourism and hospitality industry. Transparent captures comprehensive data from leading online rental marketplaces, providing hotels, online travel sellers, destinations, investors and market research firms with market sizing and measurement, competitive benchmarking, pricing, forecasting and economic analysis of the growing short-term rental industry.",
     "logo": "",
     "website": "https://seetransparent.com/en/",
     "sourceUrl": "https://parallel18.com/startup-directory/",
@@ -17951,11 +17960,16 @@
     },
     "id": "parallel18-transparent",
     "status": "acquired",
-    "country": "",
+    "country": "United States",
     "acquirer": "Lighthouse (OTA Insight)",
     "acquiredYear": 2022,
     "acquiredSource": "https://www.mylighthouse.com/resources/blog/lighthouse-acquires-transparent",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-transparent"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mylighthouse.com"
@@ -18183,10 +18197,35 @@
       "country": ""
     },
     "id": "parallel18-turbulent-hydro",
-    "country": "",
-    "alsoIn": [],
+    "country": "Belgium",
+    "alsoIn": [
+      "eic",
+      "imec"
+    ],
+    "sameAs": [
+      "imec-turbulent",
+      "eic-turbulent"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2020-07-29",
+        "title": "CREATing cOmmunity eneRgy Systems",
+        "step": "Horizon 2020",
+        "amountEur": 133875,
+        "url": "https://cordis.europa.eu/project/id/957815"
+      },
+      {
+        "kind": "eu",
+        "date": "2020-04-17",
+        "title": "Accelerating Water Smartness in Coastal Europe",
+        "step": "Horizon 2020",
+        "amountEur": 131381,
+        "url": "https://cordis.europa.eu/project/id/869171"
+      }
+    ]
   },
   {
     "source": "parallel18",

@@ -1255,7 +1255,7 @@
     "tags": [
       "Healthcare",
       "Diagnostics",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2017,
     "program": "YC Winter 2017",
@@ -4428,12 +4428,14 @@
     "id": "yc-buro-de-ingresos",
     "country": "Mexico",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "founded": 2026,
     "partner": "Harj Taggar",
     "sameAs": [
-      "500-palenca-vech"
+      "500-palenca-vech",
+      "kima-palenca"
     ],
     "latestNews": {
       "title": "Experian backs LatAm income verification startup Palenca",
@@ -5121,7 +5123,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Mental Health Tech",
       "Neurotechnology"
     ],
@@ -6928,7 +6930,12 @@
     },
     "id": "500-cheaf",
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-cheaf"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9631,10 +9638,12 @@
     "id": "500-palenca-vech",
     "country": "Mexico",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-buro-de-ingresos"
+      "yc-buro-de-ingresos",
+      "kima-palenca"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -10711,7 +10720,12 @@
     },
     "id": "500-vioo",
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-vioo"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "vioo.com.mx"
@@ -14101,5 +14115,206 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "kima-cheaf",
+    "source": "kima",
+    "name": "Cheaf",
+    "description": "Cheaf is a platform that helps reduce food waste by offering discounted surprise food packages from local restaurants, promoting sustainability and social impact.",
+    "logo": "",
+    "website": "http://cheaf.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kim Durand",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cheaf",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-cheaf"
+    ],
+    "foundersFrom": "500-cheaf",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-lapieza",
+    "source": "kima",
+    "name": "LaPieza",
+    "description": "LaPieza.io is a native, highly integrated, unbiased platform that allows companies to reach thousands of qualified candidates across hundreds of platforms with just a few clicks.",
+    "logo": "",
+    "website": "http://lapieza.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-palenca",
+    "source": "kima",
+    "name": "Palenca",
+    "description": "Payroll API for LatAm",
+    "logo": "",
+    "website": "http://palenca.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "José Carlos Aguilar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pepejcar/",
+        "bio": "Co-founder & CEO @ Buró de Ingresos",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d95608c94750ae31ca1b07753510b403ecaab53a.jpg"
+      },
+      {
+        "name": "Pierre Delarroqua",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/delarroqua",
+        "bio": "Co-founder @ Buró de Ingresos. Previously Data Scientist @ Uber.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e2fd961b02c92870df540a46a634aef5454b9cff.jpg"
+      },
+      {
+        "name": "Antoine Nguyen Hong Duc",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antoinenguyenhd/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/01a4e4901ed70315cf09805a0c10c2ad29654ba1.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bur%C3%B3-de-ingresos",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": [
+      "500",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-buro-de-ingresos",
+      "500-palenca-vech"
+    ],
+    "foundersFrom": "yc-buro-de-ingresos",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-vioo",
+    "source": "kima",
+    "name": "Vioo",
+    "description": "Marketplace B2B for visual contant on-demand",
+    "logo": "",
+    "website": "http://vioo.mx",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Nicolas Carayon",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vioomexico/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-vioo"
+    ],
+    "foundersFrom": "500-vioo",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "vioo.com.mx"
   }
 ]

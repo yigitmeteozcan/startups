@@ -75,7 +75,7 @@ const RISE = {
 const rises = (x) => ({ id: x.id, country: x.country, text: line(`${x.company}${x.country ? ` from ${from(x.country)}` : ''} ${RISE[x.signals[0].kind](x.signals[0])}`) });
 const mover = (today) => (x) => ({ type: 'mover', date: today, country: '', count: 1, text: x.text, url: `startup.html?id=${encodeURIComponent(x.id)}` });
 
-function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, game = null, growth = null, labels = {}, now = new Date() }) {
+function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, growth = null, labels = {}, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - DAYS * 86400000);
   const label = (s) => labels[s] || s;
@@ -148,8 +148,6 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     (M.downloads || []).filter((x) => x.percent >= 20 && x.week >= 2000).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company}’s “${x.package}” is installed ${x.percent}% more this week on npm`) })),
     (M.hiring || []).filter((x) => x.roles >= 3).slice(0, 4).map(hires),
   )).map(mover(today));
-  const five = game && game.days && game.days[today];
-  const quiz = five ? [{ type: 'play', date: today, country: '', count: 1, text: `${five[1].year}: “${five[1].text}.” Would you have backed it?`, url: 'play.html' }] : [];
 
   const sum = recent.reduce((n, r) => n + (r.amountEur || 0), 0);
   const total = recent.length ? [{ type: 'total', date: today, country: '', count: recent.length, text: `${recent.length} rounds in Europe, ${euros(sum)} raised in seven days`, url: 'funding.html?period=7&sort=amount' }] : [];
@@ -164,7 +162,6 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
   const items = [];
   if (added.length || funded.length || upcoming.length) {
     while (items.length < MAX_ITEMS && queues.some((q) => q.length)) for (const q of queues) if (q.length) items.push(q.shift());
-    items.splice(2, 0, ...quiz);
     items.splice(5, 0, ...total);
     items.splice(8, 0, ...morning);
     // In January people still look back at the year that is over.
@@ -281,7 +278,7 @@ function writeLive(dataDir, input) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')); } catch (_) { return fallback; } };
   const stats = input.growth ? null : read('stats.json', null); // between two builds
   if (stats && stats.growth) input = { ...input, growth: lately(stats.growth, stats.startups) };
-  input = { launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), movers: read('movers.json', null), game: read('game.json', null), ...input };
+  input = { launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), movers: read('movers.json', null), ...input };
   const live = buildLive(input);
   if ((input.rounds || []).length) fs.writeFileSync(path.join(dataDir, 'funding.xml'), toFundingFeed(input.rounds, input));
   fs.writeFileSync(path.join(dataDir, 'live.json'), `${JSON.stringify(live, null, 1)}\n`);

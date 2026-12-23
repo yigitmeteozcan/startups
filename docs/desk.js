@@ -74,7 +74,7 @@
   const GROUPS = [
     ["Find startups", ["./", "projects.html", "alumni.html", "parks.html", "thesis.html"]],
     ["See what moves", ["today.html", "raise.html", "funding.html", "movers.html", "investors.html", "trends.html"]],
-    ["Save time", ["check.html", "scout.html", "events.html", "play.html"]],
+    ["Save time", ["check.html", "scout.html", "events.html"]],
   ];
   let inside = null;
   function showInside() {
@@ -161,7 +161,6 @@
     ["Your saved startups", "./?list=saved", "saved shortlist list starred favourites mine"],
     ["New startups this month", "./?isNew=1", "new latest recent added month"],
     ["Movers: stars, downloads, Hacker News, FDA, hiring", "movers.html", "movers moving trending hot github stars npm downloads hugging face models hacker news hiring jobs fda clearance clinical trials momentum growth signals traction"],
-    ["Would you have backed it? Five startups a day", "play.html", "play game quiz daily five backed pass unicorn guess streak fun"],
     ["Online sheet: a list as a link, or in Google Sheets", "sheet.html", "online sheet google sheets excel table link share export spreadsheet live formula importdata"],
     ["Check a list: who raised, who closed", "check.html", "check paste list pipeline portfolio csv sheet excel upload import bulk names websites enrich compare moved raised closed acquired demo day"],
     ["Raise radar: who raises next", "raise.html", "raise radar next round soon fundraising predict likely"],

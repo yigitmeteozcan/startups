@@ -1152,11 +1152,13 @@
     "id": "startx-ambient",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "yc-ambient-ai"
+      "yc-ambient-ai",
+      "a16z-ambient-ai"
     ],
     "foundersFrom": "yc-ambient-ai",
     "websiteStatus": "ok",
@@ -6852,12 +6854,14 @@
     "country": "United States",
     "alsoIn": [
       "cdl",
+      "indexventures",
       "plugandplay"
     ],
     "tagsVia": "description",
     "sameAs": [
       "plugandplay-crossing-minds-inc",
-      "cdl-crossing-minds"
+      "cdl-crossing-minds",
+      "indexventures-crossing-minds"
     ]
   },
   {
@@ -8410,7 +8414,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ecoproto",
-      "twitter": "",
+      "twitter": "https://twitter.com/Eco",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8419,8 +8423,13 @@
     },
     "id": "startx-eco",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-eco"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -8977,7 +8986,7 @@
   {
     "source": "startx",
     "name": "Empo Health",
-    "description": "",
+    "description": "Working on “Feasibility of Automated Computer Vision Analysis of Diabetic Foot Complication Images from an At-Home Non-Intrusive Imaging Mat” with a research award from NSF (Phase I, 2021).",
     "logo": "https://startx.com/system/companies/logos/000/001/076/medium/Temporary_Logo.png?1670258592",
     "website": "https://empo.health",
     "sourceUrl": "https://startx.com/companies",
@@ -9008,11 +9017,15 @@
     },
     "id": "startx-empo-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-empo-health"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "empohealth.com",
-    "countryVia": "grant",
     "milestones": [
       {
         "kind": "grant",
@@ -10662,7 +10675,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Erickson",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nikhil Handigol",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Brandon Heller",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Peyman Kazemian",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/forward-networks",
       "twitter": "https://x.com/forwardnetworks",
@@ -10674,8 +10708,14 @@
     },
     "id": "startx-forward-networks",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-forward"
+    ],
+    "foundersFrom": "a16z-forward",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -10807,14 +10847,14 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/freenome",
-      "twitter": "",
+      "twitter": "https://twitter.com/freenome?lang=en",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/freenome"
     },
@@ -10823,8 +10863,14 @@
     },
     "id": "startx-freenome-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "public",
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-freenome"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -10854,7 +10900,38 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Eric Bennett",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Zhipeng Liang",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Julia Schachenhofer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jonathan Morrison",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "George Church",
+        "role": "Advisor",
+        "linkedin": ""
+      },
+      {
+        "name": "Jennifer Doudna",
+        "role": "Investor",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -10865,9 +10942,17 @@
       "country": ""
     },
     "id": "startx-frontier-bio",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "alchemist",
+      "sbir"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "alchemist-frontier-bio",
+      "sbir-frontier-bio"
+    ],
+    "foundersFrom": "alchemist-frontier-bio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -11360,9 +11445,14 @@
       "country": ""
     },
     "id": "startx-gecko-materials",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "sbir"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "sbir-gecko-materials"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -11495,9 +11585,14 @@
       "country": ""
     },
     "id": "startx-general-radar-corp",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "sbir"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "sbir-general-radar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "genrad.com",
@@ -13296,12 +13391,16 @@
       "country": ""
     },
     "id": "startx-hinlab-inc",
-    "country": "France",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "kima"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "kima-hinlab"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "fda",
     "milestones": [
       {
         "kind": "fda",
@@ -14343,8 +14442,13 @@
     },
     "id": "startx-inflammatix-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "khosla-inflammatix"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "fda",
@@ -15135,8 +15239,13 @@
     },
     "id": "startx-karius",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "khosla-karius"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -16986,7 +17095,7 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -17001,8 +17110,14 @@
       "country": ""
     },
     "id": "startx-loki-studios",
-    "country": "",
-    "alsoIn": [],
+    "country": "United Kingdom",
+    "alsoIn": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "northzone-videoplaza"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20738,11 +20853,13 @@
     "id": "startx-nova-credit",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "yc"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "yc-nova-credit"
+      "yc-nova-credit",
+      "indexventures-nova-credit"
     ],
     "foundersFrom": "yc-nova-credit",
     "websiteStatus": "ok",
@@ -22775,8 +22892,15 @@
       "country": ""
     },
     "id": "startx-patreon",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "indexventures",
+      "svangel"
+    ],
+    "sameAs": [
+      "indexventures-patreon",
+      "svangel-patreon"
+    ]
   },
   {
     "source": "startx",
@@ -24122,11 +24246,13 @@
     "id": "startx-predictionio",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "500-predictionio"
+      "500-predictionio",
+      "kima-predictionio"
     ],
     "foundersFrom": "500-predictionio"
   },
@@ -24590,11 +24716,13 @@
     "id": "startx-protocol-labs",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "yc-protocol-labs"
+      "yc-protocol-labs",
+      "a16z-protocol-labs"
     ],
     "foundersFrom": "yc-protocol-labs",
     "websiteStatus": "moved",
@@ -27301,7 +27429,7 @@
   {
     "source": "startx",
     "name": "SeaDrone Inc.",
-    "description": "",
+    "description": "Working on “Autonomous and permanently deployed ship hull inspection and cleaning vehicle” with a research award from NSF (Phase I, 2021).",
     "logo": "https://startx.com/system/companies/logos/000/000/451/medium/seadrone.png?1554512064",
     "website": "http://www.seadronepro.com",
     "sourceUrl": "https://startx.com/companies",
@@ -27329,8 +27457,13 @@
       "country": ""
     },
     "id": "startx-seadrone-inc",
-    "country": "",
-    "alsoIn": []
+    "country": "United States",
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-orobotix"
+    ]
   },
   {
     "source": "startx",
@@ -27669,10 +27802,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Naftali Harris",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Maxwell Blumenfeld",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sentilink",
-      "twitter": "",
+      "twitter": "https://twitter.com/sentilink?lang=en",
       "facebook": "",
       "crunchbase": ""
     },
@@ -27681,8 +27825,14 @@
     },
     "id": "startx-sentilink",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-sentilink"
+    ],
+    "foundersFrom": "a16z-sentilink",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -28936,9 +29086,20 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Quinn Slack",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Beyang Liu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sourcegraph/",
       "twitter": "https://x.com/Sourcegraph",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/sourcegraph"
@@ -28949,12 +29110,15 @@
     "id": "startx-sourcegraph",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "plugandplay-sourcegraph"
+      "plugandplay-sourcegraph",
+      "a16z-sourcegraph"
     ],
+    "foundersFrom": "a16z-sourcegraph",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q108106907",
@@ -30593,9 +30757,14 @@
       "country": ""
     },
     "id": "startx-tangram-vision",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "sbir"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "sbir-tangram-robotics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -32350,11 +32519,15 @@
     },
     "id": "startx-twentyeight-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "kima-twentyeight"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startx",
@@ -32406,14 +32579,14 @@
     "programSlugs": [
       "startx"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/6452735",
+      "twitter": "http://twitter.com/unifyid",
       "facebook": "",
       "crunchbase": ""
     },
@@ -32422,7 +32595,13 @@
     },
     "id": "startx-unifyid",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "a16z-unifyid"
+    ]
   },
   {
     "source": "startx",

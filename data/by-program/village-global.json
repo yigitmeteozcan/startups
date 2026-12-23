@@ -45,7 +45,14 @@
     },
     "id": "villageglobal-applied-intuition",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
+    "sameAs": [
+      "a16z-applied-intuition",
+      "svangel-applied-intuition"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -83,8 +90,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/socketinc/",
+      "twitter": "https://twitter.com/SocketSecurity",
       "facebook": "",
       "crunchbase": ""
     },
@@ -93,7 +100,12 @@
     },
     "id": "villageglobal-socket",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-socket"
+    ]
   },
   {
     "source": "villageglobal",
@@ -226,8 +238,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hadrianautomation/",
+      "twitter": "https://twitter.com/HadrianSpace",
       "facebook": "",
       "crunchbase": ""
     },
@@ -236,7 +248,12 @@
     },
     "id": "villageglobal-hadrian-automation",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-hadrian"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -278,7 +295,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/apex-spacecraft",
-      "twitter": "",
+      "twitter": "https://twitter.com/apexspacecraft",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/apex-space"
     },
@@ -287,11 +304,17 @@
     },
     "id": "villageglobal-apex-space",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-apex-technology",
+      "a16z-apex-space"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142125152",
-    "countryVia": "Wikidata",
     "founded": 2022,
     "foundedVia": "Wikidata"
   },
@@ -454,7 +477,12 @@
     },
     "id": "villageglobal-sardine",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-sardine"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -494,8 +522,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/features-and-labels/",
+      "twitter": "https://twitter.com/FAL",
       "facebook": "",
       "crunchbase": ""
     },
@@ -504,7 +532,12 @@
     },
     "id": "villageglobal-fal",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-fal"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -605,8 +638,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/airspace-intelligence/",
+      "twitter": "https://twitter.com/AirSpaceIntel",
       "facebook": "",
       "crunchbase": ""
     },
@@ -615,7 +648,12 @@
     },
     "id": "villageglobal-asi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-asi"
+    ]
   },
   {
     "source": "villageglobal",
@@ -737,10 +775,26 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Santiago Suarez",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Vallejo",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Elmer Ortega",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/addicol/",
+      "twitter": "https://twitter.com/Addi_col",
       "facebook": "",
       "crunchbase": ""
     },
@@ -749,7 +803,13 @@
     },
     "id": "villageglobal-addi",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-addi"
+    ],
+    "foundersFrom": "a16z-addi",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -815,10 +875,26 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Jonathon Barkl",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Chelsea Border",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Scott Fitsimones",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/airgarage",
+      "twitter": "https://twitter.com/airgarageinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -827,7 +903,13 @@
     },
     "id": "villageglobal-airgarage",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-airgarage"
+    ],
+    "foundersFrom": "a16z-airgarage",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1059,8 +1141,13 @@
       "country": ""
     },
     "id": "villageglobal-berry-street",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-berry-street"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1335,10 +1422,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Bob Moore",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Buck Ryan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/getcrossbeam",
+      "twitter": "https://twitter.com/crossbeam",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/crossbeam-systems"
     },
@@ -1347,7 +1445,13 @@
     },
     "id": "villageglobal-crossbeam",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-crossbeam"
+    ],
+    "foundersFrom": "a16z-crossbeam",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q5188509",
@@ -1407,10 +1511,12 @@
     "id": "villageglobal-epsilon3",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "yc"
     ],
     "sameAs": [
-      "yc-epsilon3"
+      "yc-epsilon3",
+      "sbir-epsilon3"
     ],
     "foundersFrom": "yc-epsilon3",
     "websiteStatus": "ok",
@@ -1772,7 +1878,12 @@
     },
     "id": "villageglobal-loyal",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-loyal"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "loyal.com",
@@ -1815,7 +1926,12 @@
     },
     "id": "villageglobal-microagi",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-microagi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -1873,7 +1989,12 @@
     },
     "id": "villageglobal-odyssey",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-odyssey"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -2000,10 +2121,14 @@
     "id": "villageglobal-pave",
     "country": "United States",
     "alsoIn": [
+      "a16z",
+      "indexventures",
       "yc"
     ],
     "sameAs": [
-      "yc-pave-pave-com"
+      "yc-pave-pave-com",
+      "a16z-pave",
+      "indexventures-pave"
     ],
     "foundersFrom": "yc-pave-pave-com",
     "websiteStatus": "ok",

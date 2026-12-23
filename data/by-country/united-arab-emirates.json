@@ -1090,8 +1090,13 @@
     "extra": {},
     "id": "yc-mailwarm",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "kima-mailwarm"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2061,7 +2066,7 @@
     "programSlugs": [
       "antler"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2077,7 +2082,13 @@
     },
     "id": "antler-deliverect",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "imec"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "imec-deliverect"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -2859,8 +2870,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anyroad",
+      "twitter": "https://twitter.com/anyroad",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2869,7 +2880,12 @@
     },
     "id": "500-anyroad",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-anyroad"
+    ]
   },
   {
     "source": "500",
@@ -8294,5 +8310,163 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@zypl.ai"
+  },
+  {
+    "id": "kima-revibe",
+    "source": "kima",
+    "name": "Revibe",
+    "description": "The leading marketplace for refurbished devices in MENA",
+    "logo": "",
+    "website": "http://revibe.me",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Arab Emirates"
+    },
+    "country": "United Arab Emirates",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-anyroad",
+    "source": "a16z",
+    "name": "AnyRoad",
+    "description": "Developer of an experience relationship management platform designed to optimize the effectiveness of offline branded experiences. The company's cloud-based platform integrates into CRM, loyalty, ERP, and POS systems to determine how experiences build loyalty, increase brand perception, and increase revenue, enabling global brands to measure, scale, and implement experiential marketing campaigns properly.",
+    "logo": "",
+    "website": "https://anyroad.com",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jonathan Yaffe",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Yaffe",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/anyroad",
+      "twitter": "https://twitter.com/anyroad",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Arab Emirates",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-anyroad"
+    ],
+    "foundersFrom": "500-anyroad"
+  },
+  {
+    "id": "northzone-lorum",
+    "source": "northzone",
+    "name": "Lorum",
+    "description": "",
+    "logo": "",
+    "website": "https://www.lorum.com/",
+    "sourceUrl": "https://northzone.com/portfolio/lorum",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Arab Emirates"
+    },
+    "country": "United Arab Emirates",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-qlub",
+    "source": "pointnine",
+    "name": "Qlub",
+    "description": "Qlub provides QR-powered pay-at-table, order-and-pay, and digital menu solutions for restaurants, hotels, and lounges. Diners scan a QR code to view the menu, split and settle the bill in seconds while venues boost table turns, tips, and operational efficiency.",
+    "logo": "",
+    "website": "https://qlub.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Dubai, United Arab Emirates",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto",
+      "Business Software"
+    ],
+    "year": 2021,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Arab Emirates"
+    },
+    "country": "United Arab Emirates",
+    "alsoIn": []
   }
 ]

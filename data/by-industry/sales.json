@@ -894,8 +894,13 @@
     "extra": {},
     "id": "yc-persistiq",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "pointnine-persistiq"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1275,11 +1280,13 @@
     "id": "yc-apollo-io",
     "country": "United States",
     "alsoIn": [
+      "svangel",
       "zhenfund"
     ],
     "founded": 2015,
     "sameAs": [
-      "zhenfund-apollo-io"
+      "zhenfund-apollo-io",
+      "svangel-apollo-io"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -1805,8 +1812,13 @@
     "extra": {},
     "id": "yc-upcall",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "kima-upcall"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -2951,8 +2963,13 @@
     "extra": {},
     "id": "yc-mailwarm",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "kima-mailwarm"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3921,8 +3938,13 @@
     "extra": {},
     "id": "yc-palettehq",
     "country": "Switzerland",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "kima-palette"
+    ],
     "latestNews": {
       "title": "Palette sells a sales commission tool for modern sales teams – TechCrunch",
       "url": "https://techcrunch.com/2022/05/18/palette-sells-a-sales-commission-tool-for-modern-sales-teams/",
@@ -5604,7 +5626,7 @@
       "Sales",
       "Generative AI",
       "Security",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2022,
     "program": "YC Summer 2022",
@@ -7133,7 +7155,7 @@
       "SaaS",
       "Open Source",
       "Legal",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -7446,9 +7468,14 @@
     "extra": {},
     "id": "yc-twenty",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-twenty"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Twenty is building an open source alternative to Salesforce | TechCrunch",
@@ -8137,12 +8164,14 @@
     "id": "yc-cargo",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "plugandplay"
     ],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "plugandplay-cargo"
+      "plugandplay-cargo",
+      "kima-cargo"
     ],
     "openRoles": 2,
     "websiteStatus": "ok",
@@ -10309,7 +10338,7 @@
       "Legal",
       "SaaS",
       "Sales",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2025,
     "program": "YC Winter 2025",
@@ -12326,9 +12355,14 @@
     "extra": {},
     "id": "yc-gojiberry-ai",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-gojiberry"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -12526,9 +12560,14 @@
     "extra": {},
     "id": "yc-coach",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Jon Xu",
+    "sameAs": [
+      "kima-coach"
+    ],
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -15270,10 +15309,12 @@
     "id": "zhenfund-apollo-io",
     "country": "United States",
     "alsoIn": [
+      "svangel",
       "yc"
     ],
     "sameAs": [
-      "yc-apollo-io"
+      "yc-apollo-io",
+      "svangel-apollo-io"
     ],
     "foundersFrom": "yc-apollo-io",
     "websiteStatus": "ok",

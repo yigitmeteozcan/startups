@@ -579,10 +579,12 @@
     "id": "500-gengo",
     "country": "Japan",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "pointnine"
     ],
     "sameAs": [
-      "plugandplay-gengo"
+      "plugandplay-gengo",
+      "pointnine-gengo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -627,7 +629,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://twitter.com/ProvenJobs",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/proven-com"
     },
@@ -636,7 +638,12 @@
     },
     "id": "500-proven",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-proven"
+    ],
     "wikidata": "Q17076673",
     "founded": 2009,
     "foundedVia": "Wikidata"

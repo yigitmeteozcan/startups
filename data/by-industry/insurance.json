@@ -143,7 +143,7 @@
       "Consumer",
       "Home and Personal",
       "Documents",
-      "LegalTech",
+      "Legaltech",
       "Insurance"
     ],
     "year": 2015,
@@ -901,8 +901,13 @@
     "extra": {},
     "id": "yc-newfront",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "svangel-newfront-insurance"
+    ],
     "latestNews": {
       "title": "WTW to buy brokerage firm Newfront in up to $1.3 billion deal | Reuters",
       "url": "https://www.reuters.com/legal/transactional/willis-towers-watson-buy-brokerage-firm-newfront-13-billion-deal-2025-12-10/",
@@ -1383,11 +1388,13 @@
     "id": "yc-vouch-vouch-us",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "indexventures"
     ],
     "founded": 2018,
     "sameAs": [
-      "500-vouch"
+      "500-vouch",
+      "indexventures-vouch"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -4019,12 +4026,14 @@
     "id": "yc-furtherai",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2023,
     "partner": "Tom Blomfield",
     "sameAs": [
-      "plugandplay-further-ai"
+      "plugandplay-further-ai",
+      "a16z-furtherai"
     ],
     "openRoles": 14,
     "latestNews": {
@@ -6311,9 +6320,14 @@
     "extra": {},
     "id": "yc-klaimee",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-klaimee"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -6930,9 +6944,14 @@
     "extra": {},
     "id": "yc-covera",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-covera"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7070,7 +7089,7 @@
     "subregion": "",
     "tags": [
       "Health Tech",
-      "LegalTech",
+      "Legaltech",
       "Insurance",
       "AI",
       "Legal"
@@ -7228,8 +7247,13 @@
     "extra": {},
     "id": "yc-ageospatial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-ageospatial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8072,6 +8096,131 @@
     },
     "id": "baobab-kakbima",
     "country": "Kenya",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-alan",
+    "source": "indexventures",
+    "name": "Alan",
+    "description": "First digital health insurance company in France",
+    "logo": "",
+    "website": "http://alan.eu",
+    "sourceUrl": "https://www.indexventures.com/companies/alan/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Fintech",
+      "Insurance Premiums",
+      "Insurance",
+      "Medical Services"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-alan"
+    ]
+  },
+  {
+    "id": "indexventures-ascend",
+    "source": "indexventures",
+    "name": "Ascend",
+    "description": "",
+    "logo": "",
+    "website": "https://useascend.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/ascend/",
+    "location": "Palo Alto, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Insurance"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-metromile",
+    "source": "indexventures",
+    "name": "Metromile",
+    "description": "",
+    "logo": "",
+    "website": "http://metromile.com",
+    "sourceUrl": "https://www.indexventures.com/companies/metromile/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Redwood City",
+      "Fintech",
+      "Big Data",
+      "Bi",
+      "Mobility",
+      "Insurance Premiums",
+      "Insurance",
+      "Connected Devices"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
     "alsoIn": []
   },
   {

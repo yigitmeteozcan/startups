@@ -312,9 +312,16 @@
     "extra": {},
     "id": "yc-airbnb",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2008,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-airbnb",
+      "svangel-airbnb"
+    ],
     "latestNews": {
       "title": "Airbnb’s Amex Travel Deal Puts It Inside a Key Expedia B2B Channel",
       "url": "https://skift.com/2026/10/23/what-the-amex-travel-airbnb-deal-means-for-expedia/",
@@ -1359,9 +1366,16 @@
     "extra": {},
     "id": "yc-duffel",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures",
+      "kima"
+    ],
     "founded": 2017,
     "partner": "Grey Baker",
+    "sameAs": [
+      "kima-duffel",
+      "indexventures-duffel"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -3430,9 +3444,14 @@
     "extra": {},
     "id": "yc-jinko",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Christopher Golda",
+    "sameAs": [
+      "kima-jinko"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -4678,10 +4697,12 @@
     "id": "parallel18-outsite",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "sameAs": [
-      "500-outsite"
+      "500-outsite",
+      "kima-outsite"
     ],
     "foundersFrom": "500-outsite",
     "websiteStatus": "ok",
@@ -5592,6 +5613,158 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "mize.tech"
+  },
+  {
+    "id": "imec-chuuchuu",
+    "source": "imec",
+    "name": "Chuuchuu",
+    "description": "Train travel, made smart",
+    "logo": "",
+    "website": "https://www.chuuchuu.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/chuuchuu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Travel",
+      "AI - Data Mining",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-daymaker",
+    "source": "imec",
+    "name": "Daymaker",
+    "description": "Your guide to memorable trips",
+    "logo": "",
+    "website": "https://daymaker.travel/discover",
+    "sourceUrl": "https://www.imecistart.com/portfolio/daymaker",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel",
+      "AI - Search & Recommendations"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-expect-me",
+    "source": "imec",
+    "name": "Expect Me",
+    "description": "The very first room allocation software for the global hotel industry",
+    "logo": "",
+    "website": "https://www.expect-me.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/expect-me",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Travel",
+      "AR/VR/XR"
+    ],
+    "year": 2021,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-tripfair",
+    "source": "imec",
+    "name": "Tripfair",
+    "description": "A revolutionary way to book your next trip online: fast, easy and fair.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/tripfair",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel",
+      "Consumer"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   },
   {
     "source": "eic",

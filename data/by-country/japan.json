@@ -2895,14 +2895,14 @@
     "country": "Japan",
     "alsoIn": [
       "jstartup",
+      "khosla",
       "plugandplay"
     ],
     "sameAs": [
       "plugandplay-sakana-ai",
-      "jstartup-sakana-ai"
+      "jstartup-sakana-ai",
+      "khosla-sakana"
     ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q126691075",
     "founded": 2023,
     "foundedVia": "Wikidata"
@@ -2949,7 +2949,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shippioinc",
-      "twitter": "",
+      "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2958,7 +2958,14 @@
     },
     "id": "500-shippio",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [
+      "jstartup",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-shippio",
+      "jstartup-shippio-inc"
+    ]
   },
   {
     "source": "500",
@@ -3574,7 +3581,12 @@
     },
     "id": "500-makeleaps",
     "country": "Japan",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-makeleaps"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "makeleaps.com"
@@ -3625,10 +3637,12 @@
     "id": "500-gengo",
     "country": "Japan",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "pointnine"
     ],
     "sameAs": [
-      "plugandplay-gengo"
+      "plugandplay-gengo",
+      "pointnine-gengo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -36716,7 +36730,7 @@
       "linkedin": "",
       "twitter": "https://x.com/akippa_official",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/akippa"
     },
     "extra": {
       "city": "Tokyo",
@@ -36729,6 +36743,7 @@
       "jstartup"
     ],
     "sameAs": [
+      "plugandplay-akippa-akippa-com",
       "jstartup-akippa-inc"
     ],
     "websiteStatus": "ok",
@@ -63021,10 +63036,12 @@
     "id": "plugandplay-gengo",
     "country": "Japan",
     "alsoIn": [
-      "500"
+      "500",
+      "pointnine"
     ],
     "sameAs": [
-      "500-gengo"
+      "500-gengo",
+      "pointnine-gengo"
     ],
     "foundersFrom": "500-gengo",
     "websiteStatus": "ok",
@@ -69488,9 +69505,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Takanori Sato",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Tsuchiya",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tsuyoshi Niwa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shippioinc",
       "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
@@ -69503,11 +69536,14 @@
     "id": "plugandplay-shippio",
     "country": "Japan",
     "alsoIn": [
+      "500",
       "jstartup"
     ],
     "sameAs": [
+      "500-shippio",
       "jstartup-shippio-inc"
     ],
+    "foundersFrom": "500-shippio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -96925,7 +96961,13 @@
     },
     "id": "plugandplay-akippa-akippa-com",
     "country": "Japan",
-    "alsoIn": [],
+    "alsoIn": [
+      "jstartup"
+    ],
+    "sameAs": [
+      "plugandplay-akippa-akippa-co-jp",
+      "jstartup-akippa-inc"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q97311712",
@@ -108097,7 +108139,7 @@
     "region": "Asia",
     "subregion": "",
     "tags": [
-      "Sportstech"
+      "SportsTech"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -110000,15 +110042,15 @@
     "country": "Japan",
     "alsoIn": [
       "500",
-      "jstartup"
+      "jstartup",
+      "khosla"
     ],
     "sameAs": [
       "500-sakana-ai-kabushiki-kaisha",
-      "jstartup-sakana-ai"
+      "jstartup-sakana-ai",
+      "khosla-sakana"
     ],
     "foundersFrom": "500-sakana-ai-kabushiki-kaisha",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q126691075",
     "founded": 2023,
     "foundedVia": "Wikidata"
@@ -115520,7 +115562,7 @@
       "linkedin": "",
       "twitter": "https://x.com/akippa_official",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/akippa"
     },
     "extra": {
       "country": "Japan"
@@ -115531,7 +115573,8 @@
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-akippa-akippa-co-jp"
+      "plugandplay-akippa-akippa-co-jp",
+      "plugandplay-akippa-akippa-com"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -119382,14 +119425,14 @@
     "country": "Japan",
     "alsoIn": [
       "500",
+      "khosla",
       "plugandplay"
     ],
     "sameAs": [
       "500-sakana-ai-kabushiki-kaisha",
-      "plugandplay-sakana-ai"
+      "plugandplay-sakana-ai",
+      "khosla-sakana"
     ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q126691075"
   },
   {
@@ -119501,9 +119544,25 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Takanori Sato",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Takashi Tsuchiya",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tsuyoshi Niwa",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/shippioinc",
       "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
@@ -119514,11 +119573,14 @@
     "id": "jstartup-shippio-inc",
     "country": "Japan",
     "alsoIn": [
+      "500",
       "plugandplay"
     ],
     "sameAs": [
+      "500-shippio",
       "plugandplay-shippio"
     ],
+    "foundersFrom": "500-shippio",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -126301,5 +126363,177 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
+  },
+  {
+    "id": "kima-makeleaps",
+    "source": "kima",
+    "name": "MakeLeaps",
+    "description": "Cloud Invoicing for Japan",
+    "logo": "",
+    "website": "http://makeleaps.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jason Winder",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Japan"
+    },
+    "country": "Japan",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-makeleaps"
+    ],
+    "foundersFrom": "500-makeleaps"
+  },
+  {
+    "id": "pointnine-gengo",
+    "source": "pointnine",
+    "name": "Gengo",
+    "description": "Gengo enabled businesses to order human translation at scale via an API-powered marketplace and a global crowd of linguists, later expanding into ML dataset creation. Acquired by Lionbridge in 2019, its AI data arm was subsequently acquired by TELUS International in 2021.",
+    "logo": "",
+    "website": "http://gengo.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Tokyo, Japan",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2011,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Matt Romaine",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Robert Laing",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/gengo",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/gengo"
+    },
+    "extra": {
+      "country": "Japan"
+    },
+    "country": "Japan",
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-gengo",
+      "plugandplay-gengo"
+    ],
+    "foundersFrom": "500-gengo",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q5533148",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "khosla-sakana",
+    "source": "khosla",
+    "name": "Sakana",
+    "description": "Building a native AI foundational model for Japan",
+    "logo": "",
+    "website": "https://sakana.ai/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Yuta Tamaru",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "David Ha",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "AI Fujiki",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/sakana-ai",
+      "twitter": "https://x.com/SakanaAILabs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Japan",
+    "alsoIn": [
+      "500",
+      "jstartup",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-sakana-ai-kabushiki-kaisha",
+      "plugandplay-sakana-ai",
+      "jstartup-sakana-ai"
+    ],
+    "foundersFrom": "500-sakana-ai-kabushiki-kaisha",
+    "wikidata": "Q126691075",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
   }
 ]

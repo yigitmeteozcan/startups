@@ -1359,7 +1359,7 @@
     "programSlugs": [
       "startmate"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1402,10 +1402,13 @@
     "id": "startmate-happy-inspector",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "pointnine"
     ],
+    "status": "acquired",
     "sameAs": [
-      "500-happyco"
+      "500-happyco",
+      "pointnine-happyco"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

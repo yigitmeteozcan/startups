@@ -110,7 +110,12 @@
     },
     "id": "techstars-safello",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-safello"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1289,7 +1294,7 @@
     "tags": [
       "Legal",
       "Generative AI",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2024,
@@ -1334,9 +1339,14 @@
     "extra": {},
     "id": "yc-legora",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2023,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "svangel-legora"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Legora opens a Tokyo office and partners with Bengo4.com to enter Japan",
@@ -1784,9 +1794,14 @@
     "extra": {},
     "id": "yc-brickanta",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "founded": 2025,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "northzone-brickanta"
+    ],
     "openRoles": 20,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -3477,7 +3492,12 @@
     },
     "id": "antler-lovable",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-lovable"
+    ],
     "rounds": [
       {
         "date": "2026-08-12",
@@ -4954,7 +4974,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -4972,7 +4992,13 @@
     },
     "id": "plugandplay-einride",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "status": "public",
+    "sameAs": [
+      "northzone-einride"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5086,13 +5112,7 @@
         "amountEur": 272500,
         "url": "https://cordis.europa.eu/project/id/861584"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 12,
-      "times": 2.3,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -6006,7 +6026,12 @@
     },
     "id": "sosv-flow-neuroscience",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-flow-neuroscience"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -6402,9 +6427,11 @@
     "id": "cdl-airforestry",
     "country": "Sweden",
     "alsoIn": [
-      "eic"
+      "eic",
+      "northzone"
     ],
     "sameAs": [
+      "northzone-airforestry",
       "eic-airforestry"
     ],
     "websiteStatus": "ok",
@@ -6986,7 +7013,12 @@
     },
     "id": "seedcamp-rerun",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-rerun"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "rerun.com",
@@ -7028,6 +7060,2044 @@
       "times": 2.1,
       "phase": "a"
     }
+  },
+  {
+    "source": "seedcamp",
+    "name": "Fishbrain",
+    "description": "The fastest growing app & social network for the world's biggest hobby - sport fishing",
+    "logo": "",
+    "website": "http://fishbrain.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2013,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fishbrain-ab",
+      "twitter": "https://x.com/fishbrainapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "seedcamp-fishbrain",
+    "country": "Sweden",
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-fishbrain"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "kima-ark-kapital",
+    "source": "kima",
+    "name": "Ark Kapital",
+    "description": "Gilion offers non-dilutive funding solutions and growth analytics for startups, empowering entrepreneurs with AI-driven insights and financing options.",
+    "logo": "",
+    "website": "http://arkkapital.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-starstable",
+    "source": "kima",
+    "name": "StarStable",
+    "description": "Online horse games",
+    "logo": "",
+    "website": "http://starstable.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-vint",
+    "source": "kima",
+    "name": "Vint",
+    "description": "Gym and fitness software made simple for trainers to connect with and keep track of clients",
+    "logo": "",
+    "website": "http://joinvint.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-endra",
+    "source": "a16z",
+    "name": "Endra",
+    "description": "",
+    "logo": "",
+    "website": "https://endra.ai",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/endraai/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-06-02",
+        "stage": "Series A",
+        "amountEur": 42922139,
+        "investors": [
+          "Andreessen Horowitz",
+          "Norrsken VC",
+          "Notion Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/B3B34D9D-FA8F-44C9-9139-522FDC65A189"
+      },
+      {
+        "date": "2025-12-18",
+        "stage": "Seed",
+        "amountEur": 17066303,
+        "investors": [
+          "Norrsken VC",
+          "Notion Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/896A0558-D5AA-42C6-80FB-D3508BB7CC59"
+      },
+      {
+        "date": "2025-05-28",
+        "stage": "Pre-Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Johan Edenström",
+          "Maximilian Viessmann",
+          "Norrsken VC",
+          "Oljibe Invest",
+          "Oscar, Tom and Edward Höglund",
+          "Simon De Château"
+        ],
+        "url": "https://funding.tech.eu/deals/AD78809D-BEE1-4A6A-92D3-5CB9C4CCBFF8"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 18,
+      "times": 3.5,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "indexventures-atlar",
+    "source": "indexventures",
+    "name": "Atlar",
+    "description": "",
+    "logo": "",
+    "website": "https://www.atlar.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/atlar/",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-kry-livi",
+    "source": "indexventures",
+    "name": "KRY | LIVI",
+    "description": "",
+    "logo": "",
+    "website": "http://kry.se",
+    "sourceUrl": "https://www.indexventures.com/companies/kry-livi/",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Marketplace"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-rebtel",
+    "source": "indexventures",
+    "name": "Rebtel",
+    "description": "",
+    "logo": "",
+    "website": "http://rebtel.com",
+    "sourceUrl": "https://www.indexventures.com/companies/rebtel/",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Saas / Subscription",
+      "Freemium",
+      "Mobile",
+      "Communications",
+      "Telephony"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-airforestry",
+    "source": "northzone",
+    "name": "AirForestry",
+    "description": "AirForestry is the world’s first company to harvest trees from above with drones. The beachhead market is tree thinning – precisely removing small and sick trees to allow the remaining trees to grow larger, healthier and more valuable, increasing growth by 16%. AirForestry offers an automated, non-invasive, and sustainable alternative to harmful state-of-the-art forestry methods, reducing reliance on diesel-powered land-based machinery which requires clear-cutting 20% of forests for access roads.",
+    "logo": "",
+    "website": "https://www.airforestry.com/",
+    "sourceUrl": "https://northzone.com/portfolio/airforestry",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/airforestry",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "cdl",
+      "eic"
+    ],
+    "sameAs": [
+      "cdl-airforestry",
+      "eic-airforestry"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-10-10",
+        "stage": "",
+        "amountEur": 10300000,
+        "investors": [
+          "Capital T",
+          "Cloudbreak VC",
+          "Kiko VC",
+          "Northzone",
+          "SEB GreenTech VC",
+          "Sveaskog",
+          "The Swedish Energy Agency",
+          "Walerud Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/377251FC-1646-4499-AFA9-E8F6979F582E"
+      },
+      {
+        "date": "2021-11-10",
+        "stage": "",
+        "amountEur": 903206,
+        "investors": [
+          "Alfred Ruth",
+          "Anders Ösund",
+          "Andy Johnston",
+          "Malin Carlström",
+          "Walerud Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/72347BBF-9834-411F-8CF6-282F30871A5D"
+      }
+    ]
+  },
+  {
+    "id": "northzone-anyfin",
+    "source": "northzone",
+    "name": "Anyfin",
+    "description": "",
+    "logo": "",
+    "website": "http://anyfin.com",
+    "sourceUrl": "https://northzone.com/portfolio/anyfin",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-avito",
+    "source": "northzone",
+    "name": "Avito",
+    "description": "",
+    "logo": "",
+    "website": "http://www.avito.ru",
+    "sourceUrl": "https://northzone.com/portfolio/avito",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-behaviosec",
+    "source": "northzone",
+    "name": "Behaviosec",
+    "description": "BehavioSec is the first and only vendor to deliver enterprise-grade Behavioral Biometrics as a Service (BBaaS) to combat online fraud.",
+    "logo": "",
+    "website": "https://www.behaviosec.com/",
+    "sourceUrl": "https://northzone.com/portfolio/behaviosec",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/behaviosec"
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-behaviosec"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "lexisnexisrisk.com",
+    "rounds": [
+      {
+        "date": "2018-01-01",
+        "stage": "",
+        "amountEur": 14591845,
+        "investors": [
+          "ABN AMRO",
+          "Cisco",
+          "Conor",
+          "Octopus",
+          "Trident Capital Cybersecurity"
+        ],
+        "url": "https://funding.tech.eu/deals/149BFDC8-0E2B-46CF-CB40-08D91092C887"
+      },
+      {
+        "date": "2014-12-01",
+        "stage": "Series B",
+        "amountEur": 5000000,
+        "investors": [
+          "Conor Venture Partners",
+          "Northzone",
+          "Octopus Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/259C678F-132C-4C68-CB3F-08D91092C887"
+      },
+      {
+        "date": "2011-05-01",
+        "stage": "Series A",
+        "amountEur": 1000000,
+        "investors": [
+          "Conor Venture Partners",
+          "Lunova",
+          "Norrlandsfonden",
+          "Partnerinvest Norr",
+          "PNF venture capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E4FDE9FD-64E3-423E-CB3E-08D91092C887"
+      },
+      {
+        "date": "2008-01-01",
+        "stage": "Seed",
+        "amountEur": 400000,
+        "investors": [
+          "Lunova",
+          "PNF venture capital"
+        ],
+        "url": "https://funding.tech.eu/deals/1FD4541E-2FE4-4ECC-CB3D-08D91092C887"
+      }
+    ],
+    "wikidata": "Q30295722",
+    "founded": 2006,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "northzone-brickanta",
+    "source": "northzone",
+    "name": "Brickanta",
+    "description": "Agentic AI for Society Builders",
+    "logo": "",
+    "website": "https://www.brickanta.com/",
+    "sourceUrl": "https://northzone.com/portfolio/brickanta",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Lucas Otterling",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/lucas-otterling/",
+        "bio": "Building Brickanta - agentic AI for society builders (construction and real estate). GTM-focused co-founder, ex-professional footballer and ex-indie app developer. International digital nomad with experience from living in Sweden, the US, the UK, Germany, South Africa, Italy. Vipassana Meditator :-)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/73da19e06e37ceaf7619b5c12857ac4c440cff35.jpg"
+      },
+      {
+        "name": "Linus Bein Fahlander",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/linus-bf/",
+        "bio": "Building Brickanta (F25) together with Lucas Otterling. We are trying to give time back to one of the most critical roles in construction companies, the estimator. We believe that builders shouldn't spend heaps of time searching through 1000s of documents - they should be building",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/141b6daae22ebd334ced9aa05a14199614305160.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/brickanta",
+      "twitter": "https://x.com/brickanta",
+      "facebook": "https://www.facebook.com/people/Brickanta/61581151975393",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-brickanta"
+    ],
+    "foundersFrom": "yc-brickanta",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-01-27",
+        "stage": "Seed",
+        "amountEur": 6706346,
+        "investors": [
+          "Northzone",
+          "SSE Business Lab",
+          "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
+      }
+    ]
+  },
+  {
+    "id": "northzone-einride",
+    "source": "northzone",
+    "name": "Einride",
+    "description": "Einride provides autonomous and all-electric freight transportation.",
+    "logo": "",
+    "website": "https://www.einride.tech/",
+    "sourceUrl": "https://northzone.com/portfolio/einride",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/einride",
+      "twitter": "https://x.com/einrideofficial",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/einride"
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-einride"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-12-23",
+        "stage": "",
+        "amountEur": 18709074,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E3F6F69D-5A60-4E77-8806-4CFC5E1650FD"
+      },
+      {
+        "date": "2026-02-26",
+        "stage": "",
+        "amountEur": 95649230,
+        "investors": [
+          "EQT Ventures"
+        ],
+        "unnamedInvestors": [
+          "Existing investors",
+          "new investors"
+        ],
+        "url": "https://funding.tech.eu/deals/6810CE99-E587-4078-83E2-952D0AB2A7F6"
+      },
+      {
+        "date": "2025-10-01",
+        "stage": "",
+        "amountEur": 85295121,
+        "investors": [
+          "Capital Group",
+          "EQT Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B4EFDB66-ED06-4D57-ABF3-B4B05DA1BDE3"
+      },
+      {
+        "date": "2022-12-07",
+        "stage": "Series C",
+        "amountEur": 189951562,
+        "investors": [
+          "AMF",
+          "EQT Ventures",
+          "Norrsken VC",
+          "Northzone",
+          "Polar Structure",
+          "Temasek"
+        ],
+        "url": "https://funding.tech.eu/deals/3FA141B2-C077-4B5E-AD08-4729B81B7FDD"
+      },
+      {
+        "date": "2022-12-07",
+        "stage": "Debt",
+        "amountEur": 284927344,
+        "investors": [
+          "Barclays Europe"
+        ],
+        "url": "https://funding.tech.eu/deals/54B11CA7-D489-4E75-91BC-0DE18784EEBA"
+      },
+      {
+        "date": "2021-05-06",
+        "stage": "Series B",
+        "amountEur": 91210614,
+        "investors": [
+          "Build Capital",
+          "EQT Ventures",
+          "Ericsson",
+          "Maersk Growth",
+          "NordicNinja VC",
+          "Norrsken VC",
+          "Northzone",
+          "Plum Alley",
+          "Soros Fund Management",
+          "Temasek"
+        ],
+        "url": "https://funding.tech.eu/deals/88ECD633-3398-4C83-B908-98747B4D95EC"
+      },
+      {
+        "date": "2020-10-01",
+        "stage": "",
+        "amountEur": 8541168,
+        "investors": [
+          "Norrsken VC"
+        ],
+        "url": "https://funding.tech.eu/deals/906CD4C7-0B24-4C75-EF3A-08D91092C887"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Series A",
+        "amountEur": 22958949,
+        "investors": [
+          "EQT Ventures",
+          "NordicNinja VC"
+        ],
+        "url": "https://funding.tech.eu/deals/13689709-C62E-432D-EF39-08D91092C887"
+      },
+      {
+        "date": "2018-12-21",
+        "stage": "",
+        "amountEur": 1560519,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/38DE8556-30B9-45FA-EF38-08D91092C887"
+      }
+    ],
+    "wikidata": "Q48779445",
+    "founded": 2016,
+    "foundedVia": "Wikidata",
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2020-05-06",
+        "title": "Enhanced Physical Internet-Compatible Earth-frieNdly freight Transportation answER",
+        "step": "Horizon 2020",
+        "amountEur": 272500,
+        "url": "https://cordis.europa.eu/project/id/861584"
+      }
+    ]
+  },
+  {
+    "id": "northzone-fishbrain",
+    "source": "northzone",
+    "name": "Fishbrain",
+    "description": "The fastest growing app & social network for the world's biggest hobby - sport fishing",
+    "logo": "",
+    "website": "https://fishbrain.com/",
+    "sourceUrl": "https://northzone.com/portfolio/fishbrain",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fishbrain-ab",
+      "twitter": "https://x.com/fishbrainapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-fishbrain"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "northzone-flower",
+    "source": "northzone",
+    "name": "Flower",
+    "description": "",
+    "logo": "",
+    "website": "https://www.flower.se/",
+    "sourceUrl": "https://northzone.com/portfolio/flower",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-footway",
+    "source": "northzone",
+    "name": "Footway",
+    "description": "",
+    "logo": "",
+    "website": "https://www.footway.co.uk/",
+    "sourceUrl": "https://northzone.com/portfolio/footway",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-fyndiq",
+    "source": "northzone",
+    "name": "Fyndiq",
+    "description": "",
+    "logo": "",
+    "website": "http://www.fyndiq.se",
+    "sourceUrl": "https://northzone.com/portfolio/fyndiq",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-goals",
+    "source": "northzone",
+    "name": "Goals",
+    "description": "",
+    "logo": "",
+    "website": "https://goals.co/",
+    "sourceUrl": "https://northzone.com/portfolio/goals",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media & Gaming"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-klarna",
+    "source": "northzone",
+    "name": "Klarna",
+    "description": "",
+    "logo": "",
+    "website": "https://www.klarna.com/",
+    "sourceUrl": "https://northzone.com/portfolio/klarna",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-matsmart",
+    "source": "northzone",
+    "name": "Matsmart",
+    "description": "",
+    "logo": "",
+    "website": "https://www.matsmart.se/",
+    "sourceUrl": "https://northzone.com/portfolio/matsmart",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-na-kd",
+    "source": "northzone",
+    "name": "NA-KD",
+    "description": "",
+    "logo": "",
+    "website": "http://na-kd.com",
+    "sourceUrl": "https://northzone.com/portfolio/na-kd",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-pricerunner",
+    "source": "northzone",
+    "name": "PriceRunner",
+    "description": "",
+    "logo": "",
+    "website": "https://www.pricerunner.com/",
+    "sourceUrl": "https://northzone.com/portfolio/pricerunner",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-safello",
+    "source": "northzone",
+    "name": "Safello",
+    "description": "Bitcoin spending platform.",
+    "logo": "",
+    "website": "https://safello.com/",
+    "sourceUrl": "https://northzone.com/portfolio/safello",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/safello",
+      "twitter": "https://twitter.com/safelloab",
+      "facebook": "https://facebook.com/Safello",
+      "crunchbase": "https://crunchbase.com/organization/safello"
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-safello"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-12-18",
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/CD55D65A-36C5-49EA-F4A6-08D91092C887"
+      },
+      {
+        "date": "2016-07-01",
+        "stage": "Seed",
+        "amountEur": 243199,
+        "investors": [
+          "FundedByMe"
+        ],
+        "url": "https://funding.tech.eu/deals/8C0AC50F-96DC-447F-F4A4-08D91092C887"
+      },
+      {
+        "date": "2015-05-01",
+        "stage": "Seed",
+        "amountEur": 561748,
+        "investors": [
+          "FundedByMe"
+        ],
+        "url": "https://funding.tech.eu/deals/0191C087-8B51-4F36-F4A5-08D91092C887"
+      },
+      {
+        "date": "2014-07-01",
+        "stage": "Seed",
+        "amountEur": 219651,
+        "investors": [
+          "Digital Currency Group"
+        ],
+        "url": "https://funding.tech.eu/deals/A9FE6CDF-DFA3-491D-F4A3-08D91092C887"
+      },
+      {
+        "date": "2014-02-01",
+        "stage": "Seed",
+        "amountEur": 443918,
+        "investors": [
+          "Barclays Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/D92F59D7-0882-430D-F4A2-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "northzone-soundtrack-your-brand",
+    "source": "northzone",
+    "name": "Soundtrack Your Brand",
+    "description": "",
+    "logo": "",
+    "website": "https://www.soundtrackyourbrand.com/",
+    "sourceUrl": "https://northzone.com/portfolio/soundtrack-your-brand",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media & Gaming"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-sticky",
+    "source": "northzone",
+    "name": "Sticky",
+    "description": "",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://northzone.com/portfolio/sticky",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-stockeld-dreamery",
+    "source": "northzone",
+    "name": "Stockeld Dreamery",
+    "description": "",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://northzone.com/portfolio/stockeld-dreamery",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-tandem-health",
+    "source": "northzone",
+    "name": "Tandem Health",
+    "description": "",
+    "logo": "",
+    "website": "https://www.tandemhealth.ai/",
+    "sourceUrl": "https://northzone.com/portfolio/tandem-health",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-14",
+        "stage": "Series B",
+        "amountEur": 86572591,
+        "investors": [
+          "Amino Collective",
+          "Kinnevik",
+          "Northzone",
+          "The Scaleup Europe Fund",
+          "Visionaries"
+        ],
+        "url": "https://funding.tech.eu/deals/B31D52BD-53CC-4FB7-97DF-32C7AA6CDF23"
+      },
+      {
+        "date": "2025-06-30",
+        "stage": "Series A",
+        "amountEur": 42662116,
+        "investors": [
+          "Amino Collective",
+          "Kinnevik",
+          "Northzone",
+          "Visionaries Club"
+        ],
+        "url": "https://funding.tech.eu/deals/450426F7-73BE-4082-834E-8C7A83BDCB13"
+      },
+      {
+        "date": "2024-06-24",
+        "stage": "Seed",
+        "amountEur": 8853681,
+        "investors": [
+          "Amino Collective",
+          "Google DeepMind",
+          "Northzone",
+          "OpenAI",
+          "the founder of Capio Sverige"
+        ],
+        "url": "https://funding.tech.eu/deals/67FFC319-1347-4B3F-9072-64F17713D660"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "northzone-tobii",
+    "source": "northzone",
+    "name": "Tobii",
+    "description": "",
+    "logo": "",
+    "website": "https://www.tobii.com/",
+    "sourceUrl": "https://northzone.com/portfolio/tobii",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-zettle",
+    "source": "northzone",
+    "name": "Zettle",
+    "description": "",
+    "logo": "",
+    "website": "https://www.zettle.com/",
+    "sourceUrl": "https://northzone.com/portfolio/zettle",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-legora",
+    "source": "svangel",
+    "name": "Legora",
+    "description": "The agentic operating system for legal work",
+    "logo": "",
+    "website": "http://legora.com",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Max Junestrand",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/maxjunestrand",
+        "bio": "Max is the CEO and co-founder of Leya, where he focuses on developing trustworthy AI assistants for lawyers. Prior to Leya, Max contributed to growth initiatives at two Y Combinator startups, worked at McKinsey, engaged in venture capital, and served as a software developer at Abios (acquired by Kambi) and Ericsson. He earned two degrees in machine learning and business from Sweden's top two universities, KTH and SSE, in parallel whilst working full-time.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9640603f8052e7a822c52c022b01854bed23a7f8.jpg"
+      },
+      {
+        "name": "Sigge Labor",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/siggelabor",
+        "bio": "Family tech support. I can reset grandparents' forgotten email passwords, and I plug in the HDMI for siblings. Graduated from Hyper Island and worked as a full-stack developer at startups since. Founded the first-ever Mexican hops company, but currently building the future of legal work at Leya (W24).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a65c13ae62fedecf4dc68eff147637c25bf1801d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wearelegora",
+      "twitter": "https://x.com/WeAreLegora",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-legora"
+    ],
+    "foundersFrom": "yc-legora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-10-21",
+        "stage": "Series D+",
+        "amountEur": 489585188,
+        "investors": [
+          "Accel",
+          "Atreides Management",
+          "Baron Capital",
+          "Benchmark",
+          "Bessemer Venture Partners",
+          "Capital Group",
+          "Fidelity",
+          "General Catalyst",
+          "Glade Brook Capital Partners",
+          "Iconiq Capital",
+          "Insight Venture Partners",
+          "JP Morgan",
+          "Pershing Square",
+          "Redpoint Ventures",
+          "Salesforce Ventures",
+          "Sands Capital Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/2DD2FAFF-29DB-474B-A673-291EB43E7700"
+      },
+      {
+        "date": "2026-04-30",
+        "stage": "Series D+",
+        "amountEur": 42727739,
+        "investors": [
+          "AirTree",
+          "Atlassian",
+          "Barclays",
+          "Geodesic Capital",
+          "Insight Venture Partners",
+          "Liberty Global",
+          "Nikesh Arora",
+          "NVentures"
+        ],
+        "url": "https://funding.tech.eu/deals/83479882-4CF9-45B0-B75A-1EF9F0B8CA99"
+      },
+      {
+        "date": "2026-03-10",
+        "stage": "Series D+",
+        "amountEur": 472468001,
+        "investors": [
+          "Accel",
+          "Alkeon Capital",
+          "Bain Capital",
+          "Benchmark",
+          "Bessemer Venture Partners",
+          "FirstMark Capital",
+          "General Catalyst",
+          "ICONIQ Capital",
+          "Menlo Ventures",
+          "Redpoint Ventures",
+          "Salesforce Ventures",
+          "Sands Capital Ventures",
+          "Starwood Capital",
+          "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "new investors"
+        ],
+        "url": "https://funding.tech.eu/deals/33E17735-2158-423E-98A5-4A48E0203857"
+      },
+      {
+        "date": "2025-10-30",
+        "stage": "Series C",
+        "amountEur": 129870130,
+        "investors": [
+          "Benchmark",
+          "Bessemer Venture Partners",
+          "General Catalyst",
+          "ICONIQ Capital",
+          "Redpoint Ventures",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/93C9DF2E-08F4-490C-9243-D4EB1ED9C685"
+      },
+      {
+        "date": "2025-05-21",
+        "stage": "Series B",
+        "amountEur": 70665136,
+        "investors": [
+          "Benchmark",
+          "General Catalyst",
+          "Iconiq Growth",
+          "Redpoint Ventures",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/F2F5DA22-E697-4919-8825-7409513ED7D3"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 25,
+      "times": 4.8,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "pointnine-automile",
+    "source": "pointnine",
+    "name": "Automile",
+    "description": "Founded in 2013, Automile built a cloud-based solution for vehicle and asset tracking, offering live location, smart alerts, mileage and fuel reporting, and route optimization for thousands of businesses. In 2020, Automile was acquired by ABAX.",
+    "logo": "",
+    "website": "http://www.automile.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2015,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-donna",
+    "source": "pointnine",
+    "name": "Donna",
+    "description": "Donna developed an AI-powered assistant for lawyers before it was cool. It helped lawyers proofread and analyze agreements faster and more consistently but ultimately didn't get to strong PMF.",
+    "logo": "",
+    "website": "https://www.donna.legal/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Malmö, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2019,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-mavenoid",
+    "source": "pointnine",
+    "name": "Mavenoid",
+    "description": "Founded in 2016, Mavenoid builds an AI agent for product support focused on physical products. The platform automates diagnostics and deflection, and escalates to live video assistance when needed, helping companies resolve complex issues faster, prevent unnecessary replacements, and improve customer experience across channels.",
+    "logo": "",
+    "website": "http://www.mavenoid.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2018,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-rerun",
+    "source": "pointnine",
+    "name": "rerun",
+    "description": "Rerun builds the data stack for Physical AI, with an open-source SDK and viewer to log, sync, and visualize multimodal data from robotics and computer vision in real time. Teams use Rerun to debug, explore, and share interactive views locally or at scale.",
+    "logo": "",
+    "website": "https://rerun.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Physical AI",
+      "Infra & Dev Tools"
+    ],
+    "year": 2024,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rerun-io",
+      "twitter": "https://x.com/rerundotio",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-rerun"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "rerun.com",
+    "rounds": [
+      {
+        "date": "2025-03-21",
+        "stage": "Seed",
+        "amountEur": 15600000,
+        "investors": [
+          "Costanoa Ventures",
+          "Eric Jang",
+          "Guillermo Rauch",
+          "Nicolas Dessaigne",
+          "Oliver Cameron",
+          "Point Nine",
+          "Seedcamp",
+          "Sunflower Capital",
+          "Wes McKinney"
+        ],
+        "url": "https://funding.tech.eu/deals/1F1981AA-2035-4735-A628-A64436EAC8FB"
+      },
+      {
+        "date": "2022-06-21",
+        "stage": "",
+        "amountEur": 3033175,
+        "investors": [
+          "Costanoa Ventures",
+          "Seedcamp"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/49EB3FD6-B46D-402D-8D38-55D6B9F88F04"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 2.1,
+      "phase": "a"
+    }
+  },
+  {
+    "id": "khosla-lovable",
+    "source": "khosla",
+    "name": "Lovable",
+    "description": "AI app builder for everyone",
+    "logo": "",
+    "website": "https://lovable.dev",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "antler"
+    ],
+    "sameAs": [
+      "antler-lovable"
+    ],
+    "rounds": [
+      {
+        "date": "2026-08-12",
+        "stage": "Series C",
+        "amountEur": 346470333,
+        "investors": [
+          "EQT",
+          "Menlo Ventures",
+          "The Scaleup Europe Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/1656B25C-4770-444B-8795-587DFBBFEAAB"
+      },
+      {
+        "date": "2025-12-19",
+        "stage": "Series B",
+        "amountEur": 281762295,
+        "investors": [
+          "CapitalG",
+          "Menlo Ventures' Anthology fund"
+        ],
+        "url": "https://funding.tech.eu/deals/15C0ABA4-C5CF-4816-98C4-8447A57C2EAE"
+      },
+      {
+        "date": "2025-07-17",
+        "stage": "Series A",
+        "amountEur": 172726488,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://funding.tech.eu/deals/581A061B-9FF7-4C1E-8336-F13A82B42D43"
+      },
+      {
+        "date": "2025-04-23",
+        "stage": "",
+        "amountEur": 91412,
+        "investors": [
+          "Flat Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/49F14B95-C16E-4CFD-AA16-8AE4203075BF"
+      },
+      {
+        "date": "2025-02-26",
+        "stage": "Seed",
+        "amountEur": 14303423,
+        "investors": [
+          "Adam D’Angelo",
+          "Charlie Songhurst",
+          "Creandum",
+          "Thomas WOLF"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A266F97D-097C-4750-81A4-6B86622A682D"
+      },
+      {
+        "date": "2024-10-07",
+        "stage": "Pre-Seed",
+        "amountEur": 6829357,
+        "investors": [
+          "Bjarke Klinge Staun",
+          "byFounders VC",
+          "Deepmind",
+          "Fredrik Hjelm",
+          "Hummingbird VC",
+          "Mattias Miksche",
+          "Siavash Ghorbani",
+          "Stefan Lindeberg"
+        ],
+        "unnamedInvestors": [
+          "angel syndicates",
+          "Nordic funds"
+        ],
+        "url": "https://funding.tech.eu/deals/FD1CFEF1-4363-4A9B-BB8E-C5DE36A25592"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 22,
+      "times": 4.3,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "khosla-flow-neuroscience",
+    "source": "khosla",
+    "name": "Flow Neuroscience",
+    "description": "Medication-free depression treatment",
+    "logo": "",
+    "website": "http://www.flowneuroscience.com",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Daniel Mansson",
+        "role": "CCO & Co-Founder",
+        "linkedin": "https://www.linkedin.com/in/danielmanss/",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1505367500/htr32ojjycusepnboumb.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Erik Rehn",
+        "role": "CTO & Co-Founder",
+        "linkedin": "https://linkedin.com/in/raindeer",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522907315/vlbfjmzxduslzo2n5zu7.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Erin Lee",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/erinslee",
+        "twitter": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1676841845/juch3tju0hrjdqck5mww.jpg?_a=BACMTiGT"
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/flow-neuroscience",
+      "twitter": "https://x.com/flowneurosci",
+      "facebook": "https://facebook.com/flowneuroscience",
+      "crunchbase": "https://www.crunchbase.com/organization/flow-neuroscience"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "sosv"
+    ],
+    "sameAs": [
+      "sosv-flow-neuroscience"
+    ],
+    "foundersFrom": "sosv-flow-neuroscience",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "eic",
@@ -9794,11 +11864,13 @@
     ],
     "country": "Sweden",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "northzone"
     ],
     "id": "eic-airforestry",
     "sameAs": [
-      "cdl-airforestry"
+      "cdl-airforestry",
+      "northzone-airforestry"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",

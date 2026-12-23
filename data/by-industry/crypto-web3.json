@@ -99,9 +99,16 @@
     "extra": {},
     "id": "yc-coinbase",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2012,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-coinbase",
+      "svangel-coinbase"
+    ],
     "latestNews": {
       "title": "Marqeta Works With Coinbase on Cards Backed by Stablecoins",
       "url": "https://www.digitaltransactions.net/marqeta-works-with-coinbase-on-cards-backed-by-stablecoins/",
@@ -241,11 +248,13 @@
     "id": "yc-protocol-labs",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "startx"
     ],
     "founded": 2014,
     "sameAs": [
-      "startx-protocol-labs"
+      "startx-protocol-labs",
+      "a16z-protocol-labs"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -871,8 +880,15 @@
     "extra": {},
     "id": "yc-opensea",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "a16z-opensea",
+      "svangel-opensea"
+    ],
     "latestNews": {
       "title": "OpenSea launches NFT marketplace on Avalanche • TechCrunch",
       "url": "https://techcrunch.com/2022/10/11/opensea-launches-nft-marketplace-on-avalanche/",
@@ -2118,9 +2134,14 @@
     "extra": {},
     "id": "yc-spruceid",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "a16z-spruce-systems"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "Spruce Raises $34M to Unbundle the Login for a User-Controlled Web",
@@ -2730,16 +2751,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lootrush/",
+      "twitter": "https://twitter.com/LootRushGames",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-lootrush",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "a16z-lootrush"
+    ],
     "openRoles": 2
   },
   {
@@ -4787,12 +4813,14 @@
     "id": "yc-bitstack",
     "country": "France",
     "alsoIn": [
+      "kima",
       "plugandplay"
     ],
     "founded": 2021,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "plugandplay-bitstack"
+      "plugandplay-bitstack",
+      "kima-bitstack"
     ],
     "latestNews": {
       "title": "Bitstack, France’s #1 Bitcoin Savings App, raises €5 million to reinvent the bank of tomorrow",

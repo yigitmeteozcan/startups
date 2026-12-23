@@ -370,7 +370,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Machine Learning",
       "Computer Vision",
       "Open Source"
@@ -941,8 +941,13 @@
     "extra": {},
     "id": "yc-crowdai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "sbir-crowdai"
+    ],
     "latestNews": {
       "title": "Saab completes acquisition of CrowdAI in the U.S.",
       "url": "https://www.saab.com/markets/united-states/us-newsroom/news-and-press-releases/2023/saab-completes-acquisition-of-crowdai-in-the-u.s",
@@ -1008,12 +1013,14 @@
     "id": "yc-ambient-ai",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "startx"
     ],
     "founded": 2017,
     "partner": "Jared Friedman",
     "sameAs": [
-      "startx-ambient"
+      "startx-ambient",
+      "a16z-ambient-ai"
     ],
     "openRoles": 5,
     "latestNews": {
@@ -1195,9 +1202,16 @@
     "extra": {},
     "id": "yc-skyways",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "sbir"
+    ],
     "founded": 2017,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-skyways-air-transportation",
+      "kima-skyways"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "L3Harris Invests in Skyways, Signs Autonomous VTOL Deal",
@@ -2373,8 +2387,13 @@
     "extra": {},
     "id": "yc-clipdrop",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "kima-clipdrop"
+    ],
     "latestNews": {
       "title": "Stability AI Acquires Init ML, Makers of Clipdrop Application — Stability AI",
       "url": "https://stability.ai/news/stability-ai-acquires-init-ml-makers-of-clipdrop-application",
@@ -2471,7 +2490,7 @@
     "tags": [
       "SaaS",
       "Computer Vision",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2021,
@@ -3334,7 +3353,7 @@
       "Healthcare",
       "Diagnostics",
       "Computer Vision",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2023,
     "program": "YC Summer 2023",
@@ -5518,8 +5537,13 @@
     "extra": {},
     "id": "yc-ageospatial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-ageospatial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

@@ -34,8 +34,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/anyroad",
+      "twitter": "https://twitter.com/anyroad",
       "facebook": "",
       "crunchbase": ""
     },
@@ -44,7 +44,12 @@
     },
     "id": "500-anyroad",
     "country": "United Arab Emirates",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-anyroad"
+    ]
   },
   {
     "source": "500",
@@ -2567,7 +2572,12 @@
     },
     "id": "500-voya",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-voya-travel"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "voya.de",
@@ -2908,5 +2918,746 @@
     "alsoIn": [],
     "listed": false,
     "delistedAt": "2026-12-17"
+  },
+  {
+    "id": "kima-beyond-aero",
+    "source": "kima",
+    "name": "Beyond Aero",
+    "description": "Aviation will be electric. Unlocking full potential with hydrogen.",
+    "logo": "",
+    "website": "http://beyond-aero.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic",
+      "Travel / Tourism",
+      "Industry",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Hugo Tarlé",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/hugotarle",
+        "twitter": "https://twitter.com/hugotarle",
+        "bio": "Co-Founder and COO, Beyond Aero",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c1a4c38d8fa034a904aaaa01c18b4aa722bdab5b.jpg"
+      },
+      {
+        "name": "Valentin Chomel",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/valentinchomel/",
+        "bio": "Co-Founder & CSO",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a0b7a9512c289120f9c3ad27ca21680f9851abb4.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/beyondaero",
+      "twitter": "https://x.com/beyond_aero",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/beyond-aero"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-beyond-aero"
+    ],
+    "foundersFrom": "yc-beyond-aero",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-10-28",
+        "stage": "Series A",
+        "amountEur": 40672952,
+        "investors": [
+          "Arash Ferdowsi",
+          "Bpifrance",
+          "Giant Ventures",
+          "Initialized Capital",
+          "Nate Blecharczyk"
+        ],
+        "url": "https://funding.tech.eu/deals/99F47247-C505-4067-90A0-9C0AE424A0DA"
+      }
+    ]
+  },
+  {
+    "id": "kima-citizen-plane",
+    "source": "kima",
+    "name": "Citizen Plane",
+    "description": "CitizenPlane is a distressing tool for airline",
+    "logo": "",
+    "website": "http://citizenplane.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-cozycozy",
+    "source": "kima",
+    "name": "Cozycozy",
+    "description": "Unbiased & comprehensive accommodation metasearch solution",
+    "logo": "",
+    "website": "http://cozycozy.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-duffel",
+    "source": "kima",
+    "name": "Duffel",
+    "description": "Creating the future of travel",
+    "logo": "",
+    "website": "http://duffel.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Steve Domin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/stevedomin/",
+        "twitter": "https://twitter.com/stevedomin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b29e95cec25ce220d0880fd127cc0ebc6fa607d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/duffelhq",
+      "twitter": "https://x.com/duffelhq",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/duffelhq",
+      "github": "https://github.com/duffelhq"
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "indexventures",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-duffel",
+      "indexventures-duffel"
+    ],
+    "foundersFrom": "yc-duffel",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series B",
+        "amountEur": 27550739,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/22B6A98C-BBC0-4D0B-DF82-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series A",
+        "amountEur": 19136627,
+        "investors": [
+          "Benchmark"
+        ],
+        "url": "https://funding.tech.eu/deals/0180B777-222D-40DD-DF81-08D91092C887"
+      },
+      {
+        "date": "2018-08-31",
+        "stage": "Seed",
+        "amountEur": 4019843,
+        "investors": [
+          "Blossom Capital",
+          "Index Ventures",
+          "The Crankstart Foundation"
+        ],
+        "url": "https://funding.tech.eu/deals/4F1EE2DF-B903-4B10-DF80-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "kima-hardloop",
+    "source": "kima",
+    "name": "Hardloop",
+    "description": "European version of backcountry.com",
+    "logo": "",
+    "website": "http://hardloop.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-hotelspeaker",
+    "source": "kima",
+    "name": "Hotelspeaker",
+    "description": "We turn reviews into sales",
+    "logo": "",
+    "website": "http://hotelspeaker.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketing / Adtech",
+      "Social",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-interactio",
+    "source": "kima",
+    "name": "Interactio",
+    "description": "Interactio provides a simultaneous translation app that fully replaces interpretation hardware for live events",
+    "logo": "",
+    "website": "http://interactio.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Mobile",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Lithuania"
+    },
+    "country": "Lithuania",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-kombo",
+    "source": "kima",
+    "name": "Kombo",
+    "description": "Booking platform for trains, buses, carpooling or flights. Easy.",
+    "logo": "",
+    "website": "http://kombo.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Marketplace",
+      "Mobile",
+      "Travel / Tourism",
+      "Cleantech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-memento",
+    "source": "kima",
+    "name": "Memento",
+    "description": "Designed for photographers and brands of the leisure, event, and tourism industry, Memento is a computer vision based platform that automates the distribution of photos and reinvents the souvenir experience.",
+    "logo": "",
+    "website": "http://memento-solution.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Entertainment",
+      "Travel / Tourism",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-okarito",
+    "source": "kima",
+    "name": "Okarito",
+    "description": "Business travel booking platform, as it should be",
+    "logo": "",
+    "website": "http://okarito.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-pony",
+    "source": "kima",
+    "name": "Pony",
+    "description": "Decentralised micromobility",
+    "logo": "",
+    "website": "http://getapony.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic",
+      "Marketplace",
+      "Sharing Economy",
+      "Finance",
+      "Mobile",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-revolugo",
+    "source": "kima",
+    "name": "Revolugo",
+    "description": "Revolugo is the accommodation booking platform for events",
+    "logo": "",
+    "website": "http://revolugo.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Travel / Tourism",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-staycation",
+    "source": "kima",
+    "name": "Staycation",
+    "description": "Instant reboots in the best hotels near you.",
+    "logo": "",
+    "website": "http://staycation.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-thynk",
+    "source": "kima",
+    "name": "Thynk",
+    "description": "Thynk.Cloud is designed by hoteliers for hoteliers to simplify and automate sales, operations and data management.",
+    "logo": "",
+    "website": "http://thynk.cloud",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-transparent",
+    "source": "kima",
+    "name": "Transparent",
+    "description": "Transparent provides data analytics and intelligence on all forms of short-term rentals for the global travel, tourism and hospitality industry. Transparent captures comprehensive data from leading online rental marketplaces, providing hotels, online travel sellers, destinations, investors and market research firms with market sizing and measurement, competitive benchmarking, pricing, forecasting and economic analysis of the growing short-term rental industry.",
+    "logo": "",
+    "website": "http://seetransparent.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "parallel18"
+    ],
+    "sameAs": [
+      "parallel18-transparent"
+    ],
+    "status": "acquired",
+    "acquirer": "Lighthouse (OTA Insight)",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://www.mylighthouse.com/resources/blog/lighthouse-acquires-transparent",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mylighthouse.com"
+  },
+  {
+    "id": "kima-ulysse",
+    "source": "kima",
+    "name": "Ulysse",
+    "description": "The easiest way to book a flight.",
+    "logo": "",
+    "website": "http://ulysse.travel",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-wingz",
+    "source": "kima",
+    "name": "Wingz",
+    "description": "Community airport rides, scheduled & on-time.",
+    "logo": "",
+    "website": "http://wingz.me",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
   }
 ]

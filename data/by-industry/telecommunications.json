@@ -2526,9 +2526,14 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "tagsVia": "description",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "kima-firecell"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -3094,7 +3099,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "David Erickson",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nikhil Handigol",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Brandon Heller",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Peyman Kazemian",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/forward-networks",
       "twitter": "https://x.com/forwardnetworks",
@@ -3106,8 +3132,14 @@
     },
     "id": "startx-forward-networks",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-forward"
+    ],
+    "foundersFrom": "a16z-forward",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",

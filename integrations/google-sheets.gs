@@ -41,6 +41,16 @@ var SOURCE_LABELS = {
   iterative: 'Iterative', surge: 'Surge (Peak XV)', astanahub: 'Astana Hub', platanus: 'Platanus',
   baobab: 'Baobab Network',
   startupchile: 'Start-Up Chile', villageglobal: 'Village Global', foundersfactory: 'Founders Factory',
+  catalonia: 'Barcelona & Catalonia Startup Hub',
+  sbir: 'US SBIR awards',
+  kima: 'Kima Ventures',
+  a16z: 'Andreessen Horowitz',
+  indexventures: 'Index Ventures',
+  northzone: 'Northzone',
+  svangel: 'SV Angel',
+  pointnine: 'Point Nine',
+  khosla: 'Khosla Ventures',
+  imec: 'imec.istart',
   aef: 'Alibaba Entrepreneurs Fund (HK)', zhenfund: 'ZhenFund', miracleplus: 'MiraclePlus', eic: 'EIC Accelerator (EU)'
 };
 var STATUS_LABELS = { active: 'Active', inactive: 'Inactive', acquired: 'Acquired', public: 'Public' };

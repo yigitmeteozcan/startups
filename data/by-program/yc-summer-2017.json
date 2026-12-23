@@ -420,9 +420,16 @@
     "extra": {},
     "id": "yc-skyways",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "sbir"
+    ],
     "founded": 2017,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-skyways-air-transportation",
+      "kima-skyways"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "L3Harris Invests in Skyways, Signs Autonomous VTOL Deal",
@@ -483,11 +490,13 @@
     "id": "yc-long-term-stock-exchange",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z"
     ],
     "founded": 2012,
     "sameAs": [
-      "500-long-term-stock-exchange"
+      "500-long-term-stock-exchange",
+      "a16z-ltse-services-inc"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -593,8 +602,13 @@
     "extra": {},
     "id": "yc-nobell-foods",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "a16z-alpine-bio"
+    ],
     "latestNews": {
       "title": "Non-dairy queen: Magi Richani's vegan cheese tastes like the real thing",
       "url": "https://www.redbull.com/gb-en/theredbulletin/nobell-foods-vegan-cheese",
@@ -1259,8 +1273,15 @@
     "extra": {},
     "id": "yc-ribbon-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "a16z-ribbon-health",
+      "svangel-ribbon-health"
+    ],
     "latestNews": {
       "title": "H1 acquires provider data company Ribbon Health",
       "url": "https://www.fiercehealthcare.com/health-tech/h1-acquires-ribbon-health-expand-its-reach-health-plan-digital-health-markets",
@@ -1519,8 +1540,13 @@
     "extra": {},
     "id": "yc-upcodes",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "pointnine-upcodes"
+    ],
     "latestNews": {
       "title": "UpCodes launches Copilot, an AI-based research assistant for building codes | TechCrunch",
       "url": "https://techcrunch.com/2023/05/30/upcodes-copilot-series-a",
@@ -1603,8 +1629,13 @@
     "extra": {},
     "id": "yc-standard-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "svangel-standard-ai"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -2228,9 +2259,16 @@
     "extra": {},
     "id": "yc-flock-safety",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2017,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-flock",
+      "svangel-flock-safety"
+    ],
     "latestNews": {
       "title": "Accelerating Innovation: Flock Secures $275 Million to Advance Crime-Solving Technology",
       "url": "https://www.flocksafety.com/articles/flock-safety-secures-major-funding",
@@ -3750,7 +3788,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2017,
     "program": "YC Summer 2017",
@@ -4713,7 +4751,12 @@
     "extra": {},
     "id": "yc-modular-science",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-modular-science"
+    ]
   },
   {
     "source": "yc",
@@ -6452,7 +6495,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://twitter.com/LyrebirdAi",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/lyrebird"
     },
@@ -6460,7 +6503,12 @@
     "id": "yc-lyrebird",
     "country": "Canada",
     "acquirer": "Descript",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-lyrebird-ai"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "descript.com"
@@ -6571,8 +6619,13 @@
     "extra": {},
     "id": "yc-templarbit",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "sbir-templarbit"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },

@@ -104,10 +104,14 @@
     "id": "yc-reddit",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z",
+      "svangel"
     ],
     "sameAs": [
-      "500-reddit"
+      "500-reddit",
+      "a16z-reddit",
+      "svangel-reddit"
     ],
     "latestNews": {
       "title": "Reddit’s I.P.O. Is a Content Moderation Success Story - The New York Times",
@@ -187,8 +191,13 @@
     "extra": {},
     "id": "yc-twitch",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2006,
+    "sameAs": [
+      "svangel-twitch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "twitch.tv"
@@ -1692,12 +1701,14 @@
     "id": "yc-argil",
     "country": "France",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "founded": 2023,
     "partner": "Aaron Epstein",
     "sameAs": [
-      "seedcamp-argil"
+      "seedcamp-argil",
+      "kima-argil"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -4843,7 +4854,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://twitter.com/Viki",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/viki"
     },
@@ -4852,7 +4863,12 @@
     },
     "id": "500-viki",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-viki"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7929430",

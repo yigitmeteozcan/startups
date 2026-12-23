@@ -610,8 +610,13 @@
     "extra": {},
     "id": "yc-checkr",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "svangel-checkr"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Announcing Checkr.org - Committed to Accelerating the Fair Chance Movement",
@@ -751,8 +756,15 @@
     "extra": {},
     "id": "yc-mux",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "a16z-mux",
+      "svangel-mux"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q55624256"
@@ -1264,8 +1276,15 @@
     "extra": {},
     "id": "yc-ribbon-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "a16z-ribbon-health",
+      "svangel-ribbon-health"
+    ],
     "latestNews": {
       "title": "H1 acquires provider data company Ribbon Health",
       "url": "https://www.fiercehealthcare.com/health-tech/h1-acquires-ribbon-health-expand-its-reach-health-plan-digital-health-markets",
@@ -1638,9 +1657,16 @@
     "extra": {},
     "id": "yc-duffel",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures",
+      "kima"
+    ],
     "founded": 2017,
     "partner": "Grey Baker",
+    "sameAs": [
+      "kima-duffel",
+      "indexventures-duffel"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -2541,9 +2567,14 @@
     "extra": {},
     "id": "yc-junction",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "pointnine-junction"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Junction, an API to link health wearables with labs, raises $18M | TechCrunch",
@@ -3301,9 +3332,14 @@
     "extra": {},
     "id": "yc-svix",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "a16z-svix"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Fixing Webhooks With New Funding From Andreessen Horowitz",
@@ -3478,8 +3514,14 @@
     "extra": {},
     "id": "yc-hubuc",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "catalonia-hubuc-hubuc-com",
+      "catalonia-hubuc-hubuc-com-2"
+    ],
     "latestNews": {
       "title": "HUBUC Launches P1, a global card issuing and processing engine, becoming a Mastercard Network Enablement Partner | Morningstar",
       "url": "https://www.morningstar.com/news/business-wire/20230213005654/hubuc-launches-p1-a-global-card-issuing-and-processing-engine-becoming-a-mastercard-network-enablement-partner",
@@ -3726,11 +3768,13 @@
     "id": "yc-pluggy",
     "country": "Brazil",
     "alsoIn": [
+      "catalonia",
       "plugandplay"
     ],
     "founded": 2020,
     "sameAs": [
-      "plugandplay-pluggy"
+      "plugandplay-pluggy",
+      "catalonia-pluggy"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -3799,12 +3843,14 @@
     "id": "yc-buro-de-ingresos",
     "country": "Mexico",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "founded": 2026,
     "partner": "Harj Taggar",
     "sameAs": [
-      "500-palenca-vech"
+      "500-palenca-vech",
+      "kima-palenca"
     ],
     "latestNews": {
       "title": "Experian backs LatAm income verification startup Palenca",
@@ -6284,9 +6330,14 @@
     "extra": {},
     "id": "yc-nango",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-nango"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -6943,9 +6994,14 @@
     "extra": {},
     "id": "yc-escape",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-escape"
+    ],
     "latestNews": {
       "title": "Escape raises $18M Series A to replace legacy scanners with AI agent-driven discovery, pentesting, and remediation",
       "url": "https://escape.tech/blog/escape-raises-18m-series-a/",
@@ -7981,7 +8037,7 @@
     "name": "Fileforge",
     "description": "API For PDF Document Workflows",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/6a97af94f2a8e762d28add9f85502c5647837362.png",
-    "website": "",
+    "website": "http://fileforge.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fileforge",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -8047,9 +8103,15 @@
     "extra": {},
     "id": "yc-fileforge",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
-    "partner": "Pete Koomen"
+    "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-fileforge"
+    ],
+    "websiteFrom": "kima-fileforge"
   },
   {
     "source": "yc",
@@ -8916,9 +8978,14 @@
     "extra": {},
     "id": "yc-browser-use",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "svangel-browser-use"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Browser Use, the tool making it easier for AI 'agents' to navigate websites, raises $17M | TechCrunch",
@@ -10328,5 +10395,3681 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-abyssale",
+    "source": "kima",
+    "name": "Abyssale",
+    "description": "Generate banners for social media & online advertising in minutes",
+    "logo": "",
+    "website": "http://abyssale.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketing / Adtech",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-agicap",
+    "source": "kima",
+    "name": "Agicap",
+    "description": "Cash Flow Forecasting tool for French SMBs",
+    "logo": "",
+    "website": "http://agicap.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-allude",
+    "source": "kima",
+    "name": "Allude",
+    "description": "Building the operating system for factory's shopfloors",
+    "logo": "",
+    "website": "http://allude.cc",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Industry",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-alma",
+    "source": "kima",
+    "name": "Alma",
+    "description": "Installment solution for retailers of all sizes",
+    "logo": "",
+    "website": "http://getalma.eu",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Finance",
+      "Retail",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-alpic",
+    "source": "kima",
+    "name": "Alpic",
+    "description": "The first MCP cloud platform. The easiest way to build, deploy, secure and monitor your MCP server",
+    "logo": "",
+    "website": "http://alpic.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Security",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-altertable",
+    "source": "kima",
+    "name": "Altertable",
+    "description": "Altertable is an AI-native data platform. Always-on agents model, monitor, and analyze data—surfacing insights, reducing cost, and unifying teams.",
+    "logo": "",
+    "website": "http://altertable.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-argil",
+    "source": "kima",
+    "name": "Argil",
+    "description": "Generate engaging AI videos",
+    "logo": "",
+    "website": "http://argil.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Laodis Menard",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/laodis",
+        "twitter": "https://x.com/LaodisOfficial",
+        "bio": "Create content for social media with your deepfake on Argil.ai Fascinated by stories, creative (wrote a SF novel and directed a thriller)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a527459fc948ea41e2339f548eddb3da189973b0.jpg"
+      },
+      {
+        "name": "Brivael Le Pogam",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/brivael-le-pogam-bbbb7185",
+        "twitter": "https://twitter.com/brivael",
+        "bio": "Hacker building the best video avatar for content creators.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7a4bd6fb28fd8dad8a627f0ffe7cae19dd705faf.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/argilai",
+      "twitter": "https://x.com/argildotai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "seedcamp",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-argil",
+      "seedcamp-argil"
+    ],
+    "foundersFrom": "yc-argil",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-11-27",
+        "stage": "",
+        "amountEur": 4900000,
+        "investors": [
+          "Axeleo",
+          "Charles Gorintin",
+          "EQT Ventures",
+          "Kwebblekop",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/4D1F14CF-7E77-4091-BA74-AC177638DD97"
+      }
+    ]
+  },
+  {
+    "id": "kima-asterism-kirha",
+    "source": "kima",
+    "name": "Asterism (Kirha)",
+    "description": "AI agents infrastructure for regulated industries (Pharma / Healthcare)",
+    "logo": "",
+    "website": "http://kirha.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Health",
+      "Industry",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-blueboard",
+    "source": "kima",
+    "name": "BlueBoard",
+    "description": "For brands and manufacturers that sell via online retailers, BlueBoard is the simplest, most reliable and powerful tool to monitor and analyse their distribution.",
+    "logo": "",
+    "website": "http://blueboard.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Big Data",
+      "Retail",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-bluecargo",
+    "source": "kima",
+    "name": "BlueCargo",
+    "description": "BlueCargo brings visibility to optimize operations in seaport terminals. Our predictive algorithms streamline container management to increase terminal’s productivity, reduce operational costs and enhance the quality of service.",
+    "logo": "",
+    "website": "http://bluecargo.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "Industry",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Alexandra Griffon",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/alexandra-griffon-a6416b8b/",
+        "bio": "After graduating from ESSEC Business School and UC Berkeley, Alexandra started to work as a merger and acquisitions analyst (Lazard, Paris) and in the retail industry as a sales & stock analyst (Guerlain, NYC). She then followed her entrepreneurial spirit to take the plunge and co-founded BlueCargo - aiming at disrupting an industry that fuel our global economy.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f5f3084349eaffba1d02465af45152d959ff207f.jpg"
+      },
+      {
+        "name": "Laura Theveniau",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/laura-theveniau-baa878b5/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a8c9eda7bf186f7ff48c685a6f82069824a114a1.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bluecargo",
+      "twitter": "https://x.com/BlueCargo_",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/bluecargo"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-bluecargo"
+    ],
+    "foundersFrom": "yc-bluecargo",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@bluecargo.io"
+  },
+  {
+    "id": "kima-blynt-ai",
+    "source": "kima",
+    "name": "Blynt AI",
+    "description": "Blynt is the customization infrastructure for speech models, solving the reliability problems that make voice interfaces break in real-world conditions.",
+    "logo": "",
+    "website": "http://blynt.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-09",
+        "stage": "Pre-Seed",
+        "amountEur": 5514706,
+        "investors": [
+          "Arthur Mensch",
+          "Cédric O",
+          "Charles Gorintin",
+          "Daphni",
+          "Drysdale Ventures",
+          "Heartcore Capital",
+          "Irregular Expressions",
+          "Kima Ventures",
+          "OPRTRS Club",
+          "Ovni Capital",
+          "Romain Niccoli",
+          "STATION F"
+        ],
+        "url": "https://funding.tech.eu/deals/9B295FDF-063B-4D61-AC32-12B887EE45AE"
+      }
+    ]
+  },
+  {
+    "id": "kima-bodyguard",
+    "source": "kima",
+    "name": "Bodyguard",
+    "description": "Bodyguard offers unique AI technology that protects people and businesses from cyber-bullying.",
+    "logo": "",
+    "website": "http://bodyguard.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketplace",
+      "Media",
+      "Social",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bodyguard-intl",
+      "twitter": "https://x.com/Bodyguard_intl",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/bodyguard"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-bodyguard"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q140669040"
+  },
+  {
+    "id": "kima-brainboard",
+    "source": "kima",
+    "name": "Brainboard",
+    "description": "Visually build and manage cloud infrastructures. End-to-end cloud management platform that empowers collaboration, enforces security and accelerate automation.",
+    "logo": "",
+    "website": "http://brainboard.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Chafik Belhaoues",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/chafik-belhaoues-%E2%98%81-4145b320/",
+        "twitter": "https://twitter.com/ChafikBelhaoues",
+        "bio": "- Engineer with 17 years of experience on infrastructures (SRE, cloud architect, then software developer) - Former CTO of Scaleway (french cloud provider) - CEO at Brainboard.co",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da747ede5d673ae5a5f0d9fc0c7db1c435dd2634.jpg"
+      },
+      {
+        "name": "Jeremy Albinet",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeremy-albinet/",
+        "bio": "- 10 years designing Cloud architectures and building infrastructures - co-founder of Brainboard - former SRE @Scaleway",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0c9f80e3928db234f29e441262a0149df1f3ca22.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/brainboard-co",
+      "twitter": "https://x.com/brainboard_co",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/brainboard",
+      "github": "https://github.com/brainboard"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-brainboard"
+    ],
+    "foundersFrom": "yc-brainboard",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-brassmonkey",
+    "source": "kima",
+    "name": "BrassMonkey",
+    "description": "Low-latency Live Streaming Platform for iOS, Android, HTML5, and IoT devices.",
+    "logo": "",
+    "website": "http://red5pro.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Media",
+      "Mobile",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-bubble",
+    "source": "kima",
+    "name": "Bubble",
+    "description": "Bubble is a no-code tool that lets you build any web app without code.",
+    "logo": "",
+    "website": "http://bubble.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketplace",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-bump",
+    "source": "kima",
+    "name": "Bump",
+    "description": "API change management platform",
+    "logo": "",
+    "website": "http://bump.sh",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-cleo-labs",
+    "source": "kima",
+    "name": "Cleo Labs",
+    "description": "AI for product compliance",
+    "logo": "",
+    "website": "http://cleolabs.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Education",
+      "API",
+      "Legaltech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-04-30",
+        "stage": "",
+        "amountEur": 1500000,
+        "investors": [
+          "Accel fund",
+          "Ambre Soubiran",
+          "Boris Paillard",
+          "Charles Sutton",
+          "Financière Saint-James",
+          "Kima Ventures",
+          "Larry Berger",
+          "Stéphanie Zolesio"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A532B3B1-60CB-4DB8-B6AD-7E4BF4E15F10"
+      }
+    ]
+  },
+  {
+    "id": "kima-clipdrop",
+    "source": "kima",
+    "name": "ClipDrop",
+    "description": "Capture and transfer anything around you.",
+    "logo": "",
+    "website": "http://clipdrop.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Marketing / Adtech",
+      "Mobile",
+      "Retail",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Cyril Diagne",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/cyrildiagne/",
+        "twitter": "https://www.twitter.com/cyrildiagne",
+        "bio": "Co-founder and CEO of Init ML. Former Professor and Head of Media & Interaction Design at ECAL (Lausanne University of Arts & Design, Switzerland) Former artist in residence at Google Arts & Culture, where I helped kickstart the Google Arts Experiments initiative and created multiple machine learning projects such as the viral Google Art Selfie.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2eaf5d2fea43252a16177e16761d333c08cc8c89.jpg"
+      },
+      {
+        "name": "Jonathan Blanchet",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jonathanblanchet/",
+        "twitter": "https://twitter.com/jblanchefr",
+        "bio": "Co-founder and CTO of ClipDrop. I have been working with the web stack for more than 10 years and more recently focused on new fields like Machine Learning, DevOps… I'm also a happy member of the Lab212 interdisciplinary art collective.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e93136b1643191adcbaa5aee3e0a9191bf2704ce.jpg"
+      },
+      {
+        "name": "Damien Henry",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/damien-henr7/",
+        "twitter": "https://twitter.com/dh7net",
+        "bio": "Co-founder and COO of ClipDrop. Created Google Cardboard with a friend in Paris Head of Innovation for @googlearts Lab Previously: co-founded @audiogaming & @novelab",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d2e0e081f6f6e1a57ad6bd0237f31cf364cabc53.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/clipdropapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-clipdrop"
+    ],
+    "status": "acquired",
+    "foundersFrom": "yc-clipdrop",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-08-27",
+        "stage": "Seed",
+        "amountEur": 1200000,
+        "investors": [
+          "Air Street Capital",
+          "Namrata Ganatra",
+          "Carl Riviera",
+          "Edward Miller",
+          "Ian R. P. Hogarth",
+          "Kaj Drobin",
+          "Kima Ventures",
+          "Maria Raga",
+          "Matt Robinson",
+          "Siavash Ghorbani",
+          "Soma Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4574E258-F8CB-4A40-BB76-A0EE5C2CFE1F"
+      }
+    ]
+  },
+  {
+    "id": "kima-codspeed",
+    "source": "kima",
+    "name": "CodSpeed",
+    "description": "CodSpeed is a software performance optimization tool that allows engineering teams to measure and anticipate performance regressions before deployment.",
+    "logo": "",
+    "website": "http://codspeed.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/codspeed",
+      "twitter": "https://twitter.com/codspeedhq",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/codspeed"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-codspeed"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@codspeed.io"
+  },
+  {
+    "id": "kima-deepsight",
+    "source": "kima",
+    "name": "Deepsight",
+    "description": "Deepsight is a SaaS predictive planning solution for retail stores",
+    "logo": "",
+    "website": "http://deepsight.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "Retail",
+      "API",
+      "Food/Agritech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-dottxt",
+    "source": "kima",
+    "name": "dottxt",
+    "description": "Text Engineering",
+    "logo": "",
+    "website": "http://dottxt.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-easop",
+    "source": "kima",
+    "name": "Easop",
+    "description": "ESOP made easy for global teams",
+    "logo": "",
+    "website": "http://easop.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "API",
+      "Legaltech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-easyship",
+    "source": "kima",
+    "name": "Easyship",
+    "description": "Ship worldwide like a pro. 100+ Shipping solutions discounted up to 70%. Automate shipping. Show real-time shipping rates and taxes at checkout for every country",
+    "logo": "",
+    "website": "http://easyship.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Augustin Ceyrac",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Paul Lugagne Delpon",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Reuben Philip Abraham",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tommaso Tamburnotti",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/easyship",
+      "twitter": "https://x.com/goeasyship",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-easyship"
+    ],
+    "foundersFrom": "500-easyship",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-fileforge",
+    "source": "kima",
+    "name": "Fileforge",
+    "description": "An API for PDF document workflows",
+    "logo": "",
+    "website": "http://fileforge.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Pierre Dorge",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/pierre-dorge-3372bb16a",
+        "bio": "Formerly at the helm of Lleed & Partners, a digital consulting firm specialised in commodities trading, I am now building Fileforge. Coding since high school and with a solid academical background in computer science from ETH Zürich and EPFL, I love building and solving complexe challenges. Besides coding and building businesses, I enjoy training Muay Thai and playing the classical guitar in my free time.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2269cc7677a5200c9ef8448cf7e283ba71fc6f0b.jpg",
+        "active": false
+      },
+      {
+        "name": "Titouan Launay",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/titouan-launay/?locale=en_US",
+        "twitter": "https://twitter.com/titouan325",
+        "bio": "Titouan Launay, formerly at the helm of a 6-figures software consulting company, is now channeling his expertise into Fileforge, his latest venture. Coding since high school and with a solid background in civil engineering and architecture from INSA Lyon, he's adept at tackling complex challenges with a creative twist. He is passionate about photography, and previously built a successful software consulting company.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4ce2ac3add615e78c8101c081b5b0e3f6686a1a3.jpg",
+        "active": false
+      },
+      {
+        "name": "Auguste Lefevre",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/augustelefevre/",
+        "twitter": "https://twitter.com/thisisnotfranck",
+        "bio": "Co-founder at Fileforge. Background in Computer Science from ETH Zurich and Quantitative Finance as PhD (dropout) from the National University of Singapore. Interested in tech, finance and history.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/63917600d1f074984fbf12a71a29fad08f4e27c4.jpg",
+        "active": false
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fileforge",
+      "twitter": "https://x.com/fileforgelabs",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/OnedocLabs"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-fileforge"
+    ],
+    "foundersFrom": "yc-fileforge"
+  },
+  {
+    "id": "kima-flowie",
+    "source": "kima",
+    "name": "Flowie",
+    "description": "Whatsapp for invoicings",
+    "logo": "",
+    "website": "http://flowie.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-follow",
+    "source": "kima",
+    "name": "Follow",
+    "description": "Patient follow up software for doctors",
+    "logo": "",
+    "website": "http://follow.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "Health",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-formel-ai",
+    "source": "kima",
+    "name": "Formel AI",
+    "description": "Formal verification for AI answers: proven against your rules",
+    "logo": "",
+    "website": "http://formel.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Industry",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-ibanfirst",
+    "source": "kima",
+    "name": "Ibanfirst",
+    "description": "Founded in 2013, iBanFirst empowers companies to make foreign exchange payments and transfers, using real-time FX rates. We offer a solution that’s cost-effective, secure, simple and fast. We recognise traditional banks provide a wide range of services for business, but specifically for FX services to companies, we are a genuine alternative to their complex, costly, slow service and hidden fees. Instead, we offer a platform whose technology is purpose-built for efficient ease of use by our clients, while also being fully transparent.",
+    "logo": "",
+    "website": "http://ibanfirst.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-jubiwee",
+    "source": "kima",
+    "name": "Jubiwee",
+    "description": "Jubiwee is your managers' personal analyst on People topics",
+    "logo": "",
+    "website": "http://jubiwee.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-kaiko",
+    "source": "kima",
+    "name": "Kaiko",
+    "description": "Market data provider in the blockchain-based digital assets space, providing institutional investors and market participants with enterprise-grade data infrastructure.",
+    "logo": "",
+    "website": "http://kaiko.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Big Data",
+      "Finance",
+      "API",
+      "Bitcoin"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-kaiko"
+    ],
+    "rounds": [
+      {
+        "date": "2026-09-14",
+        "stage": "Series B",
+        "amountEur": 49346377,
+        "investors": [
+          "Anthemis",
+          "BNP Paribas",
+          "Bpifrance",
+          "Broadridge",
+          "Canton Foundation",
+          "Coinbase Ventures",
+          "DRW Venture Capital",
+          "Nasdaq Ventures",
+          "Point Nine",
+          "Revaia",
+          "Royal Bank of Canada",
+          "S&P Global",
+          "Stellar Ventures",
+          "Susquehanna Private Equity Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/3D9A7846-4565-4621-BA42-4D5692892BC0"
+      },
+      {
+        "date": "2022-06-28",
+        "stage": "Series B",
+        "amountEur": 50184642,
+        "investors": [
+          "Alven",
+          "Anthemis",
+          "Eight Roads Ventures",
+          "Point9",
+          "Revaia",
+          "Underscore VC"
+        ],
+        "url": "https://funding.tech.eu/deals/4538A35D-4939-4DA9-A888-D62D7B651EDA"
+      },
+      {
+        "date": "2021-06-24",
+        "stage": "",
+        "amountEur": 20107239,
+        "investors": [
+          "Alven",
+          "Anthemis",
+          "Hashkey Capital",
+          "Point Nine Capital",
+          "Underscore VC"
+        ],
+        "url": "https://funding.tech.eu/deals/1E2EC889-A715-455D-9BE3-C09F3DD76392"
+      },
+      {
+        "date": "2019-10-01",
+        "stage": "Seed",
+        "amountEur": 5000000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/60FE22AB-0694-46BA-E26E-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "kima-koyeb",
+    "source": "kima",
+    "name": "Koyeb",
+    "description": "The fastest way to deploy applications globally.",
+    "logo": "",
+    "website": "http://koyeb.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/koyeb",
+      "twitter": "https://x.com/gokoyeb",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-koyeb"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-10-15",
+        "stage": "Pre-Seed",
+        "amountEur": 1400000,
+        "investors": [
+          "ISAI",
+          "Kima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BEEB850A-0344-4780-F01D-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "kima-liveblocks",
+    "source": "kima",
+    "name": "Liveblocks",
+    "description": "Liveblocks is a set of APIs and tools that helps you create performant and reliable multiplayer experiences in minutes.",
+    "logo": "",
+    "website": "http://liveblocks.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/liveblocks",
+      "twitter": "https://x.com/liveblocks",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-liveblocks"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "kima-luna",
+    "source": "kima",
+    "name": "Luna",
+    "description": "Next generation Open Source Self Serving BI",
+    "logo": "",
+    "website": "http://enso.org",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Poland"
+    },
+    "country": "Poland",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-manycore",
+    "source": "kima",
+    "name": "ManyCore",
+    "description": "We make software 10x faster",
+    "logo": "",
+    "website": "http://manycore.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Mobile",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-mati",
+    "source": "kima",
+    "name": "Mati",
+    "description": "Identity Verification & Fraud Prevention | Instant, automated and on-demand",
+    "logo": "",
+    "website": "http://getmati.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketplace",
+      "Sharing Economy",
+      "Finance",
+      "Security",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-meria",
+    "source": "kima",
+    "name": "Meria",
+    "description": "Meria is a French company founded in 2017, specializing in blockchain and cryptocurrency technologies. Our mission is to make complex investment solutions based on blockchain technologies accessible. Our solutions are aimed at individuals, professionals and institutionals.",
+    "logo": "",
+    "website": "http://meria.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic",
+      "SaaS",
+      "Finance",
+      "API",
+      "Bitcoin"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-nango",
+    "source": "kima",
+    "name": "Nango",
+    "description": "Open-source platform for product integrations",
+    "logo": "",
+    "website": "http://nango.dev",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Robin Guldener",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/rguldener/",
+        "twitter": "https://twitter.com/rguldener",
+        "bio": "Founded Nango after seeing first hand how hard it to build product integrations between SaaS. Previously co-founded Avrios, a B2B SaaS for car fleet management, and grew it to 1000+ customers.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0793b7421c8ecb8547d4924cc5411a30b470c69.jpg"
+      },
+      {
+        "name": "Bastien Beurier",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/bastienbeurier/",
+        "bio": "Recidivist founder (2 x YC). Previously software engineer at Uber, Trip.com, Triplebyte.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8ded56a80d6a52a415fd82cd498b6abe1a7718e4.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/nangohq",
+      "twitter": "https://x.com/nangohq",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/NangoHQ"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-nango"
+    ],
+    "foundersFrom": "yc-nango",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "kima-numary",
+    "source": "kima",
+    "name": "Numary",
+    "description": "Open Source Financial Ledger for Platforms & Fintechs",
+    "logo": "",
+    "website": "http://numary.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketplace",
+      "Finance",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-numeral",
+    "source": "kima",
+    "name": "Numeral",
+    "description": "Payment operations platform for tech companies",
+    "logo": "",
+    "website": "http://numeral.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-palenca",
+    "source": "kima",
+    "name": "Palenca",
+    "description": "Payroll API for LatAm",
+    "logo": "",
+    "website": "http://palenca.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "José Carlos Aguilar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pepejcar/",
+        "bio": "Co-founder & CEO @ Buró de Ingresos",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d95608c94750ae31ca1b07753510b403ecaab53a.jpg"
+      },
+      {
+        "name": "Pierre Delarroqua",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/delarroqua",
+        "bio": "Co-founder @ Buró de Ingresos. Previously Data Scientist @ Uber.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e2fd961b02c92870df540a46a634aef5454b9cff.jpg"
+      },
+      {
+        "name": "Antoine Nguyen Hong Duc",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antoinenguyenhd/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/01a4e4901ed70315cf09805a0c10c2ad29654ba1.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bur%C3%B3-de-ingresos",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "country": "Mexico",
+    "alsoIn": [
+      "500",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-buro-de-ingresos",
+      "500-palenca-vech"
+    ],
+    "foundersFrom": "yc-buro-de-ingresos",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-pelican",
+    "source": "kima",
+    "name": "Pelican",
+    "description": "The only FCA regulated app in the world where you can trade and chat in one place.",
+    "logo": "",
+    "website": "http://pelicantrading.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "Mobile",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-pharaday",
+    "source": "kima",
+    "name": "Pharaday",
+    "description": "AI powered tech solutions for supply chains",
+    "logo": "",
+    "website": "http://pharaday.net",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "Industry",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-primer",
+    "source": "kima",
+    "name": "Primer",
+    "description": "The open payments infrastructure.",
+    "logo": "",
+    "website": "http://primerapi.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-qantum",
+    "source": "kima",
+    "name": "Qantum",
+    "description": "Enterprise-grade financial software with native IFRS/US GAAP management",
+    "logo": "",
+    "website": "http://qantum.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-questdb",
+    "source": "kima",
+    "name": "QuestDB",
+    "description": "QuestDB is a lightning fast database for big data and analytics.",
+    "logo": "",
+    "website": "http://questdb.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-revolugo",
+    "source": "kima",
+    "name": "Revolugo",
+    "description": "Revolugo is the accommodation booking platform for events",
+    "logo": "",
+    "website": "http://revolugo.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Travel / Tourism",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-rivage",
+    "source": "kima",
+    "name": "Rivage",
+    "description": "SaaS immobilier pour les administrateurs de biens",
+    "logo": "",
+    "website": "http://rivage.immo",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-04-27",
+        "stage": "",
+        "amountEur": 50000000,
+        "investors": [
+          "Strada Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/58DF01BC-8AF5-4C6E-B9C8-6E4E506FD8CA"
+      },
+      {
+        "date": "2026-02-12",
+        "stage": "Pre-Seed",
+        "amountEur": 2600000,
+        "investors": [
+          "Partech"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/C9A1B27E-4F56-4484-856A-8D85C1EFF0FF"
+      }
+    ]
+  },
+  {
+    "id": "kima-rogue-cortex",
+    "source": "kima",
+    "name": "Rogue Cortex",
+    "description": "Software and hardware tools for building better robots",
+    "logo": "",
+    "website": "http://roguecortex.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-rollee",
+    "source": "kima",
+    "name": "Rollee",
+    "description": "The secured API for employment data in Europe.",
+    "logo": "",
+    "website": "http://getrollee.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "Security",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rollee",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-rollee"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "kima-scenario",
+    "source": "kima",
+    "name": "Scenario",
+    "description": "Scenario is the creative AI infrastructure for studios and brands. Train custom AI models on your art style, access 500+ models across image, video, 3D, and audio, and build automated workflows to generate on-brand assets at scale. Trusted by 15,000+ customers including Ubisoft, Supercell, Epic Games, Voodoo & many more.",
+    "logo": "",
+    "website": "http://scenario.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketing / Adtech",
+      "Media",
+      "API",
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-scoreplay",
+    "source": "kima",
+    "name": "ScorePlay",
+    "description": "Automatically classify, distribute and monetize your media assets",
+    "logo": "",
+    "website": "http://scoreplay.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketplace",
+      "Entertainment",
+      "Media",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Portugal"
+    },
+    "country": "Portugal",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-semaphore",
+    "source": "kima",
+    "name": "Semaphore",
+    "description": "Semaphore facilitates business identity verification globally to support compliance with anti-money laundering requirements (KYB for AML-CFT). We build direct connections to official registers to extract company documents & data in real time and make them available in a standardized format through a single API and web interface.",
+    "logo": "",
+    "website": "http://getsemaphore.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-stacksync",
+    "source": "kima",
+    "name": "Stacksync",
+    "description": "Real-time and two-way sync between CRMs and Databases",
+    "logo": "",
+    "website": "http://stacksync.cloud",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketing / Adtech",
+      "Big Data",
+      "Industry",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ruben Burdin",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/ruben-burdin",
+        "twitter": "https://twitter.com/BurdinRuben",
+        "bio": "Data movement, CRM and ERP. Currently redefining Enterprise systems integration.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4061f5770334dd4f75c03dac51b56a94a443c912.jpg"
+      },
+      {
+        "name": "Alexis Favre",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/favre-alexis",
+        "bio": "Building the future of Data Movement! (and baking delicious french bakeries ;)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ad6001c2ad8e6cc5cefc63295a034dcab364239f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/stacksyncdata",
+      "twitter": "https://x.com/stacksyncdata",
+      "facebook": "https://www.facebook.com/stacksyncdata",
+      "crunchbase": "https://www.crunchbase.com/organization/stacksync",
+      "github": "https://github.com/stacksyncdata"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-stacksync"
+    ],
+    "foundersFrom": "yc-stacksync"
+  },
+  {
+    "id": "kima-stamplay",
+    "source": "kima",
+    "name": "Stamplay",
+    "description": "Connect all your SaaS & Web services within a single backend development platform.",
+    "logo": "",
+    "website": "http://stamplay.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Giuliano Lacobelli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nicola Mattina",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-stamplay"
+    ],
+    "foundersFrom": "500-stamplay",
+    "rounds": [
+      {
+        "date": "2015-01-01",
+        "stage": "Seed",
+        "amountEur": 247097,
+        "investors": [
+          "Seedrs"
+        ],
+        "url": "https://funding.tech.eu/deals/BD0DA5CD-54A9-4793-A11C-08D91092C887"
+      },
+      {
+        "date": "2013-08-01",
+        "stage": "Seed",
+        "amountEur": 75330,
+        "investors": [
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/FDDF69FF-B737-4CBA-A11B-08D91092C887"
+      },
+      {
+        "date": "2012-08-01",
+        "stage": "Seed",
+        "amountEur": 50000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/3054EABD-510D-4687-A11A-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "kima-strapi",
+    "source": "kima",
+    "name": "Strapi",
+    "description": "API creation made simple, secure and fast.",
+    "logo": "",
+    "website": "http://strapi.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-strapi"
+    ]
+  },
+  {
+    "id": "kima-swan",
+    "source": "kima",
+    "name": "Swan",
+    "description": "Create bank accounts, Visa cards and IBANs in minutes with our DIY banking platform",
+    "logo": "",
+    "website": "http://swan.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-switstack",
+    "source": "kima",
+    "name": "switstack",
+    "description": "switstack is a secure and certified EMV infrastructure provided as a service that implements a web based universal API (i.e. a universal SDK) for fast and simple POI devices integrations (for all PCI-PTS and COTS android based platforms). With Switcloud, teams build advanced software architectures for in-store payment acceptance solutions without constraints on the platform choice and its underlying APIs.",
+    "logo": "",
+    "website": "http://switstack.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "Security",
+      "Retail",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-tanker",
+    "source": "kima",
+    "name": "Tanker",
+    "description": "Empower trust in your applications, by design. Embed Tanker SDK into your app to add collaborative end-to-end encryption in a few lines of code.",
+    "logo": "",
+    "website": "http://tanker.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Security",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-the-forecasting-company",
+    "source": "kima",
+    "name": "The Forecasting Company",
+    "description": "We build foundation models for time series.",
+    "logo": "",
+    "website": "http://theforecastingcompany.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Big Data",
+      "API",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Geoffrey Negiar",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/geoffrey-negiar",
+        "twitter": "https://twitter.com/geoffnegiar",
+        "bio": "Co-founder and CEO at The Forecasting Company, helping enterprise customers improve their operational decision making. PhD grad from UC Berkeley's BAIR. I spent time with Amazon Forecasting Science in SCOT, Google Brain, and Bloomberg LP where I worked on forecasting, optimization and deep learning research.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1405ba13745e1a927a3a148c06f19107b872b5cb.jpg"
+      },
+      {
+        "name": "Joachim Fainberg",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/jfainberg",
+        "bio": "PhD in ML for speech and full-stack developer. Interned at Sonos where I built an on-device wake word detector and at Bloomberg building a large ASR system. Worked full-time at JPMorgan in their Machine Learning Center of Excellence in New York, and then at two startups, team lead ML/NLP at Consigli, a prop-tech startup, and sr algorithm engineer and full-stack at Vind AI, a SaaS for designing off-shore wind parks.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fb76b21ae218ae6c93172ecfc0f3ecbd719a095.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/104348230",
+      "twitter": "https://x.com/forecastingco",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/the-forecasting-company",
+      "github": "https://github.com/theforecastingcompany"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-the-forecasting-company"
+    ],
+    "foundersFrom": "yc-the-forecasting-company",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-tooso",
+    "source": "kima",
+    "name": "Tooso",
+    "description": "Tooso is an AI search & discovery platform for e-commerce that allows customers to find the most relevant products in the most natural way: their own language. With a simple API integration, we help brands and digital retailers to offer a powerful text and vocal interface that adapts in real time to the intentions of their customers and guides them to discover the most relevant products.",
+    "logo": "",
+    "website": "http://tooso.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Big Data",
+      "Media",
+      "Retail",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ciro Greco",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jacopo Tagliabue",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mattia Pavoni",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "alchemist",
+      "cdl"
+    ],
+    "sameAs": [
+      "alchemist-tooso",
+      "cdl-tooso"
+    ],
+    "status": "acquired",
+    "foundersFrom": "alchemist-tooso",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "kima-triver",
+    "source": "kima",
+    "name": "Triver",
+    "description": "Instant capital in a click for small businesses",
+    "logo": "",
+    "website": "http://triver.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-trustpair",
+    "source": "kima",
+    "name": "Trustpair",
+    "description": "Trustpair uses IA to allow financial departments to protect from fraud errors on wire-payments.",
+    "logo": "",
+    "website": "http://trustpair.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "Security",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-unifai",
+    "source": "kima",
+    "name": "Unifai",
+    "description": "Unifai is an AI-powered Data Onboarding platform for retailers and retailtechs",
+    "logo": "",
+    "website": "http://unifai.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Marketplace",
+      "Big Data",
+      "Retail",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-venly",
+    "source": "kima",
+    "name": "Venly",
+    "description": "Blockchain/Web3 technology provider delivering a suite of products for web2 developers and businesses.",
+    "logo": "",
+    "website": "http://venly.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Marketplace",
+      "Entertainment",
+      "API",
+      "Bitcoin",
+      "Gaming",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/venly-io",
+      "twitter": "https://x.com/Venly_io",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-venly"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-04-28",
+        "stage": "Series A",
+        "amountEur": 21000000,
+        "investors": [
+          "Alpaca VC",
+          "Coinbase Ventures",
+          "Courtside Ventures",
+          "Fortino Capital",
+          "High-Tech Gründerfonds (HTGF)",
+          "imec.istart",
+          "LeadBlock Partners",
+          "Plug and Play",
+          "Tioga Capital",
+          "Transcend Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/F3F52C68-C9BC-4990-AD78-F2C0C81A8AFC"
+      },
+      {
+        "date": "2021-06-17",
+        "stage": "",
+        "amountEur": 500000,
+        "investors": [
+          "Tioga Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/59829835-6240-46C0-90C4-AF49DD5E3EBD"
+      }
+    ]
+  },
+  {
+    "id": "kima-voxeet",
+    "source": "kima",
+    "name": "Voxeet",
+    "description": "APIs for 3D surround sound voice and video communication. The Voxeet end-to-end platform enables WebRTC with TrueVoice™, the only 3D surround-sound audio and video experience. Our APIs enable any third party to deliver crystal clear audio and video. Voxeet also delivers screen sharing, presentation mode, broadcasting, call recording, translation, messaging, scheduling and more.",
+    "logo": "",
+    "website": "http://voxeet.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Mobile",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Stephane Giraudie",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Benoit Senard",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Larry Fornallaz",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/voxeet"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-voxeet"
+    ],
+    "foundersFrom": "500-voxeet",
+    "wikidata": "Q7942371",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "kima-wavo",
+    "source": "kima",
+    "name": "Wavo",
+    "description": "Accélérez votre croissance sans contrainte : zéro dette, zéro BFR",
+    "logo": "",
+    "website": "http://wavo.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Sharing Economy",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-10-13",
+        "stage": "",
+        "amountEur": 10000000,
+        "investors": [
+          "Axeleo Capital",
+          "Eurazeo",
+          "Hub612"
+        ],
+        "url": "https://funding.tech.eu/deals/4CE58F59-85A0-4526-AFBA-0A7C2B047B50"
+      },
+      {
+        "date": "2025-02-18",
+        "stage": "",
+        "amountEur": 3500000,
+        "investors": [
+          "Clint Capital",
+          "HUB612 Participations",
+          "Kima Ventures",
+          "Tony Parker"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/44466050-E05C-46F9-A886-6CEAEE7274FE"
+      }
+    ]
+  },
+  {
+    "id": "kima-wedoogift",
+    "source": "kima",
+    "name": "Wedoogift",
+    "description": "Online Gift Voucher Service",
+    "logo": "",
+    "website": "http://wedoogift.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-well",
+    "source": "kima",
+    "name": "Well",
+    "description": "Power your product with thousands of invoices & receipts retrieval integrations",
+    "logo": "",
+    "website": "http://wellapp.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Finance",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-12",
+        "stage": "Pre-Seed",
+        "amountEur": 3609783,
+        "investors": [
+          "199 Ventures",
+          "Kima Ventures",
+          "OPRTRS Club",
+          "Purple",
+          "RELICS VENTURES",
+          "Source Ventures",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/C2C5724A-EDFA-4616-8F3D-BA462B1E2730"
+      }
+    ]
+  },
+  {
+    "id": "kima-zealy",
+    "source": "kima",
+    "name": "Zealy",
+    "description": "Zealy transforms users into creators, inspired by the open-source movement where everyone can contribute to a community.",
+    "logo": "",
+    "website": "http://zealy.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Marketing / Adtech",
+      "Sharing Economy",
+      "API",
+      "Bitcoin"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-codat",
+    "source": "indexventures",
+    "name": "Codat",
+    "description": "",
+    "logo": "",
+    "website": "http://www.codat.io",
+    "sourceUrl": "https://www.indexventures.com/companies/codat/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Open Source",
+      "API",
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-cord",
+    "source": "indexventures",
+    "name": "Cord",
+    "description": "",
+    "logo": "",
+    "website": "http://cord.com",
+    "sourceUrl": "https://www.indexventures.com/companies/cord/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Freemium",
+      "API",
+      "Communications",
+      "Don'T Know/Pre-Revenue"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-duffel",
+    "source": "indexventures",
+    "name": "Duffel",
+    "description": "The complete toolkit to sell travel.",
+    "logo": "",
+    "website": "http://duffel.com",
+    "sourceUrl": "https://www.indexventures.com/companies/duffel/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "API",
+      "Travel & Leisure"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Steve Domin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/stevedomin/",
+        "twitter": "https://twitter.com/stevedomin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b29e95cec25ce220d0880fd127cc0ebc6fa607d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/duffelhq",
+      "twitter": "https://x.com/duffelhq",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/duffelhq",
+      "github": "https://github.com/duffelhq"
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "kima",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-duffel",
+      "kima-duffel"
+    ],
+    "foundersFrom": "yc-duffel",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2019-10-01",
+        "stage": "Series B",
+        "amountEur": 27550739,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/22B6A98C-BBC0-4D0B-DF82-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series A",
+        "amountEur": 19136627,
+        "investors": [
+          "Benchmark"
+        ],
+        "url": "https://funding.tech.eu/deals/0180B777-222D-40DD-DF81-08D91092C887"
+      },
+      {
+        "date": "2018-08-31",
+        "stage": "Seed",
+        "amountEur": 4019843,
+        "investors": [
+          "Blossom Capital",
+          "Index Ventures",
+          "The Crankstart Foundation"
+        ],
+        "url": "https://funding.tech.eu/deals/4F1EE2DF-B903-4B10-DF80-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "indexventures-factual",
+    "source": "indexventures",
+    "name": "Factual",
+    "description": "",
+    "logo": "",
+    "website": "http://factual.com",
+    "sourceUrl": "https://www.indexventures.com/companies/factual/",
+    "location": "Los Angeles, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "Big Data",
+      "Analytics",
+      "Business Services",
+      "API",
+      "Bi",
+      "License Fees",
+      "Mapping"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gil Elbaz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/factual-inc/",
+      "twitter": "https://twitter.com/Factual",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-factual"
+    ],
+    "status": "acquired",
+    "foundersFrom": "a16z-factual"
+  },
+  {
+    "id": "indexventures-kong",
+    "source": "indexventures",
+    "name": "Kong",
+    "description": "",
+    "logo": "",
+    "website": "http://konghq.com",
+    "sourceUrl": "https://www.indexventures.com/companies/kong/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "Open Source",
+      "Software",
+      "Infrastructure",
+      "API",
+      "SaaS",
+      "Dev Ops / Tech Ops"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Augusto Marietti",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marco Palladino",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/konghq/home/",
+      "twitter": "https://twitter.com/thekonginc",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-kong"
+    ],
+    "foundersFrom": "a16z-kong"
+  },
+  {
+    "id": "indexventures-scale",
+    "source": "indexventures",
+    "name": "Scale",
+    "description": "Data-centric infrastructure to accelerate the development of AI",
+    "logo": "",
+    "website": "http://scale.com",
+    "sourceUrl": "https://www.indexventures.com/companies/scale/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software",
+      "API"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Alexandr Wang",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/alexandrwang",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f98055a86c3c19a54f3fdd488ed3a4f88c8a0ec5.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/scaleai",
+      "twitter": "https://x.com/scale_AI",
+      "facebook": "https://www.facebook.com/scaleapi",
+      "crunchbase": "https://www.crunchbase.com/organization/scale-2",
+      "github": "https://github.com/scaleapi"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-scale-ai"
+    ],
+    "foundersFrom": "yc-scale-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -17,6 +17,8 @@
     seedcamp: "Seedcamp", startmate: "Startmate", startupwiseguys: "Startup Wise Guys", jstartup: "J-Startup",
     iterative: "Iterative", surge: "Surge (Peak XV)", astanahub: "Astana Hub", platanus: "Platanus",
     baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
+    catalonia: "Barcelona & Catalonia Startup Hub", sbir: "US SBIR awards", kima: "Kima Ventures", a16z: "Andreessen Horowitz", indexventures: "Index Ventures",
+    northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla Ventures", imec: "imec.istart",
     aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   const SOURCE_SHORT = {
@@ -27,6 +29,8 @@
     cdl: "CDL", startx: "StartX", parallel18: "parallel18", era: "ERA", seedcamp: "Seedcamp", startmate: "Startmate",
     startupwiseguys: "SWG", jstartup: "J-Startup", iterative: "Iterative", surge: "Surge", astanahub: "Astana Hub", platanus: "Platanus",
     baobab: "Baobab", startupchile: "Chile", villageglobal: "Village", foundersfactory: "F. Factory",
+    catalonia: "Catalonia Hub", sbir: "US SBIR", kima: "Kima", a16z: "a16z", indexventures: "Index",
+    northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla", imec: "imec.istart",
     aef: "Alibaba HK", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC",
   };
   // 1500000 -> "$1.5M"
@@ -83,7 +87,7 @@
     },
   });
   const selected = pick.set;
-  const quiz = document.getElementById("quiz"), near = document.getElementById("near");
+  const near = document.getElementById("near");
   const flags = { isUnicorn: false, isExit: false, isBCorp: false, hasFounders: false, isHiring: false, isNew: false, isFunded: false, isRaising: false };
   // "New" = just joined its accelerator and first listed within NEW_DAYS of the
   // data date. Old companies that were only listed late have no `newSince`.
@@ -287,9 +291,9 @@
       stat(s?.unique?.unicorns ?? s?.unicorns ?? count((c) => c.isUnicorn), "unicorns"),
       stat(s?.unique?.exits ?? s?.exits ?? count((c) => c.isExit), "exits"),
       stat(s?.founders ?? companies.reduce((n, c) => n + (c.foundersFrom ? 0 : (c.founders || []).length), 0), "founder profiles"),
-      stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators"),
+      stat(s?.accelerators || Object.keys(s?.bySource || {}).length || new Set(companies.map((c) => c.source)).size, "accelerators and funds"),
     );
-    $("what-n").textContent = Math.max(1, (s?.accelerators || Object.keys(s?.bySource || {}).length || 29) - 2);
+    $("what-n").textContent = Math.max(1, (s?.accelerators || Object.keys(s?.bySource || {}).length || 42) - 2);
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
     const asOf = Date.parse(s?.generatedAt || "") || Date.now();
     newCutoff = new Date(asOf - NEW_DAYS * 86400000).toISOString().slice(0, 10);
@@ -478,7 +482,7 @@
       all > 0 && h("p", {}, btn(`Look in all startups (${all.toLocaleString("en")})`, () => { const q = s.q; $("reset").click(); search(q); }, "btn")),
       meant.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "Did you mean"), meant.map((c) => btn(c.name, () => search(c.name)))),
       wider.length > 0 && h("div", { class: "nothing-row" }, h("span", {}, "One word less"), wider.map(([q, n]) => btn(`${q} (${n.toLocaleString("en")})`, () => search(q)))),
-      h("small", {}, `Here are the startups of ${new Set(companies.map((c) => c.source)).size} accelerators. `, h("a", { href: missing, target: "_blank", rel: "noopener" }, "One is missing?"), " Or look in ", h("a", { href: "projects.html" }, "early projects"), "."));
+      h("small", {}, `Here are the startups of ${new Set(companies.map((c) => c.source)).size} accelerators and funds. `, h("a", { href: missing, target: "_blank", rel: "noopener" }, "One is missing?"), " Or look in ", h("a", { href: "projects.html" }, "early projects"), "."));
   }
 
   // Someone who prefers the list gets the list next time; phones start with it.
@@ -622,10 +626,9 @@
       // The full list has the same first page: leave what somebody is reading.
     } else if (slice.length) {
       const cards = window.Tips.between(["byhand", "more", "before", "bench", "scout", "note", "sheet"], slice.map(card));
-      // On a phone the visitor's market and the daily question come after some
-      // startups, not before them.
+      // On a phone the visitor's market comes after some startups, not before them.
       if (page === 0 && !place && !selected.size && matchMedia("(max-width: 640px)").matches) {
-        [near, quiz].filter((e) => e && !e.hidden).forEach((e, i) => { if (cards.length > 3 + 5 * i) cards.splice(3 + 5 * i, 0, e); });
+        if (near && !near.hidden && cards.length > 3) cards.splice(3, 0, near);
       }
       list.replaceChildren(...cards);
     } else {
@@ -636,6 +639,7 @@
     syncPageCheckbox();
     pick.sync();
     updateToolbar();
+    if (!partial) $("since").replaceChildren(...[window.Export.since({ ...exportWhat(), noun: ["startup", "startups"] }, filtered, companies)].filter(Boolean));
   }
 
   // ── Inbox ───────────────────────────────────────────────────────────────────
@@ -982,7 +986,12 @@
   ];
   const firstLine = (s) => { const t = String(s || "").replace(/\s+/g, " ").trim(), m = /^.{20,160}?[.!?](?=\s|$)/.exec(t); return m ? m[0] : t.length > 160 ? `${t.slice(0, 157).replace(/\s+\S*$/, "")}…` : t; };
   $("btn-export").addEventListener("click", () => (selected.size ? pick.exportAll(exportHere) : exportHere()));
-  const exportHere = () => window.Export.open({
+  const exportHere = () => window.Export.open(exportWhat());
+  // What changes about a startup after somebody downloaded it: a round, a sale, the end.
+  const roundDay = (c) => ((c.rounds || [])[0] || {}).date || "";
+  const exportWhat = () => ({
+    fact: (c) => `${c.status || ""}|${c.isExit ? 1 : ""}|${roundDay(c)}`,
+    what: (c, at) => (roundDay(c) >= at ? "raised" : c.status === "acquired" ? "bought" : c.status === "public" ? "went public" : c.status === "inactive" ? "closed" : "with other news"),
     page: "startups", also: pick.others() ? [[`Everything you selected (${(selected.size + pick.others()).toLocaleString("en")})`, () => pick.everything(exportHere)]] : null, file: `startups-${fileLabel()}`, columns: COLUMNS, presets: PRESETS, people, ready: Whole.whole,
     picked: selected.size ? exportData() : null, all: filtered, pickThem: () => pick.start(),
     send: { label: "send them to Google Sheets, Airtable, Notion or monday", run: (list) => sendThese(list, `${plural(list.length, "startup", "startups")}, one row each`) },
@@ -1057,6 +1066,10 @@
     sheets: {
       name: "Google Sheets",
       async run(data) {
+        if (window.Export.GOOGLE_ID) {
+          await window.Export.toGoogle("Startup pipeline", async () => ({ head: StartupPipeline.HEADERS, rows: data.map((c) => StartupPipeline.toCells(c, sourceLabel)) }));
+          return { made: true };
+        }
         if (data.length <= SHEETS_PASTE_MAX) {
           try {
             await navigator.clipboard.writeText(StartupPipeline.toTsv(data, sourceLabel));
@@ -1066,7 +1079,9 @@
         downloadPipelineCsv(data);
         return { copied: false };
       },
-      steps: ({ copied }) => copied
+      steps: ({ copied, made }) => made
+        ? [["Look at the new tab: Google asks you once, then the sheet opens from your own Drive."]]
+        : copied
         ? [["Open a ", ext("https://sheets.new", "new Google Sheet"), " or your own."], ["Click an empty cell and paste (Ctrl+V, or ⌘V on a Mac)."]]
         : [["Open a ", ext("https://sheets.new", "new Google Sheet"), "."], ["Choose File → Import → Upload and pick the file you just downloaded."]],
     },

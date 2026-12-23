@@ -659,6 +659,16 @@ const SOURCE_SITES = {
   aef: 'https://www.ent-fund.org/en/portfolio/hk',
   zhenfund: 'https://www.zhenfund.com/en/company',
   miracleplus: 'https://www.miracleplus.com/en/companies',
+  catalonia: 'https://startupshub.catalonia.com/list-of-startups',
+  sbir: 'https://www.sbir.gov/awards',
+  kima: 'https://www.kimaventures.com/portfolio',
+  a16z: 'https://a16z.com/portfolio/',
+  indexventures: 'https://www.indexventures.com/companies/',
+  northzone: 'https://northzone.com/portfolio',
+  svangel: 'https://svangel.com/portfolio',
+  pointnine: 'https://www.pointnine.com/all-companies',
+  khosla: 'https://www.khoslaventures.com/portfolio',
+  imec: 'https://www.imecistart.com/portfolio',
   eic: 'https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en',
 };
 
@@ -694,6 +704,16 @@ const SOURCE_LABELS = {
   aef: 'Alibaba Entrepreneurs Fund (HK)',
   zhenfund: 'ZhenFund',
   miracleplus: 'MiraclePlus',
+  catalonia: 'Barcelona & Catalonia Startup Hub',
+  sbir: 'US SBIR awards',
+  kima: 'Kima Ventures',
+  a16z: 'Andreessen Horowitz',
+  indexventures: 'Index Ventures',
+  northzone: 'Northzone',
+  svangel: 'SV Angel',
+  pointnine: 'Point Nine',
+  khosla: 'Khosla Ventures',
+  imec: 'imec.istart',
   eic: 'EIC Accelerator (EU)',
 };
 

@@ -225,7 +225,12 @@
     "extra": {},
     "id": "yc-ravn",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-ravn"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -339,12 +344,14 @@
     "id": "yc-onebrief",
     "country": "United States",
     "alsoIn": [
-      "alchemist"
+      "alchemist",
+      "sbir"
     ],
     "founded": 2019,
     "partner": "Brad Flora",
     "sameAs": [
-      "alchemist-onebrief"
+      "alchemist-onebrief",
+      "sbir-onebrief"
     ],
     "latestNews": {
       "title": "Defense tech startup Onebrief hits $1.1b valuation",
@@ -648,12 +655,14 @@
     "id": "yc-quindar",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "founded": 2022,
     "partner": "Harj Taggar",
     "sameAs": [
-      "cdl-quindar"
+      "cdl-quindar",
+      "sbir-quindar"
     ],
     "openRoles": 19,
     "latestNews": {
@@ -3811,11 +3820,13 @@
     },
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "yc"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "yc-onebrief"
+      "yc-onebrief",
+      "sbir-onebrief"
     ],
     "websiteFrom": "yc-onebrief",
     "websiteStatus": "ok",
@@ -4172,8 +4183,13 @@
     },
     "id": "founderinstitute-easy-aerial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "sbir-easy-aerial"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "ezaerial.com"
@@ -4211,8 +4227,13 @@
       "country": ""
     },
     "id": "cdl-adam-aerospace",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-adam-aerospace-co"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -4326,13 +4347,15 @@
     },
     "id": "cdl-endeavor-composites-inc-endeavorcomposites-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "sameAs": [
-      "cdl-endeavor-composites-inc-endeavorcomposites-com-2"
+      "cdl-endeavor-composites-inc-endeavorcomposites-com-2",
+      "sbir-endeavor-composites"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "countryVia": "grant",
     "milestones": [
       {
         "kind": "grant",
@@ -4854,11 +4877,13 @@
     "id": "iterative-lumineye",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "yc"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "yc-lumineye"
+      "yc-lumineye",
+      "sbir-lumineye"
     ],
     "websiteFrom": "yc-lumineye",
     "foundersFrom": "yc-lumineye"
@@ -4894,8 +4919,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/hadrianautomation/",
+      "twitter": "https://twitter.com/HadrianSpace",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4904,7 +4929,12 @@
     },
     "id": "villageglobal-hadrian-automation",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-hadrian"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -4946,7 +4976,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/apex-spacecraft",
-      "twitter": "",
+      "twitter": "https://twitter.com/apexspacecraft",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/apex-space"
     },
@@ -4955,11 +4985,17 @@
     },
     "id": "villageglobal-apex-space",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-apex-technology",
+      "a16z-apex-space"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142125152",
-    "countryVia": "Wikidata",
     "founded": 2022,
     "foundedVia": "Wikidata"
   },
@@ -5005,8 +5041,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/airspace-intelligence/",
+      "twitter": "https://twitter.com/AirSpaceIntel",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5015,7 +5051,12 @@
     },
     "id": "villageglobal-asi",
     "country": "",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-asi"
+    ]
   },
   {
     "source": "villageglobal",
@@ -5069,10 +5110,12 @@
     "id": "villageglobal-epsilon3",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "yc"
     ],
     "sameAs": [
-      "yc-epsilon3"
+      "yc-epsilon3",
+      "sbir-epsilon3"
     ],
     "foundersFrom": "yc-epsilon3",
     "websiteStatus": "ok",
@@ -5941,7 +5984,7 @@
     "name": "Karos",
     "description": "Karos was founded in 2014 to leverage collaborative consumption and artificial intelligence in order to revolutionize suburban areas commuting services and offer a disruptive transportation service to commuters.",
     "logo": "",
-    "website": "",
+    "website": "http://karos.fr",
     "sourceUrl": "https://cordis.europa.eu/project/id/954654",
     "location": "Paris, France",
     "region": "",
@@ -5983,8 +6026,13 @@
       }
     ],
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "id": "eic-karos",
+    "sameAs": [
+      "kima-karos"
+    ],
     "milestones": [
       {
         "kind": "eu",

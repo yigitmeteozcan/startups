@@ -632,8 +632,13 @@
     "extra": {},
     "id": "yc-checkr",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "svangel-checkr"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Announcing Checkr.org - Committed to Accelerating the Fair Chance Movement",
@@ -877,8 +882,13 @@
     "extra": {},
     "id": "yc-persistiq",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "pointnine-persistiq"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1017,7 +1027,7 @@
     "tags": [
       "Consumer",
       "Transportation Services",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2014,
     "program": "YC Summer 2014",
@@ -1110,8 +1120,13 @@
     "extra": {},
     "id": "yc-flaviar",
     "country": "Slovenia",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "kima-flaviar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -1422,16 +1437,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/blockspring",
+      "twitter": "https://www.twitter.com/blockspring",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/blockspring"
     },
     "extra": {},
     "id": "yc-blockspring",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-blockspring"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1719,11 +1739,13 @@
     "id": "yc-protocol-labs",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "startx"
     ],
     "founded": 2014,
     "sameAs": [
-      "startx-protocol-labs"
+      "startx-protocol-labs",
+      "a16z-protocol-labs"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -2565,7 +2587,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/producthunt/",
       "twitter": "https://x.com/producthunt",
       "facebook": "https://www.facebook.com/producthunt",
       "crunchbase": "https://www.crunchbase.com/organization/product-hunt"
@@ -2573,8 +2595,13 @@
     "extra": {},
     "id": "yc-product-hunt",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013
+    "alsoIn": [
+      "a16z"
+    ],
+    "founded": 2013,
+    "sameAs": [
+      "a16z-producthunt"
+    ]
   },
   {
     "source": "yc",
@@ -2684,10 +2711,14 @@
     "id": "yc-rigetti-computing",
     "country": "United States",
     "alsoIn": [
+      "a16z",
+      "alchemist",
       "cdl"
     ],
     "sameAs": [
-      "cdl-rigetti"
+      "alchemist-rigetti-quantum-computing",
+      "cdl-rigetti",
+      "a16z-rigetti-quantum-computing"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -2975,8 +3006,13 @@
     "extra": {},
     "id": "yc-shipbob",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "svangel-shipbob"
+    ],
     "latestNews": {
       "title": "ShipBob nabs $200M at a $1B+ valuation to help e-commerce companies run logistics like Amazon’s – TechCrunch",
       "url": "https://techcrunch.com/2021/06/29/shipbob-nabs-200m-at-a-1b-valuation-to-help-e-commerce-companies-run-logistics-like-amazons/",
@@ -3149,7 +3185,12 @@
     "extra": {},
     "id": "yc-spotangels",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-spotangels"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

@@ -5,7 +5,7 @@
     "name": "Rigetti Quantum Computing",
     "description": "General-Purpose, Commercial Quantum Supercomputing Systems.",
     "logo": "",
-    "website": "",
+    "website": "https://rigetti.com",
     "location": "Berkeley, CA, USA",
     "region": "",
     "subregion": "",
@@ -18,7 +18,7 @@
       "alchemist"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
@@ -33,17 +33,29 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/rigetti-computing",
+      "twitter": "https://x.com/rigetti",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "https://www.crunchbase.com/organization/rigetti-computing"
     },
     "extra": {
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "a16z",
+      "cdl",
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-rigetti-computing",
+      "cdl-rigetti",
+      "a16z-rigetti-quantum-computing"
+    ],
+    "websiteFrom": "a16z-rigetti-quantum-computing",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "alchemist-litmus-automation",

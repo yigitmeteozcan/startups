@@ -1415,8 +1415,13 @@
     "acquirer": "Google",
     "acquiredYear": 2013,
     "acquiredSource": "https://www.ycombinator.com/companies/bump",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2009,
+    "sameAs": [
+      "a16z-bump"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3012,10 +3017,14 @@
     "id": "yc-reddit",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z",
+      "svangel"
     ],
     "sameAs": [
-      "500-reddit"
+      "500-reddit",
+      "a16z-reddit",
+      "svangel-reddit"
     ],
     "latestNews": {
       "title": "Reddit’s I.P.O. Is a Content Moderation Success Story - The New York Times",
@@ -4848,7 +4857,12 @@
     "extra": {},
     "id": "yc-speak",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-speak"
+    ],
     "openRoles": 10,
     "latestNews": {
       "title": "How AI Language Learning App Speak Is Taking On Duolingo",
@@ -6028,7 +6042,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/camelot-ai/",
       "twitter": "",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/lowkey-2a15"
@@ -6038,7 +6052,12 @@
     "country": "United States",
     "acquirer": "Niantic",
     "acquiredSource": "https://www.ycombinator.com/companies/lowkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-lowkey-gg"
+    ],
     "latestNews": {
       "title": "Niantic buys gameplay recording app Lowkey to improve its in-game social experience – TechCrunch",
       "url": "https://techcrunch.com/2021/12/01/niantic-buys-gameplay-recording-app-lowkey-to-improve-its-in-game-social-experience/",
@@ -6536,9 +6555,14 @@
     "extra": {},
     "id": "yc-beacons",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
-    "partner": "Gustaf Alstromer"
+    "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "a16z-beacons"
+    ]
   },
   {
     "source": "yc",
@@ -7938,8 +7962,13 @@
     "extra": {},
     "id": "yc-gather-gather-town",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "indexventures-gather"
+    ],
     "latestNews": {
       "title": "Forget Meta's Sleek Virtual Reality. Maybe The Metaverse Is Fun, Friendly, 8-Bit -- And Already Here",
       "url": "https://www.forbes.com/sites/kenrickcai/2022/02/02/the-future-is-low-res",
@@ -8008,8 +8037,13 @@
     "extra": {},
     "id": "yc-alinea",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "kima-alinea"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "App uses AI to help Gen Z navigate wealth management - CBS New York",
@@ -8340,9 +8374,14 @@
     "extra": {},
     "id": "yc-gym-class",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-gym-class-vr"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "‘Gym Class’ Gets Official MLB Bundle and NBA Playoffs 2025 Pass | Meta Quest Blog | Meta Store (en-gb)",
@@ -9639,6 +9678,1390 @@
     },
     "id": "zhenfund-rednote",
     "country": "China",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-alinea",
+    "source": "kima",
+    "name": "Alinea",
+    "description": "Next gen investing app",
+    "logo": "",
+    "website": "http://alinea-invest.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "Education",
+      "Social",
+      "Retail"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Eve Halimi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/eve-halimi-95b695b4/",
+        "twitter": "https://twitter.com/eve_halimi",
+        "bio": "Co-Founder and Co-CEO of Alinea Invest.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7b7d4354d7e9db064e5e0a4ad31de34a11514e1c.jpg"
+      },
+      {
+        "name": "Anam Lakhani",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/anam-lakhani-443032134/",
+        "bio": "Co-founder / Co-Ceo of Alinea Invest",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/067fa67b97ed9dcd826a3aedd8f0be9c128d1f2c.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alineainvest",
+      "twitter": "https://x.com/alineainvest_",
+      "facebook": "https://www.facebook.com/alineainvest",
+      "crunchbase": "https://www.crunchbase.com/organization/alinea-34ff"
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-alinea"
+    ],
+    "foundersFrom": "yc-alinea",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@alinea-invest.com"
+  },
+  {
+    "id": "kima-bodyguard",
+    "source": "kima",
+    "name": "Bodyguard",
+    "description": "Bodyguard offers unique AI technology that protects people and businesses from cyber-bullying.",
+    "logo": "",
+    "website": "http://bodyguard.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketplace",
+      "Media",
+      "Social",
+      "API"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bodyguard-intl",
+      "twitter": "https://x.com/Bodyguard_intl",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/bodyguard"
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-bodyguard"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q140669040"
+  },
+  {
+    "id": "kima-club",
+    "source": "kima",
+    "name": "Club",
+    "description": "Club is a next-gen Patreon: mobile first, social & web",
+    "logo": "",
+    "website": "http://club.fans",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Media",
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-feels",
+    "source": "kima",
+    "name": "Feels",
+    "description": "The anti dating app for Gen Z",
+    "logo": "",
+    "website": "http://feels-app.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-flooz",
+    "source": "kima",
+    "name": "Flooz",
+    "description": "Flooz.link is on a mission to provide the best business-in-a-box solution in form of a mobile-first Pro toolkit to creators. We are creating a suite of simple to use, yet powerful tools that automate creator tasks and empower creators to focus on telling their stories rather than managing their tech infrastructure. With the Flooz creator app, creators can create a beautiful link-in-bio website (see demo here) and sell services such as AMAs, Live Sessions, Digital Downloads and more.",
+    "logo": "",
+    "website": "http://flooz.link",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Entertainment",
+      "Finance",
+      "Media",
+      "Social",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-gens-de-confiance",
+    "source": "kima",
+    "name": "Gens de Confiance",
+    "description": "Craigslist without scams (vetted and referred people only)",
+    "logo": "",
+    "website": "http://gensdeconfiance.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Sharing Economy",
+      "Security",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-ginjer-ai",
+    "source": "kima",
+    "name": "Ginjer AI",
+    "description": "We provide advertisers with transparency into the paid media dynamics of an industry and its players through an AI-powered data platform.",
+    "logo": "",
+    "website": "http://ginjer.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketing / Adtech",
+      "Big Data",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-givesurance",
+    "source": "kima",
+    "name": "Givesurance",
+    "description": "Funding paltform helping to donate to any charity through existing insurance payment.",
+    "logo": "",
+    "website": "http://givesurance.org",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Social",
+      "Health"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-hoora",
+    "source": "kima",
+    "name": "Hoora",
+    "description": "Building the future of the social & gaming app 🏆",
+    "logo": "",
+    "website": "http://hooragames.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Mobile",
+      "Social",
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-hotelspeaker",
+    "source": "kima",
+    "name": "Hotelspeaker",
+    "description": "We turn reviews into sales",
+    "logo": "",
+    "website": "http://hotelspeaker.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketing / Adtech",
+      "Social",
+      "Travel / Tourism"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-iadvize",
+    "source": "kima",
+    "name": "iAdvize",
+    "description": "The Conversational Commerce Platform Predict and engage the best contact opportunities with authentic experts 24/7 and convert them into business value.",
+    "logo": "",
+    "website": "http://iadvize.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "SaaS",
+      "Marketing / Adtech",
+      "Mobile",
+      "Social",
+      "Retail"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-in-memori",
+    "source": "kima",
+    "name": "In Memori",
+    "description": "Create a custom web page in tribute to a deceased relative",
+    "logo": "",
+    "website": "http://inmemori.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-intello",
+    "source": "kima",
+    "name": "Intello",
+    "description": "Agence de création social media",
+    "logo": "",
+    "website": "http://intello.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-jodel",
+    "source": "kima",
+    "name": "Jodel",
+    "description": "Jodel exists so you can instantly engage with the community around you.",
+    "logo": "",
+    "website": "http://jodel.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-knows",
+    "source": "kima",
+    "name": "Knows",
+    "description": "knows - fix your relationships",
+    "logo": "",
+    "website": "http://knows.app",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-koalya",
+    "source": "kima",
+    "name": "Koalya",
+    "description": "Koalya est une plateforme de coordination qui réunit familles, professionnels (écoles, périscolaires et libéraux)et structures médico-sociales autour des enfants et adultes porteurs d'un handicap, pour simplifier leur parcours et fluidifier les échanges entre tous les acteurs.",
+    "logo": "",
+    "website": "http://koalya.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic",
+      "E-commerce",
+      "SaaS",
+      "Education",
+      "Social",
+      "Health"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-konect",
+    "source": "kima",
+    "name": "Konect",
+    "description": "Konect is where gamers express who they are, share what they achieve and connect with each other.",
+    "logo": "",
+    "website": "http://konect.gg",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Social",
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-la-fourche",
+    "source": "kima",
+    "name": "La Fourche",
+    "description": "BtC subscription-based platform offering up to 50% discounts on everyday organic products",
+    "logo": "",
+    "website": "http://lafourche.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Social",
+      "Retail",
+      "Food/Agritech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-loomly",
+    "source": "kima",
+    "name": "Loomly",
+    "description": "Loomly is a Brand Success Platform that empowers your marketing team to manage every aspect of your communication.",
+    "logo": "",
+    "website": "http://loomly.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketing / Adtech",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-meltingspot",
+    "source": "kima",
+    "name": "MeltingSpot",
+    "description": "MeltingSpot is an AI Coach that lives inside your software. MeltingSpot guides, trains, and answers your users' questions proactively, in real time and directly inside the tools they use every day. No documentation hunting. Faster onboarding. Higher Adoption.",
+    "logo": "",
+    "website": "http://meltingspot.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Marketing / Adtech",
+      "Education",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-mes-allocs",
+    "source": "kima",
+    "name": "Mes Allocs",
+    "description": "We help people access government benefits",
+    "logo": "",
+    "website": "http://mes-allocs.fr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-p00ls",
+    "source": "kima",
+    "name": "P00ls",
+    "description": "P00ls is a platform for the world’s most influential creators, backed by fans like you and built on ethereum. As vanguards of this new creative economy, you can collect creator coins, unlock access to exclusive opportunities, and get in on creators’ latest coin drops.",
+    "logo": "",
+    "website": "http://p00ls.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Big Data",
+      "Sharing Economy",
+      "Entertainment",
+      "Social",
+      "Bitcoin",
+      "Gaming",
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-pool",
+    "source": "kima",
+    "name": "Pool",
+    "description": "Save anything with a screenshot",
+    "logo": "",
+    "website": "http://pool.day",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-promethee",
+    "source": "kima",
+    "name": "Promethee",
+    "description": "Software that build augmented humans by turning work into a game.",
+    "logo": "",
+    "website": "http://promethee.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Education",
+      "Social",
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-regroop",
+    "source": "kima",
+    "name": "Regroop",
+    "description": "empowering the emerging digital activist generation to fight against climate change",
+    "logo": "",
+    "website": "http://regroop.club",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-rlty-live",
+    "source": "kima",
+    "name": "Rlty.live",
+    "description": "RLTY is a Metaverse event company. We provide a no-code tools platform to create a virtual event on any Metaverse",
+    "logo": "",
+    "website": "http://rlty.live",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Entertainment",
+      "Social",
+      "Bitcoin"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-rooster",
+    "source": "kima",
+    "name": "Rooster",
+    "description": "The Pay It Forward Community",
+    "logo": "",
+    "website": "http://rooster.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Sharing Economy",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-sneakmart",
+    "source": "kima",
+    "name": "Sneakmart",
+    "description": "The 1st Streetwear community blurring the lines between Web2 and Web3",
+    "logo": "",
+    "website": "http://sneakmart.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace",
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-tangent-apps",
+    "source": "kima",
+    "name": "Tangent Apps",
+    "description": "We make mobile apps on iOS and Android in education / religion / entertainment. Aiming to build the Zynga of consumer mobile apps",
+    "logo": "",
+    "website": "http://tangent-app.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Education",
+      "Mobile",
+      "Social",
+      "Lifestyle"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-timeleft",
+    "source": "kima",
+    "name": "Timeleft",
+    "description": "We created a platform for people to connect with each other, based on their life values and true dreams.",
+    "logo": "",
+    "website": "http://timeleft.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-walkie-talkie",
+    "source": "kima",
+    "name": "Walkie Talkie",
+    "description": "Audio Social App for Gen Z",
+    "logo": "",
+    "website": "http://walkie-talkie.io",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-yellow",
+    "source": "kima",
+    "name": "Yellow",
+    "description": "The best mobile app to make friends on Snapchat",
+    "logo": "",
+    "website": "http://yellw.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-zenly",
+    "source": "kima",
+    "name": "Zenly",
+    "description": "Background location sharing platform",
+    "logo": "",
+    "website": "http://zen.ly",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-linktree",
+    "source": "indexventures",
+    "name": "Linktree",
+    "description": "",
+    "logo": "",
+    "website": "http://www.linktr.ee",
+    "sourceUrl": "https://www.indexventures.com/companies/linktree/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "Freemium",
+      "SaaS",
+      "Digital Media",
+      "Social",
+      "Soho",
+      "Websites"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-myheritage",
+    "source": "indexventures",
+    "name": "MyHeritage",
+    "description": "",
+    "logo": "",
+    "website": "http://myheritage.com",
+    "sourceUrl": "https://www.indexventures.com/companies/myheritage/",
+    "location": "Tel Aviv, Israel",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "Saas / Subscription",
+      "Freemium",
+      "Entertainment",
+      "Social"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Israel"
+    },
+    "country": "Israel",
     "alsoIn": []
   }
 ]

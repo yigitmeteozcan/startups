@@ -382,10 +382,14 @@
     "id": "yc-reddit",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z",
+      "svangel"
     ],
     "sameAs": [
-      "500-reddit"
+      "500-reddit",
+      "a16z-reddit",
+      "svangel-reddit"
     ],
     "latestNews": {
       "title": "Reddit’s I.P.O. Is a Content Moderation Success Story - The New York Times",
@@ -465,8 +469,13 @@
     "extra": {},
     "id": "yc-twitch",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2006,
+    "sameAs": [
+      "svangel-twitch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "twitch.tv"
@@ -673,7 +682,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/producthunt/",
       "twitter": "https://x.com/producthunt",
       "facebook": "https://www.facebook.com/producthunt",
       "crunchbase": "https://www.crunchbase.com/organization/product-hunt"
@@ -681,8 +690,13 @@
     "extra": {},
     "id": "yc-product-hunt",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2013
+    "alsoIn": [
+      "a16z"
+    ],
+    "founded": 2013,
+    "sameAs": [
+      "a16z-producthunt"
+    ]
   },
   {
     "source": "yc",
@@ -1760,9 +1774,14 @@
     "extra": {},
     "id": "yc-replicate",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-replicate"
+    ],
     "latestNews": {
       "title": "Replicate Raises $40 Million For Its Library Of Open Source AI Models",
       "url": "https://www.forbes.com/sites/rashishrivastava/2023/12/05/replicate-raises-40-million-for-its-library-of-open-source-ai-models/?sh=de345433eee4",

@@ -967,9 +967,14 @@
     "extra": {},
     "id": "yc-veriff",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2015,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "svangel-veriff"
+    ],
     "latestNews": {
       "title": "Veriff: The Global Identity Infrastructure",
       "url": "https://www.youtube.com/watch?v=2RseTTRB2bs",
@@ -5729,7 +5734,12 @@
     },
     "id": "startupwiseguys-katana-technologies",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-katana"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -6337,7 +6347,12 @@
     },
     "id": "startupwiseguys-montonio",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-montonio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -6456,6 +6471,223 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "kima-guideflow",
+    "source": "kima",
+    "name": "Guideflow",
+    "description": "Guideflow is an advanced interactive demo platform that enables quick creation, customization, sharing, and analytics of product demos to boost conversions and user engagement.",
+    "logo": "",
+    "website": "http://guideflow.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Estonia"
+    },
+    "country": "Estonia",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-montonio",
+    "source": "indexventures",
+    "name": "Montonio",
+    "description": "Financing platform for merchants providing real-time loan offers from multiple vendors",
+    "logo": "",
+    "website": "http://www.montonio.com",
+    "sourceUrl": "https://www.indexventures.com/companies/montonio/",
+    "location": "Tallinn, Estonia",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payment",
+      "Transaction Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/montonio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Estonia"
+    },
+    "country": "Estonia",
+    "alsoIn": [
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-montonio"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "northzone-katana",
+    "source": "northzone",
+    "name": "Katana",
+    "description": "#1 modern manufacturing & inventory software for scaling businesses.",
+    "logo": "",
+    "website": "https://katanamrp.com/",
+    "sourceUrl": "https://northzone.com/portfolio/katana",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/katanamrp",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Estonia"
+    },
+    "country": "Estonia",
+    "alsoIn": [
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-katana-technologies"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "svangel-veriff",
+    "source": "svangel",
+    "name": "Veriff",
+    "description": "Veriff is a global AI-native identity platform building trust online",
+    "logo": "",
+    "website": "https://www.veriff.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kaarel Kotkas",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/kaarelkotkas/",
+        "bio": "Kaarel is the visionary founder and CEO behind Veriff. A strategic leader with a deep conviction in the power of honest digital identity, Kaarel guides Veriff's team in staying ahead of sophisticated fraud and the rapidly evolving landscape of online identification. His energy and relentless commitment to integrity inspire those around him to push boundaries in the fight for a safer internet.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bcfcbb313821505d4ce72a61c88fc7b7c3175082.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/veriff",
+      "twitter": "https://x.com/veriff",
+      "facebook": "https://www.facebook.com/veriff",
+      "crunchbase": "https://www.crunchbase.com/organization/veriff",
+      "github": "https://github.com/Veriff"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Estonia",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-veriff"
+    ],
+    "foundersFrom": "yc-veriff",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-01-26",
+        "stage": "Series C",
+        "amountEur": 88676066,
+        "investors": [
+          "Accel",
+          "Alkeon Capital",
+          "IVP",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/4F6EDB22-0B97-40D5-ABE5-1D3519034330"
+      },
+      {
+        "date": "2020-02-07",
+        "stage": "Debt",
+        "amountEur": 14087067,
+        "investors": [
+          "NordicNinja VC"
+        ],
+        "url": "https://funding.tech.eu/deals/289A880E-AB97-49BA-EB48-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "Series A",
+        "amountEur": 6181264,
+        "investors": [
+          "ACE Ventures",
+          "Ashton Kutcher",
+          "Elad Gil",
+          "Mosaic Ventures",
+          "Paul Buchheit",
+          "Superangel",
+          "SV Angel",
+          "Taavet Hinrikus"
+        ],
+        "url": "https://funding.tech.eu/deals/EEC48BFF-6020-4FB0-EB47-08D91092C887"
+      }
+    ],
+    "wikidata": "Q65256461",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "eic",

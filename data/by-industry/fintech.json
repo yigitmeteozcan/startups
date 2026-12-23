@@ -34,7 +34,14 @@
     },
     "id": "techstars-chainalysis",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine",
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-chainalysis",
+      "pointnine-chainalysis"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -563,7 +570,12 @@
     },
     "id": "techstars-trust-will",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-huge-legal-technology-company"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1535,7 +1547,12 @@
     },
     "id": "techstars-pilot",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-pilot-fiber"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -3904,10 +3921,12 @@
     "id": "techstars-gospotcheck",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "pointnine"
     ],
     "sameAs": [
-      "500-gospotcheck"
+      "500-gospotcheck",
+      "pointnine-gospotcheck"
     ],
     "foundersFrom": "500-gospotcheck",
     "websiteStatus": "ok",
@@ -4340,7 +4359,12 @@
     },
     "id": "techstars-peakmetrics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-peakmetrics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4818,7 +4842,12 @@
     },
     "id": "techstars-safello",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-safello"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -6864,7 +6893,12 @@
     "status": "acquired",
     "country": "Bulgaria",
     "acquirer": "WorkBoard",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-quantive"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "workboard.com"
@@ -10215,7 +10249,12 @@
     },
     "id": "techstars-placemeter",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-placemeter"
+    ]
   },
   {
     "source": "techstars",
@@ -11319,10 +11358,12 @@
     "id": "techstars-final",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-final"
+      "yc-final",
+      "kima-final"
     ],
     "foundersFrom": "yc-final",
     "websiteStatus": "ok",
@@ -11755,7 +11796,18 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "Equipment Connect"
+    "nameOriginal": "Equipment Connect",
+    "rounds": [
+      {
+        "date": "2026-06-23",
+        "stage": "",
+        "amountEur": 18851508,
+        "investors": [
+          "Altum Capital Management"
+        ],
+        "url": "https://funding.tech.eu/deals/6EE41113-9128-4722-9ACF-E0BB1F8BC72C"
+      }
+    ]
   },
   {
     "source": "techstars",
@@ -17005,7 +17057,12 @@
     },
     "id": "techstars-arweave",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-arweave"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -19751,7 +19808,12 @@
     },
     "id": "techstars-infiltron-software-suite-application",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-infiltron-software-suite"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -32720,7 +32782,12 @@
     },
     "id": "techstars-dispatch",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-dispatch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "sales@dispatch.me"
@@ -33641,7 +33708,7 @@
     "name": "Corgee",
     "description": "Manage all your accounts, tax and finances in one place. Corgee is an app for freelancers and their accountants.",
     "logo": "https://images.crunchbase.com/image/upload/t_cb-default-original/eumtjruyqr71dewnta7i",
-    "website": "",
+    "website": "https://corgee.co",
     "location": "Barcelona, Spain",
     "region": "Europe",
     "subregion": "Southern Europe",
@@ -33670,7 +33737,13 @@
     },
     "id": "techstars-corgee",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-corgee"
+    ],
+    "websiteFrom": "catalonia-corgee"
   },
   {
     "source": "techstars",
@@ -38311,7 +38384,7 @@
     "name": "Robinhood",
     "description": "Robinhood's vision is to enable each and every one of us to better manage his retirement plans.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/58eb9dab9c66a909dc00001e/original/robinhood.png",
-    "website": "",
+    "website": "https://robinhood.com",
     "location": "Tel Aviv, Israel",
     "region": "Middle East",
     "subregion": "Middle East",
@@ -38322,11 +38395,22 @@
     "year": 2017,
     "program": "Barclays Accelerator, Powered by Techstars - Tel Aviv",
     "programSlugs": [],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Vlad Tenev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Baiju Bhatt",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://linkedin.com/company/robinhood",
       "twitter": "https://twitter.com/robinhoodapp",
@@ -38339,7 +38423,17 @@
     },
     "id": "techstars-robinhood",
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z",
+      "indexventures"
+    ],
+    "status": "public",
+    "sameAs": [
+      "a16z-robinhood",
+      "indexventures-robinhood"
+    ],
+    "websiteFrom": "a16z-robinhood",
+    "foundersFrom": "a16z-robinhood"
   },
   {
     "source": "techstars",
@@ -43942,7 +44036,7 @@
     "description": "Tilt is a technology company that makes it easy for groups and communities to collect, fundraise, or pool money securely and effectively online.",
     "oneLiner": "Mobile crowdfunding: The easiest way to collect, fundraise, and sell…",
     "logo": "",
-    "website": "",
+    "website": "https://tilt.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tilt",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -43984,15 +44078,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/2194230",
+      "twitter": "https://twitter.com/crowdtilt",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-tilt",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-tilt"
+    ],
+    "websiteFrom": "a16z-tilt"
   },
   {
     "source": "yc",
@@ -44989,11 +45089,17 @@
     "id": "yc-stripe",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z",
+      "khosla",
+      "svangel"
     ],
     "founded": 2009,
     "sameAs": [
-      "500-stripe"
+      "500-stripe",
+      "a16z-stripe",
+      "svangel-stripe",
+      "khosla-stripe"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -45406,9 +45512,16 @@
     "extra": {},
     "id": "yc-coinbase",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2012,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-coinbase",
+      "svangel-coinbase"
+    ],
     "latestNews": {
       "title": "Marqeta Works With Coinbase on Cards Backed by Stablecoins",
       "url": "https://www.digitaltransactions.net/marqeta-works-with-coinbase-on-cards-backed-by-stablecoins/",
@@ -46021,8 +46134,13 @@
     "extra": {},
     "id": "yc-axoni",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-axoni"
+    ],
     "latestNews": {
       "title": "Axoni Announces $20 Million Equity Financing Led by EJF Ventures with Participation from Laurion Capital, Communitas Capital, and Existing Investors - A X O N I",
       "url": "https://www.axoni.com/press/axoni-announces-20-million-equity-financing-led-by-ejf-ventures-with-participation-from-laurion-capital-communitas-capital-and-existing-investors/",
@@ -47193,10 +47311,12 @@
     "id": "yc-final",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "techstars"
     ],
     "sameAs": [
-      "techstars-final"
+      "techstars-final",
+      "kima-final"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -47953,8 +48073,13 @@
     "extra": {},
     "id": "yc-openinvest",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "a16z-openinvest"
+    ],
     "rounds": [
       {
         "date": "2020-04-25",
@@ -48634,9 +48759,14 @@
     "extra": {},
     "id": "yc-human-interest",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2015,
     "partner": "Tyler Bosmeny",
+    "sameAs": [
+      "svangel-human-interest"
+    ],
     "latestNews": {
       "title": "Retirement Tech Startup Human Interest Notches $1.33 Billion Valuation - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2024-07-17/retirement-tech-startup-human-interest-notches-1-33-billion-valuation",
@@ -49441,11 +49571,13 @@
     "id": "yc-rappi",
     "country": "Colombia",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2015,
     "sameAs": [
-      "plugandplay-rappi"
+      "plugandplay-rappi",
+      "a16z-rappi"
     ],
     "latestNews": {
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",
@@ -49733,12 +49865,14 @@
     "id": "yc-nova-credit",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "startx"
     ],
     "founded": 2016,
     "partner": "Jared Friedman",
     "sameAs": [
-      "startx-nova-credit"
+      "startx-nova-credit",
+      "indexventures-nova-credit"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -49826,7 +49960,7 @@
     "tags": [
       "Fintech",
       "Credit and Lending",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2016,
     "program": "YC Summer 2016",
@@ -51104,8 +51238,13 @@
     "extra": {},
     "id": "yc-brex",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "svangel-brex"
+    ],
     "latestNews": {
       "title": "Capital One Strikes $5.15 Billion Deal for Fintech Brex",
       "url": "https://www.wsj.com/finance/banking/capital-one-to-buy-fintech-brex-e2dacc67?gaa_at=eafs&gaa_n=AWEtsqfBvjODZhaowoYTNJzxJ5W90mvusvRHo90ICbpmtKpeOQUFffy7ySzAywz8QBA%3D&gaa_ts=69729ee2&gaa_sig=BsWPmpXOUvmTklD0a13cPc6BwkaFbGDgyOtQlVGVzazBlRs0hGTCpqOm2OtlbtIrI96mOnH0qvGO5M3BnKAgmA%3D%3D",
@@ -51378,11 +51517,13 @@
     "id": "yc-long-term-stock-exchange",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z"
     ],
     "founded": 2012,
     "sameAs": [
-      "500-long-term-stock-exchange"
+      "500-long-term-stock-exchange",
+      "a16z-ltse-services-inc"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -51860,8 +52001,13 @@
     "extra": {},
     "id": "yc-newfront",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "svangel-newfront-insurance"
+    ],
     "latestNews": {
       "title": "WTW to buy brokerage firm Newfront in up to $1.3 billion deal | Reuters",
       "url": "https://www.reuters.com/legal/transactional/willis-towers-watson-buy-brokerage-firm-newfront-13-billion-deal-2025-12-10/",
@@ -53731,8 +53877,13 @@
     "extra": {},
     "id": "yc-titan",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "a16z-titan"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -54975,8 +55126,15 @@
     "extra": {},
     "id": "yc-kalshi",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "a16z-kalshi",
+      "svangel-kalshi"
+    ],
     "openRoles": 13,
     "latestNews": {
       "title": "How Luana Lopes Lara built Kalshi into a $40 billion prediction market giant that overtook Polymarket",
@@ -55351,8 +55509,15 @@
     "extra": {},
     "id": "yc-deel",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "a16z-deel",
+      "svangel-deel"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Tempo Zones Bring Private Stablecoin Payments to Deel",
@@ -55506,7 +55671,7 @@
       "Finance and Accounting",
       "Fintech",
       "SaaS",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2019,
     "program": "YC Winter 2019",
@@ -55564,7 +55729,7 @@
       "Fintech",
       "Consumer Finance",
       "Nonprofit",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2019,
     "program": "YC Winter 2019",
@@ -57056,11 +57221,13 @@
     "id": "yc-vouch-vouch-us",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "indexventures"
     ],
     "founded": 2018,
     "sameAs": [
-      "500-vouch"
+      "500-vouch",
+      "indexventures-vouch"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -57198,8 +57365,15 @@
     "extra": {},
     "id": "yc-method-financial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "a16z-method",
+      "svangel-method"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "Method is helping fintech companies like SoFi build repayment functionality into their apps | TechCrunch",
@@ -57968,8 +58142,13 @@
     "extra": {},
     "id": "yc-rutter",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "a16z-rutter"
+    ],
     "latestNews": {
       "title": "a16z backs Rutter’s goal of being ‘Plaid for commerce’ – TechCrunch",
       "url": "https://techcrunch.com/2022/03/15/a16z-backs-rutters-goal-of-being-plaid-for-commerce/",
@@ -59853,9 +60032,14 @@
     "extra": {},
     "id": "yc-upflow",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
     "partner": "Brad Flora",
+    "sameAs": [
+      "kima-upflow"
+    ],
     "latestNews": {
       "title": "Engineering Principles at Upflow",
       "url": "https://upflow.io/blog/inside-upflow/engineering-principles-at-upflow",
@@ -61401,9 +61585,14 @@
     "extra": {},
     "id": "yc-belvo",
     "country": "Brazil",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "catalonia-belvo"
+    ],
     "latestNews": {
       "title": "Belvo secures $15 million in new round of funding to power the next phase of Open Finance growth in Latin America - Belvo",
       "url": "https://belvo.com/blog/belvo-secures-15-million-in-new-round-of-funding-open-finance-latin-america/",
@@ -61649,9 +61838,14 @@
     "extra": {},
     "id": "yc-jeeves",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
     "partner": "Brad Flora",
+    "sameAs": [
+      "a16z-jeeves"
+    ],
     "latestNews": {
       "title": "Jeeves Announces $300M in Financing, Adding Neuberger Berman To Fuel Rapid Global Expansion",
       "url": "https://www.prnewswire.com/news-releases/jeeves-announces-300m-in-financing-adding-neuberger-berman-to-fuel-rapid-global-expansion-302944042.html",
@@ -62238,12 +62432,16 @@
     "id": "yc-pave-pave-com",
     "country": "United States",
     "alsoIn": [
+      "a16z",
+      "indexventures",
       "villageglobal"
     ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
     "sameAs": [
-      "villageglobal-pave"
+      "villageglobal-pave",
+      "a16z-pave",
+      "indexventures-pave"
     ],
     "openRoles": 1,
     "latestNews": {
@@ -63510,12 +63708,14 @@
     "id": "yc-taktile",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "plugandplay"
     ],
     "founded": 2020,
     "partner": "Harj Taggar",
     "sameAs": [
-      "plugandplay-taktile"
+      "plugandplay-taktile",
+      "indexventures-taktile"
     ],
     "openRoles": 6,
     "latestNews": {
@@ -65949,8 +66149,13 @@
     "extra": {},
     "id": "yc-alinea",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "kima-alinea"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "App uses AI to help Gen Z navigate wealth management - CBS New York",
@@ -66278,9 +66483,14 @@
     "extra": {},
     "id": "yc-topkey",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-topkey"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "Hospitality expense management startup raises $5.2M",
@@ -66791,9 +67001,14 @@
     "extra": {},
     "id": "yc-finary-com",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-finary"
+    ],
     "latestNews": {
       "title": "Parisian fintech Finary picks up €2.1 million from its community in 21 minutes - Tech.eu",
       "url": "https://tech.eu/2022/03/30/parisian-fintech-finary-picks-up-eur21-million-from-its-community-in-21-minutes",
@@ -67017,7 +67232,7 @@
       "Fintech",
       "Consumer Finance",
       "Consumer",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -67379,9 +67594,14 @@
     "extra": {},
     "id": "yc-slash",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "khosla-slash"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Slash, a Ramp competitor founded by teenagers, raises $100M at $1.4B valuation | TechCrunch",
@@ -68374,8 +68594,14 @@
     "extra": {},
     "id": "yc-hubuc",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "catalonia-hubuc-hubuc-com",
+      "catalonia-hubuc-hubuc-com-2"
+    ],
     "latestNews": {
       "title": "HUBUC Launches P1, a global card issuing and processing engine, becoming a Mastercard Network Enablement Partner | Morningstar",
       "url": "https://www.morningstar.com/news/business-wire/20230213005654/hubuc-launches-p1-a-global-card-issuing-and-processing-engine-becoming-a-mastercard-network-enablement-partner",
@@ -68467,9 +68693,14 @@
     "extra": {},
     "id": "yc-djamo",
     "country": "Ivory Coast",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-djamo"
+    ],
     "latestNews": {
       "title": "Y Combinator neobank Djamo raises $17M with 1M users across Francophone Africa | TechCrunch",
       "url": "https://techcrunch.com/2025/04/03/djamo-raises-17m-and-has-1m-users-across-francophone-africa/",
@@ -70920,9 +71151,14 @@
     "extra": {},
     "id": "yc-lago",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-lago"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "The open source billing startup that wants to take on Stripe | Sifted",
@@ -71765,11 +72001,13 @@
     "id": "yc-pluggy",
     "country": "Brazil",
     "alsoIn": [
+      "catalonia",
       "plugandplay"
     ],
     "founded": 2020,
     "sameAs": [
-      "plugandplay-pluggy"
+      "plugandplay-pluggy",
+      "catalonia-pluggy"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -72250,16 +72488,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lootrush/",
+      "twitter": "https://twitter.com/LootRushGames",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-lootrush",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "a16z-lootrush"
+    ],
     "openRoles": 2
   },
   {
@@ -74389,12 +74632,14 @@
     "id": "yc-payflow-payflow-es",
     "country": "Spain",
     "alsoIn": [
+      "catalonia",
       "plugandplay"
     ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
     "sameAs": [
-      "plugandplay-payflow"
+      "plugandplay-payflow",
+      "catalonia-payflow"
     ],
     "openRoles": 1,
     "latestNews": {
@@ -76994,8 +77239,13 @@
     "extra": {},
     "id": "yc-haddock",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "catalonia-haddock"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -79728,9 +79978,14 @@
     "extra": {},
     "id": "yc-duplo",
     "country": "Nigeria",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2021,
     "partner": "Brad Flora",
+    "sameAs": [
+      "pointnine-duplo"
+    ],
     "latestNews": {
       "title": "How Nigeria’s Duplo makes B2B payments easier in Africa - Disrupt Africa",
       "url": "https://disrupt-africa.com/2022/12/13/how-nigerias-duplo-makes-b2b-payments-easier-in-africa/",
@@ -80531,9 +80786,14 @@
     "extra": {},
     "id": "yc-spade",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "a16z-spade"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Spade raises $40M for transaction data enrichment",
@@ -81050,7 +81310,7 @@
     "tags": [
       "Fintech",
       "Consumer",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2022,
     "program": "YC Winter 2022",
@@ -82924,8 +83184,13 @@
     "extra": {},
     "id": "yc-moneco",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "kima-moneco"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -83414,7 +83679,7 @@
     "subregion": "",
     "tags": [
       "Fintech",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2022,
@@ -84045,12 +84310,14 @@
     "id": "yc-bitstack",
     "country": "France",
     "alsoIn": [
+      "kima",
       "plugandplay"
     ],
     "founded": 2021,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "plugandplay-bitstack"
+      "plugandplay-bitstack",
+      "kima-bitstack"
     ],
     "latestNews": {
       "title": "Bitstack, France’s #1 Bitcoin Savings App, raises €5 million to reinvent the bank of tomorrow",
@@ -84374,7 +84641,7 @@
     "tags": [
       "Fintech",
       "Healthcare",
-      "LegalTech",
+      "Legaltech",
       "Call Center",
       "AI Assistant"
     ],
@@ -85453,8 +85720,13 @@
     "extra": {},
     "id": "yc-rever",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "catalonia-rever"
+    ],
     "openRoles": 15,
     "latestNews": {
       "title": "Y Combinator-backed Rever aims to modernize refunds and returns | TechCrunch",
@@ -85611,9 +85883,14 @@
     "extra": {},
     "id": "yc-aldara",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2022,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "catalonia-aldara"
+    ],
     "rounds": [
       {
         "date": "2024-01-31",
@@ -86227,7 +86504,7 @@
     "tags": [
       "Fintech",
       "SaaS",
-      "LegalTech",
+      "Legaltech",
       "CRM"
     ],
     "year": 2023,
@@ -86402,9 +86679,14 @@
     "extra": {},
     "id": "yc-concourse",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "a16z-concourse"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Concourse is building AI to automate financial tasks | TechCrunch",
@@ -86732,9 +87014,14 @@
     "extra": {},
     "id": "yc-salient",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-salient"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "How Salient, an AI loan processing startup valued at $500M, grew ARR to $25M",
@@ -87017,8 +87304,13 @@
     "extra": {},
     "id": "yc-bujeti",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "kima-bujeti"
+    ],
     "latestNews": {
       "title": "Bujeti launches AI agents to automate routine finance work",
       "url": "https://techcabal.com/2026/09/16/bujeti-launches-ai-agents-to-handle-finance-work/",
@@ -89606,9 +89898,14 @@
     "extra": {},
     "id": "yc-capi-money",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-capi-money"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -90514,9 +90811,14 @@
     "extra": {},
     "id": "yc-sante",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "kima-sante"
+    ],
     "openRoles": 9,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -100049,9 +100351,14 @@
     "extra": {},
     "id": "yc-river-markets",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "kima-rivermarket"
+    ],
     "latestNews": {
       "title": "Exclusive: River Markets announces $8.5 million seed round to build prediction market trading tools for institutions | Fortune",
       "url": "https://fortune.com/2026/08/11/exclusive-river-markets-seed-round-prediction-market-trading-tools-institutions/",
@@ -100551,9 +100858,14 @@
     "extra": {},
     "id": "yc-klaimee",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-klaimee"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -102660,9 +102972,14 @@
     "extra": {},
     "id": "yc-covera",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-covera"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -103098,8 +103415,13 @@
     "extra": {},
     "id": "yc-ageospatial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-ageospatial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -111883,7 +112205,12 @@
     },
     "id": "500-creditkarma",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-credit-karma"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q5183722",
@@ -114786,10 +115113,12 @@
     "id": "500-long-term-stock-exchange",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "sameAs": [
-      "yc-long-term-stock-exchange"
+      "yc-long-term-stock-exchange",
+      "a16z-ltse-services-inc"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -116147,10 +116476,12 @@
     "id": "500-palenca-vech",
     "country": "Mexico",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-buro-de-ingresos"
+      "yc-buro-de-ingresos",
+      "kima-palenca"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -117338,7 +117669,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/shippioinc",
-      "twitter": "",
+      "twitter": "https://x.com/shippioinc",
       "facebook": "",
       "crunchbase": ""
     },
@@ -117347,7 +117678,14 @@
     },
     "id": "500-shippio",
     "country": "Japan",
-    "alsoIn": []
+    "alsoIn": [
+      "jstartup",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-shippio",
+      "jstartup-shippio-inc"
+    ]
   },
   {
     "source": "500",
@@ -117727,10 +118065,16 @@
     "id": "500-stripe",
     "country": "United States",
     "alsoIn": [
+      "a16z",
+      "khosla",
+      "svangel",
       "yc"
     ],
     "sameAs": [
-      "yc-stripe"
+      "yc-stripe",
+      "a16z-stripe",
+      "svangel-stripe",
+      "khosla-stripe"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -117954,7 +118298,12 @@
     },
     "id": "500-tamatem",
     "country": "Jordan",
-    "alsoIn": []
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-tamatem"
+    ]
   },
   {
     "source": "500",
@@ -119118,11 +119467,15 @@
     "id": "500-mercury",
     "country": "United States",
     "alsoIn": [
-      "iterative"
+      "a16z",
+      "iterative",
+      "svangel"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "iterative-mercury"
+      "iterative-mercury",
+      "a16z-mercury",
+      "svangel-mercury"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -119849,7 +120202,12 @@
     },
     "id": "500-makeleaps",
     "country": "Japan",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-makeleaps"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "makeleaps.com"
@@ -126131,10 +126489,12 @@
     "id": "plugandplay-pluggy",
     "country": "Brazil",
     "alsoIn": [
+      "catalonia",
       "yc"
     ],
     "sameAs": [
-      "yc-pluggy"
+      "yc-pluggy",
+      "catalonia-pluggy"
     ],
     "foundersFrom": "yc-pluggy",
     "websiteStatus": "ok",
@@ -127102,7 +127462,12 @@
     },
     "id": "plugandplay-bodyguard",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-bodyguard"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q140669040"
@@ -127846,10 +128211,12 @@
     "id": "plugandplay-payflow",
     "country": "Spain",
     "alsoIn": [
+      "catalonia",
       "yc"
     ],
     "sameAs": [
-      "yc-payflow-payflow-es"
+      "yc-payflow-payflow-es",
+      "catalonia-payflow"
     ],
     "foundersFrom": "yc-payflow-payflow-es",
     "websiteStatus": "ok",
@@ -127967,7 +128334,12 @@
     },
     "id": "plugandplay-helios",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-helios"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -128270,7 +128642,12 @@
     },
     "id": "plugandplay-nemuru",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-nemuru"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -128455,7 +128832,12 @@
     },
     "id": "plugandplay-wealthfront",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-wealthfront"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q18394708",
@@ -128880,10 +129262,12 @@
     "id": "plugandplay-taktile",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "yc"
     ],
     "sameAs": [
-      "yc-taktile"
+      "yc-taktile",
+      "indexventures-taktile"
     ],
     "foundersFrom": "yc-taktile",
     "websiteStatus": "ok",
@@ -129454,10 +129838,12 @@
     "id": "plugandplay-bitstack",
     "country": "France",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-bitstack"
+      "yc-bitstack",
+      "kima-bitstack"
     ],
     "foundersFrom": "yc-bitstack",
     "websiteStatus": "ok",
@@ -130653,7 +131039,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/tapi-latam/",
       "twitter": "https://x.com/Tapi_Latam",
       "facebook": "",
       "crunchbase": ""
@@ -130665,7 +131051,12 @@
     },
     "id": "plugandplay-tapi",
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-tapi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -130882,7 +131273,12 @@
     },
     "id": "plugandplay-corma",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-corma"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@corma.io",
@@ -131555,7 +131951,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/n26",
-      "twitter": "",
+      "twitter": "https://twitter.com/N26ES",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/n26"
     },
@@ -131566,7 +131962,12 @@
     },
     "id": "plugandplay-n26",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-n26"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -132774,10 +133175,12 @@
     "id": "plugandplay-resistant-ai",
     "country": "Czechia",
     "alsoIn": [
+      "indexventures",
       "seedcamp"
     ],
     "sameAs": [
-      "seedcamp-resistant-ai"
+      "seedcamp-resistant-ai",
+      "indexventures-resistant-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -133061,7 +133464,12 @@
     },
     "id": "plugandplay-eisen",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-eisen"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -133496,7 +133904,12 @@
     },
     "id": "plugandplay-kalipso",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-kalipso"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -133629,7 +134042,12 @@
     },
     "id": "plugandplay-exxa",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-exxa"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "arkten.co"
@@ -145900,10 +146318,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Abhinav Shashank",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kanav Hasija",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sandeep Gupta",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Chaitow",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/innovaccer",
+      "twitter": "https://x.com/innovaccer",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/innovaccer"
     },
@@ -145914,7 +146353,13 @@
     },
     "id": "plugandplay-innovaccer",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-innovaccer"
+    ],
+    "foundersFrom": "500-innovaccer",
     "wikidata": "Q30687515",
     "founded": 2012,
     "foundedVia": "Wikidata"
@@ -147698,10 +148143,12 @@
     "id": "sosv-angellist",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "sameAs": [
-      "500-angellist"
+      "500-angellist",
+      "kima-angellist"
     ]
   },
   {
@@ -149660,7 +150107,12 @@
     "extra": {},
     "id": "speedrun-axon",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-axon"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153385,7 +153837,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/ecoproto",
-      "twitter": "",
+      "twitter": "https://twitter.com/Eco",
       "facebook": "",
       "crunchbase": ""
     },
@@ -153394,8 +153846,13 @@
     },
     "id": "startx-eco",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-eco"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153700,11 +154157,13 @@
     "id": "startx-nova-credit",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "yc"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "yc-nova-credit"
+      "yc-nova-credit",
+      "indexventures-nova-credit"
     ],
     "foundersFrom": "yc-nova-credit",
     "websiteStatus": "ok",
@@ -154036,10 +154495,21 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Naftali Harris",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Maxwell Blumenfeld",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/sentilink",
-      "twitter": "",
+      "twitter": "https://twitter.com/sentilink?lang=en",
       "facebook": "",
       "crunchbase": ""
     },
@@ -154048,8 +154518,14 @@
     },
     "id": "startx-sentilink",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-sentilink"
+    ],
+    "foundersFrom": "a16z-sentilink",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -155640,7 +156116,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/murphy-ai/?viewAsMember=true",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -155650,7 +156126,14 @@
     },
     "id": "seedcamp-murphy",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia",
+      "northzone"
+    ],
+    "sameAs": [
+      "catalonia-murphy-ai",
+      "northzone-murphy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -155820,7 +156303,12 @@
     },
     "id": "seedcamp-spektr",
     "country": "Denmark",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-spektr"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -155885,10 +156373,14 @@
     },
     "id": "seedcamp-trezy",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-trezy"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -155990,10 +156482,14 @@
     },
     "id": "seedcamp-mimo",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-mimo"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "seedcamp",
@@ -156349,8 +156845,13 @@
       "country": ""
     },
     "id": "seedcamp-yavin",
-    "country": "",
-    "alsoIn": [],
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-yavin"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -156940,10 +157441,12 @@
     "id": "seedcamp-resistant-ai",
     "country": "Czechia",
     "alsoIn": [
+      "indexventures",
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-resistant-ai"
+      "plugandplay-resistant-ai",
+      "indexventures-resistant-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -158859,7 +159362,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/revolut/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -158869,7 +159372,18 @@
     },
     "id": "seedcamp-revolut",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "indexventures",
+      "pointnine",
+      "svangel"
+    ],
+    "sameAs": [
+      "a16z-revolut",
+      "indexventures-revolut",
+      "svangel-revolut",
+      "pointnine-revolut"
+    ],
     "rounds": [
       {
         "date": "2024-09-25",
@@ -159140,8 +159654,13 @@
       "country": ""
     },
     "id": "seedcamp-james-finance",
-    "country": "",
-    "alsoIn": [],
+    "country": "United Kingdom",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-james"
+    ],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -159203,7 +159722,18 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Kristo Käärmann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Taavet Hinrikus",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/wiseaccount",
       "twitter": "https://x.com/wise",
@@ -159215,11 +159745,20 @@
     },
     "id": "seedcamp-wise",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "indexventures",
+      "svangel"
+    ],
+    "sameAs": [
+      "a16z-wise",
+      "indexventures-wise",
+      "svangel-wise"
+    ],
+    "foundersFrom": "a16z-wise",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7833987",
-    "countryVia": "Wikidata",
     "founded": 2011,
     "foundedVia": "Wikidata"
   },
@@ -162259,7 +162798,12 @@
     },
     "id": "startupwiseguys-montonio",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-montonio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -163780,11 +164324,15 @@
     "id": "iterative-mercury",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z",
+      "svangel"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "500-mercury"
+      "500-mercury",
+      "a16z-mercury",
+      "svangel-mercury"
     ],
     "websiteFrom": "500-mercury",
     "foundersFrom": "500-mercury",
@@ -166506,7 +167054,12 @@
     },
     "id": "villageglobal-sardine",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-sardine"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -166546,8 +167099,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/features-and-labels/",
+      "twitter": "https://twitter.com/FAL",
       "facebook": "",
       "crunchbase": ""
     },
@@ -166556,7 +167109,12 @@
     },
     "id": "villageglobal-fal",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-fal"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -166642,10 +167200,26 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Santiago Suarez",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel Vallejo",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Elmer Ortega",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/addicol/",
+      "twitter": "https://twitter.com/Addi_col",
       "facebook": "",
       "crunchbase": ""
     },
@@ -166654,7 +167228,13 @@
     },
     "id": "villageglobal-addi",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-addi"
+    ],
+    "foundersFrom": "a16z-addi",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -166770,7 +167350,12 @@
     },
     "id": "villageglobal-odyssey",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-odyssey"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -168070,6 +168655,5249 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "indexventures-adyen",
+    "source": "indexventures",
+    "name": "Adyen",
+    "description": "",
+    "logo": "",
+    "website": "http://adyen.com",
+    "sourceUrl": "https://www.indexventures.com/companies/adyen/",
+    "location": "Amsterdam, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payment",
+      "License Fees",
+      "Transaction Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-alan",
+    "source": "indexventures",
+    "name": "Alan",
+    "description": "First digital health insurance company in France",
+    "logo": "",
+    "website": "http://alan.eu",
+    "sourceUrl": "https://www.indexventures.com/companies/alan/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Fintech",
+      "Insurance Premiums",
+      "Insurance",
+      "Medical Services"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-alan"
+    ]
+  },
+  {
+    "id": "indexventures-apron",
+    "source": "indexventures",
+    "name": "Apron",
+    "description": "",
+    "logo": "",
+    "website": "https://getapron.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/apron/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-arca",
+    "source": "indexventures",
+    "name": "Arca",
+    "description": "",
+    "logo": "",
+    "website": "http://arcawealth.com",
+    "sourceUrl": "https://www.indexventures.com/companies/arca/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-argent",
+    "source": "indexventures",
+    "name": "Argent",
+    "description": "",
+    "logo": "",
+    "website": "https://www.argent.xyz",
+    "sourceUrl": "https://www.indexventures.com/companies/argent/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-ascend",
+    "source": "indexventures",
+    "name": "Ascend",
+    "description": "",
+    "logo": "",
+    "website": "https://useascend.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/ascend/",
+    "location": "Palo Alto, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Insurance"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-atlar",
+    "source": "indexventures",
+    "name": "Atlar",
+    "description": "",
+    "logo": "",
+    "website": "https://www.atlar.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/atlar/",
+    "location": "Stockholm, Sweden",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-auxmoney",
+    "source": "indexventures",
+    "name": "Auxmoney",
+    "description": "",
+    "logo": "",
+    "website": "http://auxmoney.com",
+    "sourceUrl": "https://www.indexventures.com/companies/auxmoney/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Marketplace",
+      "Lending"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-behavox",
+    "source": "indexventures",
+    "name": "Behavox",
+    "description": "",
+    "logo": "",
+    "website": "http://behavox.com",
+    "sourceUrl": "https://www.indexventures.com/companies/behavox/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Saas / Subscription",
+      "Hr"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-bitpay",
+    "source": "indexventures",
+    "name": "BitPay",
+    "description": "",
+    "logo": "",
+    "website": "http://bitpay.com",
+    "sourceUrl": "https://www.indexventures.com/companies/bitpay/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Open Source",
+      "Payment",
+      "Transaction Fees",
+      "Bitcoin"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-capitolis",
+    "source": "indexventures",
+    "name": "Capitolis",
+    "description": "",
+    "logo": "",
+    "website": "http://capitolis.com",
+    "sourceUrl": "https://www.indexventures.com/companies/capitolis/",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gil Mandelzis",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tom Glocer",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Igor Teleshevsky",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/capitolis.com",
+      "twitter": "https://twitter.com/Capitolis_Inc",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-capitolis"
+    ],
+    "foundersFrom": "a16z-capitolis"
+  },
+  {
+    "id": "indexventures-codat",
+    "source": "indexventures",
+    "name": "Codat",
+    "description": "",
+    "logo": "",
+    "website": "http://www.codat.io",
+    "sourceUrl": "https://www.indexventures.com/companies/codat/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Open Source",
+      "API",
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-complyadvantage",
+    "source": "indexventures",
+    "name": "ComplyAdvantage",
+    "description": "",
+    "logo": "",
+    "website": "http://complyadvantage.com",
+    "sourceUrl": "https://www.indexventures.com/companies/complyadvantage/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Fintech",
+      "Saas / Subscription",
+      "Regulation"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-credit-benchmark",
+    "source": "indexventures",
+    "name": "Credit Benchmark",
+    "description": "",
+    "logo": "",
+    "website": "http://creditbenchmark.com",
+    "sourceUrl": "https://www.indexventures.com/companies/credit-benchmark/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "License Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-datasnipper",
+    "source": "indexventures",
+    "name": "DataSnipper",
+    "description": "",
+    "logo": "",
+    "website": "https://www.datasnipper.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/datasnipper/",
+    "location": "Amsterdam, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Future of work",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-eisen",
+    "source": "indexventures",
+    "name": "Eisen",
+    "description": "Eisen automates escheatment compliance for financial institutions.",
+    "logo": "",
+    "website": "https://www.witheisen.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/eisen/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/eisen",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-eisen"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "indexventures-flatfair",
+    "source": "indexventures",
+    "name": "flatfair",
+    "description": "",
+    "logo": "",
+    "website": "http://flatfair.co.uk",
+    "sourceUrl": "https://www.indexventures.com/companies/flatfair/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "License Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-fonoa",
+    "source": "indexventures",
+    "name": "Fonoa",
+    "description": "",
+    "logo": "",
+    "website": "https://www.fonoa.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/fonoa/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Business Services",
+      "SaaS",
+      "Payment",
+      "Legal"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-05-29",
+        "stage": "Series C",
+        "amountEur": 94469255,
+        "investors": [
+          "Coatue",
+          "Dawn Capital",
+          "Eurazeo",
+          "Forestay Capital",
+          "Headline",
+          "Index Ventures",
+          "OMERS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D025664F-7B09-452D-ACC5-89C69DA76BB0"
+      },
+      {
+        "date": "2022-07-21",
+        "stage": "Series B",
+        "amountEur": 58829297,
+        "investors": [
+          "Coatue",
+          "Dawn Capital",
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/366F043A-741C-4F32-B88D-68CFD5F9B98A"
+      },
+      {
+        "date": "2021-11-22",
+        "stage": "",
+        "amountEur": 22167051,
+        "investors": [
+          "Allison Barr Allen",
+          "Carlos Gonzalez-Cadenas",
+          "FJ Labs",
+          "Gautam Gupta",
+          "Index Ventures",
+          "Kevin Hartz",
+          "Moving Capital",
+          "OMERS Ventures",
+          "Prabir Adarkar"
+        ],
+        "url": "https://funding.tech.eu/deals/8DC3DF7D-A2FA-4797-AB42-E38D50BEB853"
+      }
+    ]
+  },
+  {
+    "id": "indexventures-funding-circle",
+    "source": "indexventures",
+    "name": "Funding Circle",
+    "description": "",
+    "logo": "",
+    "website": "http://fundingcircle.com",
+    "sourceUrl": "https://www.indexventures.com/companies/funding-circle/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Marketplace",
+      "SMB",
+      "Lending"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-hyperline",
+    "source": "indexventures",
+    "name": "Hyperline",
+    "description": "Hyperline is a comprehensive billing platform that streamlines revenue management from quoting to cash collection for modern finance teams.",
+    "logo": "",
+    "website": "http://hyperline.co",
+    "sourceUrl": "https://www.indexventures.com/companies/hyperline/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-hyperline"
+    ]
+  },
+  {
+    "id": "indexventures-kayrros",
+    "source": "indexventures",
+    "name": "Kayrros",
+    "description": "Combining deep sector (energy) and technology (data science, machine learning) expertise to provide new and valuable information for greater transparency in energy markets and operations, Kayrros ambitions to become the European tech champion in business intelligence and analytics.",
+    "logo": "",
+    "website": "http://kayrros.com",
+    "sourceUrl": "https://www.indexventures.com/companies/kayrros/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "Business Applications",
+      "Big Data",
+      "Fintech",
+      "Energy"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-kayrros"
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2018-05-29",
+        "title": "Predictive Analysis on the Worldwide Energy Sector",
+        "step": "SME Instrument, phase 1",
+        "amountEur": 50000,
+        "url": "https://cordis.europa.eu/project/id/817331"
+      }
+    ]
+  },
+  {
+    "id": "indexventures-lithic",
+    "source": "indexventures",
+    "name": "Lithic",
+    "description": "",
+    "logo": "",
+    "website": "https://lithic.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/privacycom/",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-metromile",
+    "source": "indexventures",
+    "name": "Metromile",
+    "description": "",
+    "logo": "",
+    "website": "http://metromile.com",
+    "sourceUrl": "https://www.indexventures.com/companies/metromile/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Redwood City",
+      "Fintech",
+      "Big Data",
+      "Bi",
+      "Mobility",
+      "Insurance Premiums",
+      "Insurance",
+      "Connected Devices"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-montonio",
+    "source": "indexventures",
+    "name": "Montonio",
+    "description": "Financing platform for merchants providing real-time loan offers from multiple vendors",
+    "logo": "",
+    "website": "http://www.montonio.com",
+    "sourceUrl": "https://www.indexventures.com/companies/montonio/",
+    "location": "Tallinn, Estonia",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payment",
+      "Transaction Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/montonio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Estonia"
+    },
+    "country": "Estonia",
+    "alsoIn": [
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-montonio"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "indexventures-novus",
+    "source": "indexventures",
+    "name": "Novus",
+    "description": "",
+    "logo": "",
+    "website": "http://novus.com",
+    "sourceUrl": "https://www.indexventures.com/companies/novus/",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Saas / Subscription",
+      "Analytics",
+      "Bi",
+      "Asset Management"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-patreon",
+    "source": "indexventures",
+    "name": "Patreon",
+    "description": "",
+    "logo": "",
+    "website": "http://patreon.com",
+    "sourceUrl": "https://www.indexventures.com/companies/patreon/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Saas / Subscription",
+      "Music",
+      "Fintech",
+      "Marketplace",
+      "Makers"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "startx",
+      "svangel"
+    ],
+    "sameAs": [
+      "startx-patreon",
+      "svangel-patreon"
+    ]
+  },
+  {
+    "id": "indexventures-plaid",
+    "source": "indexventures",
+    "name": "Plaid",
+    "description": "",
+    "logo": "",
+    "website": "http://plaid.com",
+    "sourceUrl": "https://www.indexventures.com/companies/plaid/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "William Hockey",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Zach Perret",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/plaid-/",
+      "twitter": "https://twitter.com/Plaid",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-plaid"
+    ],
+    "foundersFrom": "a16z-plaid"
+  },
+  {
+    "id": "indexventures-pomelo",
+    "source": "indexventures",
+    "name": "Pomelo",
+    "description": "",
+    "logo": "",
+    "website": "http://pomelo.la",
+    "sourceUrl": "https://www.indexventures.com/companies/pomelola/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Payment"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-prodigy-finance",
+    "source": "indexventures",
+    "name": "Prodigy Finance",
+    "description": "",
+    "logo": "",
+    "website": "http://prodigyfinance.com",
+    "sourceUrl": "https://www.indexventures.com/companies/prodigy-finance/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cape Town",
+      "Fintech",
+      "Education",
+      "Marketplace",
+      "Lending"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-raisin",
+    "source": "indexventures",
+    "name": "Raisin",
+    "description": "",
+    "logo": "",
+    "website": "http://raisin.com",
+    "sourceUrl": "https://www.indexventures.com/companies/raisin/",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Marketplace"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-revolut",
+    "source": "indexventures",
+    "name": "Revolut",
+    "description": "Revolut is the leading global neobank. Founded in London in 2015, Revolut has become a global financial super app, unifying everyday money management – spend, send, save, invest, and business finances – in a single platform.",
+    "logo": "",
+    "website": "http://revolut.com",
+    "sourceUrl": "https://www.indexventures.com/companies/revolut/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Forex"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/revolut/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "a16z",
+      "pointnine",
+      "seedcamp",
+      "svangel"
+    ],
+    "sameAs": [
+      "seedcamp-revolut",
+      "a16z-revolut",
+      "svangel-revolut",
+      "pointnine-revolut"
+    ],
+    "rounds": [
+      {
+        "date": "2024-09-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mubadala"
+        ],
+        "url": "https://funding.tech.eu/deals/DE62D8BA-FD96-4762-8228-058D9BC07C13"
+      },
+      {
+        "date": "2021-07-15",
+        "stage": "Series D+",
+        "amountEur": 677449403,
+        "investors": [
+          "SoftBank Vision Fund 2",
+          "Tiger Global Management"
+        ],
+        "url": "https://funding.tech.eu/deals/D2254FB4-8676-4B76-B66A-FF7EF609EF54"
+      },
+      {
+        "date": "2020-07-24",
+        "stage": "Series D+",
+        "amountEur": 69150315,
+        "investors": [
+          "TSG Consumer Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/AC20D095-E14C-48A6-ECF9-08D91092C887"
+      },
+      {
+        "date": "2020-02-17",
+        "stage": "Series D+",
+        "amountEur": 461169526,
+        "investors": [
+          "TCV"
+        ],
+        "url": "https://funding.tech.eu/deals/190D9686-9CE0-48C2-ECF8-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 200690375,
+        "investors": [
+          "DST Global"
+        ],
+        "url": "https://funding.tech.eu/deals/AD9E6D0F-7F83-4121-ECF7-08D91092C887"
+      },
+      {
+        "date": "2017-09-20",
+        "stage": "",
+        "amountEur": 4426996,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/2BBBE18C-CC11-4F6F-ECF6-08D91092C887"
+      },
+      {
+        "date": "2017-09-20",
+        "stage": "Series B",
+        "amountEur": 55128633,
+        "investors": [
+          "Balderton Capital",
+          "Index Ventures",
+          "Ribbit Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/BDB5B3BD-74FF-4EC7-ECF5-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "TriplePoint Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A3C7BA85-CC9A-473B-ECF4-08D91092C887"
+      },
+      {
+        "date": "2016-07-01",
+        "stage": "Series A",
+        "amountEur": 9437387,
+        "investors": [
+          "Balderton Capital",
+          "Index Ventures",
+          "Point Nine Capital",
+          "Seedcamp",
+          "Venrex Investment Management"
+        ],
+        "url": "https://funding.tech.eu/deals/5224D57C-A7BA-45A7-ECF3-08D91092C887"
+      },
+      {
+        "date": "2016-02-01",
+        "stage": "Seed",
+        "amountEur": 4395604,
+        "investors": [
+          "Balderton Capital",
+          "Index Ventures",
+          "Point Nine Capital",
+          "Seedcamp",
+          "Venrex Investment Management"
+        ],
+        "url": "https://funding.tech.eu/deals/535A45A8-1BC4-4976-ECF2-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 2108518,
+        "investors": [
+          "Balderton Capital",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/5AA2F49D-8A92-4AFB-ECF0-08D91092C887"
+      },
+      {
+        "date": "2014-06-01",
+        "stage": "",
+        "amountEur": 450000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/3EE5747C-3996-4596-ECF1-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "indexventures-robinhood",
+    "source": "indexventures",
+    "name": "Robinhood",
+    "description": "Robinhood's vision is to enable each and every one of us to better manage his retirement plans.",
+    "logo": "",
+    "website": "http://robinhood.com",
+    "sourceUrl": "https://www.indexventures.com/companies/robinhood/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Analytics",
+      "Mobile",
+      "Transaction Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Vlad Tenev",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Baiju Bhatt",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/robinhood",
+      "twitter": "https://twitter.com/robinhoodapp",
+      "facebook": "https://facebook.com/RobinhoodproAPP",
+      "crunchbase": "https://crunchbase.com/organization/robin-hood-pro"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Israel",
+    "alsoIn": [
+      "a16z",
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-robinhood",
+      "a16z-robinhood"
+    ],
+    "status": "public",
+    "foundersFrom": "a16z-robinhood"
+  },
+  {
+    "id": "indexventures-sanlo",
+    "source": "indexventures",
+    "name": "Sanlo",
+    "description": "",
+    "logo": "",
+    "website": "https://sanlo.io",
+    "sourceUrl": "https://www.indexventures.com/companies/sanlo/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Entertainment",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-spendesk",
+    "source": "indexventures",
+    "name": "Spendesk",
+    "description": "With Spendesk, COOs, CFOs and accountants easily generate and manage credit cards for employees to use in their day-to-day activity.(websummit 2016)",
+    "logo": "",
+    "website": "http://spendesk.com",
+    "sourceUrl": "https://www.indexventures.com/companies/spendesk/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Fintech",
+      "Saas / Subscription",
+      "Business Services"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-spendesk"
+    ]
+  },
+  {
+    "id": "indexventures-spiko",
+    "source": "indexventures",
+    "name": "Spiko",
+    "description": "",
+    "logo": "",
+    "website": "http://spiko.io",
+    "sourceUrl": "https://www.indexventures.com/companies/spiko/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-10-06",
+        "stage": "Series B",
+        "amountEur": 79865117,
+        "investors": [
+          "Axel Weber",
+          "Index Ventures",
+          "New Enterprise Associates (NEA)",
+          "SpeedInvest",
+          "White Star Capital"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/2A37C073-40EC-445E-8DEC-A9BF501B5E05"
+      },
+      {
+        "date": "2025-07-17",
+        "stage": "Series A",
+        "amountEur": 18999914,
+        "investors": [
+          "Blockwall",
+          "Bpifrance",
+          "Frst",
+          "Index Ventures",
+          "Rerail",
+          "White Star Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/5ECFF6C3-A701-4783-B0D3-8B10EFFEE4B8"
+      }
+    ]
+  },
+  {
+    "id": "indexventures-swile",
+    "source": "indexventures",
+    "name": "Swile",
+    "description": "Swile is a worktech launched in 2018 by its founder and CEO Loïc Soubeyrand. In a constantly evolving world of work teeming with ever more numerous and complex tools, Swile - the first employee Super-app - offers a unified, modern and personalized experience that enhances engagement at work.",
+    "logo": "",
+    "website": "https://www.swile.co",
+    "sourceUrl": "https://www.indexventures.com/companies/swile/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-swile"
+    ]
+  },
+  {
+    "id": "indexventures-sylvera",
+    "source": "indexventures",
+    "name": "Sylvera",
+    "description": "Sylvera is a carbon intelligence platform that delivers comprehensive and accessible carbon ratings and insights.",
+    "logo": "",
+    "website": "http://sylvera.com",
+    "sourceUrl": "https://www.indexventures.com/companies/sylvera/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "Fintech",
+      "Saas / Subscription"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sylveracarbon",
+      "twitter": "https://x.com/SylveraCarbon",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "plugandplay",
+      "seedcamp"
+    ],
+    "sameAs": [
+      "plugandplay-sylvera",
+      "seedcamp-sylvera"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2023-07-18",
+        "stage": "Series B",
+        "amountEur": 50644158,
+        "investors": [
+          "9yards Capital",
+          "Bain & Company",
+          "Balderton Capital",
+          "Fidelity Strategic Ventures",
+          "Index Ventures",
+          "Insight Partners",
+          "Localglobe",
+          "Salesforce Ventures",
+          "Seedcamp",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/FF83AB0B-7F25-4F1C-8AB5-82EFDF5C78F0"
+      },
+      {
+        "date": "2022-01-25",
+        "stage": "Series A",
+        "amountEur": 28931487,
+        "investors": [
+          "Index Ventures",
+          "Insight Partners",
+          "LocalGlobe",
+          "Salesforce Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/7438E3BF-1A3E-4568-AA26-C0BA0F66AEF4"
+      },
+      {
+        "date": "2021-05-13",
+        "stage": "Seed",
+        "amountEur": 6456419,
+        "investors": [
+          "Index Ventures",
+          "Innovate UK",
+          "Revent",
+          "Seedcamp",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/AD4C1369-D7AF-4F36-9ED8-17B80B385522"
+      }
+    ]
+  },
+  {
+    "id": "indexventures-taktile",
+    "source": "indexventures",
+    "name": "Taktile",
+    "description": "Empowering risk teams worldwide to build, iterate, and optimize their policies to make excellent decisions at scale.",
+    "logo": "",
+    "website": "https://www.taktile.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/taktile/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Maik Taro Wehmeyer",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/maik-taro-wehmeyer-ba9a338b/",
+        "bio": "Industrial Engineer (Harvard University, École Polytechnique, Karlsruhe Institute of Technology) that loves building tech",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/75a0aa263a00903f67f8e9bcb135bb42e1619f2c.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/taktile1",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-taktile",
+      "plugandplay-taktile"
+    ],
+    "foundersFrom": "yc-taktile",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-06-25",
+        "stage": "Series C",
+        "amountEur": 96984659,
+        "investors": [
+          "Balderton Capital",
+          "Dig Ventures",
+          "Goldman Sachs",
+          "Index Ventures",
+          "Tiger Global",
+          "Visionaries",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/24B20F00-AF68-48A5-85C8-0952506B2A1A"
+      },
+      {
+        "date": "2025-02-27",
+        "stage": "",
+        "amountEur": 51541472,
+        "investors": [
+          "Balderton Capital",
+          "Index Ventures",
+          "Larry Summers",
+          "Prosus Ventures",
+          "The Visionaries Club",
+          "Tiger Global",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/EEB01B2B-71A8-4CCA-B0A2-EEDB9A3A9AD7"
+      },
+      {
+        "date": "2022-11-22",
+        "stage": "Series A",
+        "amountEur": 19466615,
+        "investors": [
+          "Index Ventures",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/639D7FEA-C198-40CE-B763-4803E340EDE6"
+      },
+      {
+        "date": "2021-08-26",
+        "stage": "Seed",
+        "amountEur": 3994221,
+        "investors": [
+          "firstminute Capital",
+          "Index Ventures",
+          "Plug and Play Ventures",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/0AAACE72-2D85-4CEA-B590-95BBEB85A838"
+      }
+    ]
+  },
+  {
+    "id": "indexventures-taxfix",
+    "source": "indexventures",
+    "name": "Taxfix",
+    "description": "",
+    "logo": "",
+    "website": "http://taxfix.de",
+    "sourceUrl": "https://www.indexventures.com/companies/taxfix/",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Transaction Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-tebi",
+    "source": "indexventures",
+    "name": "Tebi",
+    "description": "",
+    "logo": "",
+    "website": "http://tebi.co",
+    "sourceUrl": "https://www.indexventures.com/companies/tebi/",
+    "location": "Amsterdam, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-tema",
+    "source": "indexventures",
+    "name": "Tema",
+    "description": "",
+    "logo": "",
+    "website": "https://www.temaetfs.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/tema/",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-thatch",
+    "source": "indexventures",
+    "name": "Thatch",
+    "description": "",
+    "logo": "",
+    "website": "https://thatch.ai/",
+    "sourceUrl": "https://www.indexventures.com/companies/thatch/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/thatch-ai/",
+      "twitter": "https://twitter.com/thatch_ai?lang=en",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-thatch-health"
+    ]
+  },
+  {
+    "id": "indexventures-vinyl-equity",
+    "source": "indexventures",
+    "name": "Vinyl Equity",
+    "description": "",
+    "logo": "",
+    "website": "http://vinylequity.com",
+    "sourceUrl": "https://www.indexventures.com/companies/vinyl-equity/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-wealthfront",
+    "source": "indexventures",
+    "name": "Wealthfront",
+    "description": "Wealthfront is a next-gen banking service that helps in managing the money for both the short term and long term.",
+    "logo": "",
+    "website": "http://wealthfront.com",
+    "sourceUrl": "https://www.indexventures.com/companies/wealthfront/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Transaction Fees",
+      "Asset Management"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/wealthfront"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-wealthfront"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q18394708",
+    "founded": 2008,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "indexventures-wise",
+    "source": "indexventures",
+    "name": "Wise",
+    "description": "Send money abroad easily and quickly with low-cost transfers",
+    "logo": "",
+    "website": "http://wise.com",
+    "sourceUrl": "https://www.indexventures.com/companies/transferwise/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Marketplace",
+      "Forex",
+      "Sharing Economy"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kristo Käärmann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Taavet Hinrikus",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wiseaccount",
+      "twitter": "https://x.com/wise",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/transferwise"
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "a16z",
+      "seedcamp",
+      "svangel"
+    ],
+    "sameAs": [
+      "seedcamp-wise",
+      "a16z-wise",
+      "svangel-wise"
+    ],
+    "foundersFrom": "a16z-wise",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7833987",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "northzone-anyfin",
+    "source": "northzone",
+    "name": "Anyfin",
+    "description": "",
+    "logo": "",
+    "website": "http://anyfin.com",
+    "sourceUrl": "https://northzone.com/portfolio/anyfin",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-crosslend",
+    "source": "northzone",
+    "name": "CrossLend",
+    "description": "",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://northzone.com/portfolio/crosslend",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-dalma",
+    "source": "northzone",
+    "name": "Dalma",
+    "description": "Dalma offers pet health insurance with quick reimbursements, unlimited veterinary consultations, and a user-friendly app for managing your policy.",
+    "logo": "",
+    "website": "https://www.dalma.co/",
+    "sourceUrl": "https://northzone.com/portfolio/dalma",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-ollie"
+    ]
+  },
+  {
+    "id": "northzone-defacto",
+    "source": "northzone",
+    "name": "Defacto",
+    "description": "",
+    "logo": "",
+    "website": "https://www.getdefacto.com/",
+    "sourceUrl": "https://northzone.com/portfolio/defacto",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-era",
+    "source": "northzone",
+    "name": "Era",
+    "description": "",
+    "logo": "",
+    "website": "https://era.app/",
+    "sourceUrl": "https://northzone.com/portfolio/era",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-finom",
+    "source": "northzone",
+    "name": "Finom",
+    "description": "",
+    "logo": "",
+    "website": "https://finom.co/",
+    "sourceUrl": "https://northzone.com/portfolio/finom",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-10",
+        "stage": "Debt",
+        "amountEur": 179640719,
+        "investors": [
+          "General Catalyst"
+        ],
+        "url": "https://funding.tech.eu/deals/809A50C0-76AB-4F90-857A-D35A3A6D4CD1"
+      },
+      {
+        "date": "2025-06-23",
+        "stage": "Series C",
+        "amountEur": 115000000,
+        "investors": [
+          "AVP",
+          "Cogito Capital Partners",
+          "General Catalyst",
+          "Headline",
+          "Northzone"
+        ],
+        "url": "https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655"
+      },
+      {
+        "date": "2025-05-07",
+        "stage": "Growth/Late",
+        "amountEur": 92700000,
+        "investors": [
+          "General Catalyst’s Customer Value Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/876B1532-26A7-49DE-8412-C933A8B9674D"
+      },
+      {
+        "date": "2024-02-13",
+        "stage": "Series B",
+        "amountEur": 50000000,
+        "investors": [
+          "General Catalyst",
+          "Northzone"
+        ],
+        "url": "https://funding.tech.eu/deals/7C825869-7DC6-4CA0-820F-4945AF9532A6"
+      },
+      {
+        "date": "2020-09-24",
+        "stage": "Seed",
+        "amountEur": 10263428,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D44814F7-7EDF-4534-EEFD-08D91092C887"
+      },
+      {
+        "date": "2020-04-30",
+        "stage": "Seed",
+        "amountEur": 6456373,
+        "investors": [
+          "Target Global"
+        ],
+        "url": "https://funding.tech.eu/deals/4EF2FFD9-03E3-44D2-EEFC-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 19,
+      "times": 3.7,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "northzone-klarna",
+    "source": "northzone",
+    "name": "Klarna",
+    "description": "",
+    "logo": "",
+    "website": "https://www.klarna.com/",
+    "sourceUrl": "https://northzone.com/portfolio/klarna",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-kota",
+    "source": "northzone",
+    "name": "Kota",
+    "description": "Kota is building the operating system for global employee benefits, enabling companies and platforms to instantly embed and manage health, pension, and insurance products across markets through a fully integrated, API-driven infrastructure.",
+    "logo": "",
+    "website": "https://www.kota.io/",
+    "sourceUrl": "https://northzone.com/portfolio/kota",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Ireland"
+    },
+    "country": "Ireland",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-kota"
+    ],
+    "rounds": [
+      {
+        "date": "2025-05-22",
+        "stage": "Series A",
+        "amountEur": 12821646,
+        "investors": [
+          "9Yards",
+          "EQT Ventures",
+          "Eurazeo",
+          "Frontline Ventures",
+          "Northzone",
+          "Plug and Play"
+        ],
+        "url": "https://funding.tech.eu/deals/6676DBED-E651-4FEA-8A49-F80DE0C09E05"
+      },
+      {
+        "date": "2023-10-25",
+        "stage": "Seed",
+        "amountEur": 5000000,
+        "investors": [
+          "David Clarke",
+          "EQT Ventures",
+          "Frontline Ventures",
+          "Job van der Voort",
+          "Northzone",
+          "Romain Huet"
+        ],
+        "url": "https://funding.tech.eu/deals/C7F288AF-5BC4-439C-8EA8-67CAF0DCAD00"
+      },
+      {
+        "date": "2022-09-27",
+        "stage": "",
+        "amountEur": 2600000,
+        "investors": [
+          "Broadstone",
+          "Cocoa VC",
+          "Frontline Ventures",
+          "Northzone",
+          "Uncommon Projects"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/27366879-10B8-4E14-A786-8703CF9511B6"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
+  },
+  {
+    "id": "northzone-kriya",
+    "source": "northzone",
+    "name": "Kriya",
+    "description": "",
+    "logo": "",
+    "website": "https://www.kriya.co/",
+    "sourceUrl": "https://northzone.com/portfolio/kriya",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-lorum",
+    "source": "northzone",
+    "name": "Lorum",
+    "description": "",
+    "logo": "",
+    "website": "https://www.lorum.com/",
+    "sourceUrl": "https://northzone.com/portfolio/lorum",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Arab Emirates"
+    },
+    "country": "United Arab Emirates",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-mimo",
+    "source": "northzone",
+    "name": "Mimo",
+    "description": "Helping SMBs manage payments & cashflows",
+    "logo": "",
+    "website": "https://www.mimohq.com/",
+    "sourceUrl": "https://northzone.com/portfolio/mimo",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/joinmimo",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-mimo"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "northzone-murphy",
+    "source": "northzone",
+    "name": "Murphy",
+    "description": "AI agent for debt collection services",
+    "logo": "",
+    "website": "https://www.getmurphy.ai/",
+    "sourceUrl": "https://northzone.com/portfolio/murphy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/murphy-ai/?viewAsMember=true",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "country": "Spain",
+    "alsoIn": [
+      "catalonia",
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-murphy",
+      "catalonia-murphy-ai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-07-14",
+        "stage": "Pre-Seed",
+        "amountEur": 12831480,
+        "investors": [
+          "ElevenLabs",
+          "Lakestar",
+          "Northzone",
+          "Seedcamp"
+        ],
+        "unnamedInvestors": [
+          "previous investors"
+        ],
+        "url": "https://funding.tech.eu/deals/54FEC4D2-299B-4318-8A24-620154871C13"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.9,
+      "phase": "early"
+    }
+  },
+  {
+    "id": "northzone-openfx",
+    "source": "northzone",
+    "name": "OpenFX",
+    "description": "",
+    "logo": "",
+    "website": "https://www.openfx.com",
+    "sourceUrl": "https://northzone.com/portfolio/openfx",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-safello",
+    "source": "northzone",
+    "name": "Safello",
+    "description": "Bitcoin spending platform.",
+    "logo": "",
+    "website": "https://safello.com/",
+    "sourceUrl": "https://northzone.com/portfolio/safello",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/safello",
+      "twitter": "https://twitter.com/safelloab",
+      "facebook": "https://facebook.com/Safello",
+      "crunchbase": "https://crunchbase.com/organization/safello"
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-safello"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-12-18",
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/CD55D65A-36C5-49EA-F4A6-08D91092C887"
+      },
+      {
+        "date": "2016-07-01",
+        "stage": "Seed",
+        "amountEur": 243199,
+        "investors": [
+          "FundedByMe"
+        ],
+        "url": "https://funding.tech.eu/deals/8C0AC50F-96DC-447F-F4A4-08D91092C887"
+      },
+      {
+        "date": "2015-05-01",
+        "stage": "Seed",
+        "amountEur": 561748,
+        "investors": [
+          "FundedByMe"
+        ],
+        "url": "https://funding.tech.eu/deals/0191C087-8B51-4F36-F4A5-08D91092C887"
+      },
+      {
+        "date": "2014-07-01",
+        "stage": "Seed",
+        "amountEur": 219651,
+        "investors": [
+          "Digital Currency Group"
+        ],
+        "url": "https://funding.tech.eu/deals/A9FE6CDF-DFA3-491D-F4A3-08D91092C887"
+      },
+      {
+        "date": "2014-02-01",
+        "stage": "Seed",
+        "amountEur": 443918,
+        "investors": [
+          "Barclays Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/D92F59D7-0882-430D-F4A2-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "northzone-sellersfi",
+    "source": "northzone",
+    "name": "SellersFi",
+    "description": "",
+    "logo": "",
+    "website": "https://sellersfi.com/",
+    "sourceUrl": "https://northzone.com/portfolio/sellersfi",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-solvimon",
+    "source": "northzone",
+    "name": "Solvimon",
+    "description": "",
+    "logo": "",
+    "website": "https://www.solvimon.com/",
+    "sourceUrl": "https://northzone.com/portfolio/solvimon",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-stream",
+    "source": "northzone",
+    "name": "Stream",
+    "description": "",
+    "logo": "",
+    "website": "http://wagestream.co.uk",
+    "sourceUrl": "https://northzone.com/portfolio/stream",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-troop",
+    "source": "northzone",
+    "name": "Troop",
+    "description": "",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://northzone.com/portfolio/troop",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-truelayer",
+    "source": "northzone",
+    "name": "TrueLayer",
+    "description": "",
+    "logo": "",
+    "website": "http://truelayer.com",
+    "sourceUrl": "https://northzone.com/portfolio/truelayer",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-10-08",
+        "stage": "",
+        "amountEur": 24137315,
+        "investors": [
+          "Stripe",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/98CE8122-6248-4BAB-A237-E88A642179A2"
+      },
+      {
+        "date": "2026-02-19",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Ebay"
+        ],
+        "url": "https://funding.tech.eu/deals/7FEF9DF5-1ACB-4C3B-B833-45D929DF8F61"
+      },
+      {
+        "date": "2024-10-04",
+        "stage": "Series D+",
+        "amountEur": 45335026,
+        "investors": [
+          "Stripe",
+          "Temasek",
+          "Tencent",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/E2CD74C6-C6BF-4570-9E55-33BE676A86E5"
+      },
+      {
+        "date": "2021-09-21",
+        "stage": "",
+        "amountEur": 110751406,
+        "investors": [
+          "Stripe",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/CDE876FE-E2A6-4108-9ABB-60CC85D29BE4"
+      },
+      {
+        "date": "2021-04-08",
+        "stage": "Series D+",
+        "amountEur": 58902726,
+        "investors": [
+          "Addition"
+        ],
+        "url": "https://funding.tech.eu/deals/DD85C0FC-649D-4C64-FCFC-08D91092C887"
+      },
+      {
+        "date": "2020-09-23",
+        "stage": "Series C",
+        "amountEur": 21294719,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/DB5E77FB-FE58-406F-FCFB-08D91092C887"
+      },
+      {
+        "date": "2019-04-01",
+        "stage": "Series C",
+        "amountEur": 31152648,
+        "investors": [
+          "Tencent Holdings"
+        ],
+        "url": "https://funding.tech.eu/deals/0A7FF080-212A-46A8-FCFA-08D91092C887"
+      },
+      {
+        "date": "2018-03-01",
+        "stage": "Series B",
+        "amountEur": 6140495,
+        "investors": [
+          "Anthemis",
+          "Connect Ventures",
+          "Northzone"
+        ],
+        "url": "https://funding.tech.eu/deals/87859B28-B044-4D4F-FCF9-08D91092C887"
+      },
+      {
+        "date": "2017-06-21",
+        "stage": "",
+        "amountEur": 2689136,
+        "investors": [
+          "Anthemis Group",
+          "Connect Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/70A7B708-9A93-4324-FCF8-08D91092C887"
+      },
+      {
+        "date": "2017-02-01",
+        "stage": "Early VC",
+        "amountEur": 1200000,
+        "investors": [
+          "Antonio Tomarchio",
+          "Connect Ventures",
+          "Eric Nadalin",
+          "Federico Pomi",
+          "Filippo Privitera",
+          "Graph Ventures",
+          "Simone Brunozzi",
+          "Tony Jamous"
+        ],
+        "url": "https://funding.tech.eu/deals/69916DE2-7032-4BB3-FCF7-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 17,
+      "times": 3.2,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "northzone-tuza",
+    "source": "northzone",
+    "name": "Tuza",
+    "description": "Instant card-machine quotes for businesses.",
+    "logo": "",
+    "website": "https://www.tuza.co.uk/",
+    "sourceUrl": "https://northzone.com/portfolio/tuza",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ed Hardy",
+        "role": "CEO",
+        "linkedin": "https://www.linkedin.com/in/tedhardy/"
+      },
+      {
+        "name": "Olivia Stannah",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/olivia-stannah/"
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "ef"
+    ],
+    "sameAs": [
+      "ef-tuza"
+    ],
+    "foundersFrom": "ef-tuza",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "tuza.ai",
+    "rounds": [
+      {
+        "date": "2024-05-02",
+        "stage": "Seed",
+        "amountEur": 4676284,
+        "investors": [
+          "Connect Ventures",
+          "Entrepreneur First",
+          "Northzone",
+          "Triple Point"
+        ],
+        "url": "https://funding.tech.eu/deals/AC35C221-AA6C-42C4-AFD6-079A76C3D57A"
+      },
+      {
+        "date": "2023-06-30",
+        "stage": "Pre-Seed",
+        "amountEur": 1747681,
+        "investors": [
+          "Charlie Songhurst",
+          "Chris Adelsbach",
+          "Chris Mairs",
+          "Northzone",
+          "Notion Capital",
+          "Tiny.vc",
+          "Triple Point Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/0ED81D0D-CEFE-465E-9831-87342BF46F4D"
+      }
+    ]
+  },
+  {
+    "id": "northzone-yonder",
+    "source": "northzone",
+    "name": "Yonder",
+    "description": "",
+    "logo": "",
+    "website": "https://www.yondercard.com/",
+    "sourceUrl": "https://northzone.com/portfolio/yonder",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-zeal",
+    "source": "northzone",
+    "name": "Zeal",
+    "description": "",
+    "logo": "",
+    "website": "https://www.zeal.app/",
+    "sourceUrl": "https://northzone.com/portfolio/zeal",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-zervant",
+    "source": "northzone",
+    "name": "Zervant",
+    "description": "",
+    "logo": "",
+    "website": "http://zervant.com",
+    "sourceUrl": "https://northzone.com/portfolio/zervant",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Finland"
+    },
+    "country": "Finland",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-zettle",
+    "source": "northzone",
+    "name": "Zettle",
+    "description": "",
+    "logo": "",
+    "website": "https://www.zettle.com/",
+    "sourceUrl": "https://northzone.com/portfolio/zettle",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Sweden"
+    },
+    "country": "Sweden",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-zopa",
+    "source": "northzone",
+    "name": "Zopa",
+    "description": "",
+    "logo": "",
+    "website": "http://zopa.com",
+    "sourceUrl": "https://northzone.com/portfolio/zopa",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-affirm",
+    "source": "svangel",
+    "name": "Affirm",
+    "description": "Pay over time without hidden fees",
+    "logo": "",
+    "website": "https://www.affirm.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Consumer"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Max Levchin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Jeff Kaditz",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Nathan Gettings",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alex Rampell",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/affirm/",
+      "twitter": "https://twitter.com/affirm",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": [
+      "a16z",
+      "khosla"
+    ],
+    "sameAs": [
+      "a16z-affirm",
+      "khosla-affirm"
+    ],
+    "status": "public",
+    "foundersFrom": "a16z-affirm"
+  },
+  {
+    "id": "svangel-brex",
+    "source": "svangel",
+    "name": "Brex",
+    "description": "Business accounts, corporate cards, and spend management software.",
+    "logo": "",
+    "website": "https://www.brex.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Henrique Dubugras",
+        "role": "Founder/CEO",
+        "linkedin": "https://br.linkedin.com/in/henriquedubugras",
+        "twitter": "https://twitter.com/hdubugras",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e61b2b8be0fc201630620a5df8630e858afa8f9.jpg"
+      },
+      {
+        "name": "Pedro Franceschi",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/pfranceschi",
+        "bio": "Founder and CEO at Brex.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1945b735c5504ac4c7626c2fd41e9063d1fae75a.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/brexhq",
+      "twitter": "https://x.com/brexHQ",
+      "facebook": "https://www.facebook.com/BrexHQ",
+      "crunchbase": "https://www.crunchbase.com/organization/brex",
+      "github": "https://github.com/brexhq"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-brex"
+    ],
+    "status": "acquired",
+    "foundersFrom": "yc-brex",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q60741065",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "svangel-carta",
+    "source": "svangel",
+    "name": "Carta",
+    "description": "Application that enables businesses to offer share certificates in electronic format to their shareholders",
+    "logo": "",
+    "website": "https://carta.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Henry Ward",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Manu Kumar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/carta--/",
+      "twitter": "https://twitter.com/cartainc",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "kima"
+    ],
+    "sameAs": [
+      "kima-carta",
+      "a16z-carta"
+    ],
+    "foundersFrom": "a16z-carta"
+  },
+  {
+    "id": "svangel-checkr",
+    "source": "svangel",
+    "name": "Checkr",
+    "description": "The data platform to verify identity and credentials",
+    "logo": "",
+    "website": "https://checkr.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Daniel Yanisse",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/yanisse",
+        "twitter": "https://twitter.com/danielyanisse",
+        "bio": "Worked as a software engineer in a few startups before starting Checkr in 2014.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4a69bf9a16f37ff9e354ad8c2a40a67635eb5b3d.jpg"
+      },
+      {
+        "name": "Jonathan Perichon",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jperichon/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2bafb7c9bede5ae714db6ea7cedb5a6ce90c29c8.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/checkr-com",
+      "twitter": "https://x.com/checkr",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/checkr",
+      "github": "https://github.com/checkr"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-checkr"
+    ],
+    "foundersFrom": "yc-checkr",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "svangel-credit-karma",
+    "source": "svangel",
+    "name": "Credit Karma",
+    "description": "Developer of an consumer finance education and recommendation platform designed to provide credit score information and recommendations. The company's platform offers saving recommendations based on data comparisons as well as financial education and access to free tools, such as the credit report card and credit card statistics, enabling users to monitor and manage different aspects of their credit financial health.",
+    "logo": "",
+    "website": "https://www.creditkarma.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Consumer"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kenneth Lin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Nichole Mustard",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ryan Graciano",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/CreditKarma",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/credit-karma"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-creditkarma"
+    ],
+    "foundersFrom": "500-creditkarma",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q5183722",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "svangel-deel",
+    "source": "svangel",
+    "name": "Deel",
+    "description": "The all-in-one HR and payroll platform for global teams",
+    "logo": "",
+    "website": "https://www.deel.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Alex Bouaziz",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Shuo Wang",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Philippe Bouaziz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/deel",
+      "twitter": "https://x.com/Deel",
+      "facebook": "https://www.facebook.com/GetDeel",
+      "crunchbase": "https://www.crunchbase.com/organization/deel"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-deel",
+      "a16z-deel"
+    ],
+    "foundersFrom": "a16z-deel",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "svangel-ethos",
+    "source": "svangel",
+    "name": "Ethos",
+    "description": "",
+    "logo": "",
+    "website": "https://www.ethoslife.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-guideline",
+    "source": "svangel",
+    "name": "Guideline",
+    "description": "Developer of an automated investment technology designed to revolutionize online retirement planning. The company's technology incorporates a participant's financial ecosystem, making recommendations and adjustments on an ongoing basis, enabling users to optimize their retirement potential plan and save for the future.",
+    "logo": "",
+    "website": "https://www.guideline.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jeremy Caballero",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kevin Busque",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mike Nelson",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-guideline"
+    ],
+    "foundersFrom": "500-guideline",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "svangel-human-interest",
+    "source": "svangel",
+    "name": "Human Interest",
+    "description": "The 401(k) for small and medium-sized businesses.",
+    "logo": "",
+    "website": "https://humaninterest.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Enterprise",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Roger Lee",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/rogerrlee",
+        "twitter": "https://twitter.com/roger_lee",
+        "bio": "Co-Founder @ Human Interest",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cb7d798d562304cfdb7721fadcb99fc4b38aab71.jpg",
+        "active": false
+      },
+      {
+        "name": "Paul Sawaya",
+        "role": "Founder/CTO",
+        "linkedin": "https://linkedin.com/in/paulsawaya",
+        "twitter": "https://twitter.com/automin",
+        "bio": "Working on something new in gaming. Previously co-founded Human Interest (YC S15).",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/89bdaa6b4ecf8d0b3ec61a2b15c1789cd3fc82ab.jpg",
+        "active": false
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/humaninterest",
+      "twitter": "https://x.com/humaninteresthq",
+      "facebook": "https://www.facebook.com/humaninterestco",
+      "crunchbase": "https://www.crunchbase.com/organization/captain401",
+      "github": "https://github.com/captain401"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-human-interest"
+    ],
+    "foundersFrom": "yc-human-interest",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "svangel-kalshi",
+    "source": "svangel",
+    "name": "Kalshi",
+    "description": "1st federally regulated exchange where people can trade on events",
+    "logo": "",
+    "website": "https://kalshi.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luana Lopes Lara",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/luana-lopes-lara-3151068a",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ce61d3a0fe4c7ebf33384da0d14454ca453bea6.jpg"
+      },
+      {
+        "name": "Tarek Mansour",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/mansourtarek/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/baf8349dd8487412969775c090435f6b2702b2ea.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/kalshi",
+      "twitter": "https://x.com/Kalshi",
+      "facebook": "https://www.facebook.com/kalshi.official",
+      "crunchbase": "https://www.crunchbase.com/organization/kalshi"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-kalshi",
+      "a16z-kalshi"
+    ],
+    "foundersFrom": "yc-kalshi",
+    "wikidata": "Q114586938",
+    "founded": 2018,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "svangel-mercury",
+    "source": "svangel",
+    "name": "Mercury",
+    "description": "Operator of a technology-enabled bank intended to offer banking services to small and medium businesses. The company's services offer bank accounts built specifically for startups by combining Federal Deposit Insurance Corp-insured checking and savings accounts with tech tools like cashflow analytics, intuitive dashboards and efficient payments, enabling tech businesses to have a practical financial stack, real-time insight into business finances and tools to maximize operational efficiency.",
+    "logo": "",
+    "website": "https://mercury.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Immad Akhund",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jason Zhang",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mercuryhq",
+      "twitter": "https://x.com/mercury",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500",
+      "a16z",
+      "iterative"
+    ],
+    "sameAs": [
+      "500-mercury",
+      "iterative-mercury",
+      "a16z-mercury"
+    ],
+    "foundersFrom": "500-mercury",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "svangel-method",
+    "source": "svangel",
+    "name": "Method",
+    "description": "Financial connectivity API for consumer liabilities",
+    "logo": "",
+    "website": "https://methodfi.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jose Bethancourt",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marco del Carmen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mit Shah",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/methodfi",
+      "twitter": "https://x.com/MethodFinancial",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/method-financial",
+      "github": "https://github.com/MethodFi"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-method-financial",
+      "a16z-method"
+    ],
+    "foundersFrom": "a16z-method",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "svangel-newfront-insurance",
+    "source": "svangel",
+    "name": "Newfront Insurance",
+    "description": "Modern insurance brokerage.",
+    "logo": "",
+    "website": "https://www.newfront.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Spike Lipkin",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/spike-lipkin-8173651b/",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/560aa5d1bf269b1ed1614980c7e9f827ae52fc5d.jpg"
+      },
+      {
+        "name": "Gordon Wintrob",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/gwintrob",
+        "twitter": "https://twitter.com/gwintrob",
+        "bio": "Co-founder & CTO of Newfront (YC W18), the modern insurance brokerage acquired by WTW for $1.3B in 2026. Raised $300M+ from YC, Founders Fund, Goldman Sachs, and Index. Previously co-founded StackLead (YC W14, acquired by LinkedIn). Angel investor in Vercel, Segment, and Clearbit. MIT EECS '12.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/005bfd00f518058450662b4320df5df939963ad2.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/newfront",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/abe-4",
+      "github": "https://github.com/newfront-insurance"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-newfront"
+    ],
+    "status": "acquired",
+    "foundersFrom": "yc-newfront",
+    "wikidata": "Q137668874",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "svangel-pilot",
+    "source": "svangel",
+    "name": "Pilot",
+    "description": "",
+    "logo": "",
+    "website": "https://pilot.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-pilot"
+    ]
+  },
+  {
+    "id": "svangel-polymarket",
+    "source": "svangel",
+    "name": "Polymarket",
+    "description": "",
+    "logo": "",
+    "website": "https://polymarket.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Crypto",
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-revolut",
+    "source": "svangel",
+    "name": "Revolut",
+    "description": "Revolut is the leading global neobank. Founded in London in 2015, Revolut has become a global financial super app, unifying everyday money management – spend, send, save, invest, and business finances – in a single platform.",
+    "logo": "",
+    "website": "https://revolut.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/revolut/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "a16z",
+      "indexventures",
+      "pointnine",
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-revolut",
+      "a16z-revolut",
+      "indexventures-revolut",
+      "pointnine-revolut"
+    ],
+    "rounds": [
+      {
+        "date": "2024-09-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mubadala"
+        ],
+        "url": "https://funding.tech.eu/deals/DE62D8BA-FD96-4762-8228-058D9BC07C13"
+      },
+      {
+        "date": "2021-07-15",
+        "stage": "Series D+",
+        "amountEur": 677449403,
+        "investors": [
+          "SoftBank Vision Fund 2",
+          "Tiger Global Management"
+        ],
+        "url": "https://funding.tech.eu/deals/D2254FB4-8676-4B76-B66A-FF7EF609EF54"
+      },
+      {
+        "date": "2020-07-24",
+        "stage": "Series D+",
+        "amountEur": 69150315,
+        "investors": [
+          "TSG Consumer Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/AC20D095-E14C-48A6-ECF9-08D91092C887"
+      },
+      {
+        "date": "2020-02-17",
+        "stage": "Series D+",
+        "amountEur": 461169526,
+        "investors": [
+          "TCV"
+        ],
+        "url": "https://funding.tech.eu/deals/190D9686-9CE0-48C2-ECF8-08D91092C887"
+      },
+      {
+        "date": "2018-02-01",
+        "stage": "",
+        "amountEur": 200690375,
+        "investors": [
+          "DST Global"
+        ],
+        "url": "https://funding.tech.eu/deals/AD9E6D0F-7F83-4121-ECF7-08D91092C887"
+      },
+      {
+        "date": "2017-09-20",
+        "stage": "",
+        "amountEur": 4426996,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/2BBBE18C-CC11-4F6F-ECF6-08D91092C887"
+      },
+      {
+        "date": "2017-09-20",
+        "stage": "Series B",
+        "amountEur": 55128633,
+        "investors": [
+          "Balderton Capital",
+          "Index Ventures",
+          "Ribbit Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/BDB5B3BD-74FF-4EC7-ECF5-08D91092C887"
+      },
+      {
+        "date": "2017-06-08",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "TriplePoint Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A3C7BA85-CC9A-473B-ECF4-08D91092C887"
+      },
+      {
+        "date": "2016-07-01",
+        "stage": "Series A",
+        "amountEur": 9437387,
+        "investors": [
+          "Balderton Capital",
+          "Index Ventures",
+          "Point Nine Capital",
+          "Seedcamp",
+          "Venrex Investment Management"
+        ],
+        "url": "https://funding.tech.eu/deals/5224D57C-A7BA-45A7-ECF3-08D91092C887"
+      },
+      {
+        "date": "2016-02-01",
+        "stage": "Seed",
+        "amountEur": 4395604,
+        "investors": [
+          "Balderton Capital",
+          "Index Ventures",
+          "Point Nine Capital",
+          "Seedcamp",
+          "Venrex Investment Management"
+        ],
+        "url": "https://funding.tech.eu/deals/535A45A8-1BC4-4976-ECF2-08D91092C887"
+      },
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 2108518,
+        "investors": [
+          "Balderton Capital",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/5AA2F49D-8A92-4AFB-ECF0-08D91092C887"
+      },
+      {
+        "date": "2014-06-01",
+        "stage": "",
+        "amountEur": 450000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/3EE5747C-3996-4596-ECF1-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "svangel-roofstock",
+    "source": "svangel",
+    "name": "Roofstock",
+    "description": "",
+    "logo": "",
+    "website": "https://www.roofstock.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-snapdocs",
+    "source": "svangel",
+    "name": "Snapdocs",
+    "description": "digital mortgage closing. We're building digital infrastructure and workflow tools to connect the many parties involved in real estate transactions.",
+    "logo": "",
+    "website": "https://www.snapdocs.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Aaron King",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/aaronwking",
+        "bio": "Founder and Executive Chairman of Snapdocs. Happy to try to be helpful with my experience is in real estate, mortgage, networks, and building product for complex multiparty workflows. Hit me up if you're into outdoor sports, esp anything involving the ocean.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/436f33603fa13c08d26bc3e4999aa8140bd86491.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/snapdocs",
+      "twitter": "https://x.com/snapdocs",
+      "facebook": "https://www.facebook.com/snapdocs",
+      "crunchbase": "https://www.crunchbase.com/organization/snapdocs",
+      "github": "https://github.com/snapdocs"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-snapdocs"
+    ],
+    "foundersFrom": "yc-snapdocs",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "svangel-square",
+    "source": "svangel",
+    "name": "Square",
+    "description": "",
+    "logo": "",
+    "website": "https://squareup.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Crypto"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-stripe",
+    "source": "svangel",
+    "name": "Stripe",
+    "description": "Developer of an online financial infrastructure platform intended to accept payments, grow revenue, and accelerate new business opportunities. The company's platform offers a developer-centric, application programming interface-driven payments platform that simplifies payment infrastructure complexity and also provides a suite of ancillary commerce enablements and financial services products, enabling clients to accept payments, send payouts and manage their businesses online.",
+    "logo": "",
+    "website": "https://stripe.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "John Collison",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Patrick Collison",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sarah Heck",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Belen Rodriguez",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Daniel A Casellas Abdala",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Samantha Quist",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Christian Henning",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Pablo Garza",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/stripe",
+      "twitter": "https://x.com/stripe",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/stripe",
+      "github": "https://github.com/stripe"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500",
+      "a16z",
+      "khosla",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-stripe",
+      "500-stripe",
+      "a16z-stripe",
+      "khosla-stripe"
+    ],
+    "foundersFrom": "500-stripe",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q7624104",
+    "founded": 2010,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "svangel-tempo",
+    "source": "svangel",
+    "name": "Tempo",
+    "description": "",
+    "logo": "",
+    "website": "https://tempo.xyz/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-wise",
+    "source": "svangel",
+    "name": "Wise",
+    "description": "Send money abroad easily and quickly with low-cost transfers",
+    "logo": "",
+    "website": "https://wise.com/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kristo Käärmann",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Taavet Hinrikus",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wiseaccount",
+      "twitter": "https://x.com/wise",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/transferwise"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "a16z",
+      "indexventures",
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-wise",
+      "a16z-wise",
+      "indexventures-wise"
+    ],
+    "foundersFrom": "a16z-wise",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q7833987",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "id": "imec-restoboost",
+    "source": "imec",
+    "name": "Restoboost",
+    "description": "We are building the first complete system that makes your restaurant run smoother every day and earn more.",
+    "logo": "",
+    "website": "https://restoboost.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/restoboost",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Foodtech",
+      "AI - Data Mining",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-peaky",
+    "source": "imec",
+    "name": "Peaky",
+    "description": "Always ready for what's next.",
+    "logo": "",
+    "website": "https://www.peaky.ai/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/peaky",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2025,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-finvictum",
+    "source": "imec",
+    "name": "Finvictum",
+    "description": "A dedicated investor relations social media platform for listed companies to inform, communicate and engage with investors and intermediaries.",
+    "logo": "",
+    "website": "https://finvictum.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/finvictum",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Business Services",
+      "AI - Data Mining",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-maiky",
+    "source": "imec",
+    "name": "Maiky",
+    "description": "Disrupting GRC",
+    "logo": "",
+    "website": "https://maiky.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/maiky",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Security",
+      "Cybersecurity",
+      "AI - Natural Language Processing"
+    ],
+    "year": 2023,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-risolto",
+    "source": "imec",
+    "name": "Risolto",
+    "description": "Risolto provides a digital, datadriven and truly personalized (e-)invoicing, (e-)payment, dunning and collection, as a service.",
+    "logo": "",
+    "website": "https://risolto.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/risolto",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Business Services"
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-datavillage",
+    "source": "imec",
+    "name": "Datavillage",
+    "description": "Digital Twins for people and companies",
+    "logo": "",
+    "website": "https://www.datavillage.me/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/datavillage",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "Fintech",
+      "Digital Twins",
+      "AI - Data Mining"
+    ],
+    "year": 2020,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-venly-finance",
+    "source": "imec",
+    "name": "Venly Finance",
+    "description": "",
+    "logo": "",
+    "website": "https://venlyfinance.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/venly-finance",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Gaming",
+      "Blockchain"
+    ],
+    "year": 2019,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-eisphoria",
+    "source": "imec",
+    "name": "EisphorIA",
+    "description": "Spend less time and get more efficiency in your legal searches",
+    "logo": "",
+    "website": "https://www.eisphoria.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/eisphoria",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Business Services",
+      "AI - Search & Recommendations"
+    ],
+    "year": 2019,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-wegroup",
+    "source": "imec",
+    "name": "WeGroup",
+    "description": "WeGroup brings insurance the way it was supposed to be.",
+    "logo": "",
+    "website": "https://www.wegroup.be/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/wegroup",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Business Services",
+      "AI - Natural Language Processing"
+    ],
+    "year": 2018,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-yields",
+    "source": "imec",
+    "name": "Yields",
+    "description": "A platform for model risk management",
+    "logo": "",
+    "website": "https://www.yields.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/yields",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Services",
+      "Fintech"
+    ],
+    "year": 2017,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/yields",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": [
+      "cdl"
+    ],
+    "sameAs": [
+      "cdl-yields-io"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "imec-sign2pay",
+    "source": "imec",
+    "name": "Sign2Pay",
+    "description": "Pay by using your signature.",
+    "logo": "",
+    "website": "https://www.sign2pay.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/sign2pay",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Security"
+    ],
+    "year": 2013,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   },
   {
     "source": "eic",

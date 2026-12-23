@@ -4601,10 +4601,12 @@
     "id": "techstars-thermoai",
     "country": "Canada",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "sameAs": [
-      "cdl-thermoai"
+      "cdl-thermoai",
+      "sbir-thermoai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -10647,10 +10649,12 @@
     "id": "techstars-flite-material-sciences",
     "country": "Canada",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "sbir"
     ],
     "sameAs": [
-      "plugandplay-flite-material-sciences"
+      "plugandplay-flite-material-sciences",
+      "sbir-flite-material-sciences-us"
     ],
     "websiteFrom": "plugandplay-flite-material-sciences",
     "websiteStatus": "ok",
@@ -13394,7 +13398,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2017,
     "program": "YC Summer 2017",
@@ -13549,7 +13553,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://twitter.com/LyrebirdAi",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/lyrebird"
     },
@@ -13557,7 +13561,12 @@
     "id": "yc-lyrebird",
     "country": "Canada",
     "acquirer": "Descript",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-lyrebird-ai"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "descript.com"
@@ -14068,7 +14077,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hardware"
     ],
     "year": 2018,
@@ -14132,7 +14141,7 @@
       "Healthcare",
       "Consumer Health and Wellness",
       "Hardware",
-      "Medical Devices"
+      "Medical devices"
     ],
     "year": 2018,
     "program": "YC Summer 2018",
@@ -14340,7 +14349,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Medical Robotics"
     ],
     "year": 2019,
@@ -17623,7 +17632,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hardware",
       "Medical Robotics"
     ],
@@ -19785,7 +19794,7 @@
     "tags": [
       "Legal",
       "Workflow Automation",
-      "LegalTech",
+      "Legaltech",
       "AI",
       "AI Assistant"
     ],
@@ -20378,7 +20387,7 @@
     "tags": [
       "SaaS",
       "Legal",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2025,
@@ -22554,10 +22563,12 @@
     "id": "500-applyboard",
     "country": "Canada",
     "alsoIn": [
+      "indexventures",
       "plugandplay"
     ],
     "sameAs": [
-      "plugandplay-applyboard"
+      "plugandplay-applyboard",
+      "indexventures-applyboard-inc"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -22778,7 +22789,12 @@
     },
     "id": "500-z1",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-bunch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -24846,7 +24862,12 @@
     },
     "id": "500-unbounce",
     "country": "Canada",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-unbounce"
+    ],
     "wikidata": "Q48790540",
     "founded": 2009,
     "foundedVia": "Wikidata"
@@ -30243,10 +30264,12 @@
     "id": "plugandplay-applyboard",
     "country": "Canada",
     "alsoIn": [
-      "500"
+      "500",
+      "indexventures"
     ],
     "sameAs": [
-      "500-applyboard"
+      "500-applyboard",
+      "indexventures-applyboard-inc"
     ],
     "foundersFrom": "500-applyboard",
     "websiteStatus": "ok",
@@ -34253,10 +34276,12 @@
     "id": "plugandplay-flite-material-sciences",
     "country": "Canada",
     "alsoIn": [
+      "sbir",
       "techstars"
     ],
     "sameAs": [
-      "techstars-flite-material-sciences"
+      "techstars-flite-material-sciences",
+      "sbir-flite-material-sciences-us"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -53412,10 +53437,12 @@
     "id": "cdl-thermoai",
     "country": "Canada",
     "alsoIn": [
+      "sbir",
       "techstars"
     ],
     "sameAs": [
-      "techstars-thermoai"
+      "techstars-thermoai",
+      "sbir-thermoai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -55259,5 +55286,641 @@
     "id": "startupchile-seteasy",
     "country": "Canada",
     "alsoIn": []
+  },
+  {
+    "id": "kima-acces-telecom",
+    "source": "kima",
+    "name": "Acces Telecom",
+    "description": "We provide great Internet services in Canada's small cities",
+    "logo": "",
+    "website": "http://accesinternet.ca",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-billdr",
+    "source": "kima",
+    "name": "Billdr",
+    "description": "Billdr is a vertically integrated home renovation marketplace.",
+    "logo": "",
+    "website": "http://billdr.co",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-medici",
+    "source": "kima",
+    "name": "Medici",
+    "description": "DTC online pharmacy for Canada.",
+    "logo": "",
+    "website": "http://joinlivewell.ca",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Health"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-tokidos",
+    "source": "kima",
+    "name": "Tokidos",
+    "description": "Tokidos builds the first screen-free interactive gaming and audio console for kids 3 to 8!",
+    "logo": "",
+    "website": "http://tokidos.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic",
+      "E-commerce",
+      "Entertainment",
+      "Education",
+      "Retail",
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-vouchr",
+    "source": "kima",
+    "name": "Vouchr",
+    "description": "Engaging and gamified gifting solution",
+    "logo": "",
+    "website": "http://vouc.hr",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Finance"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-lyrebird-ai",
+    "source": "a16z",
+    "name": "Lyrebird.ai",
+    "description": "Our tech speaks for itself.",
+    "logo": "",
+    "website": "https://lyrebird.ai/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Yaron Rosen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kfir Waldman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ehud Barak",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alon Kantor",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://twitter.com/LyrebirdAi",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/lyrebird"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-lyrebird"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "descript.com"
+  },
+  {
+    "id": "indexventures-applyboard-inc",
+    "source": "indexventures",
+    "name": "ApplyBoard Inc.",
+    "description": "Provider of online education services intended to empower students around the world to access education. The company's platform automates and streamlines the educational application process by connecting students and recruitment agencies with post-secondary institutions, enabling students from all around the world to apply to universities in North America without any hassles.",
+    "logo": "",
+    "website": "https://www.applyboard.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/applyboard-inc/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Martin Basiri",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/applyboard",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "500",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "500-applyboard",
+      "plugandplay-applyboard"
+    ],
+    "foundersFrom": "500-applyboard",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q107241954"
+  },
+  {
+    "id": "indexventures-cohere",
+    "source": "indexventures",
+    "name": "Cohere",
+    "description": "",
+    "logo": "",
+    "website": "https://cohere.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/cohere-inc/",
+    "location": "Toronto, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-navabi",
+    "source": "indexventures",
+    "name": "navabi",
+    "description": "",
+    "logo": "",
+    "website": "https://www.navabi.ca/",
+    "sourceUrl": "https://www.indexventures.com/companies/navabi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Retail",
+      "E-commerce",
+      "Fashion",
+      "Luxury",
+      "Fashion & Luxury"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-clio",
+    "source": "pointnine",
+    "name": "Clio",
+    "description": "Founded in 2008 as a Web-based practice management software for small law firms, Clio is the global leader in legal software, offering an intelligent, AI‑enabled platform for practice management, client intake, billing, and trusted legal research.",
+    "logo": "",
+    "website": "https://www.clio.com",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Vancouver, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2009,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-jobber",
+    "source": "pointnine",
+    "name": "Jobber",
+    "description": "Jobber is the leading software platform for field service management SMBs that streamlines quoting, scheduling, dispatch, invoicing, and payments in one system across web and mobile. Founded in 2011 in Edmonton, Canada.",
+    "logo": "",
+    "website": "https://getjobber.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Edmonton, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2012,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-moai-cash",
+    "source": "pointnine",
+    "name": "Moai.cash",
+    "description": "Moai.cash is a decentralized financial super app on Telegram offering zero-fee transactions, a crypto wallet, and prediction markets.",
+    "logo": "",
+    "website": "https://www.moai.cash/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Toronto, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2022,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-procurify",
+    "source": "pointnine",
+    "name": "Procurify",
+    "description": "Procurify helps finance and operations teams manage purchasing and AP in one place, with budgets, approvals, vendor management, and smart spend cards that track spend in real time. Its AI-enhanced platform provides end-to-end visibility from request through payment.",
+    "logo": "",
+    "website": "https://www.procurify.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Vancouver, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2015,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-showbie",
+    "source": "pointnine",
+    "name": "Showbie",
+    "description": "Showbie is a K–12 learning platform used by millions of students and educators to manage classroom workflows, deliver assessments, and provide personalized feedback.",
+    "logo": "",
+    "website": "http://www.showbie.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Edmonton, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2013,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-unbounce",
+    "source": "pointnine",
+    "name": "Unbounce",
+    "description": "Unbounce, founded in 2009 in Vancouver, was one of the first and leading platforms for building high-converting landing pages without code. Over time it expanded into a conversion intelligence platform, adding several AI tools to further boost performance and ROI.",
+    "logo": "",
+    "website": "http://unbounce.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Vancouver, Canada",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2011,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Carl Schmidt",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Carter Gilchrist",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Jason Murphy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Justin Stacey",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Oli Gardner",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rick Perreault",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/unbounce"
+    },
+    "extra": {
+      "country": "Canada"
+    },
+    "country": "Canada",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-unbounce"
+    ],
+    "foundersFrom": "500-unbounce",
+    "wikidata": "Q48790540",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   }
 ]

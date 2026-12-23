@@ -10,7 +10,7 @@ window.Full = (() => {
   const demo = (medium, campaign) => from("https://paperfinch.io/demo/", medium, campaign);
 
   const ROWS = [
-    ["Finding startups", "29,000+ on a list", "The same list for every fund", "Founders on no list yet", "Its scout looks for the ones who match your fund’s own rules"],
+    ["Finding startups", "36,000+ on a list", "The same list for every fund", "Founders on no list yet", "Its scout looks for the ones who match your fund’s own rules"],
     ["The data", "Public pages", "Portfolios, rounds, grants, launches", "Millions of data points", "Academic, financial and company data, weighed together"],
     ["Analyst note", "From public facts", "Good for a first look", "From the pitch in your inbox", "Forward it, and the note comes back by your fund’s own rules"],
     ["Founder check", "Links to click", "LinkedIn, X, GitHub", "One click on a name", "Who it is, then the due diligence checks"],

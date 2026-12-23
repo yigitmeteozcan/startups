@@ -202,8 +202,13 @@
     "extra": {},
     "id": "yc-gusto",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2011,
+    "sameAs": [
+      "svangel-gusto"
+    ],
     "latestNews": {
       "title": "Gusto’s path to $1 billion in revenue, milestone-by-milestone | Fortune",
       "url": "https://fortune.com/2026/05/07/gusto-one-billion-revenue/",
@@ -266,8 +271,13 @@
     "extra": {},
     "id": "yc-amplitude",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "svangel-amplitude"
+    ],
     "openRoles": 8,
     "latestNews": {
       "title": "Amplitude CEO: building the machine for the journey to a billion dollars",
@@ -397,8 +407,13 @@
     "extra": {},
     "id": "yc-apollo-apollographql-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "a16z-apollo"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -829,7 +844,12 @@
     "extra": {},
     "id": "yc-mino-games",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-minomonsters"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Mino Games raises $15M to create Dimensionals Web3 game | VentureBeat",
@@ -963,11 +983,17 @@
     "id": "yc-stripe",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "a16z",
+      "khosla",
+      "svangel"
     ],
     "founded": 2009,
     "sameAs": [
-      "500-stripe"
+      "500-stripe",
+      "a16z-stripe",
+      "svangel-stripe",
+      "khosla-stripe"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -1200,8 +1226,13 @@
     "extra": {},
     "id": "yc-zapier",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2011,
+    "sameAs": [
+      "svangel-zapier"
+    ],
     "latestNews": {
       "title": "Building APIs for AI: An Interview with Zapier’s Bryan Helmig | Y Combinator",
       "url": "https://www.ycombinator.com/blog/building-apis-for-ai-an-interview-with-zapiers-bryan-helmig",
@@ -1278,9 +1309,18 @@
     "extra": {},
     "id": "yc-instacart",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "khosla",
+      "svangel"
+    ],
     "founded": 2012,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-instacart",
+      "svangel-instacart",
+      "khosla-instacart"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "DoorDash to acquire Instacart for about $17 billion",
@@ -1771,8 +1811,15 @@
     "extra": {},
     "id": "yc-doordash",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla",
+      "svangel"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "svangel-doordash",
+      "khosla-doordash"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "How DoorDash became an $85 billion behemoth and won the delivery wars | Fortune",
@@ -2061,8 +2108,15 @@
     "extra": {},
     "id": "yc-flexport",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2013,
+    "sameAs": [
+      "a16z-flexport",
+      "svangel-flexport"
+    ],
     "latestNews": {
       "title": "Flexport raises $260M from Shopify - FreightWaves",
       "url": "https://www.freightwaves.com/news/flexport-raises-260m-from-shopify",
@@ -2179,11 +2233,13 @@
     "id": "yc-algolia",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "pointnine"
     ],
     "founded": 2012,
     "sameAs": [
-      "500-algolia"
+      "500-algolia",
+      "pointnine-algolia"
     ],
     "latestNews": {
       "title": "Search API startup Algolia raises $150 million at $2.25 billion valuation – TechCrunch",
@@ -2290,8 +2346,13 @@
     "extra": {},
     "id": "yc-checkr",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2014,
+    "sameAs": [
+      "svangel-checkr"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Announcing Checkr.org - Committed to Accelerating the Fair Chance Movement",
@@ -3133,7 +3194,7 @@
     "tags": [
       "Legal",
       "SaaS",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2015,
     "program": "YC Summer 2015",
@@ -3169,11 +3230,13 @@
     "id": "yc-ironclad",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "svangel"
     ],
     "founded": 2014,
     "sameAs": [
-      "500-ironclad"
+      "500-ironclad",
+      "svangel-ironclad"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -3466,7 +3529,12 @@
     "extra": {},
     "id": "yc-reach",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-reach-power"
+    ],
     "latestNews": {
       "title": "Silicon Valley startup beaming electricity wirelessly raises $30 million | Reuters",
       "url": "https://www.reuters.com/technology/silicon-valley-startup-beaming-electricity-wirelessly-raises-30-million-2022-12-02/",
@@ -4132,11 +4200,13 @@
     "id": "yc-eight-sleep",
     "country": "United States",
     "alsoIn": [
+      "khosla",
       "plugandplay"
     ],
     "founded": 2014,
     "sameAs": [
-      "plugandplay-eight-sleep"
+      "plugandplay-eight-sleep",
+      "khosla-eight"
     ],
     "openRoles": 13,
     "latestNews": {
@@ -4222,9 +4292,14 @@
     "extra": {},
     "id": "yc-human-interest",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2015,
     "partner": "Tyler Bosmeny",
+    "sameAs": [
+      "svangel-human-interest"
+    ],
     "latestNews": {
       "title": "Retirement Tech Startup Human Interest Notches $1.33 Billion Valuation - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2024-07-17/retirement-tech-startup-human-interest-notches-1-33-billion-valuation",
@@ -4287,8 +4362,13 @@
     "extra": {},
     "id": "yc-lattice",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "svangel-lattice"
+    ],
     "latestNews": {
       "title": "The Next Chapter",
       "url": "https://lattice.com/blog/the-next-chapter",
@@ -4444,7 +4524,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Consumer Health Services",
       "AI"
     ],
@@ -4793,7 +4873,12 @@
     "extra": {},
     "id": "yc-castle-castle-io",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-castle"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -5086,11 +5171,13 @@
     "id": "yc-apollo-io",
     "country": "United States",
     "alsoIn": [
+      "svangel",
       "zhenfund"
     ],
     "founded": 2015,
     "sameAs": [
-      "zhenfund-apollo-io"
+      "zhenfund-apollo-io",
+      "svangel-apollo-io"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -5436,8 +5523,15 @@
     "extra": {},
     "id": "yc-astranis",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-astranis",
+      "svangel-astranis"
+    ],
     "openRoles": 147,
     "latestNews": {
       "title": "Startup Astranis expands SpaceX launch deal to deploy 6 satellites",
@@ -5570,11 +5664,13 @@
     "id": "yc-rappi",
     "country": "Colombia",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2015,
     "sameAs": [
-      "plugandplay-rappi"
+      "plugandplay-rappi",
+      "a16z-rappi"
     ],
     "latestNews": {
       "title": "Colombian on-demand delivery startup Rappi raises ‘over’ $500M at a $5.25B valuation – TechCrunch",
@@ -5720,9 +5816,14 @@
     "extra": {},
     "id": "yc-vetcove",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2015,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "svangel-vetcove"
+    ],
     "openRoles": 2
   },
   {
@@ -5975,12 +6076,14 @@
     "id": "yc-nova-credit",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "startx"
     ],
     "founded": 2016,
     "partner": "Jared Friedman",
     "sameAs": [
-      "startx-nova-credit"
+      "startx-nova-credit",
+      "indexventures-nova-credit"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -6188,7 +6291,7 @@
     "tags": [
       "Fintech",
       "Credit and Lending",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2016,
     "program": "YC Summer 2016",
@@ -6595,9 +6698,14 @@
     "extra": {},
     "id": "yc-scale-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2016,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "indexventures-scale"
+    ],
     "openRoles": 6,
     "latestNews": {
       "title": "NVIDIA's new, open Nemotron 3.5 Super VL with post-training beats Claude Opus 5, GPT-6.1 Sol on specialized task benchmarks",
@@ -6909,7 +7017,12 @@
     "extra": {},
     "id": "yc-speak",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-speak"
+    ],
     "openRoles": 10,
     "latestNews": {
       "title": "How AI Language Learning App Speak Is Taking On Duolingo",
@@ -7033,9 +7146,14 @@
     "extra": {},
     "id": "yc-rippling",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2016,
     "partner": "Garry Tan",
+    "sameAs": [
+      "svangel-rippling"
+    ],
     "openRoles": 15,
     "latestNews": {
       "title": "Rippling raises $450M at a $16.8B valuation, reveals YC is a customer | TechCrunch",
@@ -7312,12 +7430,14 @@
     "id": "yc-ambient-ai",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "startx"
     ],
     "founded": 2017,
     "partner": "Jared Friedman",
     "sameAs": [
-      "startx-ambient"
+      "startx-ambient",
+      "a16z-ambient-ai"
     ],
     "openRoles": 5,
     "latestNews": {
@@ -7441,9 +7561,14 @@
     "extra": {},
     "id": "yc-mednet",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2014,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "sbir-mednet"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7569,8 +7694,13 @@
     "extra": {},
     "id": "yc-wright-electric",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "sbir-wright-electric"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Wright Electric Targets 1000 Wh/kg Batteries For Electric Aircraft - CleanTechnica",
@@ -8057,9 +8187,14 @@
     "extra": {},
     "id": "yc-faire",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "svangel-faire"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Wholesale marketplace Faire survived the ‘fog of crazy valuations.’ Now, it’s eyeing an IPO",
@@ -8174,8 +8309,13 @@
     "extra": {},
     "id": "yc-retool",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "partner": "Brad Flora",
+    "sameAs": [
+      "svangel-retool"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "Retool expands its low-code platform for creating internal apps to support external apps, too | TechCrunch",
@@ -8235,9 +8375,16 @@
     "extra": {},
     "id": "yc-skyways",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima",
+      "sbir"
+    ],
     "founded": 2017,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-skyways-air-transportation",
+      "kima-skyways"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "L3Harris Invests in Skyways, Signs Autonomous VTOL Deal",
@@ -8436,8 +8583,13 @@
     "extra": {},
     "id": "yc-upcodes",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "pointnine-upcodes"
+    ],
     "latestNews": {
       "title": "UpCodes launches Copilot, an AI-based research assistant for building codes | TechCrunch",
       "url": "https://techcrunch.com/2023/05/30/upcodes-copilot-series-a",
@@ -8520,8 +8672,13 @@
     "extra": {},
     "id": "yc-standard-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2017,
+    "sameAs": [
+      "svangel-standard-ai"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -10635,7 +10792,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Robotics",
       "Health Tech",
       "3D printing"
@@ -10967,9 +11124,16 @@
     "extra": {},
     "id": "yc-replit",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2016,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-replit",
+      "svangel-replit"
+    ],
     "latestNews": {
       "title": "Replit Acquires Cline to Accelerate Enterprise AI Software Development",
       "url": "https://www.prnewswire.com/news-releases/replit-acquires-cline-to-accelerate-enterprise-ai-software-development-302968607.html",
@@ -11284,9 +11448,14 @@
     "extra": {},
     "id": "yc-revenuecat",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2017,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "indexventures-revenuecat"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "RevenueCat: Powering Subscriptions for the App Economy",
@@ -11418,8 +11587,13 @@
     "extra": {},
     "id": "yc-titan",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2018,
+    "sameAs": [
+      "a16z-titan"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -11846,9 +12020,16 @@
     "extra": {},
     "id": "yc-duffel",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures",
+      "kima"
+    ],
     "founded": 2017,
     "partner": "Grey Baker",
+    "sameAs": [
+      "kima-duffel",
+      "indexventures-duffel"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -12188,9 +12369,14 @@
     "extra": {},
     "id": "yc-bluecargo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2018,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "kima-bluecargo"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "BlueCargo reduces logistics late fees by tracking containers in port terminals | TechCrunch",
@@ -13251,8 +13437,15 @@
     "extra": {},
     "id": "yc-kalshi",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "a16z-kalshi",
+      "svangel-kalshi"
+    ],
     "openRoles": 13,
     "latestNews": {
       "title": "How Luana Lopes Lara built Kalshi into a $40 billion prediction market giant that overtook Polymarket",
@@ -14075,9 +14268,14 @@
     "extra": {},
     "id": "yc-bunkerhill-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2022,
     "partner": "Ankit Gupta",
+    "sameAs": [
+      "khosla-bunkerhill-health"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Building the Agentic AI Platform for Hospitals",
@@ -14341,8 +14539,15 @@
     "extra": {},
     "id": "yc-deel",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "a16z-deel",
+      "svangel-deel"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Tempo Zones Bring Private Stablecoin Payments to Deel",
@@ -14425,7 +14630,7 @@
     "tags": [
       "Healthcare",
       "Healthcare Services",
-      "Medical Devices",
+      "Medical devices",
       "Digital health",
       "Telemedicine",
       "Diagnostics",
@@ -14551,7 +14756,7 @@
       "Fintech",
       "Consumer Finance",
       "Nonprofit",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2019,
     "program": "YC Winter 2019",
@@ -15110,11 +15315,13 @@
     "id": "yc-vouch-vouch-us",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "indexventures"
     ],
     "founded": 2018,
     "sameAs": [
-      "500-vouch"
+      "500-vouch",
+      "indexventures-vouch"
     ],
     "openRoles": 2,
     "latestNews": {
@@ -15251,8 +15458,15 @@
     "extra": {},
     "id": "yc-method-financial",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "a16z-method",
+      "svangel-method"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "Method is helping fintech companies like SoFi build repayment functionality into their apps | TechCrunch",
@@ -16460,7 +16674,12 @@
     "extra": {},
     "id": "yc-deepnote",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-deepnote"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Deepnote raises $20M for its collaborative data science notebooks – TechCrunch",
@@ -17643,9 +17862,14 @@
     "extra": {},
     "id": "yc-whatnot",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
     "partner": "Brad Flora",
+    "sameAs": [
+      "a16z-whatnot"
+    ],
     "openRoles": 127,
     "latestNews": {
       "title": "On Whatnot, shoppers bid on live lobster alongside trading cards and rare coins",
@@ -18115,8 +18339,13 @@
     "extra": {},
     "id": "yc-kinter",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "a16z-kinter"
+    ],
     "latestNews": {
       "title": "She Raised $27 Million After Dropping Out Of Harvard And Built An eCommerce Software Company Now Serving Some Of The World’s Top Brands",
       "url": "https://www.forbes.com/sites/stevenli1/2022/03/01/she-raised-27-million-after-dropping-out-of-harvard-and-built-an-ecommerce-software-company-now-serving-some-of-the-worlds-top-brands/?sh=4c4dfa8339b1",
@@ -18235,9 +18464,14 @@
     "extra": {},
     "id": "yc-riot",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-riot"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Riot raises $30 million for its cybersecurity product suite focused on employees | TechCrunch",
@@ -18464,9 +18698,14 @@
     "extra": {},
     "id": "yc-junction",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "pointnine-junction"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Junction, an API to link health wearables with labs, raises $18M | TechCrunch",
@@ -18531,8 +18770,13 @@
     "extra": {},
     "id": "yc-skypher",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2019,
+    "sameAs": [
+      "kima-skypher"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -18613,7 +18857,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hardware",
       "Robotics",
       "Health Tech",
@@ -19214,9 +19458,14 @@
     "extra": {},
     "id": "yc-living-carbon",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "sbir-living-carbon"
+    ],
     "latestNews": {
       "title": "Living Carbon Announces Agreement with Microsoft for 1.4 Million Tonnes of Carbon Removal from Reforestation of Former Mine Lands in Appalachia",
       "url": "https://finance.yahoo.com/news/living-carbon-announces-agreement-microsoft-120000460.html",
@@ -19278,9 +19527,14 @@
     "extra": {},
     "id": "yc-belvo",
     "country": "Brazil",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "catalonia-belvo"
+    ],
     "latestNews": {
       "title": "Belvo secures $15 million in new round of funding to power the next phase of Open Finance growth in Latin America - Belvo",
       "url": "https://belvo.com/blog/belvo-secures-15-million-in-new-round-of-funding-open-finance-latin-america/",
@@ -19476,9 +19730,14 @@
     "extra": {},
     "id": "yc-zip",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "svangel-zip"
+    ],
     "openRoles": 115,
     "latestNews": {
       "title": "Business Software Startup Zip Is Valued at $2.2 Billion - Bloomberg",
@@ -20455,12 +20714,16 @@
     "id": "yc-pave-pave-com",
     "country": "United States",
     "alsoIn": [
+      "a16z",
+      "indexventures",
       "villageglobal"
     ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
     "sameAs": [
-      "villageglobal-pave"
+      "villageglobal-pave",
+      "a16z-pave",
+      "indexventures-pave"
     ],
     "openRoles": 1,
     "latestNews": {
@@ -21741,12 +22004,14 @@
     "id": "yc-taktile",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "plugandplay"
     ],
     "founded": 2020,
     "partner": "Harj Taggar",
     "sameAs": [
-      "plugandplay-taktile"
+      "plugandplay-taktile",
+      "indexventures-taktile"
     ],
     "openRoles": 6,
     "latestNews": {
@@ -21825,7 +22090,7 @@
       "Legal",
       "Generative AI",
       "SaaS",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2020,
     "program": "YC Summer 2020",
@@ -21872,8 +22137,13 @@
     "extra": {},
     "id": "yc-draftwise",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "indexventures-draftwise"
+    ],
     "openRoles": 10,
     "latestNews": {
       "title": "Legal contracts company DraftWise raises $20 mln amid AI investment boom",
@@ -22023,7 +22293,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Nanosensors",
       "Health Tech",
@@ -22214,9 +22484,14 @@
     "extra": {},
     "id": "yc-glimpse-tryglimpse-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "a16z-glimpse"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "After pivoting, Y Combinator grad Glimpse raises $35M led by a16z | TechCrunch",
@@ -22842,9 +23117,14 @@
     "extra": {},
     "id": "yc-abacum",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "catalonia-abacum"
+    ],
     "openRoles": 16,
     "latestNews": {
       "title": "Abacum raises $60M to bring AI to business finance planning",
@@ -23154,9 +23434,14 @@
     "extra": {},
     "id": "yc-albedo",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-albedo-space"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Albedo to loft Clarity to very low orbit in early 2025 - SpaceNews",
@@ -23505,9 +23790,14 @@
     "extra": {},
     "id": "yc-nourish",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2021,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "indexventures-nourish"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Nourish raises $100M, plans to expand care model with physicians",
@@ -23578,9 +23868,14 @@
     "extra": {},
     "id": "yc-spruceid",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "a16z-spruce-systems"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "Spruce Raises $34M to Unbundle the Login for a User-Controlled Web",
@@ -24179,9 +24474,14 @@
     "extra": {},
     "id": "yc-gridware",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-gridware-technologies"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Gridware Raises $55 Million Growth Round to Accelerate U.S. Deployments and Support Global Expansion",
@@ -24204,7 +24504,7 @@
     "tags": [
       "Operations",
       "SaaS",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -24376,9 +24676,14 @@
     "extra": {},
     "id": "yc-camber",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "a16z-camber"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Camber raises $30M: Medical claims automation, billing, RCM",
@@ -24447,8 +24752,13 @@
     "extra": {},
     "id": "yc-alinea",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "kima-alinea"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "App uses AI to help Gen Z navigate wealth management - CBS New York",
@@ -24706,9 +25016,14 @@
     "extra": {},
     "id": "yc-topkey",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-topkey"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "Hospitality expense management startup raises $5.2M",
@@ -25459,9 +25774,14 @@
     "extra": {},
     "id": "yc-topline-pro",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "founded": 2020,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "northzone-topline-pro"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "Topline Pro Series B Memo",
@@ -25764,7 +26084,7 @@
       "Fintech",
       "Consumer Finance",
       "Consumer",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2021,
     "program": "YC Winter 2021",
@@ -26012,9 +26332,14 @@
     "extra": {},
     "id": "yc-slash",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "khosla-slash"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Slash, a Ramp competitor founded by teenagers, raises $100M at $1.4B valuation | TechCrunch",
@@ -26313,15 +26638,20 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/biodockai",
-      "twitter": "",
+      "twitter": "https://twitter.com/biodockai",
       "facebook": "https://www.facebook.com/biodock",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-biodock",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "a16z-biodock"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -26924,9 +27254,14 @@
     "extra": {},
     "id": "yc-svix",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "a16z-svix"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Fixing Webhooks With New Funding From Andreessen Horowitz",
@@ -27931,12 +28266,14 @@
     "id": "yc-epsilon3",
     "country": "United States",
     "alsoIn": [
+      "sbir",
       "villageglobal"
     ],
     "founded": 2021,
     "partner": "Aaron Epstein",
     "sameAs": [
-      "villageglobal-epsilon3"
+      "villageglobal-epsilon3",
+      "sbir-epsilon3"
     ],
     "openRoles": 1,
     "latestNews": {
@@ -29174,7 +29511,7 @@
     "tags": [
       "Healthcare",
       "Consumer Health Services",
-      "Medical Devices",
+      "Medical devices",
       "AI"
     ],
     "year": 2021,
@@ -29485,9 +29822,14 @@
     "extra": {},
     "id": "yc-lago",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-lago"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "The open source billing startup that wants to take on Stripe | Sifted",
@@ -29716,7 +30058,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "AI-Enhanced Learning",
       "Digital health",
       "Therapeutics"
@@ -29807,7 +30149,7 @@
       "Legal",
       "GovTech",
       "Compliance",
-      "LegalTech",
+      "Legaltech",
       "Regtech"
     ],
     "year": 2021,
@@ -29848,9 +30190,14 @@
     "extra": {},
     "id": "yc-kodex",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2020,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-kodex"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Kodex - The easiest way to process data requests from governments | Product Hunt",
@@ -29874,7 +30221,7 @@
       "Healthcare",
       "Drug Discovery and Delivery",
       "Health Tech",
-      "Medical Devices",
+      "Medical devices",
       "Biotech"
     ],
     "year": 2021,
@@ -30736,16 +31083,21 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/lootrush/",
+      "twitter": "https://twitter.com/LootRushGames",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-lootrush",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "a16z-lootrush"
+    ],
     "openRoles": 2
   },
   {
@@ -32923,8 +33275,13 @@
     "extra": {},
     "id": "yc-crew",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
+    "sameAs": [
+      "kima-crew"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Y Combinator-backed recruitment CRM for teams Crew rows in $2.3 million - Tech.eu",
@@ -33221,9 +33578,14 @@
     "extra": {},
     "id": "yc-turion-space",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2020,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "sbir-turion-space"
+    ],
     "openRoles": 14,
     "latestNews": {
       "title": "Turion Space (S21) satellites will test reconnaissance and refueling technology in GEO",
@@ -33360,12 +33722,14 @@
     "id": "yc-payflow-payflow-es",
     "country": "Spain",
     "alsoIn": [
+      "catalonia",
       "plugandplay"
     ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
     "sameAs": [
-      "plugandplay-payflow"
+      "plugandplay-payflow",
+      "catalonia-payflow"
     ],
     "openRoles": 1,
     "latestNews": {
@@ -33510,9 +33874,14 @@
     "extra": {},
     "id": "yc-nash-usenash-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-nash"
+    ],
     "openRoles": 24,
     "latestNews": {
       "title": "This Startup Provides Economic Opportunity By Giving Local Businesses A Better Way To Manage Delivery",
@@ -35083,9 +35452,14 @@
     "extra": {},
     "id": "yc-gym-class",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-gym-class-vr"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "‘Gym Class’ Gets Official MLB Bundle and NBA Playoffs 2025 Pass | Meta Quest Blog | Meta Store (en-gb)",
@@ -36071,9 +36445,14 @@
     "extra": {},
     "id": "yc-sphere",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "a16z-sphere"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "Sphere: The Global Tax Compliance Platform",
@@ -36206,9 +36585,14 @@
     "extra": {},
     "id": "yc-mintlify",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "a16z-mintlify"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Anthropic Uses This Startup’s AI To Answer People’s Questions About Claude Code",
@@ -37808,9 +38192,14 @@
     "extra": {},
     "id": "yc-spade",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "a16z-spade"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Spade raises $40M for transaction data enrichment",
@@ -37999,16 +38388,21 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/joinfleek",
-      "twitter": "",
+      "twitter": "https://twitter.com/joinfleek",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {},
     "id": "yc-fleek",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Brad Flora",
+    "sameAs": [
+      "a16z-fleek"
+    ],
     "openRoles": 6,
     "latestNews": {
       "title": "Exclusive: Fleek, an online market for vintage garment wholesalers, raises $25 million in funding | Fortune",
@@ -38746,9 +39140,14 @@
     "extra": {},
     "id": "yc-govdash",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "founded": 2021,
     "partner": "Brad Flora",
+    "sameAs": [
+      "northzone-govdash"
+    ],
     "latestNews": {
       "title": "GovDash lands $30M for government contracting platform",
       "url": "https://www.axios.com/pro/fintech-deals/2026/01/15/govdash-30m-government-contracts",
@@ -40342,7 +40741,7 @@
     "subregion": "",
     "tags": [
       "Fintech",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2022,
@@ -40437,9 +40836,14 @@
     "extra": {},
     "id": "yc-windmill",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-windmill"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -41532,12 +41936,14 @@
     "id": "yc-quindar",
     "country": "United States",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "sbir"
     ],
     "founded": 2022,
     "partner": "Harj Taggar",
     "sameAs": [
-      "cdl-quindar"
+      "cdl-quindar",
+      "sbir-quindar"
     ],
     "openRoles": 19,
     "latestNews": {
@@ -42381,8 +42787,13 @@
     "extra": {},
     "id": "yc-rever",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "catalonia-rever"
+    ],
     "openRoles": 15,
     "latestNews": {
       "title": "Y Combinator-backed Rever aims to modernize refunds and returns | TechCrunch",
@@ -43614,9 +44025,14 @@
     "extra": {},
     "id": "yc-rollstack",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "kima-rollstack"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Rollstack Raises $11M Series A to Automate Your Presentations with AI",
@@ -43752,9 +44168,14 @@
     "extra": {},
     "id": "yc-concourse",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Tom Blomfield",
+    "sameAs": [
+      "a16z-concourse"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Concourse is building AI to automate financial tasks | TechCrunch",
@@ -43944,9 +44365,14 @@
     "extra": {},
     "id": "yc-nango",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-nango"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -44277,9 +44703,14 @@
     "extra": {},
     "id": "yc-salient",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-salient"
+    ],
     "openRoles": 9,
     "latestNews": {
       "title": "How Salient, an AI loan processing startup valued at $500M, grew ARR to $25M",
@@ -44353,9 +44784,14 @@
     "extra": {},
     "id": "yc-tennr",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "a16z-tennr"
+    ],
     "openRoles": 10,
     "latestNews": {
       "title": "Exclusive: Health tech startup Tennr raises $101 million Series C at $605 million valuation to fix the patient referral process | Fortune",
@@ -44703,9 +45139,14 @@
     "extra": {},
     "id": "yc-vooma",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2022,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "indexventures-vooma"
+    ],
     "openRoles": 11,
     "latestNews": {
       "title": "Vooma grabs $16.6M in funding as brokers prepare for market swing - FreightWaves",
@@ -45165,9 +45606,14 @@
     "extra": {},
     "id": "yc-relace",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2022,
     "partner": "Brad Flora",
+    "sameAs": [
+      "a16z-relace"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Relace Raises $23M to Build the Rails for Software On Demand",
@@ -46546,9 +46992,14 @@
     "extra": {},
     "id": "yc-pylon-usepylon-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2022,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "a16z-pylon"
+    ],
     "openRoles": 10,
     "latestNews": {
       "title": "Rebuilding Customer Support for the AI Era",
@@ -48145,12 +48596,14 @@
     "id": "yc-hylight",
     "country": "France",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "kima"
     ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "cdl-hylight"
+      "cdl-hylight",
+      "kima-hylight"
     ],
     "openRoles": 11,
     "latestNews": {
@@ -48571,9 +49024,14 @@
     "extra": {},
     "id": "yc-twenty",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-twenty"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Twenty is building an open source alternative to Salesforce | TechCrunch",
@@ -49404,9 +49862,14 @@
     "extra": {},
     "id": "yc-prosper",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "a16z-prosper-ai"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Prosper AI lands $30M backed by Andreessen Horowitz to build AI workforce for healthcare operations | Fierce Healthcare",
@@ -49863,9 +50326,14 @@
     "extra": {},
     "id": "yc-capi-money",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-capi-money"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -51120,9 +51588,14 @@
     "extra": {},
     "id": "yc-upstream",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-upstream"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -51399,9 +51872,14 @@
     "extra": {},
     "id": "yc-fortuna-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-fortuna-health"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Exclusive: Medicaid navigator Fortuna Health inks $4M seed joined by John Legend",
@@ -51805,10 +52283,15 @@
     "extra": {},
     "id": "yc-osium-ai",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
     "tagsVia": "description",
+    "sameAs": [
+      "kima-osium-ai"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Osium AI uses artificial intelligence to speed up materials innovation | TechCrunch",
@@ -52095,9 +52578,14 @@
     "extra": {},
     "id": "yc-sola",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-sola"
+    ],
     "latestNews": {
       "title": "Sola Solutions raises $21 million for enterprise AI | Fortune",
       "url": "https://fortune.com/2025/08/14/sola-solutions-ai-startup-raised-21-million-andreessen-sarah-guo/",
@@ -52315,7 +52803,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Machine Learning",
       "Medical Robotics",
@@ -52697,9 +53185,14 @@
     "extra": {},
     "id": "yc-sante",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "kima-sante"
+    ],
     "openRoles": 9,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -52754,9 +53247,14 @@
     "extra": {},
     "id": "yc-pure",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2022,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-pure"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Pure raises $13 million to build a modern market for precious metals | TechCrunch",
@@ -52831,12 +53329,14 @@
     "id": "yc-happyrobot",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2022,
     "partner": "Diana Hu",
     "sameAs": [
-      "plugandplay-happyrobot"
+      "plugandplay-happyrobot",
+      "a16z-happyrobot"
     ],
     "openRoles": 19,
     "latestNews": {
@@ -53339,12 +53839,14 @@
     "id": "yc-cargo",
     "country": "United States",
     "alsoIn": [
+      "kima",
       "plugandplay"
     ],
     "founded": 2023,
     "partner": "Nicolas Dessaigne",
     "sameAs": [
-      "plugandplay-cargo"
+      "plugandplay-cargo",
+      "kima-cargo"
     ],
     "openRoles": 2,
     "websiteStatus": "ok",
@@ -54298,7 +54800,7 @@
     "tags": [
       "Legal",
       "Generative AI",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2024,
@@ -54343,9 +54845,14 @@
     "extra": {},
     "id": "yc-legora",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2023,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "svangel-legora"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Legora opens a Tokyo office and partners with Bengo4.com to enter Japan",
@@ -55065,9 +55572,14 @@
     "extra": {},
     "id": "yc-reducto",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-reducto"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Reducto: AI document parsing & extraction software",
@@ -55865,12 +56377,14 @@
     "id": "yc-furtherai",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "plugandplay"
     ],
     "founded": 2023,
     "partner": "Tom Blomfield",
     "sameAs": [
-      "plugandplay-further-ai"
+      "plugandplay-further-ai",
+      "a16z-furtherai"
     ],
     "openRoles": 14,
     "latestNews": {
@@ -56820,9 +57334,14 @@
     "extra": {},
     "id": "yc-parallel",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "indexventures-parallel"
+    ],
     "openRoles": 11,
     "latestNews": {
       "title": "Parallel raises $20M to scale AI solutions for hospital administration - Tech.eu",
@@ -57168,9 +57687,14 @@
     "extra": {},
     "id": "yc-astro-mechanica",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "a16z-astro-mechanica"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Exclusive: Astro Mechanica Raises $27.1M for Supersonic Flight - Tectonic Defense",
@@ -58553,8 +59077,13 @@
     "extra": {},
     "id": "yc-stacksync",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "kima-stacksync"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Stacksync on the rise",
@@ -61149,7 +61678,7 @@
     "subregion": "",
     "tags": [
       "Health Tech",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2024,
@@ -64338,9 +64867,14 @@
     "extra": {},
     "id": "yc-the-forecasting-company",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "kima-the-forecasting-company"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -64912,7 +65446,7 @@
       "Legal",
       "SaaS",
       "Civic Tech",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2024,
@@ -65325,7 +65859,7 @@
     "subregion": "",
     "tags": [
       "Legal",
-      "LegalTech",
+      "Legaltech",
       "AI",
       "AI Assistant"
     ],
@@ -65834,9 +66368,14 @@
     "extra": {},
     "id": "yc-diode-computers-inc",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2024,
     "partner": "Diana Hu",
+    "sameAs": [
+      "a16z-diode"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Making Claude a better electrical engineer | Claude",
@@ -65968,9 +66507,14 @@
     "extra": {},
     "id": "yc-vera-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Garry Tan",
+    "sameAs": [
+      "kima-vera-health"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "Vera Health secures $28.5M series A for AI-driven clinical search engine",
@@ -68281,9 +68825,14 @@
     "extra": {},
     "id": "yc-innate",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-innate"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -69566,7 +70115,7 @@
     "tags": [
       "Government",
       "GovTech",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2025,
@@ -72558,9 +73107,14 @@
     "extra": {},
     "id": "yc-browser-use",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "svangel-browser-use"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Browser Use, the tool making it easier for AI 'agents' to navigate websites, raises $17M | TechCrunch",
@@ -74711,9 +75265,14 @@
     "extra": {},
     "id": "yc-lucis",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-lucis"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Lucis raises $20M Series A to expand AI-driven preventive healthcare platform - Tech.eu",
@@ -76005,9 +76564,14 @@
     "extra": {},
     "id": "yc-cotool",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2025,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "a16z-cotool"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Cotool raises a $7.4M seed led by a16z for agentic security",
@@ -81231,9 +81795,14 @@
     "extra": {},
     "id": "yc-brickanta",
     "country": "Sweden",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "founded": 2025,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "northzone-brickanta"
+    ],
     "openRoles": 20,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -82745,7 +83314,7 @@
     "tags": [
       "Legal",
       "Compliance",
-      "LegalTech",
+      "Legaltech",
       "Cybersecurity",
       "AI"
     ],
@@ -84164,9 +84733,14 @@
     "extra": {},
     "id": "yc-lightberry",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Garry Tan",
+    "sameAs": [
+      "kima-lightberry"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -87343,7 +87917,7 @@
     "tags": [
       "Legal",
       "Generative AI",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2026,
     "program": "YC Fall 2026",
@@ -89443,7 +90017,7 @@
     "subregion": "",
     "tags": [
       "Legal",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2026,
@@ -90192,9 +90766,14 @@
     "extra": {},
     "id": "yc-hub-labs",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Harj Taggar",
+    "sameAs": [
+      "kima-hub-data"
+    ],
     "openRoles": 3,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -90961,9 +91540,14 @@
     "extra": {},
     "id": "yc-gojiberry-ai",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-gojiberry"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -91353,9 +91937,14 @@
     "extra": {},
     "id": "yc-armature",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-armature"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out | Hacker News",
@@ -91897,9 +92486,14 @@
     "extra": {},
     "id": "yc-e2e",
     "country": "Poland",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
     "founded": 2026,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "pointnine-e2e"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Polish e2e Raises €7M to Develop AI-Powered Software Testing",
@@ -92702,9 +93296,14 @@
     "extra": {},
     "id": "yc-klaimee",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "kima-klaimee"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -93689,9 +94288,14 @@
     "extra": {},
     "id": "yc-coach",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Jon Xu",
+    "sameAs": [
+      "kima-coach"
+    ],
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -97618,9 +98222,14 @@
     "extra": {},
     "id": "yc-covera",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-covera"
+    ],
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -97637,7 +98246,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Neurotechnology",
       "Robotics",
       "Robotic Surgery",
@@ -98330,9 +98939,14 @@
     "extra": {},
     "id": "yc-jinko",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2025,
     "partner": "Christopher Golda",
+    "sameAs": [
+      "kima-jinko"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"

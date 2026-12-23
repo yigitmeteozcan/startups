@@ -422,9 +422,11 @@
     "id": "cdl-airforestry",
     "country": "Sweden",
     "alsoIn": [
-      "eic"
+      "eic",
+      "northzone"
     ],
     "sameAs": [
+      "northzone-airforestry",
       "eic-airforestry"
     ],
     "websiteStatus": "ok",
@@ -3010,8 +3012,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/kaedim/",
+      "twitter": "https://twitter.com/kaedim3d",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3020,7 +3022,12 @@
     },
     "id": "cdl-kaedim",
     "country": "",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-kaedim"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "kaedim3d.com"
@@ -5270,10 +5277,12 @@
     "id": "cdl-sensmore",
     "country": "Germany",
     "alsoIn": [
-      "ef"
+      "ef",
+      "pointnine"
     ],
     "sameAs": [
-      "ef-sensmore"
+      "ef-sensmore",
+      "pointnine-sensmore"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",

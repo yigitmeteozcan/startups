@@ -1509,7 +1509,12 @@
     },
     "id": "500-cheaf",
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-cheaf"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4225,7 +4230,7 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/meitre",
-      "twitter": "",
+      "twitter": "https://twitter.com/meitre_com",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/meitre",
       "github": "https://github.com/vixur"
@@ -4236,10 +4241,12 @@
     "id": "500-meitre",
     "country": "Uruguay",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "sameAs": [
-      "yc-meitre"
+      "yc-meitre",
+      "a16z-meitre"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -5057,10 +5064,12 @@
     "id": "500-palenca-vech",
     "country": "Mexico",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-buro-de-ingresos"
+      "yc-buro-de-ingresos",
+      "kima-palenca"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -7298,7 +7307,12 @@
     },
     "id": "500-vioo",
     "country": "Mexico",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-vioo"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "vioo.com.mx"
@@ -8161,9 +8175,14 @@
       "country": "Argentina"
     },
     "country": "Argentina",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "listed": false,
     "delistedAt": "2026-12-17",
+    "sameAs": [
+      "catalonia-brandtrack"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "brandtrack.ai"

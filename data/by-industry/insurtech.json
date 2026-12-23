@@ -4273,7 +4273,12 @@
     },
     "id": "techstars-infiltron-software-suite-application",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-infiltron-software-suite"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9195,10 +9200,12 @@
     "id": "500-vouch",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "yc"
     ],
     "sameAs": [
-      "yc-vouch-vouch-us"
+      "yc-vouch-vouch-us",
+      "indexventures-vouch"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -13276,7 +13283,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/weecoverseguros",
-      "twitter": "",
+      "twitter": "https://twitter.com/WeecoverSeguros",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13287,7 +13294,12 @@
     },
     "id": "plugandplay-weecover",
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-weecover"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -14681,7 +14693,12 @@
     },
     "id": "plugandplay-finres",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-finres"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -15965,7 +15982,12 @@
     },
     "id": "plugandplay-natoma",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-natoma"
+    ]
   },
   {
     "source": "plugandplay",
@@ -16220,9 +16242,20 @@
     "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Quinn Slack",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Beyang Liu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/sourcegraph/",
       "twitter": "https://x.com/Sourcegraph",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/sourcegraph"
@@ -16235,11 +16268,14 @@
     "id": "plugandplay-sourcegraph",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "startx"
     ],
     "sameAs": [
-      "startx-sourcegraph"
+      "startx-sourcegraph",
+      "a16z-sourcegraph"
     ],
+    "foundersFrom": "a16z-sourcegraph",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q108106907",
@@ -16378,10 +16414,12 @@
     "id": "plugandplay-further-ai",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "yc"
     ],
     "sameAs": [
-      "yc-furtherai"
+      "yc-furtherai",
+      "a16z-furtherai"
     ],
     "foundersFrom": "yc-furtherai",
     "websiteStatus": "ok",
@@ -16462,7 +16500,12 @@
     },
     "id": "plugandplay-storyup-inc-healium",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-storyup"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -23139,7 +23182,12 @@
     },
     "id": "plugandplay-omada-health",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-omada-health"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },

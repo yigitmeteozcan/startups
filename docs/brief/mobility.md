@@ -1,6 +1,6 @@
 # Startup brief: Mobility
 
-Updated 2026-12-23 18:34 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 20:58 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -28,7 +28,7 @@ Nothing new.
 - **Wayve** (Cambridge, United Kingdom): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series D+, €51M, 2026-04-16. [source](https://funding.tech.eu/deals/FEDF19D5-C0A6-4DC4-9F9B-75C61B94724C)
 - **finn** (Munich, Germany): 16% chance of a new round within 6 months, 3 times the usual. Last: Series D+, €140M, 2026-06-24. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-finn) · [source](https://funding.tech.eu/deals/EBD7C85E-26D2-49BE-AA05-A8BB80CF005D)
 - **1Komma5°** (Hamburg, Germany): 15% chance of a new round within 6 months, 2.9 times the usual. Last: a round, an undisclosed amount, 2026-10-12. [source](https://funding.tech.eu/deals/BD6E004D-5E9F-4CE9-A0E9-363C027A7BE7)
-- And 9 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 8 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

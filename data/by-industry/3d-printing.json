@@ -244,7 +244,12 @@
     },
     "id": "techstars-canopy-aerospace",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-canopy-aerospace"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "canopy-ad.com"
@@ -369,7 +374,18 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "Equipment Connect"
+    "nameOriginal": "Equipment Connect",
+    "rounds": [
+      {
+        "date": "2026-06-23",
+        "stage": "",
+        "amountEur": 18851508,
+        "investors": [
+          "Altum Capital Management"
+        ],
+        "url": "https://funding.tech.eu/deals/6EE41113-9128-4722-9ACF-E0BB1F8BC72C"
+      }
+    ]
   },
   {
     "source": "techstars",
@@ -1803,7 +1819,7 @@
     "tags": [
       "Industrials",
       "Manufacturing and Robotics",
-      "Medical Devices",
+      "Medical devices",
       "3D printing",
       "Manufacturing"
     ],
@@ -1952,7 +1968,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Robotics",
       "Health Tech",
       "3D printing"
@@ -2005,7 +2021,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "3D printing"
     ],
     "year": 2020,
@@ -2626,5 +2642,154 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "imec-starwarden",
+    "source": "imec",
+    "name": "StarWarden",
+    "description": "Redefining Heat Limits",
+    "logo": "",
+    "website": "https://starwarden.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/starwarden",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "3D printing"
+    ],
+    "year": 2024,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Netherlands"
+    },
+    "country": "Netherlands",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-tripodmaker",
+    "source": "imec",
+    "name": "Tripodmaker",
+    "description": "Home 3D printing on a professional level.",
+    "logo": "",
+    "website": "https://www.tripodmaker.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/tripodmaker",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "3D printing"
+    ],
+    "year": 2015,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-dimension4",
+    "source": "imec",
+    "name": "Dimension4",
+    "description": "With high-volume customized 3D production, Dimension4 adds a new dimension to the 3DP industry.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/dimension4",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "3D printing"
+    ],
+    "year": 2014,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-twikit",
+    "source": "imec",
+    "name": "Twikit",
+    "description": "Tweak and create through 3D printing.",
+    "logo": "",
+    "website": "https://www.twikit.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/twikit",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "3D printing"
+    ],
+    "year": 2013,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   }
 ]

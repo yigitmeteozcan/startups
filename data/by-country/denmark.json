@@ -4154,7 +4154,12 @@
     },
     "id": "seedcamp-spektr",
     "country": "Denmark",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-spektr"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -4616,6 +4621,420 @@
       "country": "Denmark"
     },
     "id": "startupwiseguys-bewo",
+    "country": "Denmark",
+    "alsoIn": []
+  },
+  {
+    "id": "a16z-labster",
+    "source": "a16z",
+    "name": "Labster",
+    "description": "",
+    "logo": "",
+    "website": "https://www.labster.com/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "founded": 2011,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Michael Bodekaer Jensen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mads Tvillinggaard Bonde",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/labster/",
+      "twitter": "https://twitter.com/labster",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Denmark",
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-labster"
+    ]
+  },
+  {
+    "id": "indexventures-trustpilot",
+    "source": "indexventures",
+    "name": "Trustpilot",
+    "description": "",
+    "logo": "",
+    "website": "http://trustpilot.com",
+    "sourceUrl": "https://www.indexventures.com/companies/trustpilot/",
+    "location": "Copenhagen, Denmark",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Saas / Subscription",
+      "Business Services",
+      "Retail"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-trustpilot"
+    ],
+    "status": "public"
+  },
+  {
+    "id": "northzone-asetek",
+    "source": "northzone",
+    "name": "Asetek",
+    "description": "Asetek’s Direct-To-Chip liquid cooling solutions are based on the fact that water absorbs and conducts heat much more efficiently than air.",
+    "logo": "",
+    "website": "http://www.asetek.com",
+    "sourceUrl": "https://northzone.com/portfolio/asetek",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-asetek"
+    ]
+  },
+  {
+    "id": "northzone-labster",
+    "source": "northzone",
+    "name": "Labster",
+    "description": "",
+    "logo": "",
+    "website": "https://www.labster.com/",
+    "sourceUrl": "https://northzone.com/portfolio/labster",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Michael Bodekaer Jensen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mads Tvillinggaard Bonde",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/labster/",
+      "twitter": "https://twitter.com/labster",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-labster"
+    ],
+    "foundersFrom": "a16z-labster"
+  },
+  {
+    "id": "northzone-napatech",
+    "source": "northzone",
+    "name": "Napatech",
+    "description": "",
+    "logo": "",
+    "website": "https://www.napatech.com/",
+    "sourceUrl": "https://northzone.com/portfolio/napatech",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-spektr",
+    "source": "northzone",
+    "name": "Spektr",
+    "description": "Monitor customer behaviour and risks and auto solve KYC/AML alerts",
+    "logo": "",
+    "website": "https://spektr.com/",
+    "sourceUrl": "https://northzone.com/portfolio/spektr",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/getspektr",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-spektr"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-04-16",
+        "stage": "Series A",
+        "amountEur": 16975047,
+        "investors": [
+          "NEA",
+          "Northzone",
+          "PSV Tech",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/FD219CC5-B5CF-4151-A488-C10583E2E975"
+      },
+      {
+        "date": "2024-02-21",
+        "stage": "",
+        "amountEur": 5000000,
+        "investors": [
+          "Northzone",
+          "PreSeed Ventures",
+          "PSV Tech01",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/DF89E214-8166-49D6-95C9-1B7F11B4BA3E"
+      }
+    ]
+  },
+  {
+    "id": "northzone-trustpilot",
+    "source": "northzone",
+    "name": "Trustpilot",
+    "description": "",
+    "logo": "",
+    "website": "https://www.trustpilot.com",
+    "sourceUrl": "https://northzone.com/portfolio/trustpilot",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-trustpilot"
+    ]
+  },
+  {
+    "id": "pointnine-pento",
+    "source": "pointnine",
+    "name": "Pento",
+    "description": "Pento is a UK-focused payroll automation platform that lets companies run payroll in minutes with real-time calculations, HMRC and pension integrations, and error-reducing workflows. In 2024, Pento was acquired by HRIS provider HiBob to power native UK payroll within Bob.",
+    "logo": "",
+    "website": "https://www.pento.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Copenhagen, Denmark",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Fintech & Crypto"
+    ],
+    "year": 2019,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
+    "country": "Denmark",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-zendesk",
+    "source": "pointnine",
+    "name": "Zendesk",
+    "description": "Zendesk builds customer service and experience software used by businesses to support, engage, and retain customers across email, chat, messaging, voice, and AI. Founded in Copenhagen in 2007 and now headquartered in San Francisco, Zendesk went public in 2014 and was taken private in 2022.",
+    "logo": "",
+    "website": "https://www.zendesk.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Copenhagen, Denmark",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2008,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Denmark"
+    },
     "country": "Denmark",
     "alsoIn": []
   },
@@ -7919,7 +8338,7 @@
     "name": "Asetek",
     "description": "Asetek’s Direct-To-Chip liquid cooling solutions are based on the fact that water absorbs and conducts heat much more efficiently than air.",
     "logo": "",
-    "website": "",
+    "website": "http://www.asetek.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/768264",
     "location": "Aalborg, Denmark",
     "region": "",
@@ -7934,7 +8353,7 @@
     "programSlugs": [
       "eic"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -7960,8 +8379,14 @@
       }
     ],
     "country": "Denmark",
-    "alsoIn": [],
-    "id": "eic-asetek"
+    "alsoIn": [
+      "northzone"
+    ],
+    "id": "eic-asetek",
+    "status": "public",
+    "sameAs": [
+      "northzone-asetek"
+    ]
   },
   {
     "source": "eic",

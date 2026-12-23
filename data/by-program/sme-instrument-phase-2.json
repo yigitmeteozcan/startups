@@ -5018,9 +5018,14 @@
       }
     ],
     "country": "Portugal",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
     "id": "eic-sword-health",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "khosla-sword-health"
+    ],
     "rounds": [
       {
         "date": "2025-06-17",
@@ -21170,12 +21175,14 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [
+      "kima",
       "seedcamp"
     ],
     "id": "eic-reedsy",
     "tagsVia": "description",
     "sameAs": [
-      "seedcamp-reedsy"
+      "seedcamp-reedsy",
+      "kima-reedsy"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -28573,7 +28580,7 @@
     "name": "HappyOrNot",
     "description": "Commercialising Innovative Disruptive Solution for Improving Human Resources Management and Practices",
     "logo": "",
-    "website": "",
+    "website": "http://happy-or-not.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/756059",
     "location": "Tampere, Finland",
     "region": "",
@@ -28612,9 +28619,14 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "id": "eic-happyornot",
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "sameAs": [
+      "northzone-happyornot"
+    ]
   },
   {
     "source": "eic",
@@ -29456,7 +29468,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://linkedin.com/company/busup",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -29476,9 +29488,14 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
     "id": "eic-busup-technologies",
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "catalonia-busup"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -32176,7 +32193,7 @@
     "name": "Asetek",
     "description": "Asetek’s Direct-To-Chip liquid cooling solutions are based on the fact that water absorbs and conducts heat much more efficiently than air.",
     "logo": "",
-    "website": "",
+    "website": "http://www.asetek.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/768264",
     "location": "Aalborg, Denmark",
     "region": "",
@@ -32191,7 +32208,7 @@
     "programSlugs": [
       "eic"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -32217,8 +32234,14 @@
       }
     ],
     "country": "Denmark",
-    "alsoIn": [],
-    "id": "eic-asetek"
+    "alsoIn": [
+      "northzone"
+    ],
+    "id": "eic-asetek",
+    "status": "public",
+    "sameAs": [
+      "northzone-asetek"
+    ]
   },
   {
     "source": "eic",
@@ -48992,9 +49015,14 @@
       }
     ],
     "country": "Belgium",
-    "alsoIn": [],
+    "alsoIn": [
+      "imec"
+    ],
     "id": "eic-spott",
     "tagsVia": "description",
+    "sameAs": [
+      "imec-spott"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -63482,7 +63510,7 @@
     "name": "Turbulent",
     "description": "TURBULENT provides a reliable, cost efficient, micro hydropower plant uniquely designed to use a very low head stream ( 50% .",
     "logo": "",
-    "website": "",
+    "website": "https://www.turbulent.be/",
     "sourceUrl": "https://cordis.europa.eu/project/id/873765",
     "location": "Wilsele, Belgium",
     "region": "",
@@ -63521,8 +63549,17 @@
       }
     ],
     "country": "Belgium",
-    "alsoIn": [],
+    "alsoIn": [
+      "imec",
+      "parallel18"
+    ],
     "id": "eic-turbulent",
+    "sameAs": [
+      "parallel18-turbulent-hydro",
+      "imec-turbulent"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
         "kind": "eu",
@@ -70915,7 +70952,7 @@
     "name": "Kayrros",
     "description": "Combining deep sector (energy) and technology (data science, machine learning) expertise to provide new and valuable information for greater transparency in energy markets and operations, Kayrros ambitions to become the European tech champion in business intelligence and analytics.",
     "logo": "",
-    "website": "",
+    "website": "http://kayrros.com",
     "sourceUrl": "https://cordis.europa.eu/project/id/881419",
     "location": "Paris, France",
     "region": "",
@@ -70954,8 +70991,13 @@
       }
     ],
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "id": "eic-kayrros",
+    "sameAs": [
+      "indexventures-kayrros"
+    ],
     "milestones": [
       {
         "kind": "eu",

@@ -870,7 +870,12 @@
     "extra": {},
     "id": "yc-ravn",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-ravn"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -992,11 +997,13 @@
     "id": "yc-lumineye",
     "country": "United States",
     "alsoIn": [
-      "iterative"
+      "iterative",
+      "sbir"
     ],
     "founded": 2017,
     "sameAs": [
-      "iterative-lumineye"
+      "iterative-lumineye",
+      "sbir-lumineye"
     ]
   },
   {
@@ -1190,7 +1197,7 @@
     "subregion": "",
     "tags": [
       "Government",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2020,
     "program": "YC Summer 2020",
@@ -1357,9 +1364,14 @@
     "extra": {},
     "id": "yc-spruceid",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "a16z-spruce-systems"
+    ],
     "openRoles": 7,
     "latestNews": {
       "title": "Spruce Raises $34M to Unbundle the Login for a User-Controlled Web",
@@ -1512,9 +1524,14 @@
     "extra": {},
     "id": "yc-govdash",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
     "founded": 2021,
     "partner": "Brad Flora",
+    "sameAs": [
+      "northzone-govdash"
+    ],
     "latestNews": {
       "title": "GovDash lands $30M for government contracting platform",
       "url": "https://www.axios.com/pro/fintech-deals/2026/01/15/govdash-30m-government-contracts",
@@ -2041,7 +2058,7 @@
     "tags": [
       "Government",
       "GovTech",
-      "LegalTech",
+      "Legaltech",
       "AI"
     ],
     "year": 2025,
@@ -2474,7 +2491,7 @@
     "tags": [
       "Government",
       "GovTech",
-      "LegalTech",
+      "Legaltech",
       "Immigration"
     ],
     "year": 2025,

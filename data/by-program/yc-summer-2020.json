@@ -763,7 +763,7 @@
       "Healthcare",
       "Consumer Health and Wellness",
       "Fertility Tech",
-      "Medical Devices",
+      "Medical devices",
       "Telemedicine"
     ],
     "year": 2020,
@@ -1345,9 +1345,14 @@
     "extra": {},
     "id": "yc-zip",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2020,
     "partner": "Brad Flora",
+    "sameAs": [
+      "svangel-zip"
+    ],
     "openRoles": 115,
     "latestNews": {
       "title": "Business Software Startup Zip Is Valued at $2.2 Billion - Bloomberg",
@@ -1713,9 +1718,14 @@
     "extra": {},
     "id": "yc-jeeves",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
     "partner": "Brad Flora",
+    "sameAs": [
+      "a16z-jeeves"
+    ],
     "latestNews": {
       "title": "Jeeves Announces $300M in Financing, Adding Neuberger Berman To Fuel Rapid Global Expansion",
       "url": "https://www.prnewswire.com/news-releases/jeeves-announces-300m-in-financing-adding-neuberger-berman-to-fuel-rapid-global-expansion-302944042.html",
@@ -3640,7 +3650,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "3D printing"
     ],
     "year": 2020,
@@ -4033,12 +4043,16 @@
     "id": "yc-pave-pave-com",
     "country": "United States",
     "alsoIn": [
+      "a16z",
+      "indexventures",
       "villageglobal"
     ],
     "founded": 2019,
     "partner": "Gustaf Alstromer",
     "sameAs": [
-      "villageglobal-pave"
+      "villageglobal-pave",
+      "a16z-pave",
+      "indexventures-pave"
     ],
     "openRoles": 1,
     "latestNews": {
@@ -5145,9 +5159,14 @@
     "extra": {},
     "id": "yc-humanloop",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2020,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "indexventures-humanloop"
+    ],
     "latestNews": {
       "title": "How our AI Startup Grew 60x After a Pivot | Raza Habib, Jordan Burgess of Humanloop - YouTube",
       "url": "https://www.youtube.com/watch?v=TlUZrm2jlCw",
@@ -6178,7 +6197,7 @@
   {
     "source": "yc",
     "name": "Biocogniv",
-    "description": "",
+    "description": "Working on “Development of a Novel Diagnostic Test for Pulmonary Embolism Based on Artificial Intelligence and Spectral Analysis of Blood” with a research award from NSF (Phase I, 2020).",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/18d2e779890a07b407854bacbe37a0c240235f3c.png",
     "website": "http://biocogniv.com",
     "sourceUrl": "https://www.ycombinator.com/companies/biocogniv",
@@ -6223,8 +6242,13 @@
     "extra": {},
     "id": "yc-biocogniv",
     "country": "United States",
-    "alsoIn": [],
-    "founded": 2019
+    "alsoIn": [
+      "sbir"
+    ],
+    "founded": 2019,
+    "sameAs": [
+      "sbir-biocogniv"
+    ]
   },
   {
     "source": "yc",
@@ -6667,9 +6691,14 @@
     "extra": {},
     "id": "yc-stacker",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2017,
     "partner": "Garry Tan",
+    "sameAs": [
+      "a16z-stacker"
+    ],
     "latestNews": {
       "title": "Stacker raises $20M from a16z to create the future of software",
       "url": "https://blog.stackerhq.com/p/f41934f3-5795-4e00-9eec-d69d3c52ee8d/",
@@ -8032,8 +8061,13 @@
     "extra": {},
     "id": "yc-mailwarm",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "kima-mailwarm"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9339,7 +9373,7 @@
     "subregion": "",
     "tags": [
       "Government",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2020,
     "program": "YC Summer 2020",
@@ -9617,9 +9651,14 @@
     "extra": {},
     "id": "yc-formal",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Brad Flora",
+    "sameAs": [
+      "a16z-formal"
+    ],
     "latestNews": {
       "title": "YC-backed Formal brings a clever security reverse-proxy out of stealth | TechCrunch",
       "url": "https://techcrunch.com/2024/11/19/formal-secures-access-to-databases-and-internal-applications-at-the-network-level/",
@@ -10413,12 +10452,14 @@
     "id": "yc-taktile",
     "country": "United States",
     "alsoIn": [
+      "indexventures",
       "plugandplay"
     ],
     "founded": 2020,
     "partner": "Harj Taggar",
     "sameAs": [
-      "plugandplay-taktile"
+      "plugandplay-taktile",
+      "indexventures-taktile"
     ],
     "openRoles": 6,
     "latestNews": {
@@ -10564,7 +10605,7 @@
       "Legal",
       "Generative AI",
       "SaaS",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2020,
     "program": "YC Summer 2020",
@@ -10611,8 +10652,13 @@
     "extra": {},
     "id": "yc-draftwise",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "indexventures"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "indexventures-draftwise"
+    ],
     "openRoles": 10,
     "latestNews": {
       "title": "Legal contracts company DraftWise raises $20 mln amid AI investment boom",
@@ -11221,7 +11267,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Hard Tech",
       "Nanosensors",
       "Health Tech",
@@ -11309,7 +11355,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Synthetic Biology"
     ],
     "year": 2020,
@@ -11495,9 +11541,14 @@
     "extra": {},
     "id": "yc-glimpse-tryglimpse-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2020,
     "partner": "Gustaf Alstromer",
+    "sameAs": [
+      "a16z-glimpse"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "After pivoting, Y Combinator grad Glimpse raises $35M led by a16z | TechCrunch",

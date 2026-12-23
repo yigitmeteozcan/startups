@@ -178,6 +178,7 @@
   const pick = window.Export.list({
     page: "parks", noun: ["company", "companies"], file: () => "technoparks",
     list: () => filtered, all: () => all,
+    fact: (c) => (c.raised && c.raised.date) || "", what: () => "raised",
     card: (c) => ({ name: c.name, about: c.description || c.descriptionOriginal, website: c.website, country: country(c), city: cities(c), sector: c.sector, since: c.founded, linkedin: c.linkedin, raised: c.raised && c.raised.date, amountEur: c.raised && c.raised.amountEur, from: parkNames(c), link: `${UI.SITE}parks.html?${new URLSearchParams({ q: c.name })}`, id: c.id }), shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE),
     save: (items) => { marks.setMany("parks", items.map((c) => c.id), true); apply(true); return items.length; },
     columns: [

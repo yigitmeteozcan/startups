@@ -441,8 +441,13 @@
     "extra": {},
     "id": "yc-amplitude",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "svangel-amplitude"
+    ],
     "openRoles": 8,
     "latestNews": {
       "title": "Amplitude CEO: building the machine for the journey to a billion dollars",
@@ -1058,10 +1063,12 @@
     "id": "yc-userfox",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "pointnine"
     ],
     "sameAs": [
-      "500-userfox"
+      "500-userfox",
+      "pointnine-userfox"
     ]
   },
   {
@@ -1505,14 +1512,19 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/optimizely",
-      "twitter": "",
+      "twitter": "https://twitter.com/optimizely",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/optimizely"
     },
     "extra": {},
     "id": "yc-optimizely",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-optimizely"
+    ],
     "latestNews": {
       "title": "Optimizely acquired by content management company Episerver • TechCrunch",
       "url": "https://techcrunch.com/2020/09/03/episerver-acquires-optimizely/",
@@ -4744,11 +4756,13 @@
     "id": "yc-apollo-io",
     "country": "United States",
     "alsoIn": [
+      "svangel",
       "zhenfund"
     ],
     "founded": 2015,
     "sameAs": [
-      "zhenfund-apollo-io"
+      "zhenfund-apollo-io",
+      "svangel-apollo-io"
     ],
     "openRoles": 3,
     "latestNews": {
@@ -5393,7 +5407,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/substack/",
       "twitter": "https://x.com/substackinc",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/substack",
@@ -5402,9 +5416,14 @@
     "extra": {},
     "id": "yc-substack",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2017,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-substack"
+    ],
     "latestNews": {
       "title": "Substack Raises $100 Million, Betting on Subscriptions but Coming Around to Ads",
       "url": "https://www.nytimes.com/2025/07/17/business/substack-fundraising-social-network.html",
@@ -6762,8 +6781,13 @@
     "extra": {},
     "id": "yc-mailwarm",
     "country": "United Arab Emirates",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2020,
+    "sameAs": [
+      "kima-mailwarm"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -15082,9 +15106,14 @@
     "extra": {},
     "id": "yc-armature",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-armature"
+    ],
     "openRoles": 4,
     "latestNews": {
       "title": "Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out | Hacker News",
@@ -16234,9 +16263,14 @@
     "extra": {},
     "id": "yc-adside-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2026,
     "partner": "Andrew Miklas",
+    "sameAs": [
+      "kima-adside"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -18852,8 +18886,13 @@
     },
     "id": "founderinstitute-nextuser",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "kima-nextuser"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "scaliance.ai"

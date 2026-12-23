@@ -1252,7 +1252,12 @@
     "extra": {},
     "id": "yc-chartio",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-chartio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1490,10 +1495,12 @@
     "country": "United States",
     "acquirer": "LinkedIn",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "sameAs": [
-      "500-rapportive"
+      "500-rapportive",
+      "kima-rapportive"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -2555,7 +2562,12 @@
     "extra": {},
     "id": "yc-docker",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-docker"
+    ],
     "latestNews": {
       "title": "As Docker gains momentum, it hauls in $105M Series C on $2B valuation – TechCrunch",
       "url": "https://techcrunch.com/2022/03/31/as-docker-gains-momentum-it-hauls-in-105m-series-c-on-2b-valuation/",
@@ -2774,7 +2786,14 @@
     "extra": {},
     "id": "yc-pagerduty",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
+    "sameAs": [
+      "a16z-pagerduty",
+      "svangel-pagerduty"
+    ],
     "latestNews": {
       "title": "Toronto-founded PagerDuty goes public, sees stocks jump in market debut | BetaKit",
       "url": "https://betakit.com/toronto-founded-pagerduty-goes-public-sees-stocks-jump-in-market-debut/",
@@ -3895,14 +3914,19 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/optimizely",
-      "twitter": "",
+      "twitter": "https://twitter.com/optimizely",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/optimizely"
     },
     "extra": {},
     "id": "yc-optimizely",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-optimizely"
+    ],
     "latestNews": {
       "title": "Optimizely acquired by content management company Episerver • TechCrunch",
       "url": "https://techcrunch.com/2020/09/03/episerver-acquires-optimizely/",
@@ -5158,7 +5182,12 @@
     },
     "id": "500-styleseat",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-styleseat"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5346,10 +5375,12 @@
     "country": "United States",
     "acquirer": "LinkedIn",
     "alsoIn": [
+      "kima",
       "yc"
     ],
     "sameAs": [
-      "yc-rapportive"
+      "yc-rapportive",
+      "kima-rapportive"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -6278,10 +6309,12 @@
     "id": "500-gengo",
     "country": "Japan",
     "alsoIn": [
-      "plugandplay"
+      "plugandplay",
+      "pointnine"
     ],
     "sameAs": [
-      "plugandplay-gengo"
+      "plugandplay-gengo",
+      "pointnine-gengo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -6381,7 +6414,7 @@
     ],
     "social": {
       "linkedin": "",
-      "twitter": "",
+      "twitter": "https://twitter.com/Viki",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/viki"
     },
@@ -6390,7 +6423,12 @@
     },
     "id": "500-viki",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-viki"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q7929430",
@@ -7931,10 +7969,12 @@
     "id": "sosv-angellist",
     "country": "United States",
     "alsoIn": [
-      "500"
+      "500",
+      "kima"
     ],
     "sameAs": [
-      "500-angellist"
+      "500-angellist",
+      "kima-angellist"
     ]
   },
   {
@@ -8512,5 +8552,560 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "pointnine-asgoodasnew",
+    "source": "pointnine",
+    "name": "asgoodasnew",
+    "description": "asgoodasnew is a European re-commerce company for premium consumer electronics, refurbishing and selling smartphones, laptops, cameras and more. The company also operates the buyback platform wirkaufens to extend device lifecycles and promote a circular economy.",
+    "logo": "",
+    "website": "https://asgoodasnew.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Frankfurt (Oder), Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-dawanda",
+    "source": "pointnine",
+    "name": "DaWanda",
+    "description": "Founded in Berlin in 2006, DaWanda built a popular marketplace for handmade and vintage items, connecting creators and shoppers across Europe. An early Point Nine portfolio company, DaWanda shut down in 2018 and arranged a migration of sellers and buyers to Etsy.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/dawanda"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-delivery-hero",
+    "source": "pointnine",
+    "name": "Delivery Hero",
+    "description": "Founded in 2011, Delivery Hero connects customers with restaurants, groceries, and quick‑commerce stores via its marketplace and delivery network across Asia, Europe, Latin America, and MENA. Point Nine was an early backer of the company, which is listed on the Frankfurt Stock Exchange.",
+    "logo": "",
+    "website": "https://www.deliveryhero.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-digitaleseiten",
+    "source": "pointnine",
+    "name": "DigitaleSeiten",
+    "description": "DigitaleSeiten offers subscription-based lead generation and reputation management for SMEs, boosting online visibility and customer reviews to drive more jobs. Focused on crafts and services in Germany, the company became part of Müller Medien in 2017.",
+    "logo": "",
+    "website": "http://www.digitaleseiten.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-fyber",
+    "source": "pointnine",
+    "name": "Fyber",
+    "description": "Fyber is a mobile app monetization and mediation platform that helps developers maximize revenue through programmatic advertising, in-app bidding, and a large ad marketplace. Founded in 2009 in Berlin (as SponsorPay) and rebranded in 2014, the company was acquired by Digital Turbine in 2021.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/Fyber"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-geckoboard",
+    "source": "pointnine",
+    "name": "Geckoboard",
+    "description": "Founded in 2010, Geckoboard builds simple, live dashboards that put key metrics front and center for growing teams. With dozens of built-in integrations and easy sharing to TVs, links, and Slack, it helps organizations track goals, motivate teams, and make faster, data-driven decisions. Geckoboard was a private angel investment by Christoph prior to the formation of Point Nine.",
+    "logo": "",
+    "website": "https://www.geckoboard.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Paul Joyce",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Rob Hudson",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/geckoboard",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-geckoboard"
+    ],
+    "foundersFrom": "500-geckoboard",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2012-09-01",
+        "stage": "Series A",
+        "amountEur": 1189438,
+        "investors": [
+          "500 Startups",
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/83B65D41-BF9B-49E6-8F81-08D91092C887"
+      },
+      {
+        "date": "2011-01-01",
+        "stage": "Seed",
+        "amountEur": 224517,
+        "investors": [
+          "500 Startups",
+          "Alexander Bruehl",
+          "DN Capital",
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3814500C-AE9E-4D2D-8F80-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "pointnine-madvertise",
+    "source": "pointnine",
+    "name": "Madvertise",
+    "description": "Founded in Berlin in 2008, Madvertise built mobile-first ad solutions for brands and agencies, delivering premium reach and high-impact formats across Europe.",
+    "logo": "",
+    "website": "https://madvertise.com/en/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-pomocni",
+    "source": "pointnine",
+    "name": "Pomocni",
+    "description": "Founded in 2008 around the Niania.pl domain, Pomocni runs six niche platforms that match families with vetted caregivers and home services across Poland. Today, the group is owned by Burda Media Home, part of Burda Media Polska.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Warsaw, Poland",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/pomocni-sp-z-o-o"
+    },
+    "extra": {
+      "country": "Poland"
+    },
+    "country": "Poland",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-propertybase",
+    "source": "pointnine",
+    "name": "Propertybase",
+    "description": "One of Christoph's angel investments before P9, Propertybase was a CRM solution specifically for the real estate industry. Acquired by Boston Logic in 2017.",
+    "logo": "",
+    "website": "https://www.propertybase.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-samedi",
+    "source": "pointnine",
+    "name": "samedi",
+    "description": "Founded in 2008 in Berlin, samedi offers a secure patient engagement and scheduling platform for hospitals and medical practices. Acquired by Meierhofer AG in 2017, samedi was one of Christoph’s angel investments prior to Point Nine.",
+    "logo": "",
+    "website": "https://www.samedi.de/en/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Bio & Health"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-styleseat",
+    "source": "pointnine",
+    "name": "StyleSeat",
+    "description": "StyleSeat is a marketplace and business platform for beauty and barber professionals, helping them get discovered by new clients and run operations with online booking, scheduling, payments, and marketing tools. Founded in 2011, it connects millions of clients with independent stylists across the U.S.",
+    "logo": "",
+    "website": "https://www.styleseat.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Melody McCloskey",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-styleseat"
+    ],
+    "foundersFrom": "500-styleseat",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "imec-spott",
+    "source": "imec",
+    "name": "Spott",
+    "description": "The reference for interactive and shoppable content.",
+    "logo": "",
+    "website": "https://www.spott.tv/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/spott",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "MediaTech",
+      "AI - Computer Vision"
+    ],
+    "year": 2010,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "inactive",
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/spottai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": [
+      "eic"
+    ],
+    "sameAs": [
+      "eic-spott"
+    ],
+    "rounds": [
+      {
+        "date": "2026-09-22",
+        "stage": "Series A",
+        "amountEur": 18319812,
+        "investors": [
+          "Balderton Capital",
+          "Base10 Partners",
+          "Fortino",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/C32E3B68-E471-4AD4-AE8E-1E97B0405263"
+      }
+    ]
+  },
+  {
+    "id": "imec-sdnsquare",
+    "source": "imec",
+    "name": "SDNsquare",
+    "description": "SDNsquare guarantees performance, reliability and scalability for network, storage and data centers.",
+    "logo": "",
+    "website": "https://www.riedel.net/en/news/news-detail/riedel-acquires-ip-specialist-sdnsquare",
+    "sourceUrl": "https://www.imecistart.com/portfolio/sdnsquare",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "MediaTech"
+    ],
+    "year": 2010,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Belgium"
+    },
+    "country": "Belgium",
+    "alsoIn": []
   }
 ]

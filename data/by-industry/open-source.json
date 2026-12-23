@@ -66,8 +66,13 @@
     "extra": {},
     "id": "yc-apollo-apollographql-com",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2012,
+    "sameAs": [
+      "a16z-apollo"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -174,7 +179,12 @@
     "extra": {},
     "id": "yc-docker",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-docker"
+    ],
     "latestNews": {
       "title": "As Docker gains momentum, it hauls in $105M Series C on $2B valuation – TechCrunch",
       "url": "https://techcrunch.com/2022/03/31/as-docker-gains-momentum-it-hauls-in-105m-series-c-on-2b-valuation/",
@@ -525,11 +535,13 @@
     "id": "yc-protocol-labs",
     "country": "United States",
     "alsoIn": [
+      "a16z",
       "startx"
     ],
     "founded": 2014,
     "sameAs": [
-      "startx-protocol-labs"
+      "startx-protocol-labs",
+      "a16z-protocol-labs"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
@@ -683,7 +695,7 @@
     "subregion": "",
     "tags": [
       "Healthcare",
-      "Medical Devices",
+      "Medical devices",
       "Machine Learning",
       "Computer Vision",
       "Open Source"
@@ -1803,9 +1815,14 @@
     "extra": {},
     "id": "yc-replicate",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2019,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "a16z-replicate"
+    ],
     "latestNews": {
       "title": "Replicate Raises $40 Million For Its Library Of Open Source AI Models",
       "url": "https://www.forbes.com/sites/rashishrivastava/2023/12/05/replicate-raises-40-million-for-its-library-of-open-source-ai-models/?sh=de345433eee4",
@@ -2073,12 +2090,16 @@
     "id": "yc-airbyte",
     "country": "United States",
     "alsoIn": [
-      "plugandplay"
+      "kima",
+      "plugandplay",
+      "svangel"
     ],
     "founded": 2020,
     "partner": "Brad Flora",
     "sameAs": [
-      "plugandplay-airbyte"
+      "plugandplay-airbyte",
+      "kima-airbyte",
+      "svangel-airbyte"
     ],
     "latestNews": {
       "title": "Data platform Airbyte can now create API connectors by reading the docs | TechCrunch",
@@ -3563,9 +3584,14 @@
     "extra": {},
     "id": "yc-svix",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2021,
     "partner": "Aaron Epstein",
+    "sameAs": [
+      "a16z-svix"
+    ],
     "openRoles": 3,
     "latestNews": {
       "title": "Fixing Webhooks With New Funding From Andreessen Horowitz",
@@ -3922,9 +3948,14 @@
     "extra": {},
     "id": "yc-lago",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2021,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-lago"
+    ],
     "openRoles": 1,
     "latestNews": {
       "title": "The open source billing startup that wants to take on Stripe | Sifted",
@@ -5479,9 +5510,14 @@
     "extra": {},
     "id": "yc-windmill",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-windmill"
+    ],
     "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -6460,9 +6496,14 @@
     "extra": {},
     "id": "yc-nango",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2022,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-nango"
+    ],
     "openRoles": 6,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -6980,7 +7021,7 @@
       "SaaS",
       "Open Source",
       "Legal",
-      "LegalTech"
+      "Legaltech"
     ],
     "year": 2023,
     "program": "YC Winter 2023",
@@ -7592,9 +7633,14 @@
     "extra": {},
     "id": "yc-twenty",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2023,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "kima-twenty"
+    ],
     "openRoles": 2,
     "latestNews": {
       "title": "Twenty is building an open source alternative to Salesforce | TechCrunch",
@@ -9851,9 +9897,14 @@
     "extra": {},
     "id": "yc-browser-use",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "svangel"
+    ],
     "founded": 2024,
     "partner": "Jared Friedman",
+    "sameAs": [
+      "svangel-browser-use"
+    ],
     "openRoles": 5,
     "latestNews": {
       "title": "Browser Use, the tool making it easier for AI 'agents' to navigate websites, raises $17M | TechCrunch",
@@ -10131,9 +10182,14 @@
     "extra": {},
     "id": "yc-nao-labs",
     "country": "France",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-nao-labs"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q140173421"
@@ -10315,10 +10371,15 @@
     },
     "extra": {},
     "id": "yc-kaelio",
-    "country": "",
-    "alsoIn": [],
+    "country": "United States",
+    "alsoIn": [
+      "kima"
+    ],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
+    "sameAs": [
+      "kima-kaelio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -12671,5 +12732,385 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "indexventures-bitpay",
+    "source": "indexventures",
+    "name": "BitPay",
+    "description": "",
+    "logo": "",
+    "website": "http://bitpay.com",
+    "sourceUrl": "https://www.indexventures.com/companies/bitpay/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Open Source",
+      "Payment",
+      "Transaction Fees",
+      "Bitcoin"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-cockroach-labs",
+    "source": "indexventures",
+    "name": "Cockroach Labs",
+    "description": "",
+    "logo": "",
+    "website": "http://cockroachlabs.com",
+    "sourceUrl": "https://www.indexventures.com/companies/cockroach-labs/",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "Open Source",
+      "Big Data",
+      "Infrastructure",
+      "Analytics",
+      "Enterprise"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-cockroach-labs"
+    ]
+  },
+  {
+    "id": "indexventures-codat",
+    "source": "indexventures",
+    "name": "Codat",
+    "description": "",
+    "logo": "",
+    "website": "http://www.codat.io",
+    "sourceUrl": "https://www.indexventures.com/companies/codat/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Open Source",
+      "API",
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-confluent",
+    "source": "indexventures",
+    "name": "Confluent",
+    "description": "",
+    "logo": "",
+    "website": "http://confluent.io",
+    "sourceUrl": "https://www.indexventures.com/companies/confluent/",
+    "location": "Palo Alto, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "Open Source",
+      "Big Data",
+      "Infrastructure"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-kong",
+    "source": "indexventures",
+    "name": "Kong",
+    "description": "",
+    "logo": "",
+    "website": "http://konghq.com",
+    "sourceUrl": "https://www.indexventures.com/companies/kong/",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Data",
+      "Open Source",
+      "Software",
+      "Infrastructure",
+      "API",
+      "SaaS",
+      "Dev Ops / Tech Ops"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Augusto Marietti",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Marco Palladino",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/konghq/home/",
+      "twitter": "https://twitter.com/thekonginc",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-kong"
+    ],
+    "foundersFrom": "a16z-kong"
+  },
+  {
+    "id": "indexventures-lightning-ai",
+    "source": "indexventures",
+    "name": "Lightning AI",
+    "description": "",
+    "logo": "",
+    "website": "https://lightning.ai/",
+    "sourceUrl": "https://www.indexventures.com/companies/gridai/",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Open Source"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-lightning-ai"
+    ]
+  },
+  {
+    "id": "indexventures-otterize",
+    "source": "indexventures",
+    "name": "Otterize",
+    "description": "",
+    "logo": "",
+    "website": "https://otterize.com/",
+    "sourceUrl": "https://www.indexventures.com/companies/otterize/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Open Source"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-starburst",
+    "source": "indexventures",
+    "name": "Starburst",
+    "description": "",
+    "logo": "",
+    "website": "http://starburstdata.com",
+    "sourceUrl": "https://www.indexventures.com/companies/starburst/",
+    "location": "Boston, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Open Source"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-strapi",
+    "source": "indexventures",
+    "name": "Strapi",
+    "description": "API creation made simple, secure and fast.",
+    "logo": "",
+    "website": "http://strapi.io",
+    "sourceUrl": "https://www.indexventures.com/companies/strapi/",
+    "location": "Paris, France",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Open Source",
+      "SaaS",
+      "Content Management"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "France"
+    },
+    "country": "France",
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-strapi"
+    ]
   }
 ]

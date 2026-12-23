@@ -7638,17 +7638,22 @@
     ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/lio-ai",
-      "twitter": "",
+      "twitter": "https://x.com/Lio_Technology",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/ask-lio-ai"
     },
     "extra": {},
     "id": "yc-lio-formerly-asklio",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
     "founded": 2023,
     "partner": "Tom Blomfield",
     "tagsVia": "description",
+    "sameAs": [
+      "a16z-lio"
+    ],
     "latestNews": {
       "title": "Lio raises $30M from Andreessen Horowitz and others to automate enterprise procurement | TechCrunch",
       "url": "https://techcrunch.com/2026/03/05/lio-ai-series-a-a16z-30m-raise-automate-enterprise-procurement/",
@@ -9527,7 +9532,7 @@
     "tags": [
       "Legal",
       "Compliance",
-      "LegalTech",
+      "Legaltech",
       "Cybersecurity",
       "AI"
     ],
@@ -12172,7 +12177,12 @@
     },
     "id": "500-junomedical",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-qunomedical"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Junomedical"
@@ -12667,7 +12677,12 @@
     },
     "id": "500-voya",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "kima"
+    ],
+    "sameAs": [
+      "kima-voya-travel"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "voya.de",
@@ -12889,10 +12904,12 @@
     "id": "ef-sensmore",
     "country": "Germany",
     "alsoIn": [
-      "cdl"
+      "cdl",
+      "pointnine"
     ],
     "sameAs": [
-      "cdl-sensmore"
+      "cdl-sensmore",
+      "pointnine-sensmore"
     ],
     "websiteFrom": "cdl-sensmore",
     "websiteStatus": "ok",
@@ -18242,7 +18259,8 @@
       "linkedin": "https://www.linkedin.com/company/esenciafoods",
       "twitter": "",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "person": "https://linkedin.com/in/company/esenciafoods"
     },
     "extra": {
       "city": "",
@@ -18251,7 +18269,12 @@
     },
     "id": "plugandplay-esencia-foods",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-esencia-foods"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -18680,7 +18703,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/n26",
-      "twitter": "",
+      "twitter": "https://twitter.com/N26ES",
       "facebook": "",
       "crunchbase": "https://www.crunchbase.com/organization/n26"
     },
@@ -18691,7 +18714,12 @@
     },
     "id": "plugandplay-n26",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-n26"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -24326,10 +24354,12 @@
     "id": "cdl-sensmore",
     "country": "Germany",
     "alsoIn": [
-      "ef"
+      "ef",
+      "pointnine"
     ],
     "sameAs": [
-      "ef-sensmore"
+      "ef-sensmore",
+      "pointnine-sensmore"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -25259,6 +25289,48 @@
   },
   {
     "source": "seedcamp",
+    "name": "Back",
+    "description": "Automating internal requests and routine processes",
+    "logo": "",
+    "website": "http://backhq.com",
+    "sourceUrl": "https://seedcamp.com/our-companies/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2018,
+    "program": "Seedcamp",
+    "programSlugs": [
+      "seedcamp"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "seedcamp-back",
+    "country": "Germany",
+    "alsoIn": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "sameAs": [
+      "pointnine-back"
+    ]
+  },
+  {
+    "source": "seedcamp",
     "name": "Doctorly",
     "description": "Manage your medical practice with one simple system",
     "logo": "",
@@ -25795,7 +25867,12 @@
     },
     "id": "villageglobal-microagi",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "northzone"
+    ],
+    "sameAs": [
+      "northzone-microagi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -25888,6 +25965,4373 @@
         "url": "https://funding.tech.eu/deals/75AFE7B7-51DD-4A2A-861A-C3EABFBB22AE"
       }
     ]
+  },
+  {
+    "id": "kima-dawanda",
+    "source": "kima",
+    "name": "DaWanda",
+    "description": "Market place through which professional artisans, artists, designers and ambitious individuals sell products they produced themselves",
+    "logo": "",
+    "website": "http://dawanda.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-discandooo",
+    "source": "kima",
+    "name": "Discandooo",
+    "description": "European Online Marketplace for Branded Dry Groceries",
+    "logo": "",
+    "website": "http://discandooo.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-dropp",
+    "source": "kima",
+    "name": "Dropp",
+    "description": "Same-day fulfillment & delivery for e-commerce",
+    "logo": "",
+    "website": "http://spokebase.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-ewings-com",
+    "source": "kima",
+    "name": "eWings.com",
+    "description": "SaaS for booking and managing flights",
+    "logo": "",
+    "website": "http://ewings.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-jodel",
+    "source": "kima",
+    "name": "Jodel",
+    "description": "Jodel exists so you can instantly engage with the community around you.",
+    "logo": "",
+    "website": "http://jodel.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobile",
+      "Social"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-pruna-ai",
+    "source": "kima",
+    "name": "Pruna AI",
+    "description": "Pruna AI is the AI Optimization Engine for ML teams seeking to simplify scalable inference.",
+    "logo": "",
+    "website": "http://pruna.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-qunomedical",
+    "source": "kima",
+    "name": "Qunomedical",
+    "description": "High quality treatments, abroad and at home",
+    "logo": "",
+    "website": "http://qunomedical.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Health"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gero Graf",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sophie Chung",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/qunomedical",
+      "twitter": "https://x.com/qunomedical",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-junomedical"
+    ],
+    "foundersFrom": "500-junomedical",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "id": "kima-thirdface",
+    "source": "kima",
+    "name": "thirdface",
+    "description": "Your personal AI operating system",
+    "logo": "",
+    "website": "http://thirdface.com",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware / Robotic",
+      "Lifestyle"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "kima-voya-travel",
+    "source": "kima",
+    "name": "Voya Travel",
+    "description": "Business Travel for the 21st Century",
+    "logo": "",
+    "website": "http://voya.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Florian Stege",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Maximilian Lober",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-voya"
+    ],
+    "foundersFrom": "500-voya",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "voya.de",
+    "rounds": [
+      {
+        "date": "2018-08-09",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "Global Founders Capital",
+          "MOTU Ventures",
+          "Rockaway Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/1D9FBDDF-82EE-4795-D1E1-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "a16z-black-forest-labs",
+    "source": "a16z",
+    "name": "Black Forest Labs",
+    "description": "",
+    "logo": "",
+    "website": "https://bfl.ai/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bflai/",
+      "twitter": "https://x.com/bfl_ai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "stage": "Seed",
+    "country": "Germany",
+    "alsoIn": [
+      "northzone",
+      "svangel"
+    ],
+    "sameAs": [
+      "northzone-black-forest-labs",
+      "svangel-black-forest-labs"
+    ]
+  },
+  {
+    "id": "a16z-lio",
+    "source": "a16z",
+    "name": "Lio",
+    "description": "The World's First Multi-Agent System for Procurement",
+    "logo": "",
+    "website": "https://lio.ai/",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Vlad Keil",
+        "role": "Founder",
+        "linkedin": "https://de.linkedin.com/in/vladimir-keil",
+        "twitter": "https://x.com/keilvlad",
+        "bio": "Vlad is the Founder and CEO of Lio (S23). He had a profitable startup by the age of 22. Vladi also co-founded the AI startup \"Gabriel\" back in 2021, that ended up partnering with the German FBI. In his last position he consulted enterprises on procurement. He's now on a mission to make procurement managers superhuman.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fdaea579283a19c83bad0844dcc26453e971ecc.jpg"
+      },
+      {
+        "name": "Lukas Heinzmann",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/lukas-heinzmann-b96434102",
+        "twitter": "https://twitter.com/butterflock",
+        "bio": "Lukas is an AI Engineer with a Master's from TUM in AI/ML. He joined as one of the first employees of a startup acquired by Audi to bring AI/ML into mobile Apps. As the technical lead for the myAudi app, he tripled its user base and improved its star rating. Following his entrepreneurial he left this job. He co-founded Gabriel AI to prevent telephone fraud using advanced AI algorithms and is now starting his second venture \"Lio\".",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/085f3def48c736f5a1f4c445954a9c211b2a0197.jpg"
+      },
+      {
+        "name": "Till Wagner",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/till-wagner-182ab119a",
+        "bio": "Till is co-founder and COO of Lio. Gained experiences in web & app design and product-building at various based AI-startups, one based in SF. Operational & analytic experiences from projects at Deloitte's biggest German client. Academic excellence: Best in class Bachelor, Master, Scholarships. While working at SAP he failed with buying equipment for his successor with their software, which inspired him to create solutions that people can actually comprehend.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b210c4f4b97a1b907fc8b29268c4892d5b98167.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lio-ai/",
+      "twitter": "https://x.com/Lio_Technology",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/ask-lio-ai"
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-lio-formerly-asklio"
+    ],
+    "foundersFrom": "yc-lio-formerly-asklio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-03-06",
+        "stage": "",
+        "amountEur": 25949312,
+        "investors": [
+          "20VC (Harry Stebbings)",
+          "Andreessen Horowitz (a16z)",
+          "SV Angel",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/D2ABCE67-D7D0-4169-84A4-71E182956F9E"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "a"
+    }
+  },
+  {
+    "id": "a16z-mirelo-ai",
+    "source": "a16z",
+    "name": "Mirelo AI",
+    "description": "",
+    "logo": "",
+    "website": "https://mirelo.ai",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mirelo-ai/",
+      "twitter": "https://x.com/mireloai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-mirelo"
+    ],
+    "rounds": [
+      {
+        "date": "2026-10-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Nvidia"
+        ],
+        "url": "https://funding.tech.eu/deals/626483E9-A1BE-4B7C-A8D1-3C0EF7C7AD64"
+      },
+      {
+        "date": "2025-12-15",
+        "stage": "Seed",
+        "amountEur": 34884710,
+        "investors": [
+          "Andreessen Horowitz",
+          "Atlantic",
+          "Index Ventures",
+          "TriplePoint Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/557208E0-8DBF-4C40-831A-8CC4434F4116"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.8,
+      "phase": "a"
+    }
+  },
+  {
+    "id": "a16z-testcode",
+    "source": "a16z",
+    "name": "Testcode",
+    "description": "",
+    "logo": "",
+    "website": "https://testco.de",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Billy Chasen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/testcodeinc/",
+      "twitter": "https://x.com/deepcut_fm",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "stage": "Seed",
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-cargo-one",
+    "source": "indexventures",
+    "name": "cargo.one",
+    "description": "cargo.one is a digital marketplace for booking and marketing air cargo capacity. Founded in 2017, it lets freight forwarders search, compare, and instantly book real-time rates across 60+ airlines, and is trusted by 20,000+ forwarders in 134 countries.",
+    "logo": "",
+    "website": "http://www.cargo.one",
+    "sourceUrl": "https://www.indexventures.com/companies/cargoone/",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Business Services",
+      "Marketplace",
+      "Logistics"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "pointnine"
+    ],
+    "sameAs": [
+      "pointnine-cargo-one"
+    ],
+    "rounds": [
+      {
+        "date": "2026-03-02",
+        "stage": "",
+        "amountEur": 17096940,
+        "investors": [
+          "Bessemer Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/3FECAF72-7395-4D7D-845D-947483CAABE8"
+      },
+      {
+        "date": "2020-12-17",
+        "stage": "Series B",
+        "amountEur": 34457298,
+        "investors": [
+          "Bessemer Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/8005154A-AF45-4FB4-F41C-08D91092C887"
+      },
+      {
+        "date": "2020-07-27",
+        "stage": "Series A",
+        "amountEur": 15506547,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EA8DE8B1-923F-4F7E-F41B-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "indexventures-personio",
+    "source": "indexventures",
+    "name": "Personio",
+    "description": "",
+    "logo": "",
+    "website": "http://personio.com",
+    "sourceUrl": "https://www.indexventures.com/companies/personio/",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Talent",
+      "Business Applications"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-pitch",
+    "source": "indexventures",
+    "name": "Pitch",
+    "description": "",
+    "logo": "",
+    "website": "http://pitch.com",
+    "sourceUrl": "https://www.indexventures.com/companies/pitch/",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "Future of work",
+      "Saas / Subscription",
+      "Business Services"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-raisin",
+    "source": "indexventures",
+    "name": "Raisin",
+    "description": "",
+    "logo": "",
+    "website": "http://raisin.com",
+    "sourceUrl": "https://www.indexventures.com/companies/raisin/",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Marketplace"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-tacto",
+    "source": "indexventures",
+    "name": "Tacto",
+    "description": "",
+    "logo": "",
+    "website": "http://tacto.ai/en",
+    "sourceUrl": "https://www.indexventures.com/companies/tacto/",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Applications",
+      "AI"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-taxfix",
+    "source": "indexventures",
+    "name": "Taxfix",
+    "description": "",
+    "logo": "",
+    "website": "http://taxfix.de",
+    "sourceUrl": "https://www.indexventures.com/companies/taxfix/",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Transaction Fees"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-alphora",
+    "source": "northzone",
+    "name": "Alphora",
+    "description": "",
+    "logo": "",
+    "website": "https://alphoraholdings.com/",
+    "sourceUrl": "https://northzone.com/portfolio/alphora-holdings",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-black-forest-labs",
+    "source": "northzone",
+    "name": "Black Forest Labs",
+    "description": "",
+    "logo": "",
+    "website": "https://bfl.ai",
+    "sourceUrl": "https://northzone.com/portfolio/black-forest-labs",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bflai/",
+      "twitter": "https://x.com/bfl_ai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "a16z",
+      "svangel"
+    ],
+    "sameAs": [
+      "a16z-black-forest-labs",
+      "svangel-black-forest-labs"
+    ]
+  },
+  {
+    "id": "northzone-caronsale",
+    "source": "northzone",
+    "name": "CarOnSale",
+    "description": "",
+    "logo": "",
+    "website": "https://www.caronsale.com/",
+    "sourceUrl": "https://northzone.com/portfolio/caronsale",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-crosslend",
+    "source": "northzone",
+    "name": "CrossLend",
+    "description": "",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://northzone.com/portfolio/crosslend",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-distribusion",
+    "source": "northzone",
+    "name": "Distribusion",
+    "description": "",
+    "logo": "",
+    "website": "https://distribusion.com/",
+    "sourceUrl": "https://northzone.com/portfolio/distribusion",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-flink",
+    "source": "northzone",
+    "name": "Flink",
+    "description": "",
+    "logo": "",
+    "website": "https://www.goflink.com/",
+    "sourceUrl": "https://northzone.com/portfolio/flink",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-03-03",
+        "stage": "Growth/Late",
+        "amountEur": 86162330,
+        "investors": [
+          "Btomorrow Ventures",
+          "Prosus Ventures"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/BA748925-C20F-46C5-B3C0-10A5B0D316DB"
+      },
+      {
+        "date": "2024-09-17",
+        "stage": "",
+        "amountEur": 134661998,
+        "investors": [
+          "Bond",
+          "Mubadala",
+          "Northzone",
+          "REWE Group"
+        ],
+        "url": "https://funding.tech.eu/deals/3F49E25D-1BA8-4076-A479-DBD8AEA385D6"
+      },
+      {
+        "date": "2024-04-19",
+        "stage": "",
+        "amountEur": 93870271,
+        "investors": [
+          "Bond",
+          "Cherry Ventures",
+          "Northzone",
+          "REWE Group"
+        ],
+        "url": "https://funding.tech.eu/deals/B04A9804-51FD-4373-B757-FC90FACE9FDC"
+      },
+      {
+        "date": "2023-05-26",
+        "stage": "",
+        "amountEur": 150000000,
+        "investors": [
+          "DoorDash",
+          "REWE Group"
+        ],
+        "url": "https://funding.tech.eu/deals/CFB77C24-1346-4531-A952-2DA0BB0D1108"
+      },
+      {
+        "date": "2021-12-10",
+        "stage": "Series B",
+        "amountEur": 665306485,
+        "investors": [
+          "DoorDash",
+          "Mubadala Capital-Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/35C88EFA-EB01-4D04-9F29-E23C89B28BB9"
+      },
+      {
+        "date": "2021-09-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "DoorDash",
+          "Northzone"
+        ],
+        "url": "https://funding.tech.eu/deals/9713DF51-754D-4687-9A15-CCFDE75D8A29"
+      },
+      {
+        "date": "2021-06-04",
+        "stage": "Series A",
+        "amountEur": 198068829,
+        "investors": [
+          "Bond",
+          "Mubadala Capital",
+          "Prosus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4D68A0B7-CD36-4608-A3D2-1404D516F119"
+      },
+      {
+        "date": "2021-03-02",
+        "stage": "Seed",
+        "amountEur": 43142786,
+        "investors": [
+          "Target Global"
+        ],
+        "url": "https://funding.tech.eu/deals/F11801EC-3682-4D22-F878-08D91092C887"
+      },
+      {
+        "date": "2021-01-11",
+        "stage": "Pre-Seed",
+        "amountEur": 10000000,
+        "investors": [
+          "Cherry Ventures",
+          "Northzone"
+        ],
+        "url": "https://funding.tech.eu/deals/933F0573-A740-48D9-F879-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 19,
+      "times": 3.7,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "northzone-forto",
+    "source": "northzone",
+    "name": "Forto",
+    "description": "",
+    "logo": "",
+    "website": "http://freighthub.com",
+    "sourceUrl": "https://northzone.com/portfolio/forto",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-holidu",
+    "source": "northzone",
+    "name": "Holidu",
+    "description": "",
+    "logo": "",
+    "website": "https://www.holidu.co.uk/",
+    "sourceUrl": "https://northzone.com/portfolio/holidu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-klang",
+    "source": "northzone",
+    "name": "Klang",
+    "description": "",
+    "logo": "",
+    "website": "http://klang-games.com",
+    "sourceUrl": "https://northzone.com/portfolio/klang",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media & Gaming"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-medwing",
+    "source": "northzone",
+    "name": "Medwing",
+    "description": "",
+    "logo": "",
+    "website": "https://medwing.com/",
+    "sourceUrl": "https://northzone.com/portfolio/medwing",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-microagi",
+    "source": "northzone",
+    "name": "microagi",
+    "description": "High-quality, real-world video data and sim-ready assets for training robotics AI",
+    "logo": "",
+    "website": "https://www.microagi.ai/",
+    "sourceUrl": "https://northzone.com/portfolio/microagi",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "villageglobal"
+    ],
+    "sameAs": [
+      "villageglobal-microagi"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-07-16",
+        "stage": "Seed",
+        "amountEur": 47963722,
+        "investors": [
+          "LocalGlobe",
+          "Northzone",
+          "Redalpine",
+          "Village Global"
+        ],
+        "url": "https://funding.tech.eu/deals/2092538E-2322-4890-A213-FB012712C658"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 2,
+      "phase": "a"
+    }
+  },
+  {
+    "id": "northzone-outfittery",
+    "source": "northzone",
+    "name": "Outfittery",
+    "description": "",
+    "logo": "",
+    "website": "https://www.outfittery.com/",
+    "sourceUrl": "https://northzone.com/portfolio/outfittery",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-personio",
+    "source": "northzone",
+    "name": "Personio",
+    "description": "",
+    "logo": "",
+    "website": "http://personio.de",
+    "sourceUrl": "https://northzone.com/portfolio/personio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-reonic",
+    "source": "northzone",
+    "name": "Reonic",
+    "description": "",
+    "logo": "",
+    "website": "https://reonic.de/",
+    "sourceUrl": "https://northzone.com/portfolio/reonic",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "northzone-tier",
+    "source": "northzone",
+    "name": "Tier",
+    "description": "",
+    "logo": "",
+    "website": "https://ridedott.com/",
+    "sourceUrl": "https://northzone.com/portfolio/tier",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Industrial Technology"
+    ],
+    "year": "",
+    "program": "Northzone",
+    "programSlugs": [
+      "northzone"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "svangel-black-forest-labs",
+    "source": "svangel",
+    "name": "Black Forest Labs",
+    "description": "",
+    "logo": "",
+    "website": "https://bfl.ai/",
+    "sourceUrl": "https://svangel.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": "",
+    "program": "SV Angel",
+    "programSlugs": [
+      "svangel"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bflai/",
+      "twitter": "https://x.com/bfl_ai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "a16z",
+      "northzone"
+    ],
+    "sameAs": [
+      "a16z-black-forest-labs",
+      "northzone-black-forest-labs"
+    ]
+  },
+  {
+    "id": "pointnine-amperecloud",
+    "source": "pointnine",
+    "name": "Amperecloud",
+    "description": "Amperecloud builds the operating system for renewables: a central hub that connects data loggers, inverters, and meters to deliver real-time monitoring, anomaly detection, and reporting across solar portfolios. The platform streamlines operations so asset owners maximize yield and uptime.",
+    "logo": "",
+    "website": "https://ampere.cloud/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy & Industrial",
+      "Business Software"
+    ],
+    "year": 2022,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-asgoodasnew",
+    "source": "pointnine",
+    "name": "asgoodasnew",
+    "description": "asgoodasnew is a European re-commerce company for premium consumer electronics, refurbishing and selling smartphones, laptops, cameras and more. The company also operates the buyback platform wirkaufens to extend device lifecycles and promote a circular economy.",
+    "logo": "",
+    "website": "https://asgoodasnew.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Frankfurt (Oder), Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-back",
+    "source": "pointnine",
+    "name": "Back",
+    "description": "Back created a modern employee helpdesk that unified HR and IT requests across Slack, Microsoft Teams, and email, automating repetitive tasks to deliver faster, consistent support. Founded in 2018 in Berlin, Back was acquired by Personio in 2022.",
+    "logo": "",
+    "website": "https://backhq.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2018,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-back"
+    ]
+  },
+  {
+    "id": "pointnine-bitbond",
+    "source": "pointnine",
+    "name": "Bitbond",
+    "description": "Bitbond provides bank-grade tokenization and digital asset technology for financial institutions and issuers, from token creation to custody and onchain settlement. Founded in 2013, the company pioneered Germany’s first BaFin-approved security token offering and now serves thousands of users globally.",
+    "logo": "",
+    "website": "https://www.bitbond.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2013,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-bluelayer",
+    "source": "pointnine",
+    "name": "BlueLayer",
+    "description": "BlueLayer is an end-to-end operating system for carbon project developers, helping teams plan, monitor, and scale projects with integrated data management and reporting.",
+    "logo": "",
+    "website": "https://bluelayer.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Energy & Industrial"
+    ],
+    "year": 2023,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-candis",
+    "source": "pointnine",
+    "name": "Candis",
+    "description": "Founded in 2015, Candis offers a cloud solution for finance teams to manage invoices at scale: centralizing receipt, automating data extraction and duplicate detection, streamlining multi-step approvals, and syncing to accounting and payment tools.",
+    "logo": "",
+    "website": "http://www.candis.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Fintech & Crypto"
+    ],
+    "year": 2015,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-cardino",
+    "source": "pointnine",
+    "name": "Cardino",
+    "description": "Founded in 2022, Cardino is the remarketing OS for automotive fleets. It provides end-to-end infrastructure to inspect, price, distribute, and sell fleet vehicles - white-labeled and connected to every channel. Backed by Point Nine, Rosberg Ventures, Sequoia and FJ Labs.",
+    "logo": "",
+    "website": "https://cardino.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2023,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-cargo-one",
+    "source": "pointnine",
+    "name": "cargo.one",
+    "description": "cargo.one is a digital marketplace for booking and marketing air cargo capacity. Founded in 2017, it lets freight forwarders search, compare, and instantly book real-time rates across 60+ airlines, and is trusted by 20,000+ forwarders in 134 countries.",
+    "logo": "",
+    "website": "https://www.cargo.one/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2018,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-cargo-one"
+    ],
+    "rounds": [
+      {
+        "date": "2026-03-02",
+        "stage": "",
+        "amountEur": 17096940,
+        "investors": [
+          "Bessemer Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/3FECAF72-7395-4D7D-845D-947483CAABE8"
+      },
+      {
+        "date": "2020-12-17",
+        "stage": "Series B",
+        "amountEur": 34457298,
+        "investors": [
+          "Bessemer Venture Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/8005154A-AF45-4FB4-F41C-08D91092C887"
+      },
+      {
+        "date": "2020-07-27",
+        "stage": "Series A",
+        "amountEur": 15506547,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EA8DE8B1-923F-4F7E-F41B-08D91092C887"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "pointnine-chartmogul",
+    "source": "pointnine",
+    "name": "ChartMogul",
+    "description": "ChartMogul is a subscription analytics platform that unifies billing data to track key SaaS metrics like MRR, churn, LTV, and cohorts, helping thousands of subscription businesses worldwide measure and grow their recurring revenue.",
+    "logo": "",
+    "website": "https://chartmogul.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-chicchickclub",
+    "source": "pointnine",
+    "name": "ChicChickClub",
+    "description": "ChicChickClub was a Berlin-based subscription commerce service for women’s shoes, bags, and accessories. It offered monthly personalized selections via a style quiz, aiming to be Germany’s leading shoe-shopping club with a monthly subscription model.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2012,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/chicchickclub"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-claimsforce",
+    "source": "pointnine",
+    "name": "claimsforce",
+    "description": "claimsforce is a Hamburg-based insurtech providing a SaaS platform for end-to-end claims management. It builds modern claims software for P&C insurers and loss adjusters, offering modular tools to digitize and automate processes, improving cycle times and customer experience across DACH and the UK.",
+    "logo": "",
+    "website": "https://www.claimsforce.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Hamburg, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2018,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-contentful",
+    "source": "pointnine",
+    "name": "Contentful",
+    "description": "Founded in Berlin in 2012, Contentful pioneered the API-first, headless CMS. Today, Contentful is the leading composable content platform that lets teams create, manage, and deliver digital content across websites, apps, and any channel via APIs.",
+    "logo": "",
+    "website": "http://www.contentful.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Infra & Dev Tools"
+    ],
+    "year": 2012,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-dawanda",
+    "source": "pointnine",
+    "name": "DaWanda",
+    "description": "Founded in Berlin in 2006, DaWanda built a popular marketplace for handmade and vintage items, connecting creators and shoppers across Europe. An early Point Nine portfolio company, DaWanda shut down in 2018 and arranged a migration of sellers and buyers to Etsy.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/dawanda"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-delivery-hero",
+    "source": "pointnine",
+    "name": "Delivery Hero",
+    "description": "Founded in 2011, Delivery Hero connects customers with restaurants, groceries, and quick‑commerce stores via its marketplace and delivery network across Asia, Europe, Latin America, and MENA. Point Nine was an early backer of the company, which is listed on the Frankfurt Stock Exchange.",
+    "logo": "",
+    "website": "https://www.deliveryhero.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-digitaleseiten",
+    "source": "pointnine",
+    "name": "DigitaleSeiten",
+    "description": "DigitaleSeiten offers subscription-based lead generation and reputation management for SMEs, boosting online visibility and customer reviews to drive more jobs. Focused on crafts and services in Germany, the company became part of Müller Medien in 2017.",
+    "logo": "",
+    "website": "http://www.digitaleseiten.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-draxon",
+    "source": "pointnine",
+    "name": "Draxon",
+    "description": "Founded by Westwing founder Stefan Smalla, Draxon provides standardized VR training for airport ground handling teams, delivered on preconfigured devices with a library of immersive modules aligned to IATA standards. The platform helps airports and handlers improve safety, consistency, and ramp operations at scale.",
+    "logo": "",
+    "website": "https://www.draxon.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Cologne, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2025,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-f13",
+    "source": "pointnine",
+    "name": "F13",
+    "description": "F13 is a Berlin-based AI lab training models that natively generate vector graphics: precise, editable charts, diagrams, maps and infographics with correct proportions, accurate data and exact layouts.",
+    "logo": "",
+    "website": "https://www.f13.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Frontier AI"
+    ],
+    "year": 2026,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-23",
+        "stage": "Pre-Seed",
+        "amountEur": 4381737,
+        "investors": [
+          "Carles Reina",
+          "Credo Ventures",
+          "Jack Richardson",
+          "Point Nine Capital"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/5EDD44D5-2831-42F2-B573-28872DAE083A"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
+  },
+  {
+    "id": "pointnine-finiata",
+    "source": "pointnine",
+    "name": "Finiata",
+    "description": "Finiata is a Berlin-born fintech providing fast, flexible working capital to small businesses and freelancers, particularly in Poland.",
+    "logo": "",
+    "website": "https://www.finiata.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-fyber",
+    "source": "pointnine",
+    "name": "Fyber",
+    "description": "Fyber is a mobile app monetization and mediation platform that helps developers maximize revenue through programmatic advertising, in-app bidding, and a large ad marketplace. Founded in 2009 in Berlin (as SponsorPay) and rebranded in 2014, the company was acquired by Digital Turbine in 2021.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/Fyber"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-grubel",
+    "source": "pointnine",
+    "name": "grubel",
+    "description": "grubel develops AI systems that adapt to the facts, documents, and requirements of individual legal matters, automating AI specialization for complex legal work.",
+    "logo": "",
+    "website": "https://grubel.ai/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2026,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-09-10",
+        "stage": "Pre-Seed",
+        "amountEur": 3000000,
+        "investors": [
+          "Chris Ré",
+          "Gabe Pereyra",
+          "Ion Stoica",
+          "Jeff Dean",
+          "Point Nine",
+          "Winston Weinberg"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/16C756B7-AAAB-40A3-9B8A-F47DF3B7F7F2"
+      }
+    ]
+  },
+  {
+    "id": "pointnine-helpling",
+    "source": "pointnine",
+    "name": "Helpling",
+    "description": "Helpling is a Berlin-based marketplace for home cleaning and household services, connecting customers with vetted, insured cleaners via web and app. Founded in 2014, the company operates across Europe and handles scheduling, cashless payments, and customer support for a seamless experience.",
+    "logo": "",
+    "website": "https://www.helpling.de/de_en",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-hula-earth",
+    "source": "pointnine",
+    "name": "Hula Earth",
+    "description": "Hula Earth builds the data layer for nature investments, unifying in-situ measurements and remote sensing to quantify biodiversity health and change. Companies use its reports and APIs to assess risks, track restoration, and meet emerging disclosure standards with auditable, site-level evidence.",
+    "logo": "",
+    "website": "https://hula.earth/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy & Industrial"
+    ],
+    "year": 2024,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-hundeland",
+    "source": "pointnine",
+    "name": "Hundeland",
+    "description": "Hundeland is a German online shop for premium dog food, treats, and accessories. Now part of AlphaPet Ventures, it curates high-quality, species-appropriate nutrition and gear, backed by helpful guidance and fast shipping.",
+    "logo": "",
+    "website": "http://www.hundeland.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2012,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-kitchen-stories",
+    "source": "pointnine",
+    "name": "Kitchen Stories",
+    "description": "Kitchen Stories is a Berlin-born digital cooking platform offering step-by-step recipes, HD video tutorials, and smart-appliance integrations to help anyone cook with confidence. Founded in 2013, it was majority-acquired by BSH Home Appliances in 2018.",
+    "logo": "",
+    "website": "http://kitchenstories.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-kreditech",
+    "source": "pointnine",
+    "name": "Kreditech",
+    "description": "Kreditech was a Hamburg-based fintech founded in 2012 that used alternative data and machine-learning credit scoring to provide consumer loans and point-of-sale financing in emerging markets.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Hamburg, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2012,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/kreditech-4e3a"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-laserhub",
+    "source": "pointnine",
+    "name": "Laserhub",
+    "description": "Laserhub is a European digital procurement platform for custom metal and plastic parts, offering instant quotes and reliable delivery via a vetted manufacturing network. Founded in 2017 and based in Stuttgart.",
+    "logo": "",
+    "website": "https://laserhub.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Stuttgart, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer",
+      "Energy & Industrial"
+    ],
+    "year": 2018,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-lemoncat",
+    "source": "pointnine",
+    "name": "Lemoncat",
+    "description": "Lemoncat was a Berlin-based marketplace for corporate catering, helping companies book curated caterers for meetings and events. Founded in 2016, it was acquired by Rocket Internet’s Caterwings in 2019 and integrated into the B2B Food Group.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2016,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/lemoncat-gmbh"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-madvertise",
+    "source": "pointnine",
+    "name": "Madvertise",
+    "description": "Founded in Berlin in 2008, Madvertise built mobile-first ad solutions for brands and agencies, delivering premium reach and high-impact formats across Europe.",
+    "logo": "",
+    "website": "https://madvertise.com/en/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-mambu",
+    "source": "pointnine",
+    "name": "Mambu",
+    "description": "Mambu is a cloud-native, composable core banking platform that enables banks, lenders, and fintechs to build, launch, and scale deposits, lending, and payment products quickly. Founded in 2011 and headquartered in Amsterdam, it serves customers worldwide.",
+    "logo": "",
+    "website": "http://www.mambu.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto",
+      "Infra & Dev Tools"
+    ],
+    "year": 2012,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-marley-spoon",
+    "source": "pointnine",
+    "name": "Marley Spoon",
+    "description": "Founded in Berlin in 2014, Marley Spoon is a global meal-kit company delivering chef-designed recipes and pre-portioned ingredients to home cooks across Australia, the United States, and Europe. Marley Spoon went public on the Australian Securities Exchange (ASX) in 2018.",
+    "logo": "",
+    "website": "http://www.marleyspoon.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-metalshub",
+    "source": "pointnine",
+    "name": "Metalshub",
+    "description": "Metalshub is a digital supply chain and trading platform for the metals and mining industry. Based in Düsseldorf, it connects buyers and sellers of metals and ferroalloys with integrated procurement tools, RFQ workflows, and proprietary price indices.",
+    "logo": "",
+    "website": "https://www.metals-hub.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Dusseldorf, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer",
+      "Energy & Industrial"
+    ],
+    "year": 2018,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-misterspex",
+    "source": "pointnine",
+    "name": "MisterSpex",
+    "description": "Mister Spex combines a powerful digital platform with a growing network of brick-and-mortar stores to simplify buying eyewear across Europe. Founded in 2007 and listed in Frankfurt since 2021, the Berlin-based company offers eye exams, fittings, and a wide selection of frames, lenses, and contacts.",
+    "logo": "",
+    "website": "http://www.misterspex.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2009,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-momox",
+    "source": "pointnine",
+    "name": "Momox",
+    "description": "Momox (one of Christoph's angel investments before starting P9) is Europe’s leading re-commerce platform for used books, media, and fashion. Founded in 2004 in Berlin, it buys items online at fixed prices and resells them via storefronts like medimops, extending product lifecycles and promoting circular consumption.",
+    "logo": "",
+    "website": "http://www.momox.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2009,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-procuros",
+    "source": "pointnine",
+    "name": "Procuros",
+    "description": "Procuros builds an AI-powered B2B Integration Hub for retail and FMCG, unifying EDI, APIs, and supplier portals to exchange orders, delivery notes, and invoices seamlessly with thousands of partners.",
+    "logo": "",
+    "website": "https://procuros.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Hamburg, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2022,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-10-06",
+        "stage": "Series A",
+        "amountEur": 20000000,
+        "investors": [
+          "b2venture",
+          "Creandum",
+          "Point Nine",
+          "XAnge"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A1D992D6-0D13-4F23-B791-317DF321225C"
+      },
+      {
+        "date": "2022-04-12",
+        "stage": "Seed",
+        "amountEur": 8286530,
+        "investors": [
+          "btov",
+          "Creandum",
+          "David Clarke",
+          "Denise Persson",
+          "Paua Ventures",
+          "Point Nine",
+          "Thijn Lamers"
+        ],
+        "url": "https://funding.tech.eu/deals/77F91423-6B63-4979-A842-265EDD4C1411"
+      },
+      {
+        "date": "2022-03-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Creandum",
+          "Point Nine Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/5DB0DD5B-98BA-45D3-A44D-61647B814F61"
+      },
+      {
+        "date": "2021-09-09",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "btov Partners"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/DEBF402C-320A-4080-B2B3-0D5CDFECF189"
+      }
+    ]
+  },
+  {
+    "id": "pointnine-propertybase",
+    "source": "pointnine",
+    "name": "Propertybase",
+    "description": "One of Christoph's angel investments before P9, Propertybase was a CRM solution specifically for the real estate industry. Acquired by Boston Logic in 2017.",
+    "logo": "",
+    "website": "https://www.propertybase.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-purmeo",
+    "source": "pointnine",
+    "name": "Purmeo",
+    "description": "Purmeo is a Berlin-based nutrition brand offering high-quality supplements – from probiotics to targeted micronutrient complexes – designed to support gut, immune, and everyday wellness.",
+    "logo": "",
+    "website": "https://purmeo.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2012,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-remerge",
+    "source": "pointnine",
+    "name": "Remerge",
+    "description": "Remerge is a leading demand-side platform (DSP) for high-performing app marketing campaigns. Founded in Berlin in 2014, the company operates globally with a strong privacy-first approach.",
+    "logo": "",
+    "website": "https://www.remerge.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-reonic",
+    "source": "pointnine",
+    "name": "Reonic",
+    "description": "Reonic is a vertical software platform for renewable energy installers. By unifying lead capture, system design, simulation, digital proposals, and project management Reonic helps teams sell, size, and deliver solar, storage, and heat pump projects faster and more profitably.",
+    "logo": "",
+    "website": "https://reonic.com/en-gb/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Energy & Industrial"
+    ],
+    "year": 2023,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-01",
+        "stage": "Series B",
+        "amountEur": 40000000,
+        "investors": [
+          "Acton Capital",
+          "Lazard Elaia Capital (LEC)",
+          "Rabo Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/FD41FE6E-2A61-4030-BD1B-C4EA026DC43F"
+      },
+      {
+        "date": "2024-09-05",
+        "stage": "Series A",
+        "amountEur": 13000000,
+        "investors": [
+          "Northzone",
+          "Point Nine",
+          "Puzzle Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/7B41FA85-D6A0-4782-807D-4275ACD1D346"
+      }
+    ]
+  },
+  {
+    "id": "pointnine-riskmethods",
+    "source": "pointnine",
+    "name": "riskmethods",
+    "description": "Founded in 2013 in Munich, riskmethods provides supply chain risk management software that continuously monitors global threats, scores supplier exposure, and guides mitigation to keep operations resilient and compliant. The company was acquired by Sphera in 2022.",
+    "logo": "",
+    "website": "http://www.riskmethods.net/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2013,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-rizm",
+    "source": "pointnine",
+    "name": "Rizm",
+    "description": "RIZM's software platform integrates data from production, energy procurement, and infrastructure to algorithmically optimize industrial energy systems. Founded in 2020, RIZM helps manufacturers cut costs, reduce emissions, and stay resilient amid energy market volatility.",
+    "logo": "",
+    "website": "https://www.rizm.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Münster, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy & Industrial"
+    ],
+    "year": 2023,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-root-global",
+    "source": "pointnine",
+    "name": "Root Global",
+    "description": "Root Global builds climate intelligence and an end-to-end platform for agricultural supply chains, enabling food and beverage companies to accurately measure, report, and reduce supply chain emissions based on primary data.",
+    "logo": "",
+    "website": "https://www.rootglobal.io/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Energy & Industrial"
+    ],
+    "year": 2024,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-samedi",
+    "source": "pointnine",
+    "name": "samedi",
+    "description": "Founded in 2008 in Berlin, samedi offers a secure patient engagement and scheduling platform for hospitals and medical practices. Acquired by Meierhofer AG in 2017, samedi was one of Christoph’s angel investments prior to Point Nine.",
+    "logo": "",
+    "website": "https://www.samedi.de/en/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Bio & Health"
+    ],
+    "year": 2010,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-savedo",
+    "source": "pointnine",
+    "name": "Savedo",
+    "description": "Savedo was a Berlin-based marketplace for retail investment products, letting savers access competitive term deposits from partner banks across Europe. Acquired by Deposit Solutions in 2017, it was later integrated into the combined Raisin/Deposit Solutions group.",
+    "logo": "",
+    "website": "https://www.savedo.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech & Crypto"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-scondoo",
+    "source": "pointnine",
+    "name": "Scondoo",
+    "description": "Scondoo is a Berlin-based cashback app that helps shoppers save on groceries and drugstore purchases: snap a receipt, redeem offers, and get money back across major retailers. Founded in 2012, Scondoo was acquired by UK-based CheckoutSmart in 2017.",
+    "logo": "",
+    "website": "http://scondoo.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2013,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-sensmore",
+    "source": "pointnine",
+    "name": "Sensmore",
+    "description": "Sensmore pioneers embodied AI and vision-based localization (VLAM) for heavy machinery in mining, construction, and related industries. The company retrofits off-highway vehicles with full-stack autonomy, enabling them to perceive, plan, and operate safely and efficiently in the world’s harshest environments.",
+    "logo": "",
+    "website": "https://www.sensmore.ai/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Physical AI",
+      "Frontier AI"
+    ],
+    "year": 2024,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Maximilian Rolf",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/maximilian-rolf-b38939a3"
+      },
+      {
+        "name": "Bjarne Johannsen",
+        "role": "CTO",
+        "linkedin": "https://www.linkedin.com/in/bjarne-johannsen"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sensmore",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [
+      "cdl",
+      "ef"
+    ],
+    "sameAs": [
+      "ef-sensmore",
+      "cdl-sensmore"
+    ],
+    "foundersFrom": "ef-sensmore",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-05-20",
+        "stage": "",
+        "amountEur": 6494084,
+        "investors": [
+          "Acequia Capital",
+          "Entrepreneur First",
+          "Point Nine Capital",
+          "Prototype Capital",
+          "Tiny Supercomputers"
+        ],
+        "url": "https://funding.tech.eu/deals/85AF1354-5B23-49E4-B1CC-6F1B062416CD"
+      }
+    ]
+  },
+  {
+    "id": "pointnine-sereact",
+    "source": "pointnine",
+    "name": "Sereact",
+    "description": "Sereact develops VLA AI that acts as a production-ready brain for robots, enabling zero-shot autonomy in real-world warehouses and industrial settings. Its system lets robots see, reason, and manipulate varied items across arms, mobile manipulators, and more.",
+    "logo": "",
+    "website": "https://sereact.ai/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Stuttgart, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Physical AI",
+      "Frontier AI"
+    ],
+    "year": 2023,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-07-20",
+        "stage": "Series B",
+        "amountEur": 5251182,
+        "investors": [
+          "Zalando"
+        ],
+        "url": "https://funding.tech.eu/deals/8F01D020-B6FA-4420-A583-093D28D51A0E"
+      },
+      {
+        "date": "2026-04-27",
+        "stage": "Series B",
+        "amountEur": 93624989,
+        "investors": [
+          "Air Street Capital",
+          "Bullhound Capital",
+          "Creandum",
+          "Daphni",
+          "Felix Capital",
+          "Headline",
+          "Point Nine"
+        ],
+        "url": "https://funding.tech.eu/deals/D41A42AB-0D0B-4B84-9C8F-6B4DF79B959C"
+      },
+      {
+        "date": "2025-01-20",
+        "stage": "Series A",
+        "amountEur": 25000000,
+        "investors": [
+          "Air Street Capital",
+          "Creandum",
+          "Lars Nordwall",
+          "Mehdi Ghissassi",
+          "Nico Rosberg",
+          "Niklas Köhler",
+          "Ott Kaukver",
+          "Point Nine",
+          "Torsten Reil"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/BD04E07F-3C0D-454F-A8A0-7EDD2A49A374"
+      },
+      {
+        "date": "2023-08-09",
+        "stage": "Seed",
+        "amountEur": 4558716,
+        "investors": [
+          "Air Street Capital",
+          "Achim Baier",
+          "Alexander Diehl",
+          "Daniel Gurdan",
+          "Jan Stumpf",
+          "Martin Giese",
+          "Michael Achtelik",
+          "Mostafa Elsayed",
+          "Oliver Cameron",
+          "Point Nine",
+          "Wolfgang Frank"
+        ],
+        "url": "https://funding.tech.eu/deals/6954274B-8DE7-4ED2-A6EA-2B10D80080B0"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 23,
+      "times": 4.4,
+      "phase": "later"
+    }
+  },
+  {
+    "id": "pointnine-soba",
+    "source": "pointnine",
+    "name": "Soba",
+    "description": "Soba is an online multiplayer open world and gaming platform with no-code game-making tools, enabling anyone to build, share, and play 3D games across devices.",
+    "logo": "",
+    "website": "https://www.soba.xyz/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2019,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-solarize",
+    "source": "pointnine",
+    "name": "Solarize",
+    "description": "Solarize provides a modular software platform that orchestrates EV charging, photovoltaic generation, batteries, and dynamic tariffs across properties and fleets. Utilities, real estate operators, and EPCs use it to optimize energy flows and automate metering, billing, and load management.",
+    "logo": "",
+    "website": "https://www.solarize.de/en/software/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Stuttgart, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy & Industrial",
+      "Business Software"
+    ],
+    "year": 2022,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-02-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Future Energy Ventures (FEV)",
+          "Picus Capital",
+          "Point Nine Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/749DBADA-D2ED-4AC1-B2F0-0A0388044FAF"
+      },
+      {
+        "date": "2022-10-12",
+        "stage": "",
+        "amountEur": 4300000,
+        "investors": [
+          "Picus Capital",
+          "Point Nine Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/1AF02E8D-51BD-4E10-BD6A-B7FD863F1280"
+      },
+      {
+        "date": "2021-10-19",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Picus Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/F08B213A-E24A-40D9-9657-6CCC88547DD1"
+      }
+    ]
+  },
+  {
+    "id": "pointnine-spacebase",
+    "source": "pointnine",
+    "name": "Spacebase",
+    "description": "Spacebase is a booking platform for workshop spaces, meeting rooms and events.",
+    "logo": "",
+    "website": "https://www.spacebase.com/en/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2015,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-superpopcorn",
+    "source": "pointnine",
+    "name": "Superpopcorn",
+    "description": "Superpopcorn was a Germany-based mobile platform that helped users browse showtimes and reserve or buy cinema tickets quickly and securely.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2014,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/superpopcorn"
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-thalamed",
+    "source": "pointnine",
+    "name": "Thalamed",
+    "description": "Thalamed was a B2B marketplace that helped doctors, clinics, and hospitals find, compare, and purchase medical equipment by requesting quotes from leading manufacturers. Acquired in 2021.",
+    "logo": "",
+    "website": "http://www.thalamed.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer",
+      "Bio & Health"
+    ],
+    "year": 2015,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-tier",
+    "source": "pointnine",
+    "name": "Tier",
+    "description": "Founded in Berlin in 2018, Tier built a leading shared micromobility platform for e‑scooters and e‑bikes across Europe and beyond, focused on safe, sustainable urban transport. In 2024, Tier merged with Dott to create one of Europe’s largest operators.",
+    "logo": "",
+    "website": "https://www.tier.app/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2018,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-tradelink",
+    "source": "pointnine",
+    "name": "TradeLink",
+    "description": "TradeLink is a logistics collaboration platform that digitizes delivery coordination between warehouses, suppliers, and carriers – covering slot booking, dock and yard management, driver check-in, and load carrier tracking – to make inbound flows predictable, cut waiting times, and improve on-time performance.",
+    "logo": "",
+    "website": "https://www.tradelink.co/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2020,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-westwing",
+    "source": "pointnine",
+    "name": "Westwing",
+    "description": "Westwing offers a curated online destination for furniture, lighting, textiles, and accessories, alongside its private-label Westwing Collection. Headquartered in Munich and active across Europe, the company was founded in 2011 and is publicly listed on the Frankfurt Stock Exchange.",
+    "logo": "",
+    "website": "https://www.westwing.de/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2011,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "status": "public",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-workerbase",
+    "source": "pointnine",
+    "name": "Workerbase",
+    "description": "Workerbase helps factories modernize operations with a no-code connected worker suite for digital work instructions, task management, alerts, and data capture – linking people, machines, and IT systems. Manufacturers use it to boost productivity, quality, and agility without rebuilding the shop floor.",
+    "logo": "",
+    "website": "https://workerbase.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software",
+      "Energy & Industrial"
+    ],
+    "year": 2017,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-xchange",
+    "source": "pointnine",
+    "name": "xChange",
+    "description": "Container xChange helps logistics companies buy, sell, and lease shipping containers worldwide on a trusted marketplace, with tools for tracking, partner vetting, and secure payments. Headquartered in Hamburg, the company serves thousands of members across global hubs.",
+    "logo": "",
+    "website": "https://container-xchange.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Hamburg, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplaces & Consumer"
+    ],
+    "year": 2017,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-zauber",
+    "source": "pointnine",
+    "name": "Zauber",
+    "description": "Zauber is building the AI operating system for logistics, unifying tools like spot rate requests and TMS booking to automate planning and execution across the supply chain. Founded by Erik Muttersbach, co-founder of Forto, one of Europe’s largest digital freight forwarders, Zauber applies deep industry expertise to streamline global freight workflows through an integrated, AI-first platform.",
+    "logo": "",
+    "website": "https://gozauber.com/",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Berlin, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Business Software"
+    ],
+    "year": 2025,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "pointnine-zenml",
+    "source": "pointnine",
+    "name": "ZenML",
+    "description": "ZenML is an open-source MLOps and LLMOps framework that helps teams build reproducible, production-ready ML pipelines across any stack. Its code-first, pipeline-centric approach integrates with popular tools, and a managed cloud adds collaboration, governance, and enterprise support.",
+    "logo": "",
+    "website": "https://zenml.io",
+    "sourceUrl": "https://www.pointnine.com/all-companies",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Infra & Dev Tools"
+    ],
+    "year": 2023,
+    "program": "Point Nine",
+    "programSlugs": [
+      "pointnine"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-abnoba",
+    "source": "imec",
+    "name": "Abnoba",
+    "description": "Computer vision for the recycling industry",
+    "logo": "",
+    "website": "https://abnoba-systems.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/abnoba",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ClimateTech",
+      "AI - Computer Vision"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-nanoar",
+    "source": "imec",
+    "name": "nanoAR",
+    "description": "Where coatings reach their limits.",
+    "logo": "",
+    "website": "https://www.nanoar-tech.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/nanoar",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Consumer",
+      "Nanotech",
+      "Photonics"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-ioncentric",
+    "source": "imec",
+    "name": "ioncentric",
+    "description": "Predictive maintenance for batteries.",
+    "logo": "",
+    "website": "https://ioncentric.com/en",
+    "sourceUrl": "https://www.imecistart.com/portfolio/ioncentric",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ClimateTech",
+      "Manufacturing",
+      "IoT"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-livinglines",
+    "source": "imec",
+    "name": "LivingLines",
+    "description": "Understanding mathematics. Making learning paths visible.",
+    "logo": "",
+    "website": "https://livinglines.app/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/livinglines",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Edtech",
+      "MediaTech",
+      "AI - Computer Vision",
+      "AI - Reasoning & decision support"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-iubar-systems",
+    "source": "imec",
+    "name": "iubar systems",
+    "description": "Laser beam deflection and modulation. Sub-micron precision. Macro speed.",
+    "logo": "",
+    "website": "https://www.iubarsystems.com",
+    "sourceUrl": "https://www.imecistart.com/portfolio/iubar-systems",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Photonics",
+      "Nanotech"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-hefex-labs",
+    "source": "imec",
+    "name": "Hefex Labs",
+    "description": "Pick & place, built for PCB prototyping",
+    "logo": "",
+    "website": "https://hefex-labs.com/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/hefex-labs",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "AI - Computer Vision",
+      "AI - Robotics"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-valento",
+    "source": "imec",
+    "name": "Valento",
+    "description": "Which customers cost you margin next quarter?",
+    "logo": "",
+    "website": "https://www.valento.io/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/valento",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Supply Chain",
+      "AI - Reasoning & decision support",
+      "AI - Other"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-cortexio",
+    "source": "imec",
+    "name": "Cortexio",
+    "description": "Solve problems. Improve processes. Keep work moving.",
+    "logo": "",
+    "website": "https://cortexio.ai/",
+    "sourceUrl": "https://www.imecistart.com/portfolio/cortexio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing",
+      "Business Services",
+      "AI - Natural Language Processing",
+      "AI - Data Mining"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
+  },
+  {
+    "id": "imec-puray",
+    "source": "imec",
+    "name": "Puray",
+    "description": "We bring the power of light to medical tubes.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.imecistart.com/portfolio/puray",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "Consumer",
+      "Photonics"
+    ],
+    "year": 2026,
+    "program": "imec.istart",
+    "programSlugs": [
+      "imec"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Germany"
+    },
+    "country": "Germany",
+    "alsoIn": []
   },
   {
     "source": "eic",

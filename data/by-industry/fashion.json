@@ -3383,8 +3383,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/mayvenn",
+      "twitter": "https://twitter.com/mayvennhair",
       "facebook": "",
       "crunchbase": ""
     },
@@ -3393,7 +3393,12 @@
     },
     "id": "500-mayvenn",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-mayvenn"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4849,8 +4854,8 @@
       }
     ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/walker-&-company-brands-inc-/",
+      "twitter": "https://twitter.com/walkercobrands?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4859,7 +4864,12 @@
     },
     "id": "500-walkerco",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-walker-co"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "getbevel.com"
@@ -5791,10 +5801,31 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Timmu Tõke",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rainer Selvet",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Kaspar Tiri",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Haver Järveoja",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/readyplayerme",
+      "twitter": "https://twitter.com/readyplayerme",
       "facebook": "",
       "crunchbase": ""
     },
@@ -5803,7 +5834,13 @@
     },
     "id": "startupwiseguys-wolf3d-ready-player-me",
     "country": "United States",
-    "alsoIn": []
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-ready-player-me"
+    ],
+    "foundersFrom": "a16z-ready-player-me"
   },
   {
     "source": "startupwiseguys",
@@ -6252,6 +6289,170 @@
     "country": "Mexico",
     "alsoIn": [],
     "tagsVia": "description"
+  },
+  {
+    "id": "indexventures-1stdibs",
+    "source": "indexventures",
+    "name": "1stdibs",
+    "description": "",
+    "logo": "",
+    "website": "http://1stdibs.com",
+    "sourceUrl": "https://www.indexventures.com/companies/1stdibs/",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Retail",
+      "Advertising",
+      "Marketplace",
+      "E-commerce",
+      "Fashion",
+      "Furniture",
+      "Luxury"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "country": "United States",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-navabi",
+    "source": "indexventures",
+    "name": "navabi",
+    "description": "",
+    "logo": "",
+    "website": "https://www.navabi.ca/",
+    "sourceUrl": "https://www.indexventures.com/companies/navabi/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Retail",
+      "E-commerce",
+      "Fashion",
+      "Luxury",
+      "Fashion & Luxury"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "country": "Canada",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-noths",
+    "source": "indexventures",
+    "name": "NOTHS",
+    "description": "",
+    "logo": "",
+    "website": "http://notonthehighstreet.com",
+    "sourceUrl": "https://www.indexventures.com/companies/noths/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Retail",
+      "Marketplace",
+      "Local",
+      "E-commerce",
+      "Fashion",
+      "Luxury",
+      "Fashion & Luxury",
+      "Crafting"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
+  },
+  {
+    "id": "indexventures-the-business-of-fashion",
+    "source": "indexventures",
+    "name": "The Business of Fashion",
+    "description": "",
+    "logo": "",
+    "website": "http://businessoffashion.com",
+    "sourceUrl": "https://www.indexventures.com/companies/the-business-of-fashion/",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "Advertising",
+      "Publishing",
+      "Fashion"
+    ],
+    "year": "",
+    "program": "Index Ventures portfolio",
+    "programSlugs": [
+      "indexventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United Kingdom"
+    },
+    "country": "United Kingdom",
+    "alsoIn": []
   },
   {
     "source": "eic",
@@ -6904,12 +7105,14 @@
     "country": "France",
     "alsoIn": [
       "ef",
+      "kima",
       "plugandplay"
     ],
     "id": "eic-spore-biotechnologies",
     "sameAs": [
       "ef-spore-bio",
-      "plugandplay-spore-biotechnologies"
+      "plugandplay-spore-biotechnologies",
+      "kima-spore-bio"
     ],
     "foundersFrom": "ef-spore-bio",
     "websiteStatus": "ok",
