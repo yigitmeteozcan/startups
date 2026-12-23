@@ -10,19 +10,48 @@ window.Inbox = (() => {
   const STEP = 50; // rows drawn at a time, more as you scroll
   const FIT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit" };
 
+  const NS = "http://www.w3.org/2000/svg";
+  function icon(size, d, attrs) {
+    const el = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
+    for (const [k, v] of Object.entries({ viewBox: `0 0 ${size} ${size}`, width: size, height: size, "aria-hidden": "true", ...attrs })) el.setAttribute(k, v);
+    p.setAttribute("d", d);
+    el.append(p);
+    return el;
+  }
+  const LINE = { fill: "none", stroke: "currentColor", "stroke-width": "1.5", "stroke-linecap": "round", "stroke-linejoin": "round" };
+  const OUT = () => icon(16, "M9.7 2.5h3.8v3.8M13.5 2.5 9 7M6.3 13.5H2.5V9.7M2.5 13.5 7 9", LINE);
+  const IN = () => icon(16, "M9 3.2V7h3.8M9 7l4.5-4.5M7 12.8V9H3.2M7 9l-4.5 4.5", LINE);
+  // The three lights of a Mac window. Unlike most copies of them, they work.
+  const LIGHTS = {
+    close: () => icon(12, "M3.7 3.7l4.6 4.6M8.3 3.7 3.7 8.3", LINE),
+    less: () => icon(12, "M3 6h6", LINE),
+    full: () => icon(12, "M3 3h4.4L3 7.4zM9 9H4.6L9 4.6z", { fill: "currentColor" }),
+    back: () => icon(12, "M6.6 5.4V1.4l4 4zM5.4 6.6v4l-4-4z", { fill: "currentColor" }),
+  };
+
   // hooks: boxes() -> [{ id, label, count, on, group }], onBox(id), fitOf(c),
   // isNew(c), onOpen(c | null, byHand), onPipe(c), onBack(), byId(id), emptyText(),
-  // box(c) -> a tick box, onTick(c)
+  // box(c) -> a tick box, onTick(c), onClose(), onFull(on)
   return function inbox(root, hooks) {
     const boxes = h("nav", { class: "boxes", "aria-label": "Lists" });
     const list = h("div", { class: "mails", role: "group", "aria-label": "Startups" });
     const pane = h("div", { class: "pane" });
     const title = h("span", { class: "win-title", role: "status", "aria-live": "polite" });
-    const full = h("button", { type: "button", class: "win-btn", "aria-pressed": "false" }, "Full window");
+    const press = (cls, run) => { const b = h("button", { type: "button", class: cls }); b.addEventListener("click", run); return b; };
+    const isFull = () => root.classList.contains("is-full");
+    const red = press("light light-close", () => { setFull(false); hooks.onClose(); });
+    const yellow = press("light light-less", () => setFull(false));
+    const green = press("light light-full", () => setFull(!isFull()));
+    const full = press("win-btn win-full", () => setFull(!isFull()));
+    red.append(LIGHTS.close());
+    yellow.append(LIGHTS.less());
+    for (const [b, what] of [[red, "Close the inbox and show a plain list"], [yellow, "Back to the normal size"]]) { b.title = what; b.setAttribute("aria-label", what); }
+    const acts = h("div", { class: "win-acts" }); // the explorer puts Export here while the window covers the page
+    const head = h("div", { class: "mails-head" }); // and its "Select all" here, right above the boxes
     const back = h("button", { type: "button", class: "win-btn win-back" }, "← Back");
     const key = (k) => h("kbd", {}, k);
     const keys = h("div", { class: "keys" }, key("J"), key("K"), " move ", key("S"), " save ", key("E"), " pass ", key("X"), " tick ", key("M"), " email ", key("O"), " site");
-    root.append(h("div", { class: "win-bar" }, back, keys, title, full), h("div", { class: "win-body" }, boxes, list, pane));
+    root.append(h("div", { class: "win-bar" }, back, h("div", { class: "win-left" }, h("div", { class: "lights", role: "group", "aria-label": "Window" }, red, yellow, green), keys), title, acts, full), h("div", { class: "win-body" }, boxes, h("div", { class: "mid" }, head, list), pane));
     const more = h("div", { class: "mails-more", "aria-hidden": "true" });
 
     let items = [];
@@ -162,22 +191,28 @@ window.Inbox = (() => {
       else if (k === "x" && current) hooks.onTick(current);
       else if (k === "m" && current) pane.querySelector(".strip-acts .mail-btn").click();
       else if (k === "o" && current && safeUrl(current.website)) window.open(safeUrl(current.website), "_blank", "noopener");
-      else if (k === "escape" && root.classList.contains("is-full")) setFull(false);
+      else if (k === "f") setFull(!isFull());
       else return;
       e.preventDefault();
     });
     function setFull(on) {
+      const was = isFull();
       root.classList.toggle("is-full", on);
       document.documentElement.classList.toggle("no-scroll", on);
-      full.setAttribute("aria-pressed", String(on));
-      full.textContent = on ? "Smaller" : "Full window";
+      const what = on ? "Back to the normal size (F or Esc)" : "Full screen (F)";
+      for (const b of [green, full]) { b.setAttribute("aria-pressed", String(on)); b.setAttribute("aria-label", what); b.title = what; }
+      green.replaceChildren(on ? LIGHTS.back() : LIGHTS.full());
+      full.replaceChildren(on ? IN() : OUT());
+      yellow.disabled = !on; // nothing to make smaller
+      if (on !== was) hooks.onFull(on);
     }
-    full.addEventListener("click", () => setFull(!root.classList.contains("is-full")));
+    setFull(false);
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && isFull() && !e.defaultPrevented && !document.querySelector("dialog[open], .menu")) setFull(false); });
     back.addEventListener("click", () => hooks.onBack());
 
     // The next list starts at its first startup, whatever is open now.
     const restart = () => { current = null; items = []; };
 
-    return { show, close, restart, get current() { return current; }, leave: () => { setFull(false); root.classList.remove("is-reading"); }, narrow };
+    return { show, close, restart, head, acts, get current() { return current; }, leave: () => { setFull(false); root.classList.remove("is-reading"); }, narrow };
   };
 })();

@@ -41,7 +41,7 @@
   const inSite = (u) => (/^(\.\/|(funding|events|startup|week|raise|projects|today|investors|movers|play)\.html)(\?[^#]*)?$/.test(u) ? u : "./");
   const words = (it) => it.text.replace(/\d{4}-\d{2}-\d{2}/g, (d) => fmt(d, { year: undefined }));
   function when(it) {
-    if (it.type === "total") return `checked ${ago(checked)}`;
+    if (it.type === "total") return `checked ${since(checked)}`;
     if (UNDATED.has(it.type)) return "";
     const left = daysFromToday(it.date);
     return it.type === "event" ? (left === 0 ? "today" : left === 1 ? "tomorrow" : `in ${left} days`) : ago(it.date);

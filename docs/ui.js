@@ -66,8 +66,9 @@ window.UI = (() => {
     return `${sign}${Math.max(1, Math.round(v / 1e3))}K`;
   }
 
-  // Dates are plain "YYYY-MM-DD"; read them as UTC so nobody sees the day before.
-  const at = (d) => Date.parse(`${d}T00:00:00Z`);
+  // Dates are plain "YYYY-MM-DD", or a full time of which only the day counts;
+  // read them as UTC so nobody sees the day before.
+  const at = (d) => Date.parse(`${String(d).slice(0, 10)}T00:00:00Z`);
   const today = () => { const n = new Date(); return Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()); };
   const daysFromToday = (d) => Math.round((at(d) - today()) / DAY);
   const iso = (ms) => new Date(ms).toISOString().slice(0, 10);

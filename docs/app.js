@@ -654,9 +654,12 @@
       byId,
       emptyText,
       until: () => (partial ? everything : null),
-      onPipe: (c) => { justOne = c; $("btn-pipe").disabled = false; $("btn-pipe").click(); $("pipe").addEventListener("close", () => { justOne = null; updateToolbar(); }, { once: true }); },
+      onPipe: (c) => sendThese([c], `${c.name}, one row`),
       box: (c) => pick.box(c, c.name),
       onTick: (c) => pick.toggle(c),
+      onClose: () => $("view-list").click(),
+      // The toolbar is under the window then, so its Export comes along.
+      onFull: (on) => (on ? inbox.acts : document.querySelector("#tools .toolbar-actions")).append($("btn-export")),
       amount,
       onOpen: (c, byHand) => {
         if (byHand || openId) openId = c ? c.id : "";
@@ -667,6 +670,7 @@
       },
       onBack: () => { if (pushed) history.back(); else inbox.close(); },
     });
+    if ($("list-tools").parentElement !== inbox.head) inbox.head.append($("list-tools"));
     const box = mine === "saved" ? "Saved" : mine === "passed" ? "Passed" : ids ? "Shared list" : thesis && showFit ? "Fits your thesis" : "Startups";
     if (!openId && pushed) { pushed = false; inbox.close(); }
     $("inbox").hidden = false;
@@ -789,26 +793,33 @@
   });
   // What "this page" is: a page of the list, or the top of the inbox.
   const shownNow = () => (view === "list" ? pageSlice() : filtered.slice(0, PER_PAGE));
+  // The box on top stands for the whole list, not for a page of it.
   function syncPageCheckbox() {
-    const slice = shownNow();
-    const all = slice.length > 0 && slice.every((c) => selected.has(c.__uid));
-    const some = slice.some((c) => selected.has(c.__uid));
+    const all = selected.size > 0 && filtered.length > 0 && filtered.every((c) => selected.has(c.__uid));
     const cb = $("cb-all");
     cb.checked = all;
-    cb.indeterminate = some && !all;
+    cb.indeterminate = selected.size > 0 && !all;
   }
 
-  $("cb-all").addEventListener("change", (e) => pick.add(shownNow(), e.target.checked));
+  $("cb-all").addEventListener("change", (e) => {
+    const before = [...selected];
+    pick.add(filtered, e.target.checked);
+    // A choice made by hand is easily lost here, so it can come back.
+    if (e.target.checked && before.length) UI.toast("All of them selected", `You had ${plural(before.length, "startup", "startups")} ticked before.`, { label: `Back to ${before.length === 1 ? "that one" : `those ${before.length.toLocaleString("en")}`}`, run: () => { const had = new Set(before); pick.clear(); pick.add(companies.filter((c) => had.has(c.__uid))); } });
+  });
   pick.chooser($("btn-select"));
 
   // ── Toolbar ───────────────────────────────────────────────────────────────────
   function updateToolbar() {
     const n = selected.size;
     const label = $("sel-label");
-    if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString("en")), " selected");
-    else label.textContent = view === "list" ? "Select this page" : `Select the first ${Math.min(PER_PAGE, filtered.length) || PER_PAGE}`;
-    $("btn-select").disabled = Boolean(partial) || !filtered.length;
     const all = total();
+    if (n > 0) label.replaceChildren(h("b", {}, n.toLocaleString("en")), " selected");
+    else label.replaceChildren("Select ", ...(all > 1 ? ["all ", amount(all, passedHidden)] : [all === 1 ? "it" : "all"]));
+    $("btn-select").textContent = n > 0 ? "Change" : "or just some";
+    $("btn-select").disabled = Boolean(partial) || !filtered.length;
+    // The number is on the buttons already; what was hidden is worth a line.
+    $("count").classList.toggle("is-said", all !== null && !passedHidden);
     $("count").replaceChildren(...(all === null ? [`Searching ${partial.startups.toLocaleString("en")} startups…`] : [amount(all, passedHidden), ` ${all === 1 ? "startup" : "startups"}${passedHidden ? `, ${passedHidden.toLocaleString("en")} you passed on hidden` : ""}`]));
     $("cb-all").disabled = Boolean(partial);
     $("bar").classList.toggle("is-asked", asked() && $("found").hidden);
@@ -818,7 +829,9 @@
     $("btn-share").title = filtered.length > SHARE_MAX ? `A link holds up to ${SHARE_MAX} startups` : "Anyone with the link sees these startups";
     const hasData = !partial && (n > 0 || filtered.length > 0);
     $("btn-pipe").disabled = !hasData;
-    $("btn-export").disabled = !hasData;
+    $("btn-export").disabled = $("btn-tools").disabled = !hasData;
+    $("btn-tools").textContent = view !== "inbox" ? "Select, export" : n > 0 ? `Export ${n.toLocaleString("en")}` : "Export"; // the inbox has its boxes in the window
+    $("btn-export").replaceChildren(h("span", {}, "Export", ...(!hasData ? [] : n > 0 ? [` ${n.toLocaleString("en")} selected`] : filtered.length > 1 ? [" all ", amount(filtered.length, passedHidden)] : [])));
     const scope = n > 0 ? `${n.toLocaleString("en")} selected` : `all ${filtered.length.toLocaleString("en")} shown`;
     $("btn-pipe").title = `Send ${scope} to Google Sheets, Airtable, Notion or monday.com`;
     $("btn-export").title = `Excel, CSV, JSON or copy: ${scope}, with the columns you want`;
@@ -826,7 +839,7 @@
 
   // On a phone the downloads wait behind one button, so the startups come first.
   function showTools(open) { $("bar").classList.toggle("tools-open", open); $("btn-tools").setAttribute("aria-expanded", String(open)); }
-  $("btn-tools").addEventListener("click", () => showTools(!$("bar").classList.contains("tools-open")));
+  $("btn-tools").addEventListener("click", () => { if (view === "inbox") $("btn-export").click(); else showTools(!$("bar").classList.contains("tools-open")); });
 
   // ── "What do you back?" ─────────────────────────────────────────────────────
   // One tap instead of a form: a thesis with only sectors in it. The answer says
@@ -871,10 +884,16 @@
   }
 
   // ── Export ────────────────────────────────────────────────────────────────────
-  let justOne = null; // "Add to pipeline" on an open startup is about that one only
+  let these = null; // the pipeline window for a list of its own: one open startup, or what an export was about
+  function sendThese(list, what) {
+    these = { list, what };
+    $("btn-pipe").disabled = false;
+    $("btn-pipe").click();
+    $("pipe").addEventListener("close", () => { these = null; updateToolbar(); }, { once: true });
+  }
   // Ticked ones in the order of the list, then those the list doesn't show now.
   function exportData() {
-    if (justOne) return [justOne];
+    if (these) return these.list;
     if (!selected.size) return filtered;
     const here = filtered.filter((c) => selected.has(c.__uid)), shown = new Set(here);
     return [...here, ...companies.filter((c) => selected.has(c.__uid) && !shown.has(c))];
@@ -937,7 +956,8 @@
   const firstLine = (s) => { const t = String(s || "").replace(/\s+/g, " ").trim(), m = /^.{20,160}?[.!?](?=\s|$)/.exec(t); return m ? m[0] : t.length > 160 ? `${t.slice(0, 157).replace(/\s+\S*$/, "")}…` : t; };
   $("btn-export").addEventListener("click", () => window.Export.open({
     page: "startups", file: `startups-${fileLabel()}`, columns: COLUMNS, presets: PRESETS, people, ready: Whole.whole,
-    picked: selected.size ? exportData() : null, all: filtered,
+    picked: selected.size ? exportData() : null, all: filtered, pickThem: () => pick.start(),
+    send: { label: "send them to Google Sheets, Airtable, Notion or monday", run: (list) => sendThese(list, `${plural(list.length, "startup", "startups")}, one row each`) },
     line: (c) => [`${c.name}${c.country ? ` (${c.country})` : ""}`, [firstLine(c.description), c.website].filter(Boolean).join(" ")].filter(Boolean).join(": "),
     links: [["Only the websites", (c) => [c.website]], ["Only the founders’ LinkedIn pages", (c) => people(c).map((f) => f.linkedin)], ["Only the companies’ LinkedIn pages", (c) => [c.social?.linkedin]]],
   }));
@@ -984,7 +1004,7 @@
   // (a place picked on the globe, or a very long hand-made selection).
   function pushOptions(data) {
     const quote = (v) => `'${String(v).replace(/'/g, "'\\''")}'`;
-    if (justOne || onlyTicked || selected.size || mine || ids) return data.length <= 60 && data.every((c) => c.id) ? [`--ids=${quote(data.map((c) => c.id).join(","))}`] : null;
+    if (these || onlyTicked || selected.size || mine || ids) return data.length <= 60 && data.every((c) => c.id) ? [`--ids=${quote(data.map((c) => c.id).join(","))}`] : null;
     if (place) return null;
     const s = state();
     const out = [];
@@ -1072,7 +1092,7 @@
 
   function resetPipe() {
     const n = exportData().length;
-    $("pipe-sub").textContent = justOne ? `${justOne.name}, one row, with a “Pipeline stage” column to work from.` : selected.size
+    $("pipe-sub").textContent = these ? `${these.what}, with a “Pipeline stage” column to work from.` : selected.size
       ? `${plural(n, "selected startup", "selected startups")}, one row each, with a “Pipeline stage” column to work from.`
       : `${plural(n, "startup", "startups")} matching your filters, one row each, with a “Pipeline stage” column to work from. Tick cards first to send only those.`;
     $("pipe-steps").replaceChildren();
@@ -1510,7 +1530,7 @@
     $("results").hidden = view !== "list";
     $("inbox").hidden = view !== "inbox";
     $("list-tools").hidden = view === "globe";
-    if (view !== "inbox" && inbox) inbox.leave();
+    if (view !== "inbox" && inbox) { inbox.leave(); $("tools").prepend($("list-tools")); }
     if (view !== was) render(); else renderPager();
     if (view === "globe") {
       ensureGlobe().then(() => {

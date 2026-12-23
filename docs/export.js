@@ -94,7 +94,7 @@
   const keep = (page, value) => { try { localStorage.setItem(KEEP, JSON.stringify({ ...kept(), [page]: value })); } catch (_) { /* private window */ } };
   const everyone = (items, people) => items.flatMap((x) => { const list = people(x); return list.length ? list.map((p) => [x, p]) : [[x, null]]; });
 
-  // open({ page, file, noun, picked, all, columns, presets, people, ready, line, links })
+  // open({ page, file, noun, picked, all, columns, presets, people, ready, line, links, pickThem, send })
   function open(o) {
     const { h, download, menu } = root.UI;
     const [one, many] = o.noun || ["startup", "startups"];
@@ -115,9 +115,11 @@
 
     const press = (b, on) => b.setAttribute("aria-pressed", String(on));
     const button = (label, cls, run, attrs) => { const b = h("button", { type: "button", class: cls, ...attrs }, label); b.addEventListener("click", () => run(b)); return b; };
-    const seg = (id, label) => button(label, "seg", () => { which = id; draw(); }, { dataset: { which: id } });
-    const some = h("select", { class: "place-select", "aria-label": "How many" }, h("option", { value: "0" }, "All of them"), FIRST.filter((n) => n < o.all.length).map((n) => h("option", { value: String(n) }, `Only the first ${nf(n)}`)));
-    some.addEventListener("change", () => { first = Number(some.value); draw(); });
+    const seg = (id, label) => button(label, "seg", () => { which = id; first = 0; some.value = "0"; draw(); }, { dataset: { which: id } });
+    const some3 = o.picked && o.picked.length;
+    const step = (n, text) => h("h3", { class: "exp-step" }, h("i", { "aria-hidden": "true" }, String(n)), text);
+    const some = h("select", { class: "place-select", "aria-label": "How many" }, h("option", { value: "0" }, "or only the first…"), FIRST.filter((n) => n < o.all.length).map((n) => h("option", { value: String(n) }, `The first ${nf(n)}`)));
+    some.addEventListener("change", () => { first = Number(some.value); if (first) which = "all"; draw(); });
     const chips = [...presets.map(([id, label]) => button(label, "toggle", () => { preset = id; draw(); }, { dataset: { preset: id } })), button("My own", "toggle", () => { if (!own.size) own = new Set(chosen().map((c) => c[0])); preset = "own"; cols.open = true; draw(); }, { dataset: { preset: "own" } })];
     const boxes = new Map(o.columns.map(([name]) => {
       const b = h("input", { type: "checkbox", class: "cb" });
@@ -136,9 +138,9 @@
     const sub = h("p", { class: "pipe-sub" });
 
     const make = [
-      ["xlsx", "Excel", "Numbers too"], ["csv", "CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["json", "JSON", "For code"],
+      ["xlsx", "↓ Excel", "Numbers, Sheets too"], ["csv", "↓ CSV", "For any tool"], ["copy", "Copy", "Paste it anywhere"], ["json", "↓ JSON", "For code"],
     ].map(([id, label, note]) => {
-      const b = h("button", { type: "button", class: "pipe-tool", dataset: { as: id } }, h("b", {}, label), h("span", {}, note));
+      const b = h("button", { type: "button", class: `pipe-tool${id === "xlsx" ? " is-main" : ""}`, dataset: { as: id } }, h("b", {}, label), h("span", {}, note));
       b.addEventListener("click", () => (id === "copy" ? copyMenu(b) : run(b, () => file(id))));
       return b;
     });
@@ -187,9 +189,10 @@
     }
     function draw(quiet) {
       const list = items(), c = chosen(), r = rows(list).length;
-      dialog.querySelectorAll("[data-which]").forEach((b) => press(b, b.dataset.which === which));
+      dialog.querySelectorAll("[data-which]").forEach((b) => press(b, b.dataset.which === which && !first));
       dialog.querySelectorAll("[data-preset]").forEach((b) => press(b, b.dataset.preset === preset));
-      some.parentElement.hidden = which !== "all" || some.options.length < 2;
+      some.parentElement.hidden = some.options.length < 2;
+      some.classList.toggle("is-on", first > 0);
       const on = new Set(c.map((x) => x[0]));
       for (const [name, b] of boxes) b.checked = on.has(name);
       cols.querySelectorAll("[data-only]").forEach((l) => { l.hidden = !perPerson; });
@@ -205,15 +208,22 @@
     const dialog = h("dialog", { class: "pipe exp", "aria-labelledby": "exp-title" },
       button("✕", "pipe-x", () => dialog.close(), { "aria-label": "Close" }),
       h("h2", { id: "exp-title" }, "Export"), sub,
+      step(1, `Which ${many}?`),
       h("div", { class: "exp-row" },
-        o.picked && o.picked.length ? h("div", { class: "view-switch", role: "group", "aria-label": "Which" }, seg("picked", `${nf(o.picked.length)} selected`), seg("all", `All ${nf(o.all.length)} in this list`)) : null,
+        h("div", { class: "view-switch", role: "group", "aria-label": `Which ${many}` },
+          some3 ? seg("picked", `The ${nf(o.picked.length)} you selected`) : null,
+          seg("all", `All ${nf(o.all.length)} in this list`),
+          o.pickThem ? button(some3 ? "Select more" : "Let me pick", "seg", () => { dialog.close(); o.pickThem(); }, { dataset: { pick: "1" }, title: "Back to the list, to tick the ones you want" }) : null),
         h("label", { class: "exp-some" }, some)),
+      step(2, "Which columns?"),
       h("div", { class: "exp-row", role: "group", "aria-label": "Columns" }, chips),
       cols,
       o.people && h("label", { class: "exp-each" }, each, h("span", {}, "One row per founder", h("small", {}, "for a mail merge"))),
       look,
+      step(3, "Download or copy"),
       h("div", { class: "pipe-tools", role: "group", "aria-label": "Format" }, make),
-      said);
+      said,
+      o.send && h("p", { class: "exp-send" }, "Or ", button(o.send.label, "link-btn", () => { const list = items(); dialog.close(); o.send.run(list); })));
     dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
     dialog.addEventListener("close", () => dialog.remove());
     document.body.append(dialog);
@@ -234,6 +244,7 @@
     let set = new Set();
     try { set = new Set(JSON.parse(sessionStorage.getItem(KEY)) || []); } catch (_) { /* private window */ }
     let from = ""; // the box ticked last: Shift and a click take everything in between
+    let asked = false; // "Let me pick": the bar says what to do before anything is ticked
     let bar = null;
     const places = [].concat(o.results);
     const said = o.said || nf; // how the page writes the length of the list
@@ -257,7 +268,9 @@
     }
     const changed = () => { sync(); if (o.changed) o.changed(set.size); };
     const add = (items, on = true) => { for (const x of items) if (on) set.add(keyOf(x)); else set.delete(keyOf(x)); changed(); };
-    const clear = () => { set.clear(); from = ""; changed(); };
+    const clear = () => { set.clear(); from = ""; asked = false; changed(); };
+    // On a phone the boxes may be off the screen: go to them.
+    const start = () => { asked = true; drawBar(); const here = places.find((p) => p.offsetParent); if (here && matchMedia("(max-width: 900px)").matches) here.scrollIntoView({ block: "start" }); };
     const toggle = (item) => add([item], !set.has(keyOf(item)));
 
     for (const place of places) place.addEventListener("click", (e) => {
@@ -266,7 +279,7 @@
       if (!b) return;
       if (e.target !== b) {
         // Once something is ticked, the whole card is the box.
-        if (!set.size || e.target.closest("a, button, input, label, summary, select") || String(getSelection())) return;
+        if (!(set.size || asked) || e.target.closest("a, button, input, label, summary, select") || String(getSelection())) return;
         b.checked = !b.checked;
       }
       const key = b.dataset.key;
@@ -287,45 +300,51 @@
     function choices() {
       const list = o.list(), page = o.shown();
       return [
+        ...(set.size ? [] : [{ label: "I’ll tick them myself", note: "They stay ticked when you search or change lists", run: start }]),
         { label: o.shownAs ? o.shownAs() : "This page", note: count(page.length), run: () => add(page) },
         ...[100, 500].filter((n) => n < list.length && n > page.length).map((n) => ({ label: `The first ${n}`, note: "In the order you see", run: () => add(list.slice(0, n)) })),
         ...(list.length > page.length ? [{ label: "Everything in this list", note: count(list.length), run: () => add(list) }] : []),
         ...(set.size ? [{ label: "The others instead", note: "Swaps what is ticked and what is not", run: () => { const others = list.filter((x) => !set.has(keyOf(x))); add(list, false); add(others); } }, { label: "Nothing", run: clear }] : []),
-        ...(set.size ? [] : [{ label: "Tip: hold Shift", note: "Tick one, then another with Shift: all between are ticked", run: () => {} }]),
       ];
     }
     const chooser = (b) => b.addEventListener("click", () => menu(b, choices()));
 
     function drawBar() {
-      document.documentElement.classList.toggle("has-tray", set.size > 0);
-      if (!set.size || (o.waiting && o.waiting())) { if (bar) bar.remove(); bar = null; return; }
+      const picking = asked && !set.size;
+      document.documentElement.classList.toggle("has-tray", set.size > 0 || picking);
+      document.documentElement.classList.toggle("is-picking", picking);
+      if (!(set.size || picking) || (o.waiting && o.waiting())) { if (bar) bar.remove(); bar = null; return; }
       const rest = o.list().filter((x) => !set.has(keyOf(x))).length;
       const act = ({ label, run, cls }) => { const b = h("button", { type: "button", class: `btn btn-sm ${cls || ""}`, dataset: { act: label } }, label); b.addEventListener("click", () => run(b)); return b; };
       const away = set.size - o.list().filter((x) => set.has(keyOf(x))).length;
-      const next = h("div", { class: "tray", role: "region", "aria-label": "Selected" },
-        h("p", { role: "status" }, h("b", {}, nf(set.size)), " selected", away > 0 && h("small", {}, `${nf(away)} not in this list`)),
+      const next = picking ? h("div", { class: "tray tray-how", role: "region", "aria-label": "Selected" },
+        h("p", { role: "status" }, h("b", {}, `Tick the ${names()[1]} you want`), h("small", {}, "They stay ticked when you search or change lists.", h("span", { class: "with-keys" }, " Shift takes all in between."))),
+        h("div", { class: "tray-acts" }, act({ label: "✕", cls: "tray-x", run: clear }))) : h("div", { class: "tray", role: "region", "aria-label": "Selected" },
+        h("p", { role: "status" }, h("b", {}, nf(set.size)), " selected", away > 0 ? h("small", {}, `${nf(away)} from other lists`) : set.size < 4 && rest > 0 && h("small", { class: "tray-tip" }, "they stay while you search")),
         rest > 0 && h("span", { class: "tray-all" }, act({ label: `Select all ${said(o.list().length)}`, cls: "btn-link", run: () => add(o.list()) })),
         h("div", { class: "tray-acts" }, (o.actions || []).map(act), o.more && act({ label: "More", run: (b) => menu(b, o.more()) }), act({ label: "✕", cls: "tray-x", run: clear })));
-      next.querySelector(".tray-x").setAttribute("aria-label", "Clear the selection");
+      next.querySelector(".tray-x").setAttribute("aria-label", picking ? "Stop selecting" : "Clear the selection");
       if (bar) bar.replaceWith(next); else document.body.append(next);
       bar = next;
     }
-    return { set, box, sync, add, clear, toggle, choices, chooser, keyOf, picked };
+    return { set, box, sync, add, clear, start, toggle, choices, chooser, keyOf, picked };
   }
 
   // A page with one list: its tick boxes, "Select" and "Export".
   // list({ page, results, list, all, shown, key, noun, file, columns, ready, line, save, ... })
   function list(o) {
     const { $, toast } = root.UI;
-    const go = () => open({ ...o, noun: typeof o.noun === "function" ? o.noun() : o.noun, file: o.file(), columns: typeof o.columns === "function" ? o.columns() : o.columns, picked: pick.set.size ? pick.picked() : null, all: o.list() });
-    const pick = picker({ ...o, results: $("results"), actions: [
+    const go = () => open({ ...o, noun: typeof o.noun === "function" ? o.noun() : o.noun, file: o.file(), columns: typeof o.columns === "function" ? o.columns() : o.columns, picked: pick.set.size ? pick.picked() : null, all: o.list(), pickThem: () => pick.start() });
+    const pick = picker({ ...o, results: $("results"), changed: (n) => { name(); if (o.changed) o.changed(n); }, actions: [
       ...(o.save ? [{ label: "Save", run: () => { const n = o.save(pick.picked()); toast("Saved", `${nf(n)} on this device.`); } }] : []),
       { label: "Export", cls: "btn-ink", run: go },
     ] });
     $("btn-export").addEventListener("click", go);
     if ($("btn-select")) pick.chooser($("btn-select"));
     const sync = pick.sync;
-    return { ...pick, sync() { for (const id of ["btn-export", "btn-select"]) if ($(id)) $(id).disabled = !o.list().length && !pick.set.size; sync(); } };
+    // The button says what it takes: the whole list, or what is ticked.
+    function name() { const n = o.list().length, t = pick.set.size; $("btn-export").textContent = t ? `Export ${nf(t)} selected` : n > 1 ? `Export all ${nf(n)}` : "Export"; }
+    return { ...pick, sync() { for (const id of ["btn-export", "btn-select"]) if ($(id)) $(id).disabled = !o.list().length && !pick.set.size; name(); sync(); } };
   }
 
   return { table, csv, tsv, json, markdown, xlsx, everyone, open, picker, list };
