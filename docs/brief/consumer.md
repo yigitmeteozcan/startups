@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-23 01:42 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -34,15 +34,15 @@ Nothing new.
 - **ego** (United States): #87 on Hugging Face’s trending models: [ego-ai/Gemma-4-31B-Persona-Voice-GGUF](https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-ego)
 - **T3 Chat** (United States): +77 GitHub stars in 2 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
 - **Prana** (United States): started hiring on 2026-12-17, 5 open jobs. An AI primary care doctor in your pocket [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-prana)
-- **fal**: #687 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
+- **fal**: #688 on Hugging Face’s trending models: [fal/MiniMax-H3-Realism-People-LoRA](https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=villageglobal-fal)
 - **Arketa** (United States): 6 points on Hacker News for [The 2027 Software Development Lifecycle](https://news.ycombinator.com/item?id=50941892) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-arketa)
-- **Martian** (United States): #881 on Hugging Face’s trending datasets: [withmartian/routerbench](https://huggingface.co/datasets/withmartian/routerbench) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-martian)
+- **Martian** (United States): #882 on Hugging Face’s trending datasets: [withmartian/routerbench](https://huggingface.co/datasets/withmartian/routerbench) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-martian)
 - **Jinko** (France): started hiring on 2026-12-16, 2 open jobs. Travel Search & Booking Infrastructure for AI agents [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-jinko)
 - **Rainbow** (United States): npm downloads up 8% in a week, to 230,068: [@rainbow-me/rainbowkit](https://www.npmjs.com/package/@rainbow-me/rainbowkit) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rainbow)
-- **Simplify** (United States): +3 GitHub stars in 1 days for [SimplifyJobs/New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions): A collection of full time roles in SWE, Quant, and PM for new grads. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-simplify)
 - **ShapeScale** (United States): started hiring on 2026-12-19, 1 open jobs. 3D body scanner for clinics, med spas, and gyms. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-shapescale)
-- **AnythingLLM** (United States): +4 GitHub stars in 1 days for [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm): Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-anythingllm)
+- **Simplify** (United States): +3 GitHub stars in 1 days for [SimplifyJobs/New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions): A collection of full time roles in SWE, Quant, and PM for new grads. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-simplify)
 - **T3 Chat** (United States): npm downloads up 6% in a week, to 309,873: [@uploadthing/mime-types](https://www.npmjs.com/package/@uploadthing/mime-types) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
+- **Photoroom** (France): npm downloads up 32% in a week, to 12,943: [@photoroom/ui](https://www.npmjs.com/package/@photoroom/ui) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-photoroom)
 - And 9 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News

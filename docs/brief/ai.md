@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-23 01:42 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -37,7 +37,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## On the move this week (attention, not quality)
 
-- **OpenCode** (Canada): +3,994 GitHub stars in 11 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
+- **OpenCode** (Canada): +4,050 GitHub stars in 11 days for [anomalyco/blood](https://github.com/anomalyco/blood): A stupidly fast language for building anything. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **OpenCode** (Canada): 1074 points on Hacker News for [Goodbye Electron: Native desktop and web on Rune](https://news.ycombinator.com/item?id=50936753) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-opencode)
 - **Unsloth AI** (United States): #9 on Hugging Face’s trending models: [unsloth/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-unsloth-ai)
 - **Dexto** (United States): npm downloads up 1515% in a week, to 40,363: [@dexto/agent-management](https://www.npmjs.com/package/@dexto/agent-management) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-dexto)
@@ -49,7 +49,7 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Magnitude** (United States): #259 on Hugging Face’s trending models: [magnitudedev/Muse-Glimmer-1.5-30B-GGUF](https://huggingface.co/magnitudedev/Muse-Glimmer-1.5-30B-GGUF) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **Synapse Semiconductor** (United States): started hiring on 2026-12-16, 6 open jobs. New semiconductors that merge compute and vision [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-synapse-semiconductor)
 - **T3 Chat** (United States): +77 GitHub stars in 2 days for [pingdotgg/ts-rattle](https://github.com/pingdotgg/ts-rattle): An experiment to test Claude Opus 5.6: the TypeScript 7 compiler, rebuilt in Rattle [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-t3-chat)
-- And 101 more: https://yigitmeteozcan.github.io/startups/movers.html
+- And 105 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
 
@@ -65,11 +65,11 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 - **Project FlyGate**: 1st Place, NVIDIA Agentic AI Hackathon 2026 — Evidence-first agentic AI from drug discovery to pharmacovigilance. [website](https://flygate.kr/) · [project](https://github.com/Team-FlyGate/Project-FlyGate)
 - **BagiPanen**: 🌾 BagiPanen — 🏆 Grand Champion Indonesia Web3 Hackathon 2026. Tanpa ijon, tanpa tengkulak. Pendanaan modal tanam petani Indonesia di BNB Chain: escrow per musim, pencairan dua kunci (agen AI ERC-8004 + koperasi), bagi… [website](https://bagipanen.ai.id/) · [project](https://github.com/MrPrinceAli/bagipanen)
+- **CapacityBench**: CapacityBench evaluates whether agents can understand engineering tradeoffs, which matters for finding optimal config to cut idle GPU time and compute cost. Winner of Systems Track at 2026 Frontier AI Evals Hackathon [website](https://capacitybench.vercel.app/) · [project](https://github.com/leojqian/CapacityBench)
 - **Maverick**: Hands-free, camera-checked step guidance on smart glasses. 1st place, Worn hackathon. [project](https://github.com/jordanmahmood/Maverick)
 - **Scenar**: Winner — Best Use of AI at AppFusion. Android incident-reporting prototype with human-verified AI extraction and an offline-safe fallback. [website](https://ibrahimsalman.me/Projects/projects.html#scenar) · [project](https://github.com/Ibrahim2709-raaz/scenar)
 - **Lunar landing site nav**: NASA Space Apps 2026 Local Winner (Best Use of Data) — Interactive 3D lunar landing site evaluator with LRO LOLA DEM analysis, JPL Horizons ephemeris, rover route optimization, and Gemini AI. [website](https://theo7c.github.io/Lunar-landing-site-nav/) · [project](https://github.com/Theo7c/Lunar-landing-site-nav)
-- **Pursestrings**: 🏆 3rd place, AI Agents track, NEAR HACKATHON. AI agents that run a shop and a DAO bounty board on NEAR, where money only moves by rules a contract enforces. Chain Signatures, NEAR Intents, Sputnik DAO. Live on testnet. [website](https://www.pursestrings.site/) · [project](https://github.com/Abdul-Jimoh/pursestrings)
-- And 62 more: https://yigitmeteozcan.github.io/startups/projects.html
+- And 63 more: https://yigitmeteozcan.github.io/startups/projects.html
 
 ## Deadlines and hackathons in the next three weeks
 

@@ -1,6 +1,6 @@
 # Startup brief: Deep tech
 
-Updated 2026-12-23 01:42 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 01:56 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -41,12 +41,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 - **Constellation Space** (United States): started hiring on 2026-12-12, 4 open jobs. Physics-grounded autonomy for satellite link forecasts and fleet ops. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-constellation-space)
 - **Asteroid** (United States): +52 GitHub stars in 23 days for [asteroidai/headless-ops](https://github.com/asteroidai/headless-ops): Run your ops on Claude Code: webhooks, crons and skills [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-asteroid)
 - **Percepta Labs** (United States): 8 points on Hacker News for [Solving the New York Subway Challenge: How Percepta Broke a World Record](https://news.ycombinator.com/item?id=50921304) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=techstars-percepta-labs)
-- **Magnitude** (United States): +51 GitHub stars in 1 days for [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
+- **Magnitude** (United States): +55 GitHub stars in 1 days for [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude): Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple… [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-magnitude)
 - **SE3 Labs** (United States): #549 on Hugging Face’s trending datasets: [se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot](https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-se3-labs)
-- **EmbeDL** (Sweden): #403 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
+- **EmbeDL** (Sweden): #402 on Hugging Face’s trending apps: [embedl/hfviewer](https://huggingface.co/spaces/embedl/hfviewer) [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-embedl)
 - **Talos** (United States): started hiring on 2026-12-22, 2 open jobs. Predictive maintenance for critical grid infrastructure. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-talos)
 - **RMFG** (United States): started hiring on 2026-12-12, 2 open jobs. Advanced Contract MFG for fast moving hardware companies [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-rmfg)
-- **Kairox Systems** (United States): started hiring on 2026-12-10, 2 open jobs. Autonomous drones that fly and swim [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-kairox-systems)
+- **Cactus Compute** (United States): +4 GitHub stars in 1 days for [cactus-compute/cactus](https://github.com/cactus-compute/cactus): Sub-50mb agentic, voice and vision intelligence for consumer devices. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=yc-cactus-compute)
 - And 11 more: https://yigitmeteozcan.github.io/startups/movers.html
 
 ## Launched on Hacker News
