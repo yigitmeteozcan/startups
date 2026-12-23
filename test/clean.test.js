@@ -109,3 +109,9 @@ test('YC pages: profiles, founding year, partner, press and jobs', () => {
   applyYcPages([c], { acme: { ...pages.acme, checkedAt: '2026-11-01' } }, { now: NOW });
   assert.equal(c.openRoles, undefined);
 });
+
+test('a word typed twice is one word, a degree sign is one', () => {
+  assert.equal(cleanText('Building the the machine economy for for startups and and SMBs'), 'Building the machine economy for startups and SMBs');
+  assert.equal(cleanText('Stable at 4 &deg;C'), 'Stable at 4 °C');
+  assert.equal(cleanText('All that that says is to top up a A-team'), 'All that that says is to top up a A-team');
+});

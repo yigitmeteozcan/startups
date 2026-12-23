@@ -4,7 +4,7 @@
 
 const { COUNTRY_CODES } = require('./data/countries');
 
-const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', eacute: 'é', trade: '™', reg: '®', copy: '©', bull: '•', middot: '·', euro: '€', pound: '£', shy: '', zwnj: '' };
+const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', hellip: '…', eacute: 'é', trade: '™', reg: '®', copy: '©', bull: '•', middot: '·', euro: '€', pound: '£', deg: '°', times: '×', plusmn: '±', micro: 'µ', shy: '', zwnj: '' };
 
 function decodeEntities(s) {
   return s.replace(/&(?:#x([0-9a-f]{1,6})|#(\d{1,7})|([a-z]{2,8}));/gi, (all, hex, dec, name) => {
@@ -64,6 +64,7 @@ function cleanText(value) {
     .replace(/[\u00a0\u2000-\u200a\u202f\u3000]/g, ' ')
     .replace(/[\u200b\u2060\ufeff\u00ad]/g, '')
     .replace(/[ \t]{2,}/g, ' ')
+    .replace(/\b(the|and|a|an|to|for|of) \1(?= )/g, '$1') // "for the the machine economy"
     .replace(/ *\n */g, '\n')
     .replace(/\n{3,}/g, '\n\n')
     .replace(/\s*To view the company one-page summary,? click here\s*[-:]?\s*https?:\/\/\S+\s*$/i, '')
