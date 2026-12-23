@@ -1,6 +1,5 @@
 [
   {
-    "id": "cdl-9bio",
     "source": "cdl",
     "name": "9Bio",
     "description": "9Bio Therapeutics leverages its AI-guided structural biology platform to design tumour-specific, conditionally active cancer therapeutics. The platform stands out by modelling cancer-associated proteins under the unique biochemical conditions of the tumour microenvironment, which allows 9Bio to develop therapeutics with enhanced cancer specificity.",
@@ -32,11 +31,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-9bio",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "cdl-absco-therapeutics-abscotx",
     "source": "cdl",
     "name": "Absco Therapeutics (AbscoTx)",
     "description": "Absco Therapeutics (AbscoTx) has developed an image-guided, injectable intratumoral drug delivery platform designed to modify the tumor microenvironment and train the immune system to combat solid tumors, with an initial focus on cervical cancer due to promising clinical proof of concept with the lead API in that setting. The company uses a proprietary thermoresponsive polymer with an additive that enables real-time imaging for precise delivery.",
@@ -68,11 +67,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-absco-therapeutics-abscotx",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-accurolab",
     "source": "cdl",
     "name": "AccuroLab",
     "description": "AccuroLab has developed a service that acts as an intermediary between cellphone users and Trusted Health Organizations (THO) sources, which allows users to assess the accuracy of incoming text messages related to COVID-19.",
@@ -104,11 +103,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-accurolab",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-adam-aerospace",
     "source": "cdl",
     "name": "ADAM Aerospace",
     "description": "ADAM Aerospace provides a blockchain‑enabled data integrity platform that verifies and tracks data from source to use in real time across domains, even with intermittent connectivity.",
@@ -140,11 +139,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-adam-aerospace",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-amphitrite-sas",
     "source": "cdl",
     "name": "Amphitrite SAS",
     "description": "Amphitrite SAS (Amphitrite) integrates satellite and in‑situ data through deep-learning models to provide high-resolution, real‑time ocean forecasts.",
@@ -176,11 +175,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-amphitrite-sas",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-analytical-flavor-systems-inc",
     "source": "cdl",
     "name": "Analytical Flavor Systems, Inc.",
     "description": "Analytical Flavor Systems has built Gastrograph, an AI platform that models and predicts consumer preferences toward flavour, aroma, and texture. It sells access to the platform to food and beverage companies to aid in the optimization of existing products and development of new products.",
@@ -210,6 +209,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-analytical-flavor-systems-inc",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -219,7 +219,6 @@
     ]
   },
   {
-    "id": "cdl-angel-city-bio",
     "source": "cdl",
     "name": "Angel City Bio",
     "description": "Angel City Bio has developed a drug delivery system that conjugates therapeutic small molecules to bile acids, enabling targeted and repeated cycling between the liver and intestine. This orally administered platform is designed to treat Crohn's disease without the use of immunosuppressive agents, offering a safer alternative to existing injectable therapies, particularly for mild-to-moderate cases.",
@@ -251,11 +250,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-angel-city-bio",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-asteroid-mining-corporation",
     "source": "cdl",
     "name": "Asteroid Mining Corporation",
     "description": "Asteroid Mining Corporation (AMC) develops advanced robotic technologies designed for space exploration and industrial applications on Earth. Their first product, a hexapedal robot, can operate in hazardous and hard-to-reach environments, such as lunar terrains and industrial sites like shipyards. By creating technologies with immediate terrestrial applications, the venture aims to advance its long-term goal of making asteroid resource utilization economically viable.",
@@ -287,11 +286,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-asteroid-mining-corporation",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "cdl-astroteq-ai",
     "source": "cdl",
     "name": "Astroteq.ai",
     "description": "Astroteq.ai is revolutionizing earthquake forecasting with an AI-driven system that harnesses space technology as a multimodal data source. By integrating satellite imagery and cosmic ray data, this innovative solution delivers alerts up to 14 days in advance, which enables governments, businesses, and insurers to implement proactive strategies, significantly enhancing the protection of lives, infrastructure, and assets.",
@@ -323,11 +322,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-astroteq-ai",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-augment-biologics",
     "source": "cdl",
     "name": "Augment Biologics",
     "description": "Glycosylation, the attachment of sugar molecules to proteins, is a complex but critical process in drug development, as its variability can significantly affect the safety, efficacy, and stability of therapeutic proteins, making precise and consistent control a manufacturing challenge. Augment Biologics is a platform-enabled therapeutics company with a proprietary glycoengineering platform, GlycoTemplating, that genetically encodes glycosylation, transforming glycoengineering from a manufacturing challenge to a drug design opportunity.",
@@ -367,17 +366,16 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-augment-biologics",
     "country": "United States",
     "alsoIn": [
       "sosv"
     ],
     "sameAs": [
       "sosv-augment-biologics"
-    ],
-    "foundersFrom": "sosv-augment-biologics"
+    ]
   },
   {
-    "id": "cdl-bioxplor",
     "source": "cdl",
     "name": "BioXplor",
     "description": "BioXplor is developing an AI and network-based drug discovery platform for prioritization of drug combinations for complex diseases for pharma and biotech. The platform prioritises single assets or entire drug pipelines, with a unique safety and efficacy based prioritization model for multiple drug targets and drug combination candidates. In response to the pandemic, BioXplor is positioning the platform for antiviral and anti-inflammatory COVID-19 drug combinations, and is leveraging this to build a pipeline of biotech and academic partners and clients.",
@@ -407,11 +405,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-bioxplor",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-blue-cubed",
     "source": "cdl",
     "name": "Blue Cubed",
     "description": "Blue Cubed is working to solve the broadband satellite inter-connectivity problem for the growing small satellite market by providing a gigabit class low SWaP optical communications terminal (OCT) that is self-contained and easy to integrate. Blue Cubed’s Cobalt OCT provides “Ethernet like” connectivity between satellites in a small form-factor without the painful international licensing requirements required of radio frequency systems (RF).",
@@ -443,11 +441,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-blue-cubed",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-cambrian-works-inc",
     "source": "cdl",
     "name": "Cambrian Works Inc.",
     "description": "Cambrian Works has developed a software suite to manage networking, communication links, and emulation of space systems (i.e., digital twins) for in-space communications and data relay at scale. Cambrian’s focus on space-to-space links allows fast, efficient tour and network management that can be delivered as software only or in their edge-computer and router hardware supporting both optical and RF crosslinks.",
@@ -479,11 +477,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-cambrian-works-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-canadian-strategic-missions-corporation",
     "source": "cdl",
     "name": "Canadian Strategic Missions Corporation",
     "description": "Canadian Strategic Missions Corporation (CSMC) is a space and defence company focused on the development of transportable nuclear reactors for remote and extreme environments.",
@@ -515,11 +513,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-canadian-strategic-missions-corporation",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "cdl-captura",
     "source": "cdl",
     "name": "Captura",
     "description": "Captura provides a scalable, low-cost direct ocean capture (DOC) carbon removal solution that produces a measurable stream of CO2 for sequestration with only seawater and renewable energy. This process requires no external additives, produces no byproducts, requires no freshwater, has a minimal land footprint, and can operate with intermittent power. The technology has been fully demonstrated at a 100-tonne scale since November 2023, and Captura is deploying a 1,000-tonne system in Q1 2025.",
@@ -551,11 +549,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-captura",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-cime-therapeutics",
     "source": "cdl",
     "name": "Cime Therapeutics",
     "description": "Cime Therapeutics has built an automated compound synthesis platform that combines multi-step chemistry, direct-to-biology screening, and AI/ML integration to accelerate medicinal chemistry. Drug discovery often relies on slower, often manual, individual contributions, where only 50-100 final compounds are prepared per person per year. More modern technologies, such as nano-scale chemistry, enable faster final compound synthesis, but are limited to single-step transformations, and applications of this in direct-to-biology are limited by scaling issues in the screening stage.",
@@ -587,11 +585,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-cime-therapeutics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-cloverleaf-bio",
     "source": "cdl",
     "name": "Cloverleaf Bio",
     "description": "Cloverleaf Bio has designed and engineered \"trojan horse tRNAs\" that can inhibit over 25 tRNA-modifying enzymes, aiming to create highly potent and targeted cancer therapeutics, beginning with hepatocellular carcinoma (HCC). The venture’s innovation enhances therapeutic efficacy in addition to reducing the likelihood of resistance, which is currently commonly developed by cancer patients within 1-2 years of treatment.",
@@ -623,11 +621,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-cloverleaf-bio",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-cogwear-llc",
     "source": "cdl",
     "name": "Cogwear LLC",
     "description": "Cogwear has invented a novel electroencephalogram (EEG) device that is mobile, wearable, and affordable. This device produces high-signal quality and allows for continuous monitoring of an individual’s brain activity as well as the identification of specific biomarkers of individual behaviors in various settings.",
@@ -657,11 +655,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-cogwear-llc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-crowdless",
     "source": "cdl",
     "name": "Crowdless",
     "description": "Crowdless is a mobile app which helps people avoid queues and crowds. We provide real-time and predicted information on how busy venues are so that people can save time by shopping at the least busy hours, therefore helping the public to meet the social distancing standards during COVID-19 whilst allowing commercial partners to reduce the amount of time stores are over capacity.",
@@ -693,11 +691,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-crowdless",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-diffraqtion",
     "source": "cdl",
     "name": "Diffraqtion",
     "description": "Diffraqtion is an MIT & UMD spinout that develops a novel Visual Processing and Sensing Unit combining diffractive optics with an optical neural network to overcome the limitations of conventional imaging. The venture addresses the critical challenges of low resolution and slow processing by leveraging quantum information theory to extract enhanced data from each photon. Current imaging systems are constrained by slow AI inference and limited resolution, hindering applications such as satellite detection and high-speed vision at the edge.",
@@ -729,11 +727,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-diffraqtion",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-dorinano-inc",
     "source": "cdl",
     "name": "DoriNano, Inc.",
     "description": "DoriNano has developed a method to precisely space multiple different biological payloads at the nanoscale on a delivery vehicle (DNA Origami). Preclinical evidence from the DoriNano team demonstrates that nanoscale difference in the spacing of payloads impacts receptor binding affinity and downstream activity, leading to enhanced immune responses while reducing required dosages by 10-100 fold compared to traditional methods and opening up an entirely new modality for tuning drug efficacy.",
@@ -765,11 +763,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-dorinano-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-dub-therapeutics",
     "source": "cdl",
     "name": "DUB Therapeutics",
     "description": "DUB Therapeutics, DUB Tx, is a biotech startup that has developed an innovative approach for tissue regeneration as a solution for diseases of scarring. DUB Tx has unlocked the potential for autologous tissue regeneration using anti-fibrotic self-delivering siRNA, sdRNA, technology.",
@@ -801,11 +799,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-dub-therapeutics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-dynamik-therapies",
     "source": "cdl",
     "name": "Dynamik Therapies",
     "description": "Dynamik Therapies is a biotechnology company developing a new type of targeted medicine that uses light and nanotechnology to treat cancer more precisely and less invasively. The company is tackling the problem that many cancers, such as those in the mouth and throat, are still treated with surgery, chemotherapy, or radiation, options that can leave patients with lasting side effects, high costs, and a high risk of the disease coming back.",
@@ -837,11 +835,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-dynamik-therapies",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "cdl-eggxyt",
     "source": "cdl",
     "name": "eggXYt",
     "description": "eggXYt’s CRISPR-based technology makes it possible to identify the sex of eggs before they hatch, allowing 7 billion male layer chicken eggs to be redirected to the egg market each year. eggXYt is working with leading egg producers to introduce ethical eggs that eliminate the process of sexing and the disposal of male chicks.",
@@ -871,6 +869,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-eggxyt",
     "country": "Israel",
     "alsoIn": [
       "eic"
@@ -890,7 +889,6 @@
     ]
   },
   {
-    "id": "cdl-eigen-therapeutics",
     "source": "cdl",
     "name": "Eigen Therapeutics",
     "description": "Eigen Therapeutics specializes in developing \"priming therapies\" that upregulate specific antigens in cancer cells to improve the effectiveness of antigen-directed treatments (e.g., ADCs; antibody-drug conjugates). The problem being solved is tumor heterogeneity. Antigen-directed cancer therapies, ADCs and radioligand therapies (RLTs), sometimes fail in patients due to the heterogeneous expression of the target that they're designed to bind.",
@@ -922,11 +920,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-eigen-therapeutics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-en-carta",
     "source": "cdl",
     "name": "En Carta",
     "description": "En Carta is developing a rapid and reliable test for COVID-19. The test is paper-based and seeks to address the dual problem of short supplies for traditional testing methods and the high cost of these tests. The initial technology was validated in 2019 with the Zika virus and is now being adapted to COVID-19.",
@@ -958,11 +956,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-en-carta",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-endeavor-composites-inc-endeavorcomposites-com",
     "source": "cdl",
     "name": "Endeavor Composites Inc.",
     "description": "Endeavour Composites makes high‑performance nonwoven materials with a proprietary machine that delivers woven‑like strength at a fraction of the cost and time for space, defence, automotive, and marine OEMs.",
@@ -994,6 +992,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-endeavor-composites-inc-endeavorcomposites-com",
     "country": "",
     "alsoIn": [],
     "sameAs": [
@@ -1001,7 +1000,6 @@
     ]
   },
   {
-    "id": "cdl-epicure-therapeutics-inc",
     "source": "cdl",
     "name": "Epicure Therapeutics, Inc.",
     "description": "EpiCure Therapeutics is building circuit selective adeno-associated virus (AAV) gene therapies and optimized expression systems to cure epilepsies, with an initial focus on Dravet syndrome. The venture uses its vectors to only target the brain circuit involved in the disease pathogenesis, enabling more precise and effective treatment. The delivery of full SCN1A gene supplementation offers enhanced efficacy and safety, particularly for patients with missense mutations, compared to competitors' upregulation approaches.",
@@ -1033,11 +1031,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-epicure-therapeutics-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-epistemic-ai",
     "source": "cdl",
     "name": "Epistemic AI",
     "description": "Epistemic AI is a platform that powers AI- and NLP-based applications in pharmaceuticals by merging and summarizing knowledge from multiple public and proprietary sources and providing explainable insights for an optimal data-driven decision-making process. Epistemic AI’s first application allows biopharmaceutical companies and regulators to collect, characterize, and evaluate sources of safety sentinels and signals for drug-safety monitoring.",
@@ -1067,11 +1065,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-epistemic-ai",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-epitome-therapeutics-flexco",
     "source": "cdl",
     "name": "Epitome Therapeutics FlexCo",
     "description": "Epitome Therapeutics is developing a CRISPR-based platform that modulates gene activity without altering underlying DNA. It addresses diseases caused by insufficient expression of functional genes, where traditional therapies cannot properly restore gene levels due to short-lived gene activation, insufficient protein expression, and/or limited control of gene expression. The venture’s platform, CADENCE, offers precise, tunable activation that allows control over the magnitude and duration of gene expression.",
@@ -1103,11 +1101,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-epitome-therapeutics-flexco",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-ernest-pharmaceuticals",
     "source": "cdl",
     "name": "Ernest Pharmaceuticals",
     "description": "Ernest Pharmaceuticals has engineered a patented Bacterial Intracellular Delivery vector (BacID) that can produce and deliver biological drugs specifically to solid tumor cells. They have developed two bacterial therapies: 1) EBT-002 with a focus on heterogeneous tumors without biomarkers, such as liver cancer and 2) EBT-305, an immune strategy for ICI-resistant tumors. Both therapies are in preclinical development, with proof of concept in mice.",
@@ -1139,11 +1137,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-ernest-pharmaceuticals",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-fakespot",
     "source": "cdl",
     "name": "Fakespot",
     "description": "Fakespot makes online information reliable and trustworthy for consumers and businesses with an ML algorithm trained on more than 2.2 billion reviews. Fakespot allows users to copy and paste a URL from sites like Amazon, Yelp, TripAdvisor, and the Apple App Store, or download their browser extension, to check the authenticity of reviews and make more informed purchasing decisions.",
@@ -1184,17 +1182,16 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-fakespot",
     "country": "United States",
     "alsoIn": [
       "500"
     ],
     "sameAs": [
       "500-fakespot"
-    ],
-    "foundersFrom": "500-fakespot"
+    ]
   },
   {
-    "id": "cdl-falcondale",
     "source": "cdl",
     "name": "Falcondale",
     "description": "Falcondale offers a quantum software-as-a-service (QSaaS) solution for the finance sector. It focuses on enhancing quantum machine learning (QML) models for improved fraud detection and credit scoring. The solutions help banks, fintechs, and neobanks better screen applicants and create tailored financial products without requiring in-depth expertise in the quantum domain.",
@@ -1226,11 +1223,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-falcondale",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-finqbit",
     "source": "cdl",
     "name": "finQbit",
     "description": "finQbit’s market risk modelling platform uses GPUs and quantum computing to enable quantitative analysts without quantum computing expertise to create models as they would on classical computers. More than $5T USD is traded daily on the OTC derivatives market, so every percent of accuracy improvement matters. However, market risk management involves complex simulation challenges, which classical computing struggles to handle. finQbit develops more optimal algorithms and can train risk models 10x faster than competitors.",
@@ -1262,6 +1259,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-finqbit",
     "country": "Poland",
     "alsoIn": [
       "techstars"
@@ -1275,7 +1273,6 @@
     "contactEmail": "contact@finqbit.tech"
   },
   {
-    "id": "cdl-fireswarm-solutions-inc-fireswarmsolutions-com-2",
     "source": "cdl",
     "name": "FireSwarm Solutions Inc.",
     "description": "FireSwarm Solutions™ delivers a dual-use automated aerial fire suppression and logistics platform, combining ultra-heavy-lift technology and advanced automation to provide fast, efficient wildfire and defence logistics.",
@@ -1307,6 +1304,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-fireswarm-solutions-inc-fireswarmsolutions-com-2",
     "country": "",
     "alsoIn": [],
     "sameAs": [
@@ -1314,7 +1312,6 @@
     ]
   },
   {
-    "id": "cdl-focai-bio",
     "source": "cdl",
     "name": "Focai Bio",
     "description": "Focai Bio is a biotechnology firm that integrates experimental spatial measurement techniques with AI-driven analytics to assess drug distribution and targeting at the single-cell level within intact complex tissues. Focusing on radiopharmaceuticals which deliver radiation in physical proximity to their target, they predict and quantify therapeutic delivery and distribution more precisely and earlier in the drug development pipeline.",
@@ -1346,11 +1343,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-focai-bio",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-gigablue",
     "source": "cdl",
     "name": "Gigablue",
     "description": "Gigablue’s marine carbon dioxide removal (mCDR) technology marks a significant breakthrough in combating climate change. By utilizing geo-targeted particles, Gigablue stimulates phytoplankton growth for effective carbon fixation, while its controlled gravity core ensures responsible deep ocean sequestration. This process ensures that the carbon is sequestered for thousands of years, contributing to global carbon reduction goals in a scalable and environmentally friendly manner.",
@@ -1382,6 +1379,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-gigablue",
     "country": "Israel",
     "alsoIn": [
       "plugandplay"
@@ -1393,7 +1391,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "cdl-gradient-ascent",
     "source": "cdl",
     "name": "Gradient Ascent",
     "description": "Gradient Ascent’s first product “Greeter” is a health and safety solution to improve compliance outcomes, such as wearing personal protective equipment (PPE), social distancing, etc. It uses computer vision and artificial intelligence to monitor compliance and issue an audio-visual alert when an individual is not wearing any PPE or notify security staff.",
@@ -1425,11 +1422,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-gradient-ascent",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-grapheal",
     "source": "cdl",
     "name": "GRAPHEAL",
     "description": "Grapheal is a Medtech company focusing on electronic biosensors and wearables coupled to IoT and mobile technologies; producing high-quality sensing thin-films with Graphene-on-Insulator semiconducting layers that can be part of ultra-sensitive biosensors. The COVID-19 sanitary crisis has revealed the urgent need for low-cost and reliable diagnostic tools for rapid on-site screening of passengers. Grapheal is proposing a disposable low-cost and rapid diagnostic tests enabling multi-strain screening in saliva with an antibody-sensitized sensor coupled to a smartphone app.",
@@ -1461,6 +1458,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-grapheal",
     "country": "France",
     "alsoIn": [
       "eic"
@@ -1498,7 +1496,6 @@
     ]
   },
   {
-    "id": "cdl-gray-oncology-solutions",
     "source": "cdl",
     "name": "Gray Oncology Solutions",
     "description": "Gray Oncology Solutions helps oncology centers optimize resource allocation to reach their maximum treatment capacity at a high quality of care. The venture is developing AI-guided algorithms to create a virtual model of a customer’s oncology center, from which the customers can predict the distribution of new patient arrivals, the time required to treat those patients, and perform advance scheduling – all of which can help reduce the impact of the COVID-19 pandemic, since the capacity issues at healthcare systems have been exacerbated.",
@@ -1528,11 +1525,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-gray-oncology-solutions",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-humane-genomics",
     "source": "cdl",
     "name": "Humane Genomics",
     "description": "Humane Genomics is developing oncolytic viruses with a modular synthetic biology platform to create targeted cancer therapies for oncologists and patients. Their key differentiation lies in overcoming the traditional tradeoff between therapeutic potency and selectivity in oncolytic viruses by employing a novel two-factor authentication mechanism for selectivity (cancer-specific receptors for honing, cancer-specific proteins for activation). They maximize efficiency by using a lytic RNA virus.",
@@ -1581,6 +1578,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-humane-genomics",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -1594,7 +1592,6 @@
     "contactEmail": "info@humanegenomics.com"
   },
   {
-    "id": "cdl-hutano-diagnostics",
     "source": "cdl",
     "name": "Hutano Diagnostics",
     "description": "Hutano Diagnostics is developing MediLego LFD, a rapid lateral flow device for COVID-19 that is based on proprietary aptamers (SOMAmers) that detect SARS-CoV-2 ten minutes after a saliva test or nasal/throat swab. The test will be used in conjunction with a smartphone, cloud database and Bluetooth to automate result interpretation, data collection and contact tracing.",
@@ -1626,11 +1623,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-hutano-diagnostics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-hyperios-formerly-ensemble-space-labs",
     "source": "cdl",
     "name": "Hyperios (formerly Ensemble Space Labs)",
     "description": "Hyperios is building a software platform that fuses distributed sensor data to mitigate natural and adversarial threats in space. The existing approach of relying on a small number of exquisite assets (radars and telescopes) is insufficient for the emerging space threats (VLEO proliferation, ASAT and ballistic weapons, natural impacts). Hyperios’ platform seamlessly integrates multimodal sensor data from extensive sensor networks, increasing the number of observations by orders of magnitude and thereby delivering a robust system to detect and address threats in space.",
@@ -1662,6 +1659,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-hyperios-formerly-ensemble-space-labs",
     "formerNames": [
       "Ensemble Space Labs"
     ],
@@ -1669,7 +1667,6 @@
     "alsoIn": []
   },
   {
-    "id": "cdl-icarus-robotics-corporation",
     "source": "cdl",
     "name": "Icarus Robotics Corporation",
     "description": "Icarus Robotics is a company that develops the first space-native robotic manipulation platform, integrating advanced tactile sensing, stereo vision, and haptic feedback into dual-arm mobile robots for teleoperation from Earth. The venture addresses the critical labor bottleneck on commercial space stations by replacing expensive astronaut labor with precision robotic operations, avoiding the limitations of systems adapted from terrestrial applications.",
@@ -1712,17 +1709,16 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-icarus-robotics-corporation",
     "country": "United States",
     "alsoIn": [
       "ef"
     ],
     "sameAs": [
       "ef-icarus-robotics-corporation"
-    ],
-    "foundersFrom": "ef-icarus-robotics-corporation"
+    ]
   },
   {
-    "id": "cdl-ilara-health",
     "source": "cdl",
     "name": "Ilara Health",
     "description": "Ilara Health (Ilara) is a secure digital platform (web/mobile app) that brings diagnostic support and essential tests to small medical providers across peri-urban sub-Saharan Africa who currently are unable to access these basic life-saving tools. It offers flexible financing (pay as you go) to make this tech affordable to providers in low-resource settings. Its ‘COVID-19 readiness package’ for symptom checking will help identify patients who are most susceptible to serious COVID-19 complications and can play a crucial role in patient triage at the primary care level.",
@@ -1754,11 +1750,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-ilara-health",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-infinityq-technology",
     "source": "cdl",
     "name": "infinityQ Technology",
     "description": "InfinityQ is building a quantum-inspired technology optimization platform for global supply chain management, a market that is projected to exceed $42B USD by 2026. Modern supply chains involve numerous suppliers, distributors, and logistics providers, which produce large and complex datasets that classical solvers cannot process efficiently. InfinityQ’s technology can tackle these complex optimization problems up to 1K times faster than conventional tools.",
@@ -1790,11 +1786,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-infinityq-technology",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-inspacepropulsion-technologies",
     "source": "cdl",
     "name": "InSpacePropulsion Technologies",
     "description": "ISPTech revolutionizes the spacecraft market with affordable, quickly available and high-performing propulsion solutions for every spacecraft. As spin-off from the German Aerospace Center ISPTech leverages more than 10 years of R&D to pioneer a new era of space mobility.",
@@ -1826,11 +1822,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-inspacepropulsion-technologies",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-intella",
     "source": "cdl",
     "name": "Intella",
     "description": "Intella has developed Mercury, a cloud-based satellite health monitoring platform that provides automated early anomaly detection and instantaneous root-cause analysis using unsupervised machine learning. The platform addresses the challenge of managing increasingly large satellite constellations where manual monitoring leads to high false alarm rates and expensive downtimes. Mercury reduces anomaly investigation time by up to 75%, cuts human-made false alarms by 60%, and saves an estimated €167k per satellite annually.",
@@ -1862,11 +1858,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-intella",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-isentroniq",
     "source": "cdl",
     "name": "Isentroniq",
     "description": "Isentroniq is developing advanced cryogenic wiring solutions that enable scalable quantum computing. Current wiring architectures generate heat and bulk that make large-scale quantum computers 100 times too expensive and impractical. By enabling a 1000× increase in qubit density within a cryostat, the plug-and-play modular design removes a critical bottleneck to building commercially viable quantum processors.",
@@ -1898,6 +1894,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-isentroniq",
     "country": "France",
     "alsoIn": [],
     "rounds": [
@@ -1926,7 +1923,6 @@
     }
   },
   {
-    "id": "cdl-juno-propulsion-inc",
     "source": "cdl",
     "name": "Juno Propulsion Inc.",
     "description": "Juno Propulsion develops in-space thrusters for satellite manufacturers, utilizing rotating detonation combustion (RDC) technology to enhance propulsion efficiency for orbit raising, station-keeping, and orbital maneuvering. This use of RDC technology improves fuel efficiency, extends the mission lifetime, ensures safety, and enables the ability to carry up to double the cargo payloads compared to existing propulsion solutions.",
@@ -1966,6 +1962,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-juno-propulsion-inc",
     "country": "United States",
     "alsoIn": [
       "sosv"
@@ -1994,7 +1991,6 @@
     ]
   },
   {
-    "id": "cdl-ka-imaging",
     "source": "cdl",
     "name": "KA Imaging",
     "description": "KA Imaging’s Reveal R 35C is an X‑ray detector that captures everything in one exposure, enabling real‑time material identification.",
@@ -2026,11 +2022,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-ka-imaging",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-leap",
     "source": "cdl",
     "name": "LEAP",
     "description": "LEAP is an aerospace company transforming space logistics with rapid-response, mass producible launch solutions designed to eliminate bottlenecks in space access. Leveraging proprietary propulsion technology and modern manufacturing techniques, LEAP delivers scalable and cost-effective launch solutions for national security, commercial payload deployment, and global point-to-point logistics applications.",
@@ -2062,11 +2058,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-leap",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-linq-photonics",
     "source": "cdl",
     "name": "Linq Photonics",
     "description": "Linq Photonics develops photonic integrated circuits (PICs) and modules that replace complex free-space optics and enable scalable, stable optical control across communications, sensing, computing, and other photonics-driven markets. As our initial beachhead, we focus on PIC-based optical control stacks for quantum computing platforms, providing integrated solutions for precise modulation, routing, and delivery of light to qubit systems.",
@@ -2098,11 +2094,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-linq-photonics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-lisen-imprinting-diagnostics",
     "source": "cdl",
     "name": "Lisen Imprinting Diagnostics",
     "description": "Lisen Imprinting Diagnostics is a cancer diagnostics company developing the QCIGISH Test & Platform, a molecular diagnostic test that detects cancer at its earliest stages using a Loss of Imprinting Biomarker and AI modeling. The company is tackling the problem of indeterminate or ambiguous tumor biopsies, an issue that affects up to 40% of U.S. biopsies each year, leading to unnecessary procedures, delayed treatment, and billions in wasted healthcare spending.",
@@ -2134,11 +2130,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-lisen-imprinting-diagnostics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-lncrna-therapeutics",
     "source": "cdl",
     "name": "LncRNA Therapeutics",
     "description": "Long coding RNA (lncRNAs) regulate cellular function by uniquely interacting with cellular machinery based on their size, shape, and sequence, serving as the cell’s natural equivalent of small molecule drugs. LncRNA Therapeutics has developed technology that mines cells to identify functional lncRNAs and transforms them into therapeutics by engineering the molecules through various chemical and sequence modifications. The venture aims to leverage their technology to first treat acute inflammation, beginning with diseases caused by elevated IL-1beta (i.e. atherothrombosis).",
@@ -2170,11 +2166,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-lncrna-therapeutics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-lodestar-space",
     "source": "cdl",
     "name": "Lodestar Space",
     "description": "Lodestar is addressing security threats in orbit with robotic capability, built for universal interaction with cooperative and uncooperative space assets. Fully platform agnostic to give maximum choice to allied warfighters, their hardware and software products augment heritage spacecraft to operate autonomously in denied environments, giving operators dexterity in dealing with unseen orbital threats and associated countermeasures.",
@@ -2206,6 +2202,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-lodestar-space",
     "country": "United Kingdom",
     "alsoIn": [],
     "rounds": [
@@ -2226,7 +2223,6 @@
     ]
   },
   {
-    "id": "cdl-lodge-systems",
     "source": "cdl",
     "name": "Lodge Systems",
     "description": "Lodge Systems uses robotics, design software, and automated pressing to turn North American timber into high performance laminates that replace metals and composites, delivering flight ready parts in 7 to 14 days.",
@@ -2258,11 +2254,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-lodge-systems",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-lumii",
     "source": "cdl",
     "name": "Lumii",
     "description": "Lumii enables standard printing presses to produce overt security features with 3D depth, animation, and color-shifting effects utilizing standard media and ink. Their security solution is more resistant to tampering than existing alternatives (holograms) and can be achieved at half the cost.",
@@ -2292,11 +2288,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-lumii",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-luminesense",
     "source": "cdl",
     "name": "LumineSense",
     "description": "LumineSense is designing a rapid autonomous ultraviolet (UV) disinfection system for confined, high traffic public spaces. Applying liquid disinfectants in high traffic places such as elevators, classrooms and hospitals is either impractical or excessively laborious. The LumineSense light source will beam-form and include sensors to guarantee sufficient UV dosage, ensuring fast and effective disinfection.",
@@ -2328,11 +2324,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-luminesense",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-lumisync",
     "source": "cdl",
     "name": "LumiSync",
     "description": "LumiSync develops photonic oscillators that enable fast and energy-efficient data synchronization for industries like telecom, aerospace, and defense. It’s based on integrated photonic technology which removes physical limitations allowing data to be synchronized 1000x faster with an energy consumption reduced by 1000x compared to traditional electronic solutions.",
@@ -2364,11 +2360,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-lumisync",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-m2jn",
     "source": "cdl",
     "name": "M2JN",
     "description": "M2JN has developed a non-invasive chip sensor that can be embedded in a non-invasive IoT medical device; allowing continuous measurement of the tissue health to provide information on respiratory distress episodes. M2JN’s proprietary sensor provides clinicians with real-time and predictive information on disease deterioration, improves patient outcome and reduces related care costs.",
@@ -2400,11 +2396,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-m2jn",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-mapneuro-inc",
     "source": "cdl",
     "name": "MapNeuro, Inc.",
     "description": "MapNeuro uses molecular methods to generate brain-wide maps of neuronal connectivity and gene expression at the cellular level. MapNeuro is now using these technologies to build a new in-vivo discovery platform for neurodegenerative and psychiatric disease.",
@@ -2434,11 +2430,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-mapneuro-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-marble-imaging-ag",
     "source": "cdl",
     "name": "Marble Imaging AG",
     "description": "Marble Imaging develops very high-resolution Earth Observation satellites to provide scalable environmental and security monitoring solutions. With its proprietary satellite constellation and unique spectral capabilities, including short wave infrared satellite imagery, the venture aims to address the growing European need for accessible, high-quality EO data, supporting industries, governments, and institutions in sustainability and security efforts.",
@@ -2470,6 +2466,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-marble-imaging-ag",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -2519,7 +2516,6 @@
     ]
   },
   {
-    "id": "cdl-memotext",
     "source": "cdl",
     "name": "MEMOTEXT",
     "description": "MEMOTEXT is a patient engagement technology platform and consulting company, currently building RapidResponse, a digital communication tool that automates outreach, screening, and mental health follow-ups for students and teachers. MEMOTEXT has built over 35 different custom patient engagement solutions for clients including McKesson, SE Health, CAMH, GSC, Johns Hopkins, Novartis and others, and is applying their expertise to help address the COVID crisis.",
@@ -2551,11 +2547,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-memotext",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-metabolic-insights",
     "source": "cdl",
     "name": "Metabolic Insights",
     "description": "Metabolic Insights has developed a point-of-care device that analyzes saliva and other body fluids for peptides (and thus health-related bio-markers) in under 10 minutes. As a response to COVID-19, Metabolic Insights is repurposing its current salivary insulin device to detect the SARS-CoV-2 spike protein in saliva, which could then be used in many situations such as performing daily screening by physicians, pharmacies, employers, or airports, as well as for at-home diagnosis.",
@@ -2587,11 +2583,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-metabolic-insights",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-methys-dx",
     "source": "cdl",
     "name": "METHYS DX",
     "description": "METHYS Dx is a deeptech company developing advanced non-invasive molecular diagnostic tests to monitor cancer progression in real time. Using digital PCR and proprietary DNA methylation biomarkers, its technology enables rapid, affordable, and precise tracking of tumor dynamics without requiring tissue biopsies or complex sequencing. The company’s lead assay, M-Detect* (for research use only), supports monitoring in advanced cancers, while the upcoming Onco-Me test aims to extend this capability to early-stage disease.",
@@ -2623,11 +2619,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-methys-dx",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-moon-photonics",
     "source": "cdl",
     "name": "Moon Photonics",
     "description": "Moon Photonics develops next-generation infrared photodetectors for quantum photonics applications including QKD, quantum sensing, and quantum computing. Current InGaAs-based detectors face fundamental limits in sensitivity, cooling, and integration, blocking compact and scalable quantum systems. Built on 18 years of CEA research and protected by eight patents, Moon Photonics’ technology enables true single-photon detection at 80 K with a 1000× reduction in size and power consumption.",
@@ -2659,11 +2655,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-moon-photonics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-motley-bio",
     "source": "cdl",
     "name": "Motley Bio",
     "description": "Motley Bio leverages its proprietary multi-omic sequencing technology to simultaneously profile DNA, RNA, and proteins (multi-omics) with a single assay producing a single readout, targeting applications in drug discovery, biomarker identification, and early cancer detection for biotech and pharmaceutical companies.",
@@ -2695,11 +2691,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-motley-bio",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-mybubble",
     "source": "cdl",
     "name": "MyBubble",
     "description": "MyBubble is a social distancing ‘radar’ that measures and gamifies users social distancing and hygiene practices. Initially targeting re-opening workplaces, MyBubble translates their policies into goals, allows users to be alert to their behaviours in real-time, and get feedback on their adherence to the rules to help reduce their risk of exposure and the spread of COVID-19.",
@@ -2731,11 +2727,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-mybubble",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-nanopathdx",
     "source": "cdl",
     "name": "nanopathdx",
     "description": "nanopathdx has developed a testing platform that can detect multiple viral RNA targets directly from a nasal swab within minutes instead of hours. The platform is composed of a disposable test cartridge for patient sample processing and a portable sample processing and readout machine. The technology was developed to identify pathogens in the body and is being deployed to detect SARS-CoV-2 specifically.",
@@ -2767,11 +2763,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-nanopathdx",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-nanostics-inc",
     "source": "cdl",
     "name": "Nanostics Inc",
     "description": "Nanostics Inc. has developed ClarityDX Prostate, a machine-learning-enabled biomarker-based test for prostate cancer screening in men aged 40 to 70. The test stands out for its ease of integration into existing clinical workflows worldwide, providing fast and more accurate (3-4x) results at a lower cost (it does not require additional procedures or visits). As of late 2023, the test is already being sold to patients. The company has additional IP around the analysis of extracellular vesicles in blood samples to identify biomarkers across a range of cancers.",
@@ -2803,6 +2799,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-nanostics-inc",
     "country": "",
     "alsoIn": [],
     "milestones": [
@@ -2817,7 +2814,6 @@
     ]
   },
   {
-    "id": "cdl-neoclease",
     "source": "cdl",
     "name": "Neoclease",
     "description": "Neoclease is leveraging generative AI to design custom gene editors for individual therapeutic targets, beginning with an LRRK2-targeting editor for Parkinson’s disease. The venture aims to address the one-size-fits-all approach taken by conventional gene-editing tools, which often compromises precision, safety, and delivery.",
@@ -2849,11 +2845,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-neoclease",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-neomera-biolab-inc",
     "source": "cdl",
     "name": "Neomera BioLab, Inc.",
     "description": "Neomera BioLab is a peptide therapeutics company building a differentiated drug discovery platform to redefine chronic pain treatment and unlock next-generation therapeutics for complex disorders. The company addresses a major challenge in drug discovery, achieving precise control and selectivity across difficult target classes, especially membrane proteins.",
@@ -2885,11 +2881,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-neomera-biolab-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-neurobus-neurobus-ai",
     "source": "cdl",
     "name": "Neurobus",
     "description": "Neurobus develops ultra-low-power neuromorphic AI systems for the aeronautics and defence sectors.",
@@ -2921,11 +2917,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-neurobus-neurobus-ai",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-neurobus-neurobus-space",
     "source": "cdl",
     "name": "Neurobus",
     "description": "Neurobus is an Edge AI technology for space and defense applications. The neuromorphic hardware mimics the brain's neural structures, enabling machine learning with 10x lower latency and power consumption that is reduced by 10 to potentially 1000 times in space applications. The technology allows onboard data processing, offering solutions that enhance satellite autonomy and efficiency.",
@@ -2957,11 +2953,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-neurobus-neurobus-space",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-neuronova",
     "source": "cdl",
     "name": "Neuronova",
     "description": "Neuronova develops ultra-low-power analog AI processors that run neural networks directly at the sensor level. Current cloud and digital-based AI infrastructures consume excessive energy, introduce latency, and are unsuited for battery-powered embedded devices where compute and energy are highly constrained. By computing in the analog domain with standard CMOS manufacturing, the chips process temporal signals with over 1000× lower power than digital or neuromorphic alternatives, enabling real-time, scalable, and energy-efficient intelligence in smart devices, wearables, and biosensors.",
@@ -2993,11 +2989,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-neuronova",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-nordspace-corp",
     "source": "cdl",
     "name": "NordSpace Corp.",
     "description": "Nordspace is building 3 key pillars of the space economy: Orbital Launch Vehicles, Spaceports, and Space Systems. They build engines to power the Tundra orbital launch vehicle (delivers 500kg to LEO) and the Supersonic & Hypersonic Applications Research Platform (for high-altitude, high-speed, low-cost missions). NordSpace is developing Spaceport Canada for sovereign access to space. Lastly, the company develops spacecraft with AI-edge computing, serving SDA needs for commercial/defence sectors.",
@@ -3029,11 +3025,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-nordspace-corp",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-north-vector-dynamics",
     "source": "cdl",
     "name": "North Vector Dynamics",
     "description": "North Vector Dynamics builds precision-guided interceptors that use advanced flight dynamics, computer vision, and control systems to defeat autonomous aerial threats.",
@@ -3065,11 +3061,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-north-vector-dynamics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-northern-waves-ab",
     "source": "cdl",
     "name": "Northern Waves AB",
     "description": "Northern Waves specializes in the additive manufacture of microwave components and antennas for high-frequency communication systems. The company addresses the limitations of traditional CNC machining and multi-part assembly by offering fully metallic, monolithic components that reduce weight, minimize insertion loss, and significantly shorten production lead times (SWaP). This approach has been validated by the delivery of over 500 components to 50 + customers worldwide, multiple ESA contracts, and collaborations with industry leaders such as Ericsson and Viasat.",
@@ -3101,11 +3097,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-northern-waves-ab",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-nyxion-therapeutics-previously-bacto-therapeutics",
     "source": "cdl",
     "name": "Nyxion Therapeutics (previously Bacto Therapeutics)",
     "description": "Nyxion Therapeutics is developing a bacterial-based therapeutic delivery platform for the treatment of hypoxic diseases. The venture aims to address the challenge of targeted and controlled in vivo delivery through the use of a genetically engineered bacteria designed to durably colonize hypoxic pathologies while secreting a range of therapeutic factors. The key differentiation lies in the platform's ability to produce novel combinations and sequences of factors to effectively mimic real complex physiological events.",
@@ -3137,6 +3133,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-nyxion-therapeutics-previously-bacto-therapeutics",
     "formerNames": [
       "Bacto Therapeutics"
     ],
@@ -3144,7 +3141,6 @@
     "alsoIn": []
   },
   {
-    "id": "cdl-o-analytics-incorporated",
     "source": "cdl",
     "name": "O Analytics Incorporated",
     "description": "O Analytics develops algorithmic software for real-time satellite identification and hypersonic target tracking, detecting and characterizing previously unseen space objects. Focusing in low Earth orbit (LEO), the company provides artificial intelligence and machine learning solutions that improve effective resolution and insights from low-quality imagery.",
@@ -3176,6 +3172,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-o-analytics-incorporated",
     "country": "United States",
     "alsoIn": [
       "techstars"
@@ -3187,7 +3184,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "cdl-oncobiotix-inc",
     "source": "cdl",
     "name": "Oncobiotix Inc.",
     "description": "Oncobiotix Inc. is a biotechnology company developing oral drugs that help improve the efficacy of cancer treatments like immunotherapy. The company is tackling a major challenge in cancer care: while many patients receive immunotherapy, the majority do not respond, often because of the required dosing of antibiotics or the presence of an unhealthy gut microbiome that decreases the efficacy of the treatment. What sets Oncobiotix apart is that its drugs are inspired by the body’s natural microbiome, meaning they are safe, scalable, and effective even for patients with disrupted microbiomes.",
@@ -3219,11 +3215,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-oncobiotix-inc",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "cdl-oncoswab-co",
     "source": "cdl",
     "name": "OncoSwab Co.",
     "description": "OncoSwab Co. has developed a simple noninvasive nasal fluid test that analyzes small amounts of nasal fluid (<0.5mL) obtained via a swab for the presence of a wide array of genetic markers. Their first use case is early detection of lung Cancer. Presently, up to 90% of the lung biopsies ordered for patients after imaging are negative for cancer, and newer blood-based screening tests require cancer cells to enter the bloodstream (limited in the early stage of lung cancer).",
@@ -3255,11 +3251,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-oncoswab-co",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-orbital-paradigm",
     "source": "cdl",
     "name": "Orbital Paradigm",
     "description": "Orbital Paradigm is developing the Kestrel space return vehicle, a reusable, low-cost system designed for frequent, low-acceleration reentry missions, catering to biotech/pharma, advanced materials, and In-orbit demo/validation companies conducting in-space production and experiments. It’s onboard software ensures landing accuracy within 1km and limits reentry acceleration to below 3g, providing superior performance in both reentry loads and precision. The reusable platform will evolve in the future to provide advanced in space logistics with reuse, including cargo to stations.",
@@ -3291,6 +3287,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-orbital-paradigm",
     "country": "Spain",
     "alsoIn": [],
     "rounds": [
@@ -3314,7 +3311,6 @@
     }
   },
   {
-    "id": "cdl-orbits-oncology",
     "source": "cdl",
     "name": "Orbits Oncology",
     "description": "Orbits Oncology offers a deep learning solution to predict how cancer patients respond to therapies through advanced analysis of complex lab tumor models, called organoids. The platform uses lab organoid drug screening data and real-world patient data as inputs for our proprietary AI algorithms to build predictive patient models. The team has published proof-of-concept data for pancreatic cancer, and are developing a second model for rectal cancer.",
@@ -3346,6 +3342,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-orbits-oncology",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -3355,7 +3352,6 @@
     ]
   },
   {
-    "id": "cdl-paratus-medical-formerly-resusmind",
     "source": "cdl",
     "name": "Paratus Medical (Formerly ResusMind)",
     "description": "Paratus is building the future of emergency medical response through AI-augmented clinical decision support. Their flagship product guides healthcare providers through the critical first hours of resuscitation with real-time support for drug dosing, equipment selection, and procedural algorithms – all available offline on any mobile device, making it an ideal solution for remote locations.",
@@ -3387,6 +3383,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-paratus-medical-formerly-resusmind",
     "formerNames": [
       "ResusMind"
     ],
@@ -3394,7 +3391,6 @@
     "alsoIn": []
   },
   {
-    "id": "cdl-parsimoni",
     "source": "cdl",
     "name": "Parsimoni",
     "description": "Parsimoni is building SpaceOS, a secure, efficient, and flexible operating system for satellite payload computers. It enables in-orbit software management, maximizing satellite utility and paving the way for a future satellite App Store and Satellite-as-a-Service Marketplace. SpaceOS offers not only “write software once, run it on any satellite” but it is also secure by design due to its unikernel architecture and memory-safe programming language.",
@@ -3426,6 +3422,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-parsimoni",
     "country": "France",
     "alsoIn": [
       "techstars"
@@ -3437,7 +3434,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "cdl-pcare",
     "source": "cdl",
     "name": "PCare+",
     "description": "PCare+ is an AI-enabled clinical care platform built to translate bulky medical screening guidelines into dynamic patient-facing modules. Users complete a minimum set of health-related questions and are returned a set of preventative care tests they qualify for, grounded in the public health literature. The founding team is comprised of two physicians, both dually trained in the U.S. and Canada, who also serve on the Health Safety team at OpenAI.",
@@ -3469,11 +3465,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-pcare",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "cdl-phait-inc",
     "source": "cdl",
     "name": "PHAIT, Inc.",
     "description": "PHAIT, a clinical-stage pharmaceutical startup, is repurposing oral Iloprost to prevent lung cancer, the world’s #1 cancer killer. The drug intercepts lung carcinogenesis by stopping the progression of pre-cancer dysplasia that leads to lung cancer. Lung dysplasia cannot be safely removed by surgery. Current chemotherapy and immunotherapy treatments target the cancer you already have, typically at late-stage, with major side effects and rarely a cure.",
@@ -3505,11 +3501,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-phait-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-prime-discoveries",
     "source": "cdl",
     "name": "Prime Discoveries",
     "description": "Prime Discoveries is The Microbiome Discovery Company. Prime uses AI to discover patterns between microbes and diseases / states, and is the first to approach clinical-grade accuracy. We are a data driven company, leveraging our platform to launch first in class products.",
@@ -3539,11 +3535,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-prime-discoveries",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-propel-space-inc",
     "source": "cdl",
     "name": "Propel Space Inc.",
     "description": "Propel Space is a company that develops miniaturized mechanisms such as 2-axis gimbals and solar array drives tailored for the small satellite market. It addresses the high costs and long lead times endemic to adapting large satellite mechanisms for smaller platforms. Market research and prototype validation indicate that their ground-up design approach reduces costs by over 50% and compresses delivery timelines from years to months.",
@@ -3575,11 +3571,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-propel-space-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-prospectral",
     "source": "cdl",
     "name": "Prospectral",
     "description": "Prospectral is developing chip-integrated spectral imaging sensors for material-aware computer vision. Current spectral cameras are bulky, fragile, and prohibitively expensive (£10k–£300k), limiting adoption in industries such as agriculture, mining, and recycling. By embedding optical metasurfaces directly onto standard camera chips, the technology reduces costs by 10–100×, enables miniaturization, and delivers robust, video-rate imaging in real-world conditions.",
@@ -3611,6 +3607,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-prospectral",
     "country": "United Kingdom",
     "alsoIn": [
       "plugandplay"
@@ -3622,7 +3619,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "cdl-proxxi",
     "source": "cdl",
     "name": "Proxxi",
     "description": "Proxxi is a hardware and software company for industrial settings that has developed a wearable wrist-band to protect workers from electricity. Proxxi has repurposed their core product into a COVID-19 workplace distance and contact tracker wrist-band (entitled the Halo system or “Halo”). Halo vibrates to notify wearers that another band is within six feet (two meters), gently reminding workers of the need to maintain social distance.",
@@ -3654,11 +3650,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-proxxi",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-qc-design",
     "source": "cdl",
     "name": "QC Design",
     "description": "QC Design is developing Plaquette, a fault-tolerance design automation (FDTA) software for quantum hardware manufacturers. Quantum hardware companies require powerful simulation tools to account for real-world hardware imperfections when designing fault-tolerant quantum computers. Plaquette is the only tool capable of simulating arbitrary errors on fault-tolerance circuits with thousands of qubits, enabling hardware companies to accelerate development and reduce costs.",
@@ -3690,6 +3686,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-qc-design",
     "country": "Germany",
     "alsoIn": [
       "eic"
@@ -3699,7 +3696,6 @@
     ]
   },
   {
-    "id": "cdl-qtas",
     "source": "cdl",
     "name": "QTAS",
     "description": "QTAS is developing a new platform for detecting and sorting rare cells. The first use case is a liquid biopsy platform that uses quantum sensing-based magnetic resonance detection of circulating tumor cells (CTCs) directly in whole blood without the need for sample enrichment. This approach addresses the clinical challenge of monitoring response to cancer treatments in real-time, a process that currently relies on 3–6 months of imaging and the detection of surrogate biomarkers.",
@@ -3731,11 +3727,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-qtas",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-quantamap",
     "source": "cdl",
     "name": "QuantaMap",
     "description": "QuantaMap develops diagnostic tools for quantum computer chip inspection, using quantum sensors and cryogenic scanning technology to detect performance issues. Its quantum sensors ensure non-invasive, precise diagnostics while preserving chip integrity. Its key differentiation is the ability to identify defects at the nanoscale without damaging or disturbing the chips, which addresses a major challenge in quantum chip production.",
@@ -3767,6 +3763,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-quantamap",
     "country": "Netherlands",
     "alsoIn": [
       "eic"
@@ -3776,7 +3773,6 @@
     ]
   },
   {
-    "id": "cdl-quantistry",
     "source": "cdl",
     "name": "Quantistry",
     "description": "Quantistry provides a cloud-based simulation platform for enterprises in the chemical and materials sectors, integrating atomistic simulations and AI into their R&D processes. Their solution allows customers to easily perform complex molecular and materials simulations, eliminating the need for costly high-performance computing systems, multiple software packages, and specialized teams. Additionally, it reduces the need for physical lab experiments, accelerating development by up to 100x and reducing costs by up to 100x.",
@@ -3808,6 +3804,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-quantistry",
     "country": "Germany",
     "alsoIn": [],
     "rounds": [
@@ -3823,7 +3820,6 @@
     ]
   },
   {
-    "id": "cdl-quantum-network-technologies",
     "source": "cdl",
     "name": "Quantum Network Technologies",
     "description": "Quantum Network Technologies (Qunett) is developing a scalable quantum network architecture for researchers, government agencies, quantum computing companies, and telecommunications providers requiring high-quality, scalable connectivity among quantum devices. Unlike competitors constrained by specific hardware platforms or limited scalability, Qunett’s solution integrates with existing infrastructure and offers a versatile approach to enable practical quantum networks.",
@@ -3855,11 +3851,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-quantum-network-technologies",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-razzberry-inc",
     "source": "cdl",
     "name": "Razzberry, Inc.",
     "description": "Razzberry has developed the first micro-sensors to measure precise changes in sweat in real time. These proprietary electrochemical sensors, which are printed and about the size of a postage stamp, currently allow for non-invasive detection of electrolytes, heavy metals, and toxins. Leveraging its proprietary technology, Razzberry aims to expand into a data platform for tracking continuous chemical changes in the body and the environment.",
@@ -3889,11 +3885,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-razzberry-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-red-blue-quantum",
     "source": "cdl",
     "name": "Red Blue Quantum",
     "description": "Red Blue Quantum Inc. (RBQ) is developing an integrated stack of services for superconducting chips, including design, fabrication, and experimental characterization. Unlike competitors offering fragmented solutions, RBQ provides a one-stop shop with a 6-month turnaround time from design to experimental characterization. This integrated approach removes inefficiencies, reduces costs, and accelerates development cycles for quantum and classical computing applications.",
@@ -3925,11 +3921,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-red-blue-quantum",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-redesign-science",
     "source": "cdl",
     "name": "Redesign Science",
     "description": "Redesign Science is a computational drug discovery company focusing on lead discovery against challenging and emerging drug targets, including protein-protein interactions. Its platform technology uses dynamic simulation at the atomic level to detect potential drugs and to guide the precise molecular design of novel therapeutic candidates.",
@@ -3959,11 +3955,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-redesign-science",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-regenosine-inc",
     "source": "cdl",
     "name": "Regenosine, Inc.",
     "description": "Regenosine is developing a first-in-class disease-modifying regenerative therapy for osteoarthritis. Its injectable slow-release adenosine formulation regenerates the articular cartilage and potentially delays the need for joint replacement procedures.",
@@ -3993,11 +3989,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-regenosine-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-serafin-labs-inc",
     "source": "cdl",
     "name": "Serafin Labs, Inc.",
     "description": "Serafin Labs is a therapeutics company advancing a novel class of anti-metastatic cancer therapies that stops the spread of cancer in the body and targets drug resistance. Their targets are identified using a platform that encourages cancer organoids to enter metastatic phenotypes at scale across multiple cancers. This approach has led to discovery of a lead candidate, SERA-01, for pancreatic and triple-negative breast cancer. Relevance to Patients: Serafin Labs is developing therapies that prevent cancer from spreading and resist treatment failure.",
@@ -4029,11 +4025,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-serafin-labs-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-seragene-therapeutics",
     "source": "cdl",
     "name": "Seragene Therapeutics",
     "description": "SeraGene has developed SG-001, a universal siRNA-based hemostatic agent aimed at treating a wide range of rare bleeding disorders. SG-001 is a first-in-class therapy that offers the convenience of monthly dosing, significantly reducing treatment burden while minimizing the risks of thrombosis and inhibitor development, making it a safer and more effective alternative to current options. Its unique approach of targeting mRNA rather than proteins further enhances its safety profile, distinguishing it from other therapies in the field.",
@@ -4065,11 +4061,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-seragene-therapeutics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-sereneuro-therapeutics",
     "source": "cdl",
     "name": "SereNeuro Therapeutics",
     "description": "SereNeuro Therapeutics is developing non-opioid cell and gene therapies to address the need for effective and safe treatments for chronic pain. SereNeuro uses mature and purifiable subsets of induced pluripotent stem cell-derived sensory neurons (iPSC-SNs) to decipher the functional heterogeneity of human pain perception and develop targeted therapies. This approach not only aims to provide pain relief but also promotes bone regeneration, offering a disease-modifying solution to chronic pain management.",
@@ -4101,11 +4097,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-sereneuro-therapeutics",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-sigen-ai",
     "source": "cdl",
     "name": "Sigen AI",
     "description": "Sigen AI embeds tamper proof signatures and granular masking into video streams to enable object level sharing controls, deepfake detection, and provenance tracing.",
@@ -4137,6 +4133,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-sigen-ai",
     "country": "Canada",
     "alsoIn": [
       "techstars"
@@ -4148,7 +4145,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "cdl-singularity-quantum",
     "source": "cdl",
     "name": "Singularity Quantum",
     "description": "Singularity Quantum develops quantum software for simulating cardiovascular blood flow in heart disease patients. Traditional simulation methods are imprecise, time-consuming, and computationally intensive, preventing cardiologists from taking action in a timely manner. Singularity Quantum offers accurate, near real-time analysis, facilitating early diagnosis and effective treatment.",
@@ -4180,11 +4176,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-singularity-quantum",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-skyrenu",
     "source": "cdl",
     "name": "Skyrenu",
     "description": "Skyrenu is developing an integrated capture system for businesses engaged in carbon management, using a modular direct-air capture (DAC) device that produces high-concentration CO2 for on-site sequestration. Their proprietary process employs moving cells with distinct sorption and desorption reactors, ensuring efficient CO2 capture and release. This results in more efficient energy use and reduced sorbent material for a given capacity.",
@@ -4216,11 +4212,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-skyrenu",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-spatiam-corporation",
     "source": "cdl",
     "name": "Spatiam Corporation",
     "description": "Spatiam has developed a commercial Delay and Disruption Tolerant Networking (DTN) solution designed for interplanetary communication. The platform addresses the challenges of slow, unreliable, and delayed space communications that impede scientific progress, exploration, and safety as humanity ventures deeper into space. Spatiam’s platform is the first to offer multi-administration capabilities and a zero-trust security model.",
@@ -4252,11 +4248,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-spatiam-corporation",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-stoked-bio",
     "source": "cdl",
     "name": "Stoked Bio",
     "description": "Stoked Bio is a full-stack drug discovery, development, and validation company focused on discovering small molecules for cancers that are otherwise resistant to current treatments. A key differentiator is their exclusive access to multiple proprietary AI datasets trained on proprietary disease-specific phenotypic and genotypic data generated in their wet lab, which allows for the rapid identification and synthesis of promising compounds with proven manufacturability.",
@@ -4288,11 +4284,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-stoked-bio",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-stradbio-inc",
     "source": "cdl",
     "name": "StradBio, Inc.",
     "description": "StradBio is creating the next generation of immunotherapies by using computationally designed, precision-tuned immune agonists. Systemic toxicity in immunotherapy development has limited the ability to achieve therapeutic doses for immune agonists. The venture’s computationally-designed cytokine mimetics have a broader range of potencies and can be engineered to create logic gates to regulate activation and widen the therapeutic windows, enabling highly targeted immune activation with a high therapeutic index, and making treatments more suitable for outpatient care.",
@@ -4324,11 +4320,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-stradbio-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-strand-therapeutics",
     "source": "cdl",
     "name": "Strand Therapeutics",
     "description": "Strand Therapeutics has developed a drug candidate made of self-replicating mRNA that can make cancers more responsive to immunotherapy. Its synthetic mRNA programming technology makes its drug candidate safer than other gene therapies, more effective in patients, and cheaper to manufacture.",
@@ -4358,6 +4354,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-strand-therapeutics",
     "country": "",
     "alsoIn": [],
     "milestones": [
@@ -4380,7 +4377,6 @@
     ]
   },
   {
-    "id": "cdl-stratotegic-inc",
     "source": "cdl",
     "name": "Stratotegic Inc.",
     "description": "Stratotegic is developing StratoHAB, a high-altitude, long-endurance unmanned aerial system that delivers continuous, high-resolution data over a specified area. Where satellites and conventional drones provide only intermittent, low-precision coverage, StratoHAB’s AI navigation system unlocks highly precise, autonomous station-keeping. With this capability, users need fewer balloons per mission. This reduces operational costs by up to 90% while enabling faster, more effective wildfire, flood, and disaster response.",
@@ -4412,11 +4408,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-stratotegic-inc",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-takeme2space",
     "source": "cdl",
     "name": "TakeMe2Space",
     "description": "TakeMe2Space is developing on-orbit compute infrastructure to deliver faster, cheaper, and more sustainable data processing. The company addresses the limitations of terrestrial data centers and the under-utilization of satellite data, which today suffers from latency, bandwidth, and cost constraints. Its key differentiation is OrbitLab, a platform that enables real-time, on-orbit inferencing so customers pay only for actionable insights rather than raw data.",
@@ -4448,11 +4444,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-takeme2space",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-team-mobot",
     "source": "cdl",
     "name": "Team Mobot",
     "description": "Team Mobot is utilizing robotics, computer vision systems, and ML to bring reliable, scalable automation to the $10B quality assurance (QA) industry currently dominated by repetitive and laborious manual testing. Team Mobot is building a robotics-as-a-service platform to help engineering teams ship quality, bug-free mobile/touchscreen products in the software, medical device, IoT, and automotive industries.",
@@ -4482,11 +4478,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-team-mobot",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-tenera-care",
     "source": "cdl",
     "name": "Tenera Care",
     "description": "Tenera Care is a hardware and software monitoring and analytics platform that has developed a wearable technology (bracelet, pendent or clip on) to accurately pinpoint a user’s location within a care facility. The system enables contact tracing by detecting who someone has interacted with, at what distance, in what location, and for how long.",
@@ -4518,11 +4514,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-tenera-care",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-testcard",
     "source": "cdl",
     "name": "TestCard",
     "description": "TestCard is a smartphone app that can read a variety of diagnostic tests quickly, easily, and from a user’s home via their camera phone. Originally developed to diagnose UTIs, TestCard’s app can be repurposed to help read COVID tests from home. A user does a finger-prick blood test (provided by companies like SureScreen Diagnostics) and the TestCard app can let the user know if they have tested positive for COVID within minutes (results can also be shared back with public health bodies if required).",
@@ -4554,6 +4550,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-testcard",
     "country": "United Kingdom",
     "alsoIn": [
       "plugandplay"
@@ -4583,7 +4580,6 @@
     ]
   },
   {
-    "id": "cdl-tippingpoint-biosciences",
     "source": "cdl",
     "name": "TippingPoint Biosciences",
     "description": "TippingPoint Biosciences has developed a proprietary small molecule screening platform aimed at treating diseases related to dysfunctional DNA packaging (chromatin). The platform uses a novel method of condensate biology to overcome a major hurdle and effectively model chromatin behavior outside of the body, which unlocks the ability to discover and screen drugs for chromatin-related diseases that spare healthy cells.",
@@ -4623,17 +4619,16 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-tippingpoint-biosciences",
     "country": "United States",
     "alsoIn": [
       "sosv"
     ],
     "sameAs": [
       "sosv-tippingpoint-biosciences"
-    ],
-    "foundersFrom": "sosv-tippingpoint-biosciences"
+    ]
   },
   {
-    "id": "cdl-undo",
     "source": "cdl",
     "name": "UNDO",
     "description": "With nature-enabled enhanced rock weathering technology, UNDO generates permanent, high-quality carbon removal credits with added co-benefits to support businesses on their pathway to net zero. UNDO aims to spread enough rock by 2030 to remove one million tonnes of CO2, a first step towards gigatonne-scale operations.",
@@ -4665,11 +4660,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-undo",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-vaulted-deep",
     "source": "cdl",
     "name": "Vaulted Deep",
     "description": "Vaulted Deep is a biomass carbon removal and storage (BiCRS) solution that delivers carbon removal (CDR) at scale through the geologic sequestration of carbon-filled organic waste. Vaulted Deep geologically injects minimally processed wastes for permanent (10,000+ yrs) carbon removal. Its patented slurry sequestration technology reduces the significant adverse effects caused by legacy waste systems, improving local environmental and human health and advancing environmental justice.",
@@ -4701,6 +4696,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-vaulted-deep",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -4712,7 +4708,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "cdl-vivavax",
     "source": "cdl",
     "name": "VivaVax",
     "description": "VivaVax has developed an antiviral coating material called ShieldAV that can eliminate microbes/viruses within 30 mins of contact and can last on surfaces such as glass, plastics, metals, ceramic, and textiles for 5 years indoors and 3 years outdoors.",
@@ -4742,11 +4737,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-vivavax",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-volta-space-technologies",
     "source": "cdl",
     "name": "Volta Space Technologies",
     "description": "",
@@ -4778,11 +4773,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-volta-space-technologies",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-vxb-aerospace",
     "source": "cdl",
     "name": "VXB Aerospace",
     "description": "VXB is a generative design platform that transforms engineering criteria into complete, production-ready designs using advanced physics simulations, modular algorithms and a database of available parts. It addresses the challenge that aerospace and defense engineering teams face: lengthy, high-manpower and costly hardware development processes. Components usually take several months to design and produce, and require a team of engineers and tens of thousands of dollars.",
@@ -4814,6 +4809,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-vxb-aerospace",
     "country": "Australia",
     "alsoIn": [
       "techstars"
@@ -4823,7 +4819,6 @@
     ]
   },
   {
-    "id": "cdl-worldchanging-ventures",
     "source": "cdl",
     "name": "Worldchanging Ventures",
     "description": "Worldchanging Ventures is developing modular, rapidly deployable facilities for housing, health and educational purposes. The team has pivoted their current offering away from rapidly deployable field hospitals, and shifted to modular sustainable housing.",
@@ -4853,11 +4848,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-worldchanging-ventures",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-zerothird-gmbh",
     "source": "cdl",
     "name": "zerothird GmbH",
     "description": "zerothird is developing a pan-European physical infrastructure for quantum key distribution using entanglement-based QKD. Today’s cryptographic keys are distributed over classical channels that can be intercepted, stored, and later decrypted once quantum computers mature, while conventional QKD systems are limited to about 100 km and require dense chains of trusted nodes. zerothird’s approach enables secure key delivery over distances up to 350 km per segment with far fewer nodes, offered through a managed key-as-a-service platform that integrates with existing encryption systems.",
@@ -4889,11 +4884,11 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-zerothird-gmbh",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "cdl-zuriq",
     "source": "cdl",
     "name": "ZuriQ",
     "description": "ZuriQ is developing a scalable trapped-ion quantum computer using a novel 2D ion confinement approach. Unlike competitors constrained by 1D architectures, ZuriQ’s technology enables true 2D grids of ions, offering superior scalability and control. Spun out of ETH Zurich’s quantum computing research, ZuriQ aims to accelerate the path to quantum utility by rapidly increasing qubit numbers in the trapped-ion modality.",
@@ -4925,6 +4920,7 @@
     "extra": {
       "country": ""
     },
+    "id": "cdl-zuriq",
     "country": "Switzerland",
     "alsoIn": [],
     "rounds": [

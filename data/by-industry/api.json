@@ -1,6 +1,5 @@
 [
   {
-    "id": "yc-slidepay",
     "source": "yc",
     "name": "SlidePay",
     "description": "Banking and Payment Platform APIs. Exited October 2014.",
@@ -64,11 +63,11 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-slidepay",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "yc-flotype",
     "source": "yc",
     "name": "Flotype",
     "description": "Third generation of web apps.",
@@ -131,13 +130,13 @@
       "crunchbase": "https://www.crunchbase.com/organization/flotype"
     },
     "extra": {},
+    "id": "yc-flotype",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-mailgun",
     "source": "yc",
     "name": "Mailgun",
     "description": "Email API service.",
@@ -192,6 +191,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/mailgun"
     },
     "extra": {},
+    "id": "yc-mailgun",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -199,7 +199,6 @@
     "websiteMovedTo": "mailgun.com"
   },
   {
-    "id": "yc-drchrono",
     "source": "yc",
     "name": "DrChrono",
     "description": "The essential platform for modern medical practices and patients.",
@@ -253,14 +252,15 @@
       "crunchbase": "https://www.crunchbase.com/organization/drchrono"
     },
     "extra": {},
+    "id": "yc-drchrono",
     "country": "United States",
     "alsoIn": [
       "500"
     ],
-    "founded": 2009,
     "sameAs": [
       "500-drchrono"
     ],
+    "founded": 2009,
     "latestNews": {
       "title": "DrChrono acquired by software-as-a-service platform EverCommerce | Healthcare IT News",
       "url": "https://www.healthcareitnews.com/news/drchrono-acquired-software-service-platform-evercommerce",
@@ -270,7 +270,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-zencoder",
     "source": "yc",
     "name": "Zencoder",
     "description": "Video Encoding API,\r\nOpen source video player (video.js)",
@@ -332,6 +331,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/zencoder"
     },
     "extra": {},
+    "id": "yc-zencoder",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -341,7 +341,6 @@
     ]
   },
   {
-    "id": "yc-framebase",
     "source": "yc",
     "name": "Framebase",
     "description": "API for video.",
@@ -412,13 +411,13 @@
       "crunchbase": "https://www.crunchbase.com/organization/framebase"
     },
     "extra": {},
+    "id": "yc-framebase",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-standard-treasury",
     "source": "yc",
     "name": "Standard Treasury",
     "description": "Banking APIs; acquired by Silicon Valley Bank in August 2015",
@@ -480,12 +479,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/standard-treasury"
     },
     "extra": {},
+    "id": "yc-standard-treasury",
     "country": "United States",
     "alsoIn": [],
     "founded": 2013
   },
   {
-    "id": "yc-rickshaw",
     "source": "yc",
     "name": "Rickshaw",
     "description": "Same day local delivery, via API. Currently operating in SF.",
@@ -538,13 +537,13 @@
       "crunchbase": "https://www.crunchbase.com/organization/rickshaw"
     },
     "extra": {},
+    "id": "yc-rickshaw",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-checkr",
     "source": "yc",
     "name": "Checkr",
     "description": "The data platform to verify identity and credentials",
@@ -600,6 +599,7 @@
       "github": "https://github.com/checkr"
     },
     "extra": {},
+    "id": "yc-checkr",
     "country": "United States",
     "alsoIn": [],
     "founded": 2014,
@@ -611,7 +611,6 @@
     }
   },
   {
-    "id": "yc-moltin",
     "source": "yc",
     "name": "Moltin",
     "description": "eCommerce building blocks through simple APIs for websites & apps.…",
@@ -663,12 +662,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/moltin"
     },
     "extra": {},
+    "id": "yc-moltin",
     "country": "United States",
     "alsoIn": [],
     "founded": 2013
   },
   {
-    "id": "yc-mux",
     "source": "yc",
     "name": "Mux",
     "description": "Video infrastructure for developers",
@@ -738,6 +737,7 @@
       "github": "https://github.com/muxinc"
     },
     "extra": {},
+    "id": "yc-mux",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
@@ -745,7 +745,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-deepgram",
     "source": "yc",
     "name": "Deepgram",
     "description": "Making voice AI conversations actually conversational",
@@ -792,6 +791,7 @@
       "github": "https://github.com/deepgram"
     },
     "extra": {},
+    "id": "yc-deepgram",
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
@@ -806,7 +806,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-scanate-fellow",
     "source": "yc",
     "name": "Scanate/Fellow",
     "description": "API for Invoice Financing",
@@ -857,11 +856,11 @@
       "crunchbase": "https://www.crunchbase.com/organization/fellow-2"
     },
     "extra": {},
+    "id": "yc-scanate-fellow",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "yc-utilityscore-formerly-pando",
     "source": "yc",
     "name": "UtilityScore (formerly Pando)",
     "description": "API that estimates utility costs for 100M+ homes.",
@@ -912,11 +911,11 @@
       "crunchbase": "https://www.crunchbase.com/organization/utilityscore"
     },
     "extra": {},
+    "id": "yc-utilityscore-formerly-pando",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "yc-bird",
     "source": "yc",
     "name": "Bird",
     "description": "The world’s largest omnichannel communications platform",
@@ -976,6 +975,7 @@
       "github": "https://github.com/messagebird"
     },
     "extra": {},
+    "id": "yc-bird",
     "country": "Netherlands",
     "alsoIn": [],
     "founded": 2011,
@@ -1003,7 +1003,6 @@
     ]
   },
   {
-    "id": "yc-scaphold-io",
     "source": "yc",
     "name": "Scaphold.io",
     "description": "The Universal API",
@@ -1052,13 +1051,13 @@
       "crunchbase": "https://www.crunchbase.com/organization/scaphold-inc"
     },
     "extra": {},
+    "id": "yc-scaphold-io",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-veryfi-inc",
     "source": "yc",
     "name": "Veryfi, Inc.",
     "description": "Document AI. One API Call.",
@@ -1118,6 +1117,7 @@
       "github": "https://github.com/veryfi"
     },
     "extra": {},
+    "id": "yc-veryfi-inc",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
@@ -1127,7 +1127,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-onefin",
     "source": "yc",
     "name": "OneFin",
     "description": "Shopify for Financial Services",
@@ -1182,13 +1181,13 @@
       "crunchbase": "https://www.crunchbase.com/organization/onefin"
     },
     "extra": {},
+    "id": "yc-onefin",
     "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-ribbon-health",
     "source": "yc",
     "name": "Ribbon Health",
     "description": "Health enterprise API for data on doctors, insurance, costs, & quality",
@@ -1245,6 +1244,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/ribbonhealth"
     },
     "extra": {},
+    "id": "yc-ribbon-health",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
@@ -1255,7 +1255,6 @@
     }
   },
   {
-    "id": "yc-assemblyai",
     "source": "yc",
     "name": "AssemblyAI",
     "description": "The best way to build Voice AI apps",
@@ -1301,6 +1300,7 @@
       "github": "https://github.com/AssemblyAI"
     },
     "extra": {},
+    "id": "yc-assemblyai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
@@ -1314,7 +1314,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-treasury-prime",
     "source": "yc",
     "name": "Treasury Prime",
     "description": "Embedded banking software platform and marketplace",
@@ -1363,6 +1362,7 @@
       "github": "https://github.com/treasuryprime"
     },
     "extra": {},
+    "id": "yc-treasury-prime",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
@@ -1375,7 +1375,6 @@
     }
   },
   {
-    "id": "yc-modern-treasury",
     "source": "yc",
     "name": "Modern Treasury",
     "description": "Payment operations tools for money movement.",
@@ -1437,6 +1436,7 @@
       "github": "https://github.com/Modern-Treasury"
     },
     "extra": {},
+    "id": "yc-modern-treasury",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
@@ -1450,7 +1450,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-xkit",
     "source": "yc",
     "name": "Xkit",
     "description": "Universal CRM integration for B2B SaaS apps",
@@ -1501,6 +1500,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-xkit",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
@@ -1509,7 +1509,6 @@
     "websiteMovedTo": "getxkit.com"
   },
   {
-    "id": "yc-onegraph",
     "source": "yc",
     "name": "OneGraph",
     "description": "GraphQL API to connect all of the internet's APIs. Join us at Netlify!",
@@ -1561,12 +1560,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/onegraph"
     },
     "extra": {},
+    "id": "yc-onegraph",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018
   },
   {
-    "id": "yc-duffel",
     "source": "yc",
     "name": "Duffel",
     "description": "The complete toolkit to sell travel.",
@@ -1614,6 +1613,7 @@
       "github": "https://github.com/duffelhq"
     },
     "extra": {},
+    "id": "yc-duffel",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2017,
@@ -1654,7 +1654,6 @@
     ]
   },
   {
-    "id": "yc-alpha-vantage",
     "source": "yc",
     "name": "Alpha Vantage",
     "description": "Developer-friendly and enterprise-grade APIs for financial market…",
@@ -1710,6 +1709,7 @@
       "github": "https://github.com/alphavantage"
     },
     "extra": {},
+    "id": "yc-alpha-vantage",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
@@ -1723,7 +1723,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-ultralight",
     "source": "yc",
     "name": "Ultralight",
     "description": "Universal, Pure-GPU HTML Renderer",
@@ -1771,12 +1770,12 @@
       "github": "https://github.com/ultralight-ux"
     },
     "extra": {},
+    "id": "yc-ultralight",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017
   },
   {
-    "id": "yc-basilica",
     "source": "yc",
     "name": "Basilica",
     "description": "Basilica is an API that embeds high-dimensional data like images and…",
@@ -1828,11 +1827,11 @@
       "github": "https://github.com/basilica-ai"
     },
     "extra": {},
+    "id": "yc-basilica",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "yc-alpaca",
     "source": "yc",
     "name": "Alpaca",
     "description": "Agent-first brokerage and clearing infrastructure",
@@ -1887,6 +1886,7 @@
       "github": "https://github.com/alpacahq"
     },
     "extra": {},
+    "id": "yc-alpaca",
     "country": "United States",
     "alsoIn": [],
     "founded": 2015,
@@ -1900,7 +1900,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-verto",
     "source": "yc",
     "name": "Verto",
     "description": "Cross-Border Payments and FX Simplified",
@@ -1956,6 +1955,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/vertofx"
     },
     "extra": {},
+    "id": "yc-verto",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2018,
@@ -1995,7 +1995,6 @@
     ]
   },
   {
-    "id": "yc-cosmic",
     "source": "yc",
     "name": "Cosmic",
     "description": "Cosmic is an AI-powered headless CMS",
@@ -2044,6 +2043,7 @@
       "github": "https://github.com/cosmicjs"
     },
     "extra": {},
+    "id": "yc-cosmic",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
@@ -2051,7 +2051,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-mipos-dev",
     "source": "yc",
     "name": "Mipos.dev",
     "description": "Api that let you connect all the restaurant tech services in Latam",
@@ -2103,11 +2102,11 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-mipos-dev",
     "country": "Mexico",
     "alsoIn": []
   },
   {
-    "id": "yc-carbon-12-labs",
     "source": "yc",
     "name": "Carbon-12 Labs",
     "description": "A Global Payouts API for Startups",
@@ -2150,11 +2149,11 @@
       "crunchbase": "https://www.crunchbase.com/organization/carbon-12-labs"
     },
     "extra": {},
+    "id": "yc-carbon-12-labs",
     "country": "",
     "alsoIn": []
   },
   {
-    "id": "yc-handoff",
     "source": "yc",
     "name": "Handoff",
     "description": "AI estimator & agent for remodelers.",
@@ -2204,6 +2203,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-handoff",
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
@@ -2218,7 +2218,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-weav",
     "source": "yc",
     "name": "Weav",
     "description": "Weav is the universal API for commerce platforms",
@@ -2279,6 +2278,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-weav",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -2289,7 +2289,6 @@
     }
   },
   {
-    "id": "yc-quill",
     "source": "yc",
     "name": "Quill",
     "description": "Fullstack API and management platform for dashboards and reporting",
@@ -2348,6 +2347,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-quill",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -2356,7 +2356,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-photoroom",
     "source": "yc",
     "name": "Photoroom",
     "description": "Power commerce photography with generative AI",
@@ -2417,6 +2416,7 @@
       "github": "https://github.com/PhotoRoom"
     },
     "extra": {},
+    "id": "yc-photoroom",
     "country": "France",
     "alsoIn": [],
     "founded": 2019,
@@ -2453,7 +2453,6 @@
     ]
   },
   {
-    "id": "yc-junction",
     "source": "yc",
     "name": "Junction",
     "description": "API for at-home health data",
@@ -2505,6 +2504,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-junction",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2021,
@@ -2520,7 +2520,6 @@
     "contactEmail": "sales@junction.com"
   },
   {
-    "id": "yc-recall-ai",
     "source": "yc",
     "name": "Recall.ai",
     "description": "The API to get recordings, transcripts, and metadata from meetings",
@@ -2576,6 +2575,7 @@
       "github": "https://github.com/recallai"
     },
     "extra": {},
+    "id": "yc-recall-ai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -2590,7 +2590,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-seam",
     "source": "yc",
     "name": "Seam",
     "description": "API for IoT Devices",
@@ -2647,6 +2646,7 @@
       "github": "https://github.com/seamapi"
     },
     "extra": {},
+    "id": "yc-seam",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -2654,7 +2654,6 @@
     "openRoles": 1
   },
   {
-    "id": "yc-decentro",
     "source": "yc",
     "name": "Decentro",
     "description": "API Platform for Banking Integrations (Plaid for India and APAC)",
@@ -2700,15 +2699,16 @@
       "crunchbase": "https://www.crunchbase.com/organization/decentro"
     },
     "extra": {},
+    "id": "yc-decentro",
     "country": "India",
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2020,
-    "partner": "Aaron Epstein",
     "sameAs": [
       "plugandplay-decentro"
     ],
+    "founded": 2020,
+    "partner": "Aaron Epstein",
     "latestNews": {
       "title": "Y Combinator-Backed Decentro Acquires SaaS Fintech Neowise Technologies",
       "url": "https://inc42.com/buzz/y-combinator-backed-decentro-acquires-saas-fintech-neowise-technologies/",
@@ -2719,7 +2719,6 @@
     "contactEmail": "hello@decentro.tech"
   },
   {
-    "id": "yc-finch",
     "source": "yc",
     "name": "Finch",
     "description": "Finch is the Employment Data Platform",
@@ -2775,6 +2774,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-finch",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -2789,7 +2789,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-verifiable",
     "source": "yc",
     "name": "Verifiable",
     "description": "API for healthcare compliance",
@@ -2842,6 +2841,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-verifiable",
     "country": "United States",
     "alsoIn": [],
     "founded": 2019,
@@ -2850,7 +2850,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-enode",
     "source": "yc",
     "name": "Enode",
     "description": "Orchestrating energy for the next grid",
@@ -2908,6 +2907,7 @@
       "github": "https://github.com/enode"
     },
     "extra": {},
+    "id": "yc-enode",
     "country": "Norway",
     "alsoIn": [],
     "founded": 2020,
@@ -2939,7 +2939,6 @@
     ]
   },
   {
-    "id": "yc-logisticsos",
     "source": "yc",
     "name": "LogisticsOS",
     "description": "World's fastest and most optimal route optimization engine",
@@ -2997,6 +2996,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-logisticsos",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -3005,7 +3005,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-quicknode",
     "source": "yc",
     "name": "Quicknode",
     "description": "Infrastructure and tools to build and scale blockchain applications.",
@@ -3070,6 +3069,7 @@
       "github": "https://github.com/quiknode-labs"
     },
     "extra": {},
+    "id": "yc-quicknode",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
@@ -3083,7 +3083,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-dyte",
     "source": "yc",
     "name": "Dyte",
     "description": "Real-time audio & video SDKs, ready to launch 🚀",
@@ -3138,6 +3137,7 @@
       "github": "https://github.com/dyte-io"
     },
     "extra": {},
+    "id": "yc-dyte",
     "country": "India",
     "alsoIn": [],
     "founded": 2020,
@@ -3151,7 +3151,6 @@
     "websiteMovedTo": "cloudflare.com"
   },
   {
-    "id": "yc-floweq",
     "source": "yc",
     "name": "FlowEQ",
     "description": "No-code workflow tool",
@@ -3201,6 +3200,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-floweq",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
@@ -3209,7 +3209,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-svix",
     "source": "yc",
     "name": "Svix",
     "description": "Enterprise ready webhooks service, open-source and in the cloud",
@@ -3260,6 +3259,7 @@
       "github": "https://github.com/svix"
     },
     "extra": {},
+    "id": "yc-svix",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -3274,7 +3274,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-gigs",
     "source": "yc",
     "name": "Gigs",
     "description": "The OS for Embedded Telecom",
@@ -3327,6 +3326,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-gigs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -3371,7 +3371,6 @@
     ]
   },
   {
-    "id": "yc-hubuc",
     "source": "yc",
     "name": "HUBUC",
     "description": "Global Card Issuing and Payment Processing Engine",
@@ -3429,6 +3428,7 @@
       "github": "https://github.com/hubuc"
     },
     "extra": {},
+    "id": "yc-hubuc",
     "country": "Spain",
     "alsoIn": [],
     "founded": 2020,
@@ -3471,7 +3471,6 @@
     ]
   },
   {
-    "id": "yc-serif-health",
     "source": "yc",
     "name": "Serif Health",
     "description": "Healthcare Price Transparency APIs and Data Products",
@@ -3526,6 +3525,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-serif-health",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -3535,7 +3535,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-anakin",
     "source": "yc",
     "name": "Anakin",
     "description": "One API to get clean data from any website for your AI agents at scale",
@@ -3590,6 +3589,7 @@
       "github": "https://github.com/Anakin-Inc"
     },
     "extra": {},
+    "id": "yc-anakin",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -3603,7 +3603,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-pluggy",
     "source": "yc",
     "name": "Pluggy",
     "description": "Plaid for Brazil: we allow developers to access users' financial data",
@@ -3676,19 +3675,19 @@
       "crunchbase": "https://www.crunchbase.com/organization/pluggy"
     },
     "extra": {},
+    "id": "yc-pluggy",
     "country": "Brazil",
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2020,
     "sameAs": [
       "plugandplay-pluggy"
     ],
+    "founded": 2020,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-buro-de-ingresos",
     "source": "yc",
     "name": "Buró de Ingresos",
     "description": "The Work Number for LatAm",
@@ -3749,6 +3748,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-buro-de-ingresos",
     "country": "Mexico",
     "alsoIn": [],
     "founded": 2026,
@@ -3762,7 +3762,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-cumbuca",
     "source": "yc",
     "name": "Cumbuca",
     "description": "Bare-metal access to Brazil's Open Finance and Pix systems",
@@ -3810,6 +3809,7 @@
       "github": "https://github.com/appcumbuca"
     },
     "extra": {},
+    "id": "yc-cumbuca",
     "country": "Brazil",
     "alsoIn": [],
     "founded": 2021,
@@ -3817,7 +3817,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-warrant",
     "source": "yc",
     "name": "Warrant",
     "description": "Authorization and access control as a service.",
@@ -3872,6 +3871,7 @@
       "github": "https://github.com/warrant-dev"
     },
     "extra": {},
+    "id": "yc-warrant",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -3879,7 +3879,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-coast",
     "source": "yc",
     "name": "Coast",
     "description": "Demo operations for the AI era",
@@ -3935,6 +3934,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/coast-6c0f"
     },
     "extra": {},
+    "id": "yc-coast",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -3949,7 +3949,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-dots",
     "source": "yc",
     "name": "Dots 💸",
     "description": "Developer friendly drop in payouts infrastructure",
@@ -4005,6 +4004,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-dots",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -4014,7 +4014,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-andi",
     "source": "yc",
     "name": "Andi",
     "description": "AI Search for the Next Generation",
@@ -4074,6 +4073,7 @@
       "github": "https://github.com/andisearch"
     },
     "extra": {},
+    "id": "yc-andi",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -4087,7 +4087,6 @@
     "contactEmail": "hello@andiai.com"
   },
   {
-    "id": "yc-pelm",
     "source": "yc",
     "name": "Pelm",
     "description": "Plaid for utilities",
@@ -4135,6 +4134,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-pelm",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -4143,7 +4143,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-wingback",
     "source": "yc",
     "name": "Wingback",
     "description": "Wingback provides tools and APIs for SaaS pricing and packaging.",
@@ -4191,6 +4190,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/wingback"
     },
     "extra": {},
+    "id": "yc-wingback",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -4204,7 +4204,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-nyckel",
     "source": "yc",
     "name": "Nyckel",
     "description": "Classify Anything",
@@ -4249,6 +4248,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-nyckel",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -4256,7 +4256,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-hyperbeam",
     "source": "yc",
     "name": "Hyperbeam",
     "description": "API for shared embeddable web browsers",
@@ -4310,6 +4309,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/hyperbeam"
     },
     "extra": {},
+    "id": "yc-hyperbeam",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2021,
@@ -4318,7 +4318,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-valari",
     "source": "yc",
     "name": "Valari",
     "description": "Embedded finance platform for LatAm.",
@@ -4372,13 +4371,13 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-valari",
     "country": "Mexico",
     "alsoIn": [],
     "founded": 2021,
     "partner": "Tom Blomfield"
   },
   {
-    "id": "yc-snaptrade",
     "source": "yc",
     "name": "SnapTrade",
     "description": "Plaid for trading",
@@ -4433,6 +4432,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-snaptrade",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2017,
@@ -4446,7 +4446,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-emobi",
     "source": "yc",
     "name": "Emobi",
     "description": "A single point integration for secure and automated EV charging.",
@@ -4506,13 +4505,13 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-emobi",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
     "partner": "Gustaf Alstromer"
   },
   {
-    "id": "yc-kable",
     "source": "yc",
     "name": "Kable",
     "description": "Usage-based billing for API companies",
@@ -4558,6 +4557,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/kable-3b17"
     },
     "extra": {},
+    "id": "yc-kable",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -4570,7 +4570,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-requestly",
     "source": "yc",
     "name": "Requestly",
     "description": "Open-Source Postman alternative",
@@ -4626,6 +4625,7 @@
       "github": "https://github.com/requestly"
     },
     "extra": {},
+    "id": "yc-requestly",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -4638,7 +4638,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-prembly-formerly-identitypass",
     "source": "yc",
     "name": "Prembly (formerly Identitypass)",
     "description": "Identity Verification API for Emerging Markets",
@@ -4696,6 +4695,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/identitypass"
     },
     "extra": {},
+    "id": "yc-prembly-formerly-identitypass",
     "country": "Nigeria",
     "alsoIn": [],
     "founded": 2021,
@@ -4710,7 +4710,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-dojah-inc",
     "source": "yc",
     "name": "Dojah Inc",
     "description": "Prevent Fraud and Onboard Users Faster",
@@ -4768,14 +4767,15 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-dojah-inc",
     "country": "Nigeria",
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2021,
     "sameAs": [
       "plugandplay-dojah"
     ],
+    "founded": 2021,
     "latestNews": {
       "title": "Nigeria’s Dojah launches new anti-fraud product for digital businesses - Disrupt Africa",
       "url": "https://disrupt-africa.com/2023/05/10/nigerias-dojah-launches-new-anti-fraud-product-for-digital-businesses/",
@@ -4785,7 +4785,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-theneo",
     "source": "yc",
     "name": "Theneo",
     "description": "Stripe-like API Docs in just a few clicks",
@@ -4831,6 +4830,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/theneo"
     },
     "extra": {},
+    "id": "yc-theneo",
     "country": "Georgia",
     "alsoIn": [],
     "founded": 2022,
@@ -4843,7 +4843,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-vessel",
     "source": "yc",
     "name": "Vessel",
     "description": "Developer-first, native integration platform for GTM tools",
@@ -4904,6 +4903,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/vessel-7897"
     },
     "extra": {},
+    "id": "yc-vessel",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -4911,7 +4911,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-sendo",
     "source": "yc",
     "name": "Sendo",
     "description": "The best SMS/RCS API for startups",
@@ -4971,6 +4970,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sendo",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -4978,7 +4978,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-karate-labs",
     "source": "yc",
     "name": "Karate Labs",
     "description": "Open-source API & UI test automation",
@@ -5035,6 +5034,7 @@
       "github": "https://github.com/karatelabs"
     },
     "extra": {},
+    "id": "yc-karate-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -5047,7 +5047,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-poly",
     "source": "yc",
     "name": "Poly",
     "description": "Intelligent Personal Cloud Storage",
@@ -5094,6 +5093,7 @@
       "github": "https://github.com/withpoly"
     },
     "extra": {},
+    "id": "yc-poly",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -5108,7 +5108,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-tailor",
     "source": "yc",
     "name": "Tailor",
     "description": "Headless ERP for retail operations",
@@ -5162,6 +5161,7 @@
       "github": "https://github.com/tailor-platform"
     },
     "extra": {},
+    "id": "yc-tailor",
     "country": "Japan",
     "alsoIn": [],
     "founded": 2021,
@@ -5176,7 +5176,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-alterya",
     "source": "yc",
     "name": "Alterya",
     "description": "Protecting Humans from Scams",
@@ -5229,6 +5228,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-alterya",
     "country": "Israel",
     "alsoIn": [],
     "founded": 2022,
@@ -5239,7 +5239,6 @@
     }
   },
   {
-    "id": "yc-integration-labs",
     "source": "yc",
     "name": "Integration Labs",
     "description": "The Unified API for Business Financial Data",
@@ -5304,6 +5303,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/clear-money"
     },
     "extra": {},
+    "id": "yc-integration-labs",
     "country": "India",
     "alsoIn": [],
     "founded": 2022,
@@ -5314,7 +5314,6 @@
     }
   },
   {
-    "id": "yc-sunlight",
     "source": "yc",
     "name": "Sunlight",
     "description": "The intelligence and execution layer for agentic B2B card payments.",
@@ -5365,6 +5364,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sunlight",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -5372,7 +5372,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-bridgecard",
     "source": "yc",
     "name": "Bridgecard",
     "description": "Card issuer for Africa",
@@ -5427,6 +5426,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/bridgecard-82df"
     },
     "extra": {},
+    "id": "yc-bridgecard",
     "country": "Nigeria",
     "alsoIn": [],
     "founded": 2021,
@@ -5434,7 +5434,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-payload",
     "source": "yc",
     "name": "Payload",
     "description": "Developer-First Headless CMS and Application Framework",
@@ -5500,6 +5499,7 @@
       "github": "https://github.com/payloadcms"
     },
     "extra": {},
+    "id": "yc-payload",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
@@ -5512,7 +5512,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-typewise",
     "source": "yc",
     "name": "Typewise",
     "description": "Customer service AI that resolves requests end-to-end.",
@@ -5563,6 +5562,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/typewise"
     },
     "extra": {},
+    "id": "yc-typewise",
     "country": "Switzerland",
     "alsoIn": [],
     "founded": 2020,
@@ -5615,7 +5615,6 @@
     ]
   },
   {
-    "id": "yc-openscale",
     "source": "yc",
     "name": "OpenScale",
     "description": "The cheapest, fastest way to run open models and agent sandboxes",
@@ -5682,6 +5681,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-openscale",
     "country": "Indonesia",
     "alsoIn": [],
     "founded": 2022,
@@ -5691,7 +5691,6 @@
     "contactEmail": "hello@openscale.so"
   },
   {
-    "id": "yc-metriport",
     "source": "yc",
     "name": "Metriport",
     "description": "Healthcare data infrastructure for next generation care delivery.",
@@ -5747,6 +5746,7 @@
       "github": "https://github.com/metriport"
     },
     "extra": {},
+    "id": "yc-metriport",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -5761,7 +5761,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-anchor",
     "source": "yc",
     "name": "Anchor",
     "description": "Embedded finance platform for African businesses",
@@ -5819,6 +5818,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-anchor",
     "country": "Nigeria",
     "alsoIn": [],
     "founded": 2022,
@@ -5833,7 +5833,6 @@
     "contactEmail": "hello@getanchor.co"
   },
   {
-    "id": "yc-movinglake",
     "source": "yc",
     "name": "MovingLake",
     "description": "Realtime Data Connectors",
@@ -5893,6 +5892,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-movinglake",
     "country": "Mexico",
     "alsoIn": [],
     "founded": 2022,
@@ -5901,7 +5901,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-vizzly",
     "source": "yc",
     "name": "Vizzly",
     "description": "Customer-Facing Analytics for Modern SaaS.",
@@ -5956,13 +5955,13 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-vizzly",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2022,
     "partner": "Brad Flora"
   },
   {
-    "id": "yc-intuned",
     "source": "yc",
     "name": "Intuned",
     "description": "Code-first scrapers and RPAs — built and maintained by AI",
@@ -6013,6 +6012,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-intuned",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -6020,7 +6020,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-laminate",
     "source": "yc",
     "name": "Laminate",
     "description": "Design, manufacture, and fulfill physical debit/credit cards. Keep using the issuing stack you <3. We work with them.",
@@ -6063,6 +6062,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-laminate",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -6071,7 +6071,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-versori",
     "source": "yc",
     "name": "Versori",
     "description": "Agentic integrations & automations for enterprise",
@@ -6124,6 +6123,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-versori",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2022,
@@ -6168,7 +6168,6 @@
     ]
   },
   {
-    "id": "yc-nango",
     "source": "yc",
     "name": "Nango",
     "description": "A single API for all your integrations",
@@ -6223,6 +6222,7 @@
       "github": "https://github.com/NangoHQ"
     },
     "extra": {},
+    "id": "yc-nango",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -6232,7 +6232,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-mercoa",
     "source": "yc",
     "name": "Mercoa",
     "description": "AI Agent for Billpay platforms to pay invoices with virtual cards",
@@ -6280,6 +6279,7 @@
       "github": "https://github.com/mercoa-finance"
     },
     "extra": {},
+    "id": "yc-mercoa",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -6287,7 +6287,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-poplarml",
     "source": "yc",
     "name": "PoplarML",
     "description": "Deploy Machine Learning Models with One Command",
@@ -6345,12 +6344,12 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-poplarml",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022
   },
   {
-    "id": "yc-trigo",
     "source": "yc",
     "name": "Trigo",
     "description": "Rent verification API for landlords and lenders",
@@ -6404,6 +6403,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-trigo",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -6417,7 +6417,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-propexo",
     "source": "yc",
     "name": "Propexo",
     "description": "Plaid for Commercial Real Estate",
@@ -6472,6 +6471,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-propexo",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -6485,7 +6485,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-ezdubs",
     "source": "yc",
     "name": "EzDubs",
     "description": "Real-time speech translation",
@@ -6540,6 +6539,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-ezdubs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -6551,7 +6551,6 @@
     }
   },
   {
-    "id": "yc-fastgen",
     "source": "yc",
     "name": "Fastgen",
     "description": "Webflow for the Backend",
@@ -6614,13 +6613,13 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-fastgen",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Gustaf Alstromer"
   },
   {
-    "id": "yc-playai",
     "source": "yc",
     "name": "PlayAI",
     "description": "Our mission is to make Voice AI accessible and useful to all.",
@@ -6676,15 +6675,16 @@
       "github": "https://github.com/playht"
     },
     "extra": {},
+    "id": "yc-playai",
     "country": "United States",
     "alsoIn": [
       "500"
     ],
-    "founded": 2021,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "500-playht"
     ],
+    "founded": 2021,
+    "partner": "Gustaf Alstromer",
     "latestNews": {
       "title": "PlayAI raises $21M funding and releases a new voice model",
       "url": "https://blog.play.ai/blog/21m-funding",
@@ -6692,7 +6692,6 @@
     }
   },
   {
-    "id": "yc-fern-buildwithfern-com",
     "source": "yc",
     "name": "Fern",
     "description": "Instantly offer SDKs and API Docs",
@@ -6756,6 +6755,7 @@
       "github": "https://github.com/fern-api"
     },
     "extra": {},
+    "id": "yc-fern-buildwithfern-com",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -6769,7 +6769,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-superapi",
     "source": "yc",
     "name": "SuperAPI",
     "description": "Programmable API gateway that makes APIs cacheable",
@@ -6815,6 +6814,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-superapi",
     "country": "India",
     "alsoIn": [],
     "founded": 2022,
@@ -6823,7 +6823,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-escape",
     "source": "yc",
     "name": "Escape",
     "description": "Offensive security for the teams that are 100x outnumbered",
@@ -6881,6 +6880,7 @@
       "github": "https://github.com/Escape-Technologies"
     },
     "extra": {},
+    "id": "yc-escape",
     "country": "France",
     "alsoIn": [],
     "founded": 2020,
@@ -6929,7 +6929,6 @@
     }
   },
   {
-    "id": "yc-speccheck",
     "source": "yc",
     "name": "SpecCheck",
     "description": "Unifying how the optical industry does business.",
@@ -6985,6 +6984,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-speccheck",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -6996,7 +6996,6 @@
     }
   },
   {
-    "id": "yc-sohar-health",
     "source": "yc",
     "name": "Sohar Health",
     "description": "AI-powered insurance verification to boost patient conversion.",
@@ -7053,6 +7052,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/sohar-health"
     },
     "extra": {},
+    "id": "yc-sohar-health",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7066,7 +7066,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-terminal",
     "source": "yc",
     "name": "Terminal",
     "description": "Plaid for Telematics Data in Commercial Trucking",
@@ -7120,6 +7119,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/terminal-4fea"
     },
     "extra": {},
+    "id": "yc-terminal",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2023,
@@ -7134,7 +7134,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-skyvern",
     "source": "yc",
     "name": "Skyvern",
     "description": "Open Source AI Agent to automate browser workflows via an API",
@@ -7193,6 +7192,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-skyvern",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7202,7 +7202,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-recipeui",
     "source": "yc",
     "name": "RecipeUI",
     "description": "The open source Postman alternative.",
@@ -7254,6 +7253,7 @@
       "github": "https://github.com/RecipeUI"
     },
     "extra": {},
+    "id": "yc-recipeui",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7261,7 +7261,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-smobi",
     "source": "yc",
     "name": "Smobi",
     "description": "Send texts your customers actually want over RCS",
@@ -7316,6 +7315,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-smobi",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7323,7 +7323,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-minded",
     "source": "yc",
     "name": "Minded",
     "description": "Cursor for AI Agents",
@@ -7381,6 +7380,7 @@
       "github": "https://github.com/minded-ai"
     },
     "extra": {},
+    "id": "yc-minded",
     "country": "Israel",
     "alsoIn": [],
     "founded": 2023,
@@ -7389,7 +7389,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-inconvo",
     "source": "yc",
     "name": "Inconvo",
     "description": "Build chat-with-data agents for customer-facing applications",
@@ -7456,6 +7455,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-inconvo",
     "country": "Ireland",
     "alsoIn": [],
     "founded": 2023,
@@ -7463,7 +7463,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-morph",
     "source": "yc",
     "name": "Morph",
     "description": "Fast Models Optimized for Coding Agents",
@@ -7515,6 +7514,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-morph",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -7524,7 +7524,6 @@
     "contactEmail": "info@morphllm.com"
   },
   {
-    "id": "yc-glide-buildwithglide-com",
     "source": "yc",
     "name": "Glide",
     "description": "Crypto Deposits, Wallet Funding, and Pay-with-crypto Infra",
@@ -7582,6 +7581,7 @@
       "github": "https://github.com/usewalletkit"
     },
     "extra": {},
+    "id": "yc-glide-buildwithglide-com",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7591,7 +7591,6 @@
     "contactEmail": "founders@buildwithglide.com"
   },
   {
-    "id": "yc-opensteer",
     "source": "yc",
     "name": "Opensteer",
     "description": "Specialized agents for real work",
@@ -7644,6 +7643,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-opensteer",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7652,7 +7652,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-tesseral",
     "source": "yc",
     "name": "Tesseral",
     "description": "The open source platform for managing identity in business software",
@@ -7717,6 +7716,7 @@
       "github": "https://github.com/tesseral-labs"
     },
     "extra": {},
+    "id": "yc-tesseral",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7728,7 +7728,6 @@
     }
   },
   {
-    "id": "yc-precip",
     "source": "yc",
     "name": "Precip",
     "description": "High precision AI weather",
@@ -7781,6 +7780,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/precip"
     },
     "extra": {},
+    "id": "yc-precip",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7789,7 +7789,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-trieve",
     "source": "yc",
     "name": "Trieve",
     "description": "All-in-one API for search, RAG, & recommendations",
@@ -7849,6 +7848,7 @@
       "github": "https://github.com/devflowinc"
     },
     "extra": {},
+    "id": "yc-trieve",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -7860,7 +7860,6 @@
     }
   },
   {
-    "id": "yc-downlink",
     "source": "yc",
     "name": "Downlink",
     "description": "Make your LLMs 3x faster.",
@@ -7912,6 +7911,7 @@
       "github": "https://github.com/Titan-Systems"
     },
     "extra": {},
+    "id": "yc-downlink",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -7921,7 +7921,6 @@
     "contactEmail": "hello@downlink.dev"
   },
   {
-    "id": "yc-fileforge",
     "source": "yc",
     "name": "Fileforge",
     "description": "API For PDF Document Workflows",
@@ -7990,13 +7989,13 @@
       "github": "https://github.com/OnedocLabs"
     },
     "extra": {},
+    "id": "yc-fileforge",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Pete Koomen"
   },
   {
-    "id": "yc-magic-hour",
     "source": "yc",
     "name": "Magic Hour",
     "description": "AI media creation platform for creators and developers",
@@ -8054,6 +8053,7 @@
       "github": "https://github.com/magichourhq"
     },
     "extra": {},
+    "id": "yc-magic-hour",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -8062,7 +8062,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-integuru",
     "source": "yc",
     "name": "Integuru",
     "description": "Generate fast, reliable APIs for any platform",
@@ -8120,6 +8119,7 @@
       "github": "https://github.com/Integuru-AI"
     },
     "extra": {},
+    "id": "yc-integuru",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -8128,7 +8128,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-videogen",
     "source": "yc",
     "name": "VideoGen",
     "description": "Create professional videos in minutes with AI, online or via API",
@@ -8182,6 +8181,7 @@
       "github": "https://github.com/video-gen"
     },
     "extra": {},
+    "id": "yc-videogen",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -8191,7 +8191,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-scape",
     "source": "yc",
     "name": "Scape",
     "description": "The intelligent inbox that works for you",
@@ -8242,6 +8241,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-scape",
     "country": "Sweden",
     "alsoIn": [],
     "founded": 2024,
@@ -8272,7 +8272,6 @@
     ]
   },
   {
-    "id": "yc-panora",
     "source": "yc",
     "name": "Panora",
     "description": "Turning messy inboxes into ERP-Ready Data",
@@ -8319,6 +8318,7 @@
       "github": "https://github.com/panoratech"
     },
     "extra": {},
+    "id": "yc-panora",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -8327,7 +8327,6 @@
     "contactEmail": "contact@getpanora.com"
   },
   {
-    "id": "yc-oway",
     "source": "yc",
     "name": "Oway",
     "description": "Building the open operating system for the automated physical economy.",
@@ -8377,6 +8376,7 @@
       "github": "https://github.com/Oway-Inc"
     },
     "extra": {},
+    "id": "yc-oway",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -8391,7 +8391,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-vespper",
     "source": "yc",
     "name": "Vespper",
     "description": "The best DOCX MCP for agents to edit microsoft word documents",
@@ -8449,6 +8448,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/vespper"
     },
     "extra": {},
+    "id": "yc-vespper",
     "country": "Israel",
     "alsoIn": [],
     "founded": 2024,
@@ -8457,7 +8457,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-crustdata",
     "source": "yc",
     "name": "Crustdata",
     "description": "Real-time B2B data via simple APIs",
@@ -8519,6 +8518,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-crustdata",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -8533,7 +8533,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-abundant",
     "source": "yc",
     "name": "Abundant",
     "description": "Agent simulation and RL for researchers",
@@ -8595,6 +8594,7 @@
       "github": "https://github.com/abundant-ai"
     },
     "extra": {},
+    "id": "yc-abundant",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -8605,7 +8605,6 @@
     "contactEmail": "info@abundant.ai"
   },
   {
-    "id": "yc-surge",
     "source": "yc",
     "name": "Surge",
     "description": "Stripe for telephony",
@@ -8662,6 +8661,7 @@
       "github": "https://github.com/surgeapi"
     },
     "extra": {},
+    "id": "yc-surge",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -8670,7 +8670,6 @@
     "contactEmail": "sales@surge.app"
   },
   {
-    "id": "yc-quantstruct",
     "source": "yc",
     "name": "Quantstruct",
     "description": "AI documentation engineer – test & autoimprove stale product docs",
@@ -8724,6 +8723,7 @@
       "github": "https://github.com/quantstruct"
     },
     "extra": {},
+    "id": "yc-quantstruct",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -8733,7 +8733,6 @@
     "contactEmail": "founders@quantstruct.com"
   },
   {
-    "id": "yc-rejot",
     "source": "yc",
     "name": "ReJot",
     "description": "We turn complex API integrations into drop‑in full‑stack libraries",
@@ -8789,6 +8788,7 @@
       "github": "https://github.com/rejot-dev"
     },
     "extra": {},
+    "id": "yc-rejot",
     "country": "Netherlands",
     "alsoIn": [],
     "founded": 2024,
@@ -8797,7 +8797,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-browser-use",
     "source": "yc",
     "name": "Browser Use",
     "description": "Agents that use the browser.",
@@ -8855,6 +8854,7 @@
       "github": "https://github.com/gregpr07"
     },
     "extra": {},
+    "id": "yc-browser-use",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -8869,7 +8869,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-blindpay",
     "source": "yc",
     "name": "BlindPay",
     "description": "Stablecoin API for global payments",
@@ -8931,6 +8930,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-blindpay",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -8939,7 +8939,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-parsewise",
     "source": "yc",
     "name": "Parsewise",
     "description": "Multi-document processing for your risk teams, AI agents, pipelines",
@@ -8992,6 +8991,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/parsewise"
     },
     "extra": {},
+    "id": "yc-parsewise",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2024,
@@ -9002,7 +9002,6 @@
     "contactEmail": "sales@parsewise.ai"
   },
   {
-    "id": "yc-habit-labs-habit-inc",
     "source": "yc",
     "name": "HABIT Labs",
     "description": "Accelerating world models.",
@@ -9056,6 +9055,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-habit-labs-habit-inc",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -9064,7 +9064,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-agentmail",
     "source": "yc",
     "name": "AgentMail",
     "description": "Email Inboxes for AI Agents",
@@ -9127,6 +9126,7 @@
       "github": "https://github.com/agentmail-to"
     },
     "extra": {},
+    "id": "yc-agentmail",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -9141,7 +9141,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-tesora",
     "source": "yc",
     "name": "Tesora",
     "description": "Frontier AI for Actuaries",
@@ -9196,6 +9195,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/tesora-5a73"
     },
     "extra": {},
+    "id": "yc-tesora",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -9205,7 +9205,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-notte",
     "source": "yc",
     "name": "Notte",
     "description": "Browser infra for AI agents: sessions, auth, proxies, payments",
@@ -9264,6 +9263,7 @@
       "github": "https://github.com/nottelabs"
     },
     "extra": {},
+    "id": "yc-notte",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -9273,7 +9273,6 @@
     "contactEmail": "hello@notte.cc"
   },
   {
-    "id": "yc-aircaps-ai",
     "source": "yc",
     "name": "AirCaps AI",
     "description": "Voice AI that hears what other models miss.",
@@ -9332,6 +9331,7 @@
       "github": "https://github.com/aircaps"
     },
     "extra": {},
+    "id": "yc-aircaps-ai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -9340,7 +9340,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-parse-parse-bot",
     "source": "yc",
     "name": "Parse",
     "description": "Build an API to interact with any website.",
@@ -9385,6 +9384,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-parse-parse-bot",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -9393,7 +9393,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-captain",
     "source": "yc",
     "name": "Captain",
     "description": "Agent Infra for File Search",
@@ -9447,6 +9446,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/captain-technologies"
     },
     "extra": {},
+    "id": "yc-captain",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -9455,7 +9455,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-s2-dev",
     "source": "yc",
     "name": "s2.dev",
     "description": "API for unlimited, durable, real-time streams",
@@ -9511,6 +9510,7 @@
       "github": "https://github.com/s2-streamstore"
     },
     "extra": {},
+    "id": "yc-s2-dev",
     "country": "United States",
     "alsoIn": [],
     "founded": 2024,
@@ -9519,7 +9519,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-metorial",
     "source": "yc",
     "name": "Metorial",
     "description": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
@@ -9581,6 +9580,7 @@
       "github": "https://github.com/metorial"
     },
     "extra": {},
+    "id": "yc-metorial",
     "country": "Austria",
     "alsoIn": [],
     "founded": 2025,
@@ -9595,7 +9595,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-salus",
     "source": "yc",
     "name": "Salus",
     "description": "Guardrails to validate your agent's actions before they execute",
@@ -9641,6 +9640,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-salus",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -9650,7 +9650,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-sensor-dev",
     "source": "yc",
     "name": "Sensor.dev",
     "description": "AI code & security review for teams that ship fast",
@@ -9700,20 +9699,20 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-sensor-dev",
     "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2026,
-    "partner": "Ankit Gupta",
     "sameAs": [
       "yc-archal"
     ],
+    "founded": 2026,
+    "partner": "Ankit Gupta",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@sensor.dev"
   },
   {
-    "id": "yc-chert",
     "source": "yc",
     "name": "Chert",
     "description": "FaceTime and iMessage infrastructure for AI Agents",
@@ -9769,6 +9768,7 @@
       "github": "https://github.com/cherthq"
     },
     "extra": {},
+    "id": "yc-chert",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -9777,7 +9777,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-keyframe-labs",
     "source": "yc",
     "name": "Keyframe Labs",
     "description": "Bring AI to life with the world's best interactive avatars",
@@ -9832,6 +9831,7 @@
       "github": "https://github.com/keyframelabs"
     },
     "extra": {},
+    "id": "yc-keyframe-labs",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -9840,7 +9840,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-click",
     "source": "yc",
     "name": "Click",
     "description": "Managed Agents API",
@@ -9888,6 +9887,7 @@
       "github": "https://github.com/use-click"
     },
     "extra": {},
+    "id": "yc-click",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -9896,7 +9896,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-luca-iq",
     "source": "yc",
     "name": "Luca IQ",
     "description": "API-first tax engine for CPA firms and developers",
@@ -9948,6 +9947,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-luca-iq",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -9962,7 +9962,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-ploid",
     "source": "yc",
     "name": "Ploid",
     "description": "The people data company for the agent era",
@@ -10015,6 +10014,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-ploid",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -10024,7 +10024,6 @@
     "contactEmail": "sales@ploid.com"
   },
   {
-    "id": "yc-pomerado",
     "source": "yc",
     "name": "Pomerado",
     "description": "Turn any website into a deterministic API for your agents, in minutes",
@@ -10081,6 +10080,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-pomerado",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
@@ -10090,7 +10090,6 @@
     "contactEmail": "founders@pomerado.ai"
   },
   {
-    "id": "yc-terse",
     "source": "yc",
     "name": "Terse",
     "description": "Open Source Infrastructure for Multiplayer AI",
@@ -10146,6 +10145,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-terse",
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
@@ -10155,7 +10155,6 @@
     "contactEmail": "founders@useterse.ai"
   },
   {
-    "id": "yc-phone-harness",
     "source": "yc",
     "name": "Phone Harness",
     "description": "Let your agent use phones",
@@ -10202,6 +10201,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-phone-harness",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,

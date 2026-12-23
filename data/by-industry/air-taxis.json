@@ -1,6 +1,5 @@
 [
   {
-    "id": "yc-flytenow",
     "source": "yc",
     "name": "Flytenow",
     "description": "Ride sharing for small planes",
@@ -60,6 +59,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/flytenow"
     },
     "extra": {},
+    "id": "yc-flytenow",
     "country": "United States",
     "alsoIn": [],
     "founded": 2013,
@@ -67,7 +67,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-skyways",
     "source": "yc",
     "name": "Skyways",
     "description": "Creating a new form of air transportation to advance our civilization",
@@ -115,6 +114,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/skyways"
     },
     "extra": {},
+    "id": "yc-skyways",
     "country": "United States",
     "alsoIn": [],
     "founded": 2017,
@@ -129,7 +129,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-spaceryde",
     "source": "yc",
     "name": "SpaceRyde",
     "description": "The Rocket Network: Sustainable & On-Demand Delivery Anywhere in Space",
@@ -180,17 +179,17 @@
       "crunchbase": "https://www.crunchbase.com/organization/loonify-space"
     },
     "extra": {},
+    "id": "yc-spaceryde",
     "country": "United States",
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2018,
     "sameAs": [
       "cdl-spaceryde"
-    ]
+    ],
+    "founded": 2018
   },
   {
-    "id": "yc-jetpack-aviation",
     "source": "yc",
     "name": "JetPack Aviation",
     "description": "Flying motorcycles",
@@ -241,12 +240,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/jetpack-aviation"
     },
     "extra": {},
+    "id": "yc-jetpack-aviation",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016
   },
   {
-    "id": "yc-talyn-air",
     "source": "yc",
     "name": "Talyn Air",
     "description": "Long range, battery electric vertical take-off and landing aircraft.",
@@ -303,14 +302,15 @@
       "crunchbase": "https://www.crunchbase.com/organization/talyn-air"
     },
     "extra": {},
+    "id": "yc-talyn-air",
     "country": "United States",
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2019,
     "sameAs": [
       "cdl-talyn-air"
     ],
+    "founded": 2019,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   }

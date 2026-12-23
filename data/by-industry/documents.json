@@ -1,6 +1,5 @@
 [
   {
-    "id": "yc-clerky",
     "source": "yc",
     "name": "Clerky",
     "description": "Makes legal paperwork easy for startups and their attorneys.",
@@ -53,6 +52,7 @@
       "github": "https://github.com/clerky"
     },
     "extra": {},
+    "id": "yc-clerky",
     "country": "United States",
     "alsoIn": [],
     "founded": 2011,
@@ -65,7 +65,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-draft",
     "source": "yc",
     "name": "Draft",
     "description": "Making Draft. Super simple version control and collaboration for…",
@@ -113,12 +112,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/draft"
     },
     "extra": {},
+    "id": "yc-draft",
     "country": "United States",
     "alsoIn": [],
     "founded": 2011
   },
   {
-    "id": "yc-crocodoc",
     "source": "yc",
     "name": "Crocodoc",
     "description": "Embed PDFs, PowerPoints, and other documents into web and mobile apps",
@@ -187,17 +186,17 @@
       "crunchbase": "https://www.crunchbase.com/organization/crocodoc"
     },
     "extra": {},
+    "id": "yc-crocodoc",
     "country": "United States",
     "alsoIn": [
       "500"
     ],
-    "founded": 2007,
     "sameAs": [
       "500-crocodoc"
-    ]
+    ],
+    "founded": 2007
   },
   {
-    "id": "yc-zenter",
     "source": "yc",
     "name": "Zenter",
     "description": "Zenter is the gmail of slides",
@@ -251,12 +250,12 @@
       "crunchbase": "https://www.crunchbase.com/organization/zenter"
     },
     "extra": {},
+    "id": "yc-zenter",
     "country": "United States",
     "alsoIn": [],
     "founded": 2007
   },
   {
-    "id": "yc-willing",
     "source": "yc",
     "name": "Willing",
     "description": "The best way to make your legal will.",
@@ -312,17 +311,17 @@
       "crunchbase": "https://www.crunchbase.com/organization/willing"
     },
     "extra": {},
+    "id": "yc-willing",
     "country": "United States",
     "alsoIn": [
       "500"
     ],
-    "founded": 2014,
     "sameAs": [
       "500-willing"
-    ]
+    ],
+    "founded": 2014
   },
   {
-    "id": "yc-getaccept",
     "source": "yc",
     "name": "GetAccept",
     "description": "Close deals faster. Digitally.",
@@ -382,6 +381,7 @@
       "github": "https://github.com/getaccept"
     },
     "extra": {},
+    "id": "yc-getaccept",
     "country": "Sweden",
     "alsoIn": [],
     "founded": 2016,
@@ -420,7 +420,6 @@
     ]
   },
   {
-    "id": "yc-bonsai",
     "source": "yc",
     "name": "Bonsai",
     "description": "The all-in-one solution for small businesses and self-employed.",
@@ -464,6 +463,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/bonsai-2"
     },
     "extra": {},
+    "id": "yc-bonsai",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
@@ -476,7 +476,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-disclosures-io",
     "source": "yc",
     "name": "disclosures.io",
     "description": "The Complete Listing Toolkit for the New Era of Real Estate",
@@ -538,6 +537,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/disclosures-io"
     },
     "extra": {},
+    "id": "yc-disclosures-io",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
@@ -546,7 +546,6 @@
     "websiteMovedTo": "homelight.com"
   },
   {
-    "id": "yc-slite",
     "source": "yc",
     "name": "Slite",
     "description": "The self-maintaining knowledge base",
@@ -593,6 +592,7 @@
       "github": "https://github.com/sliteteam"
     },
     "extra": {},
+    "id": "yc-slite",
     "country": "France",
     "alsoIn": [],
     "founded": 2017,
@@ -629,7 +629,6 @@
     ]
   },
   {
-    "id": "yc-lawyaw",
     "source": "yc",
     "name": "Lawyaw",
     "description": "Automating document-based workflows",
@@ -676,6 +675,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/lawyaw"
     },
     "extra": {},
+    "id": "yc-lawyaw",
     "country": "United States",
     "alsoIn": [],
     "founded": 2016,
@@ -686,7 +686,6 @@
     }
   },
   {
-    "id": "yc-handl",
     "source": "yc",
     "name": "Handl",
     "description": "Handl converts documents (invoices, income stabs, custom forms, etc.)…",
@@ -740,6 +739,7 @@
       "github": "https://github.com/dbrainio"
     },
     "extra": {},
+    "id": "yc-handl",
     "country": "United States",
     "alsoIn": [],
     "founded": 2018,
@@ -747,7 +747,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-seal",
     "source": "yc",
     "name": "Seal",
     "description": "All-in-one workspace for companies making regulated products",
@@ -793,22 +792,22 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-seal",
     "country": "United Kingdom",
     "alsoIn": [
       "ef"
     ],
-    "founded": 2019,
-    "partner": "Harj Taggar",
     "sameAs": [
       "ef-seal"
     ],
+    "founded": 2019,
+    "partner": "Harj Taggar",
     "openRoles": 4,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@seal.run"
   },
   {
-    "id": "yc-curvenote",
     "source": "yc",
     "name": "Curvenote",
     "description": "The scientific content management system for R&D teams",
@@ -868,13 +867,13 @@
       "github": "https://github.com/curvenote"
     },
     "extra": {},
+    "id": "yc-curvenote",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2019,
     "partner": "Nicolas Dessaigne"
   },
   {
-    "id": "yc-fifthtry",
     "source": "yc",
     "name": "FifthTry",
     "description": "Continuous Documentation To End Documentation Rot",
@@ -921,12 +920,12 @@
       "github": "https://github.com/FifthTry"
     },
     "extra": {},
+    "id": "yc-fifthtry",
     "country": "India",
     "alsoIn": [],
     "founded": 2020
   },
   {
-    "id": "yc-roger",
     "source": "yc",
     "name": "ROGER",
     "description": "The Best Way to Sign Contracts Since Handshakes. Roger that.",
@@ -976,6 +975,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-roger",
     "country": "United States",
     "alsoIn": [],
     "founded": 2020,
@@ -984,7 +984,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-pactima",
     "source": "yc",
     "name": "Pactima",
     "description": "Live video signing for real-time agreements",
@@ -1040,6 +1039,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-pactima",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2020,
@@ -1047,7 +1047,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-powerdocs",
     "source": "yc",
     "name": "Powerdocs",
     "description": "Create professional proposals, quotes, and documents in seconds.",
@@ -1104,12 +1103,12 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-powerdocs",
     "country": "Germany",
     "alsoIn": [],
     "founded": 2021
   },
   {
-    "id": "yc-numind",
     "source": "yc",
     "name": "NuMind",
     "description": "The LLM provider for Document Extraction",
@@ -1164,6 +1163,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/numind"
     },
     "extra": {},
+    "id": "yc-numind",
     "country": "France",
     "alsoIn": [],
     "founded": 2022,
@@ -1194,7 +1194,6 @@
     ]
   },
   {
-    "id": "yc-provision",
     "source": "yc",
     "name": "Provision",
     "description": "Ironclad for construction",
@@ -1243,6 +1242,7 @@
       "github": "https://github.com/provisionsoftwarecorporation"
     },
     "extra": {},
+    "id": "yc-provision",
     "country": "Canada",
     "alsoIn": [],
     "founded": 2022,
@@ -1252,7 +1252,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-uplink",
     "source": "yc",
     "name": "UpLink",
     "description": "Document Collection Software for Accountants, Auditors, and Lawyers",
@@ -1318,6 +1317,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-uplink",
     "country": "United States",
     "alsoIn": [],
     "founded": 2021,
@@ -1325,7 +1325,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-landeed",
     "source": "yc",
     "name": "Landeed",
     "description": "Landeed is India’s digital infrastructure for property intelligence,…",
@@ -1378,6 +1377,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-landeed",
     "country": "India",
     "alsoIn": [],
     "founded": 2022,
@@ -1392,7 +1392,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-mulligan",
     "source": "yc",
     "name": "Mulligan",
     "description": "AI automation for insurance brokerages",
@@ -1451,6 +1450,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-mulligan",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -1463,7 +1463,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-extend",
     "source": "yc",
     "name": "Extend",
     "description": "Production-ready document processing",
@@ -1519,15 +1518,16 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-extend",
     "country": "United States",
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2023,
-    "partner": "Brad Flora",
     "sameAs": [
       "cdl-extend-ai"
     ],
+    "founded": 2023,
+    "partner": "Brad Flora",
     "latestNews": {
       "title": "Extend Raises $17 Million to Build the Document Processing Cloud | Extend",
       "url": "https://www.extend.ai/resources/series-a",
@@ -1537,7 +1537,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-tableflow",
     "source": "yc",
     "name": "TableFlow",
     "description": "AI Teammates for Data Tasks",
@@ -1596,6 +1595,7 @@
       "github": "https://github.com/tableflowhq"
     },
     "extra": {},
+    "id": "yc-tableflow",
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
@@ -1604,7 +1604,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-automat",
     "source": "yc",
     "name": "Automat",
     "description": "Agentic automation that understands context, recovers, and improves.",
@@ -1662,6 +1661,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-automat",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -1676,7 +1676,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-docsum",
     "source": "yc",
     "name": "Docsum",
     "description": "AI Legal Intelligence Platform",
@@ -1730,6 +1729,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-docsum",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -1738,7 +1738,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-reducto",
     "source": "yc",
     "name": "Reducto",
     "description": "The complete agentic document platform",
@@ -1798,6 +1797,7 @@
       "github": "https://github.com/reductoai"
     },
     "extra": {},
+    "id": "yc-reducto",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -1812,7 +1812,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-inquery",
     "source": "yc",
     "name": "InQuery",
     "description": "Intelligent Medical Record Reviews",
@@ -1867,6 +1866,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-inquery",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
@@ -1875,7 +1875,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-fileforge",
     "source": "yc",
     "name": "Fileforge",
     "description": "API For PDF Document Workflows",
@@ -1944,13 +1943,13 @@
       "github": "https://github.com/OnedocLabs"
     },
     "extra": {},
+    "id": "yc-fileforge",
     "country": "United States",
     "alsoIn": [],
     "founded": 2023,
     "partner": "Pete Koomen"
   },
   {
-    "id": "yc-vespper",
     "source": "yc",
     "name": "Vespper",
     "description": "The best DOCX MCP for agents to edit microsoft word documents",
@@ -2008,6 +2007,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/vespper"
     },
     "extra": {},
+    "id": "yc-vespper",
     "country": "Israel",
     "alsoIn": [],
     "founded": 2024,
@@ -2016,7 +2016,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-finbar",
     "source": "yc",
     "name": "Finbar",
     "description": "Financial intelligence for every investor",
@@ -2068,6 +2067,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-finbar",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2023,
@@ -2076,7 +2076,6 @@
     "contactEmail": "inquiries@finbar.com"
   },
   {
-    "id": "yc-vantel",
     "source": "yc",
     "name": "Vantel",
     "description": "AI Platform for Commercial Insurance Brokerages",
@@ -2133,6 +2132,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-vantel",
     "country": "Sweden",
     "alsoIn": [],
     "founded": 2024,
@@ -2141,7 +2141,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-parsewise",
     "source": "yc",
     "name": "Parsewise",
     "description": "Multi-document processing for your risk teams, AI agents, pipelines",
@@ -2194,6 +2193,7 @@
       "crunchbase": "https://www.crunchbase.com/organization/parsewise"
     },
     "extra": {},
+    "id": "yc-parsewise",
     "country": "United Kingdom",
     "alsoIn": [],
     "founded": 2024,
@@ -2204,7 +2204,6 @@
     "contactEmail": "sales@parsewise.ai"
   },
   {
-    "id": "yc-telamont",
     "source": "yc",
     "name": "Telamont",
     "description": "AI that catches errors in construction documents",
@@ -2257,6 +2256,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-telamont",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,

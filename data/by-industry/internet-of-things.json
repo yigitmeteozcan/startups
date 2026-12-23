@@ -1,6 +1,5 @@
 [
   {
-    "id": "techstars-door",
     "source": "techstars",
     "name": "DOOR",
     "description": "Your Key to Smart Buildings",
@@ -33,13 +32,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-door",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-kepler-communications",
     "source": "techstars",
     "name": "Kepler Communications",
     "description": "Enabling real-time communications access to other spacecraft by developing a constellation of data relaying satellites that will effectively act as on-orbit cell phone towers.",
@@ -76,6 +75,7 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-kepler-communications",
     "country": "Canada",
     "alsoIn": [
       "cdl",
@@ -90,7 +90,6 @@
     "contactEmail": "info@kepler.space"
   },
   {
-    "id": "techstars-telnyx",
     "source": "techstars",
     "name": "telnyx",
     "description": "Telnyx provides developers access to real-time voice and SMS capabilities via communication API.",
@@ -124,13 +123,13 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-telnyx",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-bevi",
     "source": "techstars",
     "name": "Bevi",
     "description": "Bevi is a smart water cooler that customizes still and sparkling water with healthy flavors.",
@@ -165,6 +164,7 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-bevi",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -172,7 +172,6 @@
     "contactEmail": "sales@bevi.co"
   },
   {
-    "id": "techstars-tive",
     "source": "techstars",
     "name": "Tive",
     "description": "Sensor driven supply chain optimization.",
@@ -206,13 +205,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-tive",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-laminar",
     "source": "techstars",
     "name": "Laminar",
     "description": "IoT-enabled management platform helping heavy water-using industrials optimize water usage and treatment through predictive diagnostics.",
@@ -248,6 +247,7 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-laminar",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -255,7 +255,6 @@
     "contactEmail": "hello@runlaminar.com"
   },
   {
-    "id": "techstars-blink",
     "source": "techstars",
     "name": "Blink",
     "description": "Intelligence at work",
@@ -290,6 +289,7 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-blink",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -319,7 +319,6 @@
     ]
   },
   {
-    "id": "techstars-green-eye-technology",
     "source": "techstars",
     "name": "Green Eye Technology",
     "description": "Utilizes A.I. to disrupt the agricultural pest control process by providing precise herbicide application",
@@ -352,6 +351,7 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-green-eye-technology",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -369,7 +369,71 @@
     ]
   },
   {
-    "id": "techstars-urban-sky",
+    "source": "techstars",
+    "name": "Owlet Baby Care",
+    "description": "Owlet's baby monitoring ecosystem works together seamlessly to give your family easier days and nights.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_4e1928ce3f6a977877094e23f.jpg",
+    "website": "https://owletcare.com",
+    "location": "Lehi, Utah, United States",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Digital health",
+      "Healthtech",
+      "Internet of Things"
+    ],
+    "year": 2013,
+    "program": "R/GA Accelerator, powered by Techstars",
+    "programSlugs": [],
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/owlet-care-monitors",
+      "twitter": "https://twitter.com/owletbabycare",
+      "facebook": "https://facebook.com/OwletBabyMonitors",
+      "crunchbase": "https://crunchbase.com/organization/owlet"
+    },
+    "extra": {
+      "city": "Lehi",
+      "state_province": "Utah",
+      "country": "United States"
+    },
+    "id": "techstars-owlet-baby-care",
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-01-07",
+        "title": "Accuracy Evaluation of the Owlet OSS 3.0-M1 Sensor in Toddlers and Preschoolers",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07321938"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-02-27",
+        "title": "Accuracy Of The Owlet OSS 3.0 During Standardized Stable Hypoxia Plateaus",
+        "step": "Study",
+        "status": "completed",
+        "url": "https://clinicaltrials.gov/study/NCT06850610"
+      },
+      {
+        "kind": "trial",
+        "date": "2025-01-13",
+        "title": "Evaluation of Accuracy of the Owlet OSS 3.0 Sensor in the Neonatal Population",
+        "step": "Study",
+        "status": "recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT06771206"
+      }
+    ]
+  },
+  {
     "source": "techstars",
     "name": "Urban Sky",
     "description": "Developing stratospheric Microballoons to capture the freshest, high-res earth observation data.",
@@ -406,6 +470,7 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-urban-sky",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -413,72 +478,6 @@
     "contactEmail": "info@urbansky.com"
   },
   {
-    "id": "techstars-owlet-baby-care",
-    "source": "techstars",
-    "name": "Owlet Baby Care",
-    "description": "Owlet's baby monitoring ecosystem works together seamlessly to give your family easier days and nights.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_4e1928ce3f6a977877094e23f.jpg",
-    "website": "https://owletcare.com",
-    "location": "Lehi, Utah, United States",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Digital health",
-      "Healthtech",
-      "Internet of Things"
-    ],
-    "year": 2013,
-    "program": "R/GA Accelerator, powered by Techstars",
-    "programSlugs": [],
-    "isExit": true,
-    "isUnicorn": true,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/owlet-care-monitors",
-      "twitter": "https://twitter.com/owletbabycare",
-      "facebook": "https://facebook.com/OwletBabyMonitors",
-      "crunchbase": "https://crunchbase.com/organization/owlet"
-    },
-    "extra": {
-      "city": "Lehi",
-      "state_province": "Utah",
-      "country": "United States"
-    },
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "milestones": [
-      {
-        "kind": "trial",
-        "date": "2026-01-07",
-        "title": "Accuracy Evaluation of the Owlet OSS 3.0-M1 Sensor in Toddlers and Preschoolers",
-        "step": "Study",
-        "status": "recruiting",
-        "url": "https://clinicaltrials.gov/study/NCT07321938"
-      },
-      {
-        "kind": "trial",
-        "date": "2025-02-27",
-        "title": "Accuracy Of The Owlet OSS 3.0 During Standardized Stable Hypoxia Plateaus",
-        "step": "Study",
-        "status": "completed",
-        "url": "https://clinicaltrials.gov/study/NCT06850610"
-      },
-      {
-        "kind": "trial",
-        "date": "2025-01-13",
-        "title": "Evaluation of Accuracy of the Owlet OSS 3.0 Sensor in the Neonatal Population",
-        "step": "Study",
-        "status": "recruiting",
-        "url": "https://clinicaltrials.gov/study/NCT06771206"
-      }
-    ]
-  },
-  {
-    "id": "techstars-pathspot",
     "source": "techstars",
     "name": "PathSpot",
     "description": "PathSpot scans employee's hands to detect pathogens that cause food borne illness - all in under 2 seconds.",
@@ -513,13 +512,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-pathspot",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-endel",
     "source": "techstars",
     "name": "Endel",
     "description": "Endel generates personalized adaptive environments, designed to make you focus faster, stay in the zone for longer periods time and relax better.",
@@ -555,6 +554,7 @@
       "city": "Berlin",
       "country": "Germany"
     },
+    "id": "techstars-endel",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -591,7 +591,6 @@
     ]
   },
   {
-    "id": "techstars-derq",
     "source": "techstars",
     "name": "Derq",
     "description": "MIT spin-off w/ a mission to eliminate road accidents and save lives by using machine learning and V2X technology for both conventional and autonomous vehicles",
@@ -625,11 +624,11 @@
       "city": "Dubai",
       "country": "United Arab Emirates"
     },
+    "id": "techstars-derq",
     "country": "United Arab Emirates",
     "alsoIn": []
   },
   {
-    "id": "techstars-42maru",
     "source": "techstars",
     "name": "42Maru",
     "description": "Answering AI - 42Maru is AI deep tech startup that develops Deep Semantic QA (Question Answering) & TA (Text Analytics) Platform",
@@ -665,13 +664,13 @@
       "city": "Seoul",
       "country": "South Korea"
     },
+    "id": "techstars-42maru",
     "country": "South Korea",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-lisnr",
     "source": "techstars",
     "name": "LISNR",
     "description": "The new communication standard between devices.",
@@ -706,13 +705,13 @@
       "state_province": "Ohio",
       "country": "United States"
     },
+    "id": "techstars-lisnr",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-wakeo",
     "source": "techstars",
     "name": "Wakeo",
     "description": "Saas platform for real-time visibility on B2B transport flows (sea, air)",
@@ -743,6 +742,7 @@
       "city": "Paris",
       "country": "France"
     },
+    "id": "techstars-wakeo",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -775,7 +775,6 @@
     ]
   },
   {
-    "id": "techstars-nix",
     "source": "techstars",
     "name": "Nix",
     "description": "Nix is developing a single use hydration sensor that informs athletes' hydration strategy: when to drink, what to drink, and how much to drink.",
@@ -810,13 +809,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-nix",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-smart-diagnostics-systems",
     "source": "techstars",
     "name": "Smart Diagnostics Systems",
     "description": "SDS has developed and patented an advanced sensor, hardware, and software platform to detect pathogens, in food, throughout all points of the food supply chain.",
@@ -849,11 +848,11 @@
       "state_province": "Missouri",
       "country": "United States"
     },
+    "id": "techstars-smart-diagnostics-systems",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-haas-alert",
     "source": "techstars",
     "name": "HAAS Alert",
     "description": "HAAS Alert is the mobile vehicle-to-vehicle (V2V) platform that delivers preemptive notifications to motorists, informing them of the road ahead.",
@@ -889,6 +888,7 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-haas-alert",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -900,7 +900,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-lynq",
     "source": "techstars",
     "name": "Lynq",
     "description": "Lynq is changing how low-bandwidth data is communicated, allowing devices to transmit data for miles without cellular networks or infrastructure.",
@@ -936,6 +935,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-lynq",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -943,7 +943,6 @@
     "contactEmail": "sales@lynqnetworks.com"
   },
   {
-    "id": "techstars-wave",
     "source": "techstars",
     "name": "WAVE",
     "description": "Safer, faster and more advanced electronic Bills of Lading, built on the Blockchain",
@@ -982,13 +981,13 @@
       "city": "Kefar Sava",
       "country": "Israel"
     },
+    "id": "techstars-wave",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-rise-robotics",
     "source": "techstars",
     "name": "Rise Robotics",
     "description": "Creating the world's best mobile robotic components",
@@ -1025,13 +1024,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-rise-robotics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-vivoo",
     "source": "techstars",
     "name": "Vivoo",
     "description": "Vivoo (www.vivoo.io) is a wellness app that guides users to a healthier lifestyle with personalized advice based on their urine tests.",
@@ -1081,6 +1080,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-vivoo",
     "country": "United States",
     "alsoIn": [
       "500",
@@ -1095,7 +1095,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-playerdata",
     "source": "techstars",
     "name": "PlayerData",
     "description": "PlayerData bridges the gap between elite and amateur, creating professional level technology that's accessible to everyone.",
@@ -1129,6 +1128,7 @@
       "city": "Edinburgh",
       "country": "United Kingdom"
     },
+    "id": "techstars-playerdata",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1147,7 +1147,6 @@
     ]
   },
   {
-    "id": "techstars-conversight-ai",
     "source": "techstars",
     "name": "ConverSight.ai",
     "description": "ConverSight's natural language voice platform, ConverSight.ai, delivers actionable business insights in real time.",
@@ -1184,13 +1183,13 @@
       "state_province": "Indiana",
       "country": "United States"
     },
+    "id": "techstars-conversight-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-kinetic",
     "source": "techstars",
     "name": "Kinetic",
     "description": "Kinetic is an industrial analytics company using wearables to improve worker safety.",
@@ -1225,6 +1224,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-kinetic",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1232,7 +1232,6 @@
     "websiteMovedTo": "kineticcomp.com"
   },
   {
-    "id": "techstars-hidrate",
     "source": "techstars",
     "name": "Hidrate",
     "description": "We combine style and technology to build beautiful connected devices for health and fitness communities.",
@@ -1266,13 +1265,13 @@
       "state_province": "Minnesota",
       "country": "United States"
     },
+    "id": "techstars-hidrate",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-ecoplant",
     "source": "techstars",
     "name": "EcoPlant",
     "description": "Ecoplant helps maintenance and productions managers, energy supervisors, and service providers save up to 50% on the electricity bill.",
@@ -1307,6 +1306,7 @@
       "city": "Ashqelon",
       "country": "Israel"
     },
+    "id": "techstars-ecoplant",
     "country": "Israel",
     "alsoIn": [],
     "rounds": [
@@ -1322,7 +1322,6 @@
     ]
   },
   {
-    "id": "techstars-prefix",
     "source": "techstars",
     "name": "Prefix",
     "description": "PreFix enables you to stop spending time worrying about your home and save 30-50% off annual maintenance costs.",
@@ -1356,13 +1355,13 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-prefix",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-noteworthy-ai",
     "source": "techstars",
     "name": "Noteworthy AI",
     "description": "Noteworthy provides vehicle mounted cameras and AI to help electric utilities collect and analyze imagery on distribution assets at scale",
@@ -1399,13 +1398,13 @@
       "state_province": "Connecticut",
       "country": "United States"
     },
+    "id": "techstars-noteworthy-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-eyelights",
     "source": "techstars",
     "name": "EyeLights",
     "description": "EyeLights makes your motorcycle helmet smart. Augmented biker, now.",
@@ -1439,6 +1438,7 @@
       "city": "Labège",
       "country": "France"
     },
+    "id": "techstars-eyelights",
     "country": "France",
     "alsoIn": [
       "eic"
@@ -1462,7 +1462,6 @@
     ]
   },
   {
-    "id": "techstars-ecog",
     "source": "techstars",
     "name": "EcoG",
     "description": "B2B IoT platform enabling shared revenue streams and value added services in fast charging.",
@@ -1495,6 +1494,7 @@
       "city": "Munich",
       "country": "Germany"
     },
+    "id": "techstars-ecog",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1532,7 +1532,6 @@
     }
   },
   {
-    "id": "techstars-conservation-labs",
     "source": "techstars",
     "name": "Conservation Labs",
     "description": "Conservation Labs first product, H2know, is a smart water technology for the built environment.",
@@ -1567,13 +1566,13 @@
       "state_province": "Pennsylvania",
       "country": "United States"
     },
+    "id": "techstars-conservation-labs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-cubbit",
     "source": "techstars",
     "name": "Cubbit",
     "description": "Cubbit is the first distributed data-center that recycles the unused Internet recourses of users and transforms them into web services",
@@ -1607,6 +1606,7 @@
       "city": "Bologna",
       "country": "Italy"
     },
+    "id": "techstars-cubbit",
     "country": "Italy",
     "alsoIn": [
       "eic"
@@ -1673,7 +1673,6 @@
     ]
   },
   {
-    "id": "techstars-trojai",
     "source": "techstars",
     "name": "TrojAI",
     "description": "Robustness and security for AI.",
@@ -1709,6 +1708,7 @@
       "state_province": "New Brunswick",
       "country": "Canada"
     },
+    "id": "techstars-trojai",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -1720,7 +1720,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-serve-first",
     "source": "techstars",
     "name": "Serve First",
     "description": "Serve First provides customer feedback surveys and staff engagement platforms.",
@@ -1756,6 +1755,7 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "techstars-serve-first",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1776,7 +1776,6 @@
     ]
   },
   {
-    "id": "techstars-inuru",
     "source": "techstars",
     "name": "INURU",
     "description": "INURU brings light & motion on paper with cutting edge printed light tech",
@@ -1812,6 +1811,7 @@
       "city": "Berlin",
       "country": "Germany"
     },
+    "id": "techstars-inuru",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1842,7 +1842,6 @@
     ]
   },
   {
-    "id": "techstars-jiobit",
     "source": "techstars",
     "name": "Jiobit",
     "description": "A wearable that gives peace of mind when it comes to your kid's location",
@@ -1875,13 +1874,13 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-jiobit",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-kiddowear",
     "source": "techstars",
     "name": "KiddoWear",
     "description": "Pediatric remote monitoring platform for virtual care",
@@ -1916,6 +1915,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-kiddowear",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1923,7 +1923,6 @@
     "websiteMovedTo": "kiddo.health"
   },
   {
-    "id": "techstars-oriient",
     "source": "techstars",
     "name": "Oriient",
     "description": "The Indoor GPS Company.",
@@ -1958,6 +1957,7 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-oriient",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -1976,7 +1976,6 @@
     ]
   },
   {
-    "id": "techstars-hammerhead",
     "source": "techstars",
     "name": "Hammerhead",
     "description": "Hammerhead helps bikers find their way and discover new ones.",
@@ -2009,6 +2008,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-hammerhead",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -2016,7 +2016,6 @@
     "websiteMovedTo": "sram.com"
   },
   {
-    "id": "techstars-bild-getbild-com",
     "source": "techstars",
     "name": "Bild",
     "description": "Collaborate with your manufacturers in real-time.",
@@ -2054,13 +2053,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-bild-getbild-com",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-revolv",
     "source": "techstars",
     "name": "Revolv",
     "description": "Unifying platform for the smart home",
@@ -2094,13 +2093,13 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-revolv",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-enertiv",
     "source": "techstars",
     "name": "Enertiv",
     "description": "Enertiv transforms real-time building data into actionable insights and recommendations that save energy and money.",
@@ -2135,6 +2134,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-enertiv",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2142,7 +2142,6 @@
     "contactEmail": "info@enertiv.com"
   },
   {
-    "id": "techstars-tennibot",
     "source": "techstars",
     "name": "Tennibot",
     "description": "Tennibot builds autonomous robots for sports",
@@ -2178,6 +2177,7 @@
       "state_province": "Alabama",
       "country": "United States"
     },
+    "id": "techstars-tennibot",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2185,7 +2185,6 @@
     "contactEmail": "info@tennibot.com"
   },
   {
-    "id": "techstars-perch",
     "source": "techstars",
     "name": "Perch",
     "description": "Perch uses computer vision and machine learning to enhance the safety and effectiveness of exercise.",
@@ -2222,6 +2221,7 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-perch",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -2229,7 +2229,6 @@
     "websiteMovedTo": "catapult.com"
   },
   {
-    "id": "techstars-bitfinder",
     "source": "techstars",
     "name": "Bitfinder",
     "description": "Awair is the smart indoor air monitor that learns your wellness needs and provides solutions to a healthier environment.",
@@ -2263,6 +2262,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-bitfinder",
     "country": "United States",
     "alsoIn": [
       "startx"
@@ -2274,7 +2274,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-aspinity",
     "source": "techstars",
     "name": "Aspinity",
     "description": "Aspinity enables the next generation of battery-operated devices--from voice control and biomedical, to condition monitoring for smart factories, and more.",
@@ -2306,6 +2305,7 @@
       "state_province": "West Virginia",
       "country": "United States"
     },
+    "id": "techstars-aspinity",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2313,7 +2313,6 @@
     "contactEmail": "info@aspinity.com"
   },
   {
-    "id": "techstars-popcom",
     "source": "techstars",
     "name": "PopCom",
     "description": "SVI is the IoT of vending, we make vending machines smart",
@@ -2348,6 +2347,7 @@
       "state_province": "Ohio",
       "country": "United States"
     },
+    "id": "techstars-popcom",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2355,7 +2355,6 @@
     "websiteMovedTo": "popcom.ai"
   },
   {
-    "id": "techstars-lotus-labs",
     "source": "techstars",
     "name": "Lotus Labs",
     "description": "Lotus is a wearable ring that controls objects at home by pointing.\nUnlike Alexa - no app, no rewiring, no wifi needed.",
@@ -2392,6 +2391,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-lotus-labs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2399,7 +2399,6 @@
     "websiteMovedTo": "getlotus.com"
   },
   {
-    "id": "techstars-vici-sports",
     "source": "techstars",
     "name": "VICI Sports",
     "description": "For diehard fans who can't be at the game, VICI's TV network brings the stadium experience home through partnerships with the largest teams in the world.",
@@ -2436,13 +2435,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-vici-sports",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-kitchenmate",
     "source": "techstars",
     "name": "KitchenMate",
     "description": "KitchenMate brings the takeout experience into your office kitchen, like a Keurig for freshly cooked restaurant quality meals.",
@@ -2476,13 +2475,13 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-kitchenmate",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-piersight-space",
     "source": "techstars",
     "name": "PierSight Space",
     "description": "Persistent Surveillance for the Maritime Industry",
@@ -2517,6 +2516,7 @@
       "state_province": "Gujarat",
       "country": "India"
     },
+    "id": "techstars-piersight-space",
     "country": "India",
     "alsoIn": [
       "cdl"
@@ -2528,7 +2528,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-cleverpet",
     "source": "techstars",
     "name": "CleverPet",
     "description": "CleverPet enables you to completely transform your dog's time at home. We do this by combining smart hardware with deep expertise in the behavioral sciences.",
@@ -2562,13 +2561,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-cleverpet",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-triditive",
     "source": "techstars",
     "name": "TRIDITIVE",
     "description": "TRIDITIVE has developed AMCELL, an additive manufacturing cell automated and modular for the continuous production of final parts.",
@@ -2604,6 +2603,7 @@
       "city": "Meres Siero",
       "country": "Spain"
     },
+    "id": "techstars-triditive",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2635,7 +2635,6 @@
     ]
   },
   {
-    "id": "techstars-hexafarms",
     "source": "techstars",
     "name": "hexafarms",
     "description": "Hyper-efficient autonomous indoor farms that scale at the speed of software",
@@ -2670,6 +2669,7 @@
       "city": "Saarbrücken",
       "country": "Germany"
     },
+    "id": "techstars-hexafarms",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2704,7 +2704,6 @@
     ]
   },
   {
-    "id": "techstars-cron-systems",
     "source": "techstars",
     "name": "Cron Systems",
     "description": "Laser wall perimeter intrusion detection platform",
@@ -2739,6 +2738,7 @@
       "city": "New Delhi",
       "country": "India"
     },
+    "id": "techstars-cron-systems",
     "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2746,7 +2746,6 @@
     "websiteMovedTo": "cronai.ai"
   },
   {
-    "id": "techstars-biointeractive-technologies",
     "source": "techstars",
     "name": "BioInteractive Technologies",
     "description": "Tenzr Health helps healthcare organizations improve access and patient flow through remote monitoring, education, and gamified digital care.",
@@ -2783,6 +2782,7 @@
       "state_province": "British Columbia",
       "country": "Canada"
     },
+    "id": "techstars-biointeractive-technologies",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2790,7 +2790,6 @@
     "contactEmail": "hello@tenzrhealth.com"
   },
   {
-    "id": "techstars-fitbark",
     "source": "techstars",
     "name": "FitBark",
     "description": "Healthy Together",
@@ -2824,13 +2823,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-fitbark",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-heex-technologies",
     "source": "techstars",
     "name": "Heex Technologies",
     "description": "A cloud-based collaboration software tool focusing on Smart Data management in autonomous driving.",
@@ -2869,6 +2868,7 @@
       "city": "Paris",
       "country": "France"
     },
+    "id": "techstars-heex-technologies",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2902,7 +2902,6 @@
     ]
   },
   {
-    "id": "techstars-arvist",
     "source": "techstars",
     "name": "Arvist",
     "description": "Arvist is a computer vision AI platform that brings quality control to warehouse operations without changing how they run. Arvist QC in a Box installs in a day using low cost, off-the-shelf cameras, dropping into existing processes from receiving to packing stations to dock doors. One price per station: no new infrastructure, no process changes, no added headcount.",
@@ -2937,6 +2936,7 @@
       "state_province": "Delaware",
       "country": "United States"
     },
+    "id": "techstars-arvist",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -2948,7 +2948,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-edge-sound-research",
     "source": "techstars",
     "name": "EDGE Sound Research",
     "description": "Bringing realism to sound experiences through patent-pending audio format that allows users to both HEAR and FEEL sound in high fidelity.",
@@ -2986,13 +2985,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-edge-sound-research",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-hackmd",
     "source": "techstars",
     "name": "HackMD",
     "description": "HackMD helps developers write better documents and build active communities with open collaboration.",
@@ -3024,13 +3023,13 @@
       "city": "Taipei",
       "country": "Taiwan"
     },
+    "id": "techstars-hackmd",
     "country": "Taiwan",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-safety-bolt",
     "source": "techstars",
     "name": "Safety Bolt",
     "description": "Safety Bolt develops monitoring technologies that enable structural bolts to be monitored for cost, time, and risk reduction.",
@@ -3065,13 +3064,13 @@
       "city": "Stockholm",
       "country": "Sweden"
     },
+    "id": "techstars-safety-bolt",
     "country": "Sweden",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-covatic",
     "source": "techstars",
     "name": "Covatic",
     "description": "Covatic's A-Type is a mobile solution which places user privacy first and creates rich audience segments for digital advertising without tracking users.",
@@ -3104,6 +3103,7 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-covatic",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3135,7 +3135,6 @@
     ]
   },
   {
-    "id": "techstars-birdstop",
     "source": "techstars",
     "name": "Birdstop",
     "description": "Birdstop, automated inspection and monitoring for physical assets from San Francisco",
@@ -3170,13 +3169,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-birdstop",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-retrocausal",
     "source": "techstars",
     "name": "Retrocausal",
     "description": "Visual Mistake-Proofing for Manual Assembly",
@@ -3213,11 +3212,11 @@
       "state_province": "Washington",
       "country": "United States"
     },
+    "id": "techstars-retrocausal",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-kimba",
     "source": "techstars",
     "name": "Kimba",
     "description": "Kimba helps enhance customer's sleep quality by using AI to analyze biometric data while they sleep to diffuse personalized scent therapy from its custom hardware.",
@@ -3252,13 +3251,13 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-kimba",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-zego",
     "source": "techstars",
     "name": "Zego",
     "description": "Zego provides software and artificial intelligence to engage with apartment residents and sell additional services.",
@@ -3291,11 +3290,11 @@
       "state_province": "Missouri",
       "country": "United States"
     },
+    "id": "techstars-zego",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-crave-retail",
     "source": "techstars",
     "name": "Crave Retail",
     "description": "Crave helps retailers make smarter decisions with every shopper in every fitting room.",
@@ -3330,13 +3329,13 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-crave-retail",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-str8bat",
     "source": "techstars",
     "name": "str8bat",
     "description": "str8bat sits on your sports equipment & gives you actionable insights to help you PLAY BETTER, connects you to worlds best coaches and your peers.",
@@ -3369,13 +3368,13 @@
       "state_province": "Karnataka",
       "country": "India"
     },
+    "id": "techstars-str8bat",
     "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-module",
     "source": "techstars",
     "name": "Module",
     "description": "Module designs housing that changes as your needs do.",
@@ -3408,6 +3407,7 @@
       "state_province": "Pennsylvania",
       "country": "United States"
     },
+    "id": "techstars-module",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3415,7 +3415,6 @@
     "contactEmail": "info@modulehousing.com"
   },
   {
-    "id": "techstars-kitro",
     "source": "techstars",
     "name": "KITRO",
     "description": "Simplifying food waste management for the food and beverage industry",
@@ -3449,6 +3448,7 @@
       "city": "Renens",
       "country": "Switzerland"
     },
+    "id": "techstars-kitro",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3487,7 +3487,6 @@
     ]
   },
   {
-    "id": "techstars-fueloyal",
     "source": "techstars",
     "name": "Fueloyal",
     "description": "Preventing fuel theft and fuel card misuse with a smart fuel cap and enables fuel purchase optimization through an analytics platform.",
@@ -3520,13 +3519,13 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-fueloyal",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-revvo",
     "source": "techstars",
     "name": "Revvo",
     "description": "Revvo provides actionable insights on vehicle tire health through an integrated in-tire sensor + machine learning cloud solution.",
@@ -3561,6 +3560,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-revvo",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3568,7 +3568,6 @@
     "contactEmail": "hello@revvo.ai"
   },
   {
-    "id": "techstars-con-doit",
     "source": "techstars",
     "name": "Con.doit",
     "description": "Providing electrical system mapping and circuit analysis software",
@@ -3603,11 +3602,11 @@
       "state_province": "Alabama",
       "country": "United States"
     },
+    "id": "techstars-con-doit",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-roby",
     "source": "techstars",
     "name": "Roby",
     "description": "Roby provides a conversational AI service hub for the next generation office",
@@ -3642,6 +3641,7 @@
       "state_province": "Washington",
       "country": "United States"
     },
+    "id": "techstars-roby",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3649,7 +3649,6 @@
     "contactEmail": "info@tellroby.com"
   },
   {
-    "id": "techstars-polygon",
     "source": "techstars",
     "name": "Polygon",
     "description": "Tele-assessments and support for learning differences.",
@@ -3686,13 +3685,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-polygon",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-lumos-helmet",
     "source": "techstars",
     "name": "Lumos Helmet",
     "description": "Lumos is a next generation bike helmet with integrated lights, brake, and turn signals. Currently available at over 300 Apple Stores worldwide.",
@@ -3724,11 +3723,11 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-lumos-helmet",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-atlas-wearables",
     "source": "techstars",
     "name": "Atlas Wearables",
     "description": "A new approach to wearable technology in the fitness industry",
@@ -3762,11 +3761,11 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-atlas-wearables",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-pillar-technologies",
     "source": "techstars",
     "name": "Pillar Technologies",
     "description": "Pillar prevents damages on construction sites using sensors and predictive analytics.",
@@ -3799,6 +3798,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-pillar-technologies",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3806,7 +3806,6 @@
     "contactEmail": "info@pillar.tech"
   },
   {
-    "id": "techstars-periphery",
     "source": "techstars",
     "name": "Periphery",
     "description": "Embedded AI threat management for critical industrial and enterprise IoT technologies.",
@@ -3842,13 +3841,13 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-periphery",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-onescreen-ai",
     "source": "techstars",
     "name": "OneScreen AI",
     "description": "OneScreen.ai is a SaaS-enabled market network that is transforming offline advertising - from billboards & transit to bars & stadiums.",
@@ -3886,13 +3885,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-onescreen-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-siq-basketball",
     "source": "techstars",
     "name": "SIQ Basketball",
     "description": "Developer of sports analytics software designed for sports organizations.",
@@ -3929,6 +3928,7 @@
       "state_province": "North Carolina",
       "country": "United States"
     },
+    "id": "techstars-siq-basketball",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3947,7 +3947,6 @@
     ]
   },
   {
-    "id": "techstars-unruly-studios",
     "source": "techstars",
     "name": "Unruly Studios",
     "description": "Unruly Studios uses active, recess-style play to teach kids 6+ how to code.",
@@ -3981,6 +3980,7 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-unruly-studios",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -3988,7 +3988,6 @@
     "websiteMovedTo": "unrulysplats.com"
   },
   {
-    "id": "techstars-sensefinity",
     "source": "techstars",
     "name": "Sensefinity",
     "description": "Everything Connects",
@@ -4020,6 +4019,7 @@
       "city": "Lisbon",
       "country": "Portugal"
     },
+    "id": "techstars-sensefinity",
     "country": "Portugal",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4027,7 +4027,6 @@
     "contactEmail": "info@sensefinity.com"
   },
   {
-    "id": "techstars-kadeya",
     "source": "techstars",
     "name": "Kadeya",
     "description": "Kadeya is a closed-loop water vending business that utilizes digitally connected reusable water bottles and tiny bottling equipment. Kadeya was founded by Manuela Zoninsein.",
@@ -4069,13 +4068,13 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-kadeya",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-novel-effect",
     "source": "techstars",
     "name": "Novel Effect",
     "description": "Seattle-based Novel Effect is the leader in voice-driven media and entertainment across books, video, toys and games.",
@@ -4112,11 +4111,11 @@
       "state_province": "Washington",
       "country": "United States"
     },
+    "id": "techstars-novel-effect",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-boldr",
     "source": "techstars",
     "name": "Boldr",
     "description": "Smart home heating & cooling",
@@ -4148,6 +4147,7 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-boldr",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4207,7 +4207,6 @@
     }
   },
   {
-    "id": "techstars-wisear",
     "source": "techstars",
     "name": "Wisear",
     "description": "Let your mind be in control.",
@@ -4239,6 +4238,7 @@
       "city": "Paris",
       "country": "France"
     },
+    "id": "techstars-wisear",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -4259,7 +4259,6 @@
     ]
   },
   {
-    "id": "techstars-thrivehive",
     "source": "techstars",
     "name": "ThriveHive",
     "description": "Guided marketing for small businesses",
@@ -4292,6 +4291,7 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-thrivehive",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -4299,7 +4299,6 @@
     "websiteMovedTo": "localiq.com"
   },
   {
-    "id": "techstars-dimeq",
     "source": "techstars",
     "name": "Dimeq",
     "description": "No more lives lost at sea with nextgen IoT",
@@ -4335,13 +4334,13 @@
       "city": "Kalvåg",
       "country": "Norway"
     },
+    "id": "techstars-dimeq",
     "country": "Norway",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-siemonster",
     "source": "techstars",
     "name": "SIEMonster",
     "description": "SIEMonster provides cost effective Security Information and Event Management (SIEM) SaaS or onsite solutions for all sized companies to detect cyber threats.",
@@ -4377,13 +4376,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-siemonster",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-wave-therapeutics",
     "source": "techstars",
     "name": "Wave Therapeutics",
     "description": "We've developed the first affordable and effective smart cushioning technology to prevent bedsores, save lives, and reduce a major healthcare burden.",
@@ -4418,13 +4417,13 @@
       "state_province": "Indiana",
       "country": "United States"
     },
+    "id": "techstars-wave-therapeutics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-woo-sports",
     "source": "techstars",
     "name": "WOO Sports",
     "description": "Fitbit for Action Sports",
@@ -4458,13 +4457,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-woo-sports",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-cassie",
     "source": "techstars",
     "name": "Cassie",
     "description": "CASSIE creates green air filtration with a patented technology that is placed in ventilation systems. CASSIE disinfects mold, bacteria, and viruses within 8 seconds. Since CASSIE disinfects germs within 8 seconds it is controlled by our web portal.",
@@ -4499,13 +4498,13 @@
       "state_province": "Virginia",
       "country": "United States"
     },
+    "id": "techstars-cassie",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-pulse-labs",
     "source": "techstars",
     "name": "Pulse Labs",
     "description": "The Best Insights Have a Pulse.",
@@ -4540,13 +4539,13 @@
       "state_province": "Washington",
       "country": "United States"
     },
+    "id": "techstars-pulse-labs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-loris",
     "source": "techstars",
     "name": "Loris",
     "description": "MFlux provides a connected network for industrial job site intelligence using our proprietary battery-powered, IoT light-towers.",
@@ -4579,11 +4578,11 @@
       "state_province": "Ohio",
       "country": "United States"
     },
+    "id": "techstars-loris",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-wizzpass",
     "source": "techstars",
     "name": "WizzPass",
     "description": "WizzPass is a revolutionary new parking access control system used at office parks, various types of paid-parking areas, and residential parking areas.",
@@ -4614,11 +4613,11 @@
       "city": "Johannesburg",
       "country": "South Africa"
     },
+    "id": "techstars-wizzpass",
     "country": "South Africa",
     "alsoIn": []
   },
   {
-    "id": "techstars-cuseum",
     "source": "techstars",
     "name": "Cuseum",
     "description": "Cuseum helps museums, public attractions, and cultural nonprofits drive visitor and member engagement and success using mobile.",
@@ -4653,6 +4652,7 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-cuseum",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4660,7 +4660,6 @@
     "contactEmail": "hello@cuseum.com"
   },
   {
-    "id": "techstars-agadolive",
     "source": "techstars",
     "name": "AgadoLive",
     "description": "Enables wellness businesses to create and deliver effective remote sessions, and eventually, make them available in the metaverse.",
@@ -4696,13 +4695,13 @@
       "city": "Ramat Hashron",
       "country": "Israel"
     },
+    "id": "techstars-agadolive",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-right-hear",
     "source": "techstars",
     "name": "Right Hear",
     "description": "Provides talking signage, so everyone can interpret and understand their surroundings in real time.",
@@ -4739,13 +4738,13 @@
       "city": "Ra'anana",
       "country": "Israel"
     },
+    "id": "techstars-right-hear",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-invendor",
     "source": "techstars",
     "name": "Invendor",
     "description": "Self-checkout sites for industrial distributors to sell spare parts and consumables at manufacturing locations",
@@ -4780,11 +4779,11 @@
       "city": "Lehmja küla",
       "country": "Estonia"
     },
+    "id": "techstars-invendor",
     "country": "Estonia",
     "alsoIn": []
   },
   {
-    "id": "techstars-placemeter",
     "source": "techstars",
     "name": "Placemeter",
     "description": "Indexing the physical world with big data and distributed sensors",
@@ -4819,11 +4818,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-placemeter",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-objectbox",
     "source": "techstars",
     "name": "ObjectBox",
     "description": "ObjectBox is a mobile database that is 10X faster than the industry leader and only takes 1/10th of the code to implement.",
@@ -4856,6 +4855,7 @@
       "city": "Munich",
       "country": "Germany"
     },
+    "id": "techstars-objectbox",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4883,7 +4883,6 @@
     ]
   },
   {
-    "id": "techstars-orbiseed",
     "source": "techstars",
     "name": "Orbiseed",
     "description": "Orbiseed's AI platform standardizes and summarizes commercial property data for insurance carriers to sell more, reduce costs and manage risk better.",
@@ -4918,6 +4917,7 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-orbiseed",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4925,7 +4925,6 @@
     "contactEmail": "info@orbiseed.com"
   },
   {
-    "id": "techstars-halion",
     "source": "techstars",
     "name": "Halion",
     "description": "Advanced colour changing nanomaterials for intelligent surfaces.",
@@ -4961,6 +4960,7 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-halion",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -4968,7 +4968,6 @@
     "contactEmail": "contact@halion.ca"
   },
   {
-    "id": "techstars-doorr",
     "source": "techstars",
     "name": "Doorr",
     "description": "Broker management platform to give you complete power and ownership over your data. We use technology to make the mortgage process easier",
@@ -5003,6 +5002,7 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-doorr",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -5012,7 +5012,6 @@
     ]
   },
   {
-    "id": "techstars-transmute",
     "source": "techstars",
     "name": "Transmute",
     "description": "The trusted data exchange platform for global trade",
@@ -5053,6 +5052,7 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-transmute",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "moved",
@@ -5060,7 +5060,6 @@
     "websiteMovedTo": "tradeverifyd.com"
   },
   {
-    "id": "techstars-astro",
     "source": "techstars",
     "name": "Astro",
     "description": "Simpler Solutions for a Smarter Home",
@@ -5091,13 +5090,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-astro",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-tempoiq",
     "source": "techstars",
     "name": "TempoIQ",
     "description": "The backend for sensor analytics",
@@ -5130,11 +5129,11 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-tempoiq",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-robbie-ai",
     "source": "techstars",
     "name": "Robbie AI",
     "description": "AI-cloud monitoring platform to prevent inpatient falls before they happen and to predict delirium in the ICU",
@@ -5167,13 +5166,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-robbie-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-brizi",
     "source": "techstars",
     "name": "Brizi",
     "description": "Pioneers in crowd-controlled camera technology in sports, entertainment, and attractions.",
@@ -5211,6 +5210,7 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-brizi",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -5223,7 +5223,6 @@
     "websiteMovedTo": "amplificam.com"
   },
   {
-    "id": "techstars-notion",
     "source": "techstars",
     "name": "Notion",
     "description": "Complete home intelligence",
@@ -5258,11 +5257,11 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-notion",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-cemento-ai",
     "source": "techstars",
     "name": "Cemento.AI",
     "description": "Cemento (Techstars '18) enable developers and contractors to build higher quality buildings more efficiently",
@@ -5297,13 +5296,13 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-cemento-ai",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-walkwise",
     "source": "techstars",
     "name": "WalkWise",
     "description": "Our smart walker attachment helps seniors maintain their independence by monitoring wellness, health, and safety.",
@@ -5335,6 +5334,7 @@
       "state_province": "North Dakota",
       "country": "United States"
     },
+    "id": "techstars-walkwise",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5342,7 +5342,6 @@
     "contactEmail": "info@walkwise.com"
   },
   {
-    "id": "techstars-wastetide",
     "source": "techstars",
     "name": "Wastetide",
     "description": "AI solution reducing the volume of unsorted waste",
@@ -5376,13 +5375,13 @@
       "city": "Paris",
       "country": "France"
     },
+    "id": "techstars-wastetide",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-cyberowl",
     "source": "techstars",
     "name": "CyberOwl",
     "description": "CyberOwl provides visibility of cyber risk so maritime operators can manage them in a prioritised, cost-effective way.",
@@ -5414,6 +5413,7 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-cyberowl",
     "country": "United Kingdom",
     "alsoIn": [
       "cdl"
@@ -5443,7 +5443,6 @@
     ]
   },
   {
-    "id": "techstars-labby",
     "source": "techstars",
     "name": "Labby",
     "description": "Instant optical milk analyser on the farm level.",
@@ -5475,13 +5474,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-labby",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-flowtify",
     "source": "techstars",
     "name": "Flowtify",
     "description": "iOS workflow management system with a focus on HACCP reporting for HoReCa and franchising businesses.",
@@ -5512,6 +5511,7 @@
       "city": "Köln",
       "country": "Germany"
     },
+    "id": "techstars-flowtify",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -5529,7 +5529,6 @@
     ]
   },
   {
-    "id": "techstars-trillbit",
     "source": "techstars",
     "name": "Trillbit",
     "description": "Proximity Intelligence by Sound",
@@ -5561,11 +5560,11 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-trillbit",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-queen-of-raw",
     "source": "techstars",
     "name": "Queen of Raw",
     "description": "Queen of Raw is a global marketplace w/AI-powered supply chain software to eliminate and monetize textile waste, turning deadstock into dollars.",
@@ -5600,6 +5599,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-queen-of-raw",
     "country": "United States",
     "alsoIn": [],
     "milestones": [
@@ -5613,7 +5613,6 @@
     ]
   },
   {
-    "id": "techstars-cuepath-innovation",
     "source": "techstars",
     "name": "CuePath Innovation",
     "description": "Smart medication monitoring platform based on a popular disposable blister pack",
@@ -5647,11 +5646,11 @@
       "state_province": "British Columbia",
       "country": "Canada"
     },
+    "id": "techstars-cuepath-innovation",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-ordercube",
     "source": "techstars",
     "name": "Ordercube",
     "description": "Simplify Restaurant Communication",
@@ -5683,11 +5682,11 @@
       "city": "Grafing b. München",
       "country": "Germany"
     },
+    "id": "techstars-ordercube",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "techstars-iopipe",
     "source": "techstars",
     "name": "IOpipe",
     "description": "IOpipe provides a toolbox for developing, monitoring, and operating serverless applications.",
@@ -5720,13 +5719,13 @@
       "state_province": "Washington",
       "country": "United States"
     },
+    "id": "techstars-iopipe",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-candoo-tech",
     "source": "techstars",
     "name": "Candoo Tech",
     "description": "Candoo Tech provides tech support and lessons specifically designed to help older adults stay safe, independent and connected.",
@@ -5760,13 +5759,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-candoo-tech",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-myfavorito",
     "source": "techstars",
     "name": "MyFavorito",
     "description": "MyFavorito helps the \"Fortune 5 million\" sports clubs around the world to make more money and attract more sponsors.",
@@ -5814,6 +5813,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-myfavorito",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -5824,7 +5824,6 @@
     "foundersFrom": "500-myfavorito"
   },
   {
-    "id": "techstars-stance-fitness",
     "source": "techstars",
     "name": "Stance Fitness",
     "description": "Stance is a Fit Tech SaaS company, developing a smart tracking and monitoring system for gym users in the weight/strength and conditioning areas.",
@@ -5857,13 +5856,13 @@
       "city": "Harpenden",
       "country": "United Kingdom"
     },
+    "id": "techstars-stance-fitness",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-pramatra-space",
     "source": "techstars",
     "name": "Pramatra Space",
     "description": "Pramatra Space is a quantum technology venture on a mission to make enterprises quantum resilient. We are building satellites to distribute quantum keys to enterprises using quantum entanglement. Our hardware systems and software platforms will offer solutions to clients to help protect and shield their data and digital assets.\n\nPramatra Space is on the mission to prepare the world for Q-Day!",
@@ -5898,13 +5897,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-pramatra-space",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-digiseq",
     "source": "techstars",
     "name": "Digiseq",
     "description": "A Pioneer in Secure Provisioning for Consumer Tech",
@@ -5935,13 +5934,13 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-digiseq",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-revert-technologies",
     "source": "techstars",
     "name": "ReVert Technologies",
     "description": "We make AI-enabled power outlets to help consumers become conservers.",
@@ -5976,11 +5975,11 @@
       "state_province": "New Jersey",
       "country": "United States"
     },
+    "id": "techstars-revert-technologies",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-lux-semiconductors",
     "source": "techstars",
     "name": "Lux Semiconductors",
     "description": "Lux is developing next generation System-on-Foil electronics.",
@@ -6011,11 +6010,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-lux-semiconductors",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-ellipsis-drive",
     "source": "techstars",
     "name": "Ellipsis Drive",
     "description": "Ellipsis Drive is a cloud native plug and play solution for collaborating, sharing, and selling spatial data the easy way.",
@@ -6051,6 +6050,7 @@
       "city": "Ede",
       "country": "Netherlands"
     },
+    "id": "techstars-ellipsis-drive",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6068,7 +6068,6 @@
     ]
   },
   {
-    "id": "techstars-haptic",
     "source": "techstars",
     "name": "Haptic",
     "description": "Haptic is a digital activation platform for structural materials.",
@@ -6107,6 +6106,7 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-haptic",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6114,7 +6114,6 @@
     "contactEmail": "hello@knocki.com"
   },
   {
-    "id": "techstars-omnipresense-corporation",
     "source": "techstars",
     "name": "OmniPreSense Corporation",
     "description": "Supplier of short range radar sensors for drone, robots, and IoT systems allowing them to \"see\" the world around them.",
@@ -6150,13 +6149,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-omnipresense-corporation",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-goally",
     "source": "techstars",
     "name": "Goally",
     "description": "Goally is a behavioral science-based system that helps kids with executive functioning disabilities like ADHD or autism get on the fast-track to independence",
@@ -6190,13 +6189,13 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-goally",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-sealution",
     "source": "techstars",
     "name": "Sealution",
     "description": "Welcome to a new era of maritime connectivity.",
@@ -6226,6 +6225,7 @@
       "city": "Oudenaarde",
       "country": "Belgium"
     },
+    "id": "techstars-sealution",
     "country": "Belgium",
     "alsoIn": [
       "cdl"
@@ -6249,7 +6249,6 @@
     ]
   },
   {
-    "id": "techstars-parsimoni",
     "source": "techstars",
     "name": "Parsimoni",
     "description": "Building the software infrastructure for a shared space economy: secure by design, hardware-agnostic, easy to use. By a team that has done it before.",
@@ -6285,6 +6284,7 @@
       "state_province": "Nouvelle-Aquitaine",
       "country": "France"
     },
+    "id": "techstars-parsimoni",
     "country": "France",
     "alsoIn": [
       "cdl"
@@ -6296,7 +6296,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-losant",
     "source": "techstars",
     "name": "Losant",
     "description": "Losant provides an Internet of Things solution platform that allows developers to build complex, connected solutions quickly and easily.",
@@ -6327,13 +6326,13 @@
       "state_province": "Ohio",
       "country": "United States"
     },
+    "id": "techstars-losant",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-parsempo",
     "source": "techstars",
     "name": "Parsempo",
     "description": "Parsempo makes it easy for Digital Signage and DOOH display owners to manage their screens, create engaging experiences, measure performance and generate passive revenue anywhere in the world.",
@@ -6370,13 +6369,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-parsempo",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-medeo-health",
     "source": "techstars",
     "name": "Medeo-health",
     "description": "Medeo helps healthcare providers save time and be more efficient with an intuitive and secure medical software.",
@@ -6408,11 +6407,11 @@
       "city": "Lyon",
       "country": "France"
     },
+    "id": "techstars-medeo-health",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "techstars-nestrom",
     "source": "techstars",
     "name": "Nestrom",
     "description": "The platform enables cost control & rapid servicing through automation of work-orders & workflows for field teams in industries like Energy & Utilities, Facilities Management, Construction, Mining, and Manufacturing.",
@@ -6449,6 +6448,7 @@
       "city": "Amman",
       "country": "Jordan"
     },
+    "id": "techstars-nestrom",
     "country": "Jordan",
     "alsoIn": [
       "500"
@@ -6459,7 +6459,6 @@
     "foundersFrom": "500-nestrom"
   },
   {
-    "id": "techstars-nix-air-solutions",
     "source": "techstars",
     "name": "NIX AIR SOLUTIONS",
     "description": "The tracking collar that protects our biodiversity | Follow our page to keep up with our fights | Techstars'23",
@@ -6494,6 +6493,7 @@
       "city": "Avignon",
       "country": "France"
     },
+    "id": "techstars-nix-air-solutions",
     "country": "France",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6501,7 +6501,6 @@
     "contactEmail": "contact@nix-iot.com"
   },
   {
-    "id": "techstars-imrsv",
     "source": "techstars",
     "name": "IMRSV",
     "description": "A new way to measure the world",
@@ -6541,6 +6540,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-imrsv",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -6553,7 +6553,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-omnio",
     "source": "techstars",
     "name": "Omnio",
     "description": "Omnio is a banking-as-a-Service platform.",
@@ -6584,6 +6583,7 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-omnio",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -6602,7 +6602,6 @@
     ]
   },
   {
-    "id": "techstars-injoy",
     "source": "techstars",
     "name": "Injoy",
     "description": "Health tracking and microbiome testing for people with gut health issues.",
@@ -6638,11 +6637,11 @@
       "state_province": "Quebec",
       "country": "Canada"
     },
+    "id": "techstars-injoy",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-notch",
     "source": "techstars",
     "name": "Notch",
     "description": "Changing the wireless world using a platform technology called RF metasurfaces",
@@ -6676,11 +6675,11 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-notch",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-wattshift",
     "source": "techstars",
     "name": "WattShift",
     "description": "APIs that deliver unified behind-the-meter electricity price signals, enabling energy devices OEMs to understand and reduce costs across complex utility tariffs.",
@@ -6716,13 +6715,13 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-wattshift",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-experiment-engine",
     "source": "techstars",
     "name": "Experiment Engine",
     "description": "Crowdsource your A/B testing to conversion rate experts & drive more sales",
@@ -6756,11 +6755,11 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-experiment-engine",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-vectis-ai",
     "source": "techstars",
     "name": "Vectis.ai",
     "description": "Vectis.ai turns product requirements into complete, manufacturable electronic designs in hours, not months. Our proprietary Physics AI generates thousands of candidates, evaluates each against calibrated physics, and delivers designs engineered.",
@@ -6796,13 +6795,13 @@
       "state_province": "Flanders",
       "country": "Belgium"
     },
+    "id": "techstars-vectis-ai",
     "country": "Belgium",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-tessera-defense-systems",
     "source": "techstars",
     "name": "Tessera Defense Systems",
     "description": "Building zero-trust identity infrastructure that keeps people, machines, and commands verifiable through jamming, outages, and isolation.",
@@ -6838,11 +6837,11 @@
       "state_province": "Virginia",
       "country": "United States"
     },
+    "id": "techstars-tessera-defense-systems",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-fibrx",
     "source": "techstars",
     "name": "FibrX",
     "description": "FibrX is a venture-backed company that offers a unique, patented Platform-as-a-Service (PaaS) solution and is at the forefront of a paradigm shift in structural health monitoring (SHM) by harnessing the combined power of fiber optics, cloud computing, and",
@@ -6879,13 +6878,13 @@
       "state_province": "Nevada",
       "country": "United States"
     },
+    "id": "techstars-fibrx",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-indexless",
     "source": "techstars",
     "name": "Indexless",
     "description": "Builds ultra-low-power semiconductor technology for running large-scale AI inference directly on devices. Its chips are designed to enable powerful AI at the edge without relying on energy-intensive cloud infrastructure.",
@@ -6921,11 +6920,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-indexless",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-halophase-pty-ltd",
     "source": "techstars",
     "name": "Halophase Pty Ltd",
     "description": "Develops advanced energy technology aimed at improving the performance and resilience of power systems. Its technology is designed for demanding grid, industrial, and defense applications.",
@@ -6961,13 +6960,13 @@
       "state_province": "Victoria",
       "country": "Australia"
     },
+    "id": "techstars-halophase-pty-ltd",
     "country": "Australia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-actile-technologies",
     "source": "techstars",
     "name": "Actile Technologies",
     "description": "Develops advanced wearable smart fabrics that translate digital information into haptic signals like pressure, taps, heat, and electrical stimulation. This lets users receive critical information without looking at a screen or listening to audio.",
@@ -7003,13 +7002,13 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-actile-technologies",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-tasteit-app",
     "source": "techstars",
     "name": "tasteit app",
     "description": "TasteIt is changing how people meet - using food as a medium for meaningful connection. We're building a platform for every kind of food lover, while supporting local gastronomy.",
@@ -7043,13 +7042,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-tasteit-app",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-pikkolo-assembly",
     "source": "techstars",
     "name": "Pikkolo Assembly",
     "description": "Pikkolo brings automated, low-volume PCB assembly to the US. An engineer uploads files, gets an instant quote, and has assembled boards fast. We remove significant labor and time end-to-end, reducing machine setup time from hours to minutes.",
@@ -7085,13 +7084,13 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-pikkolo-assembly",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-znrg-innovations",
     "source": "techstars",
     "name": "Znrg Innovations",
     "description": "For homeowners who need dependable hot water and utilities that need flexible energy capacity, Znrg Innovations delivers smart water heating that anticipates demand while creating grid-ready thermal capacity.",
@@ -7128,13 +7127,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-znrg-innovations",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-mayimflow",
     "source": "techstars",
     "name": "MayimFlow",
     "description": "For operators of water- and liquid-dependent infrastructure who only discover failures after damage occurs, MayimFlow predicts leaks and cooling failures before they happen using non-invasive sensors, ML, and AI.",
@@ -7174,6 +7173,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-mayimflow",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7181,7 +7181,6 @@
     "contactEmail": "info@mayimflow.com"
   },
   {
-    "id": "techstars-hydrologistics-africa",
     "source": "techstars",
     "name": "Hydrologistics Africa",
     "description": "HydroIQ is the World's First Virtual Water Network Operator (VWNO), bringing value in every drop.",
@@ -7215,11 +7214,11 @@
       "city": "Nairobi",
       "country": "Kenya"
     },
+    "id": "techstars-hydrologistics-africa",
     "country": "Kenya",
     "alsoIn": []
   },
   {
-    "id": "techstars-gorilla-link",
     "source": "techstars",
     "name": "Gorilla Link",
     "description": "A platform that connects IoT devices to the Internet across multiple satellite networks.",
@@ -7251,6 +7250,7 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-gorilla-link",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7258,7 +7258,6 @@
     "contactEmail": "contact@gorilla.link"
   },
   {
-    "id": "techstars-i-flow",
     "source": "techstars",
     "name": "i-flow",
     "description": "i-flow transforms heterogenous data from a broad range of manufacturing floor machinery to an universally usable dataset, enabling Artificial Intelligence / Machine Learning efficiencies for the factory floor.",
@@ -7292,6 +7291,7 @@
       "city": "Munich",
       "country": "Germany"
     },
+    "id": "techstars-i-flow",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7299,7 +7299,6 @@
     "contactEmail": "info@i-flow.io"
   },
   {
-    "id": "techstars-greazly",
     "source": "techstars",
     "name": "Greazly",
     "description": "Greazly monitors grease to prevent machines' unplanned downtime.",
@@ -7335,13 +7334,13 @@
       "state_province": "Central District",
       "country": "Israel"
     },
+    "id": "techstars-greazly",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-volteo-maritime",
     "source": "techstars",
     "name": "Volteo Maritime",
     "description": "Reimagining maritime by digitalizing vessel operations management and fostering collaboration between ship and shore.",
@@ -7373,6 +7372,7 @@
       "city": "Singapore",
       "country": "Singapore"
     },
+    "id": "techstars-volteo-maritime",
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7380,7 +7380,6 @@
     "contactEmail": "contact@volteo.com"
   },
   {
-    "id": "techstars-rook",
     "source": "techstars",
     "name": "Rook",
     "description": "ROOK is the infrastructure for the Continuous Health Record. One API and SDK connect wearables, medical devices, labs and medical records, and normalize the data so digital health, wellness and insurance companies can build products on it.",
@@ -7419,6 +7418,7 @@
       "state_province": "Florida",
       "country": "United States"
     },
+    "id": "techstars-rook",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7426,7 +7426,6 @@
     "contactEmail": "contact@tryrook.io"
   },
   {
-    "id": "techstars-permitech",
     "source": "techstars",
     "name": "Permitech",
     "description": "Permitech is a software platform that empowers industrial operators to minimize safety incidents.",
@@ -7460,13 +7459,13 @@
       "city": "Dammam",
       "country": "Saudi Arabia"
     },
+    "id": "techstars-permitech",
     "country": "Saudi Arabia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-pierce-aerospace",
     "source": "techstars",
     "name": "Pierce Aerospace",
     "description": "Heterogeneous drone network identification and multi-domain IoT solutions at the edge.",
@@ -7500,6 +7499,7 @@
       "state_province": "Indiana",
       "country": "United States"
     },
+    "id": "techstars-pierce-aerospace",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7507,7 +7507,6 @@
     "contactEmail": "info@pierceaerospace.net"
   },
   {
-    "id": "techstars-nicslab",
     "source": "techstars",
     "name": "Nicslab",
     "description": "Nicslab, a fabless chip company, developing electronic and photonic integrated circuits for future optical solutions in data centers, AI, and quantum computing.",
@@ -7547,13 +7546,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-nicslab",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-hyperspec-ai",
     "source": "techstars",
     "name": "Hyperspec AI",
     "description": "Effortless autonomy enabled by real-time scene construction and cross view localization for efficient HD mapping at the edge.",
@@ -7587,13 +7586,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-hyperspec-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-hyperkelp",
     "source": "techstars",
     "name": "Hyperkelp",
     "description": "Hosted payload solution for early hypersonic alerts and multi-domain awareness and mesh network analytics in the ocean.",
@@ -7627,6 +7626,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-hyperkelp",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7643,7 +7643,6 @@
     ]
   },
   {
-    "id": "techstars-workaround",
     "source": "techstars",
     "name": "WorkAround",
     "description": "WorkAround is the Accurate, Scalable solution for Data by Domain Experts",
@@ -7676,13 +7675,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-workaround",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-sanchip",
     "source": "techstars",
     "name": "SanChip",
     "description": "SanChip gives machine owners peace of mind by enabling the move to Predictive Maintenance strategies, thanks to real-time, remote monitoring of machines",
@@ -7715,6 +7714,7 @@
       "city": "Capannori",
       "country": "Italy"
     },
+    "id": "techstars-sanchip",
     "country": "Italy",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7722,7 +7722,6 @@
     "contactEmail": "info@sanchip.net"
   },
   {
-    "id": "techstars-jump-n-pass",
     "source": "techstars",
     "name": "Jump n Pass",
     "description": "Jump n Pass is an online platform that provides easy checkout service making shopping very easy.",
@@ -7757,13 +7756,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-jump-n-pass",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-sensytec",
     "source": "techstars",
     "name": "Sensytec",
     "description": "Sensytec builds sensor-driven software that helps construction teams monitor concrete infrastructure health, predict failures, and reduce downtime through real-time analytics and automation.",
@@ -7798,13 +7797,13 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-sensytec",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-xook",
     "source": "techstars",
     "name": "Xook",
     "description": "Xook makes robotic food kiosks for office canteens, college/university campuses and apartment complexes globally.",
@@ -7838,6 +7837,7 @@
       "state_province": "Karnataka",
       "country": "India"
     },
+    "id": "techstars-xook",
     "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -7845,7 +7845,6 @@
     "websiteMovedTo": "xook.ai"
   },
   {
-    "id": "techstars-roll-scooters",
     "source": "techstars",
     "name": "Roll Scooters",
     "description": "Roll offers smart mobility solutions by providing dock-less electric scooter and bike-share services to cities and campuses.",
@@ -7881,13 +7880,13 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-roll-scooters",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-keen-home",
     "source": "techstars",
     "name": "keen home",
     "description": "Building proactive hardware and software that enhance the core functions of a home.",
@@ -7920,13 +7919,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-keen-home",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-ursa",
     "source": "techstars",
     "name": "URSA",
     "description": "We are an autonomous systems intelligence platform. We will be the definitive source of autonomous systems data and insights in the world.",
@@ -7959,13 +7958,13 @@
       "state_province": "New Hampshire",
       "country": "United States"
     },
+    "id": "techstars-ursa",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-guardion",
     "source": "techstars",
     "name": "Guardion",
     "description": "Guardion is making the world safer from nuclear threats with world's first quantum technology radiation detector uniquely able to be deployed at a large scale.",
@@ -7996,13 +7995,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-guardion",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-vectech",
     "source": "techstars",
     "name": "VecTech",
     "description": "A public benefit corporation, MD building solutions that support pest control organizations",
@@ -8039,6 +8038,7 @@
       "state_province": "Maryland",
       "country": "United States"
     },
+    "id": "techstars-vectech",
     "country": "United States",
     "alsoIn": [],
     "milestones": [
@@ -8053,7 +8053,6 @@
     ]
   },
   {
-    "id": "techstars-neopenda",
     "source": "techstars",
     "name": "Neopenda",
     "description": "Innovating life-saving medical technologies for emerging markets.",
@@ -8085,13 +8084,13 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-neopenda",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-iseechange",
     "source": "techstars",
     "name": "ISeeChange",
     "description": "Mobilizing communities to provide valuable insight and micro-data about climate impacts",
@@ -8124,6 +8123,7 @@
       "state_province": "Louisiana",
       "country": "United States"
     },
+    "id": "techstars-iseechange",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8149,7 +8149,6 @@
     ]
   },
   {
-    "id": "techstars-cydeploy",
     "source": "techstars",
     "name": "CyDeploy",
     "description": "An intelligent, automated testing system that demonstrates how an update will affect your system, giving you the control to maintain cybersecurity and cybersecurity compliance while avoiding costly workforce delays.",
@@ -8186,6 +8185,7 @@
       "state_province": "Maryland",
       "country": "United States"
     },
+    "id": "techstars-cydeploy",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8193,7 +8193,6 @@
     "contactEmail": "sales@cydeploy.com"
   },
   {
-    "id": "techstars-slytrackr",
     "source": "techstars",
     "name": "Slytrackr",
     "description": "Advanced manufacturing solutions for all ages of machinery.",
@@ -8227,11 +8226,11 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-slytrackr",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-malamute",
     "source": "techstars",
     "name": "Malamute",
     "description": "AI-layered industrial communication networks to empower workers with the right data at the right time",
@@ -8268,13 +8267,13 @@
       "state_province": "Rhode Island",
       "country": "United States"
     },
+    "id": "techstars-malamute",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-needenergy",
     "source": "techstars",
     "name": "NeedEnergy",
     "description": "Leverages innovation, data and modern technology relevant with times as its core values are to provide sustainable and clean energy solutions.",
@@ -8311,11 +8310,11 @@
       "state_province": "Victoria",
       "country": "Australia"
     },
+    "id": "techstars-needenergy",
     "country": "Australia",
     "alsoIn": []
   },
   {
-    "id": "techstars-liquidstar",
     "source": "techstars",
     "name": "Liquidstar",
     "description": "Using solar energy to provide electricity, water and internet to the 1B+ without.",
@@ -8352,13 +8351,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-liquidstar",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-qi-aerista",
     "source": "techstars",
     "name": "Qi Aerista",
     "description": "We at Qi Aerista are a Hong Kong start-up company established in 2013. Our mission is to offer smart and modern tea experience for tea lovers around the world.",
@@ -8389,11 +8388,11 @@
       "city": "Hong Kong",
       "country": "Hong Kong"
     },
+    "id": "techstars-qi-aerista",
     "country": "Hong Kong",
     "alsoIn": []
   },
   {
-    "id": "techstars-pantri",
     "source": "techstars",
     "name": "Pantri",
     "description": "Automated Grocery Replenishment - linking the worlds IoT Smart Kitchen Appliances to the worlds online grocery retailers, automatically replenishing consumables",
@@ -8424,11 +8423,11 @@
       "city": "Lichfield",
       "country": "United Kingdom"
     },
+    "id": "techstars-pantri",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "techstars-ome",
     "source": "techstars",
     "name": "Ome",
     "description": "Using data and connected devices to make any kitchen smart!",
@@ -8460,13 +8459,13 @@
       "state_province": "North Carolina",
       "country": "United States"
     },
+    "id": "techstars-ome",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-slighter",
     "source": "techstars",
     "name": "Slighter",
     "description": "Slighter is a behavioral change solution housed in a smart lighter and app that studies a smoker's habits and coaches them to reduce gradually until they quit.",
@@ -8502,11 +8501,11 @@
       "state_province": "Maryland",
       "country": "United States"
     },
+    "id": "techstars-slighter",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-veracity-protocol",
     "source": "techstars",
     "name": "Veracity Protocol",
     "description": "Security standard of trust for physical objects. Bridging physical and digital worlds.",
@@ -8543,6 +8542,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-veracity-protocol",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8550,7 +8550,6 @@
     "contactEmail": "hello@veracityprotocol.org"
   },
   {
-    "id": "techstars-trixta",
     "source": "techstars",
     "name": "Trixta",
     "description": "A more efficient way to develop great software for decentralized organisations.",
@@ -8583,13 +8582,13 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "techstars-trixta",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-pixchange",
     "source": "techstars",
     "name": "Pixchange",
     "description": "Design your message. Create stickers, gifs, and interactive AR assets on your mobile. Share and sell in our marketplace and send from your keyboard.",
@@ -8623,13 +8622,13 @@
       "city": "Bern",
       "country": "Switzerland"
     },
+    "id": "techstars-pixchange",
     "country": "Switzerland",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-roadeo",
     "source": "techstars",
     "name": "RoadEO",
     "description": "RoadEO offers Road Quality Monitoring and Predictive Road Maintenance 2.0.",
@@ -8663,6 +8662,7 @@
       "city": "The Hague",
       "country": "Netherlands"
     },
+    "id": "techstars-roadeo",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -8670,7 +8670,6 @@
     "contactEmail": "hello@roadeo.io"
   },
   {
-    "id": "techstars-shipshape-ai",
     "source": "techstars",
     "name": "Shipshape AI",
     "description": "A software platform that networks together critical systems in homes to reduce risk, improve performance, and connect homes to providers - like a \"check engine light\"",
@@ -8705,13 +8704,13 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-shipshape-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-revolute-robotics",
     "source": "techstars",
     "name": "Revolute Robotics",
     "description": "Autonomous, energy-efficient robot that's capable of both rolling and flying",
@@ -8751,6 +8750,7 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "techstars-revolute-robotics",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -8763,7 +8763,6 @@
     "contactEmail": "info@revoluterobotics.com"
   },
   {
-    "id": "techstars-ocean-access",
     "source": "techstars",
     "name": "Ocean Access",
     "description": "Increased operational autonomy and reliability for remote ocean & subsea monitoring",
@@ -8796,11 +8795,11 @@
       "city": "Trondheim",
       "country": "Norway"
     },
+    "id": "techstars-ocean-access",
     "country": "Norway",
     "alsoIn": []
   },
   {
-    "id": "techstars-kitchenery",
     "source": "techstars",
     "name": "Kitchenery",
     "description": "Kitchenery integrates cordless power solutions (transmitter/ receiver) + IoT capabilities into kitchen appliances. Co works with a leading induction cooktop company, has strong interest from RV OEM/Distributors and ha high volume Asian mfg for appliances.",
@@ -8837,11 +8836,11 @@
       "state_province": "Florida",
       "country": "United States"
     },
+    "id": "techstars-kitchenery",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-chipolo",
     "source": "techstars",
     "name": "Chipolo",
     "description": "Innovative multinational technology company, recognized as one of the leading brands on the Bluetooth tracker market.",
@@ -8872,13 +8871,13 @@
       "city": "Trvoblje",
       "country": "Slovenia"
     },
+    "id": "techstars-chipolo",
     "country": "Slovenia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-wingxpand",
     "source": "techstars",
     "name": "WingXpand",
     "description": "WingXpand is a US made and patented 7ft drone that expands from a backpack, offering flight services, training and analysis.",
@@ -8915,13 +8914,13 @@
       "state_province": "Missouri",
       "country": "United States"
     },
+    "id": "techstars-wingxpand",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-thermoai",
     "source": "techstars",
     "name": "ThermoAI",
     "description": "Artificial intelligence to optimize combustion in power plants- helping them drastically reduce their emissions and save millions in fuel costs",
@@ -8953,6 +8952,7 @@
       "state_province": "Quebec",
       "country": "Canada"
     },
+    "id": "techstars-thermoai",
     "country": "Canada",
     "alsoIn": [
       "cdl"
@@ -8964,7 +8964,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-flod-ai",
     "source": "techstars",
     "name": "FLOD AI",
     "description": "Predictive Solution for static structure allowing to prolong the useful life of assets, and eliminating the need of routine inspections.",
@@ -8996,11 +8995,11 @@
       "state_province": "Quebec",
       "country": "Canada"
     },
+    "id": "techstars-flod-ai",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-autometrics",
     "source": "techstars",
     "name": "AutoMetrics",
     "description": "Autometrics is an AI-powered industrial automation company.",
@@ -9035,6 +9034,7 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-autometrics",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9042,7 +9042,6 @@
     "websiteMovedTo": "autometricstech.com"
   },
   {
-    "id": "techstars-alva-health",
     "source": "techstars",
     "name": "Alva Health",
     "description": "Developing a wearable neuromonitoring platform with the first indication in real time stroke detection.",
@@ -9078,6 +9077,7 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-alva-health",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9085,7 +9085,6 @@
     "contactEmail": "contact@alva-health.com"
   },
   {
-    "id": "techstars-unifize",
     "source": "techstars",
     "name": "Unifize",
     "description": "We build a SaaS platform that helps manufacturing and engineering companies reduce the wasted time and errors in their communication processes.",
@@ -9118,6 +9117,7 @@
       "state_province": "Karnataka",
       "country": "India"
     },
+    "id": "techstars-unifize",
     "country": "India",
     "alsoIn": [
       "cdl"
@@ -9129,7 +9129,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-etalyc",
     "source": "techstars",
     "name": "ETALYC",
     "description": "Transforming traffic operations using Internet of Things (IoT), machine learning, and big data analytics.",
@@ -9162,13 +9161,13 @@
       "state_province": "Iowa",
       "country": "United States"
     },
+    "id": "techstars-etalyc",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-moduly",
     "source": "techstars",
     "name": "Moduly",
     "description": "Smart energy storage platform designed to address the issue between power utilities and the mass of the population, such as GHG emissions, energy overproduction, peak consumption times, and its costs",
@@ -9204,11 +9203,11 @@
       "state_province": "Quebec",
       "country": "Canada"
     },
+    "id": "techstars-moduly",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-maya-ai",
     "source": "techstars",
     "name": "Maya Ai",
     "description": "Maya AI is a conversational AI platform that helps organizations qualify, engage, and retain people faster.",
@@ -9246,13 +9245,13 @@
       "state_province": "Florida",
       "country": "United States"
     },
+    "id": "techstars-maya-ai",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-lubu-technologies",
     "source": "techstars",
     "name": "LUBU Technologies",
     "description": "AI-powered smart insoles designed to augment physical performance and minimize injury risks.",
@@ -9287,6 +9286,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-lubu-technologies",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -9298,7 +9298,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-colmenio",
     "source": "techstars",
     "name": "Colmenio",
     "description": "Colmenio provides real-time hive sensing infrastructure for remote colony monitoring, apidological research, honey traceability and early risk detection in beekeeping.",
@@ -9332,6 +9331,7 @@
       "state_province": "South Holland",
       "country": "Netherlands"
     },
+    "id": "techstars-colmenio",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9339,7 +9339,6 @@
     "contactEmail": "hello@www.colmenio.com"
   },
   {
-    "id": "techstars-brilliantly",
     "source": "techstars",
     "name": "Brilliantly",
     "description": "Brilliantly Warm is an app controlled, rechargeable wearable that delivers full-body, natural-feeling warmth at the press of a button.",
@@ -9374,13 +9373,13 @@
       "state_province": "Rhode Island",
       "country": "United States"
     },
+    "id": "techstars-brilliantly",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-sailwint",
     "source": "techstars",
     "name": "SAILWINT",
     "description": "SAILWINT produces and delivers cheap, clean and resilient hydrogen at scale with autonomous wind turbine ships sailing offshore seas",
@@ -9417,6 +9416,7 @@
       "state_province": "Berlin",
       "country": "Germany"
     },
+    "id": "techstars-sailwint",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9424,7 +9424,6 @@
     "contactEmail": "info@sailwint.com"
   },
   {
-    "id": "techstars-connectedfresh",
     "source": "techstars",
     "name": "ConnectedFresh",
     "description": "ConnectedFresh provides food safety temperature monitoring using IoT.",
@@ -9457,13 +9456,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-connectedfresh",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-allosense",
     "source": "techstars",
     "name": "Allosense",
     "description": "Allosense makes advanced sensors and measurement systems. We specialize in logistics, test automation, and manufacturing.",
@@ -9500,13 +9499,13 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-allosense",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-airs-ml",
     "source": "techstars",
     "name": "AIRS ML",
     "description": "AIRS ML builds AI that runs on edge devices, delivering real-time intelligence where it matters.",
@@ -9542,13 +9541,13 @@
       "state_province": "England",
       "country": "United Kingdom"
     },
+    "id": "techstars-airs-ml",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-enermo-technology",
     "source": "techstars",
     "name": "Enermo Technology",
     "description": "Enermo is a Condition Monitoring platform which predict faults in Induction Motors and associated drives at very early stages by electrical signature analysis",
@@ -9579,11 +9578,11 @@
       "city": "Singapore",
       "country": "Singapore"
     },
+    "id": "techstars-enermo-technology",
     "country": "Singapore",
     "alsoIn": []
   },
   {
-    "id": "techstars-cerekon",
     "source": "techstars",
     "name": "Cerekon",
     "description": "Revolutionise the way industrial inspections are conducted by making it handsfree, faster and safer for inspectors and auditors.",
@@ -9616,6 +9615,7 @@
       "city": "Singapore",
       "country": "Singapore"
     },
+    "id": "techstars-cerekon",
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9623,7 +9623,6 @@
     "contactEmail": "info@cerekon.com"
   },
   {
-    "id": "techstars-habit",
     "source": "techstars",
     "name": "Habit",
     "description": "Habit provides insurance products in the form of an API",
@@ -9657,6 +9656,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-habit",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -9668,7 +9668,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-envio",
     "source": "techstars",
     "name": "Envio",
     "description": "Envio is building the infrastructure for circular logistics.",
@@ -9698,6 +9697,7 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-envio",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -9705,7 +9705,6 @@
     "websiteMovedTo": "envio.io"
   },
   {
-    "id": "techstars-zephframe",
     "source": "techstars",
     "name": "Zephframe",
     "description": "Zephframe constantly modifies the heating and cooling systems in buildings to monitor, regulate, and improve energy usage.",
@@ -9737,11 +9736,11 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-zephframe",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "techstars-waterson",
     "source": "techstars",
     "name": "Waterson",
     "description": "AI-based real-time water-quality surveillance",
@@ -9773,13 +9772,13 @@
       "city": "Riga",
       "country": "Latvia"
     },
+    "id": "techstars-waterson",
     "country": "Latvia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-plus-up",
     "source": "techstars",
     "name": "Plus Up",
     "description": "Award-winning product is all about encouraging kids to do their best every day.",
@@ -9814,13 +9813,13 @@
       "state_province": "Maryland",
       "country": "United States"
     },
+    "id": "techstars-plus-up",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-nyad",
     "source": "techstars",
     "name": "Nyad",
     "description": "Microbiology co-pilot for wastewater operators to remove maximum pollutants at best cost.",
@@ -9857,13 +9856,13 @@
       "state_province": "Alabama",
       "country": "United States"
     },
+    "id": "techstars-nyad",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-fovionics",
     "source": "techstars",
     "name": "Fovionics",
     "description": "We are building the world's first hands-free and affordable assistive technology for the visually impaired.",
@@ -9899,13 +9898,13 @@
       "state_province": "Delaware",
       "country": "United States"
     },
+    "id": "techstars-fovionics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-ecobloc",
     "source": "techstars",
     "name": "EcoBloc",
     "description": "EcoBloc protects inventory and equipment using ultrasonic waves.",
@@ -9946,13 +9945,13 @@
       "state_province": "Newfoundland and Labrador",
       "country": "Canada"
     },
+    "id": "techstars-ecobloc",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-ansur",
     "source": "techstars",
     "name": "AnsuR",
     "description": "High Precision Mission critical visual communication",
@@ -9983,6 +9982,7 @@
       "city": "Fornebu",
       "country": "Norway"
     },
+    "id": "techstars-ansur",
     "country": "Norway",
     "alsoIn": [
       "cdl"
@@ -9994,7 +9994,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-weavair",
     "source": "techstars",
     "name": "WeavAir",
     "description": "Proactive end-to-end solution for air distribution systems that prevents the spread of contamination and infection, while reducing operational and maintenance costs.",
@@ -10029,6 +10028,7 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-weavair",
     "country": "Canada",
     "alsoIn": [
       "parallel18"
@@ -10040,7 +10040,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-vrotors",
     "source": "techstars",
     "name": "vRotors",
     "description": "vRotors unlocks live engagement with remote locations for distributed teams through revolutionary real-time control of robotics and drones.",
@@ -10076,13 +10075,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-vrotors",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-recheck",
     "source": "techstars",
     "name": "Recheck",
     "description": "Objective and transparent monitoring and certification of energy, sustainability, and air quality performance of commercial real estate.",
@@ -10115,13 +10114,13 @@
       "city": "Heerlen",
       "country": "Netherlands"
     },
+    "id": "techstars-recheck",
     "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-evercity",
     "source": "techstars",
     "name": "Evercity",
     "description": "Blockchain platform to issue, manage and monitor green and sustainable finance instruments.",
@@ -10156,13 +10155,13 @@
       "city": "Singapore",
       "country": "Singapore"
     },
+    "id": "techstars-evercity",
     "country": "Singapore",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-goldilocks-smart-solutions",
     "source": "techstars",
     "name": "Goldilocks Smart Solutions",
     "description": "Goldilocks builds a voice-activated, sensor-rich smart shower retrofit that installs in minutes with no plumbing change.",
@@ -10197,13 +10196,13 @@
       "state_province": "Georgia",
       "country": "United States"
     },
+    "id": "techstars-goldilocks-smart-solutions",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-pazo",
     "source": "techstars",
     "name": "PAZO",
     "description": "Helping retailers offer a consistent customer experience",
@@ -10238,13 +10237,13 @@
       "state_province": "Ohio",
       "country": "United States"
     },
+    "id": "techstars-pazo",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-nditive",
     "source": "techstars",
     "name": "Nditive",
     "description": "AI-powered digital twin-driven gas monitoring system",
@@ -10282,13 +10281,13 @@
       "state_province": "Newfoundland and Labrador",
       "country": "Canada"
     },
+    "id": "techstars-nditive",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-adhere-gear-technology",
     "source": "techstars",
     "name": "ADHERE GEAR Technology",
     "description": "Factory-assembled, autonomous 2.5MW compute POD infrastructure for Artificial Intelligence on the edge.",
@@ -10328,6 +10327,7 @@
       "state_province": "Hawaii",
       "country": "United States"
     },
+    "id": "techstars-adhere-gear-technology",
     "country": "United States",
     "alsoIn": [
       "cdl"
@@ -10339,7 +10339,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-boxes-4-0-devices",
     "source": "techstars",
     "name": "BOxES 4.0 Devices",
     "description": "We're powering the future of retail combining physical and digital technology to democratize convenient, space-efficient, affordable & sustainable retail!",
@@ -10378,13 +10377,13 @@
       "state_province": "Minnesota",
       "country": "United States"
     },
+    "id": "techstars-boxes-4-0-devices",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-beacon40",
     "source": "techstars",
     "name": "Beacon40",
     "description": "BRIGHT is a health and technology company that designs products and develops habits for brain health.",
@@ -10418,13 +10417,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-beacon40",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-vocalytics",
     "source": "techstars",
     "name": "Vocalytics",
     "description": "Voice & Sound Intelligence for the Physical World.",
@@ -10459,13 +10458,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-vocalytics",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-remmie",
     "source": "techstars",
     "name": "Remmie",
     "description": "A digital health solution for ear-nose-throat remote care.",
@@ -10496,6 +10495,7 @@
       "state_province": "Washington",
       "country": "United States"
     },
+    "id": "techstars-remmie",
     "country": "United States",
     "alsoIn": [
       "cdl",
@@ -10519,7 +10519,6 @@
     ]
   },
   {
-    "id": "techstars-population",
     "source": "techstars",
     "name": "Population",
     "description": "Population is a first-of-its-kind connected integrated AI and IoT solution to future-proof buildings against infectious disease and promote better health and better data for occupants.",
@@ -10552,13 +10551,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-population",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-firewave",
     "source": "techstars",
     "name": "Firewave",
     "description": "Firewave uses AI-powered IoT sensors for early wildfire detection, preventing small fires from escalating. We're dedicated to protecting communities and ecosystems.",
@@ -10595,13 +10594,13 @@
       "state_province": "Northern District",
       "country": "Israel"
     },
+    "id": "techstars-firewave",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-sensgreen",
     "source": "techstars",
     "name": "Sensgreen",
     "description": "Sensgreen regulates the indoor environmental conditions in commercial real estates with powerful algorithms and advanced sensors.",
@@ -10632,6 +10631,7 @@
       "city": "Ankara",
       "country": "Turkey"
     },
+    "id": "techstars-sensgreen",
     "country": "Turkey",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10639,7 +10639,6 @@
     "contactEmail": "info@sensgreen.com"
   },
   {
-    "id": "techstars-powerfull-technology-limited",
     "source": "techstars",
     "name": "Powerfull Technology Limited",
     "description": "Fuelling Africa's energy transition with finance",
@@ -10672,6 +10671,7 @@
       "city": "Dewsbury",
       "country": "United Kingdom"
     },
+    "id": "techstars-powerfull-technology-limited",
     "country": "United Kingdom",
     "alsoIn": [
       "baobab"
@@ -10683,7 +10683,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-hansel-medical",
     "source": "techstars",
     "name": "Hansel Medical",
     "description": "Maximize revenue and unlock efficiency through intelligent surgical asset tracking",
@@ -10718,13 +10717,13 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-hansel-medical",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-patentplus",
     "source": "techstars",
     "name": "PatentPlus",
     "description": "A B2B marketplace and analytics platform for patented technologies that connects pioneering research organizations with innovative companies and investors across industries and geographies.",
@@ -10758,6 +10757,7 @@
       "city": "Berlin",
       "country": "Germany"
     },
+    "id": "techstars-patentplus",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10765,7 +10765,6 @@
     "contactEmail": "info@patentplus.io"
   },
   {
-    "id": "techstars-goodroads",
     "source": "techstars",
     "name": "GoodRoads",
     "description": "Solving the aging roads crisis by providing data-driven solutions to communities.",
@@ -10798,13 +10797,13 @@
       "state_province": "North Carolina",
       "country": "United States"
     },
+    "id": "techstars-goodroads",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-boxologic",
     "source": "techstars",
     "name": "Boxologic",
     "description": "Boxologic is an MA, Boston-based start-up focusing on e-commerce fulfillment robotics.",
@@ -10840,13 +10839,13 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-boxologic",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-astroprint",
     "source": "techstars",
     "name": "AstroPrint",
     "description": "Best-in-class software, Cloud, APIs, for 3D printers. We're quickly replacing the antiquated software of 3DPs to help bring the industry to mass adoption.",
@@ -10895,6 +10894,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-astroprint",
     "country": "United States",
     "alsoIn": [
       "500"
@@ -10905,7 +10905,6 @@
     "foundersFrom": "500-3dagogo"
   },
   {
-    "id": "techstars-robin",
     "source": "techstars",
     "name": "Robin",
     "description": "Robin is an intelligent concierge - helping businesses source and secure amazing live experiences for their clients and employees.",
@@ -10940,11 +10939,11 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-robin",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-oversight",
     "source": "techstars",
     "name": "Oversight",
     "description": "3D, visual, and unified data management platform that connects any map-locatable device for enhancing operators' situational awareness and decision-making using XR tools",
@@ -10980,6 +10979,7 @@
       "city": "Poria Illit",
       "country": "Israel"
     },
+    "id": "techstars-oversight",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -10987,7 +10987,6 @@
     "websiteMovedTo": "oversight-labs.com"
   },
   {
-    "id": "techstars-kwikkart",
     "source": "techstars",
     "name": "Kwikkart",
     "description": "KwikKart is a hardware-enabled AI platform for grocery retail, turning shopping carts into infrastructure for real-time store intelligence, in-store media, and consumer analytics.",
@@ -11024,6 +11023,7 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-kwikkart",
     "country": "United States",
     "alsoIn": [
       "alchemist"
@@ -11035,7 +11035,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-group-b-labs",
     "source": "techstars",
     "name": "Group B Labs",
     "description": "Helping the 92% of new mothers who struggle with feeding by finally revolutionizing bottle prep, feeding data collection, and access to nutritional support.",
@@ -11073,11 +11072,11 @@
       "state_province": "Washington",
       "country": "United States"
     },
+    "id": "techstars-group-b-labs",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-ganance",
     "source": "techstars",
     "name": "Ganance",
     "description": "Make any watch a smartwatch",
@@ -11113,13 +11112,13 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-ganance",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-edn",
     "source": "techstars",
     "name": "edn",
     "description": "Developer of intelligent indoor gardens",
@@ -11154,13 +11153,13 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-edn",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-babba",
     "source": "techstars",
     "name": "Babba",
     "description": "Enabling parents to easily feed their baby with the world's first bottle cooler and warmer.",
@@ -11193,13 +11192,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-babba",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-gluxkind",
     "source": "techstars",
     "name": "GlüxKind",
     "description": "AI Augmented Parenting",
@@ -11235,13 +11234,13 @@
       "state_province": "British Columbia",
       "country": "Canada"
     },
+    "id": "techstars-gluxkind",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-onion-corporation",
     "source": "techstars",
     "name": "Onion Corporation",
     "description": "Creating platforms and tools for the Internet of Things",
@@ -11274,13 +11273,13 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-onion-corporation",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-cubtale",
     "source": "techstars",
     "name": "Cubtale",
     "description": "Solving the problem of sleep deprivation and the lack of easy to use care tracking solutions by simplifying the process to log data.",
@@ -11318,6 +11317,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-cubtale",
     "country": "United States",
     "alsoIn": [
       "cdl"
@@ -11329,7 +11329,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-aquarealtime",
     "source": "techstars",
     "name": "AquaRealTime",
     "description": "AlgaeTracker is a revolutionary Early Warning System for Harmful Algae Blooms (HABs) and other water pollutants",
@@ -11363,6 +11362,7 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-aquarealtime",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11370,7 +11370,6 @@
     "websiteMovedTo": "aquarealtime.com"
   },
   {
-    "id": "techstars-parallux",
     "source": "techstars",
     "name": "Parallux",
     "description": "Parallux makes it easy for brands and creators to design, build, and host 3D virtual spaces in the metaverse.",
@@ -11408,13 +11407,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-parallux",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-healthy-hip-hop",
     "source": "techstars",
     "name": "Healthy Hip Hop",
     "description": "Healthy Hip Hop is an online platform powered by the arts and social interaction. The \"Sesame Street of the 21st Century\".",
@@ -11450,13 +11449,13 @@
       "state_province": "Missouri",
       "country": "United States"
     },
+    "id": "techstars-healthy-hip-hop",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-kedeon",
     "source": "techstars",
     "name": "Kedeon",
     "description": "Trustable real-time monitoring to ensure perfect quality of deliveries.",
@@ -11488,13 +11487,13 @@
       "city": "Riga",
       "country": "Latvia"
     },
+    "id": "techstars-kedeon",
     "country": "Latvia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-a-champs",
     "source": "techstars",
     "name": "A-Champs",
     "description": "A-Champs develops interactive, gamified and sports-science based training solutions for people of all ages and fitness levels.",
@@ -11528,13 +11527,13 @@
       "city": "Barcelona",
       "country": "Spain"
     },
+    "id": "techstars-a-champs",
     "country": "Spain",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-wundergrubs",
     "source": "techstars",
     "name": "WunderGrubs",
     "description": "WunderGrubs is an agtech start-up that sustainably produces edible insects.",
@@ -11570,13 +11569,13 @@
       "state_province": "Georgia",
       "country": "United States"
     },
+    "id": "techstars-wundergrubs",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-windcredible",
     "source": "techstars",
     "name": "Windcredible",
     "description": "Urban Wind Turbines for Renewable Energy Generation",
@@ -11611,13 +11610,13 @@
       "city": "Águas Livres",
       "country": "Portugal"
     },
+    "id": "techstars-windcredible",
     "country": "Portugal",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-vulcan-augmetics",
     "source": "techstars",
     "name": "Vulcan Augmetics",
     "description": "The gateway between technology and the human body.",
@@ -11651,11 +11650,11 @@
       "city": "Ho Chi Minh City",
       "country": "Vietnam"
     },
+    "id": "techstars-vulcan-augmetics",
     "country": "Vietnam",
     "alsoIn": []
   },
   {
-    "id": "techstars-squid-iq",
     "source": "techstars",
     "name": "Squid IQ",
     "description": "Take control of medical device management.",
@@ -11693,6 +11692,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-squid-iq",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11700,7 +11700,6 @@
     "contactEmail": "info@squid-iq.com"
   },
   {
-    "id": "techstars-sensegrass",
     "source": "techstars",
     "name": "Sensegrass",
     "description": "Soil intelligence platform",
@@ -11746,6 +11745,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-sensegrass",
     "country": "United States",
     "alsoIn": [
       "alchemist",
@@ -11762,7 +11762,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-myfitpod",
     "source": "techstars",
     "name": "MyFitPod",
     "description": "MyFitPod is a Business In A Box Solution for independent fitness & wellness professionals to serve and connect with the aging adult population.",
@@ -11796,13 +11795,13 @@
       "state_province": "New Jersey",
       "country": "United States"
     },
+    "id": "techstars-myfitpod",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-metavent",
     "source": "techstars",
     "name": "Metavent",
     "description": "Metavent is the All-Hands meeting solution for companies of up to 1,000 employees who need fully engaged, aligned and inspired teams.",
@@ -11839,13 +11838,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-metavent",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-instinct",
     "source": "techstars",
     "name": "Instinct",
     "description": "Bringing real-time data to forest management, wildfire detection and environmental monitoring through ground-based wireless sensor networks.",
@@ -11882,13 +11881,13 @@
       "state_province": "Oregon",
       "country": "United States"
     },
+    "id": "techstars-instinct",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-indistinguishable-from-magic",
     "source": "techstars",
     "name": "Indistinguishable From Magic",
     "description": "The Zapier for hardware.",
@@ -11924,6 +11923,7 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-indistinguishable-from-magic",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -11931,7 +11931,6 @@
     "contactEmail": "sales@ifmagic.io"
   },
   {
-    "id": "techstars-ecgo",
     "source": "techstars",
     "name": "ECGO",
     "description": "An application helping users stay informed about the proper disposal of waste while providing incentive with points redeemable for rewards.",
@@ -11966,13 +11965,13 @@
       "state_province": "Georgia",
       "country": "United States"
     },
+    "id": "techstars-ecgo",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-chroma-signet",
     "source": "techstars",
     "name": "Chroma Signet",
     "description": "Chroma Signet is a new crypto-native barcode that connects to an open source supply chain provenance platform.",
@@ -12006,11 +12005,11 @@
       "state_province": "Oregon",
       "country": "United States"
     },
+    "id": "techstars-chroma-signet",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-weradiate",
     "source": "techstars",
     "name": "WeRadiate",
     "description": "WeRadiate empowers low-income and disadvantaged groups like farmers, municipalities, and organic recyclers to profitably engage in organic recycling.",
@@ -12047,13 +12046,13 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-weradiate",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-veba",
     "source": "techstars",
     "name": "Veba",
     "description": "For parents that manually track breastmilk or formula expiration, we have a device that turns a baby bottle into a smart bottle; automatically notifying parents of when the milk or formula has expired and is no longer safe to give the baby.",
@@ -12088,13 +12087,13 @@
       "state_province": "Florida",
       "country": "United States"
     },
+    "id": "techstars-veba",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-human",
     "source": "techstars",
     "name": "human",
     "description": "HUMAN is a storytelling and strategy agency that creates media for social impact.",
@@ -12130,13 +12129,13 @@
       "state_province": "Tennessee",
       "country": "United States"
     },
+    "id": "techstars-human",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-water-monster",
     "source": "techstars",
     "name": "Water Monster",
     "description": "IoT based services platform for water infrastructure",
@@ -12172,13 +12171,13 @@
       "state_province": "Delaware",
       "country": "United States"
     },
+    "id": "techstars-water-monster",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-sipp",
     "source": "techstars",
     "name": "SIPP",
     "description": "Smart home device to treat drinking water and drive home automation",
@@ -12214,13 +12213,13 @@
       "state_province": "Alabama",
       "country": "United States"
     },
+    "id": "techstars-sipp",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-cubenexus",
     "source": "techstars",
     "name": "CubeNexus",
     "description": "CubeNexus is a software startup developing innovative solutions for data monetization and geolocation. Our flagship B2B SaaS product enables companies to monetize dead or unused data by geocoding it with unparalleled precision. The software organizes data into a time-based, volumetric location system, allowing businesses to extract actionable insights from previously underutilized datasets.",
@@ -12257,13 +12256,13 @@
       "state_province": "Delaware",
       "country": "United States"
     },
+    "id": "techstars-cubenexus",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-candidate-tools",
     "source": "techstars",
     "name": "Candidate Tools",
     "description": "xVector.us AI-powered software and hardware replace humans with AI-powered sensors to save lives in Military combat, Law Enforcement, Oil & Gas, Agriculture and Firefighting.",
@@ -12299,13 +12298,13 @@
       "state_province": "Oklahoma",
       "country": "United States"
     },
+    "id": "techstars-candidate-tools",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-teskalabs",
     "source": "techstars",
     "name": "Teskalabs",
     "description": "We help enterprises build and operate their Mobile and IoT applications safely. We protect you.",
@@ -12339,6 +12338,7 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-teskalabs",
     "country": "United Kingdom",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12364,7 +12364,6 @@
     ]
   },
   {
-    "id": "techstars-nourish-and-bloom-technologies",
     "source": "techstars",
     "name": "Nourish and Bloom Technologies",
     "description": "A sustainable autonomous gourmet grocery market and bistro",
@@ -12399,11 +12398,11 @@
       "state_province": "Georgia",
       "country": "United States"
     },
+    "id": "techstars-nourish-and-bloom-technologies",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-cosito",
     "source": "techstars",
     "name": "Cosito",
     "description": "AI-powered sensors enabling businesses to gain actionable insights from the physical world.",
@@ -12436,13 +12435,13 @@
       "state_province": "Bogota D.C.",
       "country": "Colombia"
     },
+    "id": "techstars-cosito",
     "country": "Colombia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-yieldx-solutions",
     "source": "techstars",
     "name": "YieldX Solutions",
     "description": "Precision Biosecurity Solution for Livestock.",
@@ -12475,13 +12474,13 @@
       "city": "Caesarea",
       "country": "Israel"
     },
+    "id": "techstars-yieldx-solutions",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-torod",
     "source": "techstars",
     "name": "Torod",
     "description": "Torod help merchants ship, track and manage returns from a single screen.",
@@ -12516,13 +12515,13 @@
       "city": "Riyadh",
       "country": "Saudi Arabia"
     },
+    "id": "techstars-torod",
     "country": "Saudi Arabia",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-guestu",
     "source": "techstars",
     "name": "GuestU",
     "description": "Creating personalized guest experiences for the hospitality industry.",
@@ -12553,6 +12552,7 @@
       "city": "Lisbon",
       "country": "Portugal"
     },
+    "id": "techstars-guestu",
     "country": "Portugal",
     "alsoIn": [],
     "rounds": [
@@ -12577,7 +12577,6 @@
     ]
   },
   {
-    "id": "techstars-tsenso",
     "source": "techstars",
     "name": "tsenso",
     "description": "tsenso tells the TRUE freshness of food, improving supply chains transparency in the food industry",
@@ -12609,6 +12608,7 @@
       "city": "Stuttgart",
       "country": "Germany"
     },
+    "id": "techstars-tsenso",
     "country": "Germany",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -12625,7 +12625,6 @@
     ]
   },
   {
-    "id": "techstars-protopixel",
     "source": "techstars",
     "name": "ProtoPixel",
     "description": "ProtoPixel is a connected lighting platform that help businesses to get more footfall through lighting while cutting operating costs.",
@@ -12655,11 +12654,11 @@
       "city": "Barcelona",
       "country": "Spain"
     },
+    "id": "techstars-protopixel",
     "country": "Spain",
     "alsoIn": []
   },
   {
-    "id": "techstars-wander",
     "source": "techstars",
     "name": "Wander",
     "description": "The first-and-only whole-day-at-once visual diary",
@@ -12694,11 +12693,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-wander",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-ludela",
     "source": "techstars",
     "name": "LuDela",
     "description": "LuDela creates the world's first smart candles delivering safer, more convenient, real-flame ambiance to residential and commercial settings",
@@ -12732,11 +12731,11 @@
       "state_province": "Oregon",
       "country": "United States"
     },
+    "id": "techstars-ludela",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-think-outside",
     "source": "techstars",
     "name": "Think Outside",
     "description": "Transferring oil exploration technology to monetize snow and water insights across sectors",
@@ -12768,11 +12767,11 @@
       "city": "Bergen",
       "country": "Norway"
     },
+    "id": "techstars-think-outside",
     "country": "Norway",
     "alsoIn": []
   },
   {
-    "id": "techstars-crowsnest",
     "source": "techstars",
     "name": "Crowsnest",
     "description": "Customer support automation for Internet connected consumer products.",
@@ -12805,11 +12804,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-crowsnest",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-inscope-medical-solutions",
     "source": "techstars",
     "name": "Inscope Medical Solutions",
     "description": "Inscope Medical has developed an innovative technology that optimizes intubation, improving this high-risk procedure's efficiency, speed and safety.",
@@ -12841,11 +12840,11 @@
       "state_province": "Indiana",
       "country": "United States"
     },
+    "id": "techstars-inscope-medical-solutions",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-eio-diagnostics",
     "source": "techstars",
     "name": "EIO Diagnostics",
     "description": "EIO Diagnostics is an animal health diagnostics company launching our first product in the dairy industry focused on early indication of mastitis infections.",
@@ -12883,11 +12882,11 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-eio-diagnostics",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-percepta-labs",
     "source": "techstars",
     "name": "Percepta Labs",
     "description": "Percepta leverages unbiased, AI-driven computer vision technology to analyze existing security camera feeds and alert employees of shoplifting incidents in real-time.",
@@ -12919,11 +12918,11 @@
       "state_province": "Connecticut",
       "country": "United States"
     },
+    "id": "techstars-percepta-labs",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-kiri",
     "source": "techstars",
     "name": "Kiri",
     "description": "For parents with young children whom they want to learn a second language, our smart toy provides a multisensory learning experience that teaches kids English, Mandarin and Spanish through play. We teach 46 subjects in all 3 languages.",
@@ -12961,11 +12960,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-kiri",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-magnet",
     "source": "techstars",
     "name": "Magnet",
     "description": "Magnet brings digital touch to loved ones.",
@@ -12998,13 +12997,13 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-magnet",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-zoi-meet",
     "source": "techstars",
     "name": "Zoi meet",
     "description": "Helps business professionals understand each other better in multinational meetings us AI.",
@@ -13036,11 +13035,11 @@
       "city": "Rotterdam",
       "country": "Netherlands"
     },
+    "id": "techstars-zoi-meet",
     "country": "Netherlands",
     "alsoIn": []
   },
   {
-    "id": "techstars-zimbali-networks",
     "source": "techstars",
     "name": "Zimbali Networks",
     "description": "A web3, digital currency-as-a-service platform.",
@@ -13077,11 +13076,11 @@
       "state_province": "Delaware",
       "country": "United States"
     },
+    "id": "techstars-zimbali-networks",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-xapix-io",
     "source": "techstars",
     "name": "Xapix.io",
     "description": "Xapix, the \"Github of APIs\" makes it easy for developers to discover, combine and integrate data/services.",
@@ -13114,6 +13113,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-xapix-io",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -13126,7 +13126,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "techstars-webcurfew",
     "source": "techstars",
     "name": "WebCurfew",
     "description": "Making parenting easier today by giving back control over the internet in the home",
@@ -13159,11 +13158,11 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-webcurfew",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-viciniti",
     "source": "techstars",
     "name": "Viciniti",
     "description": "Engaging wireless experiences. Everywhere.",
@@ -13195,11 +13194,11 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-viciniti",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "techstars-vert",
     "source": "techstars",
     "name": "Vert",
     "description": "Carbon insetting platform enabling buyers, suppliers, and banks to reach net-zero.",
@@ -13232,11 +13231,11 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-vert",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "techstars-urban3d",
     "source": "techstars",
     "name": "Urban3D",
     "description": "Urban3D is digitizing the construction industry through advanced concrete asset tracking and intelligent infrastructure.",
@@ -13267,11 +13266,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-urban3d",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-tuffel",
     "source": "techstars",
     "name": "Tuffel",
     "description": "We revolutionize how we build and use household power tools using the latest and greatest technologies in Machine Learning and IoT.",
@@ -13306,11 +13305,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-tuffel",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-trilleco",
     "source": "techstars",
     "name": "Trilleco",
     "description": "Trilleco is a 3D IoT sustainability platform that provides data transparency and transforms footprint.",
@@ -13351,11 +13350,11 @@
       "city": "Oulu",
       "country": "Finland"
     },
+    "id": "techstars-trilleco",
     "country": "Finland",
     "alsoIn": []
   },
   {
-    "id": "techstars-tozuda",
     "source": "techstars",
     "name": "Tozuda",
     "description": "Tozuda designs and manufactures impact indicators for concussion awareness.",
@@ -13388,11 +13387,11 @@
       "state_province": "Pennsylvania",
       "country": "United States"
     },
+    "id": "techstars-tozuda",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-tinitell",
     "source": "techstars",
     "name": "Tinitell",
     "description": "Your kids first mobile phone.",
@@ -13424,11 +13423,11 @@
       "city": "Stockholm",
       "country": "Sweden"
     },
+    "id": "techstars-tinitell",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "techstars-thinker-tinker",
     "source": "techstars",
     "name": "Thinker-Tinker",
     "description": "Thinker-Tinker delight in creating magical and surprising experiences for our little ones and their families.",
@@ -13459,11 +13458,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-thinker-tinker",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-the-porch-pod",
     "source": "techstars",
     "name": "The Porch Pod",
     "description": "A property access API that gives delivery, service, and short-term rental companies access to the properties they serve",
@@ -13494,11 +13493,11 @@
       "state_province": "Alabama",
       "country": "United States"
     },
+    "id": "techstars-the-porch-pod",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-terrene",
     "source": "techstars",
     "name": "Terrene",
     "description": "Load any data from any data sources and run predictive analytics on it",
@@ -13530,11 +13529,11 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-terrene",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-teq",
     "source": "techstars",
     "name": "TEQ",
     "description": "TEQ increases affordability of charging infrastructure for properties and accessibility of charging for electric vehicle (EV) drivers.",
@@ -13569,11 +13568,11 @@
       "state_province": "Georgia",
       "country": "United States"
     },
+    "id": "techstars-teq",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-sweatflex",
     "source": "techstars",
     "name": "SweatFlex",
     "description": "We make working out not suck. Laugh & sweat through our classes while we track your reps to compete with the community. Powered by your Apple Watch.",
@@ -13609,11 +13608,11 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-sweatflex",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-sustaio",
     "source": "techstars",
     "name": "Sustaio",
     "description": "Sustaio provides consumer climate impact intelligence & data. Think of us as the credit score for sustainability.",
@@ -13651,11 +13650,11 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-sustaio",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-studio",
     "source": "techstars",
     "name": "Studio",
     "description": "Studio is an online audio and media company that offers online training to cultivate the creative side in the field of music.",
@@ -13691,11 +13690,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-studio",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-straffr",
     "source": "techstars",
     "name": "STRAFFR",
     "description": "Enables people to work out anytime anywhere, motivating them to stay active and fit.",
@@ -13731,11 +13730,11 @@
       "city": "Kassel",
       "country": "Germany"
     },
+    "id": "techstars-straffr",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "techstars-stackhouse",
     "source": "techstars",
     "name": "Stackhouse",
     "description": "Stackhouse builds urban vertical docking communities for movable container homes. First location will be Denver, CO in 2022.",
@@ -13770,11 +13769,11 @@
       "state_province": "Arizona",
       "country": "United States"
     },
+    "id": "techstars-stackhouse",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-somatic-labs",
     "source": "techstars",
     "name": "Somatic Labs",
     "description": "We're designing for a future without screens - starting with a platform for haptic communication.",
@@ -13807,11 +13806,11 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-somatic-labs",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-solenica",
     "source": "techstars",
     "name": "Solenica",
     "description": "Solenica completely reshapes your experience of the indoors through beautifully Italian designed robots that improve the spaces you work and live in.",
@@ -13844,11 +13843,11 @@
       "city": "Rome",
       "country": "Italy"
     },
+    "id": "techstars-solenica",
     "country": "Italy",
     "alsoIn": []
   },
   {
-    "id": "techstars-smart-ms3",
     "source": "techstars",
     "name": "Smart MS3",
     "description": "Smart MS3 is a wearable biofeedback solution that provides objective, real-time metrics to maximize adherence and efficacy of Physical Therapy",
@@ -13883,11 +13882,11 @@
       "state_province": "New Jersey",
       "country": "United States"
     },
+    "id": "techstars-smart-ms3",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-sliceup",
     "source": "techstars",
     "name": "SliceUp",
     "description": "In-memory time-series database",
@@ -13920,11 +13919,11 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-sliceup",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-site-bionics",
     "source": "techstars",
     "name": "Site Bionics",
     "description": "The Google Analytics for physical spaces - For retailers that feel pressure to optimize their stores' efficiency, we provide a platform to iteratively improve the use of their space and their operations.",
@@ -13958,6 +13957,7 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-site-bionics",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -13967,7 +13967,6 @@
     ]
   },
   {
-    "id": "techstars-sensorscall",
     "source": "techstars",
     "name": "Sensorscall",
     "description": "An AI device platform that enables well-being of seniors",
@@ -13999,11 +13998,11 @@
       "state_province": "Georgia",
       "country": "United States"
     },
+    "id": "techstars-sensorscall",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-senscity",
     "source": "techstars",
     "name": "Senscity",
     "description": "Software as a Service that provides monitoring and evaluation of climate change's risks, impacts, and solutions across our cities",
@@ -14037,11 +14036,11 @@
       "state_province": "New South Wales",
       "country": "Australia"
     },
+    "id": "techstars-senscity",
     "country": "Australia",
     "alsoIn": []
   },
   {
-    "id": "techstars-securemarking",
     "source": "techstars",
     "name": "SecureMarking",
     "description": "SecureMarking is a fully integrated, end-to-end supply chain security platform that incorporates nanotechnology, blockchain, and the Internet of Things.",
@@ -14075,11 +14074,11 @@
       "state_province": "South Dakota",
       "country": "United States"
     },
+    "id": "techstars-securemarking",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-seadeep",
     "source": "techstars",
     "name": "SeaDeep",
     "description": "SeaDeep builds AI to explore underwater environments",
@@ -14114,11 +14113,11 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-seadeep",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-sea-analytics",
     "source": "techstars",
     "name": "Sea Analytics",
     "description": "Providing meaningful automated personalized and concise insights for athlete performance improvement.",
@@ -14153,11 +14152,11 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-sea-analytics",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "techstars-ringblingz",
     "source": "techstars",
     "name": "ringblingz",
     "description": "ringblingz has created a ring, that notifies you (with a light or vibration) when a friend gets in touch.",
@@ -14188,11 +14187,11 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-ringblingz",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-revolar",
     "source": "techstars",
     "name": "Revolar",
     "description": "A wearable device to keep you safe and connected.",
@@ -14225,11 +14224,11 @@
       "state_province": "Colorado",
       "country": "United States"
     },
+    "id": "techstars-revolar",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-retailquant",
     "source": "techstars",
     "name": "RetailQuant",
     "description": "RetailQuant helps brick and mortar stores understand who their customers are and how to serve their needs better.",
@@ -14260,11 +14259,11 @@
       "city": "Munich",
       "country": "Germany"
     },
+    "id": "techstars-retailquant",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "techstars-remidi",
     "source": "techstars",
     "name": "Remidi",
     "description": "The first wearable music instrument",
@@ -14297,11 +14296,11 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-remidi",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-raybased",
     "source": "techstars",
     "name": "Raybased",
     "description": "Raybased is the leading provider of solutions that makes Energy Efficiency meet Internet of Things",
@@ -14332,11 +14331,11 @@
       "city": "Västra Frölunda",
       "country": "Sweden"
     },
+    "id": "techstars-raybased",
     "country": "Sweden",
     "alsoIn": []
   },
   {
-    "id": "techstars-rally-networks",
     "source": "techstars",
     "name": "Rally Networks",
     "description": "Rally is an IOT advertising network that connects brands, products and services to their target customers in the perfect context",
@@ -14368,11 +14367,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-rally-networks",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-radiomaze",
     "source": "techstars",
     "name": "Radiomaze",
     "description": "Turns any WiFi Device into a Motion detector",
@@ -14403,11 +14402,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-radiomaze",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-qsee",
     "source": "techstars",
     "name": "Qsee",
     "description": "Better productivity with Zero Defective Manufacturing.",
@@ -14440,11 +14439,11 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-qsee",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "techstars-pushmote",
     "source": "techstars",
     "name": "Pushmote",
     "description": "Pushmote allows companies to be close their customers via iBeacons by providing necessary cloud software infrastructure and tools.",
@@ -14478,11 +14477,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-pushmote",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-pulsewave",
     "source": "techstars",
     "name": "Pulsewave",
     "description": "Discreet and reliable remote patient monitoring with existing eyeglasses",
@@ -14518,11 +14517,11 @@
       "city": "Biel",
       "country": "Switzerland"
     },
+    "id": "techstars-pulsewave",
     "country": "Switzerland",
     "alsoIn": []
   },
   {
-    "id": "techstars-prinsta",
     "source": "techstars",
     "name": "Prinsta",
     "description": "Prinsta is developing the next generation of electronic manufacturing. Today we are launching our factory-in-a-box desktop circuit board printer.",
@@ -14558,11 +14557,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-prinsta",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-plum",
     "source": "techstars",
     "name": "Plum",
     "description": "The Plum Lightpad(tm) replaces your existing light switch and connects to your home's WiFi allowing you to control your lights directly from your smart phone while at home or away.",
@@ -14599,11 +14598,11 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-plum",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-pium",
     "source": "techstars",
     "name": "Pium",
     "description": "Pium, a NYC-based startup, develops an IoT device for smart home fragrance with scent capsules.",
@@ -14634,11 +14633,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-pium",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-pistol-lake",
     "source": "techstars",
     "name": "Pistol Lake",
     "description": "Ultra-functional apparel for minimalists.",
@@ -14673,11 +14672,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-pistol-lake",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-pepper-cooking",
     "source": "techstars",
     "name": "Pepper Cooking",
     "description": "Pepper is your personal nutritionist - right on your kitchen counter.",
@@ -14709,11 +14708,11 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-pepper-cooking",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-paraspace",
     "source": "techstars",
     "name": "ParaSpace",
     "description": "Bringing visibility to heavy equipment inspections.",
@@ -14745,11 +14744,11 @@
       "state_province": "Queensland",
       "country": "Australia"
     },
+    "id": "techstars-paraspace",
     "country": "Australia",
     "alsoIn": []
   },
   {
-    "id": "techstars-oxie",
     "source": "techstars",
     "name": "Oxie",
     "description": "Oxie is the first smart, wearable air purifier enabling users to breathe clean air and receive real-time air quality information.",
@@ -14779,11 +14778,11 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-oxie",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "techstars-ottogee",
     "source": "techstars",
     "name": "Ottogee",
     "description": "Ottogee is a resource management solution using real-time analytics to reduce costs, improve productivity, and enhance the work environment.",
@@ -14814,11 +14813,11 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-ottogee",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-novaxs-biotech",
     "source": "techstars",
     "name": "NovaXS Biotech",
     "description": "Your needle-free injector with smart tracking at home.",
@@ -14853,11 +14852,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-novaxs-biotech",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-nise",
     "source": "techstars",
     "name": "Nise",
     "description": "Helping people create, experiment, and serve delicious food with smart hardware and an all-in-one cooking education app.",
@@ -14888,11 +14887,11 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-nise",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-myma-io",
     "source": "techstars",
     "name": "MYMA.io",
     "description": "We make washing machines smart",
@@ -14923,11 +14922,11 @@
       "city": "Leeds",
       "country": "United Kingdom"
     },
+    "id": "techstars-myma-io",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "techstars-mycroft",
     "source": "techstars",
     "name": "Mycroft",
     "description": "Mycroft has developed an open source artificial intelligence platform for the connected home and beyond.",
@@ -14960,11 +14959,11 @@
       "state_province": "Kansas",
       "country": "United States"
     },
+    "id": "techstars-mycroft",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-meta-construction-technologies",
     "source": "techstars",
     "name": "Meta Construction Technologies",
     "description": "Broadloop lets you see your virtual fleet on a single platform, regardless of who owns or operates the vehicles in the fleet.",
@@ -14998,11 +14997,11 @@
       "state_province": "Indiana",
       "country": "United States"
     },
+    "id": "techstars-meta-construction-technologies",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-merklebot",
     "source": "techstars",
     "name": "Merklebot",
     "description": "Connecting universe to metaverse",
@@ -15046,11 +15045,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-merklebot",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-mcledger",
     "source": "techstars",
     "name": "MCLedger",
     "description": "MCLedger makes innovative Cloud, AI, and Blockchain applications for Supply chain and Fintech.",
@@ -15086,11 +15085,11 @@
       "city": "Palaiseau",
       "country": "France"
     },
+    "id": "techstars-mcledger",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "techstars-marli-technology-solutions",
     "source": "techstars",
     "name": "Marli Technology Solutions",
     "description": "Connects businesses and individuals directly with environmental projects that save or absorb CO2.",
@@ -15128,11 +15127,11 @@
       "city": "Docklands",
       "country": "Australia"
     },
+    "id": "techstars-marli-technology-solutions",
     "country": "Australia",
     "alsoIn": []
   },
   {
-    "id": "techstars-makerbloks",
     "source": "techstars",
     "name": "Makerbloks",
     "description": "MakerBloks are electronic building blocks that introduces kids basic STEM concepts, complemented by an app that connects the blocks to a story on tablet.",
@@ -15163,11 +15162,11 @@
       "state_province": "Quebec",
       "country": "Canada"
     },
+    "id": "techstars-makerbloks",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-magico",
     "source": "techstars",
     "name": "Magico",
     "description": "An Apple Watch app that allows users to control their smart TV with simple hand gestures",
@@ -15198,11 +15197,11 @@
       "city": "Tel Aviv",
       "country": "Israel"
     },
+    "id": "techstars-magico",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "techstars-keybot",
     "source": "techstars",
     "name": "Keybot",
     "description": "Keybot lock automates access to the rental properties.",
@@ -15234,11 +15233,11 @@
       "state_province": "Missouri",
       "country": "United States"
     },
+    "id": "techstars-keybot",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-kapsul",
     "source": "techstars",
     "name": "Kapsul",
     "description": "Kapsul builds premium room-air products for tech-forward and design-minded consumers who want effortless control of their home's air quality and comfort.",
@@ -15271,11 +15270,11 @@
       "state_province": "Pennsylvania",
       "country": "United States"
     },
+    "id": "techstars-kapsul",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-jolt-athletics",
     "source": "techstars",
     "name": "Jolt Athletics",
     "description": "Jolt makes a multi-sport head impact sensor, with a connected app, to help athletes play smarter and safer.",
@@ -15306,11 +15305,11 @@
       "state_province": "Missouri",
       "country": "United States"
     },
+    "id": "techstars-jolt-athletics",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-ir-sensors",
     "source": "techstars",
     "name": "IR Sensors",
     "description": "Pioneering Thermal Imaging Technologies",
@@ -15341,11 +15340,11 @@
       "state_province": "South Australia",
       "country": "Australia"
     },
+    "id": "techstars-ir-sensors",
     "country": "Australia",
     "alsoIn": []
   },
   {
-    "id": "techstars-iamus",
     "source": "techstars",
     "name": "Iamus",
     "description": "Empowering poultry farmers to make better and safer production decisions through AI and robotics.",
@@ -15380,11 +15379,11 @@
       "city": "Dublin",
       "country": "Ireland"
     },
+    "id": "techstars-iamus",
     "country": "Ireland",
     "alsoIn": []
   },
   {
-    "id": "techstars-hurdl",
     "source": "techstars",
     "name": "Hurdl",
     "description": "Hurdl's technology merges the euphoric live experience of LED wearables with cloud-based SMS marketing tools to enable communication between artists and fans.",
@@ -15419,11 +15418,11 @@
       "state_province": "Tennessee",
       "country": "United States"
     },
+    "id": "techstars-hurdl",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-hooks",
     "source": "techstars",
     "name": "HOOKS",
     "description": "Hooks is a mobile application that helps you discover and stay up to date on anything that matters to you, all through push notifications.",
@@ -15455,11 +15454,11 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-hooks",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-heddoko",
     "source": "techstars",
     "name": "Heddoko",
     "description": "Wearable Motion Capture For Workplace Safety",
@@ -15493,11 +15492,11 @@
       "state_province": "Quebec",
       "country": "Canada"
     },
+    "id": "techstars-heddoko",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-halo-automotive",
     "source": "techstars",
     "name": "Halo Automotive",
     "description": "Free fleet management dashboard which let's fleet operators order & pay for services in just a few clicks from an app without the need for aftermarket hardware.",
@@ -15531,11 +15530,11 @@
       "state_province": "Oregon",
       "country": "United States"
     },
+    "id": "techstars-halo-automotive",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-gust",
     "source": "techstars",
     "name": "Gust",
     "description": "GUST is a mobile and wearable payments specialist. We create compelling customer experiences using smartphone apps and RFID wristbands.",
@@ -15568,11 +15567,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-gust",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-gift-nabu",
     "source": "techstars",
     "name": "Gift Nabü",
     "description": "A gift registry for kids where friends and family come together to gift activities and experiences instead of toys and stuff.",
@@ -15612,11 +15611,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-gift-nabu",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-functionland",
     "source": "techstars",
     "name": "Functionland",
     "description": "Replacing cloud storage and service subscription economy by introducing a new category of products, called Blockchain-Attached Storage",
@@ -15653,11 +15652,11 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-functionland",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-freedom-audio",
     "source": "techstars",
     "name": "Freedom Audio",
     "description": "Freedom Audio brings music to where it hasn't gone before.",
@@ -15688,11 +15687,11 @@
       "state_province": "Florida",
       "country": "United States"
     },
+    "id": "techstars-freedom-audio",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-food-for-all",
     "source": "techstars",
     "name": "Food for All",
     "description": "Food for All is a Marketplace for Surplus Food. Allowing restaurants to sell their extra meals to our users for at least 50% off.",
@@ -15726,11 +15725,11 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-food-for-all",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-findmeashoe",
     "source": "techstars",
     "name": "Findmeashoe",
     "description": "A footwear recommendation app",
@@ -15762,11 +15761,11 @@
       "state_province": "Karnataka",
       "country": "India"
     },
+    "id": "techstars-findmeashoe",
     "country": "India",
     "alsoIn": []
   },
   {
-    "id": "techstars-filament",
     "source": "techstars",
     "name": "Filament",
     "description": "A complete hardware + software ecosystem for building the the machine economy.",
@@ -15800,11 +15799,11 @@
       "state_province": "Nevada",
       "country": "United States"
     },
+    "id": "techstars-filament",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-ernit",
     "source": "techstars",
     "name": "Ernit",
     "description": "ERNIT is the world's first smart piggy bank.",
@@ -15836,11 +15835,11 @@
       "city": "Copenhagen",
       "country": "Denmark"
     },
+    "id": "techstars-ernit",
     "country": "Denmark",
     "alsoIn": []
   },
   {
-    "id": "techstars-e-o-i-technologies",
     "source": "techstars",
     "name": "E.O.I Technologies",
     "description": "We are developing a remote laser-based vibration sensor, it enables early detection and prevention of failures and downtime for key industrial assets.",
@@ -15872,11 +15871,11 @@
       "state_province": "Alberta",
       "country": "Canada"
     },
+    "id": "techstars-e-o-i-technologies",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-eduro",
     "source": "techstars",
     "name": "Eduro",
     "description": "Jump start your manufacturing modernization",
@@ -15910,11 +15909,11 @@
       "state_province": "Ontario",
       "country": "Canada"
     },
+    "id": "techstars-eduro",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-ecovent",
     "source": "techstars",
     "name": "ecoVent",
     "description": "Wireless, room-by-room temperature control",
@@ -15948,11 +15947,11 @@
       "state_province": "Massachusetts",
       "country": "United States"
     },
+    "id": "techstars-ecovent",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-ecoisme",
     "source": "techstars",
     "name": "Ecoisme",
     "description": "Ecoisme is a home energy monitoring solution that recognizes individual devices in households, based on their signature within the electrical grid",
@@ -15984,6 +15983,7 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-ecoisme",
     "country": "United Kingdom",
     "alsoIn": [],
     "milestones": [
@@ -15998,7 +15998,6 @@
     ]
   },
   {
-    "id": "techstars-dynepic",
     "source": "techstars",
     "name": "Dynepic",
     "description": "Platform of Platforms Powering the Future of Knowledge",
@@ -16035,11 +16034,11 @@
       "state_province": "South Carolina",
       "country": "United States"
     },
+    "id": "techstars-dynepic",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-dronesmith-technologies",
     "source": "techstars",
     "name": "Dronesmith Technologies",
     "description": "Dronesmith is the fastest and easiest way for businesses to integrate drones into existing workflows.",
@@ -16072,11 +16071,11 @@
       "state_province": "Nevada",
       "country": "United States"
     },
+    "id": "techstars-dronesmith-technologies",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-downtown-ai",
     "source": "techstars",
     "name": "Downtown AI",
     "description": "Analyze, Map and Predict Human Movements in Cities",
@@ -16111,11 +16110,11 @@
       "state_province": "British Columbia",
       "country": "Canada"
     },
+    "id": "techstars-downtown-ai",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-dobby",
     "source": "techstars",
     "name": "Dobby",
     "description": "The highest rated home services app on the app store.",
@@ -16151,11 +16150,11 @@
       "state_province": "District of Columbia",
       "country": "United States"
     },
+    "id": "techstars-dobby",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-digital-medical-tech",
     "source": "techstars",
     "name": "Digital Medical Tech",
     "description": "Through mobile and wired solutions, we enable real-time mobile asset management of critical healthcare equipment both in the field and the facility.",
@@ -16187,11 +16186,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-digital-medical-tech",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-diagenetix",
     "source": "techstars",
     "name": "Diagenetix",
     "description": "Handheld DNA detection and analytics to protect your food.",
@@ -16222,6 +16221,7 @@
       "state_province": "Hawaii",
       "country": "United States"
     },
+    "id": "techstars-diagenetix",
     "country": "United States",
     "alsoIn": [],
     "milestones": [
@@ -16235,7 +16235,6 @@
     ]
   },
   {
-    "id": "techstars-declique",
     "source": "techstars",
     "name": "Declique",
     "description": "Declique allow clients to collect all field data, analyse the extent of losses and justify investments based on the data collected.",
@@ -16270,11 +16269,11 @@
       "city": "Labege",
       "country": "France"
     },
+    "id": "techstars-declique",
     "country": "France",
     "alsoIn": []
   },
   {
-    "id": "techstars-dash-labs",
     "source": "techstars",
     "name": "Dash Labs",
     "description": "Developer of a connected car platform designed to make any car a smart car.",
@@ -16310,11 +16309,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-dash-labs",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-cucumber-tony",
     "source": "techstars",
     "name": "Cucumber Tony",
     "description": "Using Machine Learning to Solve WiFi Problems",
@@ -16349,11 +16348,11 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-cucumber-tony",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "techstars-concierge",
     "source": "techstars",
     "name": "Concierge",
     "description": "Concierge is a messaging platform for growing direct-to-consumer brands.",
@@ -16386,11 +16385,11 @@
       "state_province": "Alberta",
       "country": "Canada"
     },
+    "id": "techstars-concierge",
     "country": "Canada",
     "alsoIn": []
   },
   {
-    "id": "techstars-cogniant-co",
     "source": "techstars",
     "name": "Cogniant.co",
     "description": "Automated relapse prevention for mental health and neurodegenerative disorders",
@@ -16423,11 +16422,11 @@
       "city": "Singapore",
       "country": "Singapore"
     },
+    "id": "techstars-cogniant-co",
     "country": "Singapore",
     "alsoIn": []
   },
   {
-    "id": "techstars-coffee-cloud",
     "source": "techstars",
     "name": "Coffee Cloud",
     "description": "A solution for coffee producers, roasters and distributors to optimize their business",
@@ -16457,11 +16456,11 @@
       "city": "London",
       "country": "United Kingdom"
     },
+    "id": "techstars-coffee-cloud",
     "country": "United Kingdom",
     "alsoIn": []
   },
   {
-    "id": "techstars-chargd",
     "source": "techstars",
     "name": "Chargd",
     "description": "Connecting vehicles, chargers and people to integrate EV experiences into individual lifestyles.",
@@ -16501,11 +16500,11 @@
       "city": "Munich",
       "country": "Germany"
     },
+    "id": "techstars-chargd",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "techstars-carbon-robotics",
     "source": "techstars",
     "name": "Carbon Robotics",
     "description": "Building advanced robotics dramatically more accessible with low-cost robotic arms and highly intelligent control software.",
@@ -16538,11 +16537,11 @@
       "state_province": "California",
       "country": "United States"
     },
+    "id": "techstars-carbon-robotics",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-buildsim",
     "source": "techstars",
     "name": "BuildSim",
     "description": "BuildSimHub is a platform for optimizing building energy modeling for new buildings and retrofitting existing projects.",
@@ -16576,11 +16575,11 @@
       "state_province": "Pennsylvania",
       "country": "United States"
     },
+    "id": "techstars-buildsim",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-bonbouton",
     "source": "techstars",
     "name": "Bonbouton",
     "description": "Bonbouton prevents diabetic foot amputations with a smart insole. We empower those with diabetes to take action faster and stay safe with a push of a button.",
@@ -16611,11 +16610,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-bonbouton",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-blik",
     "source": "techstars",
     "name": "blik",
     "description": "blik enables the autonomous supply chain by tracking all goods, everywhere.",
@@ -16647,11 +16646,11 @@
       "city": "Munich",
       "country": "Germany"
     },
+    "id": "techstars-blik",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "techstars-binsight",
     "source": "techstars",
     "name": "Binsight",
     "description": "Binsight turns consumers' garbage into golden data using cutting-edge deep learning technology combined with core behavioral tools.",
@@ -16685,11 +16684,11 @@
       "city": "Rehovot",
       "country": "Israel"
     },
+    "id": "techstars-binsight",
     "country": "Israel",
     "alsoIn": []
   },
   {
-    "id": "techstars-autom8",
     "source": "techstars",
     "name": "Autom8",
     "description": "The world's first open serverless platform",
@@ -16721,11 +16720,11 @@
       "state_province": "New York",
       "country": "United States"
     },
+    "id": "techstars-autom8",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-autobon",
     "source": "techstars",
     "name": "Autobon",
     "description": "Connected Sensing and Automation Platform For Existing Semi-Trucks",
@@ -16758,6 +16757,7 @@
       "state_province": "Illinois",
       "country": "United States"
     },
+    "id": "techstars-autobon",
     "country": "United States",
     "alsoIn": [
       "plugandplay"
@@ -16767,7 +16767,6 @@
     ]
   },
   {
-    "id": "techstars-athen-ai",
     "source": "techstars",
     "name": "Athen.ai",
     "description": "Sensor fusion for low-power and low latency IoT networks",
@@ -16802,11 +16801,11 @@
       "state_province": "Maryland",
       "country": "United States"
     },
+    "id": "techstars-athen-ai",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-anyledger",
     "source": "techstars",
     "name": "AnyLedger",
     "description": "We enable Industrial IoT devices to generate trusted data and securely transact between each other.",
@@ -16839,11 +16838,11 @@
       "city": "Berlin",
       "country": "Germany"
     },
+    "id": "techstars-anyledger",
     "country": "Germany",
     "alsoIn": []
   },
   {
-    "id": "techstars-advosense",
     "source": "techstars",
     "name": "Advosense",
     "description": "Developing the next generation of incontinence management, to empower clinicians to know when, where, and how best to respond to their patients' needs. Using technology, we're supporting practical, patient-centered, and responsive care.",
@@ -16877,11 +16876,11 @@
       "state_province": "Delaware",
       "country": "United States"
     },
+    "id": "techstars-advosense",
     "country": "United States",
     "alsoIn": []
   },
   {
-    "id": "techstars-accelerate3d",
     "source": "techstars",
     "name": "Accelerate3D",
     "description": "Providing 3D printing services using a proprietary new machine design allowing parts to be printed in a fraction of the time of current competing FDM machines.",
@@ -16916,6 +16915,7 @@
       "state_province": "Texas",
       "country": "United States"
     },
+    "id": "techstars-accelerate3d",
     "country": "United States",
     "alsoIn": []
   },

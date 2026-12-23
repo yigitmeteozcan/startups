@@ -109,7 +109,7 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | 658 | 12.6% | 27 | 83 | United States | 2007–2026 | 0 |
 | [500 Global](https://500.co/portfolio) | 2,244 | 695 | 31.0% | 19 | 77 | United States | 2009–2026 | 5,220 |
 | [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,213 | 2 | 0.1% | 0 | 35 | Spain | 2015–2026 | 0 |
-| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 23 | 1.2% | 2 | 33 | Canada | 2012–2025 | 0 |
+| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | 23 | 1.2% | 2 | 33 | Canada | 2012–2025 | 271 |
 | [Antler](https://www.antler.co/portfolio) | 1,119 | 3 | 0.3% | 2 | 26 | United States | 2018–2026 | 0 |
 | [StartX](https://startx.com/companies) | 876 | 26 | 3.0% | 3 | 11 | United States | — | 0 |
 | [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | 44 | 5.5% | 5 | 51 | United States | 1990–2026 | 1,632 |
@@ -119,13 +119,13 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [ERA](https://www.eranyc.com/companies/) | 384 | 49 | 12.8% | 0 | 5 | United States | 2011–2026 | 774 |
 | [Seedcamp](https://seedcamp.com/our-companies/) | 326 | 7 | 2.1% | 2 | 13 | United Kingdom | 2007–2026 | 0 |
 | [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | 0 | 0.0% | 0 | 12 | United States | 2018–2026 | 656 |
-| [Startmate](https://www.startmate.com/portfolio) | 317 | 7 | 2.2% | 0 | 5 | Australia | 2017–2026 | 387 |
+| [Startmate](https://www.startmate.com/portfolio) | 317 | 7 | 2.2% | 0 | 5 | Australia | 2017–2026 | 394 |
 | [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | 26 | 8.5% | 0 | 39 | Estonia | 2012–2023 | 0 |
-| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | 25 | 9.4% | 0 | 1 | Japan | — | 0 |
+| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | 25 | 9.4% | 0 | 1 | Japan | — | 29 |
 | [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | 0 | 0.0% | 0 | 1 | Turkey | — | 0 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | 2 | 1.0% | 1 | 10 | Singapore | 2020–2026 | 0 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 196 |
-| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 0 | 0.0% | 1 | 6 | Singapore | — | 327 |
+| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 0 | 0.0% | 1 | 6 | Singapore | — | 330 |
 | [Astana Hub](https://astanahub.com/en/) | 122 | 0 | 0.0% | 0 | 11 | Kazakhstan | 2022–2026 | 0 |
 | [Founder Institute](https://fi.co/graduates) | 101 | 20 | 19.8% | 1 | 33 | United States | — | 119 |
 | [Platanus](https://platan.us/portafolio) | 93 | 0 | 0.0% | 0 | 10 | Chile | 2020–2025 | 0 |
@@ -144,39 +144,39 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 - **688** accelerator programs / cohorts
 - **709** industry verticals
 - **125** countries · **104** world regions, across **31** cohort years
-- 🦄 **201** unicorns · 💰 **2,940** exits · 🌱 **29** B Corps · 👤 **23,628** founder profiles
+- 🦄 **201** unicorns · 💰 **2,940** exits · 🌱 **29** B Corps · 👤 **23,938** founder profiles
 - 📦 **191** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
 
 | Source | Companies | Status | Last live fetch |
 |---|---|---|---|
-| [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | ⚠️ cached | 2026-12-22 |
+| [Y Combinator](https://www.ycombinator.com/companies) | 6,467 | ✅ live | 2026-12-23 |
 | [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2026-12-23 |
-| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ⚠️ cached | 2026-12-22 |
-| [500 Global](https://500.co/portfolio) | 2,244 | ⚠️ cached | 2026-12-22 |
-| [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,213 | ⚠️ cached | 2026-12-22 |
-| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ⚠️ cached | 2026-12-22 |
-| [Antler](https://www.antler.co/portfolio) | 1,119 | ⚠️ cached | 2026-12-22 |
-| [StartX](https://startx.com/companies) | 876 | ⚠️ cached | 2026-12-22 |
-| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ⚠️ cached | 2026-12-22 |
-| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ⚠️ cached | 2026-12-22 |
-| [parallel18](https://parallel18.com/startup-directory/) | 527 | ⚠️ cached | 2026-12-22 |
+| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-23 |
+| [500 Global](https://500.co/portfolio) | 2,244 | ✅ live | 2026-12-23 |
+| [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,213 | ✅ live | 2026-12-23 |
+| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2026-12-23 |
+| [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-23 |
+| [StartX](https://startx.com/companies) | 876 | ✅ live | 2026-12-23 |
+| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ✅ live | 2026-12-23 |
+| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-23 |
+| [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-23 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | ⚠️ cached | 2026-12-16 |
-| [ERA](https://www.eranyc.com/companies/) | 384 | ⚠️ cached | 2026-12-22 |
-| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ⚠️ cached | 2026-12-22 |
-| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ⚠️ cached | 2026-12-22 |
-| [Startmate](https://www.startmate.com/portfolio) | 317 | ⚠️ cached | 2026-12-22 |
-| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ⚠️ cached | 2026-12-22 |
-| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ⚠️ cached | 2026-12-22 |
-| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ⚠️ cached | 2026-12-23 |
+| [ERA](https://www.eranyc.com/companies/) | 384 | ✅ live | 2026-12-23 |
+| [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ✅ live | 2026-12-23 |
+| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-23 |
+| [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2026-12-23 |
+| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-23 |
+| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2026-12-23 |
+| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ✅ live | 2026-12-23 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | ⚠️ cached | 2026-12-23 |
-| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ⚠️ cached | 2026-12-22 |
-| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ⚠️ cached | 2026-12-22 |
-| [Astana Hub](https://astanahub.com/en/) | 122 | ⚠️ cached | 2026-12-22 |
-| [Founder Institute](https://fi.co/graduates) | 101 | ⚠️ cached | 2026-12-22 |
-| [Platanus](https://platan.us/portafolio) | 93 | ⚠️ cached | 2026-12-22 |
-| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ⚠️ cached | 2026-12-22 |
+| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-23 |
+| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-23 |
+| [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-23 |
+| [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-23 |
+| [Platanus](https://platan.us/portafolio) | 93 | ✅ live | 2026-12-23 |
+| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2026-12-23 |
 | [Village Global](https://www.villageglobal.com/portfolio) | 54 | ✅ live | 2026-12-23 |
 | [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | ✅ live | 2026-12-23 |
 | [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | ✅ live | 2026-12-23 |
@@ -272,7 +272,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🌱 Early projects: hackathon winners and new launches
 
-[777 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,943 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
+[777 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [112 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,941 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>

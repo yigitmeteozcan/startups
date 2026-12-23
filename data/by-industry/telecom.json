@@ -1,6 +1,5 @@
 [
   {
-    "id": "eic-celerway-communication",
     "source": "eic",
     "name": "Celerway Communication",
     "description": "Celerway GO mini, your office network in your pocket",
@@ -45,6 +44,7 @@
     ],
     "country": "Norway",
     "alsoIn": [],
+    "id": "eic-celerway-communication",
     "milestones": [
       {
         "kind": "eu",
@@ -72,7 +72,6 @@
     ]
   },
   {
-    "id": "eic-codasip",
     "source": "eic",
     "name": "Codasip",
     "description": "Codasip offers a unique combination of semiconductor processor IP based on the RISC-V open instruction set architecture (ISA) and high-level EDA tool Codasip Studio providing outstanding flexibility and 5x faster time to market.",
@@ -129,6 +128,7 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "id": "eic-codasip",
     "sameAs": [
       "plugandplay-codasip"
     ],
@@ -202,7 +202,6 @@
     ]
   },
   {
-    "id": "eic-alcyon-photonics",
     "source": "eic",
     "name": "Alcyon Photonics",
     "description": "Smart PHotonic devices Using Novel metamaterials",
@@ -248,10 +247,10 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-alcyon-photonics"
   },
   {
-    "id": "eic-cailabs",
     "source": "eic",
     "name": "Cailabs",
     "description": "Based on its unique patented technology, Cailabs has already built laser communication terminal subsystems, demonstrated performance on the ground through strong turbulence, and validated the relevance of its solution with early adopters.",
@@ -297,6 +296,7 @@
     ],
     "country": "France",
     "alsoIn": [],
+    "id": "eic-cailabs",
     "milestones": [
       {
         "kind": "eu",
@@ -363,7 +363,6 @@
     ]
   },
   {
-    "id": "eic-newphotonics",
     "source": "eic",
     "name": "NEWPhotonics",
     "description": "NEWPhotonics is a fabless chip startup that provides an end-to-end optical connectivity for the current and next generation of hyperscale data center networks.",
@@ -410,10 +409,10 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-newphotonics"
   },
   {
-    "id": "eic-xelera-technologies",
     "source": "eic",
     "name": "Xelera Technologies",
     "description": "Dynamic High-Performance Open Radio Access Network Technology",
@@ -459,10 +458,10 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-xelera-technologies"
   },
   {
-    "id": "eic-bifrost-communications",
     "source": "eic",
     "name": "Bifrost Communications",
     "description": "A Quasi Coherent Receiver Optical Sub-Assembly technology for improved access networks",
@@ -508,6 +507,7 @@
     ],
     "country": "Denmark",
     "alsoIn": [],
+    "id": "eic-bifrost-communications",
     "milestones": [
       {
         "kind": "eu",
@@ -535,7 +535,6 @@
     ]
   },
   {
-    "id": "eic-greenerwave",
     "source": "eic",
     "name": "Greenerwave",
     "description": "The first high-performance, low-cost flat panel antenna terminal at Ka band to unlock the full potential of satellite-based broadband communications",
@@ -582,6 +581,7 @@
     ],
     "country": "France",
     "alsoIn": [],
+    "id": "eic-greenerwave",
     "milestones": [
       {
         "kind": "eu",
@@ -642,7 +642,6 @@
     ]
   },
   {
-    "id": "eic-picadvanced",
     "source": "eic",
     "name": "PICadvanced",
     "description": "Through a string of successful R&D projects conducted in world class facilities by an expert team, PICadvanced has laid the foundation for a novel PIC design serving as a platform for an entirely novel generation of optical transceivers, specifically Optical Network Units (ONUs) deployed at end user premises.",
@@ -688,6 +687,7 @@
     ],
     "country": "Portugal",
     "alsoIn": [],
+    "id": "eic-picadvanced",
     "milestones": [
       {
         "kind": "eu",
@@ -746,7 +746,6 @@
     ]
   },
   {
-    "id": "eic-dimetor",
     "source": "eic",
     "name": "Dimetor",
     "description": "NEutral Data host for UNcrewed Avitation",
@@ -793,6 +792,7 @@
     ],
     "country": "Austria",
     "alsoIn": [],
+    "id": "eic-dimetor",
     "milestones": [
       {
         "kind": "eu",
@@ -821,7 +821,6 @@
     ]
   },
   {
-    "id": "eic-argo-imiagogoi",
     "source": "eic",
     "name": "Argo Imiagogoi",
     "description": "Development finalization and optimization of Argo Semi Active Antenna Catalyst to revolutionize sub-6GHz 5G wireless systems",
@@ -866,6 +865,7 @@
     ],
     "country": "Greece",
     "alsoIn": [],
+    "id": "eic-argo-imiagogoi",
     "milestones": [
       {
         "kind": "eu",
@@ -878,7 +878,6 @@
     ]
   },
   {
-    "id": "eic-last-mile-semiconductor",
     "source": "eic",
     "name": "Last Mile Semiconductor",
     "description": "Secure and Efficient Chipset for Uninterrupted Reliable Connectivity in Europe",
@@ -925,10 +924,10 @@
       }
     ],
     "country": "Germany",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-last-mile-semiconductor"
   },
   {
-    "id": "eic-delta-cygni-labs",
     "source": "eic",
     "name": "Delta Cygni Labs",
     "description": "TCP-based protocols can overcome these challenges but are limited by transmission delays Delta Cygni Labs has developed XRTC, an elastic and resilient TCP based protocol for API acceleration, together with the European Space Agency (ESA), to serve delay and disruption-prone business cases.",
@@ -975,10 +974,10 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-delta-cygni-labs"
   },
   {
-    "id": "eic-pharrowtech",
     "source": "eic",
     "name": "Pharrowtech",
     "description": "Leveraging expertise developed over 15 years at imec, a global leader in nanoelectronics, semiconductors and digital technology, Pharrowtech focuses on advancing chip and antenna technologies that promise to propel Europe to the forefront of wireless communication.",
@@ -1024,6 +1023,7 @@
     ],
     "country": "Belgium",
     "alsoIn": [],
+    "id": "eic-pharrowtech",
     "milestones": [
       {
         "kind": "eu",
@@ -1043,7 +1043,6 @@
     ]
   },
   {
-    "id": "eic-oq-technology",
     "source": "eic",
     "name": "OQ Technology",
     "description": "OQ Technology will leverage and improve its existing intellectual properties of its 5G protocol stack implementations for NTN to enable the proposed services; with its divergent multi-cultural team of 30 members coming from 14 different ethnicities and nationalities.",
@@ -1089,6 +1088,7 @@
     ],
     "country": "Luxembourg",
     "alsoIn": [],
+    "id": "eic-oq-technology",
     "milestones": [
       {
         "kind": "eu",
@@ -1101,7 +1101,6 @@
     ]
   },
   {
-    "id": "eic-heycharge",
     "source": "eic",
     "name": "HeyCharge",
     "description": "SecureCharge FLEX: Offline, smart and inclusive EV charging propelling the electric mobility transition",
@@ -1165,6 +1164,7 @@
     "alsoIn": [
       "yc"
     ],
+    "id": "eic-heycharge",
     "sameAs": [
       "yc-heycharge"
     ],
@@ -1194,7 +1194,6 @@
     ]
   },
   {
-    "id": "eic-spectronite",
     "source": "eic",
     "name": "Spectronite",
     "description": "Spectronite strengthens digital sovereignty, supports climate goals, and brings high-speed access to regions historically left behind.",
@@ -1239,10 +1238,10 @@
       }
     ],
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-spectronite"
   },
   {
-    "id": "eic-microamp-solutions",
     "source": "eic",
     "name": "Microamp Solutions",
     "description": "Microamp Any-G Wireless Platform",
@@ -1292,12 +1291,12 @@
     "alsoIn": [
       "plugandplay"
     ],
+    "id": "eic-microamp-solutions",
     "sameAs": [
       "plugandplay-microamp-solutions"
     ]
   },
   {
-    "id": "eic-icon-photonics",
     "source": "eic",
     "name": "ICON Photonics",
     "description": "Scalable Photonic pAckaging for high-peRformance optiCal interconnects",
@@ -1344,6 +1343,7 @@
     ],
     "country": "France",
     "alsoIn": [],
+    "id": "eic-icon-photonics",
     "milestones": [
       {
         "kind": "eu",
@@ -1356,7 +1356,6 @@
     ]
   },
   {
-    "id": "eic-enry-s-plex",
     "source": "eic",
     "name": "Enry's Plex",
     "description": "An autonomous and mobile water treatment plant powered by solar energy",
@@ -1402,6 +1401,7 @@
     ],
     "country": "Spain",
     "alsoIn": [],
+    "id": "eic-enry-s-plex",
     "milestones": [
       {
         "kind": "eu",
@@ -1414,7 +1414,6 @@
     ]
   },
   {
-    "id": "eic-glomeria-therapeutics",
     "source": "eic",
     "name": "Glomeria Therapeutics",
     "description": "TheraPD: Smart and safer automated peritoneal dialysis by means of sterile connectivity, bio-sensors control systems and more biocompatible solutions for preventing rapid degradation of peritoneal mem",
@@ -1459,10 +1458,10 @@
       }
     ],
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-glomeria-therapeutics"
   },
   {
-    "id": "eic-f2fl",
     "source": "eic",
     "name": "F2FL",
     "description": "Upgrade Speed To Accelerate Revolutionary Telecoms",
@@ -1506,10 +1505,10 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-f2fl"
   },
   {
-    "id": "eic-mer-cello-wireless-solutions",
     "source": "eic",
     "name": "Mer-Cello Wireless Solutions",
     "description": "Launching the next generation of Self Organising Networks for Telecoms",
@@ -1554,10 +1553,10 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-mer-cello-wireless-solutions"
   },
   {
-    "id": "eic-cloudstreet",
     "source": "eic",
     "name": "Cloudstreet",
     "description": "The Cloudstreet DPC enables the world´s first consumer ready Application Aware Network solution.",
@@ -1601,10 +1600,10 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-cloudstreet"
   },
   {
-    "id": "eic-goodmill",
     "source": "eic",
     "name": "Goodmill",
     "description": "Goodmill Systems is a global market leader in critical broadbandc onnectivity for vehicles enabling Public Safety and Security (PSS) professionals to utilise mission-critical applications and information on the go.",
@@ -1648,10 +1647,10 @@
       }
     ],
     "country": "Finland",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-goodmill"
   },
   {
-    "id": "eic-wiraya",
     "source": "eic",
     "name": "Wiraya",
     "description": "European mobile telecom operators struggle with low customer satisfaction and loyalty in highly competitive markets resulting in high churn (an average mobile operator churn of 14% means that an operator with 5m customers loses 700,000 customers each year), lower ARPU and a high marketing spend to win new customers.",
@@ -1695,10 +1694,10 @@
       }
     ],
     "country": "Sweden",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-wiraya"
   },
   {
-    "id": "eic-jpu",
     "source": "eic",
     "name": "JpU",
     "description": "\"JpU Secured IoT project is planned to enable JpU to leverage its current technology and provide the market with a safe and advanced controlled infrastructure for IoT/M2M connectivity.",
@@ -1744,10 +1743,10 @@
       }
     ],
     "country": "Israel",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-jpu"
   },
   {
-    "id": "eic-aoife-solutions",
     "source": "eic",
     "name": "Aoife Solutions",
     "description": "Cooperative, Greener, Multivendor Cognitive Software to Maximize the Performance of Next-Generation Wireless Networks",
@@ -1791,10 +1790,10 @@
       }
     ],
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-aoife-solutions"
   },
   {
-    "id": "eic-icewind",
     "source": "eic",
     "name": "IceWind",
     "description": "Rugged durable small wind turbine for powering telecom towers residential buildings in extreme weather conditions areas",
@@ -1839,6 +1838,7 @@
     ],
     "country": "Iceland",
     "alsoIn": [],
+    "id": "eic-icewind",
     "milestones": [
       {
         "kind": "eu",
@@ -1851,7 +1851,6 @@
     ]
   },
   {
-    "id": "eic-1ot",
     "source": "eic",
     "name": "1oT",
     "description": "Ultimate connectivity platform for global IoT devices: boosting the competitiveness of IoT device makers",
@@ -1896,10 +1895,10 @@
       }
     ],
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-1ot"
   },
   {
-    "id": "eic-buffalogrid",
     "source": "eic",
     "name": "BuffaloGrid",
     "description": "Renewable Energy and Connectivity Hub",
@@ -1945,6 +1944,7 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [],
+    "id": "eic-buffalogrid",
     "milestones": [
       {
         "kind": "eu",
@@ -1957,7 +1957,6 @@
     ]
   },
   {
-    "id": "eic-solmates",
     "source": "eic",
     "name": "Solmates",
     "description": "New Cluster Reactor to Deliver a Total Solution for PLD Manufacturing of Thin Films for 5G Technology",
@@ -2011,6 +2010,7 @@
     ],
     "country": "Netherlands",
     "alsoIn": [],
+    "id": "eic-solmates",
     "milestones": [
       {
         "kind": "eu",
@@ -2063,7 +2063,6 @@
     ]
   },
   {
-    "id": "eic-xmos",
     "source": "eic",
     "name": "Xmos",
     "description": "XMOS are playing a fundamental role in the development of a next generation of human-machine interfaces – using natural language, the highly-developed systems of speech and gestures etc.",
@@ -2108,10 +2107,10 @@
       }
     ],
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-xmos"
   },
   {
-    "id": "eic-tanaza",
     "source": "eic",
     "name": "Tanaza",
     "description": "Tanaza thinks that the current market conditions allow the disaggregation of hardware and software to occur also in the Wi-Fi networking market and make the same disruption happen.",
@@ -2155,10 +2154,10 @@
       }
     ],
     "country": "Italy",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-tanaza"
   },
   {
-    "id": "eic-opennebula-systems",
     "source": "eic",
     "name": "OpenNebula Systems",
     "description": "OpenNebula Systems is an international business with a 23% compound annual growth rate in the last 4 years and seasoned experience in developing and bringing to market open-source enterprise products.",
@@ -2205,6 +2204,7 @@
     ],
     "country": "Spain",
     "alsoIn": [],
+    "id": "eic-opennebula-systems",
     "milestones": [
       {
         "kind": "eu",
@@ -2273,7 +2273,6 @@
     ]
   },
   {
-    "id": "eic-cascoda",
     "source": "eic",
     "name": "Cascoda",
     "description": "A disruptive wireless transceiver chip to transform the Internet of Things (IoT) by delivering excellent range, ultra-low power, high security, high reliability and cost-effective connectivity.",
@@ -2321,6 +2320,7 @@
     ],
     "country": "United Kingdom",
     "alsoIn": [],
+    "id": "eic-cascoda",
     "milestones": [
       {
         "kind": "eu",
@@ -2333,7 +2333,6 @@
     ]
   },
   {
-    "id": "eic-inphotech",
     "source": "eic",
     "name": "InPhoTech",
     "description": "New dimension of fibre optics – bringing 5G to your town with IPT-Core",
@@ -2379,6 +2378,7 @@
     ],
     "country": "Poland",
     "alsoIn": [],
+    "id": "eic-inphotech",
     "milestones": [
       {
         "kind": "eu",
@@ -2415,7 +2415,6 @@
     ]
   },
   {
-    "id": "eic-tessares",
     "source": "eic",
     "name": "Tessares",
     "description": "Tessares has developed the Multipath App (MPA), an innovative software which is able to combine all the ISP’s existing access technology investments (4G/5G mobile Internet, WiFi hot-spots and Community WiFi) to better deliver current and emerging internet-based services.",
@@ -2460,6 +2459,7 @@
     ],
     "country": "Belgium",
     "alsoIn": [],
+    "id": "eic-tessares",
     "milestones": [
       {
         "kind": "eu",
@@ -2472,7 +2472,6 @@
     ]
   },
   {
-    "id": "eic-hiber",
     "source": "eic",
     "name": "Hiber",
     "description": "Hiberband is a new IoT connectivity platform that combines the low-cost and low-power consumption of terrestrial networks with the ubiquity of satellite coverage.",
@@ -2518,6 +2517,7 @@
       }
     ],
     "country": "Netherlands",
-    "alsoIn": []
+    "alsoIn": [],
+    "id": "eic-hiber"
   }
 ]
