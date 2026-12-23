@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const { writeDataset, toCsv, csvSafe } = require('../src/dataset');
+const { writeDataset, toCsv, csvThatFits, csvSafe } = require('../src/dataset');
 
 const company = (o) => ({
   source: 'yc', name: 'Acme', description: 'Makes things', logo: '', website: 'https://acme.com', location: '',
@@ -91,6 +91,13 @@ test('CSV keeps the original 22 columns first and neutralizes formulas', () => {
   assert.equal(csvSafe('+1 555'), "'+1 555");
   assert.equal(csvSafe('@handle'), "'@handle");
   assert.equal(csvSafe('Normal'), 'Normal');
+});
+
+test('a CSV that would be too large for the CDN has its longest descriptions cut, and only those', () => {
+  const list = [company({ name: 'Long', description: 'word '.repeat(180) }), company({ name: 'Short', description: 'Makes robots.' })];
+  assert.equal(csvThatFits(list), toCsv(list));
+  const text = csvThatFits(list, Buffer.byteLength(toCsv(list)) - 300);
+  assert.ok(text.includes('word…') && text.includes('Makes robots.') && text.length < toCsv(list).length - 300);
 });
 
 test('a small dataset raises no size warnings or notes', () => {

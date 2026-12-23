@@ -146,7 +146,7 @@ test('X links lead to an account or are left out', () => {
     ['https://twitter.com/@acme', 'https://twitter.com/acme'], ['https://twitter.com/ acme_hq', 'https://twitter.com/acme_hq'], ['https://twitter.com/acme_ (same on Instagram)', 'https://twitter.com/acme_'],
     ['https://twitter.com/1295476419212918784', 'https://twitter.com/i/user/1295476419212918784'], ['https://twitter.com/i/flow/login?redirect_after_login=%2Facme', 'https://twitter.com/acme'],
     ['https://twitter.com/We don\'t have a website.', ''], ['https://twitter.com/acme.com', ''], ['https://x.com/not-available', ''],
-    ['https://x.com/acme', 'https://x.com/acme'], ['https://x.com/acme/status/12', ''], ['https://twitter.com/acme?s=20', 'https://twitter.com/acme?s=20'],
+    ['https://x.com/acme', 'https://x.com/acme'], ['https://x.com/acme/status/12', ''], ['https://twitter.com/acme?s=20', 'https://twitter.com/acme'],
   ]) assert.equal(x(from) || '', to, from);
 });
 
@@ -198,4 +198,16 @@ test('the accelerator\'s own account is not a founder\'s, and a "no picture" fil
   const [c] = finalizeCompanies([{ source: 'sosv', name: 'Y Co', slug: 'y', logo: 'https://www.ycombinator.com/company/thumb/missing.png', founders: [{ name: 'Ada Lovelace', twitter: 'https://twitter.com/sosv', avatar: 'https:///avatars/thumb/missing.png' }, { name: 'Bo Diaz', twitter: 'https://twitter.com/sosvbo' }] }]);
   assert.equal(c.logo, '');
   assert.deepEqual(c.founders.map((f) => [f.twitter, f.avatar || '']), [['', ''], ['https://twitter.com/sosvbo', '']]);
+});
+
+test('links lose where somebody clicked them, and nothing else', () => {
+  const { plainLink } = require('../src/finalize');
+  for (const [from, to] of [
+    ['https://linkedin.com/authwall?trk=gf&sessionRedirect=https%3A%2F%2Flinkedin.com%2Fcompany%2Facme%3Ftrk%3Dx', 'https://linkedin.com/company/acme'],
+    ['https://www.linkedin.com/in/ada?utm_source=share&utm_medium=ios_app', 'https://www.linkedin.com/in/ada'],
+    ['https://www.linkedin.com/profile/view?id=375271719&trk=hp', 'https://www.linkedin.com/profile/view?id=375271719'],
+    ['https://www.facebook.com/profile.php?id=1000', 'https://www.facebook.com/profile.php?id=1000'],
+    ['https://crunchbase.com/organization/acme#section-overview', 'https://crunchbase.com/organization/acme'],
+    ['https://acme.dev/?page=2', 'https://acme.dev/?page=2'], ['', ''],
+  ]) assert.equal(plainLink(from), to);
 });

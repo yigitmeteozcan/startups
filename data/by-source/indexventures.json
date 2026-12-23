@@ -641,11 +641,58 @@
       "pointnine",
       "svangel"
     ],
+    "status": "public",
     "sameAs": [
       "svangel-anthropic",
       "pointnine-anthropic"
     ],
-    "status": "public"
+    "rounds": [
+      {
+        "date": "2026-05-28",
+        "stage": "Series D+",
+        "amountEur": 56200000000,
+        "amountUsd": 65000000000,
+        "investors": [],
+        "url": "https://www.anthropic.com/news/series-h",
+        "by": "anthropic.com"
+      },
+      {
+        "date": "2026-02-12",
+        "stage": "Series D+",
+        "amountEur": 25900000000,
+        "amountUsd": 30000000000,
+        "investors": [],
+        "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+        "by": "anthropic.com"
+      },
+      {
+        "date": "2025-09-02",
+        "stage": "Series D+",
+        "amountEur": 11200000000,
+        "amountUsd": 13000000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/09/02/anthropic-raises-13b-series-f-at-183b-valuation/",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2025-03-03",
+        "stage": "Series D+",
+        "amountEur": 3030000000,
+        "amountUsd": 3500000000,
+        "investors": [],
+        "url": "https://www.nytimes.com/2025/03/03/technology/anthropic-ai-fund-raising-61-billion.html",
+        "by": "nytimes.com"
+      },
+      {
+        "date": "2024-11-22",
+        "stage": "",
+        "amountEur": 3460000000,
+        "amountUsd": 4000000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/11/22/anthropic-raises-an-additional-4b-from-amazon-makes-aws-is-primary-cloud-partner/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "id": "indexventures-apex",
@@ -2830,10 +2877,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-codecademy"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-codecademy",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -4820,10 +4867,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "acquired",
     "sameAs": [
       "a16z-factual"
     ],
-    "status": "acquired",
     "foundersFrom": "a16z-factual"
   },
   {
@@ -4963,10 +5010,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "public",
     "sameAs": [
       "a16z-figma"
     ],
-    "status": "public",
     "foundersFrom": "a16z-figma"
   },
   {
@@ -5549,10 +5596,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-gather-gather-town"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-gather-gather-town",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -6273,10 +6320,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-humanloop"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-humanloop",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -7363,10 +7410,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-lever"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-lever",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -7598,7 +7645,18 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-22",
+        "stage": "",
+        "amountEur": 86500000,
+        "amountUsd": 100000000,
+        "investors": [],
+        "url": "https://blog.livekit.io/livekit-series-c/",
+        "by": "blog.livekit.io"
+      }
+    ]
   },
   {
     "id": "indexventures-loctax",
@@ -9063,7 +9121,18 @@
     ],
     "foundersFrom": "yc-nourish",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-03-27",
+        "stage": "Series A",
+        "amountEur": 30300000,
+        "amountUsd": 35000000,
+        "investors": [],
+        "url": "https://www.axios.com/pro/health-tech-deals/2024/03/27/nourish-raises-35m-nutrition-dietitian-diet-support",
+        "by": "axios.com"
+      }
+    ]
   },
   {
     "id": "indexventures-nova-credit",
@@ -9115,7 +9184,18 @@
     ],
     "foundersFrom": "yc-nova-credit",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-10-15",
+        "stage": "",
+        "amountEur": 30300000,
+        "amountUsd": 35000000,
+        "investors": [],
+        "url": "https://www.axios.com/pro/fintech-deals/2025/10/14/nova-credit-35m-cash-flow-underwriting",
+        "by": "axios.com"
+      }
+    ]
   },
   {
     "id": "indexventures-novus",
@@ -9621,6 +9701,17 @@
     "sameAs": [
       "svangel-parallel",
       "khosla-parallel-web-systems"
+    ],
+    "rounds": [
+      {
+        "date": "2025-11-12",
+        "stage": "Series A",
+        "amountEur": 86500000,
+        "amountUsd": 100000000,
+        "investors": [],
+        "url": "https://parallel.ai/blog/series-a",
+        "by": "parallel.ai"
+      }
     ]
   },
   {
@@ -10507,11 +10598,11 @@
     "alsoIn": [
       "techstars"
     ],
+    "status": "acquired",
+    "acquirer": "WorkBoard",
     "sameAs": [
       "techstars-quantive"
     ],
-    "status": "acquired",
-    "acquirer": "WorkBoard",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "workboard.com"
@@ -10970,7 +11061,27 @@
     ],
     "foundersFrom": "yc-revenuecat",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-05-24",
+        "stage": "Series B",
+        "amountEur": 43200000,
+        "amountUsd": 50000000,
+        "investors": [],
+        "url": "https://www.revenuecat.com/blog/company/revenuecat-part-2-series-c/",
+        "by": "revenuecat.com"
+      },
+      {
+        "date": "2024-04-25",
+        "stage": "Series C",
+        "amountEur": 10400000,
+        "amountUsd": 12000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/04/25/revenuecat-raises-12m-series-c-as-it-expands-its-subscription-management-to-the-web/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "id": "indexventures-revolut",
@@ -11190,11 +11301,11 @@
       "a16z",
       "techstars"
     ],
+    "status": "public",
     "sameAs": [
       "techstars-robinhood",
       "a16z-robinhood"
     ],
-    "status": "public",
     "foundersFrom": "a16z-robinhood"
   },
   {
@@ -11511,7 +11622,18 @@
     ],
     "foundersFrom": "yc-scale-ai",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-05-21",
+        "stage": "Series D+",
+        "amountEur": 865000000,
+        "amountUsd": 1000000000,
+        "investors": [],
+        "url": "https://scale.com/blog/scale-ai-series-f",
+        "by": "scale.com"
+      }
+    ]
   },
   {
     "id": "indexventures-science-exchange",
@@ -11560,10 +11682,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-science-exchange"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-science-exchange",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -11972,10 +12094,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "acquired",
     "sameAs": [
       "a16z-shapeways"
     ],
-    "status": "acquired",
     "foundersFrom": "a16z-shapeways"
   },
   {
@@ -13331,6 +13453,35 @@
     "sameAs": [
       "a16z-temporal",
       "svangel-temporal"
+    ],
+    "rounds": [
+      {
+        "date": "2026-09-14",
+        "stage": "",
+        "amountEur": 476000000,
+        "amountUsd": 550000000,
+        "investors": [],
+        "url": "https://temporal.io/blog/temporal-raises-usd550m-series-e-at-usd12-55b-valuation-ai",
+        "by": "temporal.io"
+      },
+      {
+        "date": "2026-02-17",
+        "stage": "Series D+",
+        "amountEur": 259000000,
+        "amountUsd": 300000000,
+        "investors": [],
+        "url": "https://temporal.io/news/temporal-raises-300M-to-make-agentic-ai-real-for-companies",
+        "by": "temporal.io"
+      },
+      {
+        "date": "2025-03-31",
+        "stage": "Series C",
+        "amountEur": 126000000,
+        "amountUsd": 146000000,
+        "investors": [],
+        "url": "https://temporal.io/blog/temporal-series-c-announcement",
+        "by": "temporal.io"
+      }
     ]
   },
   {
@@ -13393,7 +13544,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/thatch-ai/",
-      "twitter": "https://twitter.com/thatch_ai?lang=en",
+      "twitter": "https://twitter.com/thatch_ai",
       "facebook": "",
       "crunchbase": ""
     },
@@ -13636,10 +13787,10 @@
     "alsoIn": [
       "northzone"
     ],
+    "status": "public",
     "sameAs": [
       "northzone-trustpilot"
-    ],
-    "status": "public"
+    ]
   },
   {
     "id": "indexventures-twelve-labs",
@@ -14102,7 +14253,18 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "vooma.com",
-    "contactEmail": "hello@vooma.com"
+    "contactEmail": "hello@vooma.com",
+    "rounds": [
+      {
+        "date": "2024-12-02",
+        "stage": "",
+        "amountEur": 14400000,
+        "amountUsd": 16600000,
+        "investors": [],
+        "url": "https://www.freightwaves.com/news/vooma-grabs-16-6m-in-funding-as-brokers-prepare-for-market-swing",
+        "by": "freightwaves.com"
+      }
+    ]
   },
   {
     "id": "indexventures-vouch",
@@ -14157,7 +14319,18 @@
     "foundersFrom": "yc-vouch-vouch-us",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@vouch.us"
+    "contactEmail": "hello@vouch.us",
+    "rounds": [
+      {
+        "date": "2024-03-12",
+        "stage": "Series C",
+        "amountEur": 21600000,
+        "amountUsd": 25000000,
+        "investors": [],
+        "url": "https://www.lifeinsuranceinternational.com/news/vouch-series-c-1-funding",
+        "by": "lifeinsuranceinternational.com"
+      }
+    ]
   },
   {
     "id": "indexventures-wealthfront",
@@ -14379,10 +14552,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "acquired",
     "sameAs": [
       "a16z-wiz"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "indexventures-wonderful",

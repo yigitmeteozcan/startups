@@ -1,7 +1,7 @@
 <h1 align="center">Startup Portfolios API</h1>
 
 <p align="center">
-  <b>The free, open API for 36,457 startups backed by the world's top accelerators and funds.</b><br>
+  <b>The free, open API for 36,451 startups backed by the world's top accelerators and funds.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · Alibaba Entrepreneurs Fund · ZhenFund · MiraclePlus · EIC Accelerator · imec.istart · Barcelona &amp; Catalonia Startup Hub · US SBIR awards<br>
   Andreessen Horowitz · Index Ventures · Khosla Ventures · Kima Ventures · Northzone · Point Nine · SV Angel<br>
@@ -100,7 +100,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 📡 See who may raise next
 
-[Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 8,487 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,891 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. We tested it on 7 days in the past, using only what was known that day: **20% of the top 100 raised within 6 months, against 5% of all; within a year 32%, against 10%**. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
+[Raise radar](https://yigitmeteozcan.github.io/startups/raise.html) ranks 8,487 European startups by the odds of a new round in the next 6 months. A machine learning model (boosted trees) learned them from 52,896 European rounds since the 1990s: the startup's own pace, the size and stage of the last round, how often other startups of its investors raised again, and how busy its sector and country are. We tested it on 7 days in the past, using only what was known that day: **20% of the top 100 raised within 6 months, against 5% of all; within a year 32%, against 10%**. The first list of every month is [kept unchanged](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json), so anyone can check how it did. It is a guess from announced rounds, not investment advice. Data: [`raise.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise.json).
 
 ### 📈 Is this round normal?
 
@@ -173,7 +173,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 
 > Last updated: **2026-12-23**
 
-- **36,457** startups across **42** portfolio sources, in 39,254 records: a startup that went through two accelerators has one for each, linked by `sameAs`
+- **36,451** startups across **42** portfolio sources, in 39,254 records: a startup that went through two accelerators has one for each, linked by `sameAs`
 - **701** accelerator programs / cohorts
 - **839** industry verticals
 - **126** countries · **104** world regions, across **31** cohort years
@@ -296,6 +296,7 @@ print(meta["collections"]["by-industry"][:3])
 - **As a weekly summary:** [What’s new](https://yigitmeteozcan.github.io/startups/today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** `rounds` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no `rounds`, which does not mean they never raised.
+- **US and world:** [671 rounds](https://yigitmeteozcan.github.io/startups/funding.html?in=world) outside Tech.eu since 2024 ([`raises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json)), read from the news startups list on their pages at Y Combinator, their own announcements and Hacker News. Only what a headline says plainly: who, how much, which round, with a link to the story.
 - **In the US:** [3,549 grants to startups](https://yigitmeteozcan.github.io/startups/funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([`grants.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/grants.json)): who won, for building what, where and how much. The grant takes no shares.
 
 ```python
@@ -403,7 +404,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Description | API |
 |---|---|
 | All companies | [`all.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json) |
-| All companies (CSV) | [`all.csv`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.csv) |
+| All companies (CSV) | [`all.csv`](https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.csv) |
 | All companies (Excel, refreshed weekly) | [`all.xlsx`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.xlsx) |
 | Unicorns (valued $1B+) | [`unicorns.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/unicorns.json) |
 | Exited companies | [`exits.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/exits.json) |
@@ -1503,7 +1504,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 
 | Country | Companies | API |
 |---|---|---|
-| United States | 15803 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
+| United States | 15804 | [`by-country/united-states.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json) |
 | Japan | 3135 | [`by-country/japan.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/japan.json) |
 | Spain | 2939 | [`by-country/spain.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/spain.json) |
 | United Kingdom | 1747 | [`by-country/united-kingdom.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-kingdom.json) |
@@ -2375,7 +2376,7 @@ Each company is an object with the following fields:
 | `teamSize` | number | Team size (YC, a16z speedrun) |
 | `teamSizeRange` | string | Team size band, e.g. `11-50` (SOSV, Alchemist) |
 | `totalRaised` | number | Total funding raised in USD, as reported by the source (SOSV, Alchemist) |
-| `rounds` | object[] | Known funding rounds, newest first: `date`, `stage`, `amountEur`, `investors`, `url` (European companies, from Tech.eu; only present when known) |
+| `rounds` | object[] | Known funding rounds, newest first: `date`, `stage`, `amountEur`, `investors`, `url` (European companies, from Tech.eu; from a headline also `amountUsd` and `by`, the site that told it; only present when known) |
 | `grants` | object[] | EU grants it won in the EIC Accelerator or the SME Instrument before it, newest first: `date`, `amountEur`, `program`, `project`, `url` (from CORDIS) |
 | `milestones` | object[] | On record with the authorities, newest first, up to 12: `kind` (`fda`, `trial`, `grant` since 2024, `eu` since 2014), `date`, `title`, `step`, `url`, for money `amountUsd` or `amountEur` (openFDA, ClinicalTrials.gov, NSF, NIH, CORDIS) |
 | `raiseSoon` | object | European startups that may raise soon: `months` since the last round, `chance` of a new round within six months in percent, `times` the usual chance, `phase` of the last round (`early`, `a` or `later`). An estimate, see `raise.json` |
@@ -2411,7 +2412,7 @@ Each company is an object with the following fields:
 | `delistedAt` | string | Date the company was first missing from its source portfolio (with `listed: false`) |
 | `extra` | object | Selected raw source fields (`city`, `state_province`, `country`, `investor`) |
 
-> **CSV note:** `all.csv` keeps its original 22 columns in the same order and appends `id`, `location`, `founder_roles`, `founder_linkedins`, `investor`, `also_in`, `listed`, `delisted_at`, `former_names`, `founder_twitters`, `founder_githubs`, `founder_websites`, `source_url`, `status`, `team_size`, `is_hiring`, `stage`, `top_company`, `first_seen`, `team_size_range`, `total_raised`, `last_round_date`, `last_round_stage` and `last_round_eur`. Cells that would start with `=`, `+`, `-` or `@` are prefixed with `'` so spreadsheet apps don't run them as formulas; the JSON is never altered.
+> **CSV note:** `all.csv` keeps its original 22 columns in the same order and appends `id`, `location`, `founder_roles`, `founder_linkedins`, `investor`, `also_in`, `listed`, `delisted_at`, `former_names`, `founder_twitters`, `founder_githubs`, `founder_websites`, `source_url`, `status`, `team_size`, `is_hiring`, `stage`, `top_company`, `first_seen`, `team_size_range`, `total_raised`, `last_round_date`, `last_round_stage` and `last_round_eur`. Cells that would start with `=`, `+`, `-` or `@` are prefixed with `'` so spreadsheet apps don't run them as formulas, and the longest descriptions are cut with `…` to keep the file under 20 MB; the JSON is never altered.
 
 ### Example
 

@@ -4,7 +4,7 @@ _Auto-generated from the dataset on 2026-12-23._
 
 | Metric | Count |
 |---|---|
-| Startups | **36,457** |
+| Startups | **36,451** |
 | Portfolio entries (a startup in two accelerators has two) | **39,254** |
 | 🦄 Unicorns ($1B+) | **408** |
 | 💰 Exits | **3708** |
@@ -96,7 +96,7 @@ _Auto-generated from the dataset on 2026-12-23._
 ```
 
 ## Top countries
-1. **United States** — 15803
+1. **United States** — 15804
 2. **Japan** — 3135
 3. **Spain** — 2939
 4. **United Kingdom** — 1747

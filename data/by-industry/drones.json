@@ -235,7 +235,20 @@
       "date": "2025-03-04"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-03-04",
+        "stage": "",
+        "amountEur": 51900000,
+        "amountUsd": 60000000,
+        "investors": [
+          "Climate Investment"
+        ],
+        "url": "https://www.axios.com/pro/climate-deals/2025/03/05/zeitview-climate-investment-inspections-dronebase",
+        "by": "axios.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -1106,7 +1119,18 @@
       "date": "2024-05-08"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-05-08",
+        "stage": "",
+        "amountEur": 7780000,
+        "amountUsd": 9000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/05/08/lucid-bots-9m-drones-clean-windows/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -1452,9 +1476,14 @@
     "extra": {},
     "id": "yc-rownd",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2022,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-rownd"
+    ],
     "latestNews": {
       "title": "Rownd Launches Economical, Autonomous Drones to Keep America Safe",
       "url": "https://www.businesswire.com/news/home/20261014768720/en/Rownd-Launches-Economical-Autonomous-Drones-to-Keep-America-Safe",
@@ -1754,7 +1783,18 @@
       "date": "2025-04-17"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-04-17",
+        "stage": "",
+        "amountEur": 3720000,
+        "amountUsd": 4300000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/04/17/defense-tech-theseus-landed-y-combinator-the-us-special-forces-and-4-3m-from-a-tweet/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -2846,7 +2886,7 @@
         "name": "Joe Gonzalez",
         "role": "Founder/COO",
         "linkedin": "https://www.linkedin.com/in/jge-2a7937115/",
-        "twitter": "https://x.com/joegonzalez0886?s=11",
+        "twitter": "https://x.com/joegonzalez0886",
         "bio": "CoFounder at Vernius Systems. Serial founder: built Plucky Labs (backend-as-a-service for AI chat), XP Protocol (scaled to 200K+ users, 50K+ MAU), and Huddln (venture-backed Web3 startup). Previously Solutions Architect at Sandia National Labs under Q clearance, architecting secure comms for US Navy Tomahawk fleet. BS Computer Engineering, Sacramento State.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/677db7a1244f2604393fb1cc01f838806ea6304f.jpg"
       }
@@ -2912,7 +2952,7 @@
       {
         "name": "Arvin Singh",
         "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/arvin-singh-b0b1a7240?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+        "linkedin": "https://www.linkedin.com/in/arvin-singh-b0b1a7240",
         "bio": "Founder at Aviern (YC F26). Taught aircraft engineering at UCLA and led subteams within the Design Build Fly at UCLA club. Been creating YouTube videos for several years of home-built engineering projects",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e770b75324a5fa22497bcdd673b3370a191b7b42.jpg"
       }
@@ -3153,7 +3193,7 @@
       {
         "name": "Gabriel Poraj",
         "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/gabriel-poraj-14b756246?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+        "linkedin": "https://www.linkedin.com/in/gabriel-poraj-14b756246",
         "bio": "Founder at Streamline Systems. Previously Senior Software Developer at Torus, a p2p protocol for AI agent swarms. Founded a content agency that scaled faceless creators to billions of views across 10 languages using custom Premiere Pro automation. Studying Aerospace/Information Engineering at Cambridge.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dbf98b516cac723e95939bac13f5e3a3f12e5e30.jpg"
       },
@@ -3269,7 +3309,7 @@
       {
         "name": "Rad El Gharbi",
         "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/radwan-el-gharbi-b7346117a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+        "linkedin": "https://www.linkedin.com/in/radwan-el-gharbi-b7346117a",
         "bio": "Founder and CEO of Colony. Previously a particle physicist at the Stanford Linear Accelerator Center doing research in dark matter and neutrino experiments. Started in high school at 17 years old with Harvard's Particle Physics and Cosmology lab. Served as an infantryman in the Canadian Armed Forces.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8188b8fe28d035870d2391120c935fb59ddda6f4.jpg"
       },
@@ -3283,7 +3323,7 @@
       {
         "name": "Adam Walker",
         "role": "Founder/COO",
-        "linkedin": "https://www.linkedin.com/in/adam-walker-51933327a/?skipRedirect=true",
+        "linkedin": "https://www.linkedin.com/in/adam-walker-51933327a/",
         "bio": "Co Founder - Colony.",
         "avatar": ""
       }
@@ -3545,7 +3585,9 @@
     },
     "teamSize": 2,
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "id": "catalonia-artial",
@@ -4605,7 +4647,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/polarimetrics/?viewAsMember=true",
+      "linkedin": "https://www.linkedin.com/company/polarimetrics/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -4709,7 +4751,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/reinforce3d/?viewAsMember=true",
+      "linkedin": "https://www.linkedin.com/company/reinforce3d/",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""

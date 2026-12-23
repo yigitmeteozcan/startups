@@ -221,6 +221,29 @@ function xLink(url) {
   return path.replace(/^\/+/, '').startsWith(m[1]) && !login && !/\s/.test(s) ? url : `https://twitter.com/${m[1]}`;
 }
 
+// The address of a page without where somebody clicked it ("?trk=", "?utm_source=",
+// "#section-overview"). LinkedIn's sign-in wall has the page it hides in its own address.
+const PLAIN = /(^|\.)(linkedin|twitter|x|crunchbase|github|instagram|facebook)\.com$/;
+function plainLink(url) {
+  if (!/[?#]/.test(url || '')) return url;
+  let u;
+  try { u = new URL(url); } catch (_) { return url; }
+  const host = u.hostname.toLowerCase();
+  if (!PLAIN.test(host)) return url;
+  const behind = /linkedin\.com$/.test(host) && /^\/(?:authwall|signup|login|uas)/.test(u.pathname) && (u.searchParams.get('sessionRedirect') || u.searchParams.get('session_redirect'));
+  if (behind) return /^https?:\/\/([a-z0-9-]+\.)*linkedin\.com\/./i.test(behind) ? plainLink(behind) : url;
+  const id = /^\/(?:profile\/view|profile\.php|people\/)/.test(u.pathname) && u.searchParams.get('id'); // here the number is the address
+  if (!u.pathname.replace(/\/+/g, '') || /search/.test(u.pathname) || (/\.php$|\/view$/.test(u.pathname) && !id)) return url;
+  return `${u.origin}${u.pathname}${id ? `?id=${encodeURIComponent(id)}` : ''}`;
+}
+function plainLinks(c) {
+  for (const k of Object.keys(c.social || {})) if (typeof c.social[k] === 'string' && k !== 'post' && /[?#]/.test(c.social[k])) c.social = { ...c.social, [k]: plainLink(c.social[k]) };
+  if ((c.founders || []).some((f) => /[?#]/.test(`${f.linkedin || ''}${f.twitter || ''}${f.github || ''}`))) {
+    c.founders = c.founders.map((f) => ({ ...f, ...Object.fromEntries(['linkedin', 'twitter', 'github'].filter((k) => f[k]).map((k) => [k, plainLink(f[k])])) }));
+  }
+  return c;
+}
+
 const PERSON = /^https?:\/\/(?:[a-z]+\.)?linkedin\.com\/(?:in|pub)\/([^/?#]+)/i;
 const foldName = (s) => { let t = String(s || ''); try { t = decodeURIComponent(t); } catch (_) { /* as typed */ } return t.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, ''); };
 
@@ -581,7 +604,7 @@ function finalizeCompanies(companies, { sites = {}, opens } = {}) {
     country: deriveCountry(c) || countryOfSite(c.website),
     isUnicorn: !!c.isUnicorn || isKnownUnicorn(c.website),
   }));
-  out = correct(assignIds(out));
+  out = correct(assignIds(out)).map(plainLinks);
   // Portfolios that name no industry: read from the description, by hand.
   for (const c of out) if (!(c.tags || []).length && c.description && INDUSTRIES[c.id]) { c.tags = [...INDUSTRIES[c.id]]; c.tagsVia = 'description'; }
   for (const c of out) if (!c.website && sites[c.id]) { c.website = cleanWebsite(addHttps(sites[c.id])); if (c.website) c.websiteVia = 'Tech.eu'; }
@@ -594,6 +617,7 @@ module.exports = {
   cleanName,
   dropSharedSocial,
   repairFounders,
+  plainLink,
   canonicalizeTags,
   splitGluedTags,
   assignIds,

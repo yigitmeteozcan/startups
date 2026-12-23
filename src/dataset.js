@@ -6,6 +6,7 @@ const { finalizeCompanies, shareFacts, slugify } = require('./finalize');
 const { correct } = require('./corrections');
 const { buildGeo } = require('./geo');
 const { toCsv: toPipelineCsv } = require('../docs/pipeline');
+const { applyRaises, forRadar } = require('./raises');
 const { applyFunding, loadFunding, loadSites, readJson } = require('./funding');
 const { applyMilestones } = require('./milestones');
 const { writeLive } = require('./live');
@@ -150,10 +151,22 @@ const CSV_COLUMNS = [
   ['person_linkedin', (c) => c.social?.person || ''],
 ];
 
-function toCsv(companies) {
+function toCsv(companies, longest = Infinity) {
   const lines = [CSV_COLUMNS.map((c) => c[0]).join(',')];
-  for (const c of companies) lines.push(CSV_COLUMNS.map(([, f]) => csvCell(f(c))).join(','));
+  const cell = ([name, f], c) => { const v = f(c); return csvCell(name === 'description' && String(v || '').length > longest ? `${String(v).slice(0, longest).replace(/\s+\S*$/, '')}…` : v); };
+  for (const c of companies) lines.push(CSV_COLUMNS.map((x) => cell(x, c)).join(','));
   return lines.join('\n');
+}
+
+// jsDelivr turns away files over 20 MB, and many use its address of all.csv. So the
+// longest descriptions are cut there until it fits; all.json and all.xlsx have every word.
+function csvThatFits(companies, max = CDN_SAFE_BYTES - 100000) {
+  let text = '';
+  for (const longest of [Infinity, 500, 400, 330, 280, 240, 200, 160]) {
+    text = toCsv(companies, longest);
+    if (Buffer.byteLength(text) <= max) break;
+  }
+  return text;
 }
 
 function countBy(companies, keyFn) {
@@ -406,6 +419,7 @@ function complete(companies, rootDir = '.') {
     for (const c of out) if (!c.country && land.has(c.id)) c.country = land.get(c.id);
   }
   const file = (name) => readJson(path.join(rootDir, 'data', name), []);
+  applyRaises(out, file('raises.json'));
   // Or its grant: America's Seed Fund only pays companies in the US.
   const won = new Map(file('grants.json').flatMap((g) => (g.portfolio || []).map((id) => [id, g.state === 'Puerto Rico' ? 'Puerto Rico' : 'United States'])));
   for (const c of out) if (!c.country && won.has(c.id)) { c.country = won.get(c.id); c.countryVia = 'grant'; }
@@ -435,13 +449,14 @@ function writeDataset(
   companies = complete(companies, rootDir);
   const growth = growthOf(companies, readJson(path.join(base, 'all.json'), []), (readJsonIfExists(path.join(base, 'stats.json')) || {}).growth);
   // Who may raise next, guessed from the rounds; also noted on the startups.
-  const raise = writeRaise(base, companies, { funding: readJson(path.join(base, 'funding.json'), []) });
+  const told = readJson(path.join(base, 'raises.json'), []), known = readJson(path.join(base, 'funding.json'), []);
+  const raise = writeRaise(base, companies, { funding: [...known, ...forRadar(told, known)] });
 
   // Full dataset (JSON + CSV; XLSX is written separately).
   writeJson(path.join(base, 'all.json'), companies, { compact: true });
   const rises = risesOf(readJson(path.join(base, 'movers.json'), {}).rising); // why some come first on the site
   writeLean(path.resolve(rootDir), companies, rises);
-  fs.writeFileSync(path.join(base, 'all.csv'), toCsv(companies));
+  fs.writeFileSync(path.join(base, 'all.csv'), csvThatFits(companies));
 
   // Boolean slices.
   const unicorns = companies.filter((c) => c.isUnicorn);
@@ -580,6 +595,7 @@ function writeDataset(
     indie: readJson(path.join(base, 'indie.json'), []).length,
     technoparks: (({ companies: list = [], parks = [] }) => ({ count: list.filter((c) => !c.mergedInto).length, parks: parks.length }))(readJson(path.join(base, 'technoparks.json'), {})),
     grants: readJson(path.join(base, 'grants.json'), []).length,
+    raises: told.length,
     movers: Object.values(readJson(path.join(base, 'movers.json'), {})).filter(Array.isArray).reduce((n, l) => n + l.length, 0),
     milestones: readJson(path.join(base, 'milestones.json'), []).length,
     euProjects: ((l) => ({ count: l.length, startups: new Set(l.map((x) => x.startup)).size }))(readJson(path.join(base, 'eu-projects.json'), [])),
@@ -765,6 +781,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       ...(counts.jobs ? { jobs: { count: counts.jobs, api: url('jobs.json') } } : {}),
       ...(counts.news ? { news: { count: counts.news, api: url('news.json') } } : {}),
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),
+      ...(counts.raises ? { raises: { count: counts.raises, api: url('raises.json'), credit: 'Headlines startups list on their pages at Y Combinator, and Hacker News', note: 'Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story' } } : {}),
       ...(counts.events ? { events: { count: counts.events, api: url('events.json'), csv: url('events.csv') } } : {}),
       ...(counts.projects ? { projects: { count: counts.projects, api: url('projects.json'), note: 'Hackathon results as the teams state them on GitHub' } } : {}),
       ...(counts.grants ? { grants: { count: counts.grants, api: url('grants.json'), credit: 'NSF Award Search and NIH RePORTER, public data of the US government', note: 'US startups that won an SBIR or STTR grant of the National Science Foundation or the National Institutes of Health since 2024, newest first.' } } : {}),
@@ -817,6 +834,7 @@ module.exports = {
   computeStats,
   renderStatsMarkdown,
   toCsv,
+  csvThatFits,
   csvSafe,
   buildMeta,
   SOURCE_LABELS,

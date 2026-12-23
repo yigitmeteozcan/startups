@@ -5,7 +5,7 @@
 // the same files every other page loads, and no request says what was in it.
 
 (() => {
-  const { $, h, load, copy, toast, marks, saveButton, euros, fmt, joined, at, iso, DAY } = window.UI;
+  const { $, h, load, copy, toast, marks, saveButton, paid, fmt, joined, at, iso, DAY } = window.UI;
   const L = window.Lookup;
   const NAMES = window.ThesisMatch.ACCELERATOR_NAMES;
   const KEY = "startups:check"; // the last list, in this browser only
@@ -26,7 +26,7 @@
   const facts = (c) => [labels(c).join(", "), joined(c), c.country].filter(Boolean).join(" · ");
   const page = (c) => `startup.html?${new URLSearchParams({ id: c.id })}`;
   const month = (d) => fmt(d, { day: undefined });
-  const roundText = (r) => [euros(r.amountEur), r.stage || (r.amountEur ? "" : "Round")].filter(Boolean).join(" ");
+  const roundText = (r) => [paid(r), r.stage || (r.amountEur ? "" : "Round")].filter(Boolean).join(" ");
   // What would count as news the next time the same list is checked.
   const mark = (c) => [c.status || "", c.acquirer || "", ((c.rounds || [])[0] || {}).date || "", ["parked", "down"].includes(c.websiteStatus) ? 1 : 0].join("|");
 

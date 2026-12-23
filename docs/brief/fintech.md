@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 20:58 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 21:56 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -32,7 +32,7 @@ Nothing new.
 - **Zopa** (London, United Kingdom): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €95M, 2025-05-14. [source](https://funding.tech.eu/deals/8AA67DF9-3EC0-47BC-9360-6BFC2C455689)
 - **Upvest** (Berlin, Germany): 20% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €108M, 2026-03-17. [source](https://funding.tech.eu/deals/B009C61F-F530-43ED-9A1F-7AF98AC3C86E)
 - **Finom** (Amsterdam, Netherlands): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Series C, €115M, 2025-06-23. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-finom) · [source](https://funding.tech.eu/deals/AAFA6522-A67D-47CE-8FB7-5202B993B655)
-- And 50 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 51 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

@@ -83,6 +83,7 @@ function renderReadme(meta, stats) {
   const nProjects = (E.projects && E.projects.count) || 0;
   const nLaunches = (E.launches && E.launches.count) || 0;
   const nGrants = (E.grants && E.grants.count) || 0;
+  const nRaises = (E.raises && E.raises.count) || 0;
   const nIndie = (E.indie && E.indie.count) || 0;
   const parks = E.technoparks || {};
   const nMovers = (E.movers && E.movers.count) || 0;
@@ -296,7 +297,8 @@ ${nFunding ? `## 💶 Funding rounds
 - **As a weekly summary:** [What’s new](${SITE}today.html?post=1) has this week as a text ready to post: the biggest rounds, new startups and deadlines.
 - **Per company:** \`rounds\` in the JSON lists every known round, newest first.
 - **Coverage:** Europe, including Türkiye and the UK. Companies elsewhere have no \`rounds\`, which does not mean they never raised.
-${nGrants ? `- **In the US:** [${n(nGrants)} grants to startups](${SITE}funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([\`grants.json\`](${E.grants.api})): who won, for building what, where and how much. The grant takes no shares.
+${nRaises ? `- **US and world:** [${n(nRaises)} rounds](${SITE}funding.html?in=world) outside Tech.eu since 2024 ([\`raises.json\`](${E.raises.api})), read from the news startups list on their pages at Y Combinator, their own announcements and Hacker News. Only what a headline says plainly: who, how much, which round, with a link to the story.
+` : ''}${nGrants ? `- **In the US:** [${n(nGrants)} grants to startups](${SITE}funding.html?in=us) from the National Science Foundation and the National Institutes of Health since 2024 ([\`grants.json\`](${E.grants.api})): who won, for building what, where and how much. The grant takes no shares.
 ` : ''}
 \`\`\`python
 rounds = requests.get("${E.funding.api}").json()
@@ -510,7 +512,7 @@ Each company is an object with the following fields:
 | \`teamSize\` | number | Team size (YC, a16z speedrun) |
 | \`teamSizeRange\` | string | Team size band, e.g. \`11-50\` (SOSV, Alchemist) |
 | \`totalRaised\` | number | Total funding raised in USD, as reported by the source (SOSV, Alchemist) |
-| \`rounds\` | object[] | Known funding rounds, newest first: \`date\`, \`stage\`, \`amountEur\`, \`investors\`, \`url\` (European companies, from Tech.eu; only present when known) |
+| \`rounds\` | object[] | Known funding rounds, newest first: \`date\`, \`stage\`, \`amountEur\`, \`investors\`, \`url\` (European companies, from Tech.eu; from a headline also \`amountUsd\` and \`by\`, the site that told it; only present when known) |
 | \`grants\` | object[] | EU grants it won in the EIC Accelerator or the SME Instrument before it, newest first: \`date\`, \`amountEur\`, \`program\`, \`project\`, \`url\` (from CORDIS) |
 | \`milestones\` | object[] | On record with the authorities, newest first, up to 12: \`kind\` (\`fda\`, \`trial\`, \`grant\` since 2024, \`eu\` since 2014), \`date\`, \`title\`, \`step\`, \`url\`, for money \`amountUsd\` or \`amountEur\` (openFDA, ClinicalTrials.gov, NSF, NIH, CORDIS) |
 | \`raiseSoon\` | object | European startups that may raise soon: \`months\` since the last round, \`chance\` of a new round within six months in percent, \`times\` the usual chance, \`phase\` of the last round (\`early\`, \`a\` or \`later\`). An estimate, see \`raise.json\` |
@@ -546,7 +548,7 @@ Each company is an object with the following fields:
 | \`delistedAt\` | string | Date the company was first missing from its source portfolio (with \`listed: false\`) |
 | \`extra\` | object | Selected raw source fields (\`city\`, \`state_province\`, \`country\`, \`investor\`) |
 
-> **CSV note:** \`all.csv\` keeps its original 22 columns in the same order and appends \`id\`, \`location\`, \`founder_roles\`, \`founder_linkedins\`, \`investor\`, \`also_in\`, \`listed\`, \`delisted_at\`, \`former_names\`, \`founder_twitters\`, \`founder_githubs\`, \`founder_websites\`, \`source_url\`, \`status\`, \`team_size\`, \`is_hiring\`, \`stage\`, \`top_company\`, \`first_seen\`, \`team_size_range\`, \`total_raised\`, \`last_round_date\`, \`last_round_stage\` and \`last_round_eur\`. Cells that would start with \`=\`, \`+\`, \`-\` or \`@\` are prefixed with \`'\` so spreadsheet apps don't run them as formulas; the JSON is never altered.
+> **CSV note:** \`all.csv\` keeps its original 22 columns in the same order and appends \`id\`, \`location\`, \`founder_roles\`, \`founder_linkedins\`, \`investor\`, \`also_in\`, \`listed\`, \`delisted_at\`, \`former_names\`, \`founder_twitters\`, \`founder_githubs\`, \`founder_websites\`, \`source_url\`, \`status\`, \`team_size\`, \`is_hiring\`, \`stage\`, \`top_company\`, \`first_seen\`, \`team_size_range\`, \`total_raised\`, \`last_round_date\`, \`last_round_stage\` and \`last_round_eur\`. Cells that would start with \`=\`, \`+\`, \`-\` or \`@\` are prefixed with \`'\` so spreadsheet apps don't run them as formulas, and the longest descriptions are cut with \`…\` to keep the file under 20 MB; the JSON is never altered.
 
 ### Example
 

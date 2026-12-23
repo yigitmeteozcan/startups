@@ -36,8 +36,8 @@
     const r = (c.rounds || [])[0];
     if (!r) return "";
     const short = (x) => String(x >= 100 ? Math.round(x) : Math.round(x * 10) / 10);
-    const n = Number(r.amountEur) || 0;
-    const size = !n ? "" : n >= 999.5e6 ? `€${short(n / 1e9)}B` : n >= 999.5e3 ? `€${short(n / 1e6)}M` : `€${Math.max(1, Math.round(n / 1e3))}K`;
+    const n = Number(r.amountUsd || r.amountEur) || 0, sign = r.amountUsd ? "$" : "€";
+    const size = !n ? "" : n >= 999.5e6 ? `${sign}${short(n / 1e9)}B` : n >= 999.5e3 ? `${sign}${short(n / 1e6)}M` : `${sign}${Math.max(1, Math.round(n / 1e3))}K`;
     return [text(r.stage) || "Funding round", size, text(r.date)].filter(Boolean).join(" · ");
   }
 

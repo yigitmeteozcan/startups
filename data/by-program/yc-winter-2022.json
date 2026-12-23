@@ -315,7 +315,7 @@
         "name": "Kurtis Broda",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/kurtisbroda/",
-        "twitter": "https://twitter.com/kurtis_broda?lang=en",
+        "twitter": "https://twitter.com/kurtis_broda",
         "bio": "Space nerd. Passionate about building tech to help mitigate climate change. Outside of work, I am hiking and bicycling my way through life with my partner.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4e3f08326922e07e932387d90ea65dff55bd1df8.jpg"
       },
@@ -1814,6 +1814,17 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-07-20",
+        "stage": "Series A",
+        "amountEur": 25900000,
+        "amountUsd": 30000000,
+        "investors": [],
+        "url": "https://www.prnewswire.com/news-releases/tybr-health-announces-30-million-series-a-financing-to-expand-access-to-the-b3-gel-system-302830733.html",
+        "by": "prnewswire.com"
+      }
+    ],
     "milestones": [
       {
         "kind": "fda",
@@ -2511,7 +2522,27 @@
       "date": "2026-09-23"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-09-23",
+        "stage": "",
+        "amountEur": 173000000,
+        "amountUsd": 200000000,
+        "investors": [],
+        "url": "https://www.bloomberg.com/news/articles/2026-09-23/startup-hubble-reaches-unicorn-status-for-space-based-bluetooth",
+        "by": "bloomberg.com"
+      },
+      {
+        "date": "2025-09-17",
+        "stage": "Series B",
+        "amountEur": 60500000,
+        "amountUsd": 70000000,
+        "investors": [],
+        "url": "https://payloadspace.com/exclusive-hubble-network-closes-70m-series-b/",
+        "by": "payloadspace.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -4606,7 +4637,7 @@
         "name": "Maxime Agostini",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/maximeago/",
-        "twitter": "https://twitter.com/maximeago?lang=en",
+        "twitter": "https://twitter.com/maximeago",
         "bio": "Maxime Agostini is Sarus cofounder and CEO. He previously cofounded AlephD a ML startup solving publishers monetization challenges. As CEO, he grew the business internationally and led the company up to a successful exit to Verizon Media in 2016. Maxime graduated from Ecole Polytechnique in computer science and physics. He interned at Google and Stanford physics lab.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fa46756d809ae8d17163de13b53cfbecd89efb9.jpg"
       },
@@ -6022,9 +6053,14 @@
     "extra": {},
     "id": "yc-rownd",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
     "founded": 2022,
     "partner": "Brad Flora",
+    "sameAs": [
+      "sbir-rownd"
+    ],
     "latestNews": {
       "title": "Rownd Launches Economical, Autonomous Drones to Keep America Safe",
       "url": "https://www.businesswire.com/news/home/20261014768720/en/Rownd-Launches-Economical-Autonomous-Drones-to-Keep-America-Safe",
@@ -8664,7 +8700,20 @@
       "date": "2025-07-08"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-07-08",
+        "stage": "",
+        "amountEur": 7350000,
+        "amountUsd": 8500000,
+        "investors": [
+          "Gradient"
+        ],
+        "url": "https://www.cerebrium.ai/blog/cerebrium-raises-8-5m-led-by-gradient-to-scale-the-leading-high-performance-serverless-ai-platform",
+        "by": "cerebrium.ai"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -9535,7 +9584,27 @@
       "date": "2026-11-17"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-11-17",
+        "stage": "",
+        "amountEur": 49700000,
+        "amountUsd": 57500000,
+        "investors": [],
+        "url": "https://siliconangle.com/2026/11/17/lancedb-raises-57-5m-to-accelerate-ai-model-training-with-multimodal-data-platform/",
+        "by": "siliconangle.com"
+      },
+      {
+        "date": "2025-06-24",
+        "stage": "Series A",
+        "amountEur": 25900000,
+        "amountUsd": 30000000,
+        "investors": [],
+        "url": "https://lancedb.com/blog/series-a-funding/",
+        "by": "lancedb.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -10190,7 +10259,17 @@
       "date": "2024-02-21"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-02-21",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://betakit.com/y-combinator-and-yoshua-bengio-backed-armilla-ai-secures-6-million-cad-in-new-funding/",
+        "by": "betakit.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -10866,7 +10945,18 @@
       "date": "2024-11-19"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-08-09",
+        "stage": "",
+        "amountEur": 3370000,
+        "amountUsd": 3900000,
+        "investors": [],
+        "url": "https://reforgedlabs.com/blog/reforged-labs-raises-3-9-million-to-transform-gaming-ads-with-genai",
+        "by": "reforgedlabs.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -11534,7 +11624,7 @@
         "name": "Otto Soderlund",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/ottosoderlund/",
-        "twitter": "https://twitter.com/ottosoderlund?lang=en",
+        "twitter": "https://twitter.com/ottosoderlund",
         "bio": "Tech entrepreneur who has been passionate about AI for two decades. Nerd kid who started programming at 10 and run a BBS for many years. Prior to Speechly founded the leading digital management consultancy in the Nordics, grew it, internationalized it and sold it to a global management consultancy. Love tech, traveling, nature and my two boys.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e37ece1ba3b9c6d24e8f6b8e3096b84dbb82694f.jpg"
       },
@@ -15314,7 +15404,7 @@
         "name": "Eduardo Ortiz de Lanzagorta Gonzalez",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/eddelan/",
-        "twitter": "https://twitter.com/ed_delan?lang=en",
+        "twitter": "https://twitter.com/ed_delan",
         "bio": "Eduardo started his first VC-backed fintech while finishing his engineering degree. After that, he co-founded what became the most active seed fund in Spain, backing over 40 companies. Throughout these years, he suffered the pain of managing and controlling company expenses and decided to build Fuell: the corporate card with expense management software built-in he wanted for himself.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6450095ae6772b2faaa47259d5e3c458b02ec3e3.jpg"
       }
@@ -16090,7 +16180,18 @@
     },
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@arintra.com"
+    "contactEmail": "info@arintra.com",
+    "rounds": [
+      {
+        "date": "2026-08-26",
+        "stage": "",
+        "amountEur": 21600000,
+        "amountUsd": 25000000,
+        "investors": [],
+        "url": "https://www.fiercehealthcare.com/finance/arintra-banks-25m-series-b-funding-round-ai-driven-revenue-assurance-platform",
+        "by": "fiercehealthcare.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -16907,7 +17008,18 @@
       "title": "BotCity Secures $12 Million Series A Funding to Address \"Shadow Automation\"",
       "url": "https://finance.yahoo.com/news/botcity-secures-12-million-series-190000792.html",
       "date": "2025-09-30"
-    }
+    },
+    "rounds": [
+      {
+        "date": "2025-09-30",
+        "stage": "Series A",
+        "amountEur": 10400000,
+        "amountUsd": 12000000,
+        "investors": [],
+        "url": "https://finance.yahoo.com/news/botcity-secures-12-million-series-190000792.html",
+        "by": "finance.yahoo.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -19977,7 +20089,18 @@
       "date": "2026-03-24"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-03-24",
+        "stage": "",
+        "amountEur": 34600000,
+        "amountUsd": 40000000,
+        "investors": [],
+        "url": "https://www.axios.com/pro/fintech-deals/2026/03/24/spade-40m-bank-transaction-data-tools",
+        "by": "axios.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -20243,7 +20366,18 @@
       "date": "2026-05-19"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-05-19",
+        "stage": "",
+        "amountEur": 14700000,
+        "amountUsd": 17000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2026/05/19/gamified-social-media-network-status-announces-17m-funding-to-help-usher-in-new-era-of-social-networking/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -20932,7 +21066,18 @@
       "date": "2024-03-28"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-03-28",
+        "stage": "Series A",
+        "amountEur": 8650000,
+        "amountUsd": 10000000,
+        "investors": [],
+        "url": "https://www.axios.com/pro/health-tech-deals/2024/03/28/float-raises-10m-series-a-registered-nurse-staffing-home-care",
+        "by": "axios.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -21439,7 +21584,18 @@
       "date": "2025-06-02"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-06-02",
+        "stage": "",
+        "amountEur": 9510000,
+        "amountUsd": 11000000,
+        "investors": [],
+        "url": "https://www.rallyuxr.com/post/rally-raises-11m-to-supercharge-the-future-of-user-research",
+        "by": "rallyuxr.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -21488,7 +21644,7 @@
         "name": "Jennifer Curtin",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/jennifer-curtin-md-00758556",
-        "twitter": "https://twitter.com/jencurtinmd?t=ePwU-9CYN4FfjIzh5bg6CA&s=09",
+        "twitter": "https://twitter.com/jencurtinmd",
         "bio": "Physician treating post-viral illnesses & ME/CFS for >5 yrs, Long COVID for the past year. Member of the ME/CFS Clinician Coalition & co-author of the latest Coalition ME/CFS expert management guidance published in Mayo Clinic Proceedings 8/25/2021. Streamlined/mapped the complex decision making, testing & treatment logic for Long COVID & frequently diagnosed co-morbid illnesses (incl ME/CFS) so it can be more rapidly utilized by new healthcare providers and scaled.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6c7e16ecec9d580ecc280724f9da2b37e3ba7b7d.jpg"
       }
@@ -23747,7 +23903,20 @@
       "date": "2026-04-06"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-04-06",
+        "stage": "Series A",
+        "amountEur": 4320000,
+        "amountUsd": 5000000,
+        "investors": [
+          "Konvoy"
+        ],
+        "url": "https://yourstory.com/2026/04/funding-gosats-5m-series-a-round-konvoy",
+        "by": "yourstory.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -24177,7 +24346,27 @@
       "date": "2026-01-15"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-01-15",
+        "stage": "",
+        "amountEur": 25900000,
+        "amountUsd": 30000000,
+        "investors": [],
+        "url": "https://www.axios.com/pro/fintech-deals/2026/01/15/govdash-30m-government-contracts",
+        "by": "axios.com"
+      },
+      {
+        "date": "2024-01-24",
+        "stage": "",
+        "amountEur": 8650000,
+        "amountUsd": 10000000,
+        "investors": [],
+        "url": "https://www.govdash.com/blog/govdash-raises-10m-series-a-funding-round",
+        "by": "govdash.com"
+      }
+    ]
   },
   {
     "source": "yc",

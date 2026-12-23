@@ -710,13 +710,13 @@
       : h("span", { class: "badge b-hiring" }, "Hiring");
   }
 
-  // "Series A · €12M · Mar 2026", linking to the round on Tech.eu.
+  // "Series A · €12M · Mar 2026", linking to the round on Tech.eu or the story.
   function roundChip(c) {
     const r = lastRound(c);
     const when = new Date(`${r.date}T00:00:00Z`).toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
-    const text = [r.stage || "Funding round", UI.euros(r.amountEur), when].filter(Boolean).join(" · ");
+    const text = [r.stage || "Funding round", UI.paid(r), when].filter(Boolean).join(" · ");
     const more = c.rounds.length > 1 ? `${c.rounds.length} known rounds. ` : "";
-    const link = extLink(r.url, text, `${more}Latest round${(r.investors || []).length ? ` with ${r.investors.slice(0, 5).join(", ")}` : ""} (Tech.eu Funding Explorer)`);
+    const link = extLink(r.url, text, `${more}Latest round${(r.investors || []).length ? ` with ${r.investors.slice(0, 5).join(", ")}` : ""} (${r.by || "Tech.eu Funding Explorer"})`);
     if (link) link.className = "chip chip-round";
     return link || h("span", { class: "chip" }, text);
   }

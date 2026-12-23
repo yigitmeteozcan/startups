@@ -1102,7 +1102,7 @@
         "name": "Jake Seip",
         "role": "Founder/CEO",
         "linkedin": "https://linkedin.com/in/jakeseip",
-        "twitter": "https://twitter.com/jakeseip?lang=en",
+        "twitter": "https://twitter.com/jakeseip",
         "bio": "Started Compgun (YC W16) and then Aero.com.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6591c4d6d11e717ba485f24fa39916c18223a471.jpg",
         "active": false
@@ -1690,7 +1690,7 @@
       {
         "name": "Ethan Barhydt",
         "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/pub/ethan-barhydt/a1/739/b35?domainCountryName=&csrfToken=ajax%3A0438287707557206339",
+        "linkedin": "https://www.linkedin.com/pub/ethan-barhydt/a1/739/b35",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d231502bbffe1764db7aec3b40616430866faac4.jpg"
       }
     ],
@@ -3159,7 +3159,18 @@
       "date": "2026-07-26"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-02-04",
+        "stage": "Series A",
+        "amountEur": 5190000,
+        "amountUsd": 6000000,
+        "investors": [],
+        "url": "https://tech.eu/2025/02/04/warmly-raises-6m-series-a-extension-to-optimise-smb-engagement/",
+        "by": "tech.eu"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -3545,7 +3556,18 @@
       "date": "2024-07-23"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-07-23",
+        "stage": "",
+        "amountEur": 4320000,
+        "amountUsd": 5000000,
+        "investors": [],
+        "url": "https://venturebeat.com/ai/exclusive-resquared-nabs-5m-to-take-on-leading-crms-with-b2b-local-sales-platform/",
+        "by": "venturebeat.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -4505,7 +4527,7 @@
         "name": "Urvin Soneta",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/urvin-soneta-b77925146/",
-        "twitter": "https://twitter.com/sonetaurvin?lang=en",
+        "twitter": "https://twitter.com/sonetaurvin",
         "bio": "hiring for engineering and product roles",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5929c18a96fa67552d76e91b2a67c268b35fcb4.jpg"
       },
@@ -7406,7 +7428,18 @@
       "date": "2025-01-28"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-01-28",
+        "stage": "",
+        "amountEur": 17300000,
+        "amountUsd": 20000000,
+        "investors": [],
+        "url": "https://www.axios.com/2025/01/28/hockeystack-revenue-analytics-software",
+        "by": "axios.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -7568,7 +7601,18 @@
       "date": "2025-09-17"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-09-15",
+        "stage": "Series A",
+        "amountEur": 13000000,
+        "amountUsd": 15000000,
+        "investors": [],
+        "url": "https://www.forbes.com/sites/dereknewton/2025/09/15/sales-upskilling-provider-hyerbound-raises-15-million-series-a/",
+        "by": "forbes.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -8455,6 +8499,24 @@
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
       {
+        "date": "2025-04-09",
+        "stage": "",
+        "amountEur": 21600000,
+        "amountUsd": 25000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/04/09/artisan-the-stop-hiring-humans-ai-agent-startup-raises-25m-and-is-still-hiring-humans/",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2024-09-30",
+        "stage": "",
+        "amountEur": 9950000,
+        "amountUsd": 11500000,
+        "investors": [],
+        "url": "https://venturebeat.com/business/artisan-raises-11-5m-to-deploy-ai-employees-for-sales-teams/",
+        "by": "venturebeat.com"
+      },
+      {
         "date": "2024-05-16",
         "stage": "",
         "amountEur": 6718204,
@@ -8473,7 +8535,13 @@
         ],
         "url": "https://funding.tech.eu/deals/A1EE3C7E-4C02-42C4-A0A0-D144278F9861"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
   },
   {
     "source": "yc",
@@ -9588,7 +9656,18 @@
       "date": "2026-02-18"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-02-09",
+        "stage": "",
+        "amountEur": 12100000,
+        "amountUsd": 14000000,
+        "investors": [],
+        "url": "https://www.upstartsmedia.com/p/simple-ai-voice-sales-agent-omaha-steaks",
+        "by": "upstartsmedia.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -9799,7 +9878,18 @@
       "date": "2025-10-23"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-10-23",
+        "stage": "Seed",
+        "amountEur": 5190000,
+        "amountUsd": 6000000,
+        "investors": [],
+        "url": "https://crustdata.com/blog/crustdata-closes-6m-seed-round",
+        "by": "crustdata.com"
+      }
+    ]
   },
   {
     "source": "yc",
@@ -10487,7 +10577,7 @@
       {
         "name": "Pablo Bermudez-Canete",
         "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/pablobermudezcanete?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+        "linkedin": "https://www.linkedin.com/in/pablobermudezcanete",
         "bio": "Digital Healthcare | Stanford CS - AI | Spain",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1142e0d8482be3da770fba2914975682f4f1fb26.jpg",
         "twitter": "https://x.com/pBermudezCanete"

@@ -1,6 +1,6 @@
 # Startup brief: Consumer
 
-Updated 2026-12-23 20:58 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 21:56 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -23,7 +23,7 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Perk (formerly TravelPerk)** (Barcelona, Spain): 24% chance of a new round within 6 months, 4.6 times the usual. Last: Series D+, €192M, 2025-01-28. [source](https://funding.tech.eu/deals/18F784E2-77AA-45CD-B2EA-5DF34A3ED2F6)
+- **Perk (formerly TravelPerk)** (Barcelona, Spain): 24% chance of a new round within 6 months, 4.5 times the usual. Last: Series D+, €192M, 2025-01-28. [source](https://funding.tech.eu/deals/18F784E2-77AA-45CD-B2EA-5DF34A3ED2F6)
 - **Mews** (Amsterdam, Netherlands): 23% chance of a new round within 6 months, 4.3 times the usual. Last: Series D+, €255M, 2026-01-23. [source](https://funding.tech.eu/deals/CBA622EF-8DE7-4278-9CBE-DDABE133C557)
 - **Flink** (Berlin, Germany): 19% chance of a new round within 6 months, 3.7 times the usual. Last: Growth/Late, €86M, 2026-03-03. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=northzone-flink) · [source](https://funding.tech.eu/deals/BA748925-C20F-46C5-B3C0-10A5B0D316DB)
 - **Fal.ai** (San Francisco, United States): 19% chance of a new round within 6 months, 3.6 times the usual. Last: Series D+, €1.2B, 2026-11-04. [source](https://funding.tech.eu/deals/0DF88807-4F92-4100-BA7E-080CE7CC4B53)

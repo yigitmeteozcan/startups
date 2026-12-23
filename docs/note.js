@@ -28,10 +28,12 @@
     const loc = [...new Set(String(c.location || "").split(/,\s*/).filter(Boolean))].join(", "); // "Milan, Milan, Italy"
     return loc && (loc.includes(",") || !c.country || loc.includes(c.country)) ? loc : [loc, c.country].filter(Boolean).join(", ");
   }
+  // The sum as it was told: dollars from a headline, euros from Tech.eu.
+  const paid = (r) => (r.amountUsd ? `$${short(r.amountUsd)}` : r.amountEur ? `€${short(r.amountEur)}` : "");
   // "Raised €12M in a Series A, Nov 2026"
   function roundText(r) {
     const stage = r.stage && !/^(unknown|undisclosed|other)$/i.test(r.stage) ? r.stage : "";
-    if (r.amountEur) return `Raised €${short(r.amountEur)}${stage ? ` (${stage})` : ""}, ${month(r.date)}`;
+    if (paid(r)) return `Raised ${paid(r)}${stage ? ` (${stage})` : ""}, ${month(r.date)}`;
     return `${stage ? `Raised a round (${stage})` : "Raised a round"}, ${month(r.date)}`;
   }
 
@@ -190,9 +192,9 @@
     const age = now.getFullYear() - Number(c.year);
     if (c.websiteStatus === "down" || c.websiteStatus === "parked") out.push("Its website is gone. Is it still running, and as what?");
     if (last) {
-      const n = months(last.date), sum = last.amountEur ? `the €${short(last.amountEur)}` : "that round";
+      const n = months(last.date), sum = paid(last) ? `the ${paid(last)}` : "that round";
       if (n >= 9 && n < 48) out.push(`It last raised ${n} months ago. How long does ${sum} still last, and what has to be true before the next round?`);
-      else if (n < 9) out.push(`What does ${last.amountEur ? `the €${short(last.amountEur)} from ${month(last.date)}` : `the round from ${month(last.date)}`} have to prove, and by when?`);
+      else if (n < 9) out.push(`What does ${paid(last) ? `the ${paid(last)} from ${month(last.date)}` : `the round from ${month(last.date)}`} have to prove, and by when?`);
     } else if (grant && grant.amountEur) {
       const money = `€${short(grant.amountEur)}`, year = String(grant.date).slice(0, 4);
       out.push(pickOf(c.id, now.getFullYear() - year >= 4

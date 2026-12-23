@@ -1,6 +1,6 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-23 17:45 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 21:56 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -28,12 +28,12 @@ Nothing new.
 
 ## May raise next (our estimate, not news)
 
-- **Blykalla** (Stockholm, Sweden): 23% chance of a new round within 6 months, 4.5 times the usual. Last: a round, €43M, 2025-12-19. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-blykalla) · [source](https://funding.tech.eu/deals/BC3E7751-763C-4EE1-ABD0-BC390142A089)
+- **Blykalla** (Stockholm, Sweden): 23% chance of a new round within 6 months, 4.4 times the usual. Last: a round, €43M, 2025-12-19. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-blykalla) · [source](https://funding.tech.eu/deals/BC3E7751-763C-4EE1-ABD0-BC390142A089)
 - **Fuse Energy** (London, United Kingdom): 23% chance of a new round within 6 months, 4.4 times the usual. Last: Series B, €25M, 2026-06-04. [source](https://funding.tech.eu/deals/3E535B2C-365D-44C3-AA78-9F9FC27BEE50)
 - **Proxima Fusion** (Munich, Germany): 22% chance of a new round within 6 months, 4.3 times the usual. Last: a round, €409M, 2026-07-07. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-proxima-fusion) · [source](https://funding.tech.eu/deals/66F0D078-D2B4-4EF9-BBDF-0A7D856113D5)
 - **Sunly** (Tallinn, Estonia): 22% chance of a new round within 6 months, 4.2 times the usual. Last: a round, €85M, 2025-08-05. [source](https://funding.tech.eu/deals/C7231DFB-2920-4718-A849-FFDDFE17F73E)
 - **Aira** (Stockholm, Sweden): 21% chance of a new round within 6 months, 4.1 times the usual. Last: a round, €150M, 2025-08-12. [source](https://funding.tech.eu/deals/82A1DA7A-5699-4937-AE2B-3240986F5877)
-- And 46 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 45 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

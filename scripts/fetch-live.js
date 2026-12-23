@@ -11,6 +11,7 @@ const { updateLaunches } = require('../src/launches');
 const { writeNear } = require('../src/near');
 const { updateIndie } = require('../src/indie');
 const { updateGrants } = require('../src/grants');
+const { syncRaises } = require('../src/raises');
 const { updateMilestones } = require('../src/milestones');
 const { updateEuProjects } = require('../src/eu');
 const { updateWikidata } = require('../src/wikidata');
@@ -33,6 +34,7 @@ async function main() {
     updateEvents({ rootDir }),
     updateProjects({ rootDir }).catch((err) => console.log(`::warning::Early projects were not updated: ${err.message}`)),
     updateLaunches({ rootDir, companies }).catch((err) => console.log(`::warning::Hacker News launches were not updated: ${err.message}`)),
+    syncRaises(rootDir, companies).catch((err) => console.log(`::warning::Rounds from headlines were not updated: ${err.message}`)),
     updateGrants({ rootDir, companies }).catch((err) => console.log(`::warning::US grants were not updated: ${err.message}`)),
     updateMilestones({ rootDir, companies }).catch((err) => console.log(`::warning::FDA clearances and trials were not updated: ${err.message}`)),
     updateEuProjects({ rootDir, companies }).catch((err) => console.log(`::warning::EU projects were not updated: ${err.message}`)),

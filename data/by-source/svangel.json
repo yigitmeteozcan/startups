@@ -103,11 +103,11 @@
       "a16z",
       "khosla"
     ],
+    "status": "public",
     "sameAs": [
       "a16z-affirm",
       "khosla-affirm"
     ],
-    "status": "public",
     "foundersFrom": "a16z-affirm"
   },
   {
@@ -174,11 +174,11 @@
       "a16z",
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-airbnb",
       "a16z-airbnb"
     ],
-    "status": "public",
     "foundersFrom": "yc-airbnb",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -287,7 +287,7 @@
       {
         "name": "Curtis Liu",
         "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/curtisliu/?isSelfProfile=false",
+        "linkedin": "https://www.linkedin.com/in/curtisliu/",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4b660bebc8cb4d1ba31b0eefd6b9848d36a03861.jpg"
       }
     ],
@@ -304,10 +304,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-amplitude"
     ],
-    "status": "public",
     "foundersFrom": "yc-amplitude",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -434,7 +434,27 @@
     ],
     "foundersFrom": "a16z-anduril",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-05-13",
+        "stage": "Series D+",
+        "amountEur": 4320000000,
+        "amountUsd": 5000000000,
+        "investors": [],
+        "url": "https://www.anduril.com/news/anduril-announces-usd5b-series-h-raise",
+        "by": "anduril.com"
+      },
+      {
+        "date": "2024-08-08",
+        "stage": "",
+        "amountEur": 1300000000,
+        "amountUsd": 1500000000,
+        "investors": [],
+        "url": "https://www.wired.com/story/anduril-palmer-luckey-funding-ai-drones-arsenal-factory/",
+        "by": "wired.com"
+      }
+    ]
   },
   {
     "id": "svangel-anthropic",
@@ -475,11 +495,58 @@
       "indexventures",
       "pointnine"
     ],
+    "status": "public",
     "sameAs": [
       "indexventures-anthropic",
       "pointnine-anthropic"
     ],
-    "status": "public"
+    "rounds": [
+      {
+        "date": "2026-05-28",
+        "stage": "Series D+",
+        "amountEur": 56200000000,
+        "amountUsd": 65000000000,
+        "investors": [],
+        "url": "https://www.anthropic.com/news/series-h",
+        "by": "anthropic.com"
+      },
+      {
+        "date": "2026-02-12",
+        "stage": "Series D+",
+        "amountEur": 25900000000,
+        "amountUsd": 30000000000,
+        "investors": [],
+        "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+        "by": "anthropic.com"
+      },
+      {
+        "date": "2025-09-02",
+        "stage": "Series D+",
+        "amountEur": 11200000000,
+        "amountUsd": 13000000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/09/02/anthropic-raises-13b-series-f-at-183b-valuation/",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2025-03-03",
+        "stage": "Series D+",
+        "amountEur": 3030000000,
+        "amountUsd": 3500000000,
+        "investors": [],
+        "url": "https://www.nytimes.com/2025/03/03/technology/anthropic-ai-fund-raising-61-billion.html",
+        "by": "nytimes.com"
+      },
+      {
+        "date": "2024-11-22",
+        "stage": "",
+        "amountEur": 3460000000,
+        "amountUsd": 4000000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/11/22/anthropic-raises-an-additional-4b-from-amazon-makes-aws-is-primary-cloud-partner/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "id": "svangel-apollo-io",
@@ -791,6 +858,17 @@
     "foundersFrom": "yc-astranis",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-05-06",
+        "stage": "",
+        "amountEur": 389000000,
+        "amountUsd": 450000000,
+        "investors": [],
+        "url": "https://spacenews.com/astranis-secures-450-million-in-equity-debt-to-expand-small-geo-satellite-production/",
+        "by": "spacenews.com"
+      }
+    ],
     "wikidata": "Q96372482"
   },
   {
@@ -832,6 +910,17 @@
     ],
     "sameAs": [
       "a16z-atoms"
+    ],
+    "rounds": [
+      {
+        "date": "2026-07-23",
+        "stage": "",
+        "amountEur": 1470000000,
+        "amountUsd": 1700000000,
+        "investors": [],
+        "url": "https://atoms.co/unfinished-business",
+        "by": "atoms.co"
+      }
     ]
   },
   {
@@ -1239,10 +1328,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-brex"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-brex",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -1310,7 +1399,18 @@
     ],
     "foundersFrom": "yc-browser-use",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-03-23",
+        "stage": "",
+        "amountEur": 14700000,
+        "amountUsd": 17000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/03/23/browser-use-the-tool-making-it-easier-for-ai-agents-to-navigate-websites-raises-17m/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "id": "svangel-captions",
@@ -1887,11 +1987,11 @@
       "a16z",
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-coinbase",
       "a16z-coinbase"
     ],
-    "status": "public",
     "foundersFrom": "a16z-coinbase",
     "wikidata": "Q16972754",
     "founded": 2012,
@@ -2136,13 +2236,13 @@
     "alsoIn": [
       "yc"
     ],
-    "sameAs": [
-      "yc-cruise"
-    ],
     "status": "acquired",
     "acquirer": "General Motors",
     "acquiredYear": 2016,
     "acquiredSource": "https://www.ycombinator.com/companies/cruise",
+    "sameAs": [
+      "yc-cruise"
+    ],
     "foundersFrom": "yc-cruise",
     "wikidata": "Q42377899",
     "founded": 2013,
@@ -2443,11 +2543,11 @@
       "khosla",
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-doordash",
       "khosla-doordash"
     ],
-    "status": "public",
     "foundersFrom": "yc-doordash",
     "wikidata": "Q20714323",
     "founded": 2012,
@@ -2544,11 +2644,11 @@
       "plugandplay",
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-dropbox",
       "plugandplay-dropbox"
     ],
-    "status": "public",
     "foundersFrom": "yc-dropbox",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -2860,6 +2960,17 @@
     ],
     "sameAs": [
       "khosla-factory"
+    ],
+    "rounds": [
+      {
+        "date": "2025-09-25",
+        "stage": "Series B",
+        "amountEur": 43200000,
+        "amountUsd": 50000000,
+        "investors": [],
+        "url": "https://factory.ai/news/series-b",
+        "by": "factory.ai"
+      }
     ]
   },
   {
@@ -3052,7 +3163,18 @@
     ],
     "foundersFrom": "yc-flexport",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-01-19",
+        "stage": "",
+        "amountEur": 225000000,
+        "amountUsd": 260000000,
+        "investors": [],
+        "url": "https://www.freightwaves.com/news/flexport-raises-260m-from-shopify",
+        "by": "freightwaves.com"
+      }
+    ]
   },
   {
     "id": "svangel-flock-safety",
@@ -3115,6 +3237,17 @@
     "foundersFrom": "a16z-flock",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-03-13",
+        "stage": "",
+        "amountEur": 238000000,
+        "amountUsd": 275000000,
+        "investors": [],
+        "url": "https://www.flocksafety.com/articles/flock-safety-secures-major-funding",
+        "by": "flocksafety.com"
+      }
+    ],
     "wikidata": "Q108485435"
   },
   {
@@ -3375,10 +3508,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "acquired",
     "sameAs": [
       "a16z-github"
     ],
-    "status": "acquired",
     "foundersFrom": "a16z-github"
   },
   {
@@ -3667,6 +3800,39 @@
     ],
     "sameAs": [
       "a16z-harvey"
+    ],
+    "rounds": [
+      {
+        "date": "2026-03-25",
+        "stage": "",
+        "amountEur": 173000000,
+        "amountUsd": 200000000,
+        "investors": [
+          "Sequoia"
+        ],
+        "url": "https://www.cnbc.com/2026/03/25/legal-ai-startup-harvey-raises-200-million-at-11-billion-valuation.html",
+        "by": "cnbc.com"
+      },
+      {
+        "date": "2025-02-13",
+        "stage": "Series D+",
+        "amountEur": 259000000,
+        "amountUsd": 300000000,
+        "investors": [],
+        "url": "https://www.harvey.ai/blog/harvey-raises-series-d",
+        "by": "harvey.ai"
+      },
+      {
+        "date": "2024-07-23",
+        "stage": "Series C",
+        "amountEur": 86500000,
+        "amountUsd": 100000000,
+        "investors": [
+          "GV"
+        ],
+        "url": "https://www.harvey.ai/blog/harvey-raises-series-c",
+        "by": "harvey.ai"
+      }
     ]
   },
   {
@@ -3710,7 +3876,18 @@
       "zhenfund-heygen"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-06-21",
+        "stage": "Series A",
+        "amountEur": 51900000,
+        "amountUsd": 60000000,
+        "investors": [],
+        "url": "https://www.heygen.com/article/announcing-our-series-a",
+        "by": "heygen.com"
+      }
+    ]
   },
   {
     "id": "svangel-hims",
@@ -3994,12 +4171,12 @@
       "khosla",
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-instacart",
       "a16z-instacart",
       "khosla-instacart"
     ],
-    "status": "public",
     "foundersFrom": "yc-instacart",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -4289,6 +4466,26 @@
       "a16z-kalshi"
     ],
     "foundersFrom": "yc-kalshi",
+    "rounds": [
+      {
+        "date": "2026-05-07",
+        "stage": "",
+        "amountEur": 865000000,
+        "amountUsd": 1000000000,
+        "investors": [],
+        "url": "https://www.nytimes.com/2026/05/07/business/dealbook/kalshi-fundraise-22-billion.html",
+        "by": "nytimes.com"
+      },
+      {
+        "date": "2025-12-02",
+        "stage": "",
+        "amountEur": 865000000,
+        "amountUsd": 1000000000,
+        "investors": [],
+        "url": "https://www.nytimes.com/2025/12/02/business/dealbook/kalshi-prediction-market-billion.html",
+        "by": "nytimes.com"
+      }
+    ],
     "wikidata": "Q114586938",
     "founded": 2018,
     "foundedVia": "Wikidata"
@@ -5228,7 +5425,18 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-24",
+        "stage": "",
+        "amountEur": 216000000,
+        "amountUsd": 250000000,
+        "investors": [],
+        "url": "https://www.modular.com/blog/modular-raises-250m-to-scale-ais-unified-compute-layer",
+        "by": "modular.com"
+      }
+    ]
   },
   {
     "id": "svangel-mux",
@@ -5440,10 +5648,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-newfront"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-newfront",
     "wikidata": "Q137668874",
     "founded": 2017,
@@ -5540,11 +5748,11 @@
       "a16z",
       "khosla"
     ],
+    "status": "public",
     "sameAs": [
       "a16z-okta",
       "khosla-okta"
     ],
-    "status": "public",
     "foundersFrom": "a16z-okta"
   },
   {
@@ -5590,6 +5798,44 @@
     "sameAs": [
       "a16z-openai",
       "khosla-openai"
+    ],
+    "rounds": [
+      {
+        "date": "2026-02-27",
+        "stage": "",
+        "amountEur": 95100000000,
+        "amountUsd": 110000000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2025-08-01",
+        "stage": "",
+        "amountEur": 7180000000,
+        "amountUsd": 8300000000,
+        "investors": [],
+        "url": "https://www.nytimes.com/2025/08/01/business/dealbook/openai-ai-mega-funding-deal.html",
+        "by": "nytimes.com"
+      },
+      {
+        "date": "2025-03-31",
+        "stage": "",
+        "amountEur": 34600000000,
+        "amountUsd": 40000000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/03/31/openai-raises-40b-at-300b-post-money-valuation/",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2024-10-02",
+        "stage": "",
+        "amountEur": 5710000000,
+        "amountUsd": 6600000000,
+        "investors": [],
+        "url": "https://www.bloomberg.com/news/articles/2024-10-02/openai-has-closed-new-funding-round-raising-over-6-5-billion",
+        "by": "bloomberg.com"
+      }
     ]
   },
   {
@@ -5690,10 +5936,10 @@
     "alsoIn": [
       "khosla"
     ],
+    "status": "public",
     "sameAs": [
       "khosla-oscar"
-    ],
-    "status": "public"
+    ]
   },
   {
     "id": "svangel-pagerduty",
@@ -5749,11 +5995,11 @@
       "a16z",
       "yc"
     ],
+    "status": "public",
     "sameAs": [
       "yc-pagerduty",
       "a16z-pagerduty"
     ],
-    "status": "public",
     "foundersFrom": "a16z-pagerduty",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -5802,6 +6048,17 @@
     "sameAs": [
       "indexventures-parallel-web-systems",
       "khosla-parallel-web-systems"
+    ],
+    "rounds": [
+      {
+        "date": "2025-11-12",
+        "stage": "Series A",
+        "amountEur": 86500000,
+        "amountUsd": 100000000,
+        "investors": [],
+        "url": "https://parallel.ai/blog/series-a",
+        "by": "parallel.ai"
+      }
     ]
   },
   {
@@ -6023,10 +6280,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "public",
     "sameAs": [
       "a16z-pinterest"
     ],
-    "status": "public",
     "foundersFrom": "a16z-pinterest"
   },
   {
@@ -6117,12 +6374,12 @@
       "a16z",
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-reddit",
       "500-reddit",
       "a16z-reddit"
     ],
-    "status": "acquired",
     "foundersFrom": "500-reddit"
   },
   {
@@ -6223,6 +6480,26 @@
     "foundersFrom": "a16z-replit",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-03-11",
+        "stage": "",
+        "amountEur": 346000000,
+        "amountUsd": 400000000,
+        "investors": [],
+        "url": "https://blog.replit.com/replit-raises-400-million-dollars",
+        "by": "blog.replit.com"
+      },
+      {
+        "date": "2025-09-10",
+        "stage": "",
+        "amountEur": 216000000,
+        "amountUsd": 250000000,
+        "investors": [],
+        "url": "https://www.reuters.com/business/ai-software-developer-replit-raises-250-million-3-billion-valuation-2025-09-10/",
+        "by": "reuters.com"
+      }
+    ],
     "wikidata": "Q60768699"
   },
   {
@@ -6496,11 +6773,11 @@
       "a16z",
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-ribbon-health",
       "a16z-ribbon-health"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-ribbon-health"
   },
   {
@@ -6562,7 +6839,18 @@
     ],
     "foundersFrom": "yc-rippling",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-05-09",
+        "stage": "",
+        "amountEur": 389000000,
+        "amountUsd": 450000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/05/09/rippling-raises-450m-at-a-16-8b-valuation-reveals-yc-is-a-customer/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "id": "svangel-roofstock",
@@ -6644,10 +6932,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-segment"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-segment",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
@@ -6790,7 +7078,27 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-05-04",
+        "stage": "",
+        "amountEur": 822000000,
+        "amountUsd": 950000000,
+        "investors": [],
+        "url": "https://sierra.ai/blog/better-customer-experiences-built-on-sierra",
+        "by": "sierra.ai"
+      },
+      {
+        "date": "2025-09-05",
+        "stage": "",
+        "amountEur": 303000000,
+        "amountUsd": 350000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/09/04/bret-taylors-sierra-raises-350m-at-a-10b-valuation/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "id": "svangel-skild-ai",
@@ -6887,10 +7195,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "public",
     "sameAs": [
       "a16z-slack"
     ],
-    "status": "public",
     "foundersFrom": "a16z-slack"
   },
   {
@@ -7356,10 +7664,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "acquired",
     "sameAs": [
       "a16z-tabular"
     ],
-    "status": "acquired",
     "foundersFrom": "a16z-tabular"
   },
   {
@@ -7415,10 +7723,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "acquired",
     "sameAs": [
       "a16z-tecton"
     ],
-    "status": "acquired",
     "foundersFrom": "a16z-tecton"
   },
   {
@@ -7498,6 +7806,35 @@
     "sameAs": [
       "a16z-temporal",
       "indexventures-temporal"
+    ],
+    "rounds": [
+      {
+        "date": "2026-09-14",
+        "stage": "",
+        "amountEur": 476000000,
+        "amountUsd": 550000000,
+        "investors": [],
+        "url": "https://temporal.io/blog/temporal-raises-usd550m-series-e-at-usd12-55b-valuation-ai",
+        "by": "temporal.io"
+      },
+      {
+        "date": "2026-02-17",
+        "stage": "Series D+",
+        "amountEur": 259000000,
+        "amountUsd": 300000000,
+        "investors": [],
+        "url": "https://temporal.io/news/temporal-raises-300M-to-make-agentic-ai-real-for-companies",
+        "by": "temporal.io"
+      },
+      {
+        "date": "2025-03-31",
+        "stage": "Series C",
+        "amountEur": 126000000,
+        "amountUsd": 146000000,
+        "investors": [],
+        "url": "https://temporal.io/blog/temporal-series-c-announcement",
+        "by": "temporal.io"
+      }
     ]
   },
   {
@@ -7766,10 +8103,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-twitch"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-twitch"
   },
   {
@@ -7888,6 +8225,16 @@
     ],
     "sameAs": [
       "khosla-vercel"
+    ],
+    "rounds": [
+      {
+        "date": "2025-09-30",
+        "stage": "Series D+",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://vercel.com/blog/series-f",
+        "by": "vercel.com"
+      }
     ]
   },
   {
@@ -8292,10 +8639,10 @@
     "alsoIn": [
       "a16z"
     ],
+    "status": "acquired",
     "sameAs": [
       "a16z-world-labs"
-    ],
-    "status": "acquired"
+    ]
   },
   {
     "id": "svangel-yuga-labs",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:11:18.709Z",
+  "generatedAt": "2026-12-23T22:03:07.152Z",
   "sources": [
     {
       "name": "500",
@@ -383,12 +383,12 @@
   "cdn": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data",
   "raw": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data",
   "total": 39254,
-  "startups": 36457,
+  "startups": 36451,
   "endpoints": {
     "all": {
       "count": 39254,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.json",
-      "csv": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.csv",
+      "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/all.csv",
       "xlsx": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/all.xlsx"
     },
     "unicorns": {
@@ -428,7 +428,7 @@
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/jobs.json"
     },
     "news": {
-      "count": 4827,
+      "count": 4825,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/news.json"
     },
     "funding": {
@@ -437,6 +437,12 @@
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv",
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml",
       "credit": "Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu"
+    },
+    "raises": {
+      "count": 671,
+      "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raises.json",
+      "credit": "Headlines startups list on their pages at Y Combinator, and Hacker News",
+      "note": "Rounds outside Tech.eu, most of them in the United States: who, how much, which round and the address of the story"
     },
     "events": {
       "count": 105,
@@ -518,7 +524,7 @@
         "usual": 5.2,
         "rateYear": 32,
         "usualYear": 9.8,
-        "learnedFrom": 52891
+        "learnedFrom": 52896
       },
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
@@ -5841,7 +5847,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 15803,
+        "count": 15804,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json"
       },
       {

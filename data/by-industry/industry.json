@@ -505,10 +505,10 @@
     "alsoIn": [
       "yc"
     ],
+    "status": "acquired",
     "sameAs": [
       "yc-bulldozair"
     ],
-    "status": "acquired",
     "foundersFrom": "yc-bulldozair",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
@@ -1546,7 +1546,57 @@
       "country": "France"
     },
     "country": "France",
-    "alsoIn": []
+    "alsoIn": [
+      "northzone",
+      "seedcamp"
+    ],
+    "sameAs": [
+      "seedcamp-rayon",
+      "northzone-rayon"
+    ],
+    "rounds": [
+      {
+        "date": "2026-09-29",
+        "stage": "Series A",
+        "amountEur": 10000000,
+        "investors": [
+          "Foundamental",
+          "Northzone",
+          "Partech",
+          "Seedcamp"
+        ],
+        "url": "https://funding.tech.eu/deals/C52BC36A-214C-45D4-8579-32D898508BD5"
+      },
+      {
+        "date": "2023-09-27",
+        "stage": "Seed",
+        "amountEur": 4000000,
+        "investors": [
+          "Foundamental",
+          "Northzone"
+        ],
+        "url": "https://funding.tech.eu/deals/569080B2-A860-4203-8DEE-25A8DD57EFDD"
+      },
+      {
+        "date": "2022-06-14",
+        "stage": "Pre-Seed",
+        "amountEur": 1913509,
+        "investors": [
+          "20VC",
+          "Foundamental",
+          "Joe Thomas",
+          "Jonathan Widawski",
+          "Kima Ventures",
+          "Nicolas Steegmann",
+          "Quentin Nickmans",
+          "Ralph Gootee",
+          "Riggs Kubiak",
+          "Seedcamp",
+          "Thibaud Elziere"
+        ],
+        "url": "https://funding.tech.eu/deals/59591D07-DF65-4251-B791-B1F56CC0021A"
+      }
+    ]
   },
   {
     "id": "kima-relief",

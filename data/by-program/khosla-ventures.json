@@ -128,6 +128,17 @@
     "foundersFrom": "yc-eight-sleep",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-03-04",
+        "stage": "",
+        "amountEur": 43200000,
+        "amountUsd": 50000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2026/03/04/eight-sleep-raises-50m-at-1-5b-valuation/",
+        "by": "techcrunch.com"
+      }
+    ],
     "wikidata": "Q43080154",
     "milestones": [
       {
@@ -598,7 +609,18 @@
     ],
     "foundersFrom": "yc-speak",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-06-20",
+        "stage": "",
+        "amountEur": 17300000,
+        "amountUsd": 20000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/06/20/language-learning-app-speak-nets-20m-doubles-valuation/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "id": "khosla-tolan",
@@ -770,6 +792,44 @@
     "sameAs": [
       "a16z-openai",
       "svangel-openai"
+    ],
+    "rounds": [
+      {
+        "date": "2026-02-27",
+        "stage": "",
+        "amountEur": 95100000000,
+        "amountUsd": 110000000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history/",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2025-08-01",
+        "stage": "",
+        "amountEur": 7180000000,
+        "amountUsd": 8300000000,
+        "investors": [],
+        "url": "https://www.nytimes.com/2025/08/01/business/dealbook/openai-ai-mega-funding-deal.html",
+        "by": "nytimes.com"
+      },
+      {
+        "date": "2025-03-31",
+        "stage": "",
+        "amountEur": 34600000000,
+        "amountUsd": 40000000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/03/31/openai-raises-40b-at-300b-post-money-valuation/",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2024-10-02",
+        "stage": "",
+        "amountEur": 5710000000,
+        "amountUsd": 6600000000,
+        "investors": [],
+        "url": "https://www.bloomberg.com/news/articles/2024-10-02/openai-has-closed-new-funding-round-raising-over-6-5-billion",
+        "by": "bloomberg.com"
+      }
     ]
   },
   {
@@ -907,7 +967,20 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-02-24",
+        "stage": "Series B",
+        "amountEur": 86500000,
+        "amountUsd": 100000000,
+        "investors": [
+          "Accel"
+        ],
+        "url": "https://www.getbasis.ai/blogs/basis-raises-100m-series-b-led-by-accel-and-google-ventures",
+        "by": "getbasis.ai"
+      }
+    ]
   },
   {
     "id": "khosla-clickhouse",
@@ -941,7 +1014,36 @@
       "country": ""
     },
     "country": "",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-14",
+        "stage": "Series D+",
+        "amountEur": 432000000,
+        "amountUsd": 500000000,
+        "investors": [],
+        "url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+        "by": "clickhouse.com"
+      },
+      {
+        "date": "2026-01-17",
+        "stage": "Series D+",
+        "amountEur": 346000000,
+        "amountUsd": 400000000,
+        "investors": [],
+        "url": "https://clickhouse.com/blog/clickhouse-raises-400-million-series-d-acquires-langfuse-launches-postgres",
+        "by": "clickhouse.com"
+      },
+      {
+        "date": "2025-05-29",
+        "stage": "Series C",
+        "amountEur": 303000000,
+        "amountUsd": 350000000,
+        "investors": [],
+        "url": "https://clickhouse.com/blog/clickhouse-raises-350-million-series-c-to-power-analytics-for-ai-era",
+        "by": "clickhouse.com"
+      }
+    ]
   },
   {
     "id": "khosla-cylance",
@@ -1014,6 +1116,17 @@
     ],
     "sameAs": [
       "svangel-factory"
+    ],
+    "rounds": [
+      {
+        "date": "2025-09-25",
+        "stage": "Series B",
+        "amountEur": 43200000,
+        "amountUsd": 50000000,
+        "investors": [],
+        "url": "https://factory.ai/news/series-b",
+        "by": "factory.ai"
+      }
     ]
   },
   {
@@ -1251,6 +1364,17 @@
     "sameAs": [
       "indexventures-parallel-web-systems",
       "svangel-parallel"
+    ],
+    "rounds": [
+      {
+        "date": "2025-11-12",
+        "stage": "Series A",
+        "amountEur": 86500000,
+        "amountUsd": 100000000,
+        "investors": [],
+        "url": "https://parallel.ai/blog/series-a",
+        "by": "parallel.ai"
+      }
     ]
   },
   {
@@ -1461,6 +1585,16 @@
     ],
     "sameAs": [
       "svangel-vercel"
+    ],
+    "rounds": [
+      {
+        "date": "2025-09-30",
+        "stage": "Series D+",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://vercel.com/blog/series-f",
+        "by": "vercel.com"
+      }
     ]
   },
   {
@@ -1882,7 +2016,18 @@
     ],
     "foundersFrom": "yc-slash",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-04-16",
+        "stage": "",
+        "amountEur": 86500000,
+        "amountUsd": 100000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2026/04/16/slash-a-ramp-competitor-founded-by-teenagers-raises-100m-at-1-4b-valuation/",
+        "by": "techcrunch.com"
+      }
+    ]
   },
   {
     "id": "khosla-split-pay",
@@ -3432,6 +3577,17 @@
     "foundersFrom": "yc-bunkerhill-health",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-07-16",
+        "stage": "",
+        "amountEur": 47600000,
+        "amountUsd": 55000000,
+        "investors": [],
+        "url": "https://fortune.com/2026/07/16/bunkerhill-health-raises-55-million-ai-agents-work-inside-hospitals/",
+        "by": "fortune.com"
+      }
+    ],
     "milestones": [
       {
         "kind": "fda",
@@ -3923,6 +4079,17 @@
     "foundersFrom": "yc-opentrons",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-10-29",
+        "stage": "Series D+",
+        "amountEur": 34600000,
+        "amountUsd": 40000000,
+        "investors": [],
+        "url": "https://www.axios.com/pro/biotech-deals/2026/10/29/opentrons-labworks-raises-40m",
+        "by": "axios.com"
+      }
+    ],
     "wikidata": "Q117130900",
     "founded": 2014,
     "foundedVia": "Wikidata"

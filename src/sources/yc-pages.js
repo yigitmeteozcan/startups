@@ -126,6 +126,11 @@ function savePages(rootDir, pages) {
 
 const daysAgo = (now, n) => new Date(now - n * 86400000).toISOString().slice(0, 10);
 
+// Y Combinator lists these on the page of another startup with the same name:
+// Pylon of Egypt meters water and power, the one in the stories is for customer support.
+const NOT_ITS = { 'yc-pylon-pylonump-com': /usepylon\.com|pylon-lands-17m/ };
+const its = (c, n) => !(NOT_ITS[c.id] && NOT_ITS[c.id].test(n.url));
+
 // Changes `companies` in place. Links the company already has are kept.
 function applyYcPages(companies, pages, { now = new Date() } = {}) {
   const jobsSince = daysAgo(now, JOB_DAYS);
@@ -141,7 +146,8 @@ function applyYcPages(companies, pages, { now = new Date() } = {}) {
     delete c.latestNews;
     const gone = c.listed === false || c.status === 'inactive';
     if (!gone && p.jobs && p.checkedAt >= jobsSince) c.openRoles = p.jobs.length;
-    if (p.news) c.latestNews = { ...p.news[0], title: headline(p.news[0].title), url: withoutTracking(p.news[0].url) };
+    const news = (p.news || []).find((n) => its(c, n));
+    if (news) c.latestNews = { ...news, title: headline(news.title), url: withoutTracking(news.url) };
   }
   return companies;
 }
@@ -156,7 +162,7 @@ function jobsAndNews(companies, pages, { now = new Date() } = {}) {
     if (!p) continue;
     const who = { startup: c.id, company: c.name };
     if (c.openRoles && p.checkedAt >= jobsSince) for (const j of p.jobs || []) jobs.push({ ...who, ...j, checked: p.checkedAt });
-    for (const n of p.news || []) news.push({ ...who, ...n, title: headline(n.title) || `${c.name} in the news`, url: withoutTracking(n.url) });
+    for (const n of p.news || []) if (its(c, n)) news.push({ ...who, ...n, title: headline(n.title) || `${c.name} in the news`, url: withoutTracking(n.url) });
   }
   news.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.url < b.url ? -1 : 1));
   jobs.sort((a, b) => (a.checked < b.checked ? 1 : a.checked > b.checked ? -1 : a.company.localeCompare(b.company) || (a.url < b.url ? -1 : 1)));

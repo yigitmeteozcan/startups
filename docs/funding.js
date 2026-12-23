@@ -1,6 +1,7 @@
 "use strict";
-// Funding rounds page, two lists: every round in Europe (data/rounds.json,
-// Tech.eu Funding Explorer, CC BY 4.0) and US startups that won a grant of the
+// Funding rounds page, three lists: every round in Europe (data/rounds.json,
+// Tech.eu Funding Explorer, CC BY 4.0), rounds in the US and the rest of the world
+// as headlines tell them (data/raises.json) and US startups that won a grant of the
 // National Science Foundation or the National Institutes of Health (data/grants.json). Companies in this dataset are
 // linked to their profile.
 
@@ -20,14 +21,18 @@
     northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla Ventures", imec: "imec.istart",
     aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
-  // Sums are never mixed: one list is in euros, the other in dollars.
+  // Sums are never mixed: one list is in euros, the others in dollars.
   const LISTS = {
     eu: {
-      get: () => getJson("rounds.json").then(window.Rounds.open).catch(() => getJson("funding.json")), tab: "Rounds in Europe", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
+      get: () => getJson("rounds.json").then(window.Rounds.open).catch(() => getJson("funding.json")), tab: "Europe", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
       money: (n) => euros(n), sum: "disclosed", mid: "median round", find: "Search companies, investors, cities…", sourceTitle: (r) => `Tech.eu Funding Explorer${r.reportedBy ? `, reported by ${r.reportedBy}` : ""}`,
     },
+    world: {
+      get: () => getJson("raises.json"), tab: "US and world", noun: ["round", "rounds"], place: (r) => r.country, placeName: ["Country", "All countries"], stages: STAGES,
+      money: (n) => euros(n, "$"), sum: "disclosed", mid: "median round", find: "Search companies, investors, papers…", sourceTitle: (r) => `The story${(r.alsoIn || []).length ? `, also told by ${r.alsoIn.join(", ")}` : ""}`,
+    },
     us: {
-      get: () => getJson("grants.json"), tab: "US startup grants", noun: ["grant", "grants"], place: (r) => r.state, placeName: ["State", "All states"], stages: ["SBIR Phase I", "SBIR Phase II", "STTR Phase I", "STTR Phase II", "SBIR Commercialization"],
+      get: () => getJson("grants.json"), tab: "US grants", noun: ["grant", "grants"], place: (r) => r.state, placeName: ["State", "All states"], stages: ["SBIR Phase I", "SBIR Phase II", "STTR Phase I", "STTR Phase II", "SBIR Commercialization"],
       money: (n) => euros(n, "$"), sum: "granted", mid: "typical grant", find: "Search companies, technologies, cities…", sourceTitle: (r) => `The award at the ${r.investors[0]}`,
     },
   };
@@ -114,12 +119,13 @@
         h("div", { class: "name" }, pick.box(r, r.company), extLink(r.companyUrl || r.site || r.url, r.company),
           ours && h("a", { class: "badge b-new", href: `startup.html?${new URLSearchParams({ id: r.portfolio[0] })}`, title: "Founders, links and startups like it" }, `${(r.accelerators || []).map((s) => SOURCE_SHORT[s] || s).join(", ")} →`)),
         r.summary && h("p", { class: "round-what" }, r.summary),
+        list === "world" && r.title && h("p", { class: "round-what" }, extLink(r.url, r.title)),
         h("div", { class: "meta" }, where && h("span", {}, where), r.sectors.map((s) => h("span", { class: "chip" }, s))),
         people.length > 0 && h("div", { class: "round-inv" }, people)),
       h("div", { class: "round-side" },
-        h("b", { class: r.amount ? "" : "undisclosed" }, r.amount ? L.money(r.amount) : "Undisclosed"),
+        h("b", { class: r.amount ? "" : "undisclosed" }, r.amount ? (r.currency === "EUR" ? euros(r.amountEur) : L.money(r.amount)) : "Undisclosed"),
         h("span", {}, r.stage || "Round"),
-        extLink(r.url, "Source", { title: L.sourceTitle(r) })));
+        extLink(r.url, list === "world" ? r.reportedBy : "Source", { title: L.sourceTitle(r) })));
   }
 
   function readUrl() {
@@ -168,10 +174,13 @@
     ["Date", (r) => r.date], ["Company", (r) => r.company], ["Country", (r) => r.country], ["City", (r) => r.city], ["Sectors", (r) => r.sectors.join(", ")], ["Stage", (r) => r.stage],
     ["Amount (EUR)", (r) => r.amountEur], ["Investors", (r) => r.investors.join(", ")], ["Accelerators", backers], ["Link", (r) => r.url], ["Source", (r) => r.source],
   ];
+  const WORLD = [
+    ...ROUNDS.slice(0, 6), ["Amount (USD)", (r) => r.amount || ""], ["Led by", (r) => r.investors.join(", ")], ["Website", (r) => r.site], ["Accelerators", backers], ["Headline", (r) => r.title], ["Reported by", (r) => r.reportedBy], ["Link", (r) => r.url],
+  ];
   const pick = window.Export.list({
-    page: "funding", noun: () => L.noun, file: () => `${list === "us" ? "us-startup-grants" : "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`, all: () => rounds,
-    card: (r) => ({ name: r.company, about: r.summary || [r.stage, (r.investors || []).length ? `from ${r.investors.join(", ")}` : ""].filter(Boolean).join(" "), website: r.companyUrl || r.site, country: r.country || (r.state ? "United States" : ""), city: r.city, sector: r.sectors, raised: r.date, amountEur: r.amountEur, from: r.source, link: r.url, id: (r.portfolio || [])[0] }),
-    list: () => filtered, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => (list === "us" ? GRANTS : ROUNDS),
+    page: "funding", noun: () => L.noun, file: () => `${{ us: "us-startup-grants", world: "us-and-world-rounds" }[list] || "funding-rounds"}-${iso(today())}`, key: (r) => `${r.date} ${r.company} ${r.url}`, all: () => rounds,
+    card: (r) => ({ name: r.company, about: r.summary || r.title || [r.stage, (r.investors || []).length ? `from ${r.investors.join(", ")}` : ""].filter(Boolean).join(" "), website: r.companyUrl || r.site, country: r.country || (r.state ? "United States" : ""), city: r.city, sector: r.sectors, raised: r.date, amountEur: r.amountEur, from: r.source, link: r.url, id: (r.portfolio || [])[0] }),
+    list: () => filtered, shown: () => filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE), columns: () => ({ us: GRANTS, world: WORLD }[list] || ROUNDS),
     line: (r) => `${r.company}: ${[r.amount && L.money(r.amount), r.stage, fmt(r.date)].filter(Boolean).join(", ")}${(r.investors || []).length ? `, from ${r.investors.join(", ")}` : ""}`,
     links: [["Only the company names", (r) => [r.company]]],
   });
@@ -185,9 +194,9 @@
   });
   const asked = new URLSearchParams(location.search);
 
-  const listOf = () => (new URLSearchParams(location.search).get("in") === "us" ? "us" : "eu");
+  const listOf = () => { const x = new URLSearchParams(location.search).get("in"); return x === "us" || x === "world" ? x : "eu"; };
 
-  // Show one of the two lists: from the address, or empty filters after a click.
+  // Show one of the lists: from the address, or empty filters after a click.
   async function show(which, fromUrl) {
     list = which;
     L = LISTS[which];
@@ -198,11 +207,11 @@
         $("results").replaceChildren(h("div", { class: "loading" }, `Loading ${L.noun[1]}…`));
         const data = await L.get();
         // Two papers on one round: one line.
-        loaded[which] = (which === "eu" ? window.Recap.once(data) : data).filter((r) => r && r.company && !Number.isNaN(at(r.date))).map((r) => ({ ...r, amount: r.amountEur || r.amountUsd || 0 }));
+        loaded[which] = (which === "eu" ? window.Recap.once(data) : data).filter((r) => r && r.company && !Number.isNaN(at(r.date))).map((r) => ({ ...r, amount: (which === "world" ? r.amountUsd : r.amountEur || r.amountUsd) || 0 }));
       }
       if (list !== which) return; // another tab was clicked meanwhile
       rounds = loaded[which];
-      hay = rounds.map((r) => fold([r.company, r.city, L.place(r), r.country, r.stage, r.summary, r.sectors.join(" "), r.investors.join(" | ")].join("\n")));
+      hay = rounds.map((r) => fold([r.company, r.city, L.place(r), r.country, r.stage, r.summary, r.sectors.join(" "), r.investors.join(" | "), which === "world" && `${r.title} ${r.reportedBy}`].filter(Boolean).join("\n")));
       $("place-label").textContent = L.placeName[0];
       $("country").replaceChildren(h("option", { value: "" }, L.placeName[1]));
       $("sector").replaceChildren(h("option", { value: "" }, "All sectors"));
@@ -214,7 +223,7 @@
       const byStage = new Map(counts((r) => r.stage));
       fill("stage", L.stages.filter((s) => byStage.has(s)).map((s) => [s, byStage.get(s)]));
       if (near) near.remove();
-      near = which === "us" ? null : window.UI.nearButton($("country"), (c) => rounds.filter((r) => r.country === c).length);
+      near = which !== "eu" ? null : window.UI.nearButton($("country"), (c) => rounds.filter((r) => r.country === c).length);
       if (near) $("lists").after(near);
       if (fromUrl) readUrl();
       else { for (const id of SELECTS) if (["country", "sector", "stage"].includes(id)) $(id).value = ""; page = 0; }

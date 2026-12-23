@@ -66,6 +66,9 @@ window.UI = (() => {
     return `${sign}${Math.max(1, Math.round(v / 1e3))}K`;
   }
 
+  // The sum of a round as it was told: in dollars when a headline said so.
+  const paid = (r) => (r.amountUsd ? euros(r.amountUsd, "$") : euros(r.amountEur));
+
   // Dates are plain "YYYY-MM-DD", or a full time of which only the day counts;
   // read them as UTC so nobody sees the day before.
   const at = (d) => Date.parse(`${String(d).slice(0, 10)}T00:00:00Z`);
@@ -390,5 +393,5 @@ window.UI = (() => {
     for (const e of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(e, stop, { passive: true });
   })();
 
-  return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, nearButton, picked, clock, pickCountry, everywhere, near, SITE, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, paid, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, nearButton, picked, clock, pickCountry, everywhere, near, SITE, DAY };
 })();

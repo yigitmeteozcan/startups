@@ -367,7 +367,18 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-07-22",
+        "stage": "",
+        "amountEur": 17300000,
+        "amountUsd": 20000000,
+        "investors": [],
+        "url": "https://kadence.co/news/kadence-20m-series-a/",
+        "by": "kadence.co"
+      }
+    ]
   },
   {
     "source": "techstars",
@@ -1145,7 +1156,7 @@
       "linkedin": "https://linkedin.com/company/slingshot-aerospace",
       "twitter": "https://twitter.com/sling_shot_aero",
       "facebook": "https://facebook.com/slingshotaero/",
-      "crunchbase": "https://crunchbase.com/organization/slingshot-aerospace#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/slingshot-aerospace"
     },
     "extra": {
       "city": "El Segundo",
@@ -1154,7 +1165,12 @@
     },
     "id": "techstars-slingshot-aerospace",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-slingshot-aerospace"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1433,8 +1449,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -1509,7 +1525,7 @@
       "linkedin": "https://linkedin.com/company/goknit",
       "twitter": "https://twitter.com/knitofficial_",
       "facebook": "https://facebook.com/GoKnitOfficial/",
-      "crunchbase": "https://crunchbase.com/organization/purpics#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/purpics"
     },
     "extra": {
       "city": "Suffolk",
@@ -2017,7 +2033,7 @@
       "linkedin": "https://linkedin.com/company/27211003",
       "twitter": "",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/hydrosat#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/hydrosat"
     },
     "extra": {
       "city": "Washington",
@@ -2128,7 +2144,7 @@
       "linkedin": "https://linkedin.com/company/ravelin-technology",
       "twitter": "https://twitter.com/ravelinhq",
       "facebook": "https://facebook.com/Ravelinhq/",
-      "crunchbase": "https://crunchbase.com/organization/ravelin#/entity"
+      "crunchbase": "https://crunchbase.com/organization/ravelin"
     },
     "extra": {
       "city": "London",
@@ -2653,7 +2669,7 @@
       "linkedin": "https://linkedin.com/company/certa-in",
       "twitter": "https://twitter.com/getcerta",
       "facebook": "https://facebook.com/certanetwork",
-      "crunchbase": "https://crunchbase.com/organization/the-vetted-net#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/the-vetted-net"
     },
     "extra": {
       "city": "Saratoga",
@@ -3144,7 +3160,7 @@
       "linkedin": "https://linkedin.com/company/sensei-tech",
       "twitter": "https://twitter.com/sensei_tech",
       "facebook": "https://facebook.com/senseiretail/",
-      "crunchbase": "https://crunchbase.com/organization/sensei-3#/entity"
+      "crunchbase": "https://crunchbase.com/organization/sensei-3"
     },
     "extra": {
       "city": "Lisbon",
@@ -3847,7 +3863,7 @@
       "linkedin": "https://linkedin.com/company/derq",
       "twitter": "https://twitter.com/DerqAI",
       "facebook": "https://facebook.com/DerqAI",
-      "crunchbase": "https://crunchbase.com/organization/derq#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/derq"
     },
     "extra": {
       "city": "Dubai",
@@ -4507,7 +4523,7 @@
       "linkedin": "https://linkedin.com/company/locateai",
       "twitter": "https://twitter.com/LocateAI",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/locateai#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/locateai"
     },
     "extra": {
       "city": "San Francisco",
@@ -5594,7 +5610,7 @@
       "linkedin": "https://linkedin.com/company/tenfold-brand",
       "twitter": "https://twitter.com/growtenfold",
       "facebook": "https://facebook.com/growtenfold",
-      "crunchbase": "https://crunchbase.com/organization/callinize#/entity"
+      "crunchbase": "https://crunchbase.com/organization/callinize"
     },
     "extra": {
       "city": "Austin",
@@ -5807,7 +5823,7 @@
       "linkedin": "https://linkedin.com/company/didimo",
       "twitter": "https://twitter.com/my_didimo",
       "facebook": "https://facebook.com/DidimoInc",
-      "crunchbase": "https://crunchbase.com/organization/mydidimo#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/mydidimo"
     },
     "extra": {
       "city": "Leca Da Palmeira",
@@ -7248,7 +7264,7 @@
       "linkedin": "https://linkedin.com/company/peakmetricsapp",
       "twitter": "https://twitter.com/peakmetricsapp",
       "facebook": "https://facebook.com/peakmetricsapp/",
-      "crunchbase": "https://crunchbase.com/organization/civicfeed#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/civicfeed"
     },
     "extra": {
       "city": "Los Angeles",
@@ -7920,7 +7936,7 @@
       "linkedin": "https://linkedin.com/company/18016856",
       "twitter": "https://twitter.com/automotus_inc",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/automotus#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/automotus"
     },
     "extra": {
       "city": "Los Angeles",
@@ -8204,7 +8220,7 @@
       "linkedin": "https://linkedin.com/company/cashforce",
       "twitter": "https://twitter.com/CashForce_CFO",
       "facebook": "https://facebook.com/pages/CashForce/1429450450682342",
-      "crunchbase": "https://crunchbase.com/organization/cashforce#/entity"
+      "crunchbase": "https://crunchbase.com/organization/cashforce"
     },
     "extra": {
       "city": "Antwerpen",
@@ -9093,7 +9109,7 @@
       "linkedin": "https://linkedin.com/company/niricson",
       "twitter": "https://twitter.com/niricson",
       "facebook": "https://facebook.com/HRGInfrastructure/",
-      "crunchbase": "https://crunchbase.com/organization/niricson#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/niricson"
     },
     "extra": {
       "city": "Victoria",
@@ -9792,7 +9808,7 @@
       "linkedin": "https://linkedin.com/company/tradelanes",
       "twitter": "https://twitter.com/tradelanesinc",
       "facebook": "https://facebook.com/tradelanes/",
-      "crunchbase": "https://crunchbase.com/organization/tradelanes#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/tradelanes"
     },
     "extra": {
       "city": "San Francisco",
@@ -10015,7 +10031,7 @@
       "linkedin": "https://linkedin.com/company/voiceitt",
       "twitter": "https://twitter.com/Voice_Itt",
       "facebook": "https://facebook.com/VoiceItt/",
-      "crunchbase": "https://crunchbase.com/organization/voiceitt#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/voiceitt"
     },
     "extra": {
       "city": "Ramat Gan",
@@ -10914,7 +10930,7 @@
       "linkedin": "https://linkedin.com/company/triditive-aam",
       "twitter": "https://twitter.com/triditive",
       "facebook": "https://facebook.com/triditive",
-      "crunchbase": "https://crunchbase.com/organization/triditive#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/triditive"
     },
     "extra": {
       "city": "Meres Siero",
@@ -11248,7 +11264,7 @@
       "linkedin": "https://linkedin.com/company/phoodsolutions",
       "twitter": "https://twitter.com/phoodsolutions",
       "facebook": "https://facebook.com/phoodsolutions",
-      "crunchbase": "https://crunchbase.com/organization/phood#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/phood"
     },
     "extra": {
       "city": "Boston",
@@ -11989,7 +12005,7 @@
       "linkedin": "https://linkedin.com/company/cheerfy",
       "twitter": "https://twitter.com/cheerfy",
       "facebook": "https://facebook.com/cheerfy/",
-      "crunchbase": "https://crunchbase.com/organization/cheerz#/entity"
+      "crunchbase": "https://crunchbase.com/organization/cheerz"
     },
     "extra": {
       "city": "London",
@@ -15030,7 +15046,7 @@
       "linkedin": "https://linkedin.com/company/zzish",
       "twitter": "https://twitter.com/zzishcom",
       "facebook": "https://facebook.com/Quizalize/",
-      "crunchbase": "https://crunchbase.com/organization/zzish#/entity"
+      "crunchbase": "https://crunchbase.com/organization/zzish"
     },
     "extra": {
       "city": "London",
@@ -15435,7 +15451,7 @@
       "linkedin": "https://linkedin.com/company/kelahealth",
       "twitter": "https://twitter.com/kelahealth",
       "facebook": "https://facebook.com/k%C4%93lahealth-104417834782451/",
-      "crunchbase": "https://crunchbase.com/organization/k%C4%93lahealth#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/k%C4%93lahealth"
     },
     "extra": {
       "city": "San Francisco",
@@ -16201,7 +16217,7 @@
       "linkedin": "https://linkedin.com/company/voycai",
       "twitter": "https://twitter.com/voyc_ai",
       "facebook": "https://facebook.com/voycai-280510892827223/",
-      "crunchbase": "https://crunchbase.com/organization/voyc-ai#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/voyc-ai"
     },
     "extra": {
       "city": "Cape Town",
@@ -16383,7 +16399,7 @@
       "linkedin": "https://linkedin.com/company/18297525",
       "twitter": "https://twitter.com/letsenhance_io",
       "facebook": "https://facebook.com/letsenhance/",
-      "crunchbase": "https://crunchbase.com/organization/let-s-enhance#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/let-s-enhance"
     },
     "extra": {
       "city": "Kyiv",
@@ -17450,7 +17466,7 @@
       "linkedin": "https://linkedin.com/company/rephrase-ai",
       "twitter": "https://twitter.com/rephrase_ai",
       "facebook": "https://facebook.com/rephraseai",
-      "crunchbase": "https://crunchbase.com/organization/rephrase#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/rephrase"
     },
     "extra": {
       "city": "Mumbai",
@@ -18498,7 +18514,7 @@
       "linkedin": "https://linkedin.com/company/27232417",
       "twitter": "https://twitter.com/pandiuminc",
       "facebook": "https://facebook.com/pandiuminc/",
-      "crunchbase": "https://crunchbase.com/organization/pandium#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/pandium"
     },
     "extra": {
       "city": "New York City",
@@ -21298,7 +21314,7 @@
       "linkedin": "https://linkedin.com/company/daitum",
       "twitter": "https://twitter.com/DaitumAnalytics",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/daitum#/entity"
+      "crunchbase": "https://crunchbase.com/organization/daitum"
     },
     "extra": {
       "city": "Adelaide",
@@ -24846,7 +24862,7 @@
       "linkedin": "https://linkedin.com/company/icm-hub",
       "twitter": "https://twitter.com/icmhub",
       "facebook": "https://facebook.com/icmhub",
-      "crunchbase": "https://crunchbase.com/organization/icm-hub#/entity"
+      "crunchbase": "https://crunchbase.com/organization/icm-hub"
     },
     "extra": {
       "city": "New York City",
@@ -25245,7 +25261,7 @@
       "linkedin": "https://linkedin.com/company/orderlyhealth",
       "twitter": "https://twitter.com/orderlyhealth",
       "facebook": "https://facebook.com/OrderlyHealth/",
-      "crunchbase": "https://crunchbase.com/organization/orderly-health#/entity"
+      "crunchbase": "https://crunchbase.com/organization/orderly-health"
     },
     "extra": {
       "city": "Denver",
@@ -25394,7 +25410,7 @@
       "linkedin": "https://linkedin.com/company/justsnapapp",
       "twitter": "https://twitter.com/justsnapapp",
       "facebook": "https://facebook.com/JustSnapapp/",
-      "crunchbase": "https://crunchbase.com/organization/justsnap#/entity"
+      "crunchbase": "https://crunchbase.com/organization/justsnap"
     },
     "extra": {
       "city": "Berlin",
@@ -26496,7 +26512,7 @@
       "linkedin": "https://www.linkedin.com/company/terramanta",
       "twitter": "https://twitter.com/TerraManta",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/terramanta#/entity",
+      "crunchbase": "https://crunchbase.com/organization/terramanta",
       "person": "https://linkedin.com/in/leonkotovich"
     },
     "extra": {
@@ -36920,7 +36936,7 @@
       "linkedin": "https://linkedin.com/company/squareplan",
       "twitter": "https://twitter.com/TheSquarePlan",
       "facebook": "https://facebook.com/askneoio-109334314146691/",
-      "crunchbase": "https://crunchbase.com/organization/askneo-io#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/askneo-io"
     },
     "extra": {
       "city": "New York City",
@@ -37507,7 +37523,7 @@
       "linkedin": "https://linkedin.com/company/grit-virtual",
       "twitter": "https://twitter.com/gritvirtual",
       "facebook": "https://facebook.com/gritvirtual/",
-      "crunchbase": "https://crunchbase.com/organization/grit-virtual-inc#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/grit-virtual-inc"
     },
     "extra": {
       "city": "Wichita",
@@ -38399,7 +38415,7 @@
       "linkedin": "https://linkedin.com/company/etalyc",
       "twitter": "",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/etalyc#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/etalyc"
     },
     "extra": {
       "city": "Ames",
@@ -38892,7 +38908,7 @@
       "linkedin": "https://linkedin.com/company/versus-llc",
       "twitter": "https://twitter.com/enter5ive",
       "facebook": "https://facebook.com/VersusforAfrica",
-      "crunchbase": "https://crunchbase.com/organization/enterfive-versus#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/enterfive-versus"
     },
     "extra": {
       "city": "Lagos",
@@ -44823,7 +44839,7 @@
       "linkedin": "https://linkedin.com/company/rootine",
       "twitter": "https://twitter.com/rootinevitamins",
       "facebook": "https://facebook.com/rootine.co",
-      "crunchbase": "https://crunchbase.com/organization/rootine#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/rootine"
     },
     "extra": {
       "city": "Nashville",
@@ -46584,7 +46600,7 @@
       "linkedin": "https://linkedin.com/company/13179762",
       "twitter": "https://twitter.com/Trapica_labs",
       "facebook": "https://facebook.com/trapica-992322914168590",
-      "crunchbase": "https://crunchbase.com/organization/trapica-labs#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/trapica-labs"
     },
     "extra": {
       "city": "New York City",
@@ -50372,7 +50388,7 @@
       "linkedin": "https://linkedin.com/company/cangrade",
       "twitter": "https://twitter.com/cangrade",
       "facebook": "https://facebook.com/Cangrade",
-      "crunchbase": "https://crunchbase.com/organization/cangrade#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/cangrade"
     },
     "extra": {
       "city": "Cambridge",
@@ -55649,7 +55665,12 @@
     },
     "id": "techstars-atlas-ai",
     "country": "United Kingdom",
-    "alsoIn": []
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-atlas-ai"
+    ]
   },
   {
     "source": "techstars",
@@ -56581,7 +56602,7 @@
       "linkedin": "https://linkedin.com/company/stan-group-inc.",
       "twitter": "https://twitter.com/GenerableHQ",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/generable#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/generable"
     },
     "extra": {
       "city": "New York City",
@@ -57324,7 +57345,7 @@
       "linkedin": "https://linkedin.com/company/zighra",
       "twitter": "https://twitter.com/zfraudshield",
       "facebook": "https://facebook.com/ZwypeLock/",
-      "crunchbase": "https://crunchbase.com/organization/zighra#/entity"
+      "crunchbase": "https://crunchbase.com/organization/zighra"
     },
     "extra": {
       "city": "Ottawa",
@@ -57367,7 +57388,7 @@
       "linkedin": "https://linkedin.com/company/mark-labs",
       "twitter": "https://twitter.com/marklabs_",
       "facebook": "https://facebook.com/themarkmovement",
-      "crunchbase": "https://crunchbase.com/organization/mark-labs#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/mark-labs"
     },
     "extra": {
       "city": "Washington",
@@ -60859,7 +60880,7 @@
       "linkedin": "https://linkedin.com/company/17971114",
       "twitter": "https://twitter.com/buildsimhub",
       "facebook": "https://facebook.com/buildsim360/",
-      "crunchbase": "https://crunchbase.com/organization/buildsimhub#/entity"
+      "crunchbase": "https://crunchbase.com/organization/buildsimhub"
     },
     "extra": {
       "city": "Wexford",
@@ -61082,7 +61103,7 @@
       "linkedin": "https://linkedin.com/company/polski-standard-p%C5%82atno%C5%9Bci---polish-payments-standard",
       "twitter": "https://twitter.com/blikio",
       "facebook": "https://facebook.com/blik.io/",
-      "crunchbase": "https://crunchbase.com/organization/blik#/"
+      "crunchbase": "https://crunchbase.com/organization/blik"
     },
     "extra": {
       "city": "Munich",
@@ -63128,7 +63149,7 @@
       "linkedin": "https://linkedin.com/company/10442451",
       "twitter": "https://twitter.com/Toneboard_com",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/toneboard#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/toneboard"
     },
     "extra": {
       "city": "Riga",
@@ -63387,7 +63408,7 @@
       "linkedin": "https://linkedin.com/company/tallysticks",
       "twitter": "https://twitter.com/TallysticksIO",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/tallysticks#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/tallysticks"
     },
     "extra": {
       "city": "London",
@@ -63840,7 +63861,7 @@
       "linkedin": "https://linkedin.com/company/spliqs-intelligent-media",
       "twitter": "https://twitter.com/spliqs_ai",
       "facebook": "https://facebook.com/Spliqs-Inteligent-Media-104816157534274",
-      "crunchbase": "https://crunchbase.com/organization/spliqs-intelligent-media#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/spliqs-intelligent-media"
     },
     "extra": {
       "city": "Vancouver",
@@ -64134,7 +64155,7 @@
       "linkedin": "https://linkedin.com/company/11042943",
       "twitter": "https://twitter.com/sommitapp",
       "facebook": "https://facebook.com/sommitapp/",
-      "crunchbase": "https://crunchbase.com/organization/somm-it#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/somm-it"
     },
     "extra": {
       "city": "Bordeaux",
@@ -64208,7 +64229,7 @@
       "linkedin": "https://linkedin.com/company/softcube-inc",
       "twitter": "https://twitter.com/Softcube_video",
       "facebook": "https://facebook.com/softcube.video/",
-      "crunchbase": "https://crunchbase.com/organization/softcube#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/softcube"
     },
     "extra": {
       "city": "New York City",
@@ -65009,7 +65030,7 @@
       "linkedin": "https://linkedin.com/company/savitude",
       "twitter": "https://twitter.com/SavitudeAI",
       "facebook": "https://facebook.com/savitudewomen/",
-      "crunchbase": "https://crunchbase.com/organization/savitude-inc#/entity"
+      "crunchbase": "https://crunchbase.com/organization/savitude-inc"
     },
     "extra": {
       "city": "Palo Alto",
@@ -65585,7 +65606,7 @@
       "linkedin": "https://linkedin.com/company/recotap",
       "twitter": "https://twitter.com/recotap",
       "facebook": "https://facebook.com/recotap/",
-      "crunchbase": "https://crunchbase.com/organization/recotap#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/recotap"
     },
     "extra": {
       "city": "Bengaluru",
@@ -66957,7 +66978,7 @@
       "linkedin": "https://linkedin.com/company/omaiven-health",
       "twitter": "https://twitter.com/omaivenhealth",
       "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/omaiven-health#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/omaiven-health"
     },
     "extra": {
       "city": "Austin",
@@ -68719,7 +68740,7 @@
       "linkedin": "https://linkedin.com/company/konolabs-inc-",
       "twitter": "https://twitter.com/officialkono",
       "facebook": "https://facebook.com/officialkono",
-      "crunchbase": "https://crunchbase.com/organization/konolabs-inc-#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/konolabs-inc-"
     },
     "extra": {
       "city": "San Francisco",
@@ -68943,7 +68964,7 @@
       "linkedin": "https://linkedin.com/company/joonkorecruitmentsoftware",
       "twitter": "https://twitter.com/joonkoHQ",
       "facebook": "https://facebook.com/JoonkoHQ/",
-      "crunchbase": "https://crunchbase.com/organization/joonko#/entity"
+      "crunchbase": "https://crunchbase.com/organization/joonko"
     },
     "extra": {
       "city": "Birmingham",
@@ -69498,7 +69519,7 @@
       "linkedin": "https://linkedin.com/company/herospace-app",
       "twitter": "https://twitter.com/HEROappit",
       "facebook": "https://facebook.com/hero-app-1533884693518832",
-      "crunchbase": "https://crunchbase.com/organization/hero-4#/entity"
+      "crunchbase": "https://crunchbase.com/organization/hero-4"
     },
     "extra": {
       "city": "Austin",
@@ -69911,7 +69932,7 @@
       "linkedin": "https://linkedin.com/company/nanotechgalaxy-inc",
       "twitter": "https://twitter.com/AIgalaxy",
       "facebook": "https://facebook.com/pg/nanotechgalaxy/",
-      "crunchbase": "https://crunchbase.com/organization/nanotechgalaxy#/entity"
+      "crunchbase": "https://crunchbase.com/organization/nanotechgalaxy"
     },
     "extra": {
       "city": "Cambridge",

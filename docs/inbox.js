@@ -5,7 +5,7 @@
 // while the inbox has focus, so they never get in the way of typing.
 
 window.Inbox = (() => {
-  const { h, marks, fmt, euros, joined, safeUrl } = window.UI;
+  const { h, marks, fmt, paid, joined, safeUrl } = window.UI;
   const M = window.ThesisMatch;
   const STEP = 50; // rows drawn at a time, more as you scroll
   const FIT = { strong: "Strong fit", good: "Good fit", possible: "Possible fit" };
@@ -86,7 +86,7 @@ window.Inbox = (() => {
       const saved = marks.has("saved", c.id);
       const tags = [fit && FIT[fit.fit], c.isHiring && "Hiring"].filter(Boolean);
       // The last round says more than the year of its accelerator.
-      const raised = last && [euros(last.amountEur) || last.stage || "Raised", fmt(last.date, { day: undefined })].join(", ");
+      const raised = last && [paid(last) || last.stage || "Raised", fmt(last.date, { day: undefined })].join(", ");
       const why = last && last.date >= hooks.recent() ? null : window.StartupFind.reason(c); // a round of these weeks says more
       const when = why ? why.text : raised || (hooks.isNew(c) ? `New, ${joined(c)}` : joined(c));
       const b = h("button", { type: "button", class: `mail${saved ? " is-saved" : ""}`, "aria-current": c === current ? "true" : null, dataset: { id: c.id } },

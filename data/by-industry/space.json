@@ -647,7 +647,7 @@
       "linkedin": "https://linkedin.com/company/atomosspace",
       "twitter": "https://twitter.com/AtomosSpace",
       "facebook": "https://facebook.com/AtomosSpace",
-      "crunchbase": "https://crunchbase.com/organization/atomos-nuclear-and-space#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/atomos-nuclear-and-space"
     },
     "extra": {
       "country": ""
@@ -700,10 +700,14 @@
     },
     "id": "cdl-benchmark-space-systems",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "sbir"
+    ],
+    "sameAs": [
+      "sbir-benchmark-space-systems"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "cdl",
@@ -1994,7 +1998,7 @@
       "linkedin": "https://linkedin.com/company/18269653",
       "twitter": "https://twitter.com/leoaerospace",
       "facebook": "https://facebook.com/Leo-Aerospace-758267854367519",
-      "crunchbase": "https://crunchbase.com/organization/leo-aerospace#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/leo-aerospace"
     },
     "extra": {
       "country": ""
@@ -2994,7 +2998,7 @@
       "linkedin": "https://linkedin.com/company/pixxelspace",
       "twitter": "https://twitter.com/pixxelspace",
       "facebook": "https://facebook.com/pixxelspace/",
-      "crunchbase": "https://crunchbase.com/organization/pixxel-81c6#section-overview"
+      "crunchbase": "https://crunchbase.com/organization/pixxel-81c6"
     },
     "extra": {
       "country": ""
@@ -3370,7 +3374,27 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@quindar.space"
+    "contactEmail": "info@quindar.space",
+    "rounds": [
+      {
+        "date": "2025-11-19",
+        "stage": "",
+        "amountEur": 15600000,
+        "amountUsd": 18000000,
+        "investors": [],
+        "url": "https://spacenews.com/quindar-raises-18-million-to-scale-satellite-operations-software/",
+        "by": "spacenews.com"
+      },
+      {
+        "date": "2024-01-30",
+        "stage": "Seed",
+        "amountEur": 5190000,
+        "amountUsd": 6000000,
+        "investors": [],
+        "url": "https://payloadspace.com/quindar-raises-6m-seed-extension-and-partners-with-ksat/",
+        "by": "payloadspace.com"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -4031,7 +4055,18 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-04-07",
+        "stage": "Series B",
+        "amountEur": 86500000,
+        "amountUsd": 100000000,
+        "investors": [],
+        "url": "https://www.starfishspace.com/press-release/starfish-space-raises-over-100-million-series-b/",
+        "by": "starfishspace.com"
+      }
+    ]
   },
   {
     "source": "cdl",
@@ -4530,7 +4565,7 @@
         "name": "Kurtis Broda",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/kurtisbroda/",
-        "twitter": "https://twitter.com/kurtis_broda?lang=en",
+        "twitter": "https://twitter.com/kurtis_broda",
         "bio": "Space nerd. Passionate about building tech to help mitigate climate change. Outside of work, I am hiking and bicycling my way through life with my partner.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4e3f08326922e07e932387d90ea65dff55bd1df8.jpg"
       },
@@ -5103,7 +5138,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.6,
+      "times": 2.5,
       "phase": "later"
     }
   },
