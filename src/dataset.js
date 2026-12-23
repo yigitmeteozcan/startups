@@ -566,7 +566,7 @@ function writeDataset(
     projects: readJson(path.join(base, 'projects.json'), []).length,
     launches: readJson(path.join(base, 'launches.json'), []).length,
     indie: readJson(path.join(base, 'indie.json'), []).length,
-    technoparks: (({ companies: list = [], parks = [] }) => ({ count: list.length, parks: parks.length }))(readJson(path.join(base, 'technoparks.json'), {})),
+    technoparks: (({ companies: list = [], parks = [] }) => ({ count: list.filter((c) => !c.mergedInto).length, parks: parks.length }))(readJson(path.join(base, 'technoparks.json'), {})),
     grants: readJson(path.join(base, 'grants.json'), []).length,
     movers: Object.values(readJson(path.join(base, 'movers.json'), {})).filter(Array.isArray).reduce((n, l) => n + l.length, 0),
     milestones: readJson(path.join(base, 'milestones.json'), []).length,

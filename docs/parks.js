@@ -118,7 +118,7 @@
 
   load("technoparks.json").then((data) => {
     parks = new Map(data.parks.map((p) => [p.id, p]));
-    all = data.companies.map((c) => ({ ...c, hay: fold([c.name, c.legalName, c.sector, c.description, c.descriptionOriginal, host(c.website), ...c.parks.flatMap((p) => { const x = parks.get(p); return x ? [x.name, x.city] : []; })].join("\n")) }));
+    all = data.companies.filter((c) => !c.mergedInto).map((c) => ({ ...c, hay: fold([c.name, c.legalName, c.sector, c.description, c.descriptionOriginal, host(c.website), ...c.parks.flatMap((p) => { const x = parks.get(p); return x ? [x.name, x.city] : []; })].join("\n")) }));
     const n = (f) => all.filter(f).length;
     const sectors = [...new Set(all.map((c) => c.sector).filter(Boolean))].map((s) => [s, n((c) => c.sector === s)]).sort((a, b) => b[1] - a[1]);
     $("park").append(...data.parks.map((p) => h("option", { value: p.id }, `${p.name} (${n((c) => c.parks.includes(p.id)).toLocaleString("en")})`)));

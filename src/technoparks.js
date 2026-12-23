@@ -15,6 +15,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const tls = require('tls');
 const { fetchWithTimeout } = require('./http');
 const { slugify } = require('./finalize');
 const { decodeHtml } = require('./html');
@@ -59,6 +60,11 @@ Sınırsız Sıfır Yıldırım Kapı Halı Sınır
 Investment Analytics Studio Studios Design Engineering Rituals Entertainment Brain Imaging Pipeline Services Trading Hybrid Capital Consulting Prediction Thing Direct Solution Solutions Innovation Genomics Coatings Certify Media Dynamics
 Interactive Mind Robotics Division Informatics Section Advice United Insight Magic Terminal Intelligence Wizard Bioscience Digital Fire High Life Time Vision Wide Quick Prime Main Massive Mountain International Audio Binary Bigger Begin
 Circle Curiosity Meridian Icon Positive Fruit Inovation Aviation Logistics Marketing Creative Medical Scientific Siemens Ericsson Fujifilm Telesis Technologies Aesthetics Nutrition Mobility Origintec Emobino Avitek Avionic Inside Cosulting Saintadviser Wise Aşı Yapısoft To Of For And The In Kök Ses`.split(/\s+/).map((w) => [bare(w), w])]);
+// Brands the parks write in capitals with an I that could be both, read one by one.
+for (const w of `Actifit Activate Addmiral Adim Advantion Agriancyra Aiatus Aifa Aira Alıcıbul Altai Altify Amani Amazoi Andasis Apifort Appsilon Atomicoat Aviason Avion Ayyazılım Biotafarma Blitz Brainmod Calico Clonify Cobuild Codit Comnify
+Corporation Databil Daylogic Ddosify Dikarte Doria Bioenformatik Ecomcio Essi Fabricate Finsys Genisys Hima Ibase Iccore Icron Ifasturk Ilgares Ilyome Imaginary Worlds Inappto Inarten Incodi Infoart Innobiota Innolab Innology Innovaktif Innovance
+Insparrot Instruments Intralume Intranet Iology Ipos Kidding Box Kion Kıvampro Labs Lidya Lignium Lupinnova Malları Markanız Micronut Mikrozen Omni Optiyou Pointo Poultronics Radiant Cat Rhinovate Rhodin RoT Scoutium Securitas Sezai Simurgh Siro
+SmartICT Smartbid Soilbiom Solarian SonicPDT Spatium Syllion Taiga Tectonics Tekstai Trigon Unigate Verdalink Viarog Vidinsight Virtuson Visight Vivo Zylicon Action Pulsetronics Vakfı Yapımcılık Parkı Tarla.io JeoIT`.split(/\s+/)) if (!KNOWN.has(bare(w))) KNOWN.set(bare(w), w);
 // "COILTECH", "DEEPWISE": an English or made-up name, so its I is an i. It shows by
 // letters Turkish does not have, or by an E beside the I, where a Turkish ı never
 // stands. Any other is left as it is written: ALTAI, IOLOGY.
@@ -95,8 +101,12 @@ function withoutForm(legal) {
 }
 // Words that say nothing alone, even where they are the whole web address.
 const PLAIN = new Set('game kod true feel hesap performans sistematik parola grup modulo analitik proven monitor tiramisu parenting botas forte porto'.split(' '));
+// "Türkiye Zeka Vakfı İktisadi İşletmesi": a foundation, not a firm called Türkiye Zeka.
+const BODY = /^(vakfi|dernegi|birligi|kooperatifi|sermaye)$/;
 function shortName(legal, website = '') {
   const full = withoutForm(legal).replace(/\. ?(Net|Com)\b/g, (m, w) => `.${w.toLowerCase()}`); // "Türkticaret. Net"
+  const body = full.split(' ').findIndex((w, i, l) => i > 1 && (BODY.test(bare(w)) || (/^ofisi$/.test(bare(w)) && /^transfer$/.test(bare(l[i - 1])))));
+  if (body > 0) return readable(full.split(' ').slice(0, body + 1).join(' '));
   const words = full.split(' ');
   const does = (w) => WORKS.has(bare(w)) || /^\p{L}{2,6}\.$/u.test(w) || isForm(w);
   const site = /\.edu\./.test(domainOf(website)) ? '' : bare(domainOf(website).split('.')[0]); // a university's page is not the firm's name
@@ -131,7 +141,7 @@ function withoutPeople(legal) {
   let words = text.split(' ');
   const owner = isName(words[0]);
   if (words.length <= 4 && isName(words[0]) && !words.some((w, i) => i && (WORKS.has(bare(w)) || isForm(w) || /cili|lik/.test(bare(w).slice(-6))))) return words.length > 1 ? '' : text;
-  while (words.length > 3 && isName(words[0]) && !WORKS.has(bare(words[1])) && !isForm(words[1])) words = words.slice(isName(words[1]) && words.length > 4 ? 3 : 2);
+  while (words.length > 3 && !words.slice(2).every((w) => WORKS.has(bare(w)) || isForm(w)) && isName(words[0]) && !WORKS.has(bare(words[1])) && !isForm(words[1])) words = words.slice(isName(words[1]) && words.length > 4 ? 3 : 2);
   // "Tora Yazılım", out of all the partners' names around it.
   if (OWNERS.test(plain(text))) {
     const at = words.findIndex((w, i) => i && WORKS.has(bare(w)));
@@ -140,6 +150,8 @@ function withoutPeople(legal) {
     while (end < words.length && (WORKS.has(bare(words[end])) || bare(words[end]) === 've')) end++;
     return words.slice(owner ? at - 1 : 0, end).join(' ').replace(/\s+ve$/i, '');
   }
+  // A person who trades under their own name: "Can Yılmaz Yazılım", without any legal form.
+  if (words.length >= 3 && isName(words[0]) && !words.some(isForm) && !WORKS.has(bare(words[1])) && WORKS.has(bare(words[2]))) return '';
   if (words.length === 3 && isName(words[1]) && !words.some((w) => WORKS.has(bare(w)) || isForm(w))) return words[0];
   return words.join(' ');
 }
@@ -179,13 +191,15 @@ function siteOf(value) {
   let u;
   try { u = new URL(/^https?:\/\//i.test(text) ? text : `https://${text}`); } catch (_) { return ''; }
   const host = u.hostname.replace(/^www\./, '').toLowerCase();
-  if (!/^https?:$/.test(u.protocol) || u.username || !/\.[a-z]{2,}$/.test(host) || SHARED_HOSTS.has(host) || /teknopark|teknokent|bilisimvadisi/.test(host)) return '';
+  if (!/^https?:$/.test(u.protocol) || u.username || !/\.[a-z]{2,}$/.test(host) || SHARED_HOSTS.has(host) || /teknopark|teknokent|bilisimvadisi|cyberpark/.test(host)) return '';
   return `${u.protocol}//${u.hostname}${u.pathname === '/' ? '' : u.pathname}`;
 }
 
 // ── The lists ─────────────────────────────────────────────────────────────────
 const all = (re, html) => [...String(html).matchAll(re)];
 const parse = {
+  // "Bilkent Üniversitesi (NANOTAM)": the university itself. Its firm stands there too.
+  bilkent: (html) => all(/<a(?: href="([^"]*)")? target="_blank">\s*<div class="e-bulletin-image-box[\s\S]*?<h3 class="title"[^>]*>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/g, html).map((m) => ({ legal: clean(m[2]), site: m[1], sector: m[3] })).filter((c) => !/^Bİ?LKENT ÜNİVERSİTESİ/i.test(c.legal)),
   odtu: (json) => JSON.parse(json).map((c) => ({ legal: c.name, site: c.url })),
   ytu: (html) => all(/<a href="([^"]*)"[^>]*>\s*<div class="service-block_six-inner">[\s\S]*?service-block_six-text">([\s\S]*?)<\/div>/g, html).map((m) => ({ legal: m[2], site: m[1] })),
   bilisim: (html) => all(/<div class="ndr-grid-item"[^>]*>\s*(?:<a class="firma_link" href="([^"]*)"[^>]*>)?[\s\S]*?<h3>([\s\S]*?)<\/h3>/g, html).map((m) => ({ legal: m[2], site: m[1] })),
@@ -247,6 +261,7 @@ async function lists(urls, get, read) {
 
 const PARKS = [
   { id: 'odtu', name: 'ODTÜ Teknokent', city: 'Ankara', url: 'https://odtuteknokent.com.tr/tr/firmalar/tum-firmalar.php', read: async (get) => parse.odtu(await get('https://odtuteknokent.com.tr/assets/data/companies.json')) },
+  { id: 'bilkent', name: 'Bilkent CYBERPARK', city: 'Ankara', url: 'https://www.cyberpark.com.tr/firma-arsiv', read: (get) => pages(get, (n) => `https://www.cyberpark.com.tr/firma-arsiv${n ? `/${n + 1}` : ''}`, parse.bilkent) },
   { id: 'ytu', name: 'Yıldız Teknopark', city: 'Istanbul', url: 'https://www.yildizteknopark.com.tr/firmalarimiz', read: (get) => pages(get, (n) => `https://www.yildizteknopark.com.tr/firmalarimiz${n ? `?per_page=${n * 36}` : ''}`, parse.ytu) },
   { id: 'bilisim-kocaeli', name: 'Bilişim Vadisi Kocaeli', city: 'Kocaeli', url: 'https://bilisimvadisi.com.tr/hakkimizda/firmalar/kocaeli/', read: async (get) => parse.bilisim(await get('https://bilisimvadisi.com.tr/hakkimizda/firmalar/kocaeli/')) },
   { id: 'bilisim-istanbul', name: 'Bilişim Vadisi İstanbul', city: 'Istanbul', url: 'https://bilisimvadisi.com.tr/hakkimizda/firmalar/istanbul/', read: async (get) => parse.bilisim(await get('https://bilisimvadisi.com.tr/hakkimizda/firmalar/istanbul/')) },
@@ -265,6 +280,14 @@ const PARKS = [
   // robots.txt asks to leave out two of its companies.
   { id: 'ulutek', name: 'Ulutek Teknopark', city: 'Bursa', url: 'https://ulutekpartnerim.com/firmalar', read: async (get) => (await pages(get, (n) => `https://ulutekpartnerim.com/firmalar${n ? `?page=${n + 1}` : ''}`, parse.ulutek)).filter((c) => !/\/firma\/(butad-teknoloji|teknosab-lojistik)/.test(c.page)), page: (c) => c.page, detail: parse.ulutekPage },
 ];
+
+// The server of CYBERPARK forgets to send the certificate between its own and the
+// trusted root. Browsers fetch it themselves, Node doesn't, so it is kept here
+// (public, by Sectigo, until 2036). The check itself stays complete.
+function addMissingLink() {
+  if (!tls.setDefaultCACertificates) return;
+  tls.setDefaultCACertificates([...tls.getCACertificates('default'), fs.readFileSync(path.join(__dirname, 'data', 'sectigo-dv-r36.pem'), 'utf8')]);
+}
 
 // Page after page until one brings nothing new.
 async function pages(get, urlOf, read, max = 60) {
@@ -291,7 +314,9 @@ function entry(parkId, raw, seenAt) {
   const sector = sectorOf(clean(raw.sector));
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
-const longKey = (c) => bare(withoutForm(c.legalName));
+// One firm, written in ways no rule would join.
+const SAME_FIRM = { tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul' };
+const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {
   const byLong = new Map(), byDomain = new Map(), byName = new Map();
@@ -303,12 +328,15 @@ function finder(list) {
   };
   list.forEach(add);
   // `apart`: another line of the same park is another firm, unless it has the same name.
-  // One park writes the registered name, another just "Milsoft".
+  // One park writes the registered name, another just "Milsoft". A short word ("Orka")
+  // is the name of more than one firm.
   const brandOnly = (c) => longKey(c) === bare(c.name);
-  const find = (e, apart) => byLong.get(longKey(e)) || (byName.get(bare(e.name)) || []).find((c) => brandOnly(c) !== brandOnly(e)) || (byDomain.get(domainOf(e.website)) || []).find((c) => firstWord(c) === firstWord(e) && !(apart && c.parks.some((p) => e.parks.includes(p))));
+  const sameBrand = (e) => (bare(e.name).length > 5 ? byName.get(bare(e.name)) || [] : []).find((c) => brandOnly(c) !== brandOnly(e));
+  const find = (e, apart) => byLong.get(longKey(e)) || sameBrand(e) || (byDomain.get(domainOf(e.website)) || []).find((c) => firstWord(c) === firstWord(e) && !(apart && c.parks.some((p) => e.parks.includes(p))));
   return { add, find };
 }
 function merge(a, b) {
+  if (!a.website && b.website && b.name && bare(a.name).startsWith(bare(b.name))) a.name = b.name; // its website shortened it
   for (const k of ['website', 'founded', 'team']) if (!a[k] && b[k]) a[k] = b[k];
   if (b.sector && (!a.sector || (a.sectorFrom === 'name' && b.sectorFrom === 'park'))) { a.sector = b.sector; a.sectorFrom = b.sectorFrom; }
   if (longKey(b).length > longKey(a).length) a.legalName = b.legalName;
@@ -349,8 +377,9 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
   const before = readJson(file, { parks: [], companies: [] });
   const today = day(now);
   if (!force && before.checkedAt && Date.parse(today) - Date.parse(before.checkedAt) < DAYS * 86400000) return before;
+  if (fetchFn === fetchWithTimeout) addMissingLink();
   const old = new Map(before.companies.map((c) => [c.id, c]));
-  const earlier = finder(before.companies);
+  const earlier = finder(before.companies.filter((c) => !c.mergedInto));
   const pause = () => new Promise((r) => setTimeout(r, wait));
   const get = async (url, form) => {
     const res = await fetchFn(url, form ? { method: 'POST', body: new URLSearchParams(form), headers: HEADERS } : { headers: HEADERS });
@@ -362,7 +391,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
 
   const kept = new Set();
   const read = await Promise.all(parks.map(async (park) => {
-    const had = before.companies.filter((c) => c.parks.includes(park.id));
+    const had = before.companies.filter((c) => c.parks.includes(park.id) && !c.mergedInto && !c.leftAt);
     try {
       const list = (await park.read(get)).filter((c) => clean(c.legal));
       if (list.length < Math.max(5, had.length / 2)) throw new Error(`only ${list.length} companies, ${had.length} before`);
@@ -373,6 +402,8 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
         if (!e) continue;
         const known = earlier.find(e);
         if (park.detail && known) merge(e, { ...known, parks: [], incubator: false });
+        // The website we know from before shortens the name as it did then.
+        if (known && !raw.short) e.name = shortName(e.legalName, e.website || known.website);
         // One page a company, once: new ones, and those another park gave no website for.
         if (park.detail && (!known || (!known.website && !known.parks.includes(park.id))) && left-- > 0) {
           const more = await get(park.page(raw), park.form && park.form(raw)).then(park.detail).catch(() => ({}));
@@ -402,11 +433,19 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
     if (!was) for (let n = 2; taken.has(id) || old.has(id); n++) id = `${id.replace(/-\d+$/, '')}-${n}`;
     taken.add(id);
     const companyId = byDomain.get(domainOf(e.website)) || '';
-    const out = { id, name: e.name, legalName: e.legalName, parks: e.parks, sector: e.sector, sectorFrom: e.sector ? e.sectorFrom : '', website: e.website || (was && was.website) || '', founded: e.founded || (was && was.founded) || null, team: e.team || (was && was.team) || null, incubator: e.incubator, young: false, companyId, addedAt: (was && was.addedAt) || today };
+    // The same letters: how the company itself writes them (AirTies) was found out before.
+    const out = { id, name: was && bare(was.name) === bare(e.name) && !/\p{Lu}{5}/u.test(was.name) ? was.name : e.name, legalName: e.legalName, parks: e.parks, sector: e.sector, sectorFrom: e.sector ? e.sectorFrom : '', website: e.website || (was && was.website) || '', founded: e.founded || (was && was.founded) || null, team: e.team || (was && was.team) || null, incubator: e.incubator, young: false, companyId, addedAt: (was && was.addedAt) || today };
     out.young = Boolean(isYoung(out, now));
     return out;
   });
-  const gone = before.companies.filter((c) => !taken.has(c.id)).map((c) => ({ ...c, leftAt: c.leftAt || today }));
+  // Not gone: two lines that turned out to be one firm. The old id says where it is now.
+  const now1 = finder(list);
+  const gone = before.companies.filter((c) => !taken.has(c.id)).map((c) => {
+    const same = now1.find(c);
+    const into = c.mergedInto || (same && c.parks.every((p) => same.parks.includes(p)) && same.id);
+    if (into) { const { leftAt, ...rest } = c; return { ...rest, mergedInto: into }; }
+    return { ...c, leftAt: c.leftAt || today };
+  });
   const out = {
     checkedAt: today,
     parks: parks.map((p) => ({ id: p.id, name: p.name, city: p.city, country: p.country || 'Turkey', url: p.url, companies: list.filter((c) => c.parks.includes(p.id)).length })),
@@ -419,7 +458,7 @@ async function updateTechnoparks({ rootDir, companies = [], now = new Date(), fe
 
 // For src/websites.js: the same kind of record as a startup, so that the nightly
 // check opens these websites too.
-const asSites = (data) => data.companies.filter((c) => c.website).map((c) => ({ id: c.id, name: c.name, website: c.website, description: '', country: 'Turkey', social: {} }));
+const asSites = (data) => data.companies.filter((c) => c.website && !c.mergedInto).map((c) => ({ id: c.id, name: c.name, website: c.website, description: '', country: 'Turkey', social: {} }));
 
 // The newest funding round of a company: a round in Turkey under the same name.
 // "Apollo" is not "Apollo IOT", and a short name with a generic word cut off
