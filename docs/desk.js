@@ -50,9 +50,20 @@
   // Most of the technoparks are in Turkey: near the front for people there, further back for others.
   const parks = links.findIndex((a) => a.getAttribute("href") === "parks.html");
   if (parks > 2 && window.UI.clock === "Turkey") links.splice(2, 0, ...links.splice(parks, 1));
+  // Fifteen icons at once say nothing to somebody new. The bar starts with these,
+  // the rest is behind "More"; a section somebody has opened stays, as on a Mac.
+  const CORE = ["today.html", "./", "raise.html", "movers.html", "scout.html", "alumni.html", "investors.html", "funding.html", "parks.html"];
+  const KEY = "dock";
+  const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) { return {}; } };
+  const write = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (_) { /* then only for this page */ } };
+  const kept = read(), current = links.find((a) => a.hasAttribute("aria-current"));
+  const opened = Array.isArray(kept.opened) ? kept.opened : [];
+  const now = current && current.getAttribute("href");
+  if (now && !CORE.includes(now) && APPS[now] && !opened.includes(now)) { opened.push(now); write({ ...kept, opened }); }
+  const inDock = (href) => kept.all === true || CORE.includes(href) || opened.includes(href) || !APPS[href];
   const dock = h("nav", { class: "dock", "aria-label": "Sections, as icons" }, links.map((a) => {
     const [label, cls, pic, what] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon(), ""];
-    return h("a", { href: a.getAttribute("href"), class: "app", "aria-current": a.getAttribute("aria-current"), title: what ? `${a.textContent}: ${what}` : a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
+    return h("a", { href: a.getAttribute("href"), class: "app", hidden: inDock(a.getAttribute("href")) ? null : true, "aria-current": a.getAttribute("aria-current"), title: what ? `${a.textContent}: ${what}` : a.textContent }, h("span", { class: `tile tile-${cls}` }, pic), h("span", { class: "app-name" }, label));
   }));
   // Next to the sections, as on a real dock: who makes this.
   dock.append(h("span", { class: "dock-line", "aria-hidden": "true" }), h("a", { class: "app app-pf", "data-full": "", href: "https://cal.com/paperfinch/demo?utm_source=startup-portfolios&utm_medium=dock", target: "_blank", rel: "noopener", "aria-haspopup": "dialog", title: "This is Lite. See what the full Paperfinch does" },
@@ -73,8 +84,17 @@
         const a = links.find((l) => l.getAttribute("href") === href), [, cls, pic, what] = APPS[href];
         return h("a", { class: "in-app", href, "aria-current": a.getAttribute("aria-current") }, h("span", { class: `tile tile-${cls}`, "aria-hidden": "true" }, pic.cloneNode(true)), h("span", {}, h("b", {}, a.textContent), h("small", {}, what)));
       };
+      const whole = h("input", { type: "checkbox" });
+      whole.checked = kept.all === true;
+      whole.addEventListener("change", () => {
+        kept.all = whole.checked;
+        write({ ...kept, opened });
+        for (const a of dock.querySelectorAll("a.app[href]:not(.app-pf)")) a.hidden = !inDock(a.getAttribute("href"));
+        allApp.hidden = kept.all && !small.matches;
+      });
       inside = h("dialog", { class: "pipe inside", "aria-labelledby": "inside-title" }, x, h("h2", { id: "inside-title" }, "What’s inside"),
-        h("div", { class: "in-groups" }, GROUPS.map(([title, list]) => h("section", {}, h("h3", {}, title), list.map(tile)))));
+        h("div", { class: "in-groups" }, GROUPS.map(([title, list]) => h("section", {}, h("h3", {}, title), list.map(tile)))),
+        h("label", { class: "in-all" }, whole, " Show all of them in the bar at the bottom"));
       x.addEventListener("click", () => inside.close());
       inside.addEventListener("click", (e) => { if (e.target === inside || e.target.closest("a")) inside.close(); });
       document.body.append(inside);
@@ -84,10 +104,13 @@
   const allBtn = h("button", { type: "button", class: "mb-all", "aria-haspopup": "dialog" }, "What’s inside");
   allBtn.addEventListener("click", showInside);
   bar.querySelector(".mb-nav").after(allBtn);
-  // On a phone the menu is gone and the row of icons is cut off: all of them behind one, near the front.
-  const allApp = h("button", { type: "button", class: "app app-all", "aria-haspopup": "dialog", title: "What’s inside: every section in one sentence" }, h("span", { class: "tile tile-all" }, icon("M5 5h4.5v4.5H5zM14.5 5H19v4.5h-4.5zM5 14.5h4.5V19H5zM14.5 14.5H19V19h-4.5z")), h("span", { class: "app-name" }, "All"));
+  // On a phone the menu is gone and the row of icons is cut off: there it is near the front.
+  const small = matchMedia("(max-width: 1100px)");
+  const allApp = h("button", { type: "button", class: "app app-all", "aria-haspopup": "dialog", title: "What’s inside: every section in one sentence" }, h("span", { class: "tile tile-all" }, icon("M5 5h4.5v4.5H5zM14.5 5H19v4.5h-4.5zM5 14.5h4.5V19H5zM14.5 14.5H19V19h-4.5z")), h("span", { class: "app-name" }, "More"));
   allApp.addEventListener("click", showInside);
-  dock.children[1].after(allApp);
+  const placeAll = () => { if (small.matches) dock.children[1].after(allApp); else dock.querySelector(".dock-line").before(allApp); allApp.hidden = kept.all === true && !small.matches; };
+  placeAll();
+  small.addEventListener("change", placeAll);
 
   // How much is new about what somebody follows; nothing is loaded for others.
   const todayApp = dock.querySelector('a[href="today.html"]');

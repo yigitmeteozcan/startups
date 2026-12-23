@@ -353,19 +353,18 @@ input::placeholder { color: var(--quiet); }
 .next a:hover { background: rgba(255, 255, 255, .09); }
 .next b { font-weight: 500; overflow: hidden; text-overflow: ellipsis; }
 .next span { font-variant-numeric: tabular-nums; color: #aeb8ff; font-weight: 500; }
-.next i { display: block; width: 26px; height: 5px; background: rgba(255, 255, 255, .17); }
-.next i > i { height: 100%; background: #8593ff; }
 .next > .next-ask { flex: none; border-left: 0; background: var(--accent); font-weight: 500; }
 .next > .next-ask:hover { background: var(--accent-ink); }
 .next small { font-size: 12px; font-weight: 400; opacity: .85; }
 .next > .next-all { flex: none; margin-left: auto; }
 /* As many whole names as fit; the rest waits on a second line nobody sees. */
+.next-list a { flex: 1 0 auto; justify-content: center; }
 .next-list { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; height: 38px; overflow: hidden; }
 .next-list a { height: 38px; }
-.next i, .next span { flex: none; }
+.next span { flex: none; }
 /* On a phone the question stands among the startups, not above them. */
 @media (max-width: 640px) { .hero > .quiz.quiz { display: none; } .list > .quiz { margin: 0; } }
-@media (max-width: 640px) { .next { overflow-x: auto; scrollbar-width: none; } .next a { padding: 0 11px; } .next i { display: none; } .next-list { flex: none; flex-wrap: nowrap; } }
+@media (max-width: 640px) { .next { overflow-x: auto; scrollbar-width: none; } .next a { padding: 0 11px; } .next-list { flex: none; flex-wrap: nowrap; } }
 
 /* One question from the daily game, right on the home page */
 .quiz { display: flex; align-items: center; gap: 14px; min-height: 40px; margin: 0 0 9px; padding: 4px 4px 4px 13px; background: var(--card); border: 1px solid var(--line2); font-size: 14px; }
@@ -1957,9 +1956,10 @@ table.ck { width: 100%; border-collapse: collapse; background: var(--card); bord
 .cn-raw p { margin: 0; color: var(--text2); font-size: 14.5px; }
 
 /* ── What's inside: every section in one sentence ── */
-.app-all { display: none; border: 0; padding: 0; background: none; font: inherit; cursor: pointer; }
+.app[hidden] { display: none; }
+.app-all { border: 0; padding: 0; background: none; font: inherit; cursor: pointer; }
 .tile-all { background: rgba(255, 255, 255, .92); color: var(--accent-ink); }
-@media (max-width: 1100px) { .app-all { display: grid; } }
+.in-all { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 13.5px; color: var(--text2); cursor: pointer; }
 .inside { width: min(1000px, calc(100vw - 24px)); }
 .in-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 22px; margin-top: 14px; }
 .in-groups h3 { margin: 0 0 6px; font-size: 13px; font-weight: 500; color: var(--label); }

@@ -267,10 +267,8 @@
     $("odds").replaceChildren(
       h("a", { class: "next-ask", href: "raise.html?phase=early", title: "Our estimate for startups after a pre-seed or seed round, tested on the past" }, label ? `Next in ${label[1]}?` : "Who raises next?"),
       h("div", { class: "next-list" }, (list || []).map((x) => {
-        const bar = h("i");
-        bar.style.width = `${Math.min(100, x.chance * 3)}%`;
         return h("a", { href: `raise.html?q=${encodeURIComponent(x.company)}`, title: `${x.company}${x.country ? `, ${x.country}` : ""}: ${x.chance}% chance of a new round within six months, ${x.times} times the usual. Our estimate` },
-          h("b", {}, x.company), h("i", { "aria-hidden": "true" }, bar), h("span", {}, `${x.times}× odds`));
+          h("b", {}, x.company), h("span", {}, `${x.times}× odds`));
       })),
       h("a", { class: "next-all", href: `raise.html?${new URLSearchParams({ phase: "early", ...(SECTOR[one] ? { sector: SECTOR[one] } : {}) })}` }, "See all →"));
     $("odds").hidden = !list || !list.length;
