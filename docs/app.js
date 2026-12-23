@@ -65,7 +65,7 @@
   // Ticked startups, with the bar at the bottom.
   const pick = window.Export.picker({
     page: "startups", results: [$("results"), $("inbox")], key: (c) => c.__uid,
-    list: () => filtered, shown: () => shownNow(), shownAs: () => (view === "list" ? "This page" : `The first ${PER_PAGE}`), waiting: () => Boolean(partial), said: (n) => amount(n, passedHidden),
+    list: () => filtered, shown: () => shownNow(), shownAs: () => (view === "list" ? "This page" : `The first ${PER_PAGE}`), waiting: () => Boolean(partial), said: (n) => amountText(n, passedHidden),
     changed: () => { syncPageCheckbox(); updateToolbar(); if (onlyTicked && !selected.size) apply(); },
     actions: [
       { label: "Save", run: () => markAll("saved") },
@@ -277,6 +277,7 @@
 
   let counter = null; // docs/count.js: the number that moves
   const amount = (n, less) => (counter ? counter.amount(n, less) : n.toLocaleString("en"));
+  const amountText = (n, less) => { const x = amount(n, less); return x.textContent ?? x; }; // for a label: the number alone
   function renderStats(s) {
     const startups = s?.startups ?? StartupFind.once(companies).length;
     if (counter) counter.total(startups); else counter = window.StartupCount.make(h, startups);
