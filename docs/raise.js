@@ -19,7 +19,9 @@
   const words = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
   const number = (n) => words[n] || String(n);
 
+  let near = null;
   function apply(keep) {
+    if (near) near.sync();
     if (tab === "new") {
       list = data.justFinished.filter((x) => matches(x, [x.name, x.description, x.program, x.country, x.themes.join(" ")]));
     } else {
@@ -179,6 +181,8 @@
     const n = new Map();
     for (const x of [...d.startups, ...d.justFinished]) if (x.country) n.set(x.country, (n.get(x.country) || 0) + 1);
     $("country").append(...[...n.keys()].sort().map((c) => h("option", { value: c }, c)));
+    near = window.UI.nearButton($("country"), (c) => data.startups.filter((x) => x.country === c).length);
+    $("picks").querySelector("b").after(near);
     readUrl();
     apply(true);
     how();

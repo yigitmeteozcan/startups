@@ -255,19 +255,38 @@ window.UI = (() => {
     Georgia: "Tbilisi", Armenia: "Yerevan", "United Arab Emirates": "Dubai", "Saudi Arabia": "Riyadh", Kuwait: "Kuwait", Bahrain: "Bahrain",
     Jordan: "Amman", Lebanon: "Beirut", Egypt: "Cairo", Morocco: "Casablanca", Nigeria: "Lagos", Kenya: "Nairobi",
     Ghana: "Accra", "South Africa": "Johannesburg", Uganda: "Kampala", Tanzania: "Dar_es_Salaam", Ethiopia: "Addis_Ababa", Cameroon: "Douala",
-    Senegal: "Dakar", Australia: "Sydney Melbourne Brisbane Perth Adelaide Hobart Darwin", "New Zealand": "Auckland",
+    Senegal: "Dakar", Rwanda: "Kigali", Zambia: "Lusaka", Zimbabwe: "Harare", "Ivory Coast": "Abidjan", Tunisia: "Tunis", Algeria: "Algiers", Qatar: "Qatar", Oman: "Muscat", Iraq: "Baghdad", Iran: "Tehran", "Sri Lanka": "Colombo", Nepal: "Kathmandu Katmandu",
+    Cambodia: "Phnom_Penh", Myanmar: "Yangon Rangoon", Tajikistan: "Dushanbe", Belarus: "Minsk", Moldova: "Chisinau", "North Macedonia": "Skopje", "Bosnia and Herzegovina": "Sarajevo", Albania: "Tirane", Montenegro: "Podgorica", Russia: "Moscow Samara Yekaterinburg Novosibirsk",
+    "Costa Rica": "Costa_Rica", Guatemala: "Guatemala", "Dominican Republic": "Santo_Domingo", "El Salvador": "El_Salvador", Bolivia: "La_Paz", Paraguay: "Asuncion", Venezuela: "Caracas", Australia: "Sydney Melbourne Brisbane Perth Adelaide Hobart Darwin", "New Zealand": "Auckland",
   }).flatMap(([country, cities]) => cities.split(" ").map((city) => [city, country])));
-  const clock = (() => { try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; return z === "Turkey" ? z : ZONES[z.split("/").pop()] || ""; } catch (_) { return ""; } })();
+  const clock = (() => { try { const z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; return z === "Turkey" ? z : ZONES[z.split("/").pop()] || spoken(); } catch (_) { return ""; } })();
+  // A clock that names no country (UTC): then the region of the browser's language,
+  // "tr-TR". Not "en-US", which half the world has.
+  function spoken() {
+    const code = (navigator.languages || [navigator.language]).map((l) => (/^\w{2,3}-(?:\w{4}-)?([A-Z]{2})$/.exec(l) || [])[1]).find((c) => c && c !== "US");
+    const name = code ? new Intl.DisplayNames(["en"], { type: "region", fallback: "none" }).of(code) || "" : "";
+    return { "Türkiye": "Turkey", "Hong Kong SAR China": "Hong Kong", "Myanmar (Burma)": "Myanmar", "Côte d’Ivoire": "Ivory Coast", "Bosnia & Herzegovina": "Bosnia and Herzegovina" }[name] || name;
+  }
 
   const PICKED = "startups:country";
   const picked = (() => { try { return localStorage.getItem(PICKED) || ""; } catch (_) { return ""; } })();
   const here = picked || clock;
-  const pickCountry = (c) => { try { localStorage.setItem(PICKED, c); } catch (_) { /* for this page only */ } };
+  const pickCountry = (c) => { try { localStorage.setItem(PICKED, c); } catch (_) { /* for this page only */ } dispatchEvent(new CustomEvent("country", { detail: c })); };
 
   // Who just raised where (docs/near.json, next to the pages), read once a page.
   let nearby = null;
   const everywhere = () => (nearby = nearby || fetch("near.json").then((r) => r.json()).catch(() => ({})));
   const near = () => (here ? everywhere().then((all) => all[here] || null) : Promise.resolve(null));
+
+  // "In Turkey 32": the visitor's own country, one tap away, on a page that can be
+  // filtered by country. Follows the list of countries when that is changed.
+  function nearButton(select, count) {
+    const country = here, n = country ? count(country) : 0;
+    const b = h("button", { type: "button", class: "toggle near-btn", hidden: !n, "aria-pressed": "false" }, `In ${country} `, h("small", {}, n.toLocaleString("en")));
+    b.sync = () => b.setAttribute("aria-pressed", String(select.value === country));
+    b.addEventListener("click", () => { select.value = select.value === country ? "" : country; select.dispatchEvent(new Event("change")); });
+    return b;
+  }
 
   // Lower case without accents, so "istanbul" finds "İstanbul".
   const fold = (s) => String(s || "").replace(/ı/g, "i").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -351,5 +370,5 @@ window.UI = (() => {
     el.replaceChildren(btn("← Prev", page - 1, page === 0), h("span", { class: "page-of" }, `Page ${page + 1} of ${pages.toLocaleString("en")}`), btn("Next →", page + 1, page >= pages - 1));
   }
 
-  return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, picked, clock, pickCountry, everywhere, near, SITE, DAY };
+  return { $, h, safeUrl, extLink, getJson, euros, joined, at, iso, fmt, ago, today, daysFromToday, download, csv, fold, pager, fitReasons, load, provide, marks, toast, visit, copy, saveButton, email, emailButton, logo, menu, shareMenu, here, nearButton, picked, clock, pickCountry, everywhere, near, SITE, DAY };
 })();

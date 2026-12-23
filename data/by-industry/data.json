@@ -931,8 +931,10 @@
         "stage": "",
         "amountEur": 3800000,
         "investors": [
-          "Angel Investors",
           "New North Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C4651D7D-B64C-4DB3-895A-60AE1BFC3405"
       },
@@ -992,7 +994,9 @@
         "amountEur": 1300000,
         "investors": [
           "Boole Syndicate",
-          "DeepIE Ventures",
+          "DeepIE Ventures"
+        ],
+        "unnamedInvestors": [
           "Existing investors",
           "new investors"
         ],
@@ -2144,9 +2148,11 @@
         "amountEur": 510000,
         "investors": [
           "DEPO Ventures",
-          "industry angels",
           "Startup Wise Guys",
           "Tenity"
+        ],
+        "unnamedInvestors": [
+          "industry angels"
         ],
         "url": "https://funding.tech.eu/deals/39E95D1A-F8C4-432B-8221-70A6C6987958"
       }
@@ -2328,7 +2334,9 @@
         "amountEur": 9000433,
         "investors": [
           "Axon Enterprise",
-          "Munkene AS",
+          "Munkene AS"
+        ],
+        "unnamedInvestors": [
           "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/442C1C26-3A3C-45E9-A5B7-06A3CC3B9F63"
@@ -2594,13 +2602,15 @@
         "amountEur": 55500000,
         "investors": [
           "83North",
-          "Angel Investors",
-          "existing backers",
           "General Catalyst",
           "Innovation Industries",
           "Possible Ventures",
           "Supernova Invest",
           "The Venture Collective"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors",
+          "existing backers"
         ],
         "url": "https://funding.tech.eu/deals/141FB7C6-6843-4CBC-97A7-528F4AB45261"
       },
@@ -3179,7 +3189,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 23,
-      "times": 3.8
+      "times": 3.9
     }
   },
   {
@@ -3670,12 +3680,14 @@
           "Cerebrum DAO",
           "Chemometec",
           "EIC Fund",
-          "Family Offices",
-          "Institutional investors",
           "Kaldbakur",
           "Kerecis",
           "Sanos Group",
           "The Lurie Family Foundation"
+        ],
+        "unnamedInvestors": [
+          "Family Offices",
+          "Institutional investors"
         ],
         "url": "https://funding.tech.eu/deals/BABF3A4D-32E0-4CFD-8DC6-2BF36931E7E8"
       },
@@ -4188,13 +4200,15 @@
           "Cnrs",
           "Defense Innovation Fund (FID)",
           "EIC Fund",
-          "existing shareholders",
           "Innovacom",
           "ISALT",
           "Quantonation",
           "SEALSQ",
           "STMicroelectronics",
           "Supernova Invest"
+        ],
+        "unnamedInvestors": [
+          "existing shareholders"
         ],
         "url": "https://funding.tech.eu/deals/9A4A25C0-5FC0-4768-8C35-AF50CF7E62F8"
       },
@@ -4291,7 +4305,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   },

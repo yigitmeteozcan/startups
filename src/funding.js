@@ -16,6 +16,7 @@
 //
 // Env: FUNDING=0 to skip, FUNDING_LOOKUPS (candidates checked per run).
 
+const { named } = require('./funds');
 const fs = require('fs');
 const path = require('path');
 const { createClient, toRound, country, LimitReached, CREDIT, LICENSE } = require('./sources/techeu');
@@ -95,18 +96,18 @@ function indexPortfolio(companies) {
 function confirm(detail, index) {
   const key = nameKey(detail.name);
   const d = domainOf(detail.website);
-  const named = [...(index.byName.get(key) || [])];
+  const sameName = [...(index.byName.get(key) || [])];
   if (!d || SHARED_HOSTS.has(d)) return '';
-  if (named.includes(d)) return d;
+  if (sameName.includes(d)) return d;
   const alike = [...(index.byLoose.get(looseKey(detail.name)) || [])];
   if (alike.includes(d)) return d;
   const left = [...(index.moved.get(d) || [])].filter((x) => alike.includes(x));
   if (left.length === 1) return left[0];
   const land = country(detail.country);
-  const twins = named.filter((x) => domainLabel(x) === domainLabel(d) && index.byDomain.get(x).some((c) => c.country && c.country === land));
+  const twins = sameName.filter((x) => domainLabel(x) === domainLabel(d) && index.byDomain.get(x).some((c) => c.country && c.country === land));
   if (twins.length === 1) return twins[0];
   // The company moved to another address since.
-  const moved = named.filter((x) => index.byDomain.get(x).some((c) => sameWork(detail, c)));
+  const moved = sameName.filter((x) => index.byDomain.get(x).some((c) => sameWork(detail, c)));
   return moved.length === 1 ? moved[0] : '';
 }
 
@@ -150,7 +151,7 @@ function sameWork(detail, c) {
 }
 
 // The short form stored on each portfolio company (all.json -> `rounds`).
-const slim = (r) => ({ date: r.date, stage: r.stage, amountEur: r.amountEur, investors: r.investors, url: r.url });
+const slim = (r) => ({ date: r.date, stage: r.stage, amountEur: r.amountEur, investors: r.investors, ...(r.unnamedInvestors ? { unnamedInvestors: r.unnamedInvestors } : {}), url: r.url });
 const newestFirst = (a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 
 function detailRounds(detail) {
@@ -161,7 +162,7 @@ function detailRounds(detail) {
       date: String(r.date).slice(0, 10),
       stage: r.stage && r.stage !== 'Other' ? r.stage : '',
       amountEur: r.amountEur > 0 ? Math.round(r.amountEur) : null,
-      investors: (r.investors || []).map((x) => String(x).trim()).filter(Boolean),
+      ...(({ investors, unnamedInvestors }) => ({ investors, ...(unnamedInvestors ? { unnamedInvestors } : {}) }))(named({ investors: r.investors })),
       url: `https://funding.tech.eu/deals/${encodeURIComponent(String(r.id))}`,
     }))
     .sort(newestFirst);
@@ -310,13 +311,19 @@ const FILES = (rootDir) => ({
 // something else, the feed counts again.
 const SEATS = new Map(require('./data/round-seats.json').map((s) => [s.company.toLowerCase(), s]));
 const NORTHERN = /^(belfast|derry|londonderry|lisburn|newry)$/i; // Northern Ireland is in the United Kingdom
-function seated(r) {
+function seated(raw) {
+  const r = named(raw);
   if (r.country === 'Ireland' && NORTHERN.test(r.city)) return { ...r, country: 'United Kingdom', listedCountry: 'Ireland' };
   const s = SEATS.get(String(r.company).toLowerCase());
   return s && r.country === s.listed && (!r.city || r.city === s.city) ? { ...r, country: s.country, city: r.city || s.city, listedCountry: s.listed } : r;
 }
 
-const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => seated({ ...r, country: country(r.country) })), state: readJson(FILES(rootDir).state, emptyState()) });
+// The rounds kept with each startup of ours get the same split.
+function tidyLinked(state) {
+  for (const l of Object.values(state.linked || {})) l.rounds = (l.rounds || []).map(named);
+  return state;
+}
+const loadFunding = (rootDir) => ({ rounds: readJson(FILES(rootDir).rounds, []).map((r) => seated({ ...r, country: country(r.country) })), state: tidyLinked(readJson(FILES(rootDir).state, emptyState())) });
 
 const CSV_COLUMNS = [
   ['Date', (r) => r.date],
@@ -333,6 +340,7 @@ const CSV_COLUMNS = [
   ['Portfolio ID', (r) => (r.portfolio || []).join(', ')],
   ['Link', (r) => r.url],
   ['Source', (r) => r.source],
+  ['Unnamed investors', (r) => (r.unnamedInvestors || []).join(', ')],
 ];
 const csvCell = (v) => {
   let s = String(v ?? '').replace(/\s+/g, ' ').trim();

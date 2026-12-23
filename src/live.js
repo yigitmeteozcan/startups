@@ -24,6 +24,45 @@ function euros(n) {
 // "Turkey" reads fine after "from"; these need "the".
 const from = (c) => (/^(United|Netherlands|Philippines|Bahamas|Czech Republic|Dominican Republic)/.test(c) ? `the ${c}` : c);
 
+const line = (t, max = 96) => (t.length <= max ? t : `${t.slice(0, max).replace(/\s+\S*$/, '')}…`);
+const n = (x) => Number(x).toLocaleString('en-US');
+
+// One line for each kind of news, the same in the list for everybody and in the
+// one for each country.
+const LINE = {
+  round: (r) => ({
+    type: 'round', date: r.date, country: r.country, count: 1,
+    text: `${r.company}${r.country ? ` from ${from(r.country)}` : ''} raised ${[r.amountEur ? euros(r.amountEur) : 'a new round', r.stage && `(${r.stage})`].filter(Boolean).join(' ')}`,
+    url: `funding.html?q=${encodeURIComponent(r.company)}`,
+  }),
+  grant: (g) => ({
+    type: 'grant', date: g.date, country: 'United States', count: 1,
+    text: `${g.company} from ${g.state === 'Washington, D.C.' ? g.state : g.state || 'the United States'} won ${euros(g.amountUsd).replace('€', '$')} from the US government`,
+    url: `funding.html?in=us&q=${encodeURIComponent(g.company)}`,
+  }),
+  event: (e) => ({
+    type: 'event', date: e.deadline || e.start, country: e.country, count: 1,
+    text: e.deadline ? `${e.name}: apply by ${e.deadline}` : `${e.name}${e.city ? ` in ${e.city}` : ' (online)'} starts ${e.start}`,
+    url: `events.html?q=${encodeURIComponent(e.name)}`,
+  }),
+  raise: (x, today) => ({
+    type: 'raise', date: today, country: x.country, count: 1,
+    text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} may raise soon: ${x.times} times the usual chance`,
+    url: `raise.html?q=${encodeURIComponent(x.company)}`,
+  }),
+  health: (x) => ({
+    type: 'health', ...(x.kind === 'fda' ? {} : { label: 'Trial' }), date: x.date, country: x.country, count: 1,
+    text: line(x.kind === 'fda' ? `${x.company}’s ${x.title} is cleared by the FDA` : `${x.company} registered a clinical study: ${x.title}`, 110),
+    url: `startup.html?id=${encodeURIComponent(x.id)}`,
+  }),
+};
+// Hackathons for school pupils are on the events page; no investor waits for them.
+const forSchool = (e) => /high school/i.test(e.audience || '');
+const starred = (x) => ({ id: x.id, country: x.country, text: `${x.company}’s “${x.repo.split('/')[1]}” got ${n(x.gain)} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} ${x.days === 1 ? 'day' : 'days'}`}` });
+const talkedOf = (x) => ({ id: x.id, country: x.country, text: line(`${x.company} on Hacker News, ${n(x.points)} points: ${x.stories[0].title}`) });
+const hires = (x) => ({ id: x.id, country: x.country, text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} started hiring: ${n(x.roles)} open jobs` });
+const mover = (today) => (x) => ({ type: 'mover', date: today, country: '', count: 1, text: x.text, url: `startup.html?id=${encodeURIComponent(x.id)}` });
+
 function buildLive({ companies = [], rounds = [], events = [], launches = [], projects = [], grants = [], raise = null, movers = null, game = null, growth = null, labels = {}, now = new Date() }) {
   const today = day(now);
   const since = day(now.getTime() - DAYS * 86400000);
@@ -60,44 +99,23 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     .filter((r) => r.amountEur || (r.portfolio || []).length)
     .sort((a, b) => ((b.portfolio || []).length > 0) - ((a.portfolio || []).length > 0) || (b.amountEur || 0) - (a.amountEur || 0))
     .slice(0, 10)
-    .map((r) => ({
-      type: 'round',
-      date: r.date,
-      country: r.country,
-      count: 1,
-      text: `${r.company}${r.country ? ` from ${from(r.country)}` : ''} raised ${[r.amountEur ? euros(r.amountEur) : 'a new round', r.stage && `(${r.stage})`].filter(Boolean).join(' ')}`,
-      url: `funding.html?q=${encodeURIComponent(r.company)}`,
-    }));
+    .map(LINE.round);
 
   // US startups with a new grant; the NSF enters them in batches, so two weeks.
   const granted = grants.filter((g) => g.date > day(now.getTime() - 14 * 86400000) && g.date <= today && g.amountUsd)
-    .sort((a, b) => ((b.portfolio || []).length > 0) - ((a.portfolio || []).length > 0) || (a.date < b.date ? 1 : -1)).slice(0, 5).map((g) => ({
-      type: 'grant', date: g.date, country: 'United States', count: 1, text: `${g.company} from ${g.state === 'Washington, D.C.' ? g.state : g.state || 'the United States'} won ${euros(g.amountUsd).replace('€', '$')} from the US government`, url: `funding.html?in=us&q=${encodeURIComponent(g.company)}`,
-    }));
+    .sort((a, b) => ((b.portfolio || []).length > 0) - ((a.portfolio || []).length > 0) || (a.date < b.date ? 1 : -1)).slice(0, 5).map(LINE.grant);
 
   // Deadlines and events that are close.
   const soon = day(now.getTime() + 21 * 86400000);
   const next = events
-    .filter((e) => e.name.length <= 70) // the bar is one line
+    .filter((e) => e.name.length <= 70 && !forSchool(e)) // the bar is one line
     .filter((e) => (e.deadline ? e.deadline >= today && e.deadline <= soon : e.start >= today && e.start <= soon))
     .sort((a, b) => (lastDay(a) < lastDay(b) ? -1 : 1));
   const pick = [...next.filter((e) => e.type !== 'hackathon' && e.type !== 'conference').sort((a, b) => (b.budgetEur || 0) - (a.budgetEur || 0)).slice(0, 4), ...next.filter((e) => e.type === 'hackathon').slice(0, 3), ...next.filter((e) => e.type === 'conference' && e.city).slice(0, 2)];
-  const upcoming = pick.map((e) => ({
-    type: 'event',
-    date: e.deadline || e.start,
-    country: e.country,
-    count: 1,
-    text: e.deadline ? `${e.name}: apply by ${e.deadline}` : `${e.name}${e.city ? ` in ${e.city}` : ' (online)'} starts ${e.start}`,
-    url: `events.html?q=${encodeURIComponent(e.name)}`,
-  }));
+  const upcoming = pick.map(LINE.event);
 
   // Startups with the best odds of a new round, in our own portfolios first.
-  const line = (t, max = 96) => (t.length <= max ? t : `${t.slice(0, max).replace(/\s+\S*$/, '')}…`);
-  const watch = ((raise && raise.startups) || []).filter((x) => x.phase !== 'later').sort((a, b) => b.chance - a.chance).slice(0, 60).sort((a, b) => !!b.id - !!a.id || b.chance - a.chance).slice(0, 7).map((x) => ({
-    type: 'raise', date: today, country: x.country, count: 1,
-    text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} may raise soon: ${x.times} times the usual chance`,
-    url: `raise.html?q=${encodeURIComponent(x.company)}`,
-  }));
+  const watch = ((raise && raise.startups) || []).filter((x) => x.phase !== 'later').sort((a, b) => b.chance - a.chance).slice(0, 60).sort((a, b) => !!b.id - !!a.id || b.chance - a.chance).slice(0, 7).map((x) => LINE.raise(x, today));
   const launched = launches.filter((x) => x.launchedAt > day(now.getTime() - 14 * 86400000) && x.name && x.summary)
     .sort((a, b) => (a.launchedAt < b.launchedAt ? 1 : a.launchedAt > b.launchedAt ? -1 : (b.score || 0) - (a.score || 0))).slice(0, 7).map((x) => ({
       type: 'launch', date: x.launchedAt, country: '', count: 1, text: line(`${x.name}: ${x.summary}`), url: `projects.html?list=launches&q=${encodeURIComponent(x.name)}`,
@@ -108,19 +126,15 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     }));
   // Who is starred, talked about or started hiring this week.
   const M = movers || {};
-  const n = (x) => Number(x).toLocaleString('en-US');
   const turns = (...lists) => Array.from({ length: Math.max(0, ...lists.map((l) => l.length)) }, (_, i) => lists.map((l) => l[i]).filter(Boolean)).flat();
-  const health = (M.health || []).filter((x) => x.date > day(now.getTime() - 30 * 86400000)).slice(0, 5).map((x) => ({
-    type: 'health', date: x.date, country: x.country, count: 1,
-    text: line(x.kind === 'fda' ? `${x.company}’s ${x.title} is cleared by the FDA` : `${x.company} registered a clinical study: ${x.title}`, 110), url: `startup.html?id=${encodeURIComponent(x.id)}`,
-  }));
+  const health = (M.health || []).filter((x) => x.date > day(now.getTime() - 30 * 86400000)).slice(0, 5).map(LINE.health);
   const moving = turns(
-    (M.stars || []).filter((x) => x.gain >= 50).slice(0, 4).map((x) => ({ id: x.id, text: `${x.company}’s “${x.repo.split('/')[1]}” got ${n(x.gain)} GitHub stars ${x.days < 1 ? 'today' : `in ${x.days} ${x.days === 1 ? 'day' : 'days'}`}`, at: 'stars' })),
-    (M.talk || []).filter((x) => x.points >= 40).slice(0, 4).map((x) => ({ id: x.id, text: line(`${x.company} on Hacker News, ${n(x.points)} points: ${x.stories[0].title}`), at: 'talk' })),
-    (M.models || []).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company} is #${x.rank} on Hugging Face’s trending ${x.what}s with ${x.item.split('/')[1]}`), at: 'models' })),
-    (M.downloads || []).filter((x) => x.percent >= 20 && x.week >= 2000).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company}’s “${x.package}” is installed ${x.percent}% more this week on npm`), at: 'downloads' })),
-    (M.hiring || []).filter((x) => x.roles >= 3).slice(0, 4).map((x) => ({ id: x.id, text: `${x.company}${x.country ? ` from ${from(x.country)}` : ''} started hiring: ${n(x.roles)} open jobs`, at: 'hiring' })),
-  ).map((x) => ({ type: 'mover', date: today, country: '', count: 1, text: x.text, url: `startup.html?id=${encodeURIComponent(x.id)}` }));
+    (M.stars || []).filter((x) => x.gain >= 50).slice(0, 4).map(starred),
+    (M.talk || []).filter((x) => x.points >= 40).slice(0, 4).map(talkedOf),
+    (M.models || []).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company} is #${x.rank} on Hugging Face’s trending ${x.what}s with ${x.item.split('/')[1]}`) })),
+    (M.downloads || []).filter((x) => x.percent >= 20 && x.week >= 2000).slice(0, 3).map((x) => ({ id: x.id, text: line(`${x.company}’s “${x.package}” is installed ${x.percent}% more this week on npm`) })),
+    (M.hiring || []).filter((x) => x.roles >= 3).slice(0, 4).map(hires),
+  ).map(mover(today));
   const five = game && game.days && game.days[today];
   const quiz = five ? [{ type: 'play', date: today, country: '', count: 1, text: `${five[1].year}: “${five[1].text}.” Would you have backed it?`, url: 'play.html' }] : [];
 
@@ -156,6 +170,51 @@ function buildLive({ companies = [], rounds = [], events = [], launches = [], pr
     },
     items: items.slice(0, MAX_ITEMS),
   };
+}
+
+// data/live-places.json: the same kinds of news for each country, from a longer
+// time, because a country has less of it than the world. The bar puts the
+// visitor's own country first, then the countries around it (docs/regions.js).
+// Without a time of its own, so an unchanged list is an unchanged file.
+const PLACE_DAYS = 45;
+function buildPlaces({ companies = [], rounds = [], events = [], grants = [], raise = null, movers = null, now = new Date() }) {
+  const today = day(now);
+  const ago = (days) => day(now.getTime() - days * 86400000);
+  const soon = day(now.getTime() + 75 * 86400000);
+  const M = movers || {};
+  const few = (list, max, make) => {
+    const had = new Map();
+    return list.filter((x) => {
+      if (!x.country) return false;
+      had.set(x.country, (had.get(x.country) || 0) + 1);
+      return had.get(x.country) <= max;
+    }).map(make);
+  };
+  const newest = (list, key) => [...list].sort((a, b) => (a[key] < b[key] ? 1 : a[key] > b[key] ? -1 : 0));
+  // "Raised a new round" without a number only where there is little else.
+  const every = oneRoundEach(rounds.filter((r) => r.date > ago(PLACE_DAYS) && r.date <= today)), told = new Map();
+  for (const r of every) if (r.amountEur) told.set(r.country, (told.get(r.country) || 0) + 1);
+  const late = every.filter((r) => r.amountEur || !(told.get(r.country) > 2));
+  // Three of the largest and what came last, not only the banks' loans.
+  const big = few([...late].sort((a, b) => (b.amountEur || 0) - (a.amountEur || 0)), 3, (r) => r);
+  const totals = [...new Set(late.map((r) => r.country).filter(Boolean))].map((country) => {
+    const month = every.filter((r) => r.country === country && r.date > ago(30));
+    const sum = month.reduce((t, r) => t + (r.amountEur || 0), 0);
+    return month.length > 2 && sum ? { type: 'total', label: 'This month', date: today, country, count: month.length, text: `${month.length} rounds in ${from(country)}, ${euros(sum)} raised in 30 days`, url: `funding.html?country=${encodeURIComponent(country)}` } : null;
+  }).filter(Boolean);
+  const items = [
+    ...newest([...new Set([...big, ...few(newest(late, 'date'), 5, (r) => r)])], 'date').map(LINE.round),
+    ...few(newest(companies.filter((c) => c.newSince && c.newSince > ago(PLACE_DAYS) && c.newSince <= today && c.listed !== false), 'newSince'), 4, (c) => ({
+      type: 'added', date: c.newSince, country: c.country, count: 1, text: `${c.name} from ${from(c.country)}${c.description ? `: ${line(c.description, 70)}` : ' added'}`, url: `startup.html?id=${encodeURIComponent(c.id)}`,
+    })),
+    ...totals,
+    ...few(((raise && raise.startups) || []).filter((x) => x.phase !== 'later').sort((a, b) => b.chance - a.chance), 4, (x) => LINE.raise(x, today)),
+    ...few(newest(grants.filter((g) => g.date > ago(30) && g.date <= today && g.amountUsd).map((g) => ({ ...g, country: 'United States' })), 'date'), 4, LINE.grant),
+    ...few(events.filter((e) => e.name.length <= 70 && !forSchool(e) && (e.deadline || e.start) >= today && (e.deadline || e.start) <= soon).sort((a, b) => (lastDay(a) < lastDay(b) ? -1 : 1)), 3, LINE.event),
+    ...few((M.health || []).filter((x) => x.date > ago(60)), 3, LINE.health),
+    ...few([...(M.stars || []).filter((x) => x.gain >= 50).map(starred), ...(M.talk || []).filter((x) => x.points >= 40).map(talkedOf), ...(M.hiring || []).filter((x) => x.roles >= 3).map(hires)], 3, (x) => ({ ...mover(today)(x), country: x.country })),
+  ];
+  return { days: PLACE_DAYS, items };
 }
 
 // Atom feed of the rounds of the last FEED_DAYS days, for feed readers and Slack.
@@ -206,10 +265,13 @@ function writeLive(dataDir, input) {
   const read = (name, fallback) => { try { return JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')); } catch (_) { return fallback; } };
   const stats = input.growth ? null : read('stats.json', null); // between two builds
   if (stats && stats.growth) input = { ...input, growth: lately(stats.growth, stats.startups) };
-  const live = buildLive({ launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), movers: read('movers.json', null), game: read('game.json', null), ...input });
+  input = { launches: read('launches.json', []), projects: read('projects.json', []), grants: read('grants.json', []), raise: read('raise.json', null), movers: read('movers.json', null), game: read('game.json', null), ...input };
+  const live = buildLive(input);
   if ((input.rounds || []).length) fs.writeFileSync(path.join(dataDir, 'funding.xml'), toFundingFeed(input.rounds, input));
   fs.writeFileSync(path.join(dataDir, 'live.json'), `${JSON.stringify(live, null, 1)}\n`);
+  const places = buildPlaces(input);
+  fs.writeFileSync(path.join(dataDir, 'live-places.json'), `{"days":${places.days},"items":[\n${places.items.map((x) => JSON.stringify(x)).join(',\n')}\n]}\n`);
   return live;
 }
 
-module.exports = { buildLive, writeLive, toFundingFeed, euros, from };
+module.exports = { buildLive, buildPlaces, writeLive, toFundingFeed, euros, from };

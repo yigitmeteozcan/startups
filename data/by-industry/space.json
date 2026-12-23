@@ -2408,7 +2408,6 @@
         "stage": "Series A",
         "amountEur": 16031196,
         "investors": [
-          "Angel Investors",
           "Atlantic.vc",
           "Custos",
           "David Kirk",
@@ -2417,6 +2416,9 @@
           "LGF",
           "Lifeline Ventures",
           "Voyager Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/B62BB191-379C-463A-8126-7409EC488B9B"
       }
@@ -5024,7 +5026,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 23,
-      "times": 3.8
+      "times": 3.9
     }
   },
   {
@@ -5237,8 +5239,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.7
+      "chance": 13,
+      "times": 2.2
     }
   },
   {
@@ -6307,10 +6309,12 @@
         "investors": [
           "BayBG",
           "European Innovation Council (EIC) Fund",
-          "Existing investors",
           "Expansion",
           "HTGF Opportunity Fund",
           "The Warsaw Equity Group (WEG)"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/6E941609-06DF-4793-9D68-0AC6E74B0627"
       },
@@ -6329,7 +6333,12 @@
         ],
         "url": "https://funding.tech.eu/deals/E6DF90B4-78FC-4DED-A61A-E96720310120"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 1.8
+    }
   },
   {
     "source": "eic",
@@ -6525,7 +6534,7 @@
           "OTB Ventures",
           "Seraphim Capital",
           "Tech Horizons",
-          "the European Innovation Council (EIC) Fund"
+          "European Innovation Council (EIC) Fund"
         ],
         "url": "https://funding.tech.eu/deals/2D39A5EA-2984-4472-B786-D69CEEF2FCF4"
       },
@@ -6564,7 +6573,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 28,
+      "chance": 29,
       "times": 4.8
     }
   },
@@ -6852,7 +6861,7 @@
           "Magics",
           "PMV",
           "SC One",
-          "the Belgian Nuclear Research Centre (SCK CEN)"
+          "Belgian Nuclear Research Centre (SCK CEN)"
         ],
         "url": "https://funding.tech.eu/deals/E6C19430-D9D2-4D84-9E83-461123F1A72C"
       }
@@ -7465,9 +7474,11 @@
         "investors": [
           "Blackwells Capital",
           "Christo Georgiev",
-          "Existing investors",
           "Move Capital Fund I",
           "Solidium Oy"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/BC259DC3-D2EF-496A-9D35-8C60A1B8EA96"
       },
@@ -8168,9 +8179,11 @@
         "amountEur": 43000000,
         "investors": [
           "CEECAT Capital",
-          "Existing investors",
           "Founders Fund",
           "Morphosis Capital"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/666659A2-CD20-43E5-9920-8B276A4221CE"
       },
@@ -8179,7 +8192,9 @@
         "stage": "",
         "amountEur": 20000000,
         "investors": [
-          "CEECAT Capital",
+          "CEECAT Capital"
+        ],
+        "unnamedInvestors": [
           "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/5E4C25CF-2A84-4970-8C97-68CE71BC596C"
@@ -8915,9 +8930,11 @@
         "stage": "Series B",
         "amountEur": 12093988,
         "investors": [
-          "existing shareholders",
           "North Ventures",
           "Thisbe AB"
+        ],
+        "unnamedInvestors": [
+          "existing shareholders"
         ],
         "url": "https://funding.tech.eu/deals/771CA5E5-C356-40E6-AE0F-2081EE1C76FC"
       },
@@ -8986,12 +9003,7 @@
         "amountEur": 50000,
         "url": "https://cordis.europa.eu/project/id/735574"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6
-    }
+    ]
   },
   {
     "source": "eic",

@@ -3175,7 +3175,6 @@
         "amountEur": 15548069,
         "investors": [
           "10x Founders",
-          "business angels",
           "Creandum",
           "Garret Langley",
           "Goat Capital",
@@ -3185,6 +3184,9 @@
           "Thomas Wolf",
           "Y Combinator"
         ],
+        "unnamedInvestors": [
+          "business angels"
+        ],
         "url": "https://funding.tech.eu/deals/B8E2F515-EA96-4FC7-87CA-C3C8211512B4"
       },
       {
@@ -3193,12 +3195,14 @@
         "amountEur": 4532681,
         "investors": [
           "10x Founders",
-          "Angel Investors",
           "Goat Capital",
           "Rebel Fund",
           "Session.vc",
           "Soma Capital",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/FBD24B1B-1D99-4588-9D65-917B56E60047"
       }
@@ -4812,12 +4816,14 @@
         "stage": "",
         "amountEur": 4589682,
         "investors": [
-          "existing shareholders",
           "IBA (Ion Beam Applications)",
           "Invest.BW",
           "Noshaq",
-          "Private Investors",
           "Walloon Region"
+        ],
+        "unnamedInvestors": [
+          "existing shareholders",
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/067A59E3-A573-492F-9DCC-4B2EDE13C728"
       },
@@ -4827,8 +4833,10 @@
         "amountEur": 6189760,
         "investors": [
           "Noshaq",
-          "strategic backers",
           "The Discovery Lab of IBA"
+        ],
+        "unnamedInvestors": [
+          "strategic backers"
         ],
         "url": "https://funding.tech.eu/deals/0551C2F9-B3C4-498C-AF92-C0EFE88ED5B5"
       }
@@ -12932,10 +12940,12 @@
         "investors": [
           "Arash Ferdowsi",
           "Dawn Capital",
-          "Existing investors",
           "Frank Slootman",
-          "new investors",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Existing investors",
+          "new investors"
         ],
         "url": "https://funding.tech.eu/deals/96992833-5957-40C1-9929-2D43D6328785"
       }
@@ -14828,9 +14838,11 @@
         "stage": "",
         "amountEur": 2700000,
         "investors": [
-          "Angel Investors",
           "KFund",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/07C171D6-68D5-4E26-9250-DE29312E1168"
       }

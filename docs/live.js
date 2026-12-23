@@ -5,9 +5,13 @@
 // real; with nothing new there is no tape. The tape stands still on hover, on
 // focus, with its button and for people who prefer less motion. Closed, it is
 // away for a day and the news stays under the bell.
-// What was seen is remembered in this browser only.
+// The visitor's own country comes first, then what is around it, then the world
+// (docs/regions.js). The country is read from the clock of the device; another
+// one, a whole region or the world, and the kinds of news, are picked in the
+// box under "Live" and the bell. All of it is remembered in this browser only.
 
 (() => {
+  const R = window.Regions;
   const { $, h, getJson, load, ago, fmt, daysFromToday, toast, visit } = window.UI;
   const bar = $("live"), side = document.querySelector(".mb-side");
   if (!bar || !side) return;
@@ -35,6 +39,11 @@
 
   let items = [];
   let checked = "";
+  let world = [], places = [];
+  let home = window.UI.here; // by the clock, or picked on the home page
+  if (!Array.isArray(state.off)) state.off = [];
+  if (!R.isPlace(state.place)) state.place = "";
+  const place = () => state.place || (R.isPlace(home) ? home : R.WORLD);
   const news = () => items.filter((x) => !NOT_NEWS.has(x.type));
   const unseen = () => { const seen = new Set(state.seen); return news().filter((x) => !seen.has(keyOf(x))); };
   // Only links within this site, as written by src/live.js.
@@ -55,7 +64,9 @@
   // ── The tape ────────────────────────────────────────────────────────────────
   const track = h("div", { class: "live-track" });
   const view = h("div", { class: "live-view" }, track);
-  const tag = h("button", { type: "button", class: "live-tag", "aria-haspopup": "dialog" }, h("i", { "aria-hidden": "true" }), "Live");
+  const where = h("span", { class: "live-where" });
+  const tag = h("button", { type: "button", class: "live-tag", "aria-haspopup": "dialog", title: "Choose the region and the kinds of news" }, h("i", { "aria-hidden": "true" }), "Live", where);
+  const name = () => { const p = R.short(place()); where.textContent = p || "World"; tag.setAttribute("aria-label", `Live news, ${p ? `${place()} first` : "the whole world"}. Choose region and kinds`); };
   const pause = h("button", { type: "button", class: "live-btn live-pause" });
   const close = h("button", { type: "button", class: "live-btn", "aria-label": "Hide this bar for a day, the news stays under the bell", title: "Hide for a day" }, "✕");
   let next = 0;
@@ -144,9 +155,17 @@
   function open() {
     if (box) { shut(true); return; }
     const mine = new Set(unseen().map(keyOf));
-    const list = news();
-    const isNew = list.filter((x) => mine.has(keyOf(x))), old = list.filter((x) => !mine.has(keyOf(x)));
     const group = (title, l) => l.length > 0 && [h("h3", {}, title), ...l.map((x) => h("li", {}, entry(x, "news-line", fresh.has(keyOf(x)))))];
+    const ul = h("ul", {});
+    const draw = () => {
+      const list = news(), isNew = list.filter((x) => mine.has(keyOf(x)) || !state.seen.includes(keyOf(x))), old = list.filter((x) => !isNew.includes(x));
+      ul.replaceChildren(...[group(before ? `New since ${daysSince(before)}` : "Latest", isNew), group(isNew.length ? "Seen before" : "You have seen all of these", old)].flat().filter(Boolean));
+      ul.scrollTop = 0;
+      for (const x of list) mine.add(keyOf(x));
+      state.seen = [...new Set([...list.map(keyOf), ...state.seen])].slice(0, 400);
+      keep();
+      count();
+    };
     const x = h("button", { type: "button", class: "news-x", "aria-label": "Close" }, "×");
     const onTop = h("button", { type: "button", class: "link-btn" });
     const label = () => { onTop.textContent = bar.hidden ? "Show the bar on top" : "Hide the bar on top"; };
@@ -155,15 +174,50 @@
     x.addEventListener("click", () => shut(true));
     box = h("div", { class: "news-box", role: "dialog", "aria-label": "What’s new", tabindex: "-1" },
       h("header", {}, h("b", {}, "What’s new"), h("small", {}, `checked ${since(checked)}`), x),
-      h("ul", {}, group(before ? `New since ${daysSince(before)}` : "New this week", isNew), group(isNew.length ? "Seen before" : "You have seen all of these", old)),
+      choices(draw),
+      ul,
       h("footer", {}, onTop, h("button", { type: "button", class: "link-btn", "data-morning": "all" }, "Every morning"), h("a", { href: "today.html" }, "Pick what you follow →")));
+    draw();
     document.body.append(box);
     bell.setAttribute("aria-expanded", "true");
     box.focus();
-    state.seen = [...new Set([...list.map(keyOf), ...state.seen])].slice(0, 400);
-    keep();
-    count();
   }
+  // Whose news, and which kinds. Works at once, on the bar behind it as well.
+  function choices(draw) {
+    const option = (v, label = v) => h("option", { value: v }, label);
+    const own = R.isPlace(home) ? home : "";
+    const known = [...new Set(places.map((x) => x.country))].filter((c) => c !== own).sort();
+    const pick = h("select", { "aria-label": "Whose news first" },
+      own && option("", `${own} first`), option(R.WORLD, "The whole world"),
+      h("optgroup", { label: "Regions" }, R.PICKS.map((p) => option(p))), h("optgroup", { label: "Other countries" }, known.map((c) => option(c))));
+    pick.value = state.place || (own ? "" : R.WORLD);
+    pick.addEventListener("change", () => {
+      const p = pick.value;
+      // A country is a home market, for the other pages as well; a region is only for the bar.
+      if (p && p !== R.WORLD && !R.isRegion(p)) { state.place = ""; keep(); window.UI.pickCountry(p); } else { state.place = p; keep(); again(); }
+      const now = choices(draw);
+      row.replaceWith(now);
+      now.querySelector("select").focus();
+      draw();
+    });
+    const kinds = R.KINDS.map((k) => {
+      const b = h("button", { type: "button", class: "toggle", "aria-pressed": String(!state.off.includes(k.id)) }, k.label);
+      b.addEventListener("click", () => {
+        const off = state.off.includes(k.id) ? state.off.filter((x) => x !== k.id) : [...state.off, k.id];
+        if (off.length === R.KINDS.length) { toast("One has to stay", "To hide the bar itself, press ✕ on it."); return; }
+        state.off = off;
+        keep();
+        b.setAttribute("aria-pressed", String(!off.includes(k.id)));
+        again();
+        draw();
+      });
+      return b;
+    });
+    const p = place(), quiet = p !== R.WORLD && !R.isRegion(p) && !places.some((x) => x.country === p);
+    const row = h("div", { class: "news-pick" }, h("label", {}, "News from ", pick), quiet && h("small", {}, `Nothing new from ${p} in the last weeks, so the countries around it come first.`), h("div", { class: "news-kinds", role: "group", "aria-label": "Kinds of news, press one to leave it out" }, kinds));
+    return row;
+  }
+  addEventListener("country", (e) => { home = e.detail; if (!state.place || !R.isRegion(state.place)) state.place = ""; keep(); again(); });
   function since(t) {
     const min = Math.max(0, Math.round((Date.now() - Date.parse(t)) / 60000));
     return min < 2 ? "just now" : min < 90 ? `${min} min ago` : min < 2880 ? `${Math.round(min / 60)} h ago` : ago(t);
@@ -175,29 +229,39 @@
   addEventListener("keydown", (e) => { if (e.key === "Escape" && box) shut(true); });
 
   // ── The data ────────────────────────────────────────────────────────────────
-  let local = []; // who raised in the reader's own country comes first
-  function put(live) {
+  // Deadlines that passed since the file was written are not "coming up".
+  const lines = () => R.lines(world, places, { place: place(), off: state.off }).filter((x) => x && x.text && x.date && (x.type !== "event" || daysFromToday(x.date) >= 0));
+  // Another region or other kinds: the same news in another order, nothing "just in".
+  function again() {
+    items = lines();
+    name();
+    bar.hidden = !items.length || Date.now() - (Number(state.closed) || 0) < DAY;
+    if (!bar.hidden) fill();
+    count();
+  }
+  function put(live, near) {
     checked = live.generatedAt || "";
-    // Deadlines that passed since the file was written are not "coming up".
-    const list = [...local.filter((x) => !(live.items || []).some((i) => i.url === x.url)), ...(live.items || [])].filter((x) => x && x.text && x.date && (x.type !== "event" || daysFromToday(x.date) >= 0));
+    world = live.items || [];
+    if (near) places = near.items || [];
+    const list = lines();
     const known = new Set(items.map(keyOf));
     const came = items.length ? list.filter((x) => !known.has(keyOf(x)) && !NOT_NEWS.has(x.type)) : [];
     if (items.length && !came.length && list.length === items.length) return;
     for (const x of came) fresh.add(keyOf(x));
     items = [...came, ...list.filter((x) => !came.includes(x))];
+    name();
     bar.hidden = !items.length || Date.now() - (Number(state.closed) || 0) < DAY;
     if (!bar.hidden) fill();
     count();
     if (came.length) toast("Just in", words(came[0]), { label: "See it", run: () => visit(inSite(came[0].url)) });
   }
   const grew = (live) => { if (live && live.totals && live.totals.growth) dispatchEvent(new CustomEvent("growth", { detail: live.totals.growth })); }; // docs/count.js
-  Promise.all([load("live.json"), window.UI.near()]).then(([live, near]) => { // shared with the menu bar and the home page
-    const { here, euros } = window.UI;
-    local = ((near && near.latest) || []).map((r) => ({ type: "round", label: `In ${here}`, country: here, date: r.date, text: `${r.company} raised ${r.eur > 0 ? euros(r.eur) : "a new round"}`, url: `funding.html?q=${encodeURIComponent(r.company)}` }));
-    put(live);
+  const around = () => getJson("live-places.json").catch(() => null);
+  Promise.all([load("live.json"), around()]).then(([live, near]) => { // the first one is shared with the menu bar and the home page
+    put(live, near);
     const n = unseen().length;
     // Back after some hours: how much happened, one tap away.
     if (firstPage && before && Date.now() - before > 4 * 3600000 && n) setTimeout(() => toast(`${n} new since ${daysSince(before)}`, words(unseen()[0]), { label: "Show me", run: () => { if (!box) open(); } }), 900);
-    setInterval(() => { if (!document.hidden) getJson("live.json").then((l) => { put(l); grew(l); }).catch(() => {}); }, REFRESH);
+    setInterval(() => { if (!document.hidden) Promise.all([getJson("live.json"), around()]).then(([l, near]) => { put(l, near); grew(l); }).catch(() => {}); }, REFRESH);
   }).catch(() => { bar.hidden = true; });
 })();

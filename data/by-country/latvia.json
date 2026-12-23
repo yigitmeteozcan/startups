@@ -311,7 +311,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2
+      "times": 2.1
     }
   },
   {
@@ -599,9 +599,11 @@
         "stage": "Seed",
         "amountEur": 630883,
         "investors": [
-          "Angel Investors",
           "Plug and Play Ventures",
           "Poland Prize"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C98FF55D-3A98-4FE5-889A-3814EB8818C4"
       }
@@ -932,12 +934,14 @@
         "stage": "Seed",
         "amountEur": 1829157,
         "investors": [
-          "Angel Investors",
           "J12 Ventures",
           "James Berdigans",
           "Jean Pascal Duvieusart",
           "Ladislav Bartonicek",
           "Presto Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/ADC7357A-732B-43DD-B980-D3CF4696ABC1"
       },

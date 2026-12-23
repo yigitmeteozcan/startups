@@ -1407,7 +1407,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2
+      "times": 2.1
     }
   },
   {
@@ -23547,8 +23547,10 @@
         "stage": "",
         "amountEur": 10000000,
         "investors": [
-          "Private Investors",
           "Sepi digital"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/96B62A11-1EB3-486D-8240-E095AEFEF633"
       },
@@ -24248,11 +24250,13 @@
         "stage": "Seed",
         "amountEur": 37647059,
         "investors": [
-          "Angel Investors",
           "Eleven Capital",
           "Founders Factory",
           "Speedinvest",
           "Strategic Development Fund (SDF)"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/F6C7491E-F8D9-4B50-9952-89B92E41C54C"
       },
@@ -24560,11 +24564,13 @@
         "stage": "Pre-Seed",
         "amountEur": 1150000,
         "investors": [
-          "Angel Investors",
           "FORWARD.one",
           "Quantum Delta NL",
           "Rabo Innovatie Lening (RIL)",
           "UNIIQ"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C520DE8E-BE58-45C0-A2F6-948E4678BDA0"
       }
@@ -24613,7 +24619,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
+      "chance": 24,
       "times": 4
     }
   },
@@ -25172,11 +25178,13 @@
         "stage": "Series A",
         "amountEur": 6000000,
         "investors": [
-          "company’s management team",
           "EIC Fund",
-          "entrepreneurs",
           "Finance&Invest.Brussels",
-          "PE Group",
+          "PE Group"
+        ],
+        "unnamedInvestors": [
+          "company’s management team",
+          "entrepreneurs",
           "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/79348B01-0BA8-45B2-9933-D8A827D01C1B"
@@ -25666,7 +25674,8 @@
         "date": "2026-12-02",
         "stage": "",
         "amountEur": 16000000,
-        "investors": [
+        "investors": [],
+        "unnamedInvestors": [
           "undisclosed investors"
         ],
         "url": "https://funding.tech.eu/deals/8A7CE6AD-66A4-4986-8FEF-B18D4C56A93F"
@@ -25761,9 +25770,11 @@
         "amountEur": 6000000,
         "investors": [
           "EIC Fund",
-          "Existing Shareholders",
           "Katapult Ocean",
           "Rotterdamse Havendraken"
+        ],
+        "unnamedInvestors": [
+          "Existing Shareholders"
         ],
         "url": "https://funding.tech.eu/deals/7D3574D6-E005-4C35-85E3-9C631FC56A19"
       }
@@ -26224,8 +26235,10 @@
         "investors": [
           "Horizon Flevoland",
           "PolKa Capital Management",
-          "Private Investors",
           "regional farmers"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/2E1F94B9-C171-45C5-B39D-953FF898B88C"
       }
@@ -26306,7 +26319,12 @@
         "amountEur": 136184,
         "url": "https://cordis.europa.eu/project/id/825395"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "source": "eic",
@@ -27104,9 +27122,11 @@
         "investors": [
           "HealthCap",
           "Lifeline Ventures",
-          "Other investors",
           "Sandwater",
           "Tesi"
+        ],
+        "unnamedInvestors": [
+          "Other investors"
         ],
         "url": "https://funding.tech.eu/deals/02C5E5B2-16D5-48D2-BDB3-5A8945C334AD"
       },
@@ -27218,9 +27238,11 @@
         "investors": [
           "Invest-NL",
           "NYBC Ventures",
-          "Private Investors",
           "Sonder Capital",
           "The European Innovation Council Fund (EIC Fund)"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/254700B2-65C3-4D9C-A950-0902E515B619"
       },
@@ -27876,16 +27898,18 @@
           "Blystad Group",
           "Borgen",
           "EIC Fund",
-          "Existing Shareholders",
           "Skagerak Capital"
+        ],
+        "unnamedInvestors": [
+          "Existing Shareholders"
         ],
         "url": "https://funding.tech.eu/deals/915564D3-4C16-451A-98D2-848D32670529"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 1.9
+      "chance": 9,
+      "times": 1.5
     }
   },
   {
@@ -27966,9 +27990,11 @@
         "investors": [
           "Adélie Capital",
           "European Innovation Council (EIC) Fund",
-          "French family office",
           "Omnes Capital",
           "Otium"
+        ],
+        "unnamedInvestors": [
+          "French family office"
         ],
         "url": "https://funding.tech.eu/deals/721B7BCE-3D9E-4B9E-9637-DE0A57D3087C"
       },
@@ -28360,8 +28386,10 @@
         "amountEur": 4200000,
         "investors": [
           "European Innovation Council (EIC) Fund",
-          "Private investor",
           "Taiwan Medical University"
+        ],
+        "unnamedInvestors": [
+          "Private investor"
         ],
         "url": "https://funding.tech.eu/deals/401074FA-9AA2-4655-9083-6D07F63EB6D1"
       },
@@ -28372,7 +28400,7 @@
         "investors": [
           "CerraCap Ventures",
           "KHP Ventures",
-          "the Carma Fund"
+          "Carma Fund"
         ],
         "url": "https://funding.tech.eu/deals/F79D9859-4F6A-4783-BB8F-88444BD94E6F"
       },
@@ -28478,7 +28506,6 @@
         "stage": "",
         "amountEur": 15000000,
         "investors": [
-          "Angel Investors",
           "Bayern Kapital",
           "Creator Fund",
           "Earlybird",
@@ -28488,6 +28515,9 @@
           "UnternehmerTUM",
           "World Fund"
         ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
         "url": "https://funding.tech.eu/deals/CA676E3B-5A0F-4ADB-BC7D-485668BDA537"
       },
       {
@@ -28495,7 +28525,6 @@
         "stage": "Seed",
         "amountEur": 7000000,
         "investors": [
-          "Angel Investors",
           "Bavarian state",
           "Creator Fund",
           "Earlybird",
@@ -28504,6 +28533,9 @@
           "IQ Capital",
           "Onsight Ventures",
           "UnternehmerTUM"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/AC5253C7-8021-44AE-80EA-FD89B15F92D2"
       }
@@ -29198,7 +29230,6 @@
         "stage": "",
         "amountEur": 10680784,
         "investors": [
-          "Angel Investors",
           "Anglo American",
           "Deep Science Ventures",
           "Elaia",
@@ -29206,6 +29237,9 @@
           "Kindred Capital",
           "Pace Ventures",
           "Redalpine"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/A566ED89-8CD2-4B8F-935C-77972FA82590"
       }
@@ -29815,8 +29849,10 @@
         "amountEur": 5000000,
         "investors": [
           "Capricorn Partners",
-          "Existing investors",
           "Qbic"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/91E64A53-AEAF-48E6-A75B-F3EC1D458734"
       }
@@ -30506,7 +30542,9 @@
         "stage": "",
         "amountEur": 1250000,
         "investors": [
-          "EU grants",
+          "EU grants"
+        ],
+        "unnamedInvestors": [
           "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/4E5C3E97-9130-486E-A9B6-95D473F7D5F7"
@@ -30981,7 +31019,7 @@
           "Magics",
           "PMV",
           "SC One",
-          "the Belgian Nuclear Research Centre (SCK CEN)"
+          "Belgian Nuclear Research Centre (SCK CEN)"
         ],
         "url": "https://funding.tech.eu/deals/E6C19430-D9D2-4D84-9E83-461123F1A72C"
       }
@@ -31882,7 +31920,9 @@
         "stage": "",
         "amountEur": 3334685,
         "investors": [
-          "EIC Accelerator",
+          "EIC Accelerator"
+        ],
+        "unnamedInvestors": [
           "VC"
         ],
         "url": "https://funding.tech.eu/deals/1F3A806F-0C3F-4815-9F69-C27585DEBE76"
@@ -37106,8 +37146,10 @@
         "investors": [
           "Chalmers Ventures",
           "Climentum Capital",
-          "Existing Shareholders",
           "Industrifonden"
+        ],
+        "unnamedInvestors": [
+          "Existing Shareholders"
         ],
         "url": "https://funding.tech.eu/deals/9AABAC00-993D-4F0D-8999-899E82FB82F9"
       },
@@ -40201,7 +40243,9 @@
         "stage": "",
         "amountEur": 82500000,
         "investors": [
-          "Ilmarinen Mutual Pension Insurance Company",
+          "Ilmarinen Mutual Pension Insurance Company"
+        ],
+        "unnamedInvestors": [
           "undisclosed institutional investors"
         ],
         "url": "https://funding.tech.eu/deals/A313DB51-CE4E-4A93-AD24-59A0CD28E7EA"
@@ -40220,9 +40264,11 @@
         "stage": "Series B",
         "amountEur": 274748862,
         "investors": [
-          "Existing investors",
           "Ten Eleven Ventures",
           "Tesi"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/24ED4185-9684-45B8-87C8-D0FE9CEA22B7"
       },
@@ -40609,10 +40655,12 @@
         "stage": "Series A",
         "amountEur": 5983929,
         "investors": [
-          "Private Investors",
           "Privilège Ventures",
           "The European Innovation Council",
           "WI Harper Group"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/329FEB14-253D-4E05-9458-7D9F2A4F7BFD"
       },

@@ -265,3 +265,16 @@ test('"Acme" and "Acme AI": one on the same website or the same work, never by t
   assert.equal(applyFunding(list, { linked: { 'lovys.fr': { rounds: [round] } } }), 2);
   assert.deepEqual(list.map((c) => (c.rounds || []).length), [0, 1, 1], 'also on the same startup at another accelerator');
 });
+
+test('investors: a name to look up, or only "existing shareholders", which is kept apart', () => {
+  const { named, isGeneric } = require('../src/funds');
+  for (const n of ['British Business Bank', 'Superangels', 'Specialist VC', '2150 VC', '50 Partners', 'US Venture Partners', 'European Investment Bank', 'Venture Friends', 'Founders Fund', 'Angel Invest Ventures', 'Business Finland']) assert.ok(!isGeneric(n), n);
+  for (const n of ['six international banks', '50 additional investors', 'existing shareholders', 'venture capital', 'Unnamed American investors', 'company’s founders', 'new investors', 'Family Offices', 'business angles']) assert.ok(isGeneric(n), n);
+  const r = named({ investors: ['the NATO Innovation Fund', 'new investors', 'Atomico', 'Atomico', ' existing shareholders '] });
+  assert.deepEqual(r, { investors: ['NATO Innovation Fund', 'Atomico'], unnamedInvestors: ['new investors', 'existing shareholders'] });
+  assert.deepEqual(named(r), r, 'the same again the second time');
+  assert.deepEqual(named({ investors: ['Atomico'] }), { investors: ['Atomico'] });
+  const all = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/funding.json'), 'utf8'));
+  assert.deepEqual(all.flatMap((x) => x.investors).filter(isGeneric), []);
+  assert.ok(all.filter((x) => (x.unnamedInvestors || []).length).length > 300, 'and nothing is lost');
+});

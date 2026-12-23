@@ -1,6 +1,6 @@
 # Startup brief: Fintech
 
-Updated 2026-12-23 10:48 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 14:18 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -31,7 +31,7 @@ Nothing new.
 - **Midas** (Berlin, Germany): 19% chance of a new round within 6 months, 3.2 times the usual. Last: Series A, €44M, 2026-03-30. [source](https://funding.tech.eu/deals/E8899B0B-4DE0-40D5-BC7E-AB24186BD977)
 - **9fin** (London, United Kingdom): 19% chance of a new round within 6 months, 3.2 times the usual. Last: Series C, €148M, 2026-03-31. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=500-9fin) · [source](https://funding.tech.eu/deals/E81B41D3-BE4A-40FE-A456-30BB2E6295B7)
 - **Morpho** (Paris, France): 19% chance of a new round within 6 months, 3.2 times the usual. Last: a round, €151M, 2026-06-09. [source](https://funding.tech.eu/deals/164C122E-5A98-4A0C-AE01-4C233B39D1FD)
-- And 40 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 39 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

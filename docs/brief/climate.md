@@ -1,6 +1,6 @@
 # Startup brief: Climate & energy
 
-Updated 2026-12-23 10:06 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 14:18 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -30,10 +30,10 @@ Nothing new.
 
 - **Blykalla** (Stockholm, Sweden): 26% chance of a new round within 6 months, 4.4 times the usual. Last: a round, €43M, 2025-12-19. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=eic-blykalla) · [source](https://funding.tech.eu/deals/BC3E7751-763C-4EE1-ABD0-BC390142A089)
 - **Fuse Energy** (London, United Kingdom): 25% chance of a new round within 6 months, 4.2 times the usual. Last: Series B, €25M, 2026-06-04. [source](https://funding.tech.eu/deals/3E535B2C-365D-44C3-AA78-9F9FC27BEE50)
-- **Metafuels** (Zurich, Switzerland): 24% chance of a new round within 6 months, 4 times the usual. Last: a round, €20M, 2026-02-18. [source](https://funding.tech.eu/deals/D38615A4-6350-4AC9-BABB-D63E380A747B)
-- **SatVu** (London, United Kingdom): 24% chance of a new round within 6 months, 4 times the usual. Last: a round, €34M, 2026-02-17. [source](https://funding.tech.eu/deals/5F35B353-E5AB-4B8F-9D5F-E44158164259)
-- **RIFT** (Eindhoven, Netherlands): 24% chance of a new round within 6 months, 4 times the usual. Last: Series B, €114M, 2026-03-03. [source](https://funding.tech.eu/deals/B58020D0-87F8-4970-A447-E8F1AD51AFAC)
-- And 64 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Metafuels** (Zurich, Switzerland): 24% chance of a new round within 6 months, 4.1 times the usual. Last: a round, €20M, 2026-02-18. [source](https://funding.tech.eu/deals/D38615A4-6350-4AC9-BABB-D63E380A747B)
+- **SatVu** (London, United Kingdom): 24% chance of a new round within 6 months, 4.1 times the usual. Last: a round, €34M, 2026-02-17. [source](https://funding.tech.eu/deals/5F35B353-E5AB-4B8F-9D5F-E44158164259)
+- **RIFT** (Eindhoven, Netherlands): 24% chance of a new round within 6 months, 4.1 times the usual. Last: Series B, €114M, 2026-03-03. [source](https://funding.tech.eu/deals/B58020D0-87F8-4970-A447-E8F1AD51AFAC)
+- And 65 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

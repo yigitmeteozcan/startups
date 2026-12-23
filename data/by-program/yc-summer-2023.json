@@ -1044,8 +1044,10 @@
         "stage": "Seed",
         "amountEur": 4726791,
         "investors": [
-          "C-Suite executives",
           "Runa Capital"
+        ],
+        "unnamedInvestors": [
+          "C-Suite executives"
         ],
         "url": "https://funding.tech.eu/deals/6D7B19D8-B630-4898-B25B-6FD817954B6F"
       }
@@ -2367,7 +2369,9 @@
         "amountEur": 2146107,
         "investors": [
           "Shapers",
-          "SpeedInvest",
+          "SpeedInvest"
+        ],
+        "unnamedInvestors": [
           "strategic angel investors"
         ],
         "url": "https://funding.tech.eu/deals/EF7EFF19-17F4-4CE6-B14E-1548E92B8593"
@@ -3183,12 +3187,14 @@
         "stage": "Seed",
         "amountEur": 3600000,
         "investors": [
-          "Angels",
           "Category Ventures",
           "e2vc",
           "Ritual Capital",
-          "Silicon Valley investors",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angels",
+          "Silicon Valley investors"
         ],
         "url": "https://funding.tech.eu/deals/394A1D97-7776-4B79-99B7-BB72AF01E7A2"
       }
@@ -3597,12 +3603,14 @@
         "amountEur": 34381984,
         "investors": [
           "20VC",
-          "Business Angels",
           "Kevin Johnson",
           "Operator Collective",
           "Thomson Reuters",
           "Visionaries Club",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/F97F259F-6453-4D90-BDD7-2AB9B6128DD1"
       },
@@ -3619,7 +3627,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 23,
-      "times": 3.9
+      "times": 4
     }
   },
   {
@@ -6932,10 +6940,12 @@
         "stage": "Pre-Seed",
         "amountEur": 2583089,
         "investors": [
-          "Angel Investors",
           "Connect Ventures",
           "Roosh Ventures",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/DD940E3C-16B9-497D-97A5-9489F02DE390"
       }
@@ -8824,7 +8834,6 @@
         "stage": "",
         "amountEur": 2600000,
         "investors": [
-          "Angel Investors",
           "Atomico Angel Fund",
           "Collaborative Fund",
           "Ebert Hera",
@@ -8833,6 +8842,9 @@
           "Sequoia Scout Fund",
           "Singular",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/514FD7B1-127E-4200-BF4C-9F9FA2DF35B2"
       }
@@ -10586,7 +10598,6 @@
         "stage": "Seed",
         "amountEur": 2816108,
         "investors": [
-          "Angel Investors",
           "Erik Muttersbach",
           "General Catalyst",
           "Hanno Renner",
@@ -10594,6 +10605,9 @@
           "La Famiglia",
           "Rolf Schrömgens",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/1C335048-D641-41D6-B052-AC8244B012F1"
       }
@@ -11032,17 +11046,19 @@
         "investors": [
           "Andreessen Horowitz (a16z)",
           "Base10 Partners",
-          "Existing investors",
           "Tokio Marine",
           "World Innovation Labs",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 16,
+      "chance": 17,
       "times": 2.8
     }
   },
@@ -14314,8 +14330,10 @@
         "stage": "Seed",
         "amountEur": 2303670,
         "investors": [
-          "Angel Investors",
           "HackLegacy"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/50E3F57A-76B7-4F58-B646-AC7DC4B7DFA1"
       }

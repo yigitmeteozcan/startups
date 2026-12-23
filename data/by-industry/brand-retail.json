@@ -336,8 +336,10 @@
         "amountEur": 1554082,
         "investors": [
           "Acequia Capital",
-          "Angel Investors",
           "BlueYard"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/1D398E5B-BB5F-497F-B4B8-96722ACEA077"
       }
@@ -2076,9 +2078,11 @@
         "stage": "Series A",
         "amountEur": 12545740,
         "investors": [
-          "Angel Investors",
           "Daphni",
           "Eurazeo"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/98EEDD37-38EF-4D82-805B-CEC0DE962272"
       },
@@ -5582,7 +5586,9 @@
         "investors": [
           "Cats.vc",
           "Lumen Ventures",
-          "Plug and Play Ventures",
+          "Plug and Play Ventures"
+        ],
+        "unnamedInvestors": [
           "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/062B218C-F859-4652-9901-2F16163BC30E"
@@ -6735,7 +6741,6 @@
         "investors": [
           "Amit Gilon",
           "Archipelago Next",
-          "Business Angels",
           "Coben Ventures",
           "David Sanmartin",
           "Demium Capital",
@@ -6747,6 +6752,9 @@
           "Ona Capital",
           "Plug and Play Ventures",
           "Tres Coronas Capital"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/57A9C921-DEDB-40DA-8C59-4F8D87EDE799"
       }
@@ -8571,12 +8579,14 @@
         "stage": "",
         "amountEur": 2600000,
         "investors": [
-          "Angel Investors",
           "Broadstone",
           "Cocoa VC",
           "Frontline Ventures",
           "Northzone",
           "Uncommon Projects"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/27366879-10B8-4E14-A786-8703CF9511B6"
       }
@@ -8659,8 +8669,10 @@
         "stage": "Seed",
         "amountEur": 9534539,
         "investors": [
+          "General Catalyst"
+        ],
+        "unnamedInvestors": [
           "Angel Investors",
-          "General Catalyst",
           "specialist industry funds"
         ],
         "url": "https://funding.tech.eu/deals/D18D4738-6743-42B2-937D-CA561C0AFBC4"
@@ -8670,7 +8682,6 @@
         "stage": "Pre-Seed",
         "amountEur": 1700000,
         "investors": [
-          "Business Angels",
           "JHJ Seed Capital",
           "Kraen Østergaard Nielsen",
           "Likeminded",
@@ -8680,12 +8691,15 @@
           "Vendep Capital",
           "Xpress Ventures"
         ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
         "url": "https://funding.tech.eu/deals/02B2427C-D582-4ECF-ACFA-3FB8B3C8D92D"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   },

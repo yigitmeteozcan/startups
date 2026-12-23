@@ -10,8 +10,12 @@
   let filtered = [];
   let type = "";
   let past = false;
+  let school = false; // hackathons for school pupils: there, but not in an investor's way
+  let near = null;
   let page = 0;
 
+  const forSchool = (e) => /high school/i.test(e.audience || "");
+  const regions = window.ThesisMatch.REGIONS;
   const last = (e) => e.deadline || e.end || e.start;
   const running = (e) => !e.deadline && e.start < iso(today()) && last(e) >= iso(today());
 
@@ -19,16 +23,21 @@
     const now = iso(today());
     const terms = fold($("q").value).split(/\s+/).filter(Boolean);
     const place = $("place").value;
+    const at = Object.hasOwn(regions, place) && new Set(regions[place]);
     filtered = events.filter((e) => {
       const hay = fold([e.name, e.summary, e.city, e.country, e.audience, e.source].join("\n"));
-      return (last(e) >= now) !== past && (!type || e.type === type) && terms.every((t) => hay.includes(t)) &&
-        (!place || (place === "online" ? e.mode === "online" : e.country === place));
+      return (last(e) >= now) !== past && (school || terms.length || !forSchool(e)) && (!type || e.type === type) && terms.every((t) => hay.includes(t)) &&
+        (!place || (place === "online" ? e.mode === "online" : at ? at.has(e.country) : e.country === place));
     });
     const pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     page = keep ? Math.min(page, pages - 1) : 0;
     $("count").textContent = `${filtered.length.toLocaleString("en")} ${past ? "past" : "upcoming"}`;
     document.querySelectorAll("[data-type]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.type === type)));
     $("past").setAttribute("aria-pressed", String(past));
+    const pupils = events.filter((e) => forSchool(e) && last(e) >= iso(today())).length;
+    $("school").hidden = !pupils;
+    $("school").textContent = school ? "Hide the hackathons for high school students" : `Show ${pupils} hackathons for high school students too`;
+    if (near) near.sync();
     const slice = filtered.slice(page * PER_PAGE, (page + 1) * PER_PAGE);
     $("results").replaceChildren(...(slice.length ? window.Tips.between(["event", "screen"], slice.map(card)) : [h("div", { class: "loading" }, past ? "No past events here yet." : "Nothing upcoming matches.", h("small", {}, "Know one? Add it with the button above."))]));
     pager($("pager"), page, pages, (p) => { page = p; apply(true); $("results").scrollIntoView({ block: "start" }); });
@@ -72,6 +81,7 @@
     $("q").value = p.get("q") || "";
     type = p.get("type") in TYPES ? p.get("type") : "";
     past = p.get("past") === "1";
+    school = p.get("school") === "1";
     const v = p.get("place") || "";
     $("place").value = [...$("place").options].some((o) => o.value === v) ? v : "";
     page = Math.max(0, (parseInt(p.get("page"), 10) || 1) - 1);
@@ -82,6 +92,7 @@
     if (type) p.set("type", type);
     if ($("place").value) p.set("place", $("place").value);
     if (past) p.set("past", "1");
+    if (school) p.set("school", "1");
     if (page) p.set("page", String(page + 1));
     const url = `${location.pathname}${p.size ? `?${p}` : ""}`;
     if (url !== `${location.pathname}${location.search}`) history.replaceState(null, "", url);
@@ -92,6 +103,7 @@
   $("place").addEventListener("change", () => apply());
   $("types").addEventListener("click", (ev) => { const b = ev.target.closest("[data-type]"); if (b) { type = b.dataset.type; apply(); } });
   $("past").addEventListener("click", () => { past = !past; apply(); });
+  $("school").addEventListener("click", () => { school = !school; apply(); });
   $("subscribe").addEventListener("click", () => menu($("subscribe"), EventCalendar.subscribe()));
 
   getJson("events.json").then((data) => {
@@ -110,7 +122,10 @@
     $("types").append(...["", ...Object.keys(TYPES).filter((k) => events.some((e) => e.type === k))].map((k) =>
       h("button", { type: "button", class: "seg", "data-type": k, "aria-pressed": "false" }, k ? `${TYPES[k]}s` : "All")));
     const countries = [...new Set(events.map((e) => e.country).filter(Boolean))].sort();
-    $("place").append(h("option", { value: "online" }, "Online"), ...countries.map((c) => h("option", { value: c }, c)));
+    const some = window.Regions.PICKS.filter((r) => open.some((e) => regions[r].includes(e.country)));
+    $("place").append(h("option", { value: "online" }, "Online"), h("optgroup", { label: "Regions" }, some.map((r) => h("option", { value: r }, r))), h("optgroup", { label: "Countries" }, countries.map((c) => h("option", { value: c }, c))));
+    near = window.UI.nearButton($("place"), (c) => open.filter((e) => e.country === c).length);
+    $("past").before(near);
     readUrl();
     apply(true);
   }).catch((err) => $("results").replaceChildren(h("div", { class: "loading" }, "Couldn't load the events.", h("small", {}, `${err.message}. Check your connection and refresh the page.`))));

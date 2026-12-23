@@ -5845,11 +5845,13 @@
         "stage": "Seed",
         "amountEur": 4000000,
         "investors": [
-          "Angel Investors",
           "H&M Group",
           "Specialist VC",
           "Startup Wise Guys",
           "Trind Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/927E42BC-CAB1-4FF0-88D6-9615D8ACB111"
       },
@@ -5858,12 +5860,14 @@
         "stage": "",
         "amountEur": 2200000,
         "investors": [
-          "Business Angels",
           "Markus Villig",
           "Rubylight",
           "Specialist VC",
           "Startup Wise Guys",
           "Trind Ventures"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/4BA1C3E3-FD78-4CAE-891F-D68A247781E7"
       }
@@ -6919,13 +6923,15 @@
         "amountEur": 22024323,
         "investors": [
           "1st Kind Ventures",
-          "Existing investors",
           "Famille C Venture",
           "LocalGlobe",
           "Lord David Prior",
           "No Label Ventures",
           "Point 72 Ventures",
           "STATION F"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/2FF9BE23-CD8D-4E86-B814-729369848474"
       },
@@ -6942,7 +6948,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.2
+      "times": 2.3
     }
   },
   {

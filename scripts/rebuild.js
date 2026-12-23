@@ -8,11 +8,15 @@ const fs = require('fs');
 const path = require('path');
 const { gatherAll, DEFAULT_SOURCES } = require('../src/sources');
 const { writeDataset, writeXlsx } = require('../src/dataset');
+const { loadFunding, saveFunding } = require('../src/funding');
 
 async function main() {
   const root = path.resolve(__dirname, '..');
   const { companies } = await gatherAll({ sources: DEFAULT_SOURCES, offline: true, onLog: () => {} });
   if (companies.length === 0) throw new Error('data/all.json is empty or missing.');
+
+  // The rounds go through the same rules again (names of investors, countries).
+  saveFunding(root, loadFunding(root));
 
   // sourceStatus omitted: each source's status / lastLiveFetch carries over
   // unchanged from the existing meta.json.

@@ -17,8 +17,17 @@ const GENERIC = new RegExp(
   '^(?:(?:an?|the|its|all|our|some|several|various|numerous|other|undisclosed|unnamed|unknown|existing|new|previous|current|prior|former|historic|historical|additional|early|renowned|established|senior|retail|financial|group of|pool of|consortium of|network of|members of|investment|venture|startup|strategic|individual|institutional|international|local|global|foreign|european|german|french|british|swiss|private|professional|industry|company|industrial|leading|prominent|notable|public|corporate|experienced|high net worth|and|of|from) )*' +
   '(?:investors?|shareholders?|owners?|backers?|supporters?|customers?|users|executives?|experts?|leaders|specialists?|veterans|insiders|team|syndicates?|consortium|capitalists?|financing|angels?|angel investors?|business ang(?:el|le)s?|angel syndicates?|family offices?|vcs?|funds?|entrepreneurs?|founders?|employees|management(?: team)?|partners?|banks|individuals?|crowd|crowdfunding|private equity|friends(?: and family)?|grants?|others?|undisclosed|unknown|n a)$',
 );
+// The same with more words around it, for what is not written like a name:
+// "six international banks" is nobody, "British Business Bank" and "50 Partners" are.
+const WIDER = new RegExp(
+  '^(?:(?:an?|the|its|all|our|some|several|various|numerous|multiple|many|\\d+(?= (?:additional|other|more|new) )|two|three|four|five|six|single|other|others|undisclosed|unnamed|anonymous|unknown|existing|new|previous|current|prior|former|ex|historic|historical|additional|early|key|major|top tier|leading|prominent|notable|renowned|established|seasoned|serial|senior|high profile|c level|c suite|wealthy|' +
+  'retail|financial|informal|operative|credit|commercial|group of|pool of|consortium of|network of|members of|investment|venture|venture capital|startup|strategic|individual|institutional|specialist|entrepreneurial|dual use|international|domestic|national|regional|local|global|foreign|european|nordic|german|french|british|uk|us|us based|american|silicon valley|swiss|austrian|dutch|belgian|italian|swedish|norwegian|danish|finnish|spanish|estonian|turkish|japanese|israeli|' +
+  'private|professional|experienced|industry|company|company s|industrial|public|corporate|business|family|angel|founding|bank|banking|crowd|high net worth|fintech|insurtech|and|of|from|s) )*' +
+  '(?:investors?|shareholders?|owners?|backers?|supporters?|customers?|subscribers|users|executives?|experts?|leaders|specialists?|veterans|insiders|stakeholders|team|syndicates?|consortium|capitalists?|financing|angels?|angel investors?|bus(?:iness|ienss) ang(?:el|le)s?|angel syndicates?|angel networks?|family offices?|families|family members|businesses|vcs?|venture capital|funds?|entrepreneurs?|founders?|co founders|employees|management(?: team)?|partners?|private equity firms|institutions|entities|banks?|individuals?|crowd|crowdfunding|private equity|private placement|private capital increase|private investment|funding|friends(?: and family| family)?|family(?: and)? friends|grants?|others?|undisclosed|unknown|number of backers|n a)$',
+);
+const LIKE_A_NAME = /^(?!(?:Existing|New|Other|Unnamed|Undisclosed|Several|Prominent|Strategic|Private) )(?:[\p{Lu}\d][^\s]*[\s.]+)+(?:Partners|VC|Fund|Bank|Capital)$/u;
 // Real funds whose names happen to read like that.
-const NOT_GENERIC = new Set(['anothervc', 'europeaninvestmentfund']);
+const NOT_GENERIC = new Set(['anothervc', 'europeaninvestmentfund', 'venturefriends', 'specialistvc', 'strategicinvestmentfund', 'globalmanagement']);
 // Short forms that appear next to the full name.
 const ALIAS = { eicfund: 'europeaninnovationcouncilfund', eic: 'europeaninnovationcouncil', eib: 'europeaninvestmentbank', ebrd: 'europeanbankforreconstructionanddevelopment', htgf: 'hightechgrunderfonds', a16z: 'andreessenhorowitz', zkb: 'zurcherkantonalbank' };
 
@@ -35,8 +44,15 @@ const investorKey = (name) => {
 };
 const isGeneric = (name) => {
   const words = fold(name).replace(/[^\p{L}\p{N}+]+/gu, ' ').trim();
-  return GENERIC.test(words) && !NOT_GENERIC.has(investorKey(name));
+  return (GENERIC.test(words) || (WIDER.test(words) && !LIKE_A_NAME.test(String(name).trim()))) && !NOT_GENERIC.has(investorKey(name));
 };
+// "existing shareholders" is no investor to look up: it moves to a field of its own.
+function named(r) {
+  const all = (r.investors || []).map((x) => String(x).trim().replace(/^the (?=\p{Lu})/u, '')).filter(Boolean);
+  const others = [...new Set([...(r.unnamedInvestors || []), ...all.filter(isGeneric)])];
+  const { unnamedInvestors, ...rest } = r;
+  return { ...rest, investors: [...new Set(all.filter((x) => !isGeneric(x)))], ...(others.length ? { unnamedInvestors: others } : {}) };
+}
 
 const tally = (m, k) => m.set(k, (m.get(k) || 0) + 1);
 const top = (m, n) => [...m].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).slice(0, n);
@@ -109,4 +125,4 @@ function writeRaised(dataDir, rounds) {
   return rows.length;
 }
 
-module.exports = { buildFunds, writeFunds, writeRaised, investorKey, isGeneric };
+module.exports = { buildFunds, writeFunds, writeRaised, investorKey, isGeneric, named };

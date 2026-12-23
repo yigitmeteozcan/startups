@@ -1367,7 +1367,6 @@
         "amountEur": 22188087,
         "investors": [
           "Bertrand Serlet",
-          "Business Angels",
           "C4 Ventures",
           "Christophe Frey",
           "Earlybird",
@@ -1378,13 +1377,16 @@
           "Thomas WOLF",
           "Visionaries Tomorrow"
         ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
         "url": "https://funding.tech.eu/deals/7578C55C-FD1E-4D43-87FA-90E370C2F0DC"
       }
     ],
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 1.9
+      "times": 2
     }
   },
   {
@@ -1556,9 +1558,11 @@
         "stage": "Pre-Seed",
         "amountEur": 1331811,
         "investors": [
-          "Angel Investors",
           "Entrepreneur First",
           "Myriad Venture Partners"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/E0B33BD0-9315-4205-A8A0-55C2D77BE7A2"
       }
@@ -1619,16 +1623,18 @@
         "stage": "Seed",
         "amountEur": 2859321,
         "investors": [
-          "Angel Investors",
           "Bill Earner",
           "Charlie Songhurst",
           "Chris Mairs",
           "Earlybird",
           "Entrepreneur First",
-          "executives",
           "Greg Marsh",
           "Mark Ransford",
           "Tiny VC"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors",
+          "executives"
         ],
         "url": "https://funding.tech.eu/deals/004C1CF8-09B7-4FEA-B178-80A313368BFC"
       }

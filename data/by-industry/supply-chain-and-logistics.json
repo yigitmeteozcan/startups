@@ -5672,12 +5672,14 @@
         "stage": "Seed",
         "amountEur": 3600000,
         "investors": [
-          "Angels",
           "Category Ventures",
           "e2vc",
           "Ritual Capital",
-          "Silicon Valley investors",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angels",
+          "Silicon Valley investors"
         ],
         "url": "https://funding.tech.eu/deals/394A1D97-7776-4B79-99B7-BB72AF01E7A2"
       }
@@ -6077,17 +6079,19 @@
         "investors": [
           "Andreessen Horowitz (a16z)",
           "Base10 Partners",
-          "Existing investors",
           "Tokio Marine",
           "World Innovation Labs",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 16,
+      "chance": 17,
       "times": 2.8
     }
   },

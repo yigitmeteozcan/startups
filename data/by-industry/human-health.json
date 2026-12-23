@@ -1368,7 +1368,6 @@
         "stage": "",
         "amountEur": 5159367,
         "investors": [
-          "Angel Investors",
           "Bruntwood SciTech",
           "Empirical Ventures",
           "Enterprise Cheshire and Warrington",
@@ -1379,6 +1378,9 @@
           "Northern Powerhouse Investment Fund II (NPIF II)",
           "NPIF II – PXN Equity Finance",
           "PXN Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/867187EC-608D-45A0-8DBA-6F6319B49A38"
       },
@@ -1439,7 +1441,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.5
+      "times": 1.6
     }
   },
   {
@@ -1561,9 +1563,11 @@
           "Balderton Capital",
           "JamJar Investments",
           "Norrsken VC",
-          "other investors",
           "Pentland Ventures",
           "Simplyhealth Ventures"
+        ],
+        "unnamedInvestors": [
+          "other investors"
         ],
         "url": "https://funding.tech.eu/deals/23DA646F-594A-40B4-81D0-734ABA69E881"
       },
@@ -4454,13 +4458,15 @@
         "stage": "",
         "amountEur": 1732802,
         "investors": [
-          "A. Partners",
           "Andrew Filev",
           "Igor Shoyfot",
           "Maxim Spiridonov",
           "Sergey Dashkov",
           "Sergey Solonin",
           "Vladimir Khristenko"
+        ],
+        "unnamedInvestors": [
+          "A. Partners"
         ],
         "url": "https://funding.tech.eu/deals/67E1D7A7-689C-4061-ABA7-86FC882F5856"
       }
@@ -7616,9 +7622,11 @@
         "stage": "Seed",
         "amountEur": 7500000,
         "investors": [
-          "Angel Investors",
           "EIC Accelerator",
           "SOSV"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C30D7707-7044-4731-AF03-90376CD590B4"
       }

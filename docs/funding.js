@@ -50,7 +50,9 @@
     return Number(period) > 0 ? iso(today() - Number(period) * DAY) : "";
   }
 
+  let near = null;
   function apply(keep) {
+    if (near) near.sync();
     const s = Object.fromEntries(SELECTS.map((id) => [id, $(id).value]));
     const terms = fold($("q").value).split(/\s+/).filter(Boolean);
     const from = start(s.period);
@@ -102,7 +104,7 @@
 
   function row(r) {
     const where = [r.city, L.place(r)].filter((x, i, all) => x && !(i && x.startsWith(`${all[0]},`))).join(", ");
-    const people = list === "us" ? [] : r.investors.flatMap((x, i) => [i ? ", " : null, investorButton(x)]);
+    const people = list === "us" ? [] : [...r.investors.flatMap((x, i) => [i ? ", " : null, investorButton(x)]), (r.unnamedInvestors || []).length > 0 && `${r.investors.length ? " and " : ""}${r.unnamedInvestors.join(", ")}`];
     const ours = (r.portfolio || []).length > 0;
     return h("article", { class: "round" },
       h("time", { datetime: r.date }, fmt(r.date)),
@@ -198,6 +200,9 @@
       fill("sector", counts((r) => r.sectors));
       const byStage = new Map(counts((r) => r.stage));
       fill("stage", L.stages.filter((s) => byStage.has(s)).map((s) => [s, byStage.get(s)]));
+      if (near) near.remove();
+      near = which === "us" ? null : window.UI.nearButton($("country"), (c) => rounds.filter((r) => r.country === c).length);
+      if (near) $("lists").after(near);
       if (fromUrl) readUrl();
       else { for (const id of SELECTS) if (["country", "sector", "stage"].includes(id)) $(id).value = ""; page = 0; }
       apply(fromUrl);

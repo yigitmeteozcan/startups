@@ -1,6 +1,6 @@
 # Startup brief: AI
 
-Updated 2026-12-23 12:16 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 14:18 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -33,12 +33,12 @@ Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free).
 
 ## May raise next (our estimate, not news)
 
-- **PhysicsX** (London, United Kingdom): 31% chance of a new round within 6 months, 5.3 times the usual. Last: a round, €260M, 2026-06-08. [source](https://funding.tech.eu/deals/F0A2BBE3-F199-4B03-A07D-D1FFB8800BF5)
+- **PhysicsX** (London, United Kingdom): 32% chance of a new round within 6 months, 5.4 times the usual. Last: a round, €260M, 2026-06-08. [source](https://funding.tech.eu/deals/F0A2BBE3-F199-4B03-A07D-D1FFB8800BF5)
 - **Mistral AI** (paris, France): 24% chance of a new round within 6 months, 4 times the usual. Last: Series D+, €3B, 2026-09-08. [source](https://funding.tech.eu/deals/B2577001-7D87-4B7F-AB31-FF4FE7C48E1A)
 - **Helsing** (Munich, Germany): 24% chance of a new round within 6 months, 4 times the usual. Last: Series D+, €1.6B, 2026-07-13. [source](https://funding.tech.eu/deals/BB783C67-AEE0-43A1-8333-CFFD8A64C701)
-- **Black Forest Labs** (Freiburg, Germany): 23% chance of a new round within 6 months, 3.9 times the usual. Last: Series B, €258M, 2025-12-01. [source](https://funding.tech.eu/deals/1C4E2603-83CD-4537-AC9F-6A602A329056)
-- **Runware** (London, United Kingdom): 23% chance of a new round within 6 months, 3.9 times the usual. Last: Series A, €43M, 2025-12-11. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=speedrun-runware) · [source](https://funding.tech.eu/deals/45DDC5CC-5A3E-498F-B468-1AC354868A87)
-- And 60 more: https://yigitmeteozcan.github.io/startups/raise.html
+- **Black Forest Labs** (Freiburg, Germany): 23% chance of a new round within 6 months, 4 times the usual. Last: Series B, €258M, 2025-12-01. [source](https://funding.tech.eu/deals/1C4E2603-83CD-4537-AC9F-6A602A329056)
+- **Runware** (London, United Kingdom): 23% chance of a new round within 6 months, 4 times the usual. Last: Series A, €43M, 2025-12-11. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=speedrun-runware) · [source](https://funding.tech.eu/deals/45DDC5CC-5A3E-498F-B468-1AC354868A87)
+- And 58 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

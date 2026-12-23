@@ -9225,8 +9225,10 @@
         "investors": [
           "Horizon Flevoland",
           "PolKa Capital Management",
-          "Private Investors",
           "regional farmers"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/2E1F94B9-C171-45C5-B39D-953FF898B88C"
       }
@@ -9307,7 +9309,12 @@
         "amountEur": 136184,
         "url": "https://cordis.europa.eu/project/id/825395"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "source": "eic",
@@ -9795,9 +9802,11 @@
           "Fairtree Elevant Ventures",
           "Netherlands Enterprise Agency",
           "Oost NL",
-          "Private Investors",
           "Rubio Impact Ventures",
           "Willow Capital Investments"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/D9F17BC9-A2E2-449A-B159-4298BD9CA099"
       }
@@ -10109,11 +10118,13 @@
         "investors": [
           "Cisco Investments",
           "EIT InnoEnergy",
-          "Existing Shareholders",
           "Iberis Capital",
           "NordicNinja VC",
           "Santander Asset Management",
           "SEB GreenTech VC"
+        ],
+        "unnamedInvestors": [
+          "Existing Shareholders"
         ],
         "url": "https://funding.tech.eu/deals/00ACAC77-1CD7-4906-A219-BBD2B4F990A7"
       },
@@ -10201,12 +10212,7 @@
         "amountEur": 2568930,
         "url": "https://cordis.europa.eu/project/id/727598"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 10,
-      "times": 1.7
-    }
+    ]
   },
   {
     "source": "eic",
@@ -13788,11 +13794,13 @@
         "stage": "Seed",
         "amountEur": 5000000,
         "investors": [
-          "Existing investors",
           "Graduate Entrepreneur Fund",
           "Horticoop",
           "Innovation Industries",
           "The Future Food Fund"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/EB59CCE8-16DB-47F4-AE2D-558DB33465CE"
       },

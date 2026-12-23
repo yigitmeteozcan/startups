@@ -4880,7 +4880,6 @@
         "stage": "",
         "amountEur": 41707339,
         "investors": [
-          "Angel Investors",
           "Backed VC",
           "Blueyard Capital",
           "Civilization Ventures",
@@ -4894,6 +4893,9 @@
           "the family office of Christoph Huber",
           "Tim Garnett",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/9B8F6C71-A4D9-4145-B8A4-AB7C34239B49"
       },
@@ -6109,12 +6111,14 @@
         "stage": "",
         "amountEur": 4589682,
         "investors": [
-          "existing shareholders",
           "IBA (Ion Beam Applications)",
           "Invest.BW",
           "Noshaq",
-          "Private Investors",
           "Walloon Region"
+        ],
+        "unnamedInvestors": [
+          "existing shareholders",
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/067A59E3-A573-492F-9DCC-4B2EDE13C728"
       },
@@ -6124,8 +6128,10 @@
         "amountEur": 6189760,
         "investors": [
           "Noshaq",
-          "strategic backers",
           "The Discovery Lab of IBA"
+        ],
+        "unnamedInvestors": [
+          "strategic backers"
         ],
         "url": "https://funding.tech.eu/deals/0551C2F9-B3C4-498C-AF92-C0EFE88ED5B5"
       }
@@ -19767,10 +19773,12 @@
           "Aloe Private Equity",
           "Capital Cell platform",
           "Capital Grand Est",
-          "Family Offices",
           "Paris Business Angels",
           "Sorbonne Venture",
-          "the European Innovation Council (EIC) Fund"
+          "European Innovation Council (EIC) Fund"
+        ],
+        "unnamedInvestors": [
+          "Family Offices"
         ],
         "url": "https://funding.tech.eu/deals/EC754A1D-0D7C-41B6-B8F8-2B7214EF27A0"
       },
@@ -21949,10 +21957,12 @@
         "amountEur": 6300000,
         "investors": [
           "Amathaon Capital",
-          "Angel Investors",
           "Convent Capital Agri Food Fund",
           "High-Tech Gründerfonds",
           "MBG Baden-Württemberg"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/F307D3EC-58FF-4F10-B034-00CBA89B4384"
       },
@@ -22234,11 +22244,13 @@
         "stage": "",
         "amountEur": 10000000,
         "investors": [
-          "Angel Investors",
           "Blue Horizon Ventures",
           "Entrepreneur First",
           "Thia Ventures",
           "XAnge"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/EBBD53CB-4B64-4C38-9486-FB25B305CE5D"
       }
@@ -23256,12 +23268,14 @@
           "Cerebrum DAO",
           "Chemometec",
           "EIC Fund",
-          "Family Offices",
-          "Institutional investors",
           "Kaldbakur",
           "Kerecis",
           "Sanos Group",
           "The Lurie Family Foundation"
+        ],
+        "unnamedInvestors": [
+          "Family Offices",
+          "Institutional investors"
         ],
         "url": "https://funding.tech.eu/deals/BABF3A4D-32E0-4CFD-8DC6-2BF36931E7E8"
       },
@@ -24199,9 +24213,11 @@
         "investors": [
           "HealthCap",
           "Lifeline Ventures",
-          "Other investors",
           "Sandwater",
           "Tesi"
+        ],
+        "unnamedInvestors": [
+          "Other investors"
         ],
         "url": "https://funding.tech.eu/deals/02C5E5B2-16D5-48D2-BDB3-5A8945C334AD"
       },
@@ -24871,9 +24887,11 @@
           "Aurora Science",
           "CDTI Innovación",
           "EIC Fund",
-          "Existing investors",
           "Laudecum",
           "SICC Innvierte fund"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/28834B3C-E912-4895-8596-15C405AA57BB"
       },
@@ -26079,10 +26097,12 @@
         "investors": [
           "PhotonVentures",
           "EIC Fund",
-          "Existing investors",
           "FORWARD.one",
           "Invest NL",
           "Oost NL"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/010DBE11-A0C0-429A-9AFD-A2FE142F7A6D"
       },
@@ -26561,7 +26581,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2
+      "times": 2.1
     }
   },
   {
@@ -26965,11 +26985,13 @@
         "stage": "Seed",
         "amountEur": 2000000,
         "investors": [
-          "Angel Investors",
           "Circular Innovation Fund (CIF)",
           "CiRi Ventures",
           "Noshaq",
           "Planetary Impact Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/7D9732CD-D699-4165-B5F6-AB8C2B36673B"
       }
@@ -27071,7 +27093,7 @@
           "OTB Ventures",
           "Seraphim Capital",
           "Tech Horizons",
-          "the European Innovation Council (EIC) Fund"
+          "European Innovation Council (EIC) Fund"
         ],
         "url": "https://funding.tech.eu/deals/2D39A5EA-2984-4472-B786-D69CEEF2FCF4"
       },
@@ -27110,7 +27132,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 28,
+      "chance": 29,
       "times": 4.8
     }
   },
@@ -27379,7 +27401,9 @@
           "ClavystBio",
           "European Innovation Council (EIC) Fund",
           "Gates Foundation Strategic Investment Fund",
-          "Invest-NL",
+          "Invest-NL"
+        ],
+        "unnamedInvestors": [
           "Other investors"
         ],
         "url": "https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1"
@@ -27801,7 +27825,7 @@
         "amountEur": 2000000,
         "investors": [
           "SPRIN-D",
-          "the Federal Agency for Disruptive Innovation"
+          "Federal Agency for Disruptive Innovation"
         ],
         "url": "https://funding.tech.eu/deals/B877155C-0E23-445F-B4B7-384852B890BE"
       },
@@ -28413,9 +28437,11 @@
           "CATRON Holding",
           "DeepTech & Climate Fonds (DTCF)",
           "Max-Planck Foundation",
-          "Private Investors",
           "SpeedInvest",
           "UVC Partners"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/AA3FA02E-B5C3-4B40-8F7D-90B69B458FF1"
       },
@@ -28647,13 +28673,15 @@
         "amountEur": 22024323,
         "investors": [
           "1st Kind Ventures",
-          "Existing investors",
           "Famille C Venture",
           "LocalGlobe",
           "Lord David Prior",
           "No Label Ventures",
           "Point 72 Ventures",
           "STATION F"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/2FF9BE23-CD8D-4E86-B814-729369848474"
       },
@@ -28670,7 +28698,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.2
+      "times": 2.3
     }
   },
   {

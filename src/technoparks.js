@@ -402,7 +402,8 @@ function apart(list) {
 }
 
 const YOUNG_YEARS = 6;
-const isYoung = (c, now) => c.incubator || (c.founded && c.founded >= new Date(now).getUTCFullYear() - YOUNG_YEARS);
+// A firm of 1992 that sits in the incubator is not young; without a year the incubator counts.
+const isYoung = (c, now) => (c.founded ? c.founded >= new Date(now).getUTCFullYear() - YOUNG_YEARS : c.incubator);
 
 // A park that cannot be read keeps what it had; a company that left its park
 // stays in the file with the day it was gone.
@@ -560,9 +561,11 @@ function matchRounds(companies, rounds) {
 // What a company's home page says about it, without contact details, and nothing
 // at all when the page is still the template it was made from.
 const EMPTY_PAGE = /\{\{|resm[iîİ] web ?sitesi$|^bluehost\b|\bwordpress [\w ]*theme|yapım aşama|under construction|coming soon|wordpress theme|lorem ipsum|just another wordpress/i;
+// "… Book a demo." at the end of a home page's text is for its customers.
+const CALL = /([.!?…])\s+(?:[Gg]et [Ss]tarted|[Bb]ook a (?:demo|call)|[Rr]equest a (?:demo|quote)|[Ss]tart your free trial|[Tt]ry (?:it|for) free|[Ss]ign up|[Cc]ontact us|[Ll]earn more|[Cc]lick (?:here|now)|(?:[Ee]xplore|[Dd]iscover)(?! (?:\p{Lu}|a )))(?!\p{L})(?:(?![.!?] ).)*$/u;
 function aboutText(text, id) {
   if (EMPTY_PAGE.test(text || '') && !(TEXTS[id] || {}).en) return '';
-  return String(text || '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '').replace(/(\+90|\b0)[\s(]*[2-58]\d\d[\s)]*\d{3}[\s-]*\d{2}[\s-]*\d{2}\b/g, '').replace(/\s+/g, ' ').trim();
+  return String(text || '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '').replace(/(\+90|\b0)[\s(]*[2-58]\d\d[\s)]*\d{3}[\s-]*\d{2}[\s-]*\d{2}\b/g, '').replace(/\s+/g, ' ').trim().replace(CALL, '$1').trim();
 }
 
 // How the company writes its own name: "CORMIND" in the register, "Cormind" on its
@@ -592,6 +595,13 @@ function told(id, about, texts = TEXTS) {
   if (!note.en) return { description: about };
   // `alone`: the page's own text names a person, so only our line is kept.
   return { description: note.en, ...(note.alone ? {} : { descriptionOriginal: about }) };
+}
+// "Software" or nothing from the park, but the funding record says what for.
+const ROUND_SECTOR = { Fintech: 'Fintech & Insurance', Healthtech: 'Health & Biotech', Biotech: 'Health & Biotech', Gaming: 'Games & Media', Cleantech: 'Energy & Climate', Energy: 'Energy & Climate', Cybersecurity: 'Cyber Security', 'E-commerce': 'Retail', Edtech: 'Education', Agritech: 'Food & Agriculture', Software: 'Software', AI: 'Software' };
+function sectorOfRound(now, c, round) {
+  const { sector = c.sector, sectorFrom = c.sectorFrom } = now;
+  const hit = round && sectorFrom !== 'website' && (!sector || sector === 'Software') && (round.sectors || []).map((s) => ROUND_SECTOR[s]).find(Boolean);
+  return hit && hit !== sector ? { sector: hit, sectorFrom: 'funding' } : {};
 }
 function sectorToday(c, texts = TEXTS) {
   const read = texts[c.id] && texts[c.id].sector;
@@ -638,6 +648,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = [], found = 
       companyId: twin ? twin.id : '',
       young: Boolean(isYoung(c, data.checkedAt)),
       ...sectorToday({ ...c, described: Boolean(about) }),
+      ...sectorOfRound(sectorToday({ ...c, described: Boolean(about) }), c, last),
       ...told(c.id, about),
       ...(last ? { raised: { date: last.date, amountEur: last.amountEur || null, stage: last.stage || '', url: last.url, rounds: raised.get(c.id).length } } : {}),
       ...(s.social && s.social.linkedin ? { linkedin: s.social.linkedin } : {}),
@@ -655,4 +666,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { told, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };
+module.exports = { told, isYoung, sectorOfRound, sectorToday, clearField, aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, withFound, joinSame, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, apart, entry, PARKS };

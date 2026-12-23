@@ -251,3 +251,17 @@ test('technoparks: a second reading keeps what is known, and one firm found unde
     assert.deepEqual([at('tp-orka').parks, at('tp-orka').mergedInto, at('tp-orka-bilgisayar').parks], [['b'], undefined, ['a']], 'a short word is no proof');
   }
 });
+
+test('technoparks: an old firm in the incubator is not young, sales lines go, the funding record fills a missing field', () => {
+  const T = require('../src/technoparks');
+  assert.equal(Boolean(T.isYoung({ incubator: true, founded: 1992 }, '2026-12-23')), false);
+  assert.equal(Boolean(T.isYoung({ incubator: true, founded: null }, '2026-12-23')), true);
+  assert.equal(Boolean(T.isYoung({ incubator: false, founded: 2023 }, '2026-12-23')), true);
+  assert.equal(T.aboutText('Robots for factories. Book a demo.'), 'Robots for factories.');
+  assert.equal(T.aboutText('A game studio. Discover our team and our game.'), 'A game studio.');
+  assert.equal(T.aboutText('A game studio. Discover Chained Wheels, our driving game.'), 'A game studio. Discover Chained Wheels, our driving game.');
+  assert.equal(T.aboutText('Get started free'), 'Get started free', 'never the whole text');
+  assert.deepEqual(T.sectorOfRound({}, { sector: 'Software', sectorFrom: 'park' }, { sectors: ['Cleantech'] }), { sector: 'Energy & Climate', sectorFrom: 'funding' });
+  assert.deepEqual(T.sectorOfRound({ sector: 'Aerospace', sectorFrom: 'website' }, {}, { sectors: ['Cleantech'] }), {});
+  assert.deepEqual(T.sectorOfRound({}, { sector: 'Software', sectorFrom: 'website' }, { sectors: ['Fintech'] }), {});
+});

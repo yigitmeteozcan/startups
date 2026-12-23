@@ -1,6 +1,6 @@
 # Startup brief: Security & defence
 
-Updated 2026-12-23 12:16 UTC. Covers the last 7 days, newest first.
+Updated 2026-12-23 14:18 UTC. Covers the last 7 days, newest first.
 Everything is from https://yigitmeteozcan.github.io/startups/ (open data, free). European rounds: Tech.eu Funding Explorer, CC BY 4.0. US grants: NSF Award Search and NIH RePORTER. FDA clearances: openFDA. Clinical studies: ClinicalTrials.gov.
 
 ## New funding rounds in Europe
@@ -28,7 +28,7 @@ Nothing new.
 - **Frankenburg Technologies** (Tallinn, Estonia): 25% chance of a new round within 6 months, 4.2 times the usual. Last: Series A, €30M, 2026-02-24. [source](https://funding.tech.eu/deals/E335A8F9-E58A-409A-8373-9465821E04DF)
 - **EXEIN** (Rome, Italy): 22% chance of a new round within 6 months, 3.8 times the usual. Last: a round, €234M, 2026-09-15. [source](https://funding.tech.eu/deals/F80996F7-AD22-4028-BBFD-55A23340596A)
 - **Blockbrain** (Stuttgart, Germany): 19% chance of a new round within 6 months, 3.3 times the usual. Last: Series A, €18M, 2026-02-13. [startup page](https://yigitmeteozcan.github.io/startups/startup.html?id=plugandplay-blockbrain) · [source](https://funding.tech.eu/deals/ACA02018-2DDB-455C-B32F-E0E3B9AD0D3B)
-- And 21 more: https://yigitmeteozcan.github.io/startups/raise.html
+- And 20 more: https://yigitmeteozcan.github.io/startups/raise.html
 
 ## On the move this week (attention, not quality)
 

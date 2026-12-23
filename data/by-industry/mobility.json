@@ -2787,7 +2787,9 @@
           "AXIS",
           "European Investment Bank",
           "Mutua Madrilena",
-          "Orilla Asset Management",
+          "Orilla Asset Management"
+        ],
+        "unnamedInvestors": [
           "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/77918063-ACCF-4B00-B07A-F39484CEECED"
@@ -7634,10 +7636,12 @@
           "Aloe Private Equity",
           "Capital Cell platform",
           "Capital Grand Est",
-          "Family Offices",
           "Paris Business Angels",
           "Sorbonne Venture",
-          "the European Innovation Council (EIC) Fund"
+          "European Innovation Council (EIC) Fund"
+        ],
+        "unnamedInvestors": [
+          "Family Offices"
         ],
         "url": "https://funding.tech.eu/deals/EC754A1D-0D7C-41B6-B8F8-2B7214EF27A0"
       },
@@ -8930,11 +8934,13 @@
         "stage": "Seed",
         "amountEur": 37647059,
         "investors": [
-          "Angel Investors",
           "Eleven Capital",
           "Founders Factory",
           "Speedinvest",
           "Strategic Development Fund (SDF)"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/F6C7491E-F8D9-4B50-9952-89B92E41C54C"
       },
@@ -9112,9 +9118,11 @@
           "819 Capital",
           "Bolwork International Investment",
           "dsm-firmenich Ventures",
-          "other investors",
           "Samaplast",
           "Thuja Capital"
+        ],
+        "unnamedInvestors": [
+          "other investors"
         ],
         "url": "https://funding.tech.eu/deals/ABD63CB2-62E1-4F15-92C6-3B783FF4D70F"
       },
@@ -9633,7 +9641,12 @@
         "amountEur": 136184,
         "url": "https://cordis.europa.eu/project/id/825395"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "source": "eic",
@@ -10083,9 +10096,11 @@
         "investors": [
           "Adélie Capital",
           "European Innovation Council (EIC) Fund",
-          "French family office",
           "Omnes Capital",
           "Otium"
+        ],
+        "unnamedInvestors": [
+          "French family office"
         ],
         "url": "https://funding.tech.eu/deals/721B7BCE-3D9E-4B9E-9637-DE0A57D3087C"
       },
@@ -10635,8 +10650,10 @@
           "Constructor Capital",
           "ETF Partners",
           "Finnish Industry Investment (Tesi)",
-          "Private Investors",
           "The European Innovation Council"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/8CFFEEBD-3C23-4977-90BD-007F29610EAA"
       },
@@ -10737,8 +10754,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
-      "times": 2.4
+      "chance": 15,
+      "times": 2.5
     }
   },
   {
@@ -10810,11 +10827,13 @@
         "stage": "",
         "amountEur": 3500000,
         "investors": [
-          "Angel Investors",
           "Atlantic Labs",
           "Jochem Heizmann",
           "Possible Ventures",
           "Verve Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/6CAFBFEC-816D-40F0-9193-95B20BD2A209"
       }
@@ -11420,7 +11439,9 @@
         "stage": "",
         "amountEur": 1250000,
         "investors": [
-          "EU grants",
+          "EU grants"
+        ],
+        "unnamedInvestors": [
           "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/4E5C3E97-9130-486E-A9B6-95D473F7D5F7"
@@ -12011,9 +12032,11 @@
           "Bayern Kapital",
           "BMW i Ventures",
           "co-pace",
-          "Existing investors",
           "Leitmotif",
           "UVC Partners"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/5C565F39-6074-4A5E-AA60-F8EDA93FF588"
       },
@@ -12150,7 +12173,7 @@
           "Green Generation Fund (GGF)",
           "Orano Ventures Fund/Supernova Invest",
           "Oxford Science Enterprises",
-          "the University of Oxford",
+          "University of Oxford",
           "Volta Energy Technologies"
         ],
         "url": "https://funding.tech.eu/deals/62B88959-529C-44D8-B5A5-C09835F3B9CA"
@@ -12161,19 +12184,21 @@
         "amountEur": 9219569,
         "investors": [
           "BGF",
-          "Business Angels",
           "Excellis Holding",
           "Green Generation Fund",
           "Oxford Science Enterprises",
           "University of Oxford",
           "Volta Energy Technologies"
         ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
         "url": "https://funding.tech.eu/deals/6250037A-B9D9-42E9-85BE-C50A18CA37FB"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   },
@@ -12313,7 +12338,9 @@
         "stage": "",
         "amountEur": 3334685,
         "investors": [
-          "EIC Accelerator",
+          "EIC Accelerator"
+        ],
+        "unnamedInvestors": [
           "VC"
         ],
         "url": "https://funding.tech.eu/deals/1F3A806F-0C3F-4815-9F69-C27585DEBE76"
@@ -18322,9 +18349,11 @@
         "stage": "",
         "amountEur": 7000000,
         "investors": [
-          "existing backers",
           "Fundracer Capital",
           "Hatch Blue’s Blue Revolution Fund"
+        ],
+        "unnamedInvestors": [
+          "existing backers"
         ],
         "url": "https://funding.tech.eu/deals/42742153-71CC-4ECF-B7C9-5583F8C7B9FE"
       },
@@ -19936,11 +19965,13 @@
         "investors": [
           "BMW i Ventures",
           "Emerald Technology Ventures",
-          "Existing investors",
           "Nabtesco Technology Ventures",
           "RKK VC",
           "Sustainable Forward Capital Fund",
           "Yttrium"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/9104C56D-DD04-4069-BAEA-15A00B7CA6F9"
       },
@@ -19971,8 +20002,10 @@
         "stage": "Seed",
         "amountEur": 863483,
         "investors": [
-          "Swiss Business Angels",
           "Zürcher Kantonal Bank"
+        ],
+        "unnamedInvestors": [
+          "Swiss Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/233CF5EA-A509-4D20-D805-08D91092C887"
       }

@@ -203,7 +203,8 @@
         "date": "2023-06-27",
         "stage": "Pre-Seed",
         "amountEur": 5200000,
-        "investors": [
+        "investors": [],
+        "unnamedInvestors": [
           "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/E60CA968-F1E0-49B6-97AC-1498E2A97BEC"
@@ -211,7 +212,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   },
@@ -1206,8 +1207,10 @@
         "amountEur": 3700000,
         "investors": [
           "Antler",
-          "current shareholders",
           "Thisbe AB"
+        ],
+        "unnamedInvestors": [
+          "current shareholders"
         ],
         "url": "https://funding.tech.eu/deals/CCDEB4A8-6172-469A-95AD-2C72E091357B"
       }
@@ -2244,12 +2247,14 @@
         "stage": "Seed",
         "amountEur": 1900000,
         "investors": [
-          "Angel Investors",
           "Antler",
           "Archipelago Ventures",
           "Circular Plastics Accelerator",
           "Conduit Connect",
           "Pi Labs"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/727514AB-22A9-417D-B4B8-3EEBBF8F1410"
       }
@@ -2298,9 +2303,11 @@
         "amountEur": 713267,
         "investors": [
           "Almi Invest",
-          "Angel Investors",
           "Antler",
           "Gorilla Capital"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/BC9AE4E6-AAA9-4788-A486-7E45B831E1C1"
       }
@@ -2884,11 +2891,13 @@
         "stage": "",
         "amountEur": 1646844,
         "investors": [
-          "Angel Investors",
           "Antler",
           "Cambridge Enterprise",
           "Parkwalk Advisors",
           "R42 Group"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/16EC6C46-DBDC-4D2A-B860-56B0C7116559"
       }

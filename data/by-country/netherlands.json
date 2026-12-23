@@ -150,10 +150,12 @@
         "amountEur": 1200000,
         "investors": [
           "BlackWood",
-          "Business Angels",
           "Fund F",
           "Techstars",
           "WEPA Ventures"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/BFA272AF-4A77-42FB-B6B0-2AFA9C0E410A"
       }
@@ -1903,7 +1905,9 @@
         "investors": [
           "Capital One Ventures",
           "Citi",
-          "JP Morgan",
+          "JP Morgan"
+        ],
+        "unnamedInvestors": [
           "other investors"
         ],
         "url": "https://funding.tech.eu/deals/56073A00-5417-449A-B1D7-CD08F9824851"
@@ -2036,11 +2040,13 @@
         "amountEur": 1829906,
         "investors": [
           "AltaIR Capital",
-          "Angel Investors",
           "Gradient Ventures",
           "Lobster Capital",
           "Mento VC",
           "The Singularity Fund"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C6B71508-C1E3-4246-BA64-7ABBD64DDAF7"
       }
@@ -2218,7 +2224,8 @@
         "date": "2023-02-08",
         "stage": "",
         "amountEur": 875000,
-        "investors": [
+        "investors": [],
+        "unnamedInvestors": [
           "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/19C1D852-C74A-4F4C-9CC4-0C291049F981"
@@ -2598,10 +2605,12 @@
         "investors": [
           "Arash Ferdowsi",
           "Dawn Capital",
-          "Existing investors",
           "Frank Slootman",
-          "new investors",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Existing investors",
+          "new investors"
         ],
         "url": "https://funding.tech.eu/deals/96992833-5957-40C1-9929-2D43D6328785"
       }
@@ -3147,10 +3156,12 @@
         "stage": "",
         "amountEur": 1700000,
         "investors": [
-          "Business Angels",
           "Horizon Flevoland",
           "Invest International’s Dutch Trade & Investment Fund",
           "The Future Food Fund"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/441128E4-06BB-403F-87E5-309F57892756"
       },
@@ -3208,13 +3219,15 @@
         "stage": "Pre-Seed",
         "amountEur": 1600000,
         "investors": [
-          "Angel Investors",
           "Antler",
           "Harm-Jan Wessels",
           "Healthy.Capital",
           "Jeroen Tas",
           "Nina Capital",
           "Rabobank"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/2A6DD8BC-F1A9-4783-ADF5-5E1BB790D272"
       }
@@ -4204,10 +4217,12 @@
         "amountEur": 4000000,
         "investors": [
           "āltitude VC",
-          "Angel Investors",
           "Gekko Capital Partners",
           "Peakbridge",
           "seed plus speed Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C3FAD6B7-63AE-4A15-9074-AFB929205BAD"
       },
@@ -4323,8 +4338,10 @@
         "amountEur": 2000000,
         "investors": [
           "Antler",
-          "Business Angels",
           "Value Factory Ventures"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/992A3867-40DF-48E4-AF1E-B35EAC7C7FD1"
       },
@@ -5440,9 +5457,11 @@
         "stage": "",
         "amountEur": 900000,
         "investors": [
-          "Angel Investors",
           "Antler",
           "Flyer One Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/2CE4CF35-0BF0-4312-B3F9-43875F56FC4D"
       }
@@ -5902,9 +5921,11 @@
           "819 Capital",
           "Bolwork International Investment",
           "dsm-firmenich Ventures",
-          "other investors",
           "Samaplast",
           "Thuja Capital"
+        ],
+        "unnamedInvestors": [
+          "other investors"
         ],
         "url": "https://funding.tech.eu/deals/ABD63CB2-62E1-4F15-92C6-3B783FF4D70F"
       },
@@ -5973,8 +5994,10 @@
         "stage": "Seed",
         "amountEur": 5399568,
         "investors": [
-          "Angel Investors",
           "EQT Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/70C17455-1EF4-41D6-BE1A-CC002CF5A468"
       }
@@ -7182,9 +7205,11 @@
         "stage": "",
         "amountEur": 900000,
         "investors": [
-          "Angel Investors",
           "Antler",
           "Flyer One Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/2CE4CF35-0BF0-4312-B3F9-43875F56FC4D"
       }
@@ -7272,11 +7297,13 @@
         "stage": "",
         "amountEur": 1300000,
         "investors": [
-          "Existing investors",
           "FIRST Fund",
           "Innovatiefonds Noord-Holland",
           "ROM InWest",
           "TTT Medtech fund"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/37FB37F0-7256-4961-B117-314F7AC27EC0"
       },
@@ -7437,7 +7464,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   },
@@ -7572,10 +7599,12 @@
         "amountEur": 1200000,
         "investors": [
           "BlackWood",
-          "Business Angels",
           "Fund F",
           "Techstars",
           "WEPA Ventures"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/BFA272AF-4A77-42FB-B6B0-2AFA9C0E410A"
       }
@@ -7777,10 +7806,12 @@
         "stage": "",
         "amountEur": 7200000,
         "investors": [
-          "Angel Investors",
           "Crane",
           "Newion",
           "Seedcamp"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/7066C800-FB34-4D92-AB05-6FBE02343675"
       }
@@ -9094,7 +9125,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   },
@@ -9437,9 +9468,11 @@
           "819 Capital",
           "Bolwork International Investment",
           "dsm-firmenich Ventures",
-          "other investors",
           "Samaplast",
           "Thuja Capital"
+        ],
+        "unnamedInvestors": [
+          "other investors"
         ],
         "url": "https://funding.tech.eu/deals/ABD63CB2-62E1-4F15-92C6-3B783FF4D70F"
       },
@@ -9576,11 +9609,13 @@
         "stage": "Pre-Seed",
         "amountEur": 1150000,
         "investors": [
-          "Angel Investors",
           "FORWARD.one",
           "Quantum Delta NL",
           "Rabo Innovatie Lening (RIL)",
           "UNIIQ"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C520DE8E-BE58-45C0-A2F6-948E4678BDA0"
       }
@@ -9629,7 +9664,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 23,
+      "chance": 24,
       "times": 4
     }
   },
@@ -9754,10 +9789,12 @@
           "DaVita",
           "EQT Life Sciences",
           "European Innovation Council (EIC)",
-          "existing shareholders",
           "Horizon 3 Healthcare",
           "Invest-NL",
           "VI Partners"
+        ],
+        "unnamedInvestors": [
+          "existing shareholders"
         ],
         "url": "https://funding.tech.eu/deals/2D23937F-B0A4-4E25-8E05-9095F17D54A9"
       },
@@ -9778,8 +9815,10 @@
           "DaVita Venture Group",
           "EQT Life Sciences",
           "Grand Pharma",
-          "international investors",
           "Invest-NL"
+        ],
+        "unnamedInvestors": [
+          "international investors"
         ],
         "url": "https://funding.tech.eu/deals/00E20B4D-F270-4AE9-8588-5EF43650BD56"
       },
@@ -10148,9 +10187,11 @@
         "amountEur": 6000000,
         "investors": [
           "EIC Fund",
-          "Existing Shareholders",
           "Katapult Ocean",
           "Rotterdamse Havendraken"
+        ],
+        "unnamedInvestors": [
+          "Existing Shareholders"
         ],
         "url": "https://funding.tech.eu/deals/7D3574D6-E005-4C35-85E3-9C631FC56A19"
       }
@@ -10503,8 +10544,10 @@
         "investors": [
           "Horizon Flevoland",
           "PolKa Capital Management",
-          "Private Investors",
           "regional farmers"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/2E1F94B9-C171-45C5-B39D-953FF898B88C"
       }
@@ -10659,7 +10702,12 @@
         "amountEur": 136184,
         "url": "https://cordis.europa.eu/project/id/825395"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8
+    }
   },
   {
     "source": "eic",
@@ -11095,7 +11143,7 @@
           "EIC Accelerator",
           "Health Innovations",
           "Rabobank",
-          "the Brain Foundation Netherlands"
+          "Brain Foundation Netherlands"
         ],
         "url": "https://funding.tech.eu/deals/899A322F-0D72-436E-85AE-32E113A805C0"
       }
@@ -11333,9 +11381,11 @@
         "investors": [
           "Invest-NL",
           "NYBC Ventures",
-          "Private Investors",
           "Sonder Capital",
           "The European Innovation Council Fund (EIC Fund)"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/254700B2-65C3-4D9C-A950-0902E515B619"
       },
@@ -11493,7 +11543,7 @@
           "BOM",
           "Innovation Industries",
           "Invest-NL",
-          "the European Innovation Council (EIC) Fund"
+          "European Innovation Council (EIC) Fund"
         ],
         "url": "https://funding.tech.eu/deals/2119C39C-AF64-4A8E-A74B-CDD17A37F120"
       },
@@ -12405,7 +12455,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.7
+      "times": 1.8
     }
   },
   {
@@ -12654,9 +12704,11 @@
           "Fairtree Elevant Ventures",
           "Netherlands Enterprise Agency",
           "Oost NL",
-          "Private Investors",
           "Rubio Impact Ventures",
           "Willow Capital Investments"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/D9F17BC9-A2E2-449A-B159-4298BD9CA099"
       }
@@ -12730,10 +12782,12 @@
         "investors": [
           "PhotonVentures",
           "EIC Fund",
-          "Existing investors",
           "FORWARD.one",
           "Invest NL",
           "Oost NL"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/010DBE11-A0C0-429A-9AFD-A2FE142F7A6D"
       },
@@ -12927,7 +12981,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.6
+      "times": 1.7
     }
   },
   {
@@ -13674,7 +13728,9 @@
           "ClavystBio",
           "European Innovation Council (EIC) Fund",
           "Gates Foundation Strategic Investment Fund",
-          "Invest-NL",
+          "Invest-NL"
+        ],
+        "unnamedInvestors": [
           "Other investors"
         ],
         "url": "https://funding.tech.eu/deals/CC72927E-DAAF-4B58-B4B4-C9CBBF776FE1"
@@ -14212,8 +14268,10 @@
         "amountEur": 5000000,
         "investors": [
           "European Innovation Council (EIC) Accelerator",
-          "Angel Investors",
           "LUMO labs"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C1042A7A-9745-4353-8103-8E982204DE53"
       },
@@ -14222,9 +14280,11 @@
         "stage": "Seed",
         "amountEur": 750000,
         "investors": [
-          "Angel Investors",
           "Libertatis Ergo Holding BV (LEH)",
           "LUMO labs"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/7A001518-2011-4B57-9421-68A8A94DE41A"
       }
@@ -16020,8 +16080,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 1.9
+      "chance": 12,
+      "times": 2
     }
   },
   {
@@ -18437,11 +18497,13 @@
         "stage": "Seed",
         "amountEur": 5000000,
         "investors": [
-          "Existing investors",
           "Graduate Entrepreneur Fund",
           "Horticoop",
           "Innovation Industries",
           "The Future Food Fund"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/EB59CCE8-16DB-47F4-AE2D-558DB33465CE"
       },
@@ -19156,8 +19218,10 @@
         "stage": "Series A",
         "amountEur": 6000000,
         "investors": [
-          "strategic consortium",
           "Venture Medical"
+        ],
+        "unnamedInvestors": [
+          "strategic consortium"
         ],
         "url": "https://funding.tech.eu/deals/2AAC52D5-981B-4BEB-AE4E-E57AC0DE42D6"
       }

@@ -134,9 +134,11 @@
         "stage": "Series A",
         "amountEur": 10000000,
         "investors": [
-          "Existing investors",
           "Headline",
           "Insight Partners"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/EC89D160-091C-4FED-8E19-01FDDEA6AA66"
       },
@@ -1126,7 +1128,9 @@
         "stage": "",
         "amountEur": 95649230,
         "investors": [
-          "EQT Ventures",
+          "EQT Ventures"
+        ],
+        "unnamedInvestors": [
           "Existing investors",
           "new investors"
         ],
@@ -2821,16 +2825,18 @@
         "amountEur": 17300000,
         "investors": [
           "AVP",
-          "Business Angels",
           "Capmont Technology",
           "Dr Marcell Vollmer",
           "Dr Ulrich Piepel",
-          "Existing investors",
           "Mirko Novakovic",
           "Partech",
           "Signals.VC",
           "SpeedInvest",
           "Victor Jacobsson"
+        ],
+        "unnamedInvestors": [
+          "Business Angels",
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/95433D95-48B3-4C2F-9E4D-0C75194297F9"
       },
@@ -2958,10 +2964,12 @@
         "amountEur": 1000000,
         "investors": [
           "A11 Ventures",
-          "Business Angels",
           "flyElectric",
           "Marvik Investimenti",
           "Motor Valley Accelerator"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/C470714A-8096-4CA4-A391-F13D693DBD28"
       }
@@ -3481,7 +3489,9 @@
         "stage": "",
         "amountEur": null,
         "investors": [
-          "bmp Ventures",
+          "bmp Ventures"
+        ],
+        "unnamedInvestors": [
           "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/E8519B59-3406-4314-AAC2-1385E897EF94"
@@ -5114,9 +5124,11 @@
         "stage": "",
         "amountEur": 1200000,
         "investors": [
-          "Angel Investors",
           "Carglass Estonia",
-          "Estonian applied research program",
+          "Estonian applied research program"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors",
           "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/11981447-95CF-4181-8AED-9A62CDE2D4CE"
@@ -5772,8 +5784,10 @@
         "investors": [
           "Development Bank of Wales’ Technology Seed Fund",
           "Pi Labs",
-          "Private Investors",
           "SFC Capital"
+        ],
+        "unnamedInvestors": [
+          "Private Investors"
         ],
         "url": "https://funding.tech.eu/deals/3E5AA7D6-513B-4A54-9FA0-5E000AD3A5C3"
       }
@@ -6069,11 +6083,13 @@
         "amountEur": 500000,
         "investors": [
           "5502 Fund of BackBone Ventures",
-          "Angel Investors",
           "Elon Musk",
           "Gernot Singer",
           "Kyle Kosic",
           "Mara Larson-Richard"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/C027B6D7-E12B-4EB0-8EC8-50BE459D4415"
       }
@@ -6170,9 +6186,11 @@
         "stage": "",
         "amountEur": 986064,
         "investors": [
-          "Business Angels",
           "Kogito Ventures fund",
           "Satus Starter VC"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/9450C425-A2D0-46D6-BB83-269401B97F31"
       }
@@ -6798,17 +6816,19 @@
         "stage": "",
         "amountEur": 1010844,
         "investors": [
-          "Angel Investors",
           "Bill and Leonard Lynch",
           "Debjani Roy",
           "Delta Partners",
-          "Founders",
           "Gaurav Singh Kushwaha",
           "Plug and Play",
           "Prateek Dixit",
           "Rick Kelly",
           "Shantanu Shekhar",
           "Sure Valley Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors",
+          "Founders"
         ],
         "url": "https://funding.tech.eu/deals/B6D38434-8A9F-4512-9BF3-D306815F46BF"
       }
@@ -8333,8 +8353,10 @@
         "investors": [
           "Acrobator Ventures",
           "Amazon Industrial Innovation Fund",
-          "Existing investors",
           "Run Ventures"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/B6E8199B-A8D3-41BD-9FB6-A3D44324308A"
       }
@@ -8764,17 +8786,19 @@
         "investors": [
           "Andreessen Horowitz (a16z)",
           "Base10 Partners",
-          "Existing investors",
           "Tokio Marine",
           "World Innovation Labs",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 16,
+      "chance": 17,
       "times": 2.8
     }
   },

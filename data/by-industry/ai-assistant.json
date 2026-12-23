@@ -2434,12 +2434,14 @@
         "stage": "",
         "amountEur": 1000000,
         "investors": [
-          "Angel Investors",
           "Extension Fund",
           "JME Ventures",
           "LevelsUp",
           "Y Combinator",
           "Zone2Boost"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/BEA9567E-8E03-44E6-89F9-7B025510EE46"
       }
@@ -5266,17 +5268,19 @@
         "investors": [
           "Andreessen Horowitz (a16z)",
           "Base10 Partners",
-          "Existing investors",
           "Tokio Marine",
           "World Innovation Labs",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
         ],
         "url": "https://funding.tech.eu/deals/F256FC9E-03EC-4DB9-8CEA-1290A8E88810"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 16,
+      "chance": 17,
       "times": 2.8
     }
   },
@@ -9506,10 +9510,12 @@
         "stage": "Seed",
         "amountEur": 6706346,
         "investors": [
-          "Business Angels",
           "Northzone",
           "SSE Business Lab",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Business Angels"
         ],
         "url": "https://funding.tech.eu/deals/C4C902EE-B144-47BB-A7A9-95D749BB74BA"
       }
@@ -9974,9 +9980,11 @@
         "investors": [
           "20VC",
           "Base10 Partners",
-          "other investors",
           "Shine Capital",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "other investors"
         ],
         "url": "https://funding.tech.eu/deals/B10DA54C-9901-4239-8DFF-75D83C1C8C5B"
       }

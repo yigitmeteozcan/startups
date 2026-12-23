@@ -437,9 +437,11 @@
         "stage": "Seed",
         "amountEur": 1000000,
         "investors": [
-          "Danish angel investors",
           "People’s Ventures",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Danish angel investors"
         ],
         "url": "https://funding.tech.eu/deals/5CF27086-9069-4095-9558-E36D67430A01"
       }
@@ -703,10 +705,12 @@
         "stage": "",
         "amountEur": 2412769,
         "investors": [
-          "Angel Investors",
           "Magnetic Ventures",
           "Nordic Makers",
           "Y-Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
         ],
         "url": "https://funding.tech.eu/deals/A4AFA80B-CBB6-46D4-BFE8-1DC455B725CF"
       }
@@ -975,9 +979,11 @@
         "stage": "",
         "amountEur": 4200000,
         "investors": [
-          "Angels",
           "Cherry Ventures",
           "Y Combinator"
+        ],
+        "unnamedInvestors": [
+          "Angels"
         ],
         "url": "https://funding.tech.eu/deals/A3ABEFA7-445D-4201-BDD9-F2055C2873BE"
       }
@@ -1058,8 +1064,10 @@
         "stage": "Seed",
         "amountEur": 9534539,
         "investors": [
+          "General Catalyst"
+        ],
+        "unnamedInvestors": [
           "Angel Investors",
-          "General Catalyst",
           "specialist industry funds"
         ],
         "url": "https://funding.tech.eu/deals/D18D4738-6743-42B2-937D-CA561C0AFBC4"
@@ -1069,7 +1077,6 @@
         "stage": "Pre-Seed",
         "amountEur": 1700000,
         "investors": [
-          "Business Angels",
           "JHJ Seed Capital",
           "Kraen Østergaard Nielsen",
           "Likeminded",
@@ -1079,12 +1086,15 @@
           "Vendep Capital",
           "Xpress Ventures"
         ],
+        "unnamedInvestors": [
+          "Business Angels"
+        ],
         "url": "https://funding.tech.eu/deals/02B2427C-D582-4ECF-ACFA-3FB8B3C8D92D"
       }
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.6
     }
   }
