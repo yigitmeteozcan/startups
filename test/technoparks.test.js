@@ -32,6 +32,7 @@ test('technoparks: sector from the park, else from the registered name; only a s
   assert.equal(T.sectorOf('Industrial Design Technologies'), '');
   assert.equal(T.sectorOf('Defense Industry Technologies'), 'Defence');
   assert.equal(T.sectorFromName('LEAN YAZILIM VE BİLİŞİM GIDA TARIM LTD. ŞTİ.'), 'Software');
+  assert.equal(T.sectorFromName('KALLİ FİLM İNŞAAT SAĞLIK YAZILIM GIDA LTD. ŞTİ.'), '');
   assert.equal(T.sectorFromName('AVİXA İLAÇ SANAYİ A.Ş.'), 'Health & Biotech');
   assert.equal(T.siteOf('http://https://www.fev.com/en/'), 'https://www.fev.com/en/');
   for (const x of ['', 'yok', 'info@acme.com', 'https://www.linkedin.com/company/acme', 'https://odtuteknokent.com.tr']) assert.equal(T.siteOf(x), '', x);
@@ -87,6 +88,14 @@ test('near: the biggest rounds of the last two months, per country', () => {
   assert.equal(near.Turkey.rounds, 4);
   assert.equal(near.Turkey.newest, '2026-12-21');
   assert.equal(near.Malta, undefined);
+});
+
+test('technoparks: the company writes its own name best', () => {
+  assert.equal(T.spelled('CORMIND', ['Yeni nesil yazılım: Cormind, kurumlara']), 'Cormind');
+  assert.equal(T.spelled('Fiberlast', [undefined, "FiberLAST’ın lazerleri"]), 'FiberLAST');
+  assert.equal(T.spelled('CORMIND', ['CORMIND is here', 'cormind.com']), 'CORMIND');
+  assert.equal(T.spelled('Done İletişim', ['Done Iletisim']), 'Done İletişim');
+  assert.equal(T.spelled('Hogo Games', ['Hogo makes games']), 'Hogo Games');
 });
 
 test('technoparks: a home page text without contact details', () => {

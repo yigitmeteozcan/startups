@@ -129,13 +129,8 @@ const SECTORS = [
 const sectorOf = (text) => (SECTORS.find(([, word]) => word.test(`${low(text || '')} ${String(text || '').toLowerCase()}`)) || [''])[0];
 // Where the park gives none: the first line of business in the registered name.
 function sectorFromName(legal) {
-  const words = withoutForm(legal).split(' ').slice(1);
-  for (let i = 0; i < words.length; i++) {
-    const word = low(`${words[i]} `);
-    const hit = SECTORS.find(([name, re]) => name !== 'Research' && re.test(word));
-    if (hit) return hit[0];
-  }
-  return '';
+  const hits = withoutForm(legal).split(' ').slice(1).map((w) => SECTORS.find(([name, re]) => name !== 'Research' && re.test(low(`${w} `)))).filter(Boolean).map(([name]) => name);
+  return new Set(hits).size < 4 ? hits[0] || '' : ''; // "software, medical, food, construction" says nothing
 }
 
 // Only a site of its own says something about the company.
@@ -367,6 +362,20 @@ function aboutText(text) {
   return String(text || '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '').replace(/(\+90|\b0)[\s(]*[2-58]\d\d[\s)]*\d{3}[\s-]*\d{2}[\s-]*\d{2}\b/g, '').replace(/\s+/g, ' ').trim();
 }
 
+// How the company writes its own name: "CORMIND" in the register, "Cormind" on its
+// website. Only another spelling of the same letters, never another name.
+function spelled(name, texts) {
+  const words = name.split(' ').length;
+  for (const text of texts) {
+    const all = String(text || '').split(/[\s,;:|–—()“”"]+/).map((w) => w.replace(/[.'’!?]+$|['’].*$/g, '')).filter(Boolean);
+    for (let i = 0; i + words <= all.length; i++) {
+      const said = all.slice(i, i + words).join(' ');
+      if (bare(said) === bare(name) && said !== said.toLocaleUpperCase('tr') && said !== said.toUpperCase() && !/(^| )\p{Ll}/u.test(said) && !(/[çğışöü]/i.test(name) && !/[çğışöü]/i.test(said))) return said;
+    }
+  }
+  return name;
+}
+
 // Puts on what is known today: the startup here with the same website, how old the
 // company is by now, and what its own home page says about it.
 function completeTechnoparks(rootDir, companies, websites, rounds = []) {
@@ -386,8 +395,7 @@ function completeTechnoparks(rootDir, companies, websites, rounds = []) {
     const about = aboutText((twin && twin.description) || s.description);
     return {
       ...c,
-      // The portfolio writes the same name better than capitals do.
-      name: twin && bare(twin.name) === bare(c.name) && twin.name !== twin.name.toUpperCase() ? twin.name : c.name,
+      name: spelled(c.name, [twin && twin.name, s.description, last && last.company]),
       companyId: twin ? twin.id : '',
       young: Boolean(isYoung(c, data.checkedAt)),
       ...(about ? { description: about } : {}),
@@ -405,4 +413,4 @@ function saveTechnoparks(rootDir, data) {
   fs.writeFileSync(path.join(rootDir, 'data', 'technoparks.json'), text);
 }
 
-module.exports = { aboutText, matchRounds, updateTechnoparks, completeTechnoparks, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, entry, PARKS };
+module.exports = { aboutText, spelled, matchRounds, updateTechnoparks, completeTechnoparks, asSites, saveTechnoparks, parse, shortName, withoutForm, withoutPeople, readable, sectorOf, sectorFromName, siteOf, together, entry, PARKS };
