@@ -353,12 +353,12 @@ ${list(stats.byRegion)}
 const CDN_BASE =
   process.env.CDN_BASE ||
   'https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data';
-// raw.githubusercontent.com has no per-file size limit (and also sends CORS
-// headers), so files too big for jsDelivr are served from here instead.
+// raw.githubusercontent.com has no per-file size limit, sends CORS headers and never
+// refused a file, so the API links point here (see `url` in buildMeta).
 const RAW_BASE =
   process.env.RAW_BASE ||
   'https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data';
-// Files above this size are routed to RAW_BASE in meta.json / README.
+// Above this size a feed or CSV is linked from RAW_BASE too.
 const CDN_SAFE_BYTES = 19.5 * 1024 * 1024;
 
 // Per-source freshness for meta.json. `lastLiveFetch` is the last time the
@@ -687,16 +687,18 @@ const SOURCE_LABELS = {
 };
 
 function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = {}, dataDir = null }) {
-  // jsDelivr refuses files over 20 MB; route those to raw GitHub instead.
   const tooBigForCdn = (p) => {
-    if (!dataDir) return false;
     try {
-      return fs.statSync(path.join(dataDir, p)).size > CDN_SAFE_BYTES;
+      return Boolean(dataDir) && fs.statSync(path.join(dataDir, p)).size > CDN_SAFE_BYTES;
     } catch (_) {
       return false;
     }
   };
-  const url = (p) => `${tooBigForCdn(p) ? RAW_BASE : CDN_BASE}/${p}`;
+  // GitHub itself answers every time. jsDelivr turns some requests away (in December
+  // 2026 about 7 in 100) because the repository is over its 50 MB limit, so only
+  // the files that need their own content type stay there: a feed for a feed reader
+  // and a CSV that a click should download. Files over 20 MB never work there.
+  const url = (p) => `${/\.(xml|csv)$/.test(p) && !tooBigForCdn(p) ? CDN_BASE : RAW_BASE}/${p}`;
   const collection = (subdir) =>
     Object.entries(groupIndexes[subdir] || {})
       .map(([name, info]) => ({

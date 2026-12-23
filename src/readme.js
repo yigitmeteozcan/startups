@@ -18,7 +18,7 @@ function collectionTable(meta, coll, label, { sortFn } = {}) {
 }
 
 function renderReadme(meta, stats) {
-  const B = meta.cdn;
+  const B = meta.raw || meta.cdn;
   const date = (stats.generatedAt || meta.generatedAt || '').slice(0, 10);
   const n = (x) => Number(x || 0).toLocaleString();
 
@@ -75,7 +75,6 @@ function renderReadme(meta, stats) {
   const ALL = (E.all && E.all.api) || `${B}/all.json`;
   const ALL_CSV = (E.all && E.all.csv) || `${B}/all.csv`;
   const ALL_XLSX = (E.all && E.all.xlsx) || `${B}/all.xlsx`;
-  const allViaRaw = !ALL.startsWith(B);
   const SITE = 'https://yigitmeteozcan.github.io/startups/';
   const nFunding = (E.funding && E.funding.count) || 0;
   const nEvents = (E.events && E.events.count) || 0;
@@ -96,7 +95,7 @@ function renderReadme(meta, stats) {
   <b>The free, open API for ${n(stats.startups)} startups funded by the world's top accelerators.</b><br>
   Y Combinator · Techstars · 500 Global · Antler · Plug and Play · Entrepreneur First · Alchemist · SOSV · a16z speedrun · SparkLabs · Founder Institute · İTÜ Çekirdek<br>
   Creative Destruction Lab · StartX · parallel18 · ERA · Seedcamp · Startmate · Startup Wise Guys · J-Startup · Iterative · Surge · Astana Hub · Platanus · Baobab Network · Start-Up Chile · Village Global · Founders Factory · Alibaba Entrepreneurs Fund · ZhenFund · MiraclePlus · EIC Accelerator<br>
-  JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. New startups and rounds all through the day. No sign-up, no key, no rate limits.
+  JSON, CSV and Excel — with founder profiles (LinkedIn, X), industries, countries, coordinates and exits. New startups and rounds all through the day. No sign-up, no key.
 </p>
 
 <p align="center">
@@ -140,7 +139,7 @@ Accelerator portfolios are scattered across more than thirty websites, each with
 
 - **Build lead lists** — every YC, Techstars or Antler company in a country or industry, with founder names and LinkedIn profiles.
 - **Research markets and investors** — which accelerators back which sectors, how cohorts have shifted year by year, who exited.
-- **Ship apps and dashboards** — a free, stable JSON API with no key, no rate limits and no scraping on your side.
+- **Ship apps and dashboards** — a free, stable JSON API with no key and no scraping on your side.
 - **Train and evaluate models** — a labelled dataset of real companies with descriptions, industries and outcomes (companies in several portfolios are linked via \`alsoIn\`).
 
 **Sources:** ${sourceLine || 'Techstars · Y Combinator · Antler'}
@@ -250,7 +249,8 @@ print(len(yc), "YC companies")
 const yc = await fetch("${B}/by-source/yc.json").then((r) => r.json());
 \`\`\`
 
-${allViaRaw ? `> \`all.json\` is larger than jsDelivr's 20 MB per-file limit, so it is served from raw GitHub (no limit, also CORS-enabled). Every other file — including each source and each slice — is on the jsDelivr CDN. For production apps, prefer the per-source or per-slice files and cache them; the data changes once a day.\n` : '> The data changes once a day — cache it in your app rather than fetching on every request.\n'}
+> The JSON files come straight from GitHub and can be read from a browser (CORS). The same paths also work on jsDelivr (\`${meta.cdn}/…\`), but it turns some requests away because this repository is over its size limit, so use it as the second choice. For an app, take the file for one source or slice and keep a copy: GitHub slows down an address that asks very often, and most files change a few times a day at most.
+
 
 ### Recipes
 
@@ -407,8 +407,8 @@ ${B}/
 | Exited companies | [\`exits.json\`](${B}/exits.json) |
 | Certified B Corps | [\`b-corps.json\`](${B}/b-corps.json) |
 | Current accelerator session | [\`current.json\`](${B}/current.json) |
-| YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) · [CSV](${B}/hiring.csv) |
-| New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${B}/new.csv) · [RSS / Atom feed](${B}/new.xml) |
+| YC companies hiring right now (links to their open roles) | [\`hiring.json\`](${B}/hiring.json) · [CSV](${meta.cdn}/hiring.csv) |
+| New — companies that just joined an accelerator and were first listed in the last 30 days, newest first | [\`new.json\`](${B}/new.json) · [CSV](${meta.cdn}/new.csv) · [RSS / Atom feed](${meta.cdn}/new.xml) |
 ${nFunding ? `| Funding rounds since 2024 (Europe), with the accelerators behind them | [\`funding.json\`](${E.funding.api}) · [CSV](${E.funding.csv}) · [RSS / Atom feed](${E.funding.atom}) |\n` : ''}${nGrants ? `| US startups that won an SBIR or STTR grant since 2024 (National Science Foundation, National Institutes of Health) | [\`grants.json\`](${E.grants.api}) |\n` : ''}${nEvents ? `| Hackathons, competitions and funding calls (the CSV has upcoming ones only) | [\`events.json\`](${E.events.api}) · [CSV](${E.events.csv}) |\n` : ''}${nProjects ? `| Early projects: hackathon winners and finalists on GitHub, best signs first | [\`projects.json\`](${E.projects.api}) |\n` : ''}${nLaunches ? `| Hacker News launches that sound like a company, best signs first | [\`launches.json\`](${E.launches.api}) |\n` : ''}${nIndie ? `| Independent AI startups from an open list, newest first | [\`indie.json\`](${E.indie.api}) |\n` : ''}${raise.api ? `| Who may raise next in Europe, an estimate with its test on the past | [\`raise.json\`](${raise.api}) · [monthly lists](${raise.log}) |\n` : ''}| What is new, one short Markdown page per field, for your AI to read | [\`brief/all.md\`](${SITE}brief/all.md) · [\`llms.txt\`](${SITE}llms.txt) |
 ${nMovers ? `| Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, medicine | [\`movers.json\`](${E.movers.api}) |\n` : ''}${E.milestones ? `| FDA clearances and clinical studies of these startups since 2024 | [\`milestones.json\`](${E.milestones.api}) |\n` : ''}${E.euProjects ? `| EU projects these startups take part in since 2014, with the money each one gets (CORDIS) | [\`eu-projects.json\`](${E.euProjects.api}) |\n` : ''}${E.game ? `| Five old startups a day and what became of them | [\`game.json\`](${E.game.api}) |\n` : ''}${nFunds ? `| Investors with three or more European rounds since 2024: sectors, countries, stages, co-investors | [\`funds.json\`](${E.funds.api}) |\n` : ''}${E.jobs ? `| Open jobs at YC companies: title, place, salary, link | [\`jobs.json\`](${E.jobs.api}) |\n` : ''}${E.news ? `| Press coverage of YC companies, newest first | [\`news.json\`](${E.news.api}) |\n` : ''}| Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added | [\`feed.json\`](${(E.feed && E.feed.api) || `${B}/feed.json`}) |
 ${parks.count ? `| Companies in Turkey's technoparks | [\`technoparks.json\`](${parks.api}) |\n` : ''}| Digest of the last 7 and 30 days, with a text ready to post | [\`weekly.json\`](${(E.weekly && E.weekly.api) || `${B}/weekly.json`}) |

@@ -203,3 +203,10 @@ test('rounds.json: half the size, and every link comes back as it was', () => {
   rounds.forEach((r, i) => { for (const k of ['date', 'company', 'country', 'city', 'sectors', 'stage', 'investors', 'url', 'companyUrl', 'source']) assert.deepEqual(back[i][k], r[k], k); });
   assert.equal(back[0].amountEur, 6219182);
 });
+
+test('API links: JSON from GitHub itself, feeds and CSV where they keep their type', () => {
+  const meta = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '../data/meta.json'), 'utf8'));
+  const links = JSON.stringify(meta).match(/https:\/\/[^"]+\/data\/[^"]+/g);
+  assert.ok(links.length > 100);
+  for (const l of links) assert.match(l, /\.(xml|csv)$/.test(l) ? /\/data\// : /^https:\/\/raw\.githubusercontent\.com\//, l);
+});

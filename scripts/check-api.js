@@ -40,7 +40,7 @@ async function main() {
   const meta = await (await fetchWithTimeout(META_URL, {}, 60000)).json();
   const pick = (coll) => (meta.collections[coll] || [])[0];
   const targets = [
-    ['meta.json', `${meta.cdn}/meta.json`],
+    ['meta.json', META_URL],
     ['stats.json', meta.endpoints.stats.api],
     ['all.json', meta.endpoints.all.api, meta.endpoints.all.count],
     ['unicorns.json', meta.endpoints.unicorns.api, meta.endpoints.unicorns.count],
