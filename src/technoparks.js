@@ -96,7 +96,7 @@ function withoutForm(legal) {
 // Words that say nothing alone, even where they are the whole web address.
 const PLAIN = new Set('game kod true feel hesap performans sistematik parola grup modulo analitik proven monitor tiramisu parenting botas forte porto'.split(' '));
 function shortName(legal, website = '') {
-  const full = withoutForm(legal);
+  const full = withoutForm(legal).replace(/\. ?(Net|Com)\b/g, (m, w) => `.${w.toLowerCase()}`); // "Türkticaret. Net"
   const words = full.split(' ');
   const does = (w) => WORKS.has(bare(w)) || /^\p{L}{2,6}\.$/u.test(w) || isForm(w);
   const site = /\.edu\./.test(domainOf(website)) ? '' : bare(domainOf(website).split('.')[0]); // a university's page is not the firm's name

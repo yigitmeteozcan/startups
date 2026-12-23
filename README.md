@@ -44,7 +44,7 @@
 
 ## ✨ Why this exists
 
-Accelerator portfolios are scattered across a dozen different websites, each with its own format, filters and gaps. This project pulls them all into **one clean, consistent dataset** every day and serves it as static files on a CDN, so you can:
+Accelerator portfolios are scattered across more than thirty websites, each with its own format, filters and gaps, and the databases that cover several of them usually ask for an account or a subscription. This project puts them into **one clean, consistent dataset**, looks for new startups every three hours and gives it all away: no sign-up, no key, every record as a file. So you can:
 
 - **Build lead lists** — every YC, Techstars or Antler company in a country or industry, with founder names and LinkedIn profiles.
 - **Research markets and investors** — which accelerators back which sectors, how cohorts have shifted year by year, who exited.

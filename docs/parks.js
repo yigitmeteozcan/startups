@@ -26,8 +26,8 @@
   const cities = (c) => [...new Set(c.parks.map((p) => (parks.get(p) || {}).city).filter(Boolean))].join(", ");
   const az = (a, b) => a.name.localeCompare(b.name, "tr");
   const YEAR_AGO = new Date(Date.now() - 365 * window.UI.DAY).toISOString().slice(0, 10);
-  // Young and funded first, then the ones with something to look at: picked by an accelerator, a team, a website.
-  const worth = (c) => (c.young ? 20 : 0) + (c.raised ? (c.raised.date > YEAR_AGO ? 24 : 12) : 0) + (c.companyId ? 6 : 0) + (c.team >= 5 ? 3 : 0) + (c.founded >= 2023 ? 2 : 0) + (c.description ? 3 : 0) + (TESTS.site(c) ? 2 : 0) + (c.sector ? 1 : 0);
+  // Young and funded first, if they say what they do; then the ones with something to look at: picked by an accelerator, a team, a website.
+  const worth = (c) => (c.young ? 20 : 0) + (c.raised ? (c.raised.date > YEAR_AGO ? 24 : 12) : 0) + (c.companyId ? 6 : 0) + (c.team >= 5 ? 3 : 0) + (c.founded >= 2023 ? 2 : 0) + (c.description ? 13 : 0) + (TESTS.site(c) ? 2 : 0) + (c.sector ? 1 : 0);
   const SORTS = { "": (a, b) => worth(b) - worth(a) || az(a, b), name: az, founded: (a, b) => (b.founded || 0) - (a.founded || 0) || az(a, b), team: (a, b) => (b.team || 0) - (a.team || 0) || az(a, b), raised: (a, b) => (b.raised ? b.raised.date : "").localeCompare(a.raised ? a.raised.date : "") || az(a, b) };
 
   const month = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en", { month: "short", year: "numeric", timeZone: "UTC" });
